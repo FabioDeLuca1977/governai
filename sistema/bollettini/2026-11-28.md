@@ -1,18 +1,17 @@
 # Bollettino GovernAI — 2026-11-28
 
-*Generato automaticamente da `sistema/pipeline.py` alle 09:11. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 15:25. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
-- Modalità di aggiornamento: **completo**
-- Dataset Eurostat aggiornati: demo_find, demo_gind, demo_pjan, demo_pjangroup, edat_lfse_03, edat_lfse_14, edat_lfse_16, edat_lfse_20, edat_lfse_22, ei_bsco_m, env_ac_cur, env_air_gge, gba_nabsfin07, gov_10a_exp, gov_10a_main, gov_10a_taxag, gov_10dd_edpt1, gov_10q_ggdebt, hlth_rs_prs2, hlth_sha11_hc, hlth_sha11_hf, hlth_silc_08, ilc_iw01, ilc_lvho07c, irt_lt_mcby_m, isoc_ciegi_ac, isoc_eb_ai, isoc_sk_dskl_i21, isoc_sks_itspt, lfsa_egan, lfsi_emp_a, migr_asyappctza, migr_eiord, migr_eirtn, migr_pop1ctz, nama_10_gdp, nama_10_lp_ulc, namq_10_gdp, nasa_10_nf_tr, nrg_ind_ren, prc_hicp_aind, prc_hicp_minr, prc_hpi_a, proj_25ndbi, rd_e_gerdfund, rd_e_gerdtot, road_eqs_carhab, road_eqs_carpda, sbs_sc_ovw, sts_inpr_m, tepsr_sp200, tour_occ_nim, tour_occ_nin2, tour_occ_ninat, trng_lfs_14, trng_lfse_01, une_rt_m
-- File ufficiali aggiornati: 1
-- Serie cambiate e archiviate in `dati/storico/`: 00c_fiducia_consumatori, bm_01_produttivita_ora
+- Modalità di aggiornamento: **mirato**
+- Dataset Eurostat aggiornati: nessuno
+- File ufficiali aggiornati: 3
+- Serie cambiate e archiviate in `dati/storico/`: nessuna
 - Documenti nuovi sulle pagine osservate: 3
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-27&numeroGazzetta=92
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-27&numeroGazzetta=136
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-27&numeroGazzetta=277
-- Problemi: 09b_personale_rgs.py ERRORE: requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='bdap-opendata.rgs.mef.gov.it', port=443): Read timed out. (read timeout=60)
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-28&numeroGazzetta=138
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/regioni/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-28&numeroGazzetta=46
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-28&numeroGazzetta=278
 
 ## 2. Cruscotto
 
@@ -55,40 +54,26 @@
 
 ## 4. Programma del momento
 
-Il programma di riferimento (tutte le coperture, nucleo robusto prima) costa **14,06 mld/anno**; il programma adattato al momento costa **14,07 mld/anno**. Entrambi sono finanziati senza deficit.
-
-**Differenze rispetto al riferimento** (effetto delle allerte):
-
-- 01-P6: PIENA → ESSENZIALE
-- 02-C1: ZERO → PIENA
-- 05-C8: PIENA → ESSENZIALE
-- 06-C9: ESSENZIALE → PIENA
-- 07-C6: PIENA → ESSENZIALE
-
-**Cambiamenti rispetto al bollettino precedente:**
-
-- nessuno
-
-Dettaglio: `programma/selezione_momento.md`.
+Non ricalcolato: nessun dato nuovo e nessuna nuova allerta.
 
 ## 5. Revisione AI richiesta
 
-**4 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-27&numeroGazzetta=92 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-27&numeroGazzetta=136 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-27&numeroGazzetta=277 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [variazione_rilevante] Fiducia dei consumatori (saldo): -23.3 (2026-10) → -24.9 (2026-11) → Valutare se cambiano diagnosi, costi o priorità delle proposte collegate.
+**3 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-28&numeroGazzetta=138 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/regioni/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-28&numeroGazzetta=46 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-28&numeroGazzetta=278 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: completo; Eurostat aggiornati 57, file 1, documenti nuovi 3, serie cambiate 2, errori 0
+- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 3, documenti nuovi 3, serie cambiate 0, errori 0
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 951 atti, 951 con testo; nuovi 21; testi scaricati 21; richieste 135; errori 0
-- europa: europa: 1033 atti GU L in archivio, 343 negli ultimi 30 giorni; 147 direttive con termine (24 critiche, 9 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 24
-- costituzione: 2 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 95 previsioni, 2 verificate oggi, 10 verificate in totale
+- legislazione: archivio GU: 968 atti, 968 con testo; nuovi 17; testi scaricati 17; richieste 79; errori 0
+- ERRORE europa: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/governai/governai/europa/archivio/testi/2026/32026H03925.txt'
+- costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
+- consiglio: 95 previsioni, 0 verificate oggi, 10 verificate in totale
 - verifica sedute: 2 attive, 0 confermate, 2 da riesaminare
-- controlla.py: avvisi: 0  ->  bilancio.md
-- decidi.py: -> esito.md, esito_proposte.csv
-- ottimizza.py (riferimento): spesa 14.06  coperture 11.98  proposte 87/97  -> selezione_riferimento.md
-- ottimizza.py (momento): spesa 14.07  coperture 11.98  proposte 87/97  -> selezione_momento.md
+- modelli non ricalcolati: nessun dato nuovo e nessuna nuova allerta
+
+## 6. Nota del livello AI
+
+Livello AI non eseguito: credenziali dell'API di Claude assenti (impostare la variabile d'ambiente ANTHROPIC_API_KEY).

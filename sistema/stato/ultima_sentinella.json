@@ -1,67 +1,11 @@
 {
- "data": "2026-11-28T09:00:17",
+ "data": "2026-11-28T15:19:01",
  "prima_esecuzione": false,
- "eurostat_aggiornati": [
-  "demo_find",
-  "demo_gind",
-  "demo_pjan",
-  "demo_pjangroup",
-  "edat_lfse_03",
-  "edat_lfse_14",
-  "edat_lfse_16",
-  "edat_lfse_20",
-  "edat_lfse_22",
-  "ei_bsco_m",
-  "env_ac_cur",
-  "env_air_gge",
-  "gba_nabsfin07",
-  "gov_10a_exp",
-  "gov_10a_main",
-  "gov_10a_taxag",
-  "gov_10dd_edpt1",
-  "gov_10q_ggdebt",
-  "hlth_rs_prs2",
-  "hlth_sha11_hc",
-  "hlth_sha11_hf",
-  "hlth_silc_08",
-  "ilc_iw01",
-  "ilc_lvho07c",
-  "irt_lt_mcby_m",
-  "isoc_ciegi_ac",
-  "isoc_eb_ai",
-  "isoc_sk_dskl_i21",
-  "isoc_sks_itspt",
-  "lfsa_egan",
-  "lfsi_emp_a",
-  "migr_asyappctza",
-  "migr_eiord",
-  "migr_eirtn",
-  "migr_pop1ctz",
-  "nama_10_gdp",
-  "nama_10_lp_ulc",
-  "namq_10_gdp",
-  "nasa_10_nf_tr",
-  "nrg_ind_ren",
-  "prc_hicp_aind",
-  "prc_hicp_minr",
-  "prc_hpi_a",
-  "proj_25ndbi",
-  "rd_e_gerdfund",
-  "rd_e_gerdtot",
-  "road_eqs_carhab",
-  "road_eqs_carpda",
-  "sbs_sc_ovw",
-  "sts_inpr_m",
-  "tepsr_sp200",
-  "tour_occ_nim",
-  "tour_occ_nin2",
-  "tour_occ_ninat",
-  "trng_lfs_14",
-  "trng_lfse_01",
-  "une_rt_m"
- ],
+ "eurostat_aggiornati": [],
  "file_aggiornati": [
-  "https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf"
+  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/a7625ae5-79f7-41c5-b7ca-2e45dc40ea21.csv",
+  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/cc60a67e-51ff-4d65-b29a-3939e7f1f696.csv",
+  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/d9393c78-9cb2-4cb1-95e6-c1c33ffe93af.csv"
  ],
  "documenti_nuovi": [
   {
@@ -78,7 +22,7 @@
     "08",
     "09"
    ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-27&numeroGazzetta=92"
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-28&numeroGazzetta=138"
   },
   {
    "pagina": "Gazzetta Ufficiale",
@@ -94,7 +38,7 @@
     "08",
     "09"
    ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-27&numeroGazzetta=136"
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/regioni/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-28&numeroGazzetta=46"
   },
   {
    "pagina": "Gazzetta Ufficiale",
@@ -110,29 +54,14 @@
     "08",
     "09"
    ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-27&numeroGazzetta=277"
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-28&numeroGazzetta=278"
   }
  ],
  "errori": [],
  "script": {
-  "00_macro.py": "ok",
   "00b_bilancio.py": "ok",
-  "00c_congiuntura.py": "ok",
-  "01_economia.py": "ok",
-  "02_lavoro.py": "ok",
-  "03_ambiente.py": "ok",
-  "04_infrastrutture.py": "ok",
-  "05_istruzione.py": "ok",
-  "06_salute.py": "ok",
-  "07_giustizia.py": "ok",
-  "08_esteri.py": "ok",
-  "09_pa_digitale.py": "ok",
-  "09b_personale_rgs.py": "ERRORE: requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='bdap-opendata.rgs.mef.gov.it', port=443): Read timed out. (read timeout=60)",
-  "bm_benchmark.py": "ok"
+  "09b_personale_rgs.py": "ok"
  },
- "serie_cambiate": [
-  "00c_fiducia_consumatori",
-  "bm_01_produttivita_ora"
- ],
- "modalita": "completo"
+ "serie_cambiate": [],
+ "modalita": "mirato"
 }
