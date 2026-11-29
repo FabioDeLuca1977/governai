@@ -1,14 +1,15 @@
 # Bollettino GovernAI — 2026-11-29
 
-*Generato automaticamente da `sistema/pipeline.py` alle 09:08. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 15:30. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: nessuno
+- Dataset Eurostat aggiornati: demo_r_pjanaggr3, hlth_cd_asdr2, ilc_li01
 - File ufficiali aggiornati: 1
-- Serie cambiate e archiviate in `dati/storico/`: nessuna
+- Serie cambiate e archiviate in `dati/storico/`: 07b_distretti, 07b_durata_civile_uffici, 07b_durata_penale_uffici, 07b_pendenze_arretrato_uffici, 07b_pinto_pagamenti, 07b_sintesi_territori, 07c_capitoli_bilancio, 07c_cepej, 07c_contributo_unificato, 07c_contributo_unificato_gettito, 07c_irpef_classi, 07c_mediazione_2025, 07c_patrocinio_civile, 07c_patrocinio_penale, 07c_scoreboard_2026, 07c_soglia_poverta, 07c_spese_difensori, 07d_area_penale_esterna, 07d_costo_carcere_comunita, 07d_disciplinari_ingiusta_detenzione, 07d_esiti_custodia_cautelare, 07d_indicatori_equita, 07d_ingressi_liberta, 07d_misure_cautelari_ingiusta_detenzione, 07d_pena_residua, 07d_popolazione_confronto, 07d_posizione_giuridica_dettaglio, 07d_posizione_giuridica_semestrale, 07d_rendiconto_riparazioni, 07d_space_confronto, 07d_suicidi_decessi, 07d_titolo_studio, 07d_usciti_legge_199, 07e_sla_soglie, 07e_sla_uffici, 09c_comuni_efficienza_classi, 09c_comuni_efficienza_funzioni, 09c_comuni_efficienza_regioni, 09d_appalti_offerta_unica_classi, 09d_appalti_offerta_unica_regioni, 09d_appalti_offerta_unica_totale, 09d_appalti_ribasso_per_offerte, 09e_stanziamenti_non_spesi_anni, 09e_stanziamenti_non_spesi_capitoli, 09e_stanziamenti_non_spesi_gruppi, 09f_opere_costi_varianti, 09f_opere_tempi, 09g_partecipate_tusp
 - Documenti nuovi sulle pagine osservate: 0
+- Problemi: 07c_giustizia_accesso.py ERRORE: ModuleNotFoundError: No module named 'pymupdf'
 
 ## 2. Cruscotto
 
@@ -51,7 +52,26 @@
 
 ## 4. Programma del momento
 
-Non ricalcolato: nessun dato nuovo e nessuna nuova allerta.
+Il programma di riferimento (tutte le coperture, nucleo robusto prima) costa **14,06 mld/anno**; il programma adattato al momento costa **14,06 mld/anno**. Entrambi sono finanziati senza deficit.
+
+**Differenze rispetto al riferimento** (effetto delle allerte):
+
+- 02-C1: ZERO → PIENA
+- 04-P7: PILOTA → esclusa
+- 06-C9: PIENA → ESSENZIALE
+- 07-C6: PIENA → ESSENZIALE
+
+**Cambiamenti rispetto al bollettino precedente:**
+
+- 01-P14: ESSENZIALE → esclusa
+- 01-P6: ESSENZIALE → PIENA
+- 04-P7: PILOTA → esclusa
+- 06-C9: PIENA → ESSENZIALE
+- 07-C8: esclusa → PIENA
+- 07-C9: esclusa → PIENA
+- 09-C13: esclusa → PIENA
+
+Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
@@ -59,11 +79,14 @@ Nessuna revisione necessaria.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 1, documenti nuovi 0, serie cambiate 0, errori 0
+- sentinella: sentinella: mirato; Eurostat aggiornati 3, file 1, documenti nuovi 0, serie cambiate 48, errori 0
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
 - legislazione: archivio GU: 968 atti, 968 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- europa: europa: 1033 atti GU L in archivio, 323 negli ultimi 30 giorni; 147 direttive con termine (24 critiche, 9 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
+- ERRORE europa: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/governai/governai/europa/archivio/testi/2026/32026H03925.txt'
 - costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
 - consiglio: 95 previsioni, 0 verificate oggi, 10 verificate in totale
 - verifica sedute: 2 attive, 0 confermate, 2 da riesaminare
-- modelli non ricalcolati: nessun dato nuovo e nessuna nuova allerta
+- controlla.py: avvisi: 0  ->  bilancio.md
+- decidi.py: -> esito.md, esito_proposte.csv
+- ottimizza.py (riferimento): spesa 14.06  coperture 11.98  proposte 89/100  -> selezione_riferimento.md
+- ottimizza.py (momento): spesa 14.06  coperture 11.98  proposte 88/100  -> selezione_momento.md

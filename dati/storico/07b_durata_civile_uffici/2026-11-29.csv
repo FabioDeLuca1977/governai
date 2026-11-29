@@ -1,0 +1,339 @@
+tipo_ufficio,ripartizione,distretto,sede,materia,definiti_2019,definiti_2025,durata_gg_2019,durata_gg_2025,mezzogiorno,oltre_3_anni_2025
+Corte d'appello,Nord-est,Trieste,Trieste,Civile ordinario,916.0,595.0,494.0,312.9,False,False
+Corte d'appello,Nord-ovest,Milano,Milano,Civile ordinario,5642.0,4335.0,527.0,344.3,False,False
+Corte d'appello,Nord-est,Trento,Trento,Civile ordinario,369.0,293.0,425.0,453.9,False,False
+Corte d'appello,Sud,L'Aquila,L'Aquila,Civile ordinario,2244.0,1516.0,1295.0,495.8,True,False
+Corte d'appello,Nord-ovest,Genova,Genova,Civile ordinario,1834.0,1573.0,1210.0,500.0,False,False
+Corte d'appello,Sud,Salerno,Salerno,Civile ordinario,2070.0,1295.0,1488.0,556.8,True,False
+Corte d'appello,Isole,Cagliari,Sassari,Civile ordinario,671.0,577.0,861.0,585.7,True,False
+Corte d'appello,Sud,Lecce,Taranto,Civile ordinario,644.0,318.0,993.0,600.6,True,False
+Corte d'appello,Isole,Catania,Catania,Civile ordinario,3055.0,1817.0,1024.0,611.0,True,False
+Corte d'appello,Centro,Ancona,Ancona,Civile ordinario,2306.0,1718.0,1241.0,669.9,False,False
+Corte d'appello,Nord-est,Trento,Bolzano,Civile ordinario,186.0,213.0,641.0,670.3,False,False
+Corte d'appello,Sud,Bari,Bari,Civile ordinario,3044.0,2410.0,1119.0,683.2,True,False
+Corte d'appello,Nord-ovest,Torino,Torino,Civile ordinario,2439.0,1761.0,427.0,723.6,False,False
+Corte d'appello,Isole,Cagliari,Cagliari,Civile ordinario,1083.0,712.0,748.0,794.7,True,False
+Corte d'appello,Nord-est,Bologna,Bologna,Civile ordinario,4409.0,2717.0,1173.0,832.9,False,False
+Corte d'appello,Nord-ovest,Brescia,Brescia,Civile ordinario,2097.0,1481.0,890.0,863.8,False,False
+Corte d'appello,Centro,Firenze,Firenze,Civile ordinario,3955.0,2723.0,1474.0,878.2,False,False
+Corte d'appello,Centro,Perugia,Perugia,Civile ordinario,936.0,914.0,584.0,959.7,False,False
+Corte d'appello,Isole,Messina,Messina,Civile ordinario,1054.0,1178.0,1343.0,986.0,True,False
+Corte d'appello,Isole,Caltanissetta,Caltanissetta,Civile ordinario,867.0,780.0,1435.0,1025.6,True,False
+Corte d'appello,Isole,Palermo,Palermo,Civile ordinario,2922.0,2671.0,1235.0,1078.8,True,False
+Corte d'appello,Sud,Potenza,Potenza,Civile ordinario,1056.0,852.0,2722.0,1078.9,True,False
+Corte d'appello,Centro,Roma,Roma,Civile ordinario,8688.0,9020.0,1352.0,1283.2,False,True
+Corte d'appello,Sud,Campobasso,Campobasso,Civile ordinario,498.0,586.0,1159.0,1300.7,True,True
+Corte d'appello,Sud,Napoli,Napoli,Civile ordinario,6943.0,7411.0,1279.0,1373.4,True,True
+Corte d'appello,Sud,Catanzaro,Catanzaro,Civile ordinario,2677.0,1625.0,966.0,1481.6,True,True
+Corte d'appello,Sud,Lecce,Lecce,Civile ordinario,1606.0,1530.0,1080.0,1617.8,True,True
+Corte d'appello,Sud,Reggio Calabria,Reggio Calabria,Civile ordinario,1218.0,1297.0,2659.0,1848.7,True,True
+Corte d'appello,Nord-est,Venezia,Venezia,Civile ordinario,6411.0,3941.0,926.0,2130.9,False,True
+Corte d'appello,Nord-est,Trieste,Trieste,Totale delle materie,1321.0,1081.0,415.0,247.9,False,False
+Corte d'appello,Nord-ovest,Milano,Milano,Totale delle materie,9201.0,6710.0,485.0,272.3,False,False
+Corte d'appello,Nord-est,Trento,Trento,Totale delle materie,645.0,512.0,329.0,331.9,False,False
+Corte d'appello,Sud,L'Aquila,L'Aquila,Totale delle materie,3543.0,2512.0,919.0,403.8,True,False
+Corte d'appello,Sud,Salerno,Salerno,Totale delle materie,4462.0,3160.0,848.0,414.2,True,False
+Corte d'appello,Nord-ovest,Genova,Genova,Totale delle materie,3003.0,2310.0,814.0,416.6,False,False
+Corte d'appello,Centro,Ancona,Ancona,Totale delle materie,3543.0,3183.0,885.0,430.5,False,False
+Corte d'appello,Sud,Bari,Bari,Totale delle materie,8336.0,5683.0,772.0,443.7,True,False
+Corte d'appello,Isole,Cagliari,Sassari,Totale delle materie,1191.0,1035.0,698.0,493.9,True,False
+Corte d'appello,Isole,Messina,Messina,Totale delle materie,3537.0,3632.0,606.0,498.4,True,False
+Corte d'appello,Nord-ovest,Torino,Torino,Totale delle materie,4454.0,2904.0,349.0,506.2,False,False
+Corte d'appello,Nord-est,Trento,Bolzano,Totale delle materie,444.0,324.0,507.0,530.6,False,False
+Corte d'appello,Isole,Catania,Catania,Totale delle materie,5664.0,4388.0,769.0,531.2,True,False
+Corte d'appello,Centro,Perugia,Perugia,Totale delle materie,2537.0,1740.0,325.0,569.0,False,False
+Corte d'appello,Nord-ovest,Brescia,Brescia,Totale delle materie,3021.0,2542.0,685.0,570.9,False,False
+Corte d'appello,Sud,Potenza,Potenza,Totale delle materie,1933.0,1938.0,1586.0,587.2,True,False
+Corte d'appello,Nord-est,Bologna,Bologna,Totale delle materie,6624.0,4409.0,865.0,592.0,False,False
+Corte d'appello,Centro,Firenze,Firenze,Totale delle materie,5768.0,4368.0,1101.0,647.7,False,False
+Corte d'appello,Sud,Catanzaro,Catanzaro,Totale delle materie,6605.0,5128.0,652.0,710.9,True,False
+Corte d'appello,Isole,Cagliari,Cagliari,Totale delle materie,1828.0,1380.0,587.0,726.8,True,False
+Corte d'appello,Isole,Caltanissetta,Caltanissetta,Totale delle materie,1669.0,1141.0,1021.0,757.5,True,False
+Corte d'appello,Sud,Campobasso,Campobasso,Totale delle materie,1092.0,1146.0,695.0,772.8,True,False
+Corte d'appello,Sud,Napoli,Napoli,Totale delle materie,17686.0,15856.0,1190.0,850.0,True,False
+Corte d'appello,Isole,Palermo,Palermo,Totale delle materie,4967.0,4459.0,890.0,854.2,True,False
+Corte d'appello,Centro,Roma,Roma,Totale delle materie,17228.0,15632.0,1009.0,927.3,False,False
+Corte d'appello,Sud,Lecce,Taranto,Totale delle materie,1447.0,888.0,1288.0,1112.7,True,True
+Corte d'appello,Sud,Lecce,Lecce,Totale delle materie,3819.0,3022.0,802.0,1188.1,True,True
+Corte d'appello,Sud,Reggio Calabria,Reggio Calabria,Totale delle materie,3358.0,2768.0,1192.0,1201.9,True,True
+Corte d'appello,Nord-est,Venezia,Venezia,Totale delle materie,8537.0,5782.0,822.0,1711.3,False,True
+Tribunale,Nord-est,Bologna,Ferrara,Civile ordinario,1569.0,926.0,309.0,315.0,False,False
+Tribunale,Nord-ovest,Torino,Vercelli,Civile ordinario,1255.0,622.0,552.0,359.1,False,False
+Tribunale,Nord-est,Bologna,Reggio Emilia,Civile ordinario,3342.0,1573.0,481.0,390.6,False,False
+Tribunale,Nord-ovest,Milano,Busto Arsizio,Civile ordinario,3661.0,1949.0,409.0,414.6,False,False
+Tribunale,Nord-est,Trento,Rovereto,Civile ordinario,631.0,405.0,305.0,418.9,False,False
+Tribunale,Centro,Ancona,Ancona,Civile ordinario,5282.0,4663.0,525.0,429.2,False,False
+Tribunale,Nord-ovest,Milano,Pavia,Civile ordinario,3475.0,1775.0,473.0,436.9,False,False
+Tribunale,Nord-est,Trieste,Udine,Civile ordinario,2759.0,1317.0,393.0,442.6,False,False
+Tribunale,Nord-ovest,Torino,Ivrea,Civile ordinario,2198.0,1238.0,453.0,444.8,False,False
+Tribunale,Nord-ovest,Torino,Aosta,Civile ordinario,814.0,355.0,341.0,451.8,False,False
+Tribunale,Nord-est,Trento,Bolzano,Civile ordinario,2594.0,1638.0,448.0,453.6,False,False
+Tribunale,Nord-ovest,Milano,Lodi,Civile ordinario,2194.0,923.0,550.0,472.3,False,False
+Tribunale,Nord-ovest,Brescia,Bergamo,Civile ordinario,5365.0,2455.0,528.0,477.9,False,False
+Tribunale,Nord-ovest,Milano,Lecco,Civile ordinario,1511.0,862.0,430.0,480.6,False,False
+Tribunale,Nord-ovest,Torino,Alessandria,Civile ordinario,1914.0,1006.0,522.0,516.1,False,False
+Tribunale,Sud,L'Aquila,Chieti,Civile ordinario,1623.0,920.0,528.0,516.4,True,False
+Tribunale,Sud,Campobasso,Campobasso,Civile ordinario,2041.0,1656.0,651.0,521.2,True,False
+Tribunale,Sud,L'Aquila,Lanciano,Civile ordinario,643.0,420.0,484.0,524.6,True,False
+Tribunale,Nord-ovest,Brescia,Cremona,Civile ordinario,1723.0,907.0,567.0,525.2,False,False
+Tribunale,Isole,Palermo,Marsala,Civile ordinario,1698.0,1004.0,495.0,526.3,True,False
+Tribunale,Nord-ovest,Milano,Monza,Civile ordinario,5629.0,3257.0,406.0,528.0,False,False
+Tribunale,Nord-est,Trieste,Pordenone,Civile ordinario,1826.0,953.0,577.0,536.2,False,False
+Tribunale,Centro,Firenze,Arezzo,Civile ordinario,1926.0,1198.0,642.0,537.2,False,False
+Tribunale,Nord-ovest,Torino,Torino,Civile ordinario,13539.0,10114.0,427.0,546.6,False,False
+Tribunale,Nord-ovest,Genova,Savona,Civile ordinario,2083.0,1121.0,417.0,548.9,False,False
+Tribunale,Nord-est,Trieste,Gorizia,Civile ordinario,816.0,355.0,545.0,551.6,False,False
+Tribunale,Nord-est,Venezia,Padova,Civile ordinario,3992.0,2601.0,612.0,551.8,False,False
+Tribunale,Nord-ovest,Torino,Cuneo,Civile ordinario,2175.0,1056.0,515.0,552.0,False,False
+Tribunale,Centro,Ancona,Pesaro,Civile ordinario,1891.0,1003.0,651.0,556.0,False,False
+Tribunale,Nord-est,Venezia,Verona,Civile ordinario,5518.0,3097.0,642.0,557.5,False,False
+Tribunale,Nord-ovest,Torino,Asti,Civile ordinario,2238.0,934.0,385.0,558.8,False,False
+Tribunale,Nord-ovest,Milano,Varese,Civile ordinario,1781.0,1150.0,512.0,559.9,False,False
+Tribunale,Nord-est,Bologna,Piacenza,Civile ordinario,1757.0,814.0,698.0,561.4,False,False
+Tribunale,Sud,L'Aquila,Pescara,Civile ordinario,3488.0,1893.0,674.0,576.4,True,False
+Tribunale,Nord-ovest,Brescia,Mantova,Civile ordinario,1789.0,993.0,488.0,577.0,False,False
+Tribunale,Nord-ovest,Milano,Como,Civile ordinario,2851.0,1441.0,489.0,586.0,False,False
+Tribunale,Nord-ovest,Torino,Verbania,Civile ordinario,1142.0,564.0,397.0,590.0,False,False
+Tribunale,Centro,Firenze,Livorno,Civile ordinario,2486.0,1524.0,466.0,592.3,False,False
+Tribunale,Nord-est,Bologna,Bologna,Civile ordinario,9900.0,9364.0,508.0,622.6,False,False
+Tribunale,Sud,L'Aquila,Sulmona,Civile ordinario,538.0,376.0,475.0,625.6,True,False
+Tribunale,Nord-est,Bologna,Modena,Civile ordinario,4235.0,2463.0,575.0,629.9,False,False
+Tribunale,Nord-est,Venezia,Vicenza,Civile ordinario,5315.0,2550.0,948.0,635.9,False,False
+Tribunale,Centro,Perugia,Terni,Civile ordinario,1741.0,1306.0,789.0,639.5,False,False
+Tribunale,Nord-ovest,Genova,Imperia,Civile ordinario,1707.0,922.0,801.0,647.8,False,False
+Tribunale,Isole,Caltanissetta,Caltanissetta,Civile ordinario,1804.0,1367.0,726.0,652.1,True,False
+Tribunale,Centro,Firenze,Lucca,Civile ordinario,3413.0,1362.0,677.0,653.9,False,False
+Tribunale,Nord-ovest,Genova,Genova,Civile ordinario,7123.0,5199.0,504.0,654.2,False,False
+Tribunale,Nord-est,Bologna,Ravenna,Civile ordinario,2149.0,1272.0,440.0,654.9,False,False
+Tribunale,Nord-est,Trento,Trento,Civile ordinario,2608.0,1694.0,454.0,660.0,False,False
+Tribunale,Nord-est,Venezia,Belluno,Civile ordinario,988.0,450.0,606.0,664.5,False,False
+Tribunale,Sud,Campobasso,Larino,Civile ordinario,900.0,535.0,1025.0,671.0,True,False
+Tribunale,Centro,Ancona,Macerata,Civile ordinario,2388.0,1295.0,1003.0,676.6,False,False
+Tribunale,Nord-ovest,Torino,Novara,Civile ordinario,1795.0,909.0,618.0,679.1,False,False
+Tribunale,Nord-est,Venezia,Rovigo,Civile ordinario,1817.0,1110.0,773.0,687.7,False,False
+Tribunale,Nord-est,Venezia,Venezia,Civile ordinario,8073.0,8831.0,681.0,700.4,False,False
+Tribunale,Nord-ovest,Milano,Milano,Civile ordinario,26512.0,19156.0,572.0,700.7,False,False
+Tribunale,Centro,Firenze,Firenze,Civile ordinario,10682.0,7444.0,840.0,701.1,False,False
+Tribunale,Isole,Palermo,Trapani,Civile ordinario,1857.0,1154.0,671.0,704.5,True,False
+Tribunale,Sud,Catanzaro,Crotone,Civile ordinario,2237.0,1049.0,1199.0,706.1,True,False
+Tribunale,Nord-est,Venezia,Treviso,Civile ordinario,5353.0,2519.0,768.0,713.1,False,False
+Tribunale,Sud,Reggio Calabria,Palmi,Civile ordinario,1583.0,915.0,982.0,716.5,True,False
+Tribunale,Centro,Firenze,Prato,Civile ordinario,1810.0,1057.0,677.0,717.1,False,False
+Tribunale,Centro,Firenze,Pistoia,Civile ordinario,1839.0,1103.0,715.0,721.4,False,False
+Tribunale,Centro,Firenze,Siena,Civile ordinario,2311.0,1103.0,1006.0,725.5,False,False
+Tribunale,Nord-ovest,Brescia,Brescia,Civile ordinario,9626.0,8431.0,658.0,740.1,False,False
+Tribunale,Nord-ovest,Milano,Sondrio,Civile ordinario,1026.0,491.0,595.0,741.1,False,False
+Tribunale,Isole,Cagliari,Sassari,Civile ordinario,2529.0,1414.0,553.0,745.9,True,False
+Tribunale,Isole,Palermo,Palermo,Civile ordinario,12011.0,8565.0,643.0,748.2,True,False
+Tribunale,Sud,L'Aquila,L'Aquila,Civile ordinario,2237.0,1391.0,716.0,750.1,True,False
+Tribunale,Sud,Reggio Calabria,Locri,Civile ordinario,1672.0,944.0,1055.0,763.6,True,False
+Tribunale,Centro,Ancona,Urbino,Civile ordinario,475.0,294.0,781.0,767.2,False,False
+Tribunale,Sud,Catanzaro,Cosenza,Civile ordinario,3911.0,2500.0,1079.0,767.8,True,False
+Tribunale,Centro,Ancona,Ascoli Piceno,Civile ordinario,1684.0,812.0,781.0,774.5,False,False
+Tribunale,Isole,Cagliari,Oristano,Civile ordinario,1044.0,638.0,822.0,775.1,True,False
+Tribunale,Sud,Napoli,Napoli Nord,Civile ordinario,6550.0,5931.0,614.0,777.5,True,False
+Tribunale,Sud,L'Aquila,Vasto,Civile ordinario,726.0,578.0,618.0,784.2,True,False
+Tribunale,Nord-est,Bologna,Parma,Civile ordinario,3150.0,1678.0,1206.0,800.3,False,False
+Tribunale,Isole,Cagliari,Nuoro,Civile ordinario,1050.0,805.0,869.0,803.6,True,False
+Tribunale,Centro,Roma,Frosinone,Civile ordinario,2321.0,1339.0,979.0,827.6,False,False
+Tribunale,Centro,Roma,Rieti,Civile ordinario,1392.0,579.0,855.0,831.7,False,False
+Tribunale,Nord-est,Bologna,Rimini,Civile ordinario,2952.0,1521.0,1613.0,833.4,False,False
+Tribunale,Nord-est,Bologna,Forlì,Civile ordinario,2211.0,1209.0,731.0,833.6,False,False
+Tribunale,Sud,Potenza,Matera,Civile ordinario,1485.0,911.0,1043.0,838.1,True,False
+Tribunale,Nord-ovest,Genova,La Spezia,Civile ordinario,1555.0,921.0,683.0,843.9,False,False
+Tribunale,Sud,Lecce,Taranto,Civile ordinario,5425.0,3498.0,882.0,855.1,True,False
+Tribunale,Centro,Roma,Viterbo,Civile ordinario,2265.0,1091.0,990.0,862.2,False,False
+Tribunale,Sud,Napoli,Benevento,Civile ordinario,3898.0,2158.0,976.0,882.6,True,False
+Tribunale,Nord-ovest,Torino,Biella,Civile ordinario,926.0,532.0,559.0,907.4,False,False
+Tribunale,Sud,Lecce,Lecce,Civile ordinario,7925.0,6150.0,876.0,917.0,True,False
+Tribunale,Centro,Roma,Roma,Civile ordinario,46196.0,31414.0,838.0,919.5,False,False
+Tribunale,Nord-ovest,Genova,Massa,Civile ordinario,1582.0,1170.0,685.0,929.7,False,False
+Tribunale,Centro,Roma,Civitavecchia,Civile ordinario,3394.0,2108.0,1001.0,932.9,False,False
+Tribunale,Nord-est,Trieste,Trieste,Civile ordinario,1976.0,2545.0,446.0,939.8,False,False
+Tribunale,Centro,Ancona,Fermo,Civile ordinario,1324.0,900.0,872.0,941.8,False,False
+Tribunale,Isole,Palermo,Sciacca,Civile ordinario,808.0,502.0,621.0,959.8,True,False
+Tribunale,Sud,Napoli,Torre Annunziata,Civile ordinario,4822.0,3795.0,859.0,993.5,True,False
+Tribunale,Centro,Roma,Velletri,Civile ordinario,4109.0,2688.0,739.0,995.7,False,False
+Tribunale,Centro,Roma,Tivoli,Civile ordinario,2921.0,1704.0,780.0,1003.8,False,False
+Tribunale,Sud,Napoli,Napoli,Civile ordinario,22412.0,18894.0,1035.0,1022.6,True,False
+Tribunale,Isole,Palermo,Agrigento,Civile ordinario,2296.0,1788.0,826.0,1030.0,True,False
+Tribunale,Centro,Perugia,Perugia,Civile ordinario,4338.0,2569.0,1170.0,1038.5,False,False
+Tribunale,Isole,Caltanissetta,Enna,Civile ordinario,1022.0,798.0,996.0,1053.2,True,False
+Tribunale,Centro,Firenze,Pisa,Civile ordinario,2905.0,1790.0,1063.0,1055.6,False,False
+Tribunale,Isole,Catania,Siracusa,Civile ordinario,3983.0,2903.0,1124.0,1071.9,True,False
+Tribunale,Isole,Cagliari,Lanusei,Civile ordinario,367.0,369.0,776.0,1074.4,True,False
+Tribunale,Centro,Firenze,Grosseto,Civile ordinario,2050.0,1393.0,1276.0,1103.7,False,True
+Tribunale,Sud,Bari,Trani,Civile ordinario,5042.0,2270.0,1257.0,1117.6,True,True
+Tribunale,Sud,Catanzaro,Catanzaro,Civile ordinario,4628.0,4978.0,1251.0,1143.5,True,True
+Tribunale,Centro,Roma,Latina,Civile ordinario,4973.0,2997.0,1398.0,1178.3,False,True
+Tribunale,Sud,Napoli,Avellino,Civile ordinario,4097.0,2773.0,1156.0,1200.5,True,True
+Tribunale,Isole,Palermo,Termini Imerese,Civile ordinario,1708.0,1764.0,708.0,1214.3,True,True
+Tribunale,Isole,Catania,Catania,Civile ordinario,11533.0,8520.0,1197.0,1226.1,True,True
+Tribunale,Isole,Catania,Ragusa,Civile ordinario,2541.0,2437.0,1143.0,1228.0,True,True
+Tribunale,Sud,Reggio Calabria,Reggio Calabria,Civile ordinario,3371.0,2754.0,1118.0,1230.4,True,True
+Tribunale,Sud,Lecce,Brindisi,Civile ordinario,3369.0,2514.0,1032.0,1235.3,True,True
+Tribunale,Sud,Catanzaro,Castrovillari,Civile ordinario,2223.0,2579.0,1384.0,1246.7,True,True
+Tribunale,Isole,Caltanissetta,Gela,Civile ordinario,1026.0,875.0,1004.0,1266.8,True,True
+Tribunale,Sud,Bari,Bari,Civile ordinario,11196.0,7814.0,1287.0,1285.0,True,True
+Tribunale,Sud,Salerno,Salerno,Civile ordinario,7354.0,7473.0,1523.0,1347.0,True,True
+Tribunale,Sud,Napoli,Santa Maria Capua Vetere,Civile ordinario,6272.0,5744.0,1562.0,1421.2,True,True
+Tribunale,Centro,Roma,Cassino,Civile ordinario,2534.0,2342.0,1017.0,1428.6,False,True
+Tribunale,Sud,Napoli,Nola,Civile ordinario,4762.0,4493.0,1244.0,1452.1,True,True
+Tribunale,Isole,Cagliari,Cagliari,Civile ordinario,6031.0,3718.0,1129.0,1463.2,True,True
+Tribunale,Sud,Catanzaro,Paola,Civile ordinario,1359.0,1314.0,1551.0,1468.3,True,True
+Tribunale,Isole,Messina,Patti,Civile ordinario,1412.0,1545.0,1982.0,1472.6,True,True
+Tribunale,Sud,Bari,Foggia,Civile ordinario,5731.0,3305.0,1339.0,1525.3,True,True
+Tribunale,Sud,L'Aquila,Avezzano,Civile ordinario,1021.0,860.0,678.0,1560.5,True,True
+Tribunale,Sud,L'Aquila,Teramo,Civile ordinario,2248.0,2202.0,1185.0,1600.3,True,True
+Tribunale,Sud,Potenza,Lagonegro,Civile ordinario,1315.0,1042.0,1538.0,1617.0,True,True
+Tribunale,Isole,Cagliari,Tempio Pausania,Civile ordinario,993.0,1093.0,1006.0,1628.4,True,True
+Tribunale,Sud,Potenza,Potenza,Civile ordinario,2503.0,3959.0,1891.0,1636.5,True,True
+Tribunale,Isole,Messina,Messina,Civile ordinario,4367.0,3765.0,1594.0,1644.1,True,True
+Tribunale,Isole,Messina,Barcellona Pozzo di Gotto,Civile ordinario,2151.0,1371.0,2282.0,1659.4,True,True
+Tribunale,Sud,Catanzaro,Vibo Valentia,Civile ordinario,1608.0,1407.0,1887.0,1703.2,True,True
+Tribunale,Isole,Catania,Caltagirone,Civile ordinario,706.0,822.0,1270.0,1721.5,True,True
+Tribunale,Sud,Campobasso,Isernia,Civile ordinario,739.0,651.0,1336.0,1805.2,True,True
+Tribunale,Sud,Catanzaro,Lamezia Terme,Civile ordinario,1591.0,1357.0,2136.0,1824.9,True,True
+Tribunale,Sud,Salerno,Nocera Inferiore,Civile ordinario,3010.0,5171.0,1299.0,1856.0,True,True
+Tribunale,Centro,Perugia,Spoleto,Civile ordinario,1813.0,1136.0,978.0,1970.4,False,True
+Tribunale,Sud,Salerno,Vallo della Lucania,Civile ordinario,875.0,693.0,1767.0,2542.3,True,True
+Tribunale,Nord-est,Trento,Rovereto,Totale delle materie,3114.0,2587.0,98.0,106.4,False,False
+Tribunale,Nord-est,Bologna,Ferrara,Totale delle materie,5980.0,4894.0,125.0,110.8,False,False
+Tribunale,Nord-ovest,Torino,Vercelli,Totale delle materie,4769.0,3769.0,215.0,118.3,False,False
+Tribunale,Nord-est,Trieste,Gorizia,Totale delle materie,4001.0,3416.0,160.0,125.0,False,False
+Tribunale,Nord-est,Bologna,Reggio Emilia,Totale delle materie,10136.0,7652.0,204.0,145.4,False,False
+Tribunale,Centro,Firenze,Arezzo,Totale delle materie,7301.0,5892.0,217.0,155.2,False,False
+Tribunale,Nord-ovest,Torino,Aosta,Totale delle materie,2603.0,1653.0,136.0,160.1,False,False
+Tribunale,Nord-ovest,Milano,Busto Arsizio,Totale delle materie,11922.0,9508.0,177.0,161.0,False,False
+Tribunale,Nord-est,Trieste,Udine,Totale delle materie,8919.0,6889.0,179.0,162.7,False,False
+Tribunale,Nord-ovest,Brescia,Bergamo,Totale delle materie,17618.0,13370.0,213.0,169.1,False,False
+Tribunale,Nord-ovest,Milano,Lodi,Totale delle materie,6039.0,4559.0,254.0,170.5,False,False
+Tribunale,Nord-ovest,Milano,Lecco,Totale delle materie,4441.0,4008.0,193.0,171.7,False,False
+Tribunale,Nord-ovest,Torino,Asti,Totale delle materie,6916.0,5385.0,174.0,175.6,False,False
+Tribunale,Nord-est,Trento,Bolzano,Totale delle materie,9920.0,8697.0,200.0,177.3,False,False
+Tribunale,Nord-ovest,Brescia,Cremona,Totale delle materie,5536.0,4452.0,249.0,179.5,False,False
+Tribunale,Nord-ovest,Torino,Cuneo,Totale delle materie,6995.0,5845.0,212.0,186.0,False,False
+Tribunale,Nord-ovest,Brescia,Mantova,Totale delle materie,6547.0,5238.0,179.0,188.3,False,False
+Tribunale,Isole,Palermo,Marsala,Totale delle materie,5636.0,4355.0,229.0,189.4,True,False
+Tribunale,Sud,L'Aquila,Chieti,Totale delle materie,4991.0,4083.0,225.0,193.9,True,False
+Tribunale,Nord-ovest,Milano,Pavia,Totale delle materie,13156.0,8978.0,295.0,194.9,False,False
+Tribunale,Nord-ovest,Torino,Ivrea,Totale delle materie,8300.0,6533.0,192.0,196.6,False,False
+Tribunale,Nord-ovest,Torino,Verbania,Totale delle materie,3397.0,2649.0,175.0,198.7,False,False
+Tribunale,Sud,L'Aquila,Lanciano,Totale delle materie,2355.0,1972.0,230.0,199.7,True,False
+Tribunale,Centro,Ancona,Pesaro,Totale delle materie,5910.0,4345.0,296.0,212.1,False,False
+Tribunale,Nord-ovest,Genova,Savona,Totale delle materie,6333.0,4926.0,186.0,214.8,False,False
+Tribunale,Nord-est,Venezia,Padova,Totale delle materie,15183.0,12874.0,258.0,215.8,False,False
+Tribunale,Nord-est,Venezia,Rovigo,Totale delle materie,5734.0,4466.0,302.0,216.0,False,False
+Tribunale,Nord-est,Bologna,Piacenza,Totale delle materie,5383.0,4073.0,281.0,216.3,False,False
+Tribunale,Centro,Firenze,Lucca,Totale delle materie,10971.0,7113.0,450.0,218.8,False,False
+Tribunale,Nord-ovest,Milano,Monza,Totale delle materie,19091.0,15877.0,197.0,219.6,False,False
+Tribunale,Nord-est,Venezia,Verona,Totale delle materie,17938.0,12590.0,284.0,220.0,False,False
+Tribunale,Nord-ovest,Torino,Alessandria,Totale delle materie,7795.0,5949.0,183.0,221.1,False,False
+Tribunale,Centro,Firenze,Livorno,Totale delle materie,8335.0,6183.0,218.0,224.7,False,False
+Tribunale,Nord-est,Trieste,Pordenone,Totale delle materie,5936.0,4147.0,234.0,226.4,False,False
+Tribunale,Nord-est,Bologna,Modena,Totale delle materie,14411.0,10946.0,247.0,227.0,False,False
+Tribunale,Sud,L'Aquila,Pescara,Totale delle materie,9714.0,7063.0,304.0,227.5,True,False
+Tribunale,Centro,Firenze,Pistoia,Totale delle materie,6764.0,4938.0,347.0,228.9,False,False
+Tribunale,Nord-ovest,Milano,Como,Totale delle materie,9424.0,6930.0,200.0,234.8,False,False
+Tribunale,Centro,Ancona,Ancona,Totale delle materie,13313.0,11141.0,265.0,236.4,False,False
+Tribunale,Nord-est,Venezia,Vicenza,Totale delle materie,15073.0,11144.0,398.0,239.8,False,False
+Tribunale,Nord-ovest,Torino,Torino,Totale delle materie,46805.0,35066.0,183.0,244.7,False,False
+Tribunale,Nord-est,Trento,Trento,Totale delle materie,9760.0,8425.0,164.0,252.4,False,False
+Tribunale,Nord-est,Venezia,Treviso,Totale delle materie,15673.0,11149.0,346.0,253.9,False,False
+Tribunale,Nord-est,Venezia,Belluno,Totale delle materie,2922.0,2213.0,268.0,259.7,False,False
+Tribunale,Nord-ovest,Milano,Sondrio,Totale delle materie,2831.0,1925.0,256.0,261.2,False,False
+Tribunale,Nord-ovest,Genova,Imperia,Totale delle materie,4838.0,3759.0,406.0,264.3,False,False
+Tribunale,Nord-ovest,Genova,Genova,Totale delle materie,24092.0,18945.0,221.0,264.5,False,False
+Tribunale,Centro,Firenze,Prato,Totale delle materie,6740.0,4880.0,289.0,267.7,False,False
+Tribunale,Sud,L'Aquila,Vasto,Totale delle materie,2080.0,2447.0,317.0,268.3,True,False
+Tribunale,Sud,Campobasso,Campobasso,Totale delle materie,5609.0,4213.0,327.0,269.1,True,False
+Tribunale,Sud,Campobasso,Larino,Totale delle materie,2349.0,2000.0,519.0,271.0,True,False
+Tribunale,Centro,Firenze,Siena,Totale delle materie,6539.0,4737.0,428.0,272.8,False,False
+Tribunale,Nord-est,Bologna,Rimini,Totale delle materie,8589.0,6141.0,696.0,275.5,False,False
+Tribunale,Nord-ovest,Torino,Novara,Totale delle materie,6022.0,4905.0,278.0,275.6,False,False
+Tribunale,Nord-est,Bologna,Parma,Totale delle materie,9210.0,7144.0,476.0,278.3,False,False
+Tribunale,Centro,Roma,Viterbo,Totale delle materie,6835.0,5358.0,402.0,280.0,False,False
+Tribunale,Nord-ovest,Genova,La Spezia,Totale delle materie,5413.0,4007.0,272.0,284.7,False,False
+Tribunale,Nord-est,Bologna,Forlì,Totale delle materie,7634.0,5221.0,294.0,285.4,False,False
+Tribunale,Centro,Ancona,Macerata,Totale delle materie,7285.0,5363.0,412.0,286.6,False,False
+Tribunale,Centro,Roma,Rieti,Totale delle materie,4026.0,3389.0,418.0,287.0,False,False
+Tribunale,Nord-est,Bologna,Ravenna,Totale delle materie,7155.0,5429.0,210.0,291.9,False,False
+Tribunale,Isole,Palermo,Trapani,Totale delle materie,5546.0,4717.0,339.0,292.6,True,False
+Tribunale,Centro,Perugia,Terni,Totale delle materie,5192.0,4473.0,393.0,295.3,False,False
+Tribunale,Sud,Reggio Calabria,Palmi,Totale delle materie,5228.0,3841.0,582.0,295.4,True,False
+Tribunale,Centro,Ancona,Ascoli Piceno,Totale delle materie,4514.0,3121.0,395.0,300.7,False,False
+Tribunale,Nord-est,Bologna,Bologna,Totale delle materie,26707.0,23736.0,246.0,307.1,False,False
+Tribunale,Centro,Roma,Frosinone,Totale delle materie,8350.0,6020.0,397.0,309.6,False,False
+Tribunale,Sud,L'Aquila,Sulmona,Totale delle materie,1811.0,1405.0,270.0,311.9,True,False
+Tribunale,Centro,Ancona,Urbino,Totale delle materie,1632.0,1214.0,329.0,328.6,False,False
+Tribunale,Centro,Firenze,Firenze,Totale delle materie,27627.0,21194.0,399.0,331.6,False,False
+Tribunale,Isole,Cagliari,Sassari,Totale delle materie,7159.0,5554.0,301.0,336.8,True,False
+Tribunale,Sud,Catanzaro,Crotone,Totale delle materie,5640.0,3781.0,667.0,339.2,True,False
+Tribunale,Nord-ovest,Milano,Milano,Totale delle materie,84609.0,70372.0,284.0,339.5,False,False
+Tribunale,Isole,Cagliari,Oristano,Totale delle materie,3312.0,2599.0,415.0,347.7,True,False
+Tribunale,Sud,Catanzaro,Cosenza,Totale delle materie,11854.0,8683.0,601.0,350.8,True,False
+Tribunale,Nord-ovest,Brescia,Brescia,Totale delle materie,25795.0,22995.0,310.0,353.6,False,False
+Tribunale,Centro,Ancona,Fermo,Totale delle materie,4267.0,3038.0,336.0,357.4,False,False
+Tribunale,Sud,Napoli,Napoli Nord,Totale delle materie,26659.0,21496.0,347.0,357.9,True,False
+Tribunale,Centro,Roma,Tivoli,Totale delle materie,10380.0,9269.0,377.0,358.3,False,False
+Tribunale,Nord-ovest,Genova,Massa,Totale delle materie,4992.0,4287.0,312.0,361.9,False,False
+Tribunale,Isole,Cagliari,Nuoro,Totale delle materie,2754.0,2428.0,478.0,370.8,True,False
+Tribunale,Sud,Napoli,Benevento,Totale delle materie,10227.0,7257.0,496.0,377.1,True,False
+Tribunale,Sud,Lecce,Taranto,Totale delle materie,18176.0,14844.0,465.0,386.8,True,False
+Tribunale,Nord-ovest,Torino,Biella,Totale delle materie,3403.0,2405.0,247.0,390.7,False,False
+Tribunale,Isole,Palermo,Palermo,Totale delle materie,33964.0,28031.0,378.0,393.5,True,False
+Tribunale,Centro,Firenze,Pisa,Totale delle materie,9374.0,7656.0,456.0,394.2,False,False
+Tribunale,Centro,Roma,Roma,Totale delle materie,128732.0,97905.0,387.0,395.7,False,False
+Tribunale,Nord-est,Trieste,Trieste,Totale delle materie,7835.0,7694.0,193.0,397.7,False,False
+Tribunale,Centro,Firenze,Grosseto,Totale delle materie,5738.0,4613.0,531.0,408.3,False,False
+Tribunale,Centro,Roma,Velletri,Totale delle materie,14859.0,11463.0,337.0,409.3,False,False
+Tribunale,Sud,L'Aquila,L'Aquila,Totale delle materie,4955.0,3193.0,404.0,415.2,True,False
+Tribunale,Nord-est,Venezia,Venezia,Totale delle materie,18019.0,17312.0,374.0,425.9,False,False
+Tribunale,Sud,Bari,Trani,Totale delle materie,14149.0,10054.0,623.0,430.4,True,False
+Tribunale,Centro,Perugia,Perugia,Totale delle materie,10985.0,8108.0,530.0,430.7,False,False
+Tribunale,Isole,Caltanissetta,Caltanissetta,Totale delle materie,4509.0,3534.0,499.0,434.3,True,False
+Tribunale,Sud,Potenza,Matera,Totale delle materie,4432.0,3559.0,584.0,447.9,True,False
+Tribunale,Isole,Palermo,Sciacca,Totale delle materie,2349.0,2040.0,385.0,452.7,True,False
+Tribunale,Isole,Palermo,Agrigento,Totale delle materie,7600.0,6049.0,509.0,491.2,True,False
+Tribunale,Centro,Roma,Civitavecchia,Totale delle materie,8489.0,6329.0,587.0,492.3,False,False
+Tribunale,Isole,Catania,Siracusa,Totale delle materie,11776.0,10234.0,615.0,502.7,True,False
+Tribunale,Sud,Napoli,Napoli,Totale delle materie,59633.0,52298.0,516.0,503.9,True,False
+Tribunale,Sud,Lecce,Lecce,Totale delle materie,23186.0,17620.0,520.0,506.8,True,False
+Tribunale,Centro,Roma,Latina,Totale delle materie,14942.0,9963.0,756.0,522.2,False,False
+Tribunale,Sud,Napoli,Torre Annunziata,Totale delle materie,13527.0,11166.0,460.0,525.2,True,False
+Tribunale,Isole,Cagliari,Lanusei,Totale delle materie,991.0,969.0,401.0,528.8,True,False
+Tribunale,Isole,Catania,Catania,Totale delle materie,36177.0,25523.0,635.0,545.0,True,False
+Tribunale,Nord-ovest,Milano,Varese,Totale delle materie,5834.0,5304.0,265.0,545.2,False,False
+Tribunale,Sud,Bari,Bari,Totale delle materie,34099.0,25942.0,676.0,555.8,True,False
+Tribunale,Sud,Reggio Calabria,Locri,Totale delle materie,5014.0,3679.0,752.0,557.6,True,False
+Tribunale,Sud,Lecce,Brindisi,Totale delle materie,11334.0,8503.0,587.0,573.6,True,False
+Tribunale,Isole,Cagliari,Cagliari,Totale delle materie,18926.0,15251.0,587.0,574.5,True,False
+Tribunale,Sud,L'Aquila,Avezzano,Totale delle materie,3377.0,3111.0,307.0,595.0,True,False
+Tribunale,Isole,Palermo,Termini Imerese,Totale delle materie,5716.0,6352.0,351.0,599.4,True,False
+Tribunale,Sud,Napoli,Avellino,Totale delle materie,9466.0,7646.0,656.0,602.5,True,False
+Tribunale,Sud,Bari,Foggia,Totale delle materie,20520.0,12264.0,832.0,606.8,True,False
+Tribunale,Centro,Roma,Cassino,Totale delle materie,8002.0,7466.0,471.0,609.4,False,False
+Tribunale,Isole,Caltanissetta,Gela,Totale delle materie,3276.0,2588.0,485.0,636.6,True,False
+Tribunale,Sud,Reggio Calabria,Reggio Calabria,Totale delle materie,8965.0,7744.0,659.0,637.2,True,False
+Tribunale,Sud,L'Aquila,Teramo,Totale delle materie,7502.0,6582.0,501.0,649.4,True,False
+Tribunale,Sud,Salerno,Salerno,Totale delle materie,20349.0,17280.0,750.0,665.3,True,False
+Tribunale,Sud,Catanzaro,Catanzaro,Totale delle materie,9704.0,9618.0,705.0,701.9,True,False
+Tribunale,Isole,Catania,Ragusa,Totale delle materie,9341.0,8070.0,574.0,703.8,True,False
+Tribunale,Sud,Napoli,Nola,Totale delle materie,15257.0,13338.0,650.0,706.1,True,False
+Tribunale,Isole,Cagliari,Tempio Pausania,Totale delle materie,3170.0,3448.0,472.0,710.1,True,False
+Tribunale,Isole,Messina,Barcellona Pozzo di Gotto,Totale delle materie,4956.0,4100.0,1272.0,717.5,True,False
+Tribunale,Isole,Caltanissetta,Enna,Totale delle materie,3755.0,3524.0,498.0,751.2,True,False
+Tribunale,Sud,Catanzaro,Castrovillari,Totale delle materie,8021.0,7747.0,958.0,777.4,True,False
+Tribunale,Centro,Perugia,Spoleto,Totale delle materie,4576.0,3744.0,472.0,790.4,False,False
+Tribunale,Sud,Catanzaro,Paola,Totale delle materie,3490.0,3131.0,787.0,802.3,True,False
+Tribunale,Isole,Messina,Messina,Totale delle materie,12249.0,11941.0,814.0,807.9,True,False
+Tribunale,Isole,Catania,Caltagirone,Totale delle materie,2777.0,3155.0,608.0,880.2,True,False
+Tribunale,Sud,Potenza,Lagonegro,Totale delle materie,3550.0,2781.0,853.0,893.1,True,False
+Tribunale,Sud,Salerno,Nocera Inferiore,Totale delle materie,11300.0,12059.0,528.0,893.3,True,False
+Tribunale,Sud,Campobasso,Isernia,Totale delle materie,2256.0,1705.0,556.0,917.9,True,False
+Tribunale,Sud,Napoli,Santa Maria Capua Vetere,Totale delle materie,18432.0,16532.0,825.0,930.2,True,False
+Tribunale,Sud,Catanzaro,Lamezia Terme,Totale delle materie,3979.0,3445.0,1076.0,943.5,True,False
+Tribunale,Isole,Messina,Patti,Totale delle materie,5150.0,6328.0,1110.0,974.2,True,False
+Tribunale,Sud,Potenza,Potenza,Totale delle materie,7321.0,7890.0,821.0,977.4,True,False
+Tribunale,Sud,Catanzaro,Vibo Valentia,Totale delle materie,4291.0,5258.0,1122.0,1118.0,True,True
+Tribunale,Sud,Salerno,Vallo della Lucania,Totale delle materie,3011.0,2975.0,900.0,1171.8,True,True

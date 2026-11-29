@@ -1,0 +1,14 @@
+soglia,uffici,uffici_che_la_rispettano,quota_uffici,quota_procedimenti_in_uffici_ok,quota_uffici_ok_mezzogiorno,quota_uffici_ok_centro_nord,uffici_fuori_soglia_nel_mezzogiorno,cause_da_chiudere_per_rientrare
+"Tribunale, civile ordinario: durata media 2025 <= 2 anni (730 gg)",140,64,0.457,0.374,0.177,0.679,51,
+"Tribunale, civile ordinario: durata media 2025 <= 3 anni (1.095 gg, termine Pinto)",140,105,0.75,0.73,0.5,0.949,31,
+"Tribunale, civile ordinario: durata media 2019 <= 3 anni (confronto)",140,107,0.764,0.732,0.548,0.936,28,
+Tribunale civile: arretrato Pinto <= 10% dei pendenti (30/6/2026),140,62,0.443,0.406,0.29,0.564,44,62312.0
+Tribunale civile: arretrato Pinto <= 20% dei pendenti (30/6/2026),140,118,0.843,0.803,0.694,0.962,19,21599.0
+Tribunale civile: arretrato Pinto <= 5% dei pendenti (30/6/2026),140,19,0.136,0.158,0.097,0.167,56,100070.0
+"Tribunale civile, SLA combinato: durata <= 3 anni E arretrato <= 20%",140,103,0.736,0.727,0.484,0.936,32,
+"Tribunale civile, SLA combinato: durata <= 2 anni E arretrato <= 10%",140,52,0.371,0.336,0.177,0.526,51,
+Tribunale penale monocratico: <= 20% dei definiti 2025 dopo oltre 2 anni,140,43,0.307,0.264,0.097,0.474,56,
+Tribunale penale monocratico: <= 33% dei definiti 2025 dopo oltre 2 anni (media nazionale),140,75,0.536,0.518,0.274,0.744,45,
+"Corte d'appello, civile ordinario: durata media 2025 <= 2 anni (termine Pinto)",29,13,0.448,0.318,0.375,0.538,10,
+Corte d'appello civile: arretrato Pinto <= 20% dei pendenti (30/6/2026),29,16,0.552,0.326,0.375,0.769,10,14806.0
+Corte d'appello penale: <= 20% dei definiti 2025 dopo oltre 2 anni,29,14,0.483,0.28,0.5,0.462,8,

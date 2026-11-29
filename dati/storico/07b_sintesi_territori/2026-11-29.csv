@@ -1,0 +1,28 @@
+indicatore,valore,unita,tipo,nota
+"Tribunale più veloce, civile ordinario 2025",315,giorni,Fatto,Ferrara
+"Tribunale più lento, civile ordinario 2025",2542,giorni,Fatto,Vallo della Lucania
+Rapporto più lento / più veloce,8.1,volte,Fatto,
+"Decile più veloce / più lento delle cause (p10, p90 pesati coi definiti)",547 / 1452,giorni,Fatto,rapporto 2.7
+Durata media nazionale civile ordinario in tribunale 2025,928,giorni,Fatto,media pesata dei 140 tribunali
+Civile ordinario in tribunale 2019: Mezzogiorno / Centro-Nord,1101 / 695,giorni,Fatto,rapporto 1.59
+Civile ordinario in tribunale 2025: Mezzogiorno / Centro-Nord,1166 / 730,giorni,Fatto,rapporto 1.60
+Tribunali con causa civile ordinaria media oltre 3 anni (2025),35,su 140,Fatto,27.0% delle cause definite; 89% nel Mezzogiorno
+Corte d'appello civile ordinario 2025: più veloce / più lenta,313 (Trieste) / 2131 (Venezia),giorni,Fatto,
+"Arretrato Pinto civile, tribunale, 30/6/2026",149892,procedimenti,Fatto,"69% nel Mezzogiorno, che ha il 53% dei pendenti"
+"Arretrato Pinto civile, corte d'appello, 30/6/2026",38405,procedimenti,Fatto,"62% nel Mezzogiorno, che ha il 59% dei pendenti"
+"Arretrato Pinto nei tribunali, variazione 2019 - I sem. 2026",-56%,,Fatto,"da 337,740 a 149,892"
+"Arretrato Pinto nei tribunali del Mezzogiorno, 2019 - I sem. 2026",-57%,,Fatto,"da 243,944 a 103,896; quota sul totale da 72% a 69%"
+"Arretrato Pinto nei tribunali del Centro-Nord, 2019 - I sem. 2026",-51%,,Fatto,"da 93,796 a 45,996; quota sul totale da 28% a 31%"
+Dieci tribunali con più arretrato Pinto (30/6/2026),41%,dell'arretrato nazionale,Fatto,"Roma, Bari, Cagliari, Messina, Santa Maria Capua Vetere, Vallo Della Lucania, Catania, Nocera Inferiore, Salerno, Napoli"
+Disposition time civile in tribunale 2025: p10 / p90 pesati,298 / 561,giorni,Fatto,pendenti/definiti x 365; nazionale 435
+Disposition time penale in tribunale 2025: p10 / p90 pesati,169 / 480,giorni,Fatto,pendenti/definiti x 365; nazionale 312
+Residenti in distretti dove la causa civile ordinaria media in tribunale supera 3 anni,9.9,milioni,Stima,"17% della popolazione; distretti: Bari, Cagliari, Catania, Catanzaro, Messina, Perugia, Potenza, Salerno"
+Residenti dove primo + secondo grado civile superano 5 anni (somma delle durate medie),29.9,milioni,Stima,"51% della popolazione (5 anni = 3 + 2, termini Pinto); distretti: Bari, Cagliari, Caltanissetta, Campobasso, Catania, Catanzaro, Lecce, Messina, Napoli, Palermo, Perugia, Potenza, Reggio Calabria, Roma, Salerno, Venezia. Indicatore grezzo: la durata dei definiti sale quando si smaltisce arretrato vecchio"
+Arretrato Pinto per 10.000 abitanti: Mezzogiorno / Centro-Nord,64.7 / 15.4,procedimenti,Stima,tribunali + corti d'appello
+Penale monocratico 2025: tribunale più veloce / più lento,162 (Aosta) / 1726 (Lanusei),giorni,Fatto,
+Penale monocratico 2025: processi definiti dopo oltre 2 anni,33%,dei definiti,Fatto,"Mezzogiorno 43%, Centro-Nord 25%"
+Corte d'appello penale 2025: più veloce / più lenta,157 (Bolzano/Bozen) / 1214 (Napoli),giorni,Fatto,sezione ordinaria
+Appello penale 2025: processi definiti dopo oltre 2 anni (termine Pinto per l'appello),42%,dei definiti,Fatto,"oltre 3 anni 30%; Mezzogiorno 44%, Centro-Nord 39%"
+Indennizzi Pinto pagati dal Ministero della giustizia (cap. 1264) 2025,207.4,milioni di euro,Fatto,media 2017-2024: 95 mln/anno
+Indennizzi per lentezza pagati 2017-2025 (cap. 1264 + 1313),1492,milioni di euro,Fatto,in media 166 mln/anno; 1313 include anche condanne CEDU
+"Pinto 2025 secondo il Ministro (risposta a interrogazione, 16/1/2026)","121,3 + 86,1",milioni di euro,Fatto,60.836 istanze arretrate + istanze correnti; riscontro del cap. 1264

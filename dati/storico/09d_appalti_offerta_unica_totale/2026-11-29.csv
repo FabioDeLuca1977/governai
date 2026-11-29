@@ -1,0 +1,5 @@
+gruppo,gare,valore_mld,gare_offerta_unica,quota_offerta_unica_pct,valore_offerta_unica_mld,ribasso_mediano_offerta_unica,ribasso_mediano_concorrenza,pagato_in_piu_semestre_mld,risparmio_prudente_anno_mld,risparmio_centrale_anno_mld,risparmio_alto_anno_mld
+Totale,9781,24.725,3512,35.9,6.802,1.75,16.09,0.584,0.292,0.584,1.167
+Forniture,3075,9.006,1397,45.4,1.528,1.29,15.36,0.13,0.065,0.13,0.26
+Lavori,2438,5.91,229,9.4,1.712,3.5,17.93,0.289,0.144,0.289,0.577
+Servizi,4268,9.809,1886,44.2,3.562,1.83,12.99,0.165,0.083,0.165,0.33
