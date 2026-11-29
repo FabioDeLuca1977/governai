@@ -107,6 +107,7 @@
       if (b === "coperture") return ["programma/coperture_menu.csv", "giuridico/conformita.csv"];
       if (b === "ai") return ["programma/ai_pagina.yaml", "dati/serie/09_personale_funzioni_centrali.csv"];
       if (b === "scuole") return ["programma/lenti_economiche.yaml"];
+      if (b === "risparmi") return ["programma/inefficienze.yaml", ...((D.inefficienze || {}).metodi || []).flatMap((m) => [m.ricerca, ...(m.dati || [])])];
       if (b === "busta-paga") return ["programma/busta_paga.yaml", "analisi/chi_paga/parametri.yaml", "docs/busta.js"];
       const sc = params.get("scenario") || RIF_ID;
       if (b === "una-pagina") return ["programma/schema.yaml", SCENARI_FILE.has(sc) ? `programma/selezione_${sc}.csv` : ""];
@@ -477,7 +478,7 @@
   const GRUPPI_PROG = [
     ["Per te", [["per-me", "Che cosa cambia per me", "#/programma/per-me"], ["busta-paga", "La tua busta paga", "#/programma/busta-paga"], ["valori", "I tuoi valori", "#/programma/valori"]]],
     ["Il programma", [["una-pagina", "In una pagina", "#/programma/una-pagina"], ["sintesi", "In sintesi", "#/programma/sintesi"], ["proposte", "Tutte le proposte", "#/programma", () => D.proposte.length], ["mappa", "La mappa dei ministeri", "#/programma/mappa"], ["pronto", "Pronto domani", "#/programma/pronto"]]],
-    ["I conti", [["coperture", "Come si paga", "#/programma/coperture"], ["chi-paga", "Chi paga davvero", "#/programma/chi-paga"]]],
+    ["I conti", [["coperture", "Come si paga", "#/programma/coperture"], ["chi-paga", "Chi paga davvero", "#/programma/chi-paga"], ["risparmi", "Dove si può risparmiare", "#/programma/risparmi"]]],
     ["Approfondimenti", [["ai", "AI e Stato", "#/programma/ai"], ["scuole", "Le scuole economiche", "#/programma/scuole"], ["equita", "Equità", "#/programma/equita"], ["strategia", "Strategia", "#/programma/strategia"], ["confronti", "Confronti", "#/programma/confronti"], ["proponi", "Proponi un programma", "#/programma/proponi"]]],
   ];
   const schedeProgramma = (k) => {
@@ -986,6 +987,38 @@
       ${O.errc ? `<section class="blocco"><h2>Che cosa cambia GovernAI <small>elimina, riduce, aumenta, crea</small></h2>${grigliaErrc(O.errc, "Griglia del programma")}</section>` : ""}
       ${(O.non_clienti || []).length ? `<section class="blocco"><h2>Chi oggi la politica non raggiunge</h2><div class="griglia g3">${O.non_clienti.map((c) => `<div class="card"><p class="etichetta">${esc(c.fascia)}</p><h3>${esc(c.chi)}</h3><p>${codici(esc(c.offerta))}</p></div>`).join("")}</div></section>` : ""}
       <p class="nota">Il rapporto completo, con rischi e punti deboli dichiarati: ${ext(repo + "/blob/main/programma/oceano_blu.md", "programma/oceano_blu.md")}. Ogni proposta ha la sua griglia nella scheda.</p>`;
+  }
+
+  // ---------- Dove lo Stato può risparmiare (programma/inefficienze.yaml) ----------
+  function risparmiPagina() {
+    const P = D.inefficienze || {};
+    const M = P.metodi || [];
+    if (!M.length) return `${schedeProgramma("risparmi")}${vuoto("Pagina non ancora disponibile.")}`;
+    const fileGit = (f) => ext(repo + "/blob/main/" + f, f.split("/").pop());
+    return `${schedeProgramma("risparmi")}
+      <p class="risposta">${esc(P.in_breve || "")}</p>
+      <section class="blocco"><h2>I cinque metodi in una tabella</h2>
+        <div class="tabella-scorre"><table class="tabella a-card"><thead><tr><th>Metodo</th><th>Che cosa abbiamo trovato</th><th class="num">Risparmio ipotizzabile</th><th>A chi va</th><th>Nel programma</th></tr></thead>
+        <tbody>${M.map((m) => `<tr><td class="principale"><a href="#metodo-${esc(m.id)}">${esc(m.nome)}</a></td><td data-etichetta="Trovato">${esc(m.numero)}</td><td class="num" data-etichetta="Risparmio"><strong>${esc(m.risparmio)}</strong></td><td data-etichetta="A chi va">${esc(m.chi)}</td><td data-etichetta="Nel programma">${(m.proposte || []).length ? m.proposte.map((id) => `<a href="${linkP(id)}">${esc(id)}</a>`).join(", ") : esc(m.etichetta || "—")}</td></tr>`).join("")}</tbody></table></div>
+        ${P.somma ? `<p class="nota">${esc(P.somma)}</p>` : ""}</section>
+      ${P.valori ? `<div class="avviso info"><div class="avviso-titolo">${icona("scale")}Prima i valori</div><p>${esc(P.valori)}</p></div>` : ""}
+      <section class="blocco"><h2>Metodo per metodo <small>fonte e dati in ogni riquadro</small></h2>
+        <div class="griglia g2-d">${M.map((m) => `<article class="card metodo" id="metodo-${esc(m.id)}">
+          <h3>${esc(m.nome)}</h3>
+          <p class="ai-num">${esc(m.numero)}</p>
+          <p><strong>La domanda.</strong> ${esc(m.domanda)}</p>
+          <p><strong>Come.</strong> ${esc(m.come)}</p>
+          <p><strong>Che cosa abbiamo trovato.</strong> ${esc(m.trovato)}</p>
+          <p><strong>Risparmio ipotizzabile:</strong> ${esc(m.risparmio)}. ${esc(m.chi)}</p>
+          <p><strong>Nel programma.</strong> ${codici(esc(m.cosa_fa || ""))}</p>
+          <p class="nota">Fonte: ${esc(m.fonte)}. Ricerca: ${fileGit(m.ricerca)}. Dati: ${(m.dati || []).map(linkFile).join(" · ")}.</p>
+        </article>`).join("")}</div></section>
+      <section class="blocco"><h2>La lettura ragionata</h2>
+        <div class="quattro">${Q4.map(([k, t, ic]) => `<div class="card q4"><p class="q4-t">${icona(ic)}${t}</p><p>${codici(esc(P[k] || ""))}</p></div>`).join("")}</div>
+        ${P.oceano_blu ? `<h3 class="q4-sotto">Che cosa cambia <small>griglia della strategia oceano blu</small></h3>${grigliaErrc(P.oceano_blu, "Elimina, riduce, aumenta, crea")}` : ""}
+      </section>
+      ${(P.limiti || []).length ? `<div class="avviso"><div class="avviso-titolo">${icona("info")}Limiti da tenere presenti</div><ul>${P.limiti.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
+      <p class="nota">Testi: ${ext(repo + "/blob/main/programma/inefficienze.yaml", "programma/inefficienze.yaml")}. Ogni calcolo è uno script in <code>dati/script/</code> (09c-09g) che il controllo settimanale rilancia.</p>`;
   }
 
   // ---------- L'AI come chiave per l'Italia (programma/ai_pagina.yaml) ----------
@@ -2248,6 +2281,7 @@
       else if (b === "strategia") { html = strategia(); titolo = "Strategia oceano blu"; }
       else if (b === "ai") { html = aiPagina(); titolo = "L'AI come chiave per l'Italia"; }
       else if (b === "scuole") { html = scuoleEconomiche(params); titolo = "Le scuole economiche"; }
+      else if (b === "risparmi") { html = risparmiPagina(); titolo = "Dove lo Stato può risparmiare"; }
       else if (b === "chi-paga") { html = chiPaga(params); titolo = "Chi paga davvero"; }
       else if (b === "confronti") { html = confronti(params); titolo = "Confronti"; }
       else if (b === "sintesi") { html = sintesi(); titolo = "Le idee in sintesi"; }

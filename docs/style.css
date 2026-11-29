@@ -988,3 +988,8 @@ a.codice:hover{ color:var(--c-accento); text-decoration:underline; }
 .lente-cella.favorevole{ color:var(--c-favorevole); }
 .lente-cella.contraria{ color:var(--c-critico); }
 .lente-cella.con-riserve{ color:var(--c-testo-2); }
+
+/* dove lo Stato può risparmiare */
+.metodo{ min-width:0; overflow-wrap:anywhere; scroll-margin-top:80px; }
+.metodo h3{ margin:0 0 4px; }
+.metodo p{ margin:6px 0; }

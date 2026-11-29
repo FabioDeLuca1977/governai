@@ -1,0 +1,89 @@
+# Dove lo Stato può risparmiare: cinque metodi per trovare le inefficienze, con dati primari.
+# Pagina del sito #/programma/risparmi. Ricerche del 29 novembre 2026, scritte da agenti AI e non riviste da una persona.
+# Ogni numero viene da una ricerca in benchmark/ e da uno script in dati/script/ che il controllo settimanale rilancia.
+titolo: "Dove lo Stato può risparmiare"
+in_breve: "Abbiamo cercato le inefficienze con cinque metodi diversi, ognuno su dati pubblici e ufficiali. Il risultato è chiaro: lo Stato italiano non è «grasso» in media. Lo spreco sta nelle differenze tra enti simili, nelle gare dove non c'è concorrenza, nei progetti fatti male e nelle società che la legge chiederebbe di chiudere. Ogni metodo vale da qualche decina di milioni a quasi un miliardo l'anno. Nessuno taglia servizi: si risparmia facendo le stesse cose meglio."
+metodi:
+  - id: enti
+    nome: "Enti simili a confronto"
+    domanda: "Chi spende più di un ente con le stesse caratteristiche e rende meno servizi?"
+    come: "Per ogni Comune la Commissione per i fabbisogni standard calcola quanto spenderebbe un Comune simile e quanti servizi rende. Abbiamo preso chi spende più dello standard e rende meno."
+    numero: "774 Comuni"
+    trovato: "Spendono 1,21 miliardi l'anno più dello standard e rendono il 16,5% di servizi in meno. Vi abitano 9,6 milioni di persone. I primi 10 Comuni fanno metà dell'eccesso."
+    risparmio: "0,21-0,84 mld l'anno"
+    chi: "Ai Comuni, che scelgono se migliorare i servizi o abbassare i tributi locali."
+    proposte: [09-C13]
+    cosa_fa: "Nuova proposta 09-C13: un piano di rientro per i Comuni lontani dallo standard, con aiuto tecnico. Il risparmio resta al Comune."
+    fonte: "OpenCivitas (SOSE e Sogei), dati 2023"
+    ricerca: benchmark/comuni_efficienza_fabbisogni.md
+    dati: [dati/serie/09c_comuni_efficienza_funzioni.csv, dati/serie/09c_comuni_efficienza_regioni.csv, dati/serie/09c_comuni_efficienza_classi.csv]
+  - id: gare
+    nome: "Prezzi degli acquisti"
+    domanda: "Quanto si paga in più quando a una gara arriva una sola offerta?"
+    come: "ANAC pubblica, gara per gara, quante offerte arrivano e quale ribasso si ottiene. Abbiamo confrontato le gare con un'offerta sola con quelle simili dove c'è concorrenza."
+    numero: "36% delle gare"
+    trovato: "Più di una gara su tre ha un'offerta sola, contro il 27% della media europea. Con un'offerta sola il ribasso è dell'1,75%, con quattro offerte del 16,7%. Sono circa 1,2 miliardi l'anno pagati in più."
+    risparmio: "0,29-0,58 mld l'anno"
+    chi: "A tutte le amministrazioni che comprano beni, servizi e lavori."
+    proposte: [08-P7]
+    cosa_fa: "Stima aggiunta alla 08-P7 «Appalti a vetro», che rende pubblici i dati e gli indicatori di rischio delle gare."
+    fonte: "ANAC, open data CIG e aggiudicazioni 2025"
+    ricerca: benchmark/appalti_offerta_unica.md
+    dati: [dati/serie/09d_appalti_offerta_unica_totale.csv, dati/serie/09d_appalti_ribasso_per_offerte.csv, dati/serie/09d_appalti_offerta_unica_classi.csv]
+  - id: opere
+    nome: "Opere fuori costo"
+    domanda: "Quanto si riprendono le varianti in corso d'opera dei ribassi ottenuti in gara?"
+    come: "Il Monitoraggio delle opere pubbliche della Ragioneria registra quanto costa ogni opera alla fine. Abbiamo confrontato il costo finale con l'importo aggiudicato, che non cambia."
+    numero: "Un quarto dei ribassi"
+    trovato: "Le varianti aggiungono il 6,8% all'aggiudicato e si riprendono il 24,8% dei ribassi di gara. Un'opera conclusa su quattro finisce in ritardo, in mediana di 5 mesi."
+    risparmio: "0,45-0,9 mld l'anno"
+    chi: "A chi appalta lavori, soprattutto i Comuni piccoli senza tecnici."
+    proposte: [09-C3]
+    cosa_fa: "Stima aggiunta alla 09-C3 «Squadre tecniche della Repubblica», che porta progettisti qualificati ai Comuni piccoli: la causa principale delle varianti è la progettazione carente."
+    fonte: "OpenBDAP-RGS, Monitoraggio Opere Pubbliche, dati al 30/10/2026"
+    ricerca: benchmark/opere_scostamenti.md
+    dati: [dati/serie/09f_opere_costi_varianti.csv, dati/serie/09f_opere_tempi.csv]
+  - id: partecipate
+    nome: "Patrimonio e partecipate"
+    domanda: "Quante società pubbliche hanno i criteri per essere chiuse e restano aperte?"
+    come: "Dal 2016 il Testo unico chiede di chiudere le società senza dipendenti, con fatturato sotto 1 milione o in perdita 4 anni su 5. Abbiamo applicato questi criteri al censimento del Ministero dell'economia."
+    numero: "945 società"
+    trovato: "Su 3.641 società attive, 1.483 hanno almeno uno dei criteri e 945 sono ancora mantenute. Le società senza vera attività hanno 690 addetti e 4.075 amministratori."
+    risparmio: "fino a 0,1 mld l'anno"
+    chi: "Soprattutto ai Comuni, che sono i soci principali."
+    proposte: []
+    etichetta: "Copertura RP07"
+    cosa_fa: "Conferma la copertura RP07, che chiede l'attuazione obbligatoria del Testo unico con un commissario: ora poggia su dati primari."
+    fonte: "MEF, censimento delle partecipazioni pubbliche al 31/12/2023"
+    ricerca: benchmark/partecipate_tusp.md
+    dati: [dati/serie/09g_partecipate_tusp.csv]
+  - id: nonspesi
+    nome: "Soldi stanziati e non spesi"
+    domanda: "C'è un tesoro nascosto nei soldi che lo Stato stanzia e non spende?"
+    come: "Abbiamo letto il Rendiconto dello Stato capitolo per capitolo per il 2023, il 2024 e il 2025, cercando i capitoli che non spendono da tre anni."
+    numero: "32-40 mld non spesi"
+    trovato: "No, non c'è un tesoro. Quasi tutto è margine voluto: fondi di riserva e spese su domanda, come la cassa integrazione. I programmi veri fermi da tre anni valgono solo 0,1-0,5 miliardi, e spesso il problema è che i soldi non arrivano a chi ne ha diritto."
+    risparmio: "0,1-0,5 mld, con poco effetto sul deficit"
+    chi: "Più che un risparmio, un bilancio più onesto."
+    proposte: []
+    etichetta: "Solo ricerca"
+    cosa_fa: "Solo ricerca. Il vero problema sono i 135 miliardi di investimenti decisi e non ancora pagati: li affrontano le squadre tecniche (09-C3), l'istruttoria assistita dei bandi (09-C10) e la copertura RA20."
+    fonte: "OpenBDAP-RGS, Rendiconto per capitolo 2023-2025"
+    ricerca: benchmark/stanziamenti_non_spesi.md
+    dati: [dati/serie/09e_stanziamenti_non_spesi_anni.csv, dati/serie/09e_stanziamenti_non_spesi_gruppi.csv, dati/serie/09e_stanziamenti_non_spesi_capitoli.csv]
+somma: "Senza i soldi non spesi, che migliorano poco il deficit, i quattro metodi valgono insieme tra circa 1 e 2,4 miliardi l'anno. È un ordine di grandezza, non una somma esatta: gare e opere si sovrappongono in parte, perché le varianti riguardano anche lavori appaltati senza concorrenza. E quasi tutto il risparmio va agli enti locali, non al bilancio dello Stato: per questo nel programma è una stima del valore, non una copertura."
+perche: "Tagliare in modo lineare, la stessa percentuale a tutti, colpisce allo stesso modo chi spreca e chi lavora bene, e spesso riduce i servizi a chi ne ha più bisogno. Per risparmiare senza fare danni bisogna sapere dove sta lo spreco. I dati pubblici italiani lo permettono: fabbisogni standard, gare, opere, partecipate e Rendiconto sono tutti aperti."
+come: "Ogni metodo confronta una spesa con un riferimento credibile: lo standard di un ente simile, il ribasso di gare simili con concorrenza, l'importo aggiudicato, i criteri fissati dalla legge. Prendiamo solo la parte che il riferimento non spiega, togliamo una tolleranza e ipotizziamo di recuperarne un quarto, la metà o tutto. Ogni calcolo è uno script pubblico, rilanciato ogni settimana."
+cosa: "Cinque misure da seguire nel tempo, ente per ente: la distanza dallo standard dei Comuni (09-C13), la quota di gare con un'offerta sola (08-P7), il costo delle varianti sull'aggiudicato (09-C3), le società con i criteri del Testo unico ancora aperte (RP07) e i programmi che non spendono da tre anni."
+chi: "Ne beneficiano i cittadini dei Comuni che spendono troppo, con servizi migliori o tributi più bassi, e tutti i contribuenti quando lo Stato paga il giusto. Ci perdono chi vince le gare senza concorrenti e chi siede nei consigli di società senza attività. Decidono il Parlamento e il Governo; attuano i Comuni, le stazioni appaltanti e le amministrazioni socie; controllano ANAC, la Corte dei conti e la Ragioneria."
+oceano_blu:
+  eliminare: "I tagli lineari uguali per tutti, e le società che esistono solo per avere un consiglio di amministrazione."
+  ridurre: "Le gare con un'offerta sola, le varianti dovute a progetti fatti male, la spesa dei Comuni lontana dallo standard."
+  aumentare: "La concorrenza nelle gare, i tecnici qualificati negli enti piccoli, la trasparenza su ogni scostamento."
+  creare: "Un confronto pubblico e aggiornato ogni anno tra enti simili, dove ognuno vede quanto spende e quanto rende rispetto agli altri."
+valori: "Tutti e cinque i metodi rispettano il compromesso scelto per il programma: il risparmio non si ottiene togliendo servizi o spostando costi su chi ha redditi bassi o è in condizioni di fragilità, ma facendo le stesse cose meglio. Dove un risparmio rischia di pesare sulle persone, come nei programmi che non spendono, la scelta è far arrivare il denaro, non tagliarlo."
+limiti:
+  - "Una spesa sopra lo standard, una gara con un'offerta sola o una variante non sono una prova di spreco: indicano dove guardare. Ogni caso va letto prima di chiedere un risparmio."
+  - "Le stime usano il primo semestre 2025 per le gare e un campione di opere piccole: valgono per i lavori fino a 10 milioni, non per le grandi opere."
+  - "Il criterio delle perdite delle partecipate è un tetto massimo, perché il censimento non separa le società che gestiscono servizi di interesse generale."
+  - "Le ricerche sono bozze scritte da agenti AI, non ancora riviste da una persona."
