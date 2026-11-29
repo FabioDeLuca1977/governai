@@ -1,0 +1,6 @@
+classe,comuni,comuni_spesa_piu_servizi_meno,abitanti_mln,abitanti_spesa_piu_servizi_meno_mln,spesa_storica_mld,spesa_standard_mld,eccesso_spesa_piu_servizi_meno_mld,spesa_piu_servizi_piu,spesa_meno_servizi_meno,spesa_meno_servizi_piu,risparmio_prudente_mld,risparmio_centrale_mld,risparmio_alto_mld
+fino a 5.000 abitanti,4524,548,7.9,0.88,5.916,6.292,0.185,647,1856,1466,0.046,0.093,0.185
+5.000-20.000,1602,159,15.43,1.56,10.331,10.886,0.202,299,616,526,0.05,0.101,0.202
+20.000-60.000,349,48,11.49,1.88,8.355,8.477,0.174,89,104,108,0.044,0.087,0.174
+60.000-250.000,72,15,7.36,1.38,6.204,6.089,0.14,23,18,16,0.035,0.07,0.14
+oltre 250.000,10,4,8.03,3.89,9.216,8.277,0.511,5,1,0,0.128,0.255,0.511

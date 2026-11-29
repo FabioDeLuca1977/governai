@@ -969,3 +969,13 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 09-C12,EQU,0,0,0,B,no,"Livelli essenziali protetti, tutele per chi assiste familiari e fondo per servizi carenti; perdono giovani del Sud e addetti esternalizzati a basso salario"
 09-C12,SIC,0,0,0,M,no,"AI solo come supporto con decisione umana, valutazioni d'impatto su diritti e dati secondo AI Act e GDPR; nessun effetto su sicurezza"
 09-C12,CIT,0,0,1,B,no,"Chiusure votate dal Parlamento, sindacati sentiti sul metodo, verifica del livello di governo adeguato; nessuna partecipazione diretta della cittadinanza"
+09-C13,RIS,0,0,0,M,no,"Autonomia piena: piano facoltativo nel DUP, osservazioni prima dell'elenco, diagnosi con il Comune, uso del risparmio libero; resta un lieve stigma dallo scostamento pubblico"
+09-C13,FID,1,1,2,M,no,"Elenco con contraddittorio, piani e risultati pubblici su OpenCivitas con metodo di legge; lo standard migliora con le diagnosi; dati di un solo anno"
+09-C13,INN,0,1,1,M,no,"Diagnosi tecnica servizio per servizio su personale, contratti e organizzazione; miglioramento gestionale modesto e legato all'adesione volontaria"
+09-C13,BEN,0,1,1,B,no,"Più servizi o tributi e TARI più bassi per i residenti, senza scendere sotto il livello di partenza; piano facoltativo rende l'adesione e l'effetto incerti"
+09-C13,APC,0,0,1,B,no,Parte del risparmio può andare ad asili nido e servizi educativi sotto lo standard; effetto incerto
+09-C13,BPA,0,0,0,B,no,"Località turistiche a rischio di essere selezionate per errore, ma osservazioni e diagnosi le escludono; nessun effetto rilevante"
+09-C13,FUT,0,0,1,B,no,"Bilanci comunali più sani, prima equilibrio e ripiano del disavanzo; costo minimo per lo Stato, il risparmio non riduce il debito pubblico"
+09-C13,EQU,0,0,1,B,no,"Premio limitato al 10% ed escluso da sicurezza, perequazione e Fondo di solidarietà; diagnosi anche per Comuni sottofinanziati può correggere lo standard"
+09-C13,SIC,0,0,0,A,no,"Bandi per la sicurezza delle persone esclusi dal premio, prestazioni non ridotte; nessun effetto su sicurezza o sorveglianza"
+09-C13,CIT,0,1,1,M,no,Il consiglio comunale sceglie se e come adottare il piano e i cittadini vedono risultati e scostamenti; nessuna partecipazione diretta prevista

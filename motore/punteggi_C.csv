@@ -969,3 +969,13 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 09-C12,EQU,0,0,0,M,no,"Un quarto ai servizi carenti, livelli essenziali protetti e funzioni trasferite con le risorse, ma meno concorsi per giovani e territori più dipendenti"
 09-C12,SIC,0,0,0,M,no,"Decisione umana, valutazioni d'impatto AI Act e GDPR, autorità indipendenti escluse; effetto netto trascurabile sulla sicurezza"
 09-C12,CIT,0,0,0,M,no,"Diritto alla riqualificazione e dovere di accettare offerte adeguate, sindacati sentiti sul metodo, ma nessun coinvolgimento della cittadinanza"
+09-C13,RIS,0,0,0,M,no,"Piano facoltativo nel DUP, osservazioni del Comune e risparmio libero rispettano l'autonomia; possibili tagli a personale e appaltatori locali"
+09-C13,FID,1,1,2,M,no,"Elenco, piani e risultati pubblici su OpenCivitas, contraddittorio e segnalazione dichiarata non accertamento di sprechi; standard riproporzionato e contestabile"
+09-C13,INN,0,1,1,M,no,"Aiuto tecnico gratuito per riorganizzare personale, contratti e servizi; effetto limitato se pochi Comuni adottano il piano facoltativo"
+09-C13,BEN,0,1,1,B,no,"Più servizi o tributi e TARI più bassi per 9,6 milioni di persone, 0,2-0,8 mld; adesione al piano volontaria e incerta"
+09-C13,APC,0,0,1,B,no,Risparmi possono finanziare asili nido e servizi scolastici comunali sotto lo standard; effetto indiretto e incerto
+09-C13,BPA,0,0,0,M,no,"Comuni turistici protetti dalla diagnosi; nessun effetto rilevante su patrimonio, paesaggio o accoglienza"
+09-C13,FUT,0,0,1,B,no,"Bilanci comunali più sani con equilibrio garantito prima, ma il risparmio non riduce il debito e i dati sono di un solo anno"
+09-C13,EQU,0,0,1,M,no,Aiuta chi paga di più per meno servizi; diagnosi anche ai Comuni sottofinanziati e premio escluso da fondi perequativi e sicurezza
+09-C13,SIC,0,0,0,A,no,Polizia locale marginale e premio escluso dai contributi per la sicurezza; nessun effetto rilevante sulla sicurezza
+09-C13,CIT,0,1,1,M,no,Piano scelto e votato dal consiglio comunale e risultati pubblici rendono gli amministratori responsabili; nessuna consultazione diretta dei cittadini

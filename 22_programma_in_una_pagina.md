@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Un Paese dove chi nasce, studia, lavora e invecchia trova servizi che funzionano, e dove le scelte di oggi non pesano sui conti delle generazioni future. | Ogni misura pagata senza deficit: tagli di spesa nei ministeri, meno sussidi dannosi (tra cui il gasolio agevolato per autotrasporto e agricoltura) e agevolazioni inefficaci, accise su tabacco, alcol e bevande zuccherate, forfettario più alto tra 50.000 e 85.000 euro di ricavi e rivalutazione ridotta delle pensioni più alte dal 2030. Le misure incerte partono come sperimentazioni. | Con indicatori pubblici, aggiornati ogni anno, con base e obiettivo a 5 anni: nidi, abbandono scolastico, persone laureate, ricerca, produttività, cure, acqua, giustizia. | Famiglie con bambine e bambini piccoli, studentesse e studenti delle scuole più fragili, giovani, imprese che innovano, chi vive in territori a rischio, chi paga le tasse e chi usa giustizia e servizi pubblici. |
 
-**I conti:** 8,67 mld l'anno di spesa nuova, 82 misure su 97, coperture per 7,10 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
+**I conti:** 8,68 mld l'anno di spesa nuova, 83 misure su 98, coperture per 7,10 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
 
 ## Ce l'avremo fatta se…
 
@@ -199,7 +199,7 @@
 
 ## Uno Stato che funziona, istituzioni aperte
 
-*22 misure su 24 · 1,10 mld l'anno*
+*23 misure su 25 · 1,10 mld l'anno*
 
 **Perché.** Uno Stato rapido, giusto e trasparente fa risparmiare tempo alle persone e alle imprese e rafforza la fiducia. L'AI aiuta, ma decidono le persone. *Valori: Fiducia e trasparenza, Sicurezza senza controllo assoluto, Cittadinanza responsabile.*
 
@@ -222,6 +222,7 @@
 - 09-C10 Bandi pubblici con istruttoria assistita: domande compilate una volta, controlli in giorni invece che in mesi (pilota, 0,01 mld)
 - 08-P2 Patto per la buona legge (piena, 0,01 mld)
 - 08-P7 Appalti a vetro: cruscotto pubblico dei rischi e dati aperti completi (piena, 0,01 mld)
+- 09-C13 Comuni sopra lo standard: un piano per spendere meglio, con aiuto tecnico, e il risparmio resta al Comune (piena, 0,00 mld)
 - 08-P3 Regole del gioco stabili (legge elettorale, voto fuorisede) (solo regole, costo zero)
 - 08-P4 Beni pubblici europei: capacità fiscale UE (piena, 0,00 mld)
 - 08-P5 Cooperazione che si misura: traiettoria APS (solo regole, costo zero)

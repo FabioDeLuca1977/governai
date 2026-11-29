@@ -969,3 +969,13 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 09-C12,EQU,0,0,0,B,no,"Chiusure non possono ridurre i LEP, quota ai servizi carenti e tasse sul lavoro; meno concorsi pesano su giovani dove la PA è il datore principale"
 09-C12,SIC,0,0,0,M,no,"AI solo di supporto con decisione umana e obblighi AI Act; chiusure di funzioni di controllo mitigate dalla misura di tempi ed errori"
 09-C12,CIT,0,1,1,B,no,"Diritto alla riqualificazione e dovere di accettare offerte adeguate: reciprocità; consultazione sindacale ma nessun coinvolgimento diretto della cittadinanza"
+09-C13,RIS,0,0,0,M,no,"Piano facoltativo, osservazioni del Comune prima dell'elenco, uso del risparmio libero: autonomia rispettata; rischio di stigma ridotto dal contraddittorio"
+09-C13,FID,1,1,2,M,no,"Elenco con contraddittorio, piani e risultati pubblici su OpenCivitas con metodo di legge; standard riproporzionato e solo quantitativo, utile per guardare non per giudicare"
+09-C13,INN,0,1,1,M,no,"Diagnosi tecnica fatta con il Comune su personale, contratti e organizzazione; miglioramento modesto, piano facoltativo e adesione incerta"
+09-C13,BEN,0,1,1,B,no,"Più servizi o tributi e TARI più bassi per i residenti, importi pro capite piccoli; piano facoltativo riduce la portata, qualità non misurata"
+09-C13,APC,0,0,0,B,no,"Possibili più servizi per nidi e istruzione comunale, ma effetto indiretto e già contato in BEN"
+09-C13,BPA,0,0,0,M,no,Località turistiche tutelate dalla diagnosi e dall'esclusione; nessun effetto rilevante su patrimonio e accoglienza
+09-C13,FUT,0,0,1,B,no,"Costo minimo su RA13, nessun deficit; finanze comunali più sane nel lungo, ma il risparmio non riduce il debito"
+09-C13,EQU,0,0,1,B,no,Aiuta chi paga di più per meno servizi; diagnosi aperta ai Comuni sottofinanziati e premio escluso da perequazione e squilibri territoriali
+09-C13,SIC,0,0,0,M,no,Polizia locale tocca una quota minima dell'eccesso e i bandi per la sicurezza sono esclusi dal premio; nessun effetto rilevante
+09-C13,CIT,0,1,1,M,no,Piano votato dal consiglio nel DUP e risultati annuali pubblici permettono ai cittadini di chiedere conto; nessuna partecipazione diretta prevista
