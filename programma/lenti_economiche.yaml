@@ -775,6 +775,26 @@ proposte:
       giudizio: favorevole
       perche: Parte della misura si paga riformando i sussidi dannosi per l'ambiente, che smettono di premiare attività inquinanti.
     compromesso: Lo Stato spende 0,25 miliardi l'anno e spera di risparmiare sul carcere; ne beneficiano detenuti a basso rischio e sicurezza futura, con un rischio politico se una persona ammessa commette un reato grave.
+  07-C8:
+    keynesiana:
+      giudizio: favorevole
+      perche: Pagare gli avvocati in 60 giorni invece che in anni e far chiudere prima le cause libera reddito e crediti bloccati, soprattutto nel Mezzogiorno; la spesa nuova è piccola ma va a famiglie che la spendono.
+    austriaca:
+      giudizio: contraria
+      perche: Allargare il patrocinio pagato dallo Stato al ceto medio aumenta la spesa e la domanda di cause; meglio tribunali più efficienti e liti risolte tra privati che un nuovo sussidio, anche se la gestione associata dei tribunali va nella direzione giusta.
+    istituzionale:
+      giudizio: favorevole
+      perche: Una giustizia lenta e diseguale per territorio indebolisce contratti e fiducia; la proposta rafforza regole esistenti (custodia, pagamenti, Corte EDU), rispetta le competenze del CSM e misura tutto tribunale per tribunale.
+    comportamentale:
+      giudizio: con riserve
+      perche: L'aiuto parziale abbassa la soglia che oggi fa rinunciare chi sta appena sopra il limite, e la domanda presentata all'organismo di mediazione riduce l'attrito; ma chi deve pagare comunque metà dell'avvocato può restare frenato.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Tempi più brevi e prevedibili aiutano chi investe e fa impresa nelle aree più lente, ma la proposta agisce poco sulla giustizia commerciale e sull'innovazione.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta non riguarda l'uso delle risorse naturali né le emissioni.
+    compromesso: Lo Stato spende 0,14 miliardi l'anno e spera di recuperarne una parte con meno indennizzi per la lentezza e meno giornate di carcere; ne beneficiano famiglie con redditi bassi e medi, chi vive nei distretti più lenti e chi è in custodia senza condanna, con il rischio che le domande di aiuto crescano più del previsto.
   07-C3:
     keynesiana:
       giudizio: con riserve

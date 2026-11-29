@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Un Paese dove chi nasce, studia, lavora e invecchia trova servizi che funzionano, e dove le scelte di oggi non pesano sui conti delle generazioni future. | Ogni misura pagata senza deficit: tagli di spesa nei ministeri, meno sussidi dannosi (tra cui il gasolio agevolato per autotrasporto e agricoltura) e agevolazioni inefficaci, accise su tabacco, alcol e bevande zuccherate, forfettario più alto tra 50.000 e 85.000 euro di ricavi e rivalutazione ridotta delle pensioni più alte dal 2030. Le misure incerte partono come sperimentazioni. | Con indicatori pubblici, aggiornati ogni anno, con base e obiettivo a 5 anni: nidi, abbandono scolastico, persone laureate, ricerca, produttività, cure, acqua, giustizia. | Famiglie con bambine e bambini piccoli, studentesse e studenti delle scuole più fragili, giovani, imprese che innovano, chi vive in territori a rischio, chi paga le tasse e chi usa giustizia e servizi pubblici. |
 
-**I conti:** 8,68 mld l'anno di spesa nuova, 83 misure su 98, coperture per 7,10 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
+**I conti:** 8,81 mld l'anno di spesa nuova, 84 misure su 99, coperture per 7,10 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
 
 ## Ce l'avremo fatta se…
 
@@ -199,7 +199,7 @@
 
 ## Uno Stato che funziona, istituzioni aperte
 
-*23 misure su 25 · 1,10 mld l'anno*
+*24 misure su 26 · 1,24 mld l'anno*
 
 **Perché.** Uno Stato rapido, giusto e trasparente fa risparmiare tempo alle persone e alle imprese e rafforza la fiducia. L'AI aiuta, ma decidono le persone. *Valori: Fiducia e trasparenza, Sicurezza senza controllo assoluto, Cittadinanza responsabile.*
 
@@ -207,6 +207,7 @@
 
 - 07-C2 Pena utile: misure di comunità contro il sovraffollamento (essenziale, 0,25 mld)
 - 09-C3 Squadre tecniche della Repubblica: pool di competenze per i piccoli enti (essenziale, 0,22 mld)
+- 07-C8 Giustizia alla pari: aiuto legale per famiglie e ceto medio, tempi uguali tra territori, carcere solo quando serve (piena, 0,14 mld)
 - 07-C1 Giustizia a regime: Ufficio per il processo e triage digitale (pilota, 0,10 mld)
 - 09-C5 AI nella PA con le mani sul volante (essenziale, 0,08 mld)
 - 09-C8 Staffetta delle competenze: il ricambio generazionale come occasione di riqualificazione (essenziale, 0,08 mld)

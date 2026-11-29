@@ -1,0 +1,508 @@
+tipo_ufficio,ripartizione,distretto,sede,anno,periodo,civ_definiti,civ_pendenti,civ_arretrato_pinto,pen_definiti,pen_pendenti,civ_dt_gg,pen_dt_gg,quota_arretrato_su_pendenti
+Tribunale,Centro,Ancona,Ancona,2019,Intero anno,6599,6852,1012.0,6144,5292,378.994,314.385,0.148
+Tribunale,Centro,Ancona,Ascoli Piceno,2019,Intero anno,2853,3546,553.0,3366,2428,453.659,263.286,0.156
+Tribunale,Centro,Ancona,Fermo,2019,Intero anno,2165,3008,824.0,2609,4451,507.122,622.696,0.274
+Tribunale,Centro,Ancona,Macerata,2019,Intero anno,3264,4540,1283.0,7134,5359,507.69,274.185,0.283
+Tribunale,Centro,Ancona,Pesaro,2019,Intero anno,2935,2886,295.0,3162,1672,358.906,193.004,0.102
+Tribunale,Centro,Ancona,Urbino,2019,Intero anno,957,1217,274.0,1211,2023,464.164,609.74,0.225
+Tribunale,Sud,Bari,Bari,2019,Intero anno,28968,47120,14199.0,18563,27267,593.717,536.145,0.301
+Tribunale,Sud,Bari,Foggia,2019,Intero anno,19486,36449,9900.0,16829,19694,682.741,427.138,0.272
+Tribunale,Sud,Bari,Trani,2019,Intero anno,14800,19046,3757.0,7465,8339,469.716,407.734,0.197
+Tribunale,Nord-est,Bologna,Bologna,2019,Intero anno,12494,18248,915.0,21462,24836,533.097,422.381,0.05
+Tribunale,Nord-est,Bologna,Ferrara,2019,Intero anno,1882,1473,72.0,5318,2736,285.677,187.785,0.049
+Tribunale,Nord-est,Bologna,Forlì,2019,Intero anno,2938,4469,1027.0,6239,4206,555.203,246.063,0.23
+Tribunale,Nord-est,Bologna,Modena,2019,Intero anno,5066,5912,1049.0,10512,7710,425.953,267.708,0.177
+Tribunale,Nord-est,Bologna,Parma,2019,Intero anno,4117,5529,1510.0,8281,5476,490.183,241.365,0.273
+Tribunale,Nord-est,Bologna,Piacenza,2019,Intero anno,2255,3026,626.0,4450,4563,489.796,374.269,0.207
+Tribunale,Nord-est,Bologna,Ravenna,2019,Intero anno,2996,2608,53.0,8564,8533,317.73,363.679,0.02
+Tribunale,Nord-est,Bologna,Reggio Emilia,2019,Intero anno,3894,3638,254.0,7470,9149,341.004,447.039,0.07
+Tribunale,Nord-est,Bologna,Rimini,2019,Intero anno,3965,3895,553.0,8067,6989,358.556,316.225,0.142
+Tribunale,Nord-ovest,Brescia,Bergamo,2019,Intero anno,7008,7211,1046.0,13902,7049,375.573,185.073,0.145
+Tribunale,Nord-ovest,Brescia,Brescia,2019,Intero anno,11915,17579,3724.0,22495,13131,538.509,213.061,0.212
+Tribunale,Nord-ovest,Brescia,Cremona,2019,Intero anno,2169,1782,203.0,5623,4206,299.876,273.02,0.114
+Tribunale,Nord-ovest,Brescia,Mantova,2019,Intero anno,2432,2594,316.0,4664,4670,389.313,365.47,0.122
+Tribunale,Sud,Cagliari,Cagliari,2019,Intero anno,11734,25340,8799.0,12735,10007,788.231,286.812,0.347
+Tribunale,Sud,Cagliari,Lanusei,2019,Intero anno,697,1450,262.0,1265,1411,759.326,407.126,0.181
+Tribunale,Sud,Cagliari,Oristano,2019,Intero anno,1816,3155,564.0,2669,2318,634.127,316.999,0.179
+Tribunale,Sud,Cagliari,Nuoro,2019,Intero anno,1636,2773,695.0,2919,5514,618.671,689.486,0.251
+Tribunale,Sud,Cagliari,Sassari,2019,Intero anno,4467,5868,726.0,6352,9762,479.476,560.946,0.124
+Tribunale,Sud,Cagliari,Tempio Pausania,2019,Intero anno,1647,4961,2258.0,1939,15008,1099.432,2825.126,0.455
+Tribunale,Sud,Caltanissetta,Caltanissetta,2019,Intero anno,3953,5484,794.0,2240,2073,506.365,337.788,0.145
+Tribunale,Sud,Caltanissetta,Enna,2019,Intero anno,3039,6997,1249.0,3652,3638,840.377,363.601,0.179
+Tribunale,Sud,Caltanissetta,Gela,2019,Intero anno,3032,4865,1026.0,2133,2809,585.661,480.677,0.211
+Tribunale,Sud,Campobasso,Campobasso,2019,Intero anno,4529,4053,575.0,2977,1656,326.638,203.037,0.142
+Tribunale,Sud,Campobasso,Isernia,2019,Intero anno,1421,2990,1072.0,2678,2562,768.015,349.19,0.359
+Tribunale,Sud,Campobasso,Larino,2019,Intero anno,1501,2289,602.0,2678,2630,556.619,358.458,0.263
+Tribunale,Sud,Catania,Caltagirone,2019,Intero anno,1987,6423,3424.0,2916,4736,1179.867,592.812,0.533
+Tribunale,Sud,Catania,Catania,2019,Intero anno,27504,46805,12129.0,19576,22096,621.14,411.986,0.259
+Tribunale,Sud,Catania,Ragusa,2019,Intero anno,6374,13378,5235.0,5219,6038,766.076,422.278,0.391
+Tribunale,Sud,Catania,Siracusa,2019,Intero anno,8302,14813,4490.0,6013,21336,651.258,1295.134,0.303
+Tribunale,Sud,Catanzaro,Castrovillari,2019,Intero anno,8506,19138,7774.0,6058,6095,821.229,367.229,0.406
+Tribunale,Sud,Catanzaro,Catanzaro,2019,Intero anno,7158,16401,5168.0,6778,6641,836.318,357.622,0.315
+Tribunale,Sud,Catanzaro,Cosenza,2019,Intero anno,10214,15405,3302.0,5547,5275,550.502,347.102,0.214
+Tribunale,Sud,Catanzaro,Crotone,2019,Intero anno,6128,6752,1103.0,3888,4197,402.167,394.008,0.163
+Tribunale,Sud,Catanzaro,Lamezia Terme,2019,Intero anno,3535,9199,3901.0,2450,4010,949.826,597.408,0.424
+Tribunale,Sud,Catanzaro,Paola,2019,Intero anno,3302,7631,2563.0,2583,4380,843.524,618.931,0.336
+Tribunale,Sud,Catanzaro,Vibo Valentia,2019,Intero anno,4623,12874,5502.0,2456,11449,1016.442,1701.5,0.427
+Tribunale,Centro,Firenze,Arezzo,2019,Intero anno,2921,3603,604.0,6481,7452,450.221,419.685,0.168
+Tribunale,Centro,Firenze,Firenze,2019,Intero anno,14036,20396,3548.0,17481,15933,530.389,332.678,0.174
+Tribunale,Centro,Firenze,Grosseto,2019,Intero anno,2859,5238,2081.0,7328,9450,668.72,470.695,0.397
+Tribunale,Centro,Firenze,Livorno,2019,Intero anno,3409,2850,564.0,5870,7130,305.148,443.348,0.198
+Tribunale,Centro,Firenze,Lucca,2019,Intero anno,5267,4441,447.0,7579,6577,307.759,316.744,0.101
+Tribunale,Centro,Firenze,Pisa,2019,Intero anno,4650,8572,3397.0,7459,5861,672.856,286.803,0.396
+Tribunale,Centro,Firenze,Pistoia,2019,Intero anno,3223,3697,795.0,5042,5697,418.68,412.417,0.215
+Tribunale,Centro,Firenze,Prato,2019,Intero anno,2955,3534,756.0,9483,10156,436.518,390.904,0.214
+Tribunale,Centro,Firenze,Siena,2019,Intero anno,3463,3414,848.0,4979,3625,359.835,265.741,0.248
+Tribunale,Nord-ovest,Genova,Genova,2019,Intero anno,11483,13094,975.0,14970,11995,416.207,292.463,0.074
+Tribunale,Nord-ovest,Genova,Imperia,2019,Intero anno,2341,3078,754.0,3906,4955,479.91,463.025,0.245
+Tribunale,Nord-ovest,Genova,La Spezia,2019,Intero anno,3017,3535,789.0,4673,3068,427.668,239.636,0.223
+Tribunale,Nord-ovest,Genova,Massa,2019,Intero anno,2696,3622,823.0,3540,2948,490.367,303.96,0.227
+Tribunale,Nord-ovest,Genova,Savona,2019,Intero anno,2625,1856,69.0,5228,3116,258.072,217.548,0.037
+Tribunale,Sud,L'Aquila,Avezzano,2019,Intero anno,2373,3258,320.0,2424,3552,501.125,534.851,0.098
+Tribunale,Sud,L'Aquila,Chieti,2019,Intero anno,3065,2706,195.0,2820,3365,322.248,435.541,0.072
+Tribunale,Sud,L'Aquila,Lanciano,2019,Intero anno,1427,1586,87.0,1821,1439,405.669,288.432,0.055
+Tribunale,Sud,L'Aquila,L'Aquila,2019,Intero anno,3433,5062,584.0,3193,2937,538.197,335.736,0.115
+Tribunale,Sud,L'Aquila,Pescara,2019,Intero anno,5858,5387,840.0,9144,7951,335.653,317.379,0.156
+Tribunale,Sud,L'Aquila,Sulmona,2019,Intero anno,1139,1210,47.0,1373,1298,387.752,345.062,0.039
+Tribunale,Sud,L'Aquila,Teramo,2019,Intero anno,4776,9603,4004.0,5967,5879,733.898,359.617,0.417
+Tribunale,Sud,L'Aquila,Vasto,2019,Intero anno,1254,1659,212.0,1578,1040,482.883,240.558,0.128
+Tribunale,Sud,Lecce,Brindisi,2019,Intero anno,9232,17910,4225.0,7296,5840,708.097,292.16,0.236
+Tribunale,Sud,Lecce,Lecce,2019,Intero anno,24843,37902,6440.0,11381,13373,556.866,428.885,0.17
+Tribunale,Sud,Lecce,Taranto,2019,Intero anno,17034,19554,3471.0,9292,26253,418.998,1031.247,0.178
+Tribunale,Sud,Messina,Barcellona Pozzo Di Gotto,2019,Intero anno,4320,11356,5210.0,3666,4930,959.477,490.848,0.459
+Tribunale,Sud,Messina,Messina,2019,Intero anno,11093,29413,11965.0,8303,5669,967.795,249.209,0.407
+Tribunale,Sud,Messina,Patti,2019,Intero anno,4987,17338,5497.0,4363,4397,1268.973,367.844,0.317
+Tribunale,Nord-ovest,Milano,Busto Arsizio,2019,Intero anno,4720,3686,280.0,8030,6678,285.04,303.545,0.076
+Tribunale,Nord-ovest,Milano,Como,2019,Intero anno,3783,3414,227.0,6714,5275,329.397,286.77,0.066
+Tribunale,Nord-ovest,Milano,Lecco,2019,Intero anno,1700,1784,132.0,3720,1991,383.035,195.353,0.074
+Tribunale,Nord-ovest,Milano,Lodi,2019,Intero anno,2678,2592,333.0,5259,6393,353.279,443.705,0.128
+Tribunale,Nord-ovest,Milano,Milano,2019,Intero anno,38775,44317,2897.0,45855,27940,417.168,222.399,0.065
+Tribunale,Nord-ovest,Milano,Monza,2019,Intero anno,7135,6824,523.0,12505,9092,349.09,265.38,0.077
+Tribunale,Nord-ovest,Milano,Pavia,2019,Intero anno,4823,3739,477.0,8682,7765,282.964,326.448,0.128
+Tribunale,Nord-ovest,Milano,Sondrio,2019,Intero anno,1070,1364,187.0,2847,1421,465.29,182.179,0.137
+Tribunale,Nord-ovest,Milano,Varese,2019,Intero anno,2148,4153,915.0,4633,20664,705.701,1627.965,0.22
+Tribunale,Sud,Napoli,Avellino,2019,Intero anno,8944,15092,3660.0,7899,6625,615.897,306.131,0.243
+Tribunale,Sud,Napoli,Benevento,2019,Intero anno,10816,14273,3395.0,5288,5206,481.661,359.34,0.238
+Tribunale,Sud,Napoli,Napoli,2019,Intero anno,49843,80790,14374.0,41045,43506,591.625,386.885,0.178
+Tribunale,Sud,Napoli,Napoli Nord,2019,Intero anno,27205,37170,2084.0,15155,13488,498.697,324.851,0.056
+Tribunale,Sud,Napoli,Nola,2019,Intero anno,14231,29798,7055.0,11222,4964,764.266,161.456,0.237
+Tribunale,Sud,Napoli,Santa Maria Capua Vetere,2019,Intero anno,16050,45639,15233.0,16248,24683,1037.896,554.486,0.334
+Tribunale,Sud,Napoli,Torre Annunziata,2019,Intero anno,13136,18483,2183.0,8338,8708,513.573,381.197,0.118
+Tribunale,Sud,Palermo,Agrigento,2019,Intero anno,7073,10897,1431.0,6370,6195,562.336,354.973,0.131
+Tribunale,Sud,Palermo,Marsala,2019,Intero anno,4719,3461,17.0,4554,3186,267.698,255.356,0.005
+Tribunale,Sud,Palermo,Palermo,2019,Intero anno,26087,34512,2925.0,21091,31360,482.88,542.715,0.085
+Tribunale,Sud,Palermo,Sciacca,2019,Intero anno,2240,2994,222.0,2024,2677,487.862,482.759,0.074
+Tribunale,Sud,Palermo,Termini Imerese,2019,Intero anno,5300,10916,1206.0,5643,7434,751.762,480.845,0.11
+Tribunale,Sud,Palermo,Trapani,2019,Intero anno,4108,4129,295.0,4240,3305,366.866,284.511,0.071
+Tribunale,Centro,Perugia,Perugia,2019,Intero anno,5453,10048,3846.0,11229,13748,672.569,446.88,0.383
+Tribunale,Centro,Perugia,Spoleto,2019,Intero anno,2477,3634,941.0,3096,6731,535.491,793.545,0.259
+Tribunale,Centro,Perugia,Terni,2019,Intero anno,2737,4022,741.0,3678,3725,536.365,369.664,0.184
+Tribunale,Sud,Potenza,Lagonegro,2019,Intero anno,3750,10383,3576.0,1687,7760,1010.612,1678.957,0.344
+Tribunale,Sud,Potenza,Matera,2019,Intero anno,3043,5784,2056.0,2757,2798,693.776,370.428,0.355
+Tribunale,Sud,Potenza,Potenza,2019,Intero anno,6460,15539,7557.0,5437,6688,877.978,448.983,0.486
+Tribunale,Sud,Reggio Calabria,Locri,2019,Intero anno,6076,9765,1456.0,2122,3593,586.607,618.023,0.149
+Tribunale,Sud,Reggio Calabria,Palmi,2019,Intero anno,5177,7516,804.0,3295,6260,529.909,693.445,0.107
+Tribunale,Sud,Reggio Calabria,Reggio Calabria,2019,Intero anno,9270,16177,3369.0,9690,12700,636.958,478.38,0.208
+Tribunale,Centro,Roma,Cassino,2019,Intero anno,5329,11329,3064.0,5969,14632,775.959,894.736,0.27
+Tribunale,Centro,Roma,Civitavecchia,2019,Intero anno,5525,9291,2608.0,8969,12007,613.795,488.634,0.281
+Tribunale,Centro,Roma,Frosinone,2019,Intero anno,6314,7168,1164.0,4787,6647,414.368,506.822,0.162
+Tribunale,Centro,Roma,Latina,2019,Intero anno,10614,18252,6352.0,10824,25003,627.66,843.135,0.348
+Tribunale,Centro,Roma,Rieti,2019,Intero anno,2414,3230,511.0,2556,2679,488.38,382.565,0.158
+Tribunale,Centro,Roma,Roma,2019,Intero anno,91987,124240,17296.0,50324,60481,492.978,438.669,0.139
+Tribunale,Centro,Roma,Tivoli,2019,Intero anno,7678,13602,1901.0,7434,8859,646.618,434.966,0.14
+Tribunale,Centro,Roma,Velletri,2019,Intero anno,10198,15361,2009.0,10794,25118,549.791,849.367,0.131
+Tribunale,Centro,Roma,Viterbo,2019,Intero anno,4271,5051,1152.0,9155,6322,431.659,252.051,0.228
+Tribunale,Sud,Salerno,Nocera Inferiore,2019,Intero anno,9637,22396,7470.0,11362,11622,848.245,373.352,0.334
+Tribunale,Sud,Salerno,Salerno,2019,Intero anno,17712,36783,13427.0,11938,20532,758.006,627.758,0.365
+Tribunale,Sud,Salerno,Vallo Della Lucania,2019,Intero anno,3220,11896,5983.0,3630,6664,1348.46,670.072,0.503
+Tribunale,Nord-ovest,Torino,Alessandria,2019,Intero anno,3156,3571,495.0,5387,8183,412.996,554.445,0.139
+Tribunale,Nord-ovest,Torino,Aosta,2019,Intero anno,995,756,52.0,1834,1499,277.327,298.329,0.069
+Tribunale,Nord-ovest,Torino,Asti,2019,Intero anno,3069,2415,209.0,5178,2576,287.219,181.584,0.087
+Tribunale,Nord-ovest,Torino,Biella,2019,Intero anno,1310,1919,518.0,2345,3233,534.683,503.217,0.27
+Tribunale,Nord-ovest,Torino,Cuneo,2019,Intero anno,2789,2942,358.0,4727,2016,385.023,155.667,0.122
+Tribunale,Nord-ovest,Torino,Ivrea,2019,Intero anno,3325,2959,259.0,6174,3441,324.823,203.428,0.088
+Tribunale,Nord-ovest,Torino,Novara,2019,Intero anno,2593,2718,458.0,4830,6130,382.595,463.24,0.169
+Tribunale,Nord-ovest,Torino,Torino,2019,Intero anno,20719,20211,718.0,29874,10021,356.051,122.436,0.036
+Tribunale,Nord-ovest,Torino,Verbania,2019,Intero anno,1340,1356,131.0,2602,2131,369.358,298.93,0.097
+Tribunale,Nord-ovest,Torino,Vercelli,2019,Intero anno,1989,1578,148.0,4470,2644,289.578,215.897,0.094
+Tribunale,Nord-est,Trento,Bolzano,2019,Intero anno,3080,2799,290.0,7583,4162,331.7,200.334,0.104
+Tribunale,Nord-est,Trento,Rovereto,2019,Intero anno,713,602,188.0,1418,874,308.177,224.972,0.312
+Tribunale,Nord-est,Trento,Trento,2019,Intero anno,3122,4004,1111.0,4469,2880,468.117,235.22,0.277
+Tribunale,Nord-est,Trieste,Gorizia,2019,Intero anno,1210,1069,146.0,2658,2593,322.467,356.074,0.137
+Tribunale,Nord-est,Trieste,Pordenone,2019,Intero anno,2433,2241,253.0,6290,3650,336.196,211.804,0.113
+Tribunale,Nord-est,Trieste,Trieste,2019,Intero anno,2572,5636,270.0,6359,3842,799.821,220.527,0.048
+Tribunale,Nord-est,Trieste,Udine,2019,Intero anno,3124,2468,215.0,8271,4860,288.355,214.472,0.087
+Tribunale,Nord-est,Venezia,Belluno,2019,Intero anno,1134,1173,210.0,2741,1983,377.553,264.062,0.179
+Tribunale,Nord-est,Venezia,Padova,2019,Intero anno,7376,7607,1100.0,13150,8046,376.431,223.33,0.145
+Tribunale,Nord-est,Venezia,Rovigo,2019,Intero anno,2653,3178,777.0,4240,4879,437.23,420.008,0.244
+Tribunale,Nord-est,Venezia,Treviso,2019,Intero anno,6885,6663,1249.0,7398,7824,353.231,386.018,0.187
+Tribunale,Nord-est,Venezia,Venezia,2019,Intero anno,10582,15158,1958.0,13153,8711,522.838,241.733,0.129
+Tribunale,Nord-est,Venezia,Verona,2019,Intero anno,8078,7733,954.0,14364,14370,349.411,365.152,0.123
+Tribunale,Nord-est,Venezia,Vicenza,2019,Intero anno,6910,7700,2134.0,8663,7261,406.729,305.929,0.277
+Corte d'appello,Centro,Ancona,Ancona,2019,Intero anno,3506,6378,2765.0,2045,3985,663.996,711.259,0.434
+Corte d'appello,Sud,Bari,Bari,2019,Intero anno,7961,12751,4167.0,5174,11525,584.614,813.032,0.327
+Corte d'appello,Nord-est,Bologna,Bologna,2019,Intero anno,6307,12143,5682.0,8440,19037,702.742,823.283,0.468
+Corte d'appello,Nord-ovest,Brescia,Brescia,2019,Intero anno,2821,5057,1692.0,3830,5168,654.309,492.512,0.335
+Corte d'appello,Sud,Cagliari,Cagliari,2019,Intero anno,1674,2399,608.0,1213,1842,523.079,554.27,0.253
+Corte d'appello,Sud,Cagliari,Sassari,2019,Intero anno,1106,1521,391.0,635,1789,501.958,1028.323,0.257
+Corte d'appello,Sud,Caltanissetta,Caltanissetta,2019,Intero anno,1618,3348,1671.0,1624,1302,755.266,292.629,0.499
+Corte d'appello,Sud,Campobasso,Campobasso,2019,Intero anno,991,1777,673.0,710,540,654.495,277.606,0.379
+Corte d'appello,Sud,Catania,Catania,2019,Intero anno,5468,8731,2184.0,4019,13730,582.812,1246.94,0.25
+Corte d'appello,Sud,Catanzaro,Catanzaro,2019,Intero anno,6392,9281,2637.0,4063,6315,529.969,567.309,0.284
+Corte d'appello,Centro,Firenze,Firenze,2019,Intero anno,5530,10326,4566.0,7395,15085,681.553,744.561,0.442
+Corte d'appello,Nord-ovest,Genova,Genova,2019,Intero anno,2750,3897,1531.0,3987,7427,517.238,679.924,0.393
+Corte d'appello,Sud,L'Aquila,L'Aquila,2019,Intero anno,3379,5648,2697.0,2797,4883,610.098,637.217,0.478
+Corte d'appello,Sud,Lecce,Lecce,2019,Intero anno,3844,6802,2557.0,2024,6159,645.871,1110.689,0.376
+Corte d'appello,Sud,Lecce,Taranto,2019,Intero anno,1369,4034,2186.0,1427,562,1075.537,143.749,0.542
+Corte d'appello,Sud,Messina,Messina,2019,Intero anno,3394,4130,1478.0,3065,1916,444.151,228.17,0.358
+Corte d'appello,Nord-ovest,Milano,Milano,2019,Intero anno,8672,7865,591.0,8872,8151,331.034,335.338,0.075
+Corte d'appello,Sud,Napoli,Napoli,2019,Intero anno,17457,38031,20819.0,9854,54832,795.172,2031.021,0.547
+Corte d'appello,Sud,Palermo,Palermo,2019,Intero anno,4780,11681,4882.0,5928,7233,891.959,445.352,0.418
+Corte d'appello,Centro,Perugia,Perugia,2019,Intero anno,2380,2618,362.0,1500,1768,401.5,430.213,0.138
+Corte d'appello,Sud,Potenza,Potenza,2019,Intero anno,1921,3710,2156.0,899,1722,704.919,699.143,0.581
+Corte d'appello,Sud,Reggio Calabria,Reggio Calabria,2019,Intero anno,3351,6654,3288.0,1507,6792,724.772,1645.043,0.494
+Corte d'appello,Centro,Roma,Roma,2019,Intero anno,16742,44908,22139.0,15794,49406,979.06,1141.775,0.493
+Corte d'appello,Sud,Salerno,Salerno,2019,Intero anno,4276,7123,2970.0,2055,1914,608.02,339.956,0.417
+Corte d'appello,Nord-ovest,Torino,Torino,2019,Intero anno,3895,2986,161.0,8650,14998,279.818,632.864,0.054
+Corte d'appello,Nord-est,Trento,Trento,2019,Intero anno,524,413,25.0,436,426,287.681,356.628,0.061
+Corte d'appello,Nord-est,Trento,Bolzano,2019,Intero anno,360,513,75.0,297,186,520.125,228.586,0.146
+Corte d'appello,Nord-est,Trieste,Trieste,2019,Intero anno,1185,1112,82.0,1913,2809,342.515,535.957,0.074
+Corte d'appello,Nord-est,Venezia,Venezia,2019,Intero anno,8225,10298,3336.0,5240,14292,456.993,995.531,0.324
+Tribunale,Centro,Ancona,Ancona,2025,Intero anno,6531,6311,265.0,7054,4537,352.705,234.761,0.042
+Tribunale,Centro,Ancona,Ascoli Piceno,2025,Intero anno,1796,2206,246.0,3055,2371,448.324,283.278,0.112
+Tribunale,Centro,Ancona,Fermo,2025,Intero anno,1545,2009,375.0,2848,968,474.618,124.059,0.187
+Tribunale,Centro,Ancona,Macerata,2025,Intero anno,2458,2832,314.0,4831,3447,420.537,260.434,0.111
+Tribunale,Centro,Ancona,Pesaro,2025,Intero anno,2764,1749,107.0,3313,2053,230.964,226.183,0.061
+Tribunale,Centro,Ancona,Urbino,2025,Intero anno,772,1106,196.0,1119,1329,522.915,433.499,0.177
+Tribunale,Sud,Bari,Bari,2025,Intero anno,29278,33555,8644.0,18372,13498,418.32,268.167,0.258
+Tribunale,Sud,Bari,Foggia,2025,Intero anno,18408,19253,4129.0,12240,14808,381.755,441.578,0.214
+Tribunale,Sud,Bari,Trani,2025,Intero anno,13985,13271,2585.0,8092,11925,346.365,537.892,0.195
+Tribunale,Nord-est,Bologna,Bologna,2025,Intero anno,13679,21895,620.0,16039,10712,584.229,243.773,0.028
+Tribunale,Nord-est,Bologna,Ferrara,2025,Intero anno,1864,1145,30.0,5624,2747,224.209,178.281,0.026
+Tribunale,Nord-est,Bologna,Forlì,2025,Intero anno,2141,3092,393.0,5518,2482,527.128,164.177,0.127
+Tribunale,Nord-est,Bologna,Modena,2025,Intero anno,4802,4296,352.0,6792,5224,326.539,280.736,0.082
+Tribunale,Nord-est,Bologna,Parma,2025,Intero anno,3430,2964,405.0,5363,3554,315.411,241.881,0.137
+Tribunale,Nord-est,Bologna,Piacenza,2025,Intero anno,1661,1900,243.0,5658,3744,417.52,241.527,0.128
+Tribunale,Nord-est,Bologna,Ravenna,2025,Intero anno,2490,2298,152.0,8249,5663,336.855,250.575,0.066
+Tribunale,Nord-est,Bologna,Reggio Emilia,2025,Intero anno,3466,2233,134.0,5754,5229,235.154,331.697,0.06
+Tribunale,Nord-est,Bologna,Rimini,2025,Intero anno,3264,2928,417.0,7156,3605,327.426,183.877,0.142
+Tribunale,Nord-ovest,Brescia,Bergamo,2025,Intero anno,5953,5224,383.0,15001,6683,320.302,162.609,0.073
+Tribunale,Nord-ovest,Brescia,Brescia,2025,Intero anno,12411,18576,1795.0,17815,7778,546.309,159.358,0.097
+Tribunale,Nord-ovest,Brescia,Cremona,2025,Intero anno,1811,1508,213.0,5174,3853,303.932,271.81,0.141
+Tribunale,Nord-ovest,Brescia,Mantova,2025,Intero anno,2005,2201,215.0,4937,5656,400.681,418.157,0.098
+Tribunale,Sud,Cagliari,Cagliari,2025,Intero anno,9095,20842,6489.0,9240,10655,836.43,420.896,0.311
+Tribunale,Sud,Cagliari,Lanusei,2025,Intero anno,710,1344,378.0,1094,1703,690.93,568.186,0.281
+Tribunale,Sud,Cagliari,Oristano,2025,Intero anno,1746,2607,448.0,2125,5060,544.991,869.129,0.172
+Tribunale,Sud,Cagliari,Nuoro,2025,Intero anno,1404,1986,358.0,2607,3333,516.303,466.646,0.18
+Tribunale,Sud,Cagliari,Sassari,2025,Intero anno,3613,4672,531.0,5917,3604,471.985,222.319,0.114
+Tribunale,Sud,Cagliari,Tempio Pausania,2025,Intero anno,2109,4393,1941.0,3526,4870,760.287,504.126,0.442
+Tribunale,Sud,Caltanissetta,Caltanissetta,2025,Intero anno,3288,4717,354.0,3011,2016,523.633,244.384,0.075
+Tribunale,Sud,Caltanissetta,Enna,2025,Intero anno,3963,5280,1035.0,2693,2711,486.298,367.44,0.196
+Tribunale,Sud,Caltanissetta,Gela,2025,Intero anno,2741,4437,1088.0,2480,2373,590.845,349.252,0.245
+Tribunale,Sud,Campobasso,Campobasso,2025,Intero anno,3395,2311,154.0,2221,2261,248.458,371.574,0.067
+Tribunale,Sud,Campobasso,Isernia,2025,Intero anno,1242,3375,1260.0,1707,2961,991.848,633.137,0.373
+Tribunale,Sud,Campobasso,Larino,2025,Intero anno,1451,1166,31.0,1463,1303,293.308,325.082,0.027
+Tribunale,Sud,Catania,Caltagirone,2025,Intero anno,3166,4432,1951.0,2717,4075,510.954,547.433,0.44
+Tribunale,Sud,Catania,Catania,2025,Intero anno,23027,29489,5994.0,17433,19121,467.429,400.342,0.203
+Tribunale,Sud,Catania,Ragusa,2025,Intero anno,6782,8315,1947.0,5185,4999,447.504,351.906,0.234
+Tribunale,Sud,Catania,Siracusa,2025,Intero anno,7531,10362,1968.0,5609,12971,502.208,844.075,0.19
+Tribunale,Sud,Catanzaro,Castrovillari,2025,Intero anno,9526,10475,1092.0,5831,4053,401.362,253.703,0.104
+Tribunale,Sud,Catanzaro,Catanzaro,2025,Intero anno,8722,16874,3587.0,5242,5628,706.147,391.877,0.213
+Tribunale,Sud,Catanzaro,Cosenza,2025,Intero anno,9444,6182,633.0,5634,5923,238.927,383.723,0.102
+Tribunale,Sud,Catanzaro,Crotone,2025,Intero anno,4365,4816,257.0,4830,4831,402.712,365.076,0.053
+Tribunale,Sud,Catanzaro,Lamezia Terme,2025,Intero anno,3856,5771,2134.0,2878,3459,546.269,438.685,0.37
+Tribunale,Sud,Catanzaro,Paola,2025,Intero anno,3727,4893,1000.0,3865,3399,479.191,320.992,0.204
+Tribunale,Sud,Catanzaro,Vibo Valentia,2025,Intero anno,7323,8362,3011.0,3259,5010,416.787,561.108,0.36
+Tribunale,Centro,Firenze,Arezzo,2025,Intero anno,2992,1773,134.0,5238,1627,216.292,113.374,0.076
+Tribunale,Centro,Firenze,Firenze,2025,Intero anno,12221,19741,844.0,13558,13088,589.597,352.347,0.043
+Tribunale,Centro,Firenze,Grosseto,2025,Intero anno,2573,2607,701.0,4971,2672,369.823,196.194,0.269
+Tribunale,Centro,Firenze,Livorno,2025,Intero anno,2954,2581,160.0,6797,3963,318.912,212.814,0.062
+Tribunale,Centro,Firenze,Lucca,2025,Intero anno,2792,3566,235.0,5172,2779,466.186,196.12,0.066
+Tribunale,Centro,Firenze,Pisa,2025,Intero anno,4242,5447,997.0,5865,4579,468.683,284.968,0.183
+Tribunale,Centro,Firenze,Pistoia,2025,Intero anno,2157,1991,189.0,4369,3815,336.91,318.717,0.095
+Tribunale,Centro,Firenze,Prato,2025,Intero anno,2502,2097,175.0,7186,5474,305.917,278.042,0.083
+Tribunale,Centro,Firenze,Siena,2025,Intero anno,2339,2038,167.0,3293,2047,318.029,226.892,0.082
+Tribunale,Nord-ovest,Genova,Genova,2025,Intero anno,10777,15938,648.0,14680,9165,539.795,227.876,0.041
+Tribunale,Nord-ovest,Genova,Imperia,2025,Intero anno,1863,2159,431.0,5123,3973,422.992,283.066,0.2
+Tribunale,Nord-ovest,Genova,La Spezia,2025,Intero anno,2503,2279,340.0,4533,2322,332.335,186.969,0.149
+Tribunale,Nord-ovest,Genova,Massa,2025,Intero anno,2191,2574,303.0,3730,2736,428.804,267.732,0.118
+Tribunale,Nord-ovest,Genova,Savona,2025,Intero anno,2411,1278,14.0,4141,3484,193.476,307.09,0.011
+Tribunale,Sud,L'Aquila,Avezzano,2025,Intero anno,2942,3283,957.0,2328,3490,407.306,547.186,0.292
+Tribunale,Sud,L'Aquila,Chieti,2025,Intero anno,3049,1672,50.0,3096,2469,200.157,291.08,0.03
+Tribunale,Sud,L'Aquila,Lanciano,2025,Intero anno,1567,1020,43.0,1769,1314,237.588,271.119,0.042
+Tribunale,Sud,L'Aquila,L'Aquila,2025,Intero anno,2171,6888,621.0,2439,1710,1158.047,255.904,0.09
+Tribunale,Sud,L'Aquila,Pescara,2025,Intero anno,4592,3951,325.0,6614,3455,314.049,190.668,0.082
+Tribunale,Sud,L'Aquila,Sulmona,2025,Intero anno,1311,1246,73.0,1078,1993,346.903,674.81,0.059
+Tribunale,Sud,L'Aquila,Teramo,2025,Intero anno,5366,6524,1792.0,5413,3975,443.768,268.035,0.275
+Tribunale,Sud,L'Aquila,Vasto,2025,Intero anno,1711,1209,164.0,1673,877,257.911,191.336,0.136
+Tribunale,Sud,Lecce,Brindisi,2025,Intero anno,7585,12523,2382.0,5659,4747,602.623,306.177,0.19
+Tribunale,Sud,Lecce,Lecce,2025,Intero anno,22833,28913,3711.0,12040,8462,462.193,256.531,0.128
+Tribunale,Sud,Lecce,Taranto,2025,Intero anno,17397,16579,1256.0,11290,20112,347.838,650.211,0.076
+Tribunale,Sud,Messina,Barcellona Pozzo Di Gotto,2025,Intero anno,5159,4073,740.0,3270,2368,288.165,264.318,0.182
+Tribunale,Sud,Messina,Messina,2025,Intero anno,12602,18146,6668.0,6218,4379,525.575,257.05,0.367
+Tribunale,Sud,Messina,Patti,2025,Intero anno,7448,8917,2132.0,2189,1637,436.99,272.958,0.239
+Tribunale,Nord-ovest,Milano,Busto Arsizio,2025,Intero anno,4339,2925,133.0,8787,12586,246.053,522.805,0.045
+Tribunale,Nord-ovest,Milano,Como,2025,Intero anno,2922,3861,296.0,5790,8805,482.295,555.065,0.077
+Tribunale,Nord-ovest,Milano,Lecco,2025,Intero anno,1711,1166,90.0,3034,1401,248.738,168.545,0.077
+Tribunale,Nord-ovest,Milano,Lodi,2025,Intero anno,2061,1500,170.0,2592,3833,265.648,539.755,0.113
+Tribunale,Nord-ovest,Milano,Milano,2025,Intero anno,37372,44538,3479.0,39879,21757,434.988,199.135,0.078
+Tribunale,Nord-ovest,Milano,Monza,2025,Intero anno,7762,6237,460.0,11374,7170,293.288,230.091,0.074
+Tribunale,Nord-ovest,Milano,Pavia,2025,Intero anno,4136,3216,364.0,6772,5275,283.81,284.314,0.113
+Tribunale,Nord-ovest,Milano,Sondrio,2025,Intero anno,847,869,102.0,1920,842,374.481,160.068,0.117
+Tribunale,Nord-ovest,Milano,Varese,2025,Intero anno,2256,2832,302.0,4433,7302,458.191,601.225,0.107
+Tribunale,Sud,Napoli,Avellino,2025,Intero anno,8644,8212,1421.0,5501,4084,346.758,270.98,0.173
+Tribunale,Sud,Napoli,Benevento,2025,Intero anno,8965,7312,1134.0,4935,5575,297.7,412.335,0.155
+Tribunale,Sud,Napoli,Napoli,2025,Intero anno,54426,59900,6134.0,36821,27839,401.711,275.963,0.102
+Tribunale,Sud,Napoli,Napoli Nord,2025,Intero anno,25530,20895,1184.0,18549,16487,298.734,324.425,0.057
+Tribunale,Sud,Napoli,Nola,2025,Intero anno,14257,21897,4766.0,8462,5733,560.595,247.287,0.218
+Tribunale,Sud,Napoli,Santa Maria Capua Vetere,2025,Intero anno,17547,25519,6843.0,11700,12436,530.828,387.961,0.268
+Tribunale,Sud,Napoli,Torre Annunziata,2025,Intero anno,13580,13745,1438.0,8735,4803,369.435,200.698,0.105
+Tribunale,Sud,Palermo,Agrigento,2025,Intero anno,7487,7782,1052.0,5421,3264,379.382,219.768,0.135
+Tribunale,Sud,Palermo,Marsala,2025,Intero anno,4831,2467,14.0,4850,2312,186.391,173.996,0.006
+Tribunale,Sud,Palermo,Palermo,2025,Intero anno,30822,31884,1382.0,18471,22684,377.576,448.252,0.043
+Tribunale,Sud,Palermo,Sciacca,2025,Intero anno,2795,2615,379.0,1982,2111,341.494,388.756,0.145
+Tribunale,Sud,Palermo,Termini Imerese,2025,Intero anno,7915,10676,1649.0,5555,2386,492.323,156.776,0.154
+Tribunale,Sud,Palermo,Trapani,2025,Intero anno,4131,2605,61.0,5010,2969,230.168,216.304,0.023
+Tribunale,Centro,Perugia,Perugia,2025,Intero anno,4391,6891,1374.0,7948,6382,572.811,293.084,0.199
+Tribunale,Centro,Perugia,Spoleto,2025,Intero anno,2018,2156,381.0,4099,2349,389.96,209.169,0.177
+Tribunale,Centro,Perugia,Terni,2025,Intero anno,2830,2148,154.0,3188,1988,277.039,227.61,0.072
+Tribunale,Sud,Potenza,Lagonegro,2025,Intero anno,3633,5901,2632.0,2926,4076,592.861,508.455,0.446
+Tribunale,Sud,Potenza,Matera,2025,Intero anno,2978,3323,810.0,3134,2565,407.285,298.732,0.244
+Tribunale,Sud,Potenza,Potenza,2025,Intero anno,8531,13491,3426.0,4986,4484,577.214,328.251,0.254
+Tribunale,Sud,Reggio Calabria,Locri,2025,Intero anno,6578,5954,426.0,2131,2186,330.375,374.42,0.072
+Tribunale,Sud,Reggio Calabria,Palmi,2025,Intero anno,5785,3181,171.0,3240,4182,200.703,471.12,0.054
+Tribunale,Sud,Reggio Calabria,Reggio Calabria,2025,Intero anno,10086,10416,1429.0,6592,4614,376.942,255.478,0.137
+Tribunale,Centro,Roma,Cassino,2025,Intero anno,6605,9073,2589.0,5774,5557,501.385,351.282,0.285
+Tribunale,Centro,Roma,Civitavecchia,2025,Intero anno,5616,6144,885.0,6860,7848,399.316,417.569,0.144
+Tribunale,Centro,Roma,Frosinone,2025,Intero anno,6083,6330,675.0,4098,3169,379.821,282.256,0.107
+Tribunale,Centro,Roma,Latina,2025,Intero anno,8376,11701,1994.0,6835,14665,509.893,783.135,0.17
+Tribunale,Centro,Roma,Rieti,2025,Intero anno,2576,2965,558.0,2673,2606,420.118,355.851,0.188
+Tribunale,Centro,Roma,Roma,2025,Intero anno,87561,88331,14120.0,55886,45450,368.21,296.841,0.16
+Tribunale,Centro,Roma,Tivoli,2025,Intero anno,11412,11706,2010.0,5930,8171,374.403,502.937,0.172
+Tribunale,Centro,Roma,Velletri,2025,Intero anno,11810,15987,1937.0,10347,10966,494.094,386.836,0.121
+Tribunale,Centro,Roma,Viterbo,2025,Intero anno,3473,3321,362.0,4536,5962,349.025,479.746,0.109
+Tribunale,Sud,Salerno,Nocera Inferiore,2025,Intero anno,13447,13677,5406.0,5690,6303,371.243,404.322,0.395
+Tribunale,Sud,Salerno,Salerno,2025,Intero anno,16753,19998,5976.0,10755,9770,435.699,331.571,0.299
+Tribunale,Sud,Salerno,Vallo Della Lucania,2025,Intero anno,3082,9362,5796.0,2967,4331,1108.738,532.799,0.619
+Tribunale,Nord-ovest,Torino,Alessandria,2025,Intero anno,2573,2092,195.0,5213,6642,296.766,465.055,0.093
+Tribunale,Nord-ovest,Torino,Aosta,2025,Intero anno,665,699,63.0,1734,1837,383.662,386.681,0.09
+Tribunale,Nord-ovest,Torino,Asti,2025,Intero anno,2479,2201,141.0,4679,2692,324.068,209.998,0.064
+Tribunale,Nord-ovest,Torino,Biella,2025,Intero anno,1053,1382,172.0,2367,2157,479.041,332.617,0.124
+Tribunale,Nord-ovest,Torino,Cuneo,2025,Intero anno,2823,2202,185.0,3728,3325,284.708,325.543,0.084
+Tribunale,Nord-ovest,Torino,Ivrea,2025,Intero anno,3200,3134,182.0,2174,6289,357.472,1055.881,0.058
+Tribunale,Nord-ovest,Torino,Novara,2025,Intero anno,2203,2799,394.0,4083,1741,463.747,155.637,0.141
+Tribunale,Nord-ovest,Torino,Torino,2025,Intero anno,20711,26580,738.0,23533,8298,468.432,128.703,0.028
+Tribunale,Nord-ovest,Torino,Verbania,2025,Intero anno,1132,1080,108.0,2911,1356,348.233,170.024,0.1
+Tribunale,Nord-ovest,Torino,Vercelli,2025,Intero anno,1604,857,58.0,3286,1080,195.016,119.963,0.068
+Tribunale,Nord-est,Trento,Bolzano,2025,Intero anno,2600,2146,136.0,8542,5268,301.265,225.102,0.063
+Tribunale,Nord-est,Trento,Rovereto,2025,Intero anno,581,420,53.0,1654,924,263.855,203.906,0.126
+Tribunale,Nord-est,Trento,Trento,2025,Intero anno,2292,3082,366.0,5703,4494,490.807,287.622,0.119
+Tribunale,Nord-est,Trieste,Gorizia,2025,Intero anno,940,733,80.0,1985,2099,284.622,385.962,0.109
+Tribunale,Nord-est,Trieste,Pordenone,2025,Intero anno,1688,2057,102.0,4286,3700,444.79,315.096,0.05
+Tribunale,Nord-est,Trieste,Trieste,2025,Intero anno,3252,14173,1499.0,5298,2151,1590.758,148.191,0.106
+Tribunale,Nord-est,Trieste,Udine,2025,Intero anno,2546,2000,122.0,7495,3738,286.724,182.037,0.061
+Tribunale,Nord-est,Venezia,Belluno,2025,Intero anno,834,1037,207.0,2457,1091,453.843,162.074,0.2
+Tribunale,Nord-est,Venezia,Padova,2025,Intero anno,6248,5095,311.0,9840,4681,297.643,173.635,0.061
+Tribunale,Nord-est,Venezia,Rovigo,2025,Intero anno,1957,1198,26.0,3890,2512,223.439,235.702,0.022
+Tribunale,Nord-est,Venezia,Treviso,2025,Intero anno,4749,5433,459.0,10341,7497,417.571,264.617,0.084
+Tribunale,Nord-est,Venezia,Venezia,2025,Intero anno,11987,48899,1099.0,7656,20297,1488.958,967.66,0.022
+Tribunale,Nord-est,Venezia,Verona,2025,Intero anno,6275,5621,525.0,12462,9469,326.959,277.338,0.093
+Tribunale,Nord-est,Venezia,Vicenza,2025,Intero anno,4860,4433,391.0,7951,6950,332.931,319.048,0.088
+Corte d'appello,Centro,Ancona,Ancona,2025,Intero anno,3044,1920,137.0,1987,1932,230.223,354.897,0.071
+Corte d'appello,Sud,Bari,Bari,2025,Intero anno,5557,5024,1081.0,5012,4691,329.991,341.623,0.215
+Corte d'appello,Nord-est,Bologna,Bologna,2025,Intero anno,4162,5227,1354.0,6245,8902,458.399,520.293,0.259
+Corte d'appello,Nord-ovest,Brescia,Brescia,2025,Intero anno,2443,2461,647.0,1824,1471,367.689,294.361,0.263
+Corte d'appello,Sud,Cagliari,Cagliari,2025,Intero anno,1306,1679,523.0,1001,1055,469.246,384.69,0.311
+Corte d'appello,Sud,Cagliari,Sassari,2025,Intero anno,984,1075,201.0,847,923,398.755,397.751,0.187
+Corte d'appello,Sud,Caltanissetta,Caltanissetta,2025,Intero anno,1096,1483,437.0,1068,612,493.882,209.157,0.295
+Corte d'appello,Sud,Campobasso,Campobasso,2025,Intero anno,1137,1475,541.0,424,427,473.505,367.583,0.367
+Corte d'appello,Sud,Catania,Catania,2025,Intero anno,4163,5002,777.0,5665,13656,438.561,879.866,0.155
+Corte d'appello,Sud,Catanzaro,Catanzaro,2025,Intero anno,5085,10281,4325.0,3901,5440,737.968,508.998,0.421
+Corte d'appello,Centro,Firenze,Firenze,2025,Intero anno,4292,6621,1492.0,4538,15286,563.063,1229.482,0.225
+Corte d'appello,Nord-ovest,Genova,Genova,2025,Intero anno,2156,1622,106.0,2947,6788,274.596,840.726,0.065
+Corte d'appello,Sud,L'Aquila,L'Aquila,2025,Intero anno,2381,2224,110.0,2122,2857,340.932,491.426,0.049
+Corte d'appello,Sud,Lecce,Lecce,2025,Intero anno,2924,4242,981.0,2148,5454,529.525,926.774,0.231
+Corte d'appello,Sud,Lecce,Taranto,2025,Intero anno,883,2176,783.0,570,869,899.479,556.465,0.36
+Corte d'appello,Sud,Messina,Messina,2025,Intero anno,3608,3642,778.0,1900,1221,368.44,234.561,0.214
+Corte d'appello,Nord-ovest,Milano,Milano,2025,Intero anno,6354,4005,80.0,6881,3949,230.064,209.473,0.02
+Corte d'appello,Sud,Napoli,Napoli,2025,Intero anno,15834,23631,9403.0,21465,21412,544.734,364.099,0.398
+Corte d'appello,Sud,Palermo,Palermo,2025,Intero anno,4410,10384,4241.0,6408,7631,859.447,434.662,0.408
+Corte d'appello,Centro,Perugia,Perugia,2025,Intero anno,1723,1472,176.0,1002,2448,311.828,891.737,0.12
+Corte d'appello,Sud,Potenza,Potenza,2025,Intero anno,1938,3260,1523.0,956,1923,613.983,734.2,0.467
+Corte d'appello,Sud,Reggio Calabria,Reggio Calabria,2025,Intero anno,2803,4446,1815.0,3542,3242,578.948,334.085,0.408
+Corte d'appello,Centro,Roma,Roma,2025,Intero anno,15230,27697,12727.0,15844,33590,663.782,773.817,0.46
+Corte d'appello,Sud,Salerno,Salerno,2025,Intero anno,3089,4298,811.0,1348,895,507.857,242.341,0.189
+Corte d'appello,Nord-ovest,Torino,Torino,2025,Intero anno,2655,2821,400.0,5154,3095,387.821,219.184,0.142
+Corte d'appello,Nord-est,Trento,Trento,2025,Intero anno,489,300,12.0,368,396,223.926,392.772,0.04
+Corte d'appello,Nord-est,Trento,Bolzano,2025,Intero anno,281,401,54.0,143,69,520.872,176.119,0.135
+Corte d'appello,Nord-est,Trieste,Trieste,2025,Intero anno,970,618,22.0,1750,2092,232.546,436.331,0.036
+Corte d'appello,Nord-est,Venezia,Venezia,2025,Intero anno,5675,4204,541.0,3907,6986,270.389,652.647,0.129
+Tribunale,Centro,Ancona,Ancona,2026,Primo semestre,5869,5423,267.0,3436,4224,,,0.049
+Tribunale,Centro,Ancona,Ascoli Piceno,2026,Primo semestre,917,2191,251.0,1835,2260,,,0.115
+Tribunale,Centro,Ancona,Fermo,2026,Primo semestre,740,2073,279.0,1298,1228,,,0.135
+Tribunale,Centro,Ancona,Macerata,2026,Primo semestre,1109,3019,308.0,2076,3852,,,0.102
+Tribunale,Centro,Ancona,Pesaro,2026,Primo semestre,1436,1595,82.0,2137,2226,,,0.051
+Tribunale,Centro,Ancona,Urbino,2026,Primo semestre,794,804,100.0,757,1312,,,0.124
+Tribunale,Sud,Bari,Bari,2026,Primo semestre,18023,30568,7298.0,8415,14144,,,0.239
+Tribunale,Sud,Bari,Foggia,2026,Primo semestre,12400,16544,3771.0,5791,15081,,,0.228
+Tribunale,Sud,Bari,Trani,2026,Primo semestre,6898,12549,2400.0,4152,11012,,,0.191
+Tribunale,Nord-est,Bologna,Bologna,2026,Primo semestre,11516,19486,545.0,7104,10885,,,0.028
+Tribunale,Nord-est,Bologna,Ferrara,2026,Primo semestre,902,1241,37.0,2820,2670,,,0.03
+Tribunale,Nord-est,Bologna,Forlì,2026,Primo semestre,1461,2818,192.0,2865,2368,,,0.068
+Tribunale,Nord-est,Bologna,Modena,2026,Primo semestre,2786,4030,292.0,4805,4867,,,0.072
+Tribunale,Nord-est,Bologna,Parma,2026,Primo semestre,1685,2807,351.0,2635,3410,,,0.125
+Tribunale,Nord-est,Bologna,Piacenza,2026,Primo semestre,834,2040,255.0,2204,3738,,,0.125
+Tribunale,Nord-est,Bologna,Ravenna,2026,Primo semestre,1341,2193,135.0,2273,6510,,,0.062
+Tribunale,Nord-est,Bologna,Reggio Emilia,2026,Primo semestre,1609,2308,122.0,2547,5132,,,0.053
+Tribunale,Nord-est,Bologna,Rimini,2026,Primo semestre,1563,3073,416.0,3801,3384,,,0.135
+Tribunale,Nord-ovest,Brescia,Bergamo,2026,Primo semestre,3249,5435,379.0,5140,8316,,,0.07
+Tribunale,Nord-ovest,Brescia,Brescia,2026,Primo semestre,9313,15670,1459.0,9282,7759,,,0.093
+Tribunale,Nord-ovest,Brescia,Cremona,2026,Primo semestre,1162,1447,171.0,2721,3375,,,0.118
+Tribunale,Nord-ovest,Brescia,Mantova,2026,Primo semestre,1132,2249,205.0,2124,6134,,,0.091
+Tribunale,Sud,Cagliari,Cagliari,2026,Primo semestre,8774,20017,6013.0,4287,11569,,,0.3
+Tribunale,Sud,Cagliari,Lanusei,2026,Primo semestre,523,1167,326.0,351,1738,,,0.279
+Tribunale,Sud,Cagliari,Oristano,2026,Primo semestre,1624,1930,374.0,955,5785,,,0.194
+Tribunale,Sud,Cagliari,Nuoro,2026,Primo semestre,1282,1716,204.0,1579,2527,,,0.119
+Tribunale,Sud,Cagliari,Sassari,2026,Primo semestre,2743,4726,521.0,3147,3045,,,0.11
+Tribunale,Sud,Cagliari,Tempio Pausania,2026,Primo semestre,1023,4367,1841.0,1437,4631,,,0.422
+Tribunale,Sud,Caltanissetta,Caltanissetta,2026,Primo semestre,2994,3521,225.0,1446,1955,,,0.064
+Tribunale,Sud,Caltanissetta,Enna,2026,Primo semestre,2652,4164,606.0,1637,2296,,,0.146
+Tribunale,Sud,Caltanissetta,Gela,2026,Primo semestre,2480,3231,716.0,1408,2064,,,0.222
+Tribunale,Sud,Campobasso,Campobasso,2026,Primo semestre,1660,2268,127.0,1737,1645,,,0.056
+Tribunale,Sud,Campobasso,Isernia,2026,Primo semestre,1475,2798,1093.0,602,3438,,,0.391
+Tribunale,Sud,Campobasso,Larino,2026,Primo semestre,1129,1023,46.0,732,1385,,,0.045
+Tribunale,Sud,Catania,Caltagirone,2026,Primo semestre,1243,4697,1944.0,1016,4390,,,0.414
+Tribunale,Sud,Catania,Catania,2026,Primo semestre,11849,29583,5174.0,9054,19276,,,0.175
+Tribunale,Sud,Catania,Ragusa,2026,Primo semestre,4215,7314,1368.0,3306,4480,,,0.187
+Tribunale,Sud,Catania,Siracusa,2026,Primo semestre,4419,9394,1551.0,2301,15114,,,0.165
+Tribunale,Sud,Catanzaro,Castrovillari,2026,Primo semestre,4601,9580,1049.0,2413,3460,,,0.109
+Tribunale,Sud,Catanzaro,Catanzaro,2026,Primo semestre,7525,15099,2971.0,2517,5520,,,0.197
+Tribunale,Sud,Catanzaro,Cosenza,2026,Primo semestre,4335,5974,611.0,2919,5653,,,0.102
+Tribunale,Sud,Catanzaro,Crotone,2026,Primo semestre,3210,3948,203.0,2968,4086,,,0.051
+Tribunale,Sud,Catanzaro,Lamezia Terme,2026,Primo semestre,2461,4992,1794.0,1065,3556,,,0.359
+Tribunale,Sud,Catanzaro,Paola,2026,Primo semestre,2676,3854,555.0,1410,3579,,,0.144
+Tribunale,Sud,Catanzaro,Vibo Valentia,2026,Primo semestre,3760,6807,2902.0,1602,4951,,,0.426
+Tribunale,Centro,Firenze,Arezzo,2026,Primo semestre,1569,2032,136.0,2577,1654,,,0.067
+Tribunale,Centro,Firenze,Firenze,2026,Primo semestre,10882,15861,718.0,8634,12679,,,0.045
+Tribunale,Centro,Firenze,Grosseto,2026,Primo semestre,1352,2363,614.0,2461,2565,,,0.26
+Tribunale,Centro,Firenze,Livorno,2026,Primo semestre,2108,2433,120.0,3284,4164,,,0.049
+Tribunale,Centro,Firenze,Lucca,2026,Primo semestre,2716,3688,282.0,2749,3203,,,0.076
+Tribunale,Centro,Firenze,Pisa,2026,Primo semestre,2957,4780,816.0,2407,5262,,,0.171
+Tribunale,Centro,Firenze,Pistoia,2026,Primo semestre,1639,1964,167.0,1320,4931,,,0.085
+Tribunale,Centro,Firenze,Prato,2026,Primo semestre,1488,1896,107.0,2257,5771,,,0.056
+Tribunale,Centro,Firenze,Siena,2026,Primo semestre,1934,1775,116.0,1756,1810,,,0.065
+Tribunale,Nord-ovest,Genova,Genova,2026,Primo semestre,15677,14853,503.0,8086,8516,,,0.034
+Tribunale,Nord-ovest,Genova,Imperia,2026,Primo semestre,1658,1981,379.0,1924,4261,,,0.191
+Tribunale,Nord-ovest,Genova,La Spezia,2026,Primo semestre,1817,2127,265.0,2162,2170,,,0.125
+Tribunale,Nord-ovest,Genova,Massa,2026,Primo semestre,1808,2014,205.0,2414,2322,,,0.102
+Tribunale,Nord-ovest,Genova,Savona,2026,Primo semestre,1318,1285,13.0,2731,3078,,,0.01
+Tribunale,Sud,L'Aquila,Avezzano,2026,Primo semestre,1911,2559,522.0,837,3937,,,0.204
+Tribunale,Sud,L'Aquila,Chieti,2026,Primo semestre,1484,1696,48.0,1533,2380,,,0.028
+Tribunale,Sud,L'Aquila,Lanciano,2026,Primo semestre,857,1006,32.0,847,1308,,,0.032
+Tribunale,Sud,L'Aquila,L'Aquila,2026,Primo semestre,3232,5274,465.0,1182,1858,,,0.088
+Tribunale,Sud,L'Aquila,Pescara,2026,Primo semestre,2353,3798,305.0,3756,2997,,,0.08
+Tribunale,Sud,L'Aquila,Sulmona,2026,Primo semestre,733,1212,71.0,382,2425,,,0.059
+Tribunale,Sud,L'Aquila,Teramo,2026,Primo semestre,2798,5897,1271.0,3042,3601,,,0.216
+Tribunale,Sud,L'Aquila,Vasto,2026,Primo semestre,1056,1057,103.0,821,816,,,0.097
+Tribunale,Sud,Lecce,Brindisi,2026,Primo semestre,6656,10827,1945.0,3087,4483,,,0.18
+Tribunale,Sud,Lecce,Lecce,2026,Primo semestre,18343,22003,2541.0,5833,8214,,,0.115
+Tribunale,Sud,Lecce,Taranto,2026,Primo semestre,10781,14646,1179.0,5808,19182,,,0.08
+Tribunale,Sud,Messina,Barcellona Pozzo Di Gotto,2026,Primo semestre,2084,4148,497.0,1808,1898,,,0.12
+Tribunale,Sud,Messina,Messina,2026,Primo semestre,6238,16855,5998.0,3018,4284,,,0.356
+Tribunale,Sud,Messina,Patti,2026,Primo semestre,4016,7147,1172.0,1218,1368,,,0.164
+Tribunale,Nord-ovest,Milano,Busto Arsizio,2026,Primo semestre,2135,3080,137.0,5450,12615,,,0.044
+Tribunale,Nord-ovest,Milano,Como,2026,Primo semestre,1611,3999,319.0,2680,9369,,,0.08
+Tribunale,Nord-ovest,Milano,Lecco,2026,Primo semestre,870,1173,85.0,2218,1108,,,0.072
+Tribunale,Nord-ovest,Milano,Lodi,2026,Primo semestre,841,1772,158.0,3362,1935,,,0.089
+Tribunale,Nord-ovest,Milano,Milano,2026,Primo semestre,20056,48174,3498.0,16812,23546,,,0.073
+Tribunale,Nord-ovest,Milano,Monza,2026,Primo semestre,3981,6006,320.0,5235,6945,,,0.053
+Tribunale,Nord-ovest,Milano,Pavia,2026,Primo semestre,2291,3060,385.0,4373,4822,,,0.126
+Tribunale,Nord-ovest,Milano,Sondrio,2026,Primo semestre,369,883,103.0,867,842,,,0.117
+Tribunale,Nord-ovest,Milano,Varese,2026,Primo semestre,1305,2760,300.0,1690,7673,,,0.109
+Tribunale,Sud,Napoli,Avellino,2026,Primo semestre,5958,6271,1005.0,3932,3367,,,0.16
+Tribunale,Sud,Napoli,Benevento,2026,Primo semestre,4696,6964,1070.0,4909,3729,,,0.154
+Tribunale,Sud,Napoli,Napoli,2026,Primo semestre,45437,44654,4017.0,19072,27304,,,0.09
+Tribunale,Sud,Napoli,Napoli Nord,2026,Primo semestre,13856,19706,1036.0,12024,16667,,,0.053
+Tribunale,Sud,Napoli,Nola,2026,Primo semestre,10838,18107,2880.0,4661,5501,,,0.159
+Tribunale,Sud,Napoli,Santa Maria Capua Vetere,2026,Primo semestre,12475,20651,5629.0,6145,12262,,,0.273
+Tribunale,Sud,Napoli,Torre Annunziata,2026,Primo semestre,8619,10926,1117.0,3959,4761,,,0.102
+Tribunale,Sud,Palermo,Agrigento,2026,Primo semestre,5488,7307,855.0,2605,3193,,,0.117
+Tribunale,Sud,Palermo,Marsala,2026,Primo semestre,2516,2128,39.0,2349,2118,,,0.018
+Tribunale,Sud,Palermo,Palermo,2026,Primo semestre,20614,28165,1286.0,11886,21737,,,0.046
+Tribunale,Sud,Palermo,Sciacca,2026,Primo semestre,1787,2571,292.0,811,1942,,,0.114
+Tribunale,Sud,Palermo,Termini Imerese,2026,Primo semestre,6614,8127,1266.0,2136,2872,,,0.156
+Tribunale,Sud,Palermo,Trapani,2026,Primo semestre,2095,2379,62.0,2536,2945,,,0.026
+Tribunale,Centro,Perugia,Perugia,2026,Primo semestre,3734,5662,1051.0,3373,6536,,,0.186
+Tribunale,Centro,Perugia,Spoleto,2026,Primo semestre,823,2234,333.0,1350,2255,,,0.149
+Tribunale,Centro,Perugia,Terni,2026,Primo semestre,1394,2052,121.0,2076,1623,,,0.059
+Tribunale,Sud,Potenza,Lagonegro,2026,Primo semestre,2909,4236,2032.0,2092,2682,,,0.48
+Tribunale,Sud,Potenza,Matera,2026,Primo semestre,1747,3070,427.0,1610,2657,,,0.139
+Tribunale,Sud,Potenza,Potenza,2026,Primo semestre,4730,12058,2802.0,2820,4029,,,0.232
+Tribunale,Sud,Reggio Calabria,Locri,2026,Primo semestre,4837,3642,270.0,1371,2141,,,0.074
+Tribunale,Sud,Reggio Calabria,Palmi,2026,Primo semestre,2980,2704,146.0,1533,4094,,,0.054
+Tribunale,Sud,Reggio Calabria,Reggio Calabria,2026,Primo semestre,6253,8895,1083.0,3090,4221,,,0.122
+Tribunale,Centro,Roma,Cassino,2026,Primo semestre,5138,7340,1587.0,3295,5580,,,0.216
+Tribunale,Centro,Roma,Civitavecchia,2026,Primo semestre,3845,4606,494.0,3200,7425,,,0.107
+Tribunale,Centro,Roma,Frosinone,2026,Primo semestre,4645,6190,720.0,2009,3554,,,0.116
+Tribunale,Centro,Roma,Latina,2026,Primo semestre,5139,11080,1743.0,3907,14807,,,0.157
+Tribunale,Centro,Roma,Rieti,2026,Primo semestre,943,3175,610.0,1355,2529,,,0.192
+Tribunale,Centro,Roma,Roma,2026,Primo semestre,46184,85124,12986.0,24566,41566,,,0.153
+Tribunale,Centro,Roma,Tivoli,2026,Primo semestre,6404,10112,1818.0,3591,8297,,,0.18
+Tribunale,Centro,Roma,Velletri,2026,Primo semestre,7893,14468,1815.0,5136,10859,,,0.125
+Tribunale,Centro,Roma,Viterbo,2026,Primo semestre,1829,3341,391.0,2386,6100,,,0.117
+Tribunale,Sud,Salerno,Nocera Inferiore,2026,Primo semestre,5940,12552,4760.0,3167,6384,,,0.379
+Tribunale,Sud,Salerno,Salerno,2026,Primo semestre,9416,17768,4552.0,6285,8862,,,0.256
+Tribunale,Sud,Salerno,Vallo Della Lucania,2026,Primo semestre,1822,9089,5438.0,1961,3667,,,0.598
+Tribunale,Nord-ovest,Torino,Alessandria,2026,Primo semestre,1262,2081,146.0,2354,7327,,,0.07
+Tribunale,Nord-ovest,Torino,Aosta,2026,Primo semestre,438,641,60.0,832,2041,,,0.094
+Tribunale,Nord-ovest,Torino,Asti,2026,Primo semestre,1576,2351,172.0,2167,2675,,,0.073
+Tribunale,Nord-ovest,Torino,Biella,2026,Primo semestre,733,1258,176.0,1336,1978,,,0.14
+Tribunale,Nord-ovest,Torino,Cuneo,2026,Primo semestre,1511,2330,213.0,2355,3006,,,0.091
+Tribunale,Nord-ovest,Torino,Ivrea,2026,Primo semestre,1977,2873,182.0,2954,6098,,,0.063
+Tribunale,Nord-ovest,Torino,Novara,2026,Primo semestre,986,3085,399.0,2010,1642,,,0.129
+Tribunale,Nord-ovest,Torino,Torino,2026,Primo semestre,18069,23776,686.0,11619,11594,,,0.029
+Tribunale,Nord-ovest,Torino,Verbania,2026,Primo semestre,882,1058,137.0,1154,1500,,,0.129
+Tribunale,Nord-ovest,Torino,Vercelli,2026,Primo semestre,780,996,49.0,1506,1188,,,0.049
+Tribunale,Nord-est,Trento,Bolzano,2026,Primo semestre,1309,2046,117.0,5286,4933,,,0.057
+Tribunale,Nord-est,Trento,Rovereto,2026,Primo semestre,331,415,54.0,765,1055,,,0.13
+Tribunale,Nord-est,Trento,Trento,2026,Primo semestre,1884,2371,258.0,2810,4969,,,0.109
+Tribunale,Nord-est,Trieste,Gorizia,2026,Primo semestre,629,737,57.0,1439,2290,,,0.077
+Tribunale,Nord-est,Trieste,Pordenone,2026,Primo semestre,888,2090,98.0,1710,4583,,,0.047
+Tribunale,Nord-est,Trieste,Trieste,2026,Primo semestre,4152,13599,1041.0,2807,1845,,,0.077
+Tribunale,Nord-est,Trieste,Udine,2026,Primo semestre,1357,2018,124.0,4096,2819,,,0.061
+Tribunale,Nord-est,Venezia,Belluno,2026,Primo semestre,568,866,180.0,826,1411,,,0.208
+Tribunale,Nord-est,Venezia,Padova,2026,Primo semestre,3870,4514,296.0,5042,4333,,,0.066
+Tribunale,Nord-est,Venezia,Rovigo,2026,Primo semestre,1240,1098,29.0,1879,2268,,,0.026
+Tribunale,Nord-est,Venezia,Treviso,2026,Primo semestre,2708,5336,449.0,5203,7069,,,0.084
+Tribunale,Nord-est,Venezia,Venezia,2026,Primo semestre,19985,38347,888.0,5585,20721,,,0.023
+Tribunale,Nord-est,Venezia,Verona,2026,Primo semestre,3236,5418,558.0,5349,8873,,,0.103
+Tribunale,Nord-est,Venezia,Vicenza,2026,Primo semestre,2602,4271,366.0,4810,5850,,,0.086
+Corte d'appello,Centro,Ancona,Ancona,2026,Primo semestre,1431,1777,116.0,845,1757,,,0.065
+Corte d'appello,Sud,Bari,Bari,2026,Primo semestre,2668,5135,986.0,2973,3643,,,0.192
+Corte d'appello,Nord-est,Bologna,Bologna,2026,Primo semestre,3259,4554,920.0,2815,8960,,,0.202
+Corte d'appello,Nord-ovest,Brescia,Brescia,2026,Primo semestre,1227,2563,545.0,941,1479,,,0.213
+Corte d'appello,Sud,Cagliari,Cagliari,2026,Primo semestre,886,1533,418.0,474,1080,,,0.273
+Corte d'appello,Sud,Cagliari,Sassari,2026,Primo semestre,635,973,177.0,496,798,,,0.182
+Corte d'appello,Sud,Caltanissetta,Caltanissetta,2026,Primo semestre,728,1409,306.0,530,645,,,0.217
+Corte d'appello,Sud,Campobasso,Campobasso,2026,Primo semestre,586,1275,486.0,259,348,,,0.381
+Corte d'appello,Sud,Catania,Catania,2026,Primo semestre,2430,4755,700.0,3266,12721,,,0.147
+Corte d'appello,Sud,Catanzaro,Catanzaro,2026,Primo semestre,3144,10223,4190.0,1978,4999,,,0.41
+Corte d'appello,Centro,Firenze,Firenze,2026,Primo semestre,4074,5730,983.0,2532,14669,,,0.172
+Corte d'appello,Nord-ovest,Genova,Genova,2026,Primo semestre,1164,1525,86.0,1402,6725,,,0.056
+Corte d'appello,Sud,L'Aquila,L'Aquila,2026,Primo semestre,1415,2109,106.0,1349,2456,,,0.05
+Corte d'appello,Sud,Lecce,Lecce,2026,Primo semestre,1867,4117,800.0,1412,4825,,,0.194
+Corte d'appello,Sud,Lecce,Taranto,2026,Primo semestre,648,1988,575.0,506,722,,,0.289
+Corte d'appello,Sud,Messina,Messina,2026,Primo semestre,1721,3408,729.0,930,1211,,,0.214
+Corte d'appello,Nord-ovest,Milano,Milano,2026,Primo semestre,3669,3823,110.0,4097,2866,,,0.029
+Corte d'appello,Sud,Napoli,Napoli,2026,Primo semestre,10721,20662,7021.0,7898,18235,,,0.34
+Corte d'appello,Sud,Palermo,Palermo,2026,Primo semestre,3618,9583,3907.0,3390,7209,,,0.408
+Corte d'appello,Centro,Perugia,Perugia,2026,Primo semestre,954,1421,149.0,588,2477,,,0.105
+Corte d'appello,Sud,Potenza,Potenza,2026,Primo semestre,1103,3317,1252.0,462,1742,,,0.377
+Corte d'appello,Sud,Reggio Calabria,Reggio Calabria,2026,Primo semestre,1556,4091,1454.0,2006,1874,,,0.355
+Corte d'appello,Centro,Roma,Roma,2026,Primo semestre,11166,25174,10959.0,6998,30807,,,0.435
+Corte d'appello,Sud,Salerno,Salerno,2026,Primo semestre,1968,4309,754.0,753,826,,,0.175
+Corte d'appello,Nord-ovest,Torino,Torino,2026,Primo semestre,2302,2595,220.0,2527,2515,,,0.085
+Corte d'appello,Nord-est,Trento,Trento,2026,Primo semestre,246,289,16.0,158,403,,,0.055
+Corte d'appello,Nord-est,Trento,Bolzano,2026,Primo semestre,139,378,59.0,77,75,,,0.156
+Corte d'appello,Nord-est,Trieste,Trieste,2026,Primo semestre,379,841,28.0,788,1897,,,0.033
+Corte d'appello,Nord-est,Venezia,Venezia,2026,Primo semestre,2877,3679,353.0,1665,6507,,,0.096

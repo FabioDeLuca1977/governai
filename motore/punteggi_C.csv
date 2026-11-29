@@ -416,7 +416,7 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C1,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
 07-C1,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
 07-C1,FUT,0,1,1,M,no,Riduce l'arretrato che altrimenti si trasferisce al futuro
-07-C1,EQU,1,1,1,M,no,Tempi più brevi soprattutto al Sud; contributo unificato progressivo per i grandi litiganti
+07-C1,EQU,1,2,2,M,no,Personale assegnato in base alle cause oltre i termini Pinto per abitante: punta esplicitamente sul divario del Mezzogiorno
 07-C1,SIC,0,0,0,M,no,Triage solo organizzativo con controllo umano; nessun effetto rilevante sulla sicurezza
 07-C1,CIT,0,0,0,M,no,Nessun effetto rilevante su partecipazione o reciprocità
 07-C2,RIS,2,3,3,A,no,"Riduce sovraffollamento e condizioni degradanti, attua la funzione rieducativa (art. 27 Cost., art. 3 CEDU)"
@@ -426,7 +426,7 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C2,APC,0,0,1,B,no,Lavoro e formazione delle persone detenute favoriscono il reinserimento
 07-C2,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
 07-C2,FUT,0,1,1,M,no,Meno persone detenute e meno recidiva riducono costi futuri
-07-C2,EQU,1,1,1,M,no,Misure alternative accessibili anche a chi non ha domicilio grazie alle case di reinserimento
+07-C2,EQU,1,2,2,M,no,Metà dei posti nelle case di reinserimento a chi non ha casa e dati per cittadinanza: misure alternative anche per i più esclusi
 07-C2,SIC,0,1,2,M,no,Meno recidiva con controlli mirati e decisi dal giudice; rischio di singoli eventi gravi nel breve
 07-C2,CIT,1,1,2,M,no,Pena scontata lavorando sul territorio: responsabilità e reciprocità verso la comunità
 07-C3,RIS,1,1,2,B,no,"Asilo in tempi certi con garanzie, tutori per minori, monitoraggio dei centri; intensità delle scelte resta politica"
@@ -979,3 +979,13 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 09-C13,EQU,0,0,1,M,no,Aiuta chi paga di più per meno servizi; diagnosi anche ai Comuni sottofinanziati e premio escluso da fondi perequativi e sicurezza
 09-C13,SIC,0,0,0,A,no,Polizia locale marginale e premio escluso dai contributi per la sicurezza; nessun effetto rilevante sulla sicurezza
 09-C13,CIT,0,1,1,M,no,Piano scelto e votato dal consiglio comunale e risultati pubblici rendono gli amministratori responsabili; nessuna consultazione diretta dei cittadini
+07-C8,RIS,2,2,2,M,no,"Diritto di difesa per chi è appena sopra la soglia e verifica a 30 giorni contro custodie senza carcere finale (artt. 13, 24, 27 Cost.)"
+07-C8,FID,1,2,2,M,no,"Tempi per tribunale pubblici, difensori pagati in 30-60 giorni, sui magistrati decide il CSM con criteri tabellari; circoscrizioni solo per legge"
+07-C8,INN,0,1,1,M,no,"Gestione associata e udienze da remoto rendono più efficienti i tribunali piccoli; effetto organizzativo, non tecnologico"
+07-C8,BEN,1,1,1,M,no,"Famiglie e ceto medio pagano al massimo metà dell'avvocato, cause più rapide nei tribunali lenti, meno detenzioni inutili; avvocati con tariffe ridotte"
+07-C8,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+07-C8,BPA,0,0,0,A,no,"Sedi dei tribunali piccoli restano aperte; nessun effetto rilevante su patrimonio, paesaggio o accoglienza"
+07-C8,FUT,0,0,1,M,no,"Indennizzi Pinto evitati non contati; fondo speciale alimentato da riordino delle spese fiscali incerto, con monitoraggio se le domande superano la stima"
+07-C8,EQU,1,2,2,M,no,"Colpisce le disuguaglianze per reddito, famiglia e territorio: aiuto parziale, soglia familiare, Mezzogiorno e stranieri più spesso in custodia"
+07-C8,SIC,0,0,0,M,no,"Verifica della custodia non automatica, con esigenze cautelari ed eccezioni dell'art. 275 mantenute; rischio residuo se i braccialetti mancano"
+07-C8,CIT,0,1,1,B,no,Più persone possono far valere i propri diritti anche in mediazione; nessun coinvolgimento diretto della cittadinanza

@@ -416,7 +416,7 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C1,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
 07-C1,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
 07-C1,FUT,0,1,1,M,no,Riduce l arretrato trasferito al futuro; copertura con contributo unificato sui litiganti seriali
-07-C1,EQU,1,1,1,M,no,"Personale ai tribunali più lenti, spesso al Sud; chi non può sostenere processi lunghi ne beneficia di più"
+07-C1,EQU,1,2,2,M,no,"Personale assegnato per cause oltre i termini Pinto per abitante, soprattutto nel Mezzogiorno: punta in modo esplicito sul divario territoriale"
 07-C1,SIC,1,1,1,M,no,"Processi più rapidi rafforzano la certezza della pena; algoritmo registrato, auditato e senza decisione automatica"
 07-C1,CIT,0,1,1,B,no,Tempi certi favoriscono il rispetto delle regole; effetto civico indiretto
 07-C2,RIS,2,2,2,M,no,"Riduce il sovraffollamento al 128,8%, in attuazione degli artt. 27 Cost. e 3 CEDU"
@@ -426,7 +426,7 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C2,APC,0,1,1,B,no,Lavoro e reinserimento aumentano competenze delle persone detenute a basso rischio
 07-C2,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
 07-C2,FUT,0,1,1,M,no,Parziale autofinanziamento con meno presenze a 180 euro al giorno e meno condanne CEDU
-07-C2,EQU,1,1,1,M,no,Persone detenute in larga parte povere e straniere; l'accesso alle misure alternative non dipende più dalle risorse personali
+07-C2,EQU,1,2,2,M,no,"Metà dei posti a chi ha diritto a una misura alternativa ma non ha casa, spesso poveri e stranieri; dati per cittadinanza rendono visibile il divario"
 07-C2,SIC,0,1,1,M,no,"Esclusi i reati 4-bis, valutazione del rischio e braccialetti: recidiva attesa minore, rischio mediatico iniziale"
 07-C2,CIT,1,2,2,M,no,Lavoro e reinserimento nella comunità: la pena diventa responsabilità attiva e reciproca
 07-C3,RIS,1,1,1,M,no,"Asilo in sei mesi con garanzie, tutori per i minori e accoglienza diffusa; i rimpatri restano un tema delicato"
@@ -979,3 +979,13 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 09-C13,EQU,0,0,1,B,no,Aiuta chi paga di più per meno servizi; diagnosi aperta ai Comuni sottofinanziati e premio escluso da perequazione e squilibri territoriali
 09-C13,SIC,0,0,0,M,no,Polizia locale tocca una quota minima dell'eccesso e i bandi per la sicurezza sono esclusi dal premio; nessun effetto rilevante
 09-C13,CIT,0,1,1,M,no,Piano votato dal consiglio nel DUP e risultati annuali pubblici permettono ai cittadini di chiedere conto; nessuna partecipazione diretta prevista
+07-C8,RIS,1,2,2,M,no,"Diritto di difesa (art. 24) per chi sta appena sopra la soglia, tutela di minorenni e verifica a 30 giorni della custodia (art. 13): meno carcere ingiusto"
+07-C8,FID,1,2,2,M,no,"Cruscotto trimestrale, avvocati pagati in 30-60 giorni, competenze sui magistrati lasciate al CSM con criteri tabellari: più fiducia senza toccare l'indipendenza"
+07-C8,INN,0,1,1,M,no,"Gestione associata, udienze a distanza e applicazioni da remoto rendono più snelli i tribunali piccoli; effetto da verificare a tre anni"
+07-C8,BEN,0,1,1,M,no,"Famiglie e ceto medio pagano al massimo metà dell'avvocato, cause più rapide al Sud, meno giorni di custodia inutile; benefici concreti ma limitati"
+07-C8,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+07-C8,BPA,0,0,0,M,no,Le sedi dei tribunali piccoli restano aperte per udienze e sportello; nessun effetto rilevante su patrimonio e accoglienza
+07-C8,FUT,0,0,1,B,no,"Costo permanente sul fondo speciale alimentato dal riordino delle spese fiscali, con monitoraggio degli scostamenti; risparmi Pinto e carcere non contati"
+07-C8,EQU,1,2,2,M,no,"Soglia per familiare, aiuto parziale a scaglioni, priorità ai tribunali del Mezzogiorno e meno custodia per poveri e stranieri: riduce divari di reddito e territorio"
+07-C8,SIC,0,0,0,M,no,"Verifica della custodia non automatica, restano esigenze cautelari ed eccezioni dell'art. 275; appelli più rapidi; effetto netto trascurabile"
+07-C8,CIT,0,1,1,B,no,Patrocinio automatico in mediazione favorisce soluzioni concordate; giustizia accessibile rafforza la fiducia nel far valere i propri diritti

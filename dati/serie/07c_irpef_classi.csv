@@ -1,0 +1,12 @@
+classe_reddito_complessivo,da,a,contribuenti,quota_pct
+minore o uguale a zero euro,0.0,0.0,1148,0.0
+da 0 a 10000 euro,0.0,10000.0,9651067,22.5
+da 10000 a 15000 euro,10000.0,15000.0,4592562,10.7
+da 15000 a 26000 euro,15000.0,26000.0,11444522,26.7
+da 26000 a 55000 euro,26000.0,55000.0,13319590,31.1
+da 55000 a 75000 euro,55000.0,75000.0,1239137,2.9
+da 75000 a 120000 euro,75000.0,120000.0,932493,2.2
+oltre 120000 euro,120000.0,,372385,0.9
+"STIMA: sotto la soglia del patrocinio (13.659,64; interpolazione lineare)",,,13013639,30.4
+"STIMA: fascia media esclusa (da 13.659,64 a 26.000)",,,12675659,29.6
+Totale contribuenti,,,42837963,100.0

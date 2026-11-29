@@ -416,7 +416,7 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C1,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
 07-C1,BPA,0,0,0,A,no,Nessun effetto su patrimonio o accoglienza
 07-C1,FUT,0,1,1,M,no,Riduce l'arretrato trasferito al futuro; copertura con risparmi Pinto e contributo unificato
-07-C1,EQU,1,1,2,M,no,Benefici maggiori al Sud con tempi più lunghi; contributo unificato progressivo per litiganti seriali
+07-C1,EQU,1,2,2,M,no,Personale assegnato in base alle cause oltre i termini Pinto per abitante: punta esplicitamente sul divario del Mezzogiorno
 07-C1,SIC,0,1,1,B,no,Giustizia più rapida aumenta la certezza della sanzione; AI solo organizzativa
 07-C1,CIT,0,0,1,B,no,Effetto indiretto sul rispetto delle regole
 07-C2,RIS,2,2,2,M,no,Riduce il sovraffollamento contrario all'art. 27 Cost. e all'art. 3 CEDU
@@ -426,7 +426,7 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C2,APC,0,1,1,B,no,Lavoro e formazione per persone detenute favoriscono il reinserimento
 07-C2,BPA,0,0,0,A,no,Nessun effetto su patrimonio o accoglienza
 07-C2,FUT,0,1,1,B,no,Parziale autofinanziamento con meno presenze (180 euro al giorno) e meno risarcimenti
-07-C2,EQU,0,1,1,B,no,"Persone detenute a basso rischio, spesso povere, accedono a misure oggi più accessibili a chi ha risorse"
+07-C2,EQU,0,1,2,M,no,Metà dei posti nelle case di reinserimento a chi non ha domicilio e dati per cittadinanza: alternative al carcere anche per poveri e stranieri
 07-C2,SIC,0,1,2,M,no,Meno recidiva con controllo mirato sul territorio; rischio percepito nel breve
 07-C2,CIT,1,1,2,M,no,Lavoro e reinserimento: responsabilità attiva del condannato verso la comunità
 07-C3,RIS,1,1,1,M,no,"Garanzie d'asilo, tutela dei minori e monitoraggio del Garante; intensità lasciata alla politica"
@@ -979,3 +979,13 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 09-C13,EQU,0,0,1,B,no,"Premio limitato al 10% ed escluso da sicurezza, perequazione e Fondo di solidarietà; diagnosi anche per Comuni sottofinanziati può correggere lo standard"
 09-C13,SIC,0,0,0,A,no,"Bandi per la sicurezza delle persone esclusi dal premio, prestazioni non ridotte; nessun effetto su sicurezza o sorveglianza"
 09-C13,CIT,0,1,1,M,no,Il consiglio comunale sceglie se e come adottare il piano e i cittadini vedono risultati e scostamenti; nessuna partecipazione diretta prevista
+07-C8,RIS,1,2,2,M,no,"Diritto di difesa anche per il ceto medio e meno custodia in carcere per chi avrà pena sospesa, con esigenze cautelari sempre valutate dal giudice"
+07-C8,FID,1,1,2,M,no,"Trasparenza trimestrale, difensori pagati entro 60 giorni; sui magistrati decide il CSM con criteri predeterminati, circoscrizioni solo per legge"
+07-C8,INN,0,0,1,M,no,Udienze a distanza e gestione condivisa di cancellerie e servizi; innovazione organizzativa modesta
+07-C8,BEN,0,1,1,M,no,Famiglie e ceto medio possono difendersi in giudizio e le cause al Sud si accorciano; benefici concreti ma su platee limitate
+07-C8,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+07-C8,BPA,0,0,0,B,no,Le sedi dei tribunali piccoli restano aperte; nessun effetto apprezzabile su patrimonio o aree interne
+07-C8,FUT,0,1,1,M,no,Meno arretrato e meno indennizzi Pinto; copertura sul fondo speciale con riordino delle spese fiscali e monitoraggio degli scostamenti
+07-C8,EQU,1,2,2,M,no,Riduce insieme il divario di reddito (patrocinio parziale e soglia familiare) e quello territoriale nei tempi; giova a stranieri e poveri in custodia
+07-C8,SIC,0,0,0,M,no,"Sostituzione della custodia non automatica, con eccezioni di legge ed esigenze cautelari; appelli più rapidi; rischi e benefici si compensano"
+07-C8,CIT,0,0,1,B,no,Aiuto in mediazione e cruscotto pubblico per tribunale rafforzano il rispetto delle regole; effetto civico indiretto
