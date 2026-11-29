@@ -148,6 +148,8 @@ Gli indennizzi non sono contati come costo per lo Stato: sono pagati dai bilanci
 2. Il personale tecnico lavora in pool regionali che, con una convenzione, fanno da stazione appaltante qualificata e da presidio cyber per i comuni aderenti. L'adesione è volontaria e il presidio cyber è il braccio territoriale di 07-C6.
 3. **Il costo è coperto senza nuovi fondi**: una quota delle assunzioni già autorizzate per turnover va al personale tecnico invece che a profili generici, e i pool sostituiscono le consulenze esterne.
 
+**Quanto vale una progettazione migliore (stima GovernAI, non è una copertura).** Nelle 24.771 opere pubbliche concluse con una sola gara e dati coerenti, il 23,8% costa alla fine più del 5% oltre l'aggiudicazione e il 12,6% supera perfino la base d'asta: le modifiche in corso d'opera aggiungono il 6,8% all'aggiudicato e si riprendono un quarto dei ribassi di gara. Un terzo delle opere tra 100.000 euro e 5 milioni finisce i lavori con oltre un mese di ritardo (OpenBDAP-RGS, Monitoraggio Opere Pubbliche; calcolo `dati/script/09f_opere_scostamenti.py`, ricerca `benchmark/opere_scostamenti.md`). Sui lavori fino a 10 milioni, circa 29 miliardi l'anno, sono circa 1,8 miliardi pagati in più: evitarne un quarto con progetti fatti meglio vale circa 0,45 mld l'anno, la metà circa 0,9 mld, per tutti gli enti che appaltano. Non tutte le varianti sono sprechi: molte nascono da imprevisti veri.
+
 | Variante | Contenuto | Costo a regime | Intensità | Fondo |
 |---|---|---|---|---|
 | PIENA | 8.000 unità di personale tecnico entro il 2031 in tutte le regioni | 0,55 (2031) | 1 | RIALLOCAZIONE (R09-1 0,45 + R09-2 0,1) |
