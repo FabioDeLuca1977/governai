@@ -350,7 +350,7 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 05-C6,SIC,0,1,1,M,no,Dati in UE e nessun addestramento sui dati delle studentesse e degli studenti; educa a difendersi dai rischi digitali
 05-C6,CIT,1,2,2,M,no,Alfabetizzazione critica all'AI nell'educazione civica: cittadine e cittadini più autonomi e capaci di giudicare
 06-C1,RIS,1,1,1,M,no,Rende esigibile il diritto alle cure nei tempi massimi
-06-C1,FID,1,1,1,M,no,Agenda unica CUP con privato accreditato e monitoraggio pubblico Agenas
+06-C1,FID,1,2,2,M,no,"Indicatori non aggirabili con la classe P (rinuncia ISTAT, verifica oltre il 50%, rapporto intramoenia/pubblico) e sospensione dell'intramoenia rendono credibile il monitoraggio"
 06-C1,INN,0,1,1,B,no,Agenda unica CUP e richiamo attivo migliorano l'organizzazione dei servizi
 06-C1,BEN,2,1,1,M,no,Effetto rapido su prestazioni fuori soglia; nel tempo dipende dal governo dell'appropriatezza
 06-C1,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
@@ -406,7 +406,7 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 06-C6,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
 06-C6,BPA,0,0,0,A,no,Nessun effetto su patrimonio o accoglienza
 06-C6,FUT,1,1,2,M,no,Saldo positivo per la finanza pubblica e meno cronicita' futura per il SSN
-06-C6,EQU,-1,0,1,M,no,Accise regressive nel breve; benefici sanitari maggiori per i redditi bassi nel lungo
+06-C6,EQU,-1,1,1,M,no,Accise regressive nel breve; fondo prevenzione ripartito sul divario negli screening con inviti e richiami raggiunge chi oggi resta escluso
 06-C6,SIC,0,0,0,A,no,Nessun effetto su sicurezza
 06-C6,CIT,-1,0,0,B,no,"Tassare i comportamenti ha una componente paternalistica, attenuata dal vincolo alla prevenzione"
 07-C1,RIS,1,1,2,M,no,Processi più brevi tutelano i diritti delle parti; la decisione resta sempre al giudice
@@ -999,3 +999,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C9,EQU,0,1,2,M,no,"Obiettivo esplicito di convergenza: nessun tribunale oltre il 50% sopra la mediana e aiuto automatico ai tribunali in rosso, soprattutto al Sud"
 07-C9,SIC,0,0,1,B,no,"Tempi certi anche nel penale; banca dati senza materie sensibili, divieto di profilare i giudici e parere del Garante evitano rischi per la privacy"
 07-C9,CIT,0,1,1,B,no,Cittadini e parti vedono i tempi del proprio tribunale e possono chiedere l'accelerazione; nessuna partecipazione diretta
+06-C11,RIS,1,2,2,M,no,"Cure di base per poveri, madri straniere e persone con disabilità che oggi rinunciano; diritto di non essere più contattati nella chiamata attiva"
+06-C11,FID,0,1,1,M,no,"Dentista nei LEA con intesa e finanziamento adeguato, esenzione ISEE che sostituisce le vecchie regole, tetto automatico; rischio di ISEE falsi"
+06-C11,INN,0,0,0,M,no,Chiamata attiva su dati sanitari è organizzativa; nessuna innovazione rilevante
+06-C11,BEN,1,1,2,M,no,"Meno rinunce al dentista e spese catastrofiche, più screening e controlli dei cronici; le accise pesano su chi consuma i prodotti tassati"
+06-C11,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+06-C11,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+06-C11,FUT,0,0,1,B,no,"Spesa permanente di 1,15 mld su accise con base in calo e riordino delle spese fiscali, ora monitorata; prevenzione riduce costi futuri"
+06-C11,EQU,2,2,2,M,no,"Mirata al quinto più povero, a stranieri e disabili; accise in parte regressive e salto netto alla soglia ISEE di 15.000 euro"
+06-C11,SIC,0,0,0,M,no,"Chiamata attiva con base di legge, valutazione d'impatto e parere del Garante; nessun effetto su sicurezza"
+06-C11,CIT,0,0,0,B,no,Il servizio cerca chi non viene ma non chiede reciprocità né coinvolge la cittadinanza; effetti civici trascurabili
+06-C12,RIS,1,1,2,M,no,"Diritto a cure sicure e LEA uguali in ogni Regione; scelta del luogo di cura libera, soglie con eccezioni per urgenze, isole e aree lontane"
+06-C12,FID,1,2,2,M,no,"Esiti per ospedale aperti con semaforo corretto per gravità, soglie anche per i privati, potere sostitutivo con procedura di legge e durata limitata"
+06-C12,INN,0,1,1,M,no,Reti oncologiche per volumi e gemellaggi tra équipe migliorano l'organizzazione delle cure
+06-C12,BEN,1,2,2,A,no,Chirurgia oncologica sopra soglia riduce mortalità e complicanze con evidenze solide; cure semplici più vicine nel Sud
+06-C12,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+06-C12,BPA,0,0,0,B,no,"Aree interne perdono piccoli reparti chirurgici ma conservano diagnosi e controlli, con eccezioni per aree lontane e isole minori"
+06-C12,FUT,0,1,1,M,no,Costo minimo dentro il fondo sanitario; esiti migliori e meno mobilità passiva riducono costi futuri
+06-C12,EQU,1,2,2,M,no,"Riduce i divari LEA e di qualità tra Nord e Sud; perdono entrate le Regioni attrattive e viaggia chi vive lontano, con rimborso"
+06-C12,SIC,0,0,0,M,no,Collegamento dei dati fatto dall'ISTAT con codici pseudonimi e garanzie privacy; nessun effetto su sicurezza
+06-C12,CIT,0,1,1,B,no,Semaforo sugli esiti rende i pazienti più informati e capaci di scegliere; nessuna partecipazione diretta

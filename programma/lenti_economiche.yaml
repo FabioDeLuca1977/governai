@@ -1615,6 +1615,46 @@ proposte:
       giudizio: neutra
       perche: La misura riorganizza il lavoro amministrativo in sanità e non ha effetti ambientali rilevanti.
     compromesso: 'Più agilità negli uffici e più personale per infermieri e Case della Comunità; pagano i giovani con meno concorsi amministrativi, mentre pazienti fragili non perdono nulla: linea rossa rispettata.'
+  06-C11:
+    keynesiana:
+      giudizio: favorevole
+      perche: Trasferisce reddito a famiglie che spendono quasi tutto ciò che ricevono e riduce le spese impreviste che le mettono in crisi; più cure dentistiche e meno rinunce sostengono anche il lavoro negli studi convenzionati.
+    austriaca:
+      giudizio: contraria
+      perche: Allarga i LEA e le esenzioni con una spesa pubblica di oltre un miliardo e aumenta la domanda di cure a prezzo quasi zero; meglio ridurre ticket e burocrazia con più concorrenza tra erogatori che con nuove prestazioni garantite.
+    istituzionale:
+      giudizio: favorevole
+      perche: Lega l'esenzione al reddito invece che all'età, rende il tetto automatico tramite il Sistema Tessera Sanitaria e porta i servizi a chi oggi non arriva; regole più eque e verificabili.
+    comportamentale:
+      giudizio: favorevole
+      perche: La chiamata attiva supera l'inerzia e la vergogna di chi non si presenta, e un tetto annuo noto riduce l'ansia della spesa imprevista; le prove sui richiami negli screening sono solide.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La proposta riguarda l'accesso alle cure, con legami deboli con innovazione e produttività, salvo la salute di chi lavora.
+    ecologica:
+      giudizio: con riserve
+      perche: È pagata in parte con accise su fumo, alcol forte e bevande zuccherate, che riducono danni alla salute; ma più prestazioni significano anche più consumi sanitari.
+    compromesso: Lo Stato spende 1,15 miliardi l'anno; ne beneficiano soprattutto le famiglie con redditi bassi, che rinunciano meno alle cure e non si indebitano per il dentista, con il rischio che la domanda cresca più del previsto e che mancino dentisti convenzionati.
+  06-C12:
+    keynesiana:
+      giudizio: con riserve
+      perche: La spesa è piccola e non muove la domanda; riportare cure al Sud sposta reddito e lavoro sanitario verso le aree più deboli, ma le Regioni che oggi attraggono pazienti ne perdono altrettanto.
+    austriaca:
+      giudizio: con riserve
+      perche: Pubblicare gli esiti degli ospedali aiuta i pazienti a scegliere, ma accordi per frenare la mobilità limitano la concorrenza tra Regioni che oggi premia chi cura meglio.
+    istituzionale:
+      giudizio: favorevole
+      perche: Piani di recupero sui risultati e non solo sui conti, potere sostitutivo mirato alla funzione e soglie di volume sono regole che rendono esigibili i livelli essenziali su tutto il territorio.
+    comportamentale:
+      giudizio: favorevole
+      perche: Il semaforo sugli esiti al momento della prenotazione orienta le scelte quando conta; il viaggio rimborsato toglie la barriera che spinge a operarsi vicino a casa anche dove si fa peggio.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Concentrare la chirurgia complessa in centri con più casi accelera l'apprendimento e l'adozione di tecniche nuove, e la trasparenza sugli esiti spinge gli ospedali a migliorare.
+    ecologica:
+      giudizio: neutra
+      perche: L'effetto ambientale è marginale, con qualche viaggio in più per gli interventi complessi, meno spostamenti per le cure semplici riportate a casa.
+    compromesso: Lo Stato spende circa 50 milioni l'anno; ne beneficiano i pazienti oncologici e chi vive nelle Regioni più deboli, con il costo di distanze più lunghe per gli interventi complessi e di entrate più basse per le Regioni che oggi attraggono pazienti.
   09-C10:
     keynesiana:
       giudizio: favorevole

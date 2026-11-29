@@ -406,7 +406,7 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 06-C6,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
 06-C6,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
 06-C6,FUT,1,1,2,M,no,"Saldo positivo per la finanza pubblica e prevenzione delle croniche, leva di sostenibilita del SSN"
-06-C6,EQU,0,1,1,M,no,Gli screening nelle aree svantaggiate compensano in parte la regressività delle accise
+06-C6,EQU,1,1,2,M,no,"Fondo prevenzione ripartito sul divario negli screening, con inviti e richiamo: compensa più che in parte la regressività delle accise"
 06-C6,SIC,0,1,1,B,no,Vaccinazioni e prevenzione aumentano la resilienza alle crisi sanitarie
 06-C6,CIT,0,0,0,M,no,Nessun effetto rilevante su partecipazione o responsabilità civica
 07-C1,RIS,1,2,2,M,no,Tempi ragionevoli del processo (art. 111) tutelano i diritti; triage solo organizzativo e contestabile dalle parti
@@ -999,3 +999,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C9,EQU,1,2,2,M,no,Obiettivo esplicito di uguaglianza tra tribunali entro il 2031; 32 dei 37 tribunali in difficoltà sono nel Mezzogiorno e ricevono sostegno automatico
 07-C9,SIC,0,1,1,B,no,"Processi penali più rapidi rafforzano la certezza della pena; dati solo aggregati e anonimi, parere del Garante e nessuna profilazione"
 07-C9,CIT,0,1,1,B,no,La parte può chiedere tempi certi e i cittadini possono confrontare i tribunali con dati aperti; nessuna partecipazione diretta
+06-C11,RIS,1,2,2,M,no,Cure dentistiche e percorsi per disabilità e madri straniere tutelano la dignità di chi rinuncia; diritto di non essere più contattati nella chiamata attiva
+06-C11,FID,0,1,1,M,no,"Esenzione ISEE unica al posto delle regole per età e reddito, LEA con procedura d'intesa e chiamata attiva con base di legge: regole più chiare"
+06-C11,INN,0,0,0,M,no,Chiamata attiva dei cronici è un miglioramento organizzativo che usa personale di 06-C2 e 06-C3; nessun effetto rilevante
+06-C11,BEN,1,2,2,M,no,Meno rinuncia al dentista e meno spese catastrofiche; più controlli per cronici e screening; il finanziamento con accise pesa su chi le paga
+06-C11,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+06-C11,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+06-C11,FUT,0,0,0,B,no,"Spesa permanente di 1,15 mld su accise in calo con i consumi e spese fiscali, con monitoraggio; prevenzione può ridurre costi futuri, senza deficit"
+06-C11,EQU,2,2,2,M,no,"Colpisce il divario di rinuncia di 5,5 volte tra quinti di reddito; in parte compensato dalla regressività delle accise usate come copertura"
+06-C11,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza; dati della chiamata attiva con valutazione d'impatto e parere del Garante
+06-C11,CIT,0,0,0,M,no,"Mediatori e inviti facilitano l'accesso, ma nessun effetto rilevante su partecipazione o responsabilità civica"
+06-C12,RIS,0,1,1,M,no,"Esiti migliori nei tumori; scelta del luogo di cura resta libera per le cure semplici, eccezioni per urgenze, isole e aree lontane, viaggio rimborsato"
+06-C12,FID,2,2,2,M,no,"Esiti per ospedale aperti con semaforo corretto per gravità, rapporto ISTAT sulle disuguaglianze; potere sostitutivo per legge, limitato a funzione e tre anni"
+06-C12,INN,0,1,1,M,no,"Riorganizzazione delle reti oncologiche, anche dei privati accreditati, e gemellaggi tra équipe migliorano la qualità; nessuna innovazione tecnologica rilevante"
+06-C12,BEN,1,2,2,M,no,Volumi più alti riducono la mortalità chirurgica oncologica (prove PNE solide); screening e LEA recuperati; ospedali piccoli perdono interventi
+06-C12,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+06-C12,BPA,0,0,0,M,no,"Cure semplici restano vicino a casa, interventi complessi si allontanano dalle aree interne con eccezioni; effetto netto sui territori trascurabile"
+06-C12,FUT,0,0,1,B,no,"Costo minimo riallocato nel fondo sanitario; cure più appropriate e meno mobilità riducono sprechi nel lungo, nessun risparmio contato"
+06-C12,EQU,1,2,2,M,no,"Punta sui LEA del Mezzogiorno, centri di riferimento al Sud e rientro della mobilità; le Regioni che attraggono perdono entrate gradualmente"
+06-C12,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza; dati collegati dall'ISTAT con codici pseudonimi e parere del Garante
+06-C12,CIT,0,1,1,B,no,Semaforo sugli esiti e dati aperti permettono ai pazienti di scegliere informati e chiedere conto alle Regioni

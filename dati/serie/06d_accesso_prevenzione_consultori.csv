@@ -1,0 +1,11 @@
+indicatore,valore,unita,periodo,fonte,url
+"screening mammografico 50-69 nei tempi, Italia",77,%,2024-2025,PASSI,https://www.epicentro.iss.it/passi/dati/ScreeningMammografico
+di cui dentro i programmi organizzati,57,%,2024-2025,PASSI,https://www.epicentro.iss.it/passi/dati/ScreeningMammografico
+"screening colon-retto 50-69, Nord",62,%,2023-2024,PASSI,https://www.epicentro.iss.it/passi/dati/ScreeningColorettale
+"screening colon-retto 50-69, Sud",30,%,2023-2024,PASSI,https://www.epicentro.iss.it/passi/dati/ScreeningColorettale
+"screening cervicale Calabria, senza difficoltà economiche",62,%,2023-2024,PASSI Calabria,https://www.epicentro.iss.it/passi/pdf2026/Lo%20screening%20cervicale%20in%20Calabria%20i%20dati%20del%20sistema%20di%20sorveglianza%20PASSI%202023-2024.pdf
+"screening cervicale Calabria, molte difficoltà economiche",37,%,2023-2024,PASSI Calabria,https://www.epicentro.iss.it/passi/pdf2026/Lo%20screening%20cervicale%20in%20Calabria%20i%20dati%20del%20sistema%20di%20sorveglianza%20PASSI%202023-2024.pdf
+"screening cervicale Calabria, italiane",59,%,2023-2024,PASSI Calabria,https://www.epicentro.iss.it/passi/pdf2026/Lo%20screening%20cervicale%20in%20Calabria%20i%20dati%20del%20sistema%20di%20sorveglianza%20PASSI%202023-2024.pdf
+"screening cervicale Calabria, straniere",36,%,2023-2024,PASSI Calabria,https://www.epicentro.iss.it/passi/pdf2026/Lo%20screening%20cervicale%20in%20Calabria%20i%20dati%20del%20sistema%20di%20sorveglianza%20PASSI%202023-2024.pdf
+"residenti per consultorio familiare, media nazionale",32325,residenti,2018-2019,ISS indagine consultori,https://www.epicentro.iss.it/consultori/indagine-2018-2019
+"residenti per consultorio, standard L. 34/1996",20000,residenti,norma,L. 34/1996,https://www.epicentro.iss.it/consultori/indagine-2018-2019

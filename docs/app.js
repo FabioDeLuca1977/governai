@@ -40,12 +40,12 @@
   const ESITO_GIUR = {
     compatibile: ["favorevole", "circle-check", "Compatibile"],
     condizionato: ["attenzione", "circle-alert", "Condizionato"],
-    richiede_notifica: ["attenzione", "circle-alert", "Richiede notifica"],
+    richiede_notifica: ["attenzione", "circle-alert", "Serve un passaggio prima"],
     incompatibile: ["critico", "octagon-x", "Incompatibile"],
   };
   // le stesse classi dette in parole semplici (testata e bilancio delle schede)
   const CLASSE_SEMPLICE = { "robusta": "Utile con quasi ogni peso dei valori", "dipendente dai valori": "Utile secondo i valori che contano di più", "in coda": "Utile solo con alcuni pesi dei valori", "sfavorevole": "Più costi che benefici" };
-  const GIUR_SEMPLICE = { compatibile: "In regola con Costituzione e UE", condizionato: "Si può fare, con condizioni giuridiche", richiede_notifica: "Va comunicata prima alla Commissione UE", incompatibile: "Una versione non è ammessa" };
+  const GIUR_SEMPLICE = { compatibile: "In regola con Costituzione e UE", condizionato: "Si può fare, con condizioni giuridiche", richiede_notifica: "Serve un passaggio prima: intesa con le Regioni o notifica alla Commissione UE", incompatibile: "Una versione non è ammessa" };
   const solidita = (r) => r >= 0.995 ? "resta nel programma in tutte le simulazioni" : r >= 0.9 ? "resta nel programma in quasi tutte le simulazioni" : `resta nel programma in ${Math.round(r * 100)} simulazioni su 100`;
   const GRAVITA_GIUR = { compatibile: 0, condizionato: 1, richiede_notifica: 1, incompatibile: 3 };
   const AMBITO = { FIS: "Fiscale", COS: "Costituzionale", UE: "Europeo" };
@@ -519,7 +519,7 @@
         <li><strong>Variante</strong>: <em>piena</em>, <em>essenziale</em> (ridotta), <em>pilota</em> (sperimentazione) o <em>zero</em> (solo regole, senza spesa).</li>
         <li><strong>Costo l'anno</strong>: stima GovernAI a regime, arrotondata.</li>
         <li><strong>Robustezza</strong>: in quante combinazioni di pesi tra i valori la proposta entra nel programma con questa variante. Per le misure inserite per <em>scelta politica</em> non si calcola: ci sono perché lo ha deciso chi guida il progetto.</li>
-        <li><strong>Controlli</strong>: l'esito peggiore dei controlli su Costituzione, diritto europeo e fisco. <em>Richiede notifica</em> = va comunicata alla Commissione europea come aiuto di Stato prima di partire; <em>condizionato</em> = compatibile se rispetta alcune condizioni.</li></ul></details>
+        <li><strong>Controlli</strong>: l'esito peggiore dei controlli su Costituzione, diritto europeo e fisco. <em>Serve un passaggio prima</em> = per il diritto europeo va comunicata alla Commissione come aiuto di Stato prima di partire; per la Costituzione serve un'intesa con le Regioni o un atto preliminare; <em>condizionato</em> = compatibile se rispetta alcune condizioni.</li></ul></details>
       <p class="nota" id="f-conta" role="status" aria-live="polite"></p>
       <div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Proposta</th><th>Classe</th><th>Variante</th><th class="num">Costo l'anno</th><th>Robustezza</th><th>Controlli</th></tr></thead><tbody id="f-corpo"></tbody></table></div>`;
   }

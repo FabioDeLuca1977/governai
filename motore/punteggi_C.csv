@@ -406,7 +406,7 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 06-C6,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
 06-C6,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
 06-C6,FUT,1,1,2,M,no,Saldo positivo per la finanza pubblica e prevenzione che riduce costi futuri
-06-C6,EQU,-1,0,1,M,no,"Accise regressive nel breve; benefici sanitari progressivi nel lungo, compensazioni solo enunciate"
+06-C6,EQU,-1,1,1,M,no,"Accise regressive nel breve; fondo prevenzione ripartito sul divario negli screening, con inviti e richiamo, compensa prima chi è più indietro"
 06-C6,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
 06-C6,CIT,-1,0,0,M,no,"Accise sui consumi hanno una componente paternalistica, attenuata da gradualità e riformulazione"
 07-C1,RIS,1,1,2,M,no,Tempi ragionevoli del processo come diritto; AI solo organizzativa con decisione del giudice
@@ -999,3 +999,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C9,EQU,1,2,2,M,no,Obiettivo esplicito di uguaglianza tra tribunali: 32 dei 37 uffici in difficoltà sono al Sud e ricevono aiuto automatico
 07-C9,SIC,0,0,0,M,no,"Penale aperto solo se definitivo e anonimo, esclusi reati sessuali, divieto di profilare i giudici, parere del Garante; effetto netto trascurabile"
 07-C9,CIT,0,1,1,M,no,Dati aperti e richiesta di accelerazione rendono cittadini e imprese parte attiva; nessun coinvolgimento nel fissare le soglie
+06-C11,RIS,1,2,2,M,no,"Cure di base per chi ha poco, madri straniere e persone con disabilità; chiamata attiva con diritto di non essere più contattati"
+06-C11,FID,0,1,1,M,no,Esenzione ISEE e tetto calcolati in automatico sostituiscono regole frammentate; LEA aggiornati con l'intesa; rischio di ISEE falsi
+06-C11,INN,0,1,1,M,no,"Medicina d'iniziativa con i dati del Fascicolo sanitario; innovazione organizzativa, il personale dipende da 06-C2 e 06-C3"
+06-C11,BEN,1,2,2,M,no,Meno rinunce al dentista e meno spese catastrofiche per le famiglie povere; il prelievo che finanzia la misura pesa su chi lo paga
+06-C11,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+06-C11,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+06-C11,FUT,0,0,0,M,no,"Prevenzione riduce costi futuri, ma 1,15 mld permanenti su fondo speciale alimentato da entrate incerte, con solo monitoraggio"
+06-C11,EQU,1,2,2,M,no,"Mirata sul quinto più povero, stranieri e disabilità, con divario di rinuncia 5,5 volte; Regioni compensate per l'esenzione"
+06-C11,SIC,0,0,0,A,no,"Chiamata attiva con base di legge, valutazione d'impatto e parere del Garante; nessun effetto rilevante sulla sicurezza"
+06-C11,CIT,0,0,0,M,no,Chiamata attiva aiuta chi non si orienta e si può rifiutare; nessun effetto su partecipazione o reciprocità
+06-C12,RIS,0,1,1,M,no,"Cure di qualità uguali ovunque e scelta del luogo di cura libera; meno scelta per la chirurgia oncologica, con eccezioni per aree lontane"
+06-C12,FID,1,2,2,M,no,"Esiti per ospedale aperti con semaforo corretto per gravità, rapporto sulle disuguaglianze, potere sostitutivo mirato e limitato a tre anni"
+06-C12,INN,0,1,1,M,no,Riorganizzazione delle reti oncologiche e gemellaggi tra équipe; innovazione organizzativa più che tecnologica
+06-C12,BEN,0,2,2,M,no,"Volumi alti riducono la mortalità chirurgica (evidenza solida), soglie anche per i privati accreditati; attuazione legata alle Regioni"
+06-C12,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+06-C12,BPA,0,0,0,M,no,Piccoli ospedali delle aree interne perdono la chirurgia oncologica ma tengono diagnosi e controlli; effetto marginale sui territori
+06-C12,FUT,0,1,1,M,no,Spesa sanitaria meglio allocata e meno mobilità passiva; costo piccolo su quota vincolata del fondo sanitario
+06-C12,EQU,1,2,2,M,no,"Obiettivi LEA e centri di riferimento al Sud, rientro delle cure semplici; le Regioni che attraggono perdono entrate"
+06-C12,SIC,0,0,0,A,no,Dati collegati dall'ISTAT con codici pseudonimi e parere del Garante; nessun effetto rilevante sulla sicurezza
+06-C12,CIT,0,1,1,M,no,Semaforo sugli esiti alla prenotazione permette scelte informate; nessun coinvolgimento diretto nelle decisioni
