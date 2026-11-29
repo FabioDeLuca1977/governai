@@ -46,13 +46,13 @@
   "2026-11-27#277",
   "2026-11-28#278"
  ],
- "ultima_esecuzione": "2026-11-28T15:22:03",
+ "ultima_esecuzione": "2026-11-29T09:00:40",
  "ultima": {
-  "fascicoli_nuovi": 1,
-  "atti_nuovi": 17,
+  "fascicoli_nuovi": 0,
+  "atti_nuovi": 0,
   "da_normattiva": 0,
-  "testi_scaricati": 17,
-  "richieste": 79,
+  "testi_scaricati": 0,
+  "richieste": 2,
   "errori": []
  },
  "totale_atti": 968,
