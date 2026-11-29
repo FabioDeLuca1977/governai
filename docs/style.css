@@ -977,3 +977,14 @@ a.codice:hover{ color:var(--c-accento); text-decoration:underline; }
 .porte-nota{ margin-top:12px; }
 .partecipa-riga{ display:flex; gap:10px; align-items:flex-start; margin-top:40px; padding:16px; border:1px solid var(--c-bordo); border-radius:var(--r-m); background:var(--c-superficie); }
 .partecipa-riga svg{ flex:none; width:22px; height:22px; color:var(--c-accento); margin-top:2px; }
+
+/* lenti delle scuole economiche */
+.lenti-griglia{ display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px; margin:12px 0; }
+.lente p{ margin:6px 0; }
+.lente-testa{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between; }
+.lenti-compromesso{ display:flex; gap:10px; align-items:flex-start; padding:12px 14px; border-left:4px solid var(--c-accento); background:var(--c-accento-tenue); border-radius:var(--r-m); }
+.lenti-compromesso svg{ flex:none; width:20px; height:20px; margin-top:2px; color:var(--c-accento); }
+.lenti-tab td.lente-cella{ text-align:center; font-weight:700; }
+.lente-cella.favorevole{ color:var(--c-favorevole); }
+.lente-cella.contraria{ color:var(--c-critico); }
+.lente-cella.con-riserve{ color:var(--c-testo-2); }

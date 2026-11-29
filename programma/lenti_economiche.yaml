@@ -1,0 +1,1997 @@
+# Le lenti delle scuole economiche: come leggerebbero ogni proposta sei scuole di pensiero diverse.
+# Non è un voto e non entra nel motore di scelta: serve a mostrare gli argomenti a favore e contro da punti di vista
+# economici diversi, come il punteggio da più punti di vista fa per i valori. Letture scritte da agenti AI il 29/11/2026
+# con una griglia comune (giudizio: favorevole, con riserve, contraria, neutra; una frase sul perché), non riviste da
+# una persona. Chiesto da chi guida il progetto il 29/11/2026.
+scuole:
+  - id: keynesiana
+    nome: Keynesiana
+    persone: "John Maynard Keynes; oggi la corrente neokeynesiana"
+    idea: "Nelle crisi manca la domanda: lo Stato deve sostenere redditi e investimenti, anche in deficit quando l'economia è debole."
+    guarda: "occupazione, domanda, investimenti pubblici, effetto della spesa sull'economia"
+  - id: austriaca
+    nome: Austriaca
+    persone: "Ludwig von Mises, Friedrich von Hayek"
+    idea: "I prezzi portano informazioni che nessun ufficio pubblico ha: ogni intervento rischia di distorcere le scelte e creare dipendenza."
+    guarda: "meno sussidi e uffici, concorrenza, regole semplici, libertà di scelta"
+  - id: istituzionale
+    nome: Istituzionale e della scelta pubblica
+    persone: "Douglass North, Daron Acemoglu, Elinor Ostrom, James Buchanan"
+    idea: "Crescono i Paesi con regole credibili e istituzioni che includono; anche politici e burocrati seguono i propri interessi."
+    guarda: "qualità delle regole, rendite, trasparenza, controlli, rischio di cattura"
+  - id: comportamentale
+    nome: Comportamentale e delle prove
+    persone: "Daniel Kahneman, Richard Thaler, Esther Duflo, Abhijit Banerjee"
+    idea: "Le persone non scelgono come nei manuali, e una politica va provata e misurata prima di estenderla."
+    guarda: "scelte predefinite, semplicità, adesione reale, sperimentazioni con gruppo di controllo"
+  - id: schumpeteriana
+    nome: Dell'innovazione
+    persone: "Joseph Schumpeter, Paul Romer, Philippe Aghion, Mariana Mazzucato"
+    idea: "La crescita viene dalle idee, dalle nuove imprese e dal capitale umano; lo Stato può orientare l'innovazione."
+    guarda: "produttività, ricerca, competenze, tecnologia, concorrenza dinamica"
+  - id: ecologica
+    nome: Ecologica
+    persone: "Herman Daly, Kate Raworth, Arthur Pigou"
+    idea: "L'economia vive dentro limiti fisici: chi inquina deve pagarne il costo, e il capitale naturale va contato."
+    guarda: "emissioni, risorse, costi ambientali non pagati, generazioni future"
+proposte:
+  01-P1:
+    keynesiana:
+      giudizio: con riserve
+      perche: Rendere visibili i costi futuri è utile, ma un semaforo rosso sul debito può scoraggiare spese anticicliche necessarie quando l'economia è debole.
+    austriaca:
+      giudizio: favorevole
+      perche: Mostrare chi pagherà tra 30 anni rende più difficile promettere benefici oggi scaricando i costi su chi non vota ancora.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un giudizio pubblico di un ente indipendente, con obbligo di risposta scritta del Governo, aumenta la responsabilità senza togliere al Parlamento la decisione.
+    comportamentale:
+      giudizio: con riserve
+      perche: Il semaforo è un segnale semplice che può orientare il voto, ma non ci sono prove che cambi davvero le scelte dei parlamentari.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La misura riguarda la trasparenza dei conti e non tocca direttamente innovazione, produttività o nuove imprese.
+    ecologica:
+      giudizio: con riserve
+      perche: Guardare a 30 anni aiuta le generazioni future, ma la versione scelta lascia fuori il conto sul clima, affidato all'ecobilancio esistente.
+    compromesso: 'Costa quasi nulla e rallenta poco il Governo; il beneficio va alle generazioni future, ma un semaforo rosso può frenare spese sociali utili oggi: rispetta la linea rossa perché non ha diritto di veto.'
+  01-P2:
+    keynesiana:
+      giudizio: con riserve
+      perche: Togliere agevolazioni per 7,37 miliardi aumenta le tasse effettive e può ridurre la domanda, se il gettito non torna nell'economia.
+    austriaca:
+      giudizio: favorevole
+      perche: Far scadere ogni agevolazione dopo 5 anni riduce le distorsioni fiscali e costringe chi la riceve a dimostrare che serve davvero.
+    istituzionale:
+      giudizio: favorevole
+      perche: La scadenza automatica con voto separato e scheda indipendente rompe la difesa silenziosa delle rendite da parte dei gruppi organizzati.
+    comportamentale:
+      giudizio: favorevole
+      perche: 'La scadenza cambia la scelta predefinita: senza un voto attivo l''agevolazione finisce, e l''inerzia gioca contro gli sprechi invece che a loro favore.'
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Eliminare agevolazioni inefficaci libera risorse, ma la valutazione deve evitare di tagliare incentivi alla ricerca che producono effetti solo nel lungo periodo.
+    ecologica:
+      giudizio: favorevole
+      perche: Il riesame di tutte le agevolazioni permette di colpire anche quelle che sostengono attività inquinanti senza un vero beneficio sociale.
+    compromesso: Lo Stato risparmia fino a 7,37 miliardi, pagati da chi perde agevolazioni inefficaci; salute, disabilità e carichi familiari non scadono, quindi la linea rossa verso le persone fragili è rispettata.
+  01-P3:
+    keynesiana:
+      giudizio: con riserve
+      perche: Rimborsi più veloci aiutano la liquidità delle imprese, ma usare tutto il gettito recuperato per ridurre il deficit toglie domanda all'economia.
+    austriaca:
+      giudizio: con riserve
+      perche: Combattere le frodi protegge la concorrenza onesta, ma il potere di sospendere crediti e incrociare dati amplia il controllo dello Stato sui privati.
+    istituzionale:
+      giudizio: favorevole
+      perche: Il divieto di condoni per tutta la legislatura rende credibile l'impegno, e la decisione umana con diritto di replica limita gli abusi.
+    comportamentale:
+      giudizio: favorevole
+      perche: Senza la speranza di un condono pagare conviene di più, e ci sono prove che i controlli incrociati sulle fatture elettroniche riducono l'evasione IVA.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Meno frodi significa meno concorrenza sleale, così crescono le imprese più efficienti e non quelle che evadono.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda la riscossione dell'IVA e non ha effetti rilevanti sull'ambiente.
+    compromesso: Più gettito e niente condoni, senza costi per chi è in regola, che riceve rimborsi più veloci; il rischio di sospensioni ingiuste è limitato dalla replica. Nessuna tensione con la linea rossa.
+  01-P4:
+    keynesiana:
+      giudizio: con riserve
+      perche: Il premio alla crescita sostiene investimenti e occupazione, ma l'effetto sulla domanda è piccolo rispetto al costo e dipende dalle scelte delle imprese.
+    austriaca:
+      giudizio: con riserve
+      perche: Ridurre gli ostacoli legati alle soglie di 15 e 50 addetti è positivo, ma il premio di crescita è un nuovo sussidio che sceglie chi aiutare.
+    istituzionale:
+      giudizio: con riserve
+      perche: Togliere il freno delle soglie è utile, ma un premio a chi cresce o si fonde invita a frazionare e ricomporre imprese solo per incassarlo.
+    comportamentale:
+      giudizio: con riserve
+      perche: Molte imprese si fermano sotto le soglie, ma non è provato che un premio e uno sportello unico bastino a cambiare quella scelta.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Imprese più grandi, fusioni e reti aumentano la produttività e la capacità di innovare, punto debole del sistema produttivo italiano.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta riguarda la dimensione delle imprese e non ha effetti ambientali diretti rilevanti.
+    compromesso: Costerebbe 0,6-2,5 miliardi l'anno per più crescita delle piccole imprese; pagano le imprese con agevolazioni generiche, non i lavoratori, che mantengono i diritti. Esclusa dall'intermedio, quindi oggi nessun beneficio.
+  01-P5:
+    keynesiana:
+      giudizio: favorevole
+      perche: Contratti lunghi a prezzo stabile riducono l'incertezza sui costi e spingono nuovi investimenti in impianti, con effetti positivi su produzione e lavoro.
+    austriaca:
+      giudizio: contraria
+      perche: Una garanzia pubblica sulle prime perdite e un fondo di 0,4 miliardi spostano il rischio sui contribuenti e scelgono dall'alto i settori da aiutare.
+    istituzionale:
+      giudizio: con riserve
+      perche: Le aste sono trasparenti, ma una garanzia pubblica sulle perdite riduce l'attenzione di chi presta e attira la pressione dei settori esclusi.
+    comportamentale:
+      giudizio: con riserve
+      perche: Le piccole imprese evitano contratti complessi e lunghi; servirà un'adesione semplice, e conviene verificare con una prima fase se le 1.000 adesioni arrivano.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Energia più stabile e meno cara aiuta i distretti manifatturieri a restare competitivi e accelera la diffusione di nuova tecnologia rinnovabile.
+    ecologica:
+      giudizio: favorevole
+      perche: Contratti a lungo termine con nuovi impianti rinnovabili riducono l'uso di gas e le emissioni delle industrie che consumano molta energia.
+    compromesso: Usa fondi europei una tantum per bollette più stabili delle PMI energivore; il costo è che quei fondi non vanno ad altri progetti e commercio e servizi restano fuori. Nessun peso sui redditi bassi.
+  01-P6:
+    keynesiana:
+      giudizio: neutra
+      perche: La misura sposta la domanda turistica tra le stagioni e la spesa del gettito tra i servizi, senza cambiare molto la domanda totale.
+    austriaca:
+      giudizio: con riserve
+      perche: Prezzi diversi per stagione sono un buon segnale, ma resta un'imposta e la scelta su come spenderne il gettito è decisa dall'alto.
+    istituzionale:
+      giudizio: favorevole
+      perche: Il vincolo di spendere metà del gettito per i residenti, con rendiconto pubblico e dati aperti sugli affitti brevi, rende la scelta dei Comuni controllabile.
+    comportamentale:
+      giudizio: con riserve
+      perche: Un'imposta di pochi euro pesa poco sulle scelte di viaggio; serve misurare se lo sconto in bassa stagione sposta davvero le presenze.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La proposta non tocca in modo significativo innovazione, produttività o nascita di nuove imprese nel turismo.
+    ecologica:
+      giudizio: favorevole
+      perche: Far pagare di più l'alta stagione mette un prezzo alla pressione su acqua, rifiuti e trasporti nei luoghi sovraffollati.
+    compromesso: Costo zero per lo Stato; paga di più chi viaggia in alta stagione e metà del gettito torna ai residenti. Nessuna tensione con la linea rossa, se i servizi promessi arrivano davvero.
+  02-C1:
+    keynesiana:
+      giudizio: favorevole
+      perche: Alzare le paghe più basse al livello del contratto di riferimento sostiene i redditi di chi spende quasi tutto e quindi la domanda interna.
+    austriaca:
+      giudizio: contraria
+      perche: Imporre per legge il salario di un contratto a tutti i rapporti ignora le differenze tra imprese e territori e può spingere lavoro verso il nero.
+    istituzionale:
+      giudizio: con riserve
+      perche: Collegare la paga giusta ai contratti più rappresentativi rafforza le regole, ma senza ispettori in più l'applicazione dipende dai ricorsi individuali al giudice.
+    comportamentale:
+      giudizio: con riserve
+      perche: Poche persone pagate male fanno causa al proprio datore di lavoro, per paura o costi; senza controlli l'effetto reale rischia di essere debole.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Paghe minime più alte possono spingere le imprese a investire in produttività, ma possono anche mettere in difficoltà le piccole imprese più fragili.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda i salari e non ha effetti ambientali diretti.
+    compromesso: Costo zero per lo Stato e paghe più alte per chi è sottopagato; ma senza ispettori il beneficio arriva solo a chi fa causa, e i lavoratori più fragili rischiano di restare esclusi.
+  02-C2:
+    keynesiana:
+      giudizio: favorevole
+      perche: Pagare personale educativo crea lavoro subito e permette a più madri di lavorare, aumentando redditi e domanda soprattutto al Sud.
+    austriaca:
+      giudizio: contraria
+      perche: Un fondo statale per il personale e il nido gratuito spiazzano offerte private e familiari, e un congedo non cedibile impone alle famiglie come dividersi i compiti.
+    istituzionale:
+      giudizio: con riserve
+      perche: Finanziare il personale e non solo gli edifici evita nidi vuoti, ma i Comuni del Sud spesso non hanno strutture per gestire i servizi.
+    comportamentale:
+      giudizio: favorevole
+      perche: Il congedo di paternità non cedibile funziona perché non si perde se non usato; le prove da altri Paesi mostrano che i padri lo usano davvero.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Il nido nei primi anni migliora le capacità dei bambini e più donne al lavoro aumentano il capitale umano disponibile per l'economia.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta riguarda servizi per l'infanzia e congedi, senza effetti ambientali rilevanti.
+    compromesso: 'Lo Stato spende 2 miliardi l''anno per nidi gratuiti fino a ISEE 25.000 e congedi dei padri; pagano chi perde bonus e agevolazioni riordinati. Beneficia soprattutto chi ha redditi bassi: rispetta la linea rossa.'
+  02-C3:
+    keynesiana:
+      giudizio: con riserve
+      perche: Uscite anticipate con assegno ridotto e versamenti automatici alla previdenza integrativa abbassano i redditi spendibili oggi e possono frenare i consumi.
+    austriaca:
+      giudizio: favorevole
+      perche: 'Chi esce prima paga il costo vero della sua scelta: è un prezzo corretto invece di un anticipo pagato da altri.'
+    istituzionale:
+      giudizio: favorevole
+      perche: Il legame con l'aspettativa di vita e la relazione sul costo per generazione di ogni legge rendono le regole più stabili e meno esposte a promesse elettorali.
+    comportamentale:
+      giudizio: favorevole
+      perche: 'L''iscrizione automatica con possibilità di uscire è tra le misure più provate: le adesioni salgono molto rispetto alla scelta volontaria.'
+    schumpeteriana:
+      giudizio: neutra
+      perche: La misura regola le pensioni e ha solo effetti indiretti su innovazione e produttività.
+    ecologica:
+      giudizio: neutra
+      perche: Le regole pensionistiche non hanno effetti ambientali rilevanti.
+    compromesso: 'Costo zero e conti stabili; ma chi esce prima riceve meno e la pensione di garanzia per carriere discontinue è rinviata: mette alla prova la linea rossa per redditi bassi e lavori gravosi.'
+  02-C4:
+    keynesiana:
+      giudizio: favorevole
+      perche: Dare reddito a tutte le famiglie povere sostiene la domanda, perché chi ha poco spende quasi tutto ciò che riceve.
+    austriaca:
+      giudizio: contraria
+      perche: Un assegno universale da circa 3 miliardi l'anno, senza requisiti di categoria, rischia di creare dipendenza dal sostegno pubblico e di ridurre la spinta a cercare lavoro.
+    istituzionale:
+      giudizio: con riserve
+      perche: Accorpare carte e bonus selettivi riduce la frammentazione, ma il patto di inclusione funziona solo se INPS e Comuni hanno operatori sufficienti.
+    comportamentale:
+      giudizio: favorevole
+      perche: Perdere solo 50-60 centesimi per ogni euro guadagnato riduce la trappola della povertà; le prove mostrano che un ritiro graduale incoraggia il lavoro.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: La scala più favorevole ai minori può migliorare il capitale umano futuro, ma la misura non punta direttamente su formazione o produttività.
+    ecologica:
+      giudizio: con riserve
+      perche: Finanziarla con la riforma dei sussidi dannosi è positivo, ma usare quel gettito per spesa corrente lega la protezione sociale a entrate che dovrebbero calare.
+    compromesso: Costerebbe 3 miliardi l'anno a carico di chi perde bonus e sussidi dannosi, con benefici forti per le famiglie povere e i minori; esclusa dall'intermedio, il beneficio oggi manca proprio a chi è più fragile.
+  02-C5:
+    keynesiana:
+      giudizio: favorevole
+      perche: Assumere circa 750 persone e finanziare progetti di vita aumenta lavoro e redditi, usando fondi europei che non pesano sul bilancio nazionale.
+    austriaca:
+      giudizio: con riserve
+      perche: Le quote obbligatorie e le sanzioni automatiche impongono costi alle imprese; il rimborso degli adattamenti è un approccio più rispettoso delle loro scelte.
+    istituzionale:
+      giudizio: favorevole
+      perche: Una banca dati dei posti riservati scoperti e sanzioni automatiche rendono applicata una regola che oggi esiste soprattutto sulla carta.
+    comportamentale:
+      giudizio: favorevole
+      perche: Partire con una versione pilota nei territori con meno servizi e valutare nel 2029 è il metodo giusto prima di estendere la misura.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Più persone con disabilità al lavoro aumentano il capitale umano usato, ma la misura punta su inclusione più che su innovazione.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda inclusione e lavoro delle persone con disabilità e non ha effetti ambientali.
+    compromesso: Spesa piccola e temporanea con fondi europei; ne beneficiano le persone con disabilità, ma solo un quarto degli ambiti riceve il budget in più fino al 2029, quindi altri aspettano. Rispetta la linea rossa.
+  02-C6:
+    keynesiana:
+      giudizio: neutra
+      perche: Una strategia senza nuovi strumenti né spesa non cambia la domanda né l'occupazione nel breve periodo.
+    austriaca:
+      giudizio: con riserve
+      perche: Non costa e non aggiunge sussidi, ma una strategia demografica decisa dall'alto rischia di diventare la base per nuovi interventi pianificati.
+    istituzionale:
+      giudizio: con riserve
+      perche: Obiettivi pubblici e relazione annuale aiutano il controllo, ma senza strumenti né sanzioni è facile che resti un documento senza effetti.
+    comportamentale:
+      giudizio: con riserve
+      perche: Le decisioni su figli e lavoro dipendono da servizi concreti; un documento di coordinamento da solo non ha prove di efficacia.
+    schumpeteriana:
+      giudizio: neutra
+      perche: Coordinare le politiche demografiche non tocca in modo diretto innovazione, imprese o produttività.
+    ecologica:
+      giudizio: neutra
+      perche: La strategia riguarda natalità e lavoro e non tocca questioni ambientali.
+    compromesso: 'Nessun costo e nessun nuovo ufficio, ma anche nessun beneficio diretto alle famiglie: lo Stato resta agile, i cittadini ottengono solo più trasparenza sugli obiettivi. Non c''è vera tensione.'
+  03-P1:
+    keynesiana:
+      giudizio: con riserve
+      perche: Togliere sussidi ai carburanti aumenta i costi di trasporto e agricoltura; senza dividendo alle famiglie, il gettito non torna direttamente a sostenere i consumi.
+    austriaca:
+      giudizio: favorevole
+      perche: Ridurre i sussidi alle fonti fossili toglie distorsioni ai prezzi e lascia che famiglie e imprese scelgano in base ai costi veri.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un calendario di 5 anni, una clausola di sospensione chiara e la valutazione dell'Ufficio parlamentare di bilancio rendono la riforma prevedibile e difficile da bloccare.
+    comportamentale:
+      giudizio: con riserve
+      perche: Un calendario annunciato aiuta ad adattarsi, ma senza restituzione visibile alle famiglie la riforma rischia di essere sentita come una tassa e rifiutata.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Un percorso certo di uscita dai sussidi fossili spinge le imprese di trasporto e agricole a investire in tecnologie più efficienti.
+    ecologica:
+      giudizio: favorevole
+      perche: Ridurre i sussidi fossili da 20,6 a 15,5 miliardi è vicino a far pagare il costo delle emissioni a chi le produce.
+    compromesso: 'Lo Stato risparmia sui sussidi fossili e usa il gettito altrove; senza dividendo, chi ha redditi bassi può pagare carburanti più cari: mette alla prova la linea rossa, compensata solo dalle misure sociali.'
+  03-P2:
+    keynesiana:
+      giudizio: favorevole
+      perche: Autorizzazioni più veloci fanno partire più investimenti in impianti, e bollette meno legate al gas proteggono il potere d'acquisto delle famiglie.
+    austriaca:
+      giudizio: con riserve
+      perche: Semplificare le autorizzazioni è positivo, ma i contratti per differenza mantengono un sistema di incentivi pubblici che fissa i prezzi al posto del mercato.
+    istituzionale:
+      giudizio: con riserve
+      perche: Una mappa definitiva delle aree e il silenzio-assenso effettivo sono regole chiare, ma senza squadra tecnica la lentezza locale potrebbe restare.
+    comportamentale:
+      giudizio: neutra
+      perche: La misura agisce su aste e autorizzazioni, non sulle scelte delle famiglie, e non richiede cambiamenti di comportamento individuale.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Più impianti rinnovabili e regole chiare favoriscono nuovi investitori e la diffusione di tecnologia energetica più avanzata.
+    ecologica:
+      giudizio: favorevole
+      perche: Portare le rinnovabili oltre il 52% della domanda riduce le emissioni e la dipendenza dal gas fossile.
+    compromesso: Costo zero e bollette più basse quando il gas è caro; perdono gli extra-ricavi i nuovi impianti incentivati, e le comunità locali hanno meno tempo per opporsi. Nessun peso sui redditi bassi.
+  03-P3:
+    keynesiana:
+      giudizio: favorevole
+      perche: Lavori sulle reti idriche sono investimenti pubblici che creano lavoro, soprattutto al Sud, con fondi europei che non pesano sul deficit.
+    austriaca:
+      giudizio: con riserve
+      perche: Premi e penalità in tariffa sono segnali utili, ma obbligare i Comuni a unirsi e imporre il riuso decide dall'alto come gestire l'acqua.
+    istituzionale:
+      giudizio: con riserve
+      perche: Obiettivi e penalità in tariffa sono regole buone, ma l'obbligo per i Comuni di unirsi esiste dal 1994 ed è stato spesso aggirato senza conseguenze.
+    comportamentale:
+      giudizio: neutra
+      perche: La misura agisce su gestori e reti più che sulle scelte delle persone; il bonus idrico sociale non cambia i consumi in modo rilevante.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Gestori più grandi possono investire in tecnologie per trovare le perdite, ma la misura punta più su manutenzione che su innovazione.
+    ecologica:
+      giudizio: favorevole
+      perche: Ridurre le perdite dal 42% al 33% e raddoppiare il riuso dell'acqua depurata protegge una risorsa scarsa nei territori in siccità.
+    compromesso: Costa 0,6 miliardi l'anno, in parte pagati in tariffa; il bonus idrico sociale rafforzato protegge chi ha redditi bassi, rispettando la linea rossa, mentre i Comuni perdono la gestione diretta.
+  03-P4:
+    keynesiana:
+      giudizio: favorevole
+      perche: Spendere 0,6 miliardi l'anno in prevenzione crea lavoro locale e riduce le perdite improvvise di reddito dopo i disastri.
+    austriaca:
+      giudizio: con riserve
+      perche: Dare un prezzo al rischio con l'assicurazione è positivo, ma la riassicurazione pubblica e l'aiuto sui premi attenuano il segnale di chi vive in aree pericolose.
+    istituzionale:
+      giudizio: favorevole
+      perche: Assegnare i fondi per graduatoria di rischio e negare indennizzi agli edifici abusivi toglie gli incentivi a costruire male e a chiedere aiuti dopo.
+    comportamentale:
+      giudizio: favorevole
+      perche: L'adesione automatica con possibilità di uscire supera l'inerzia che oggi lascia quasi tutti senza assicurazione contro i disastri.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La misura riguarda prevenzione e assicurazione e ha poco a che fare con innovazione e nuove imprese.
+    ecologica:
+      giudizio: favorevole
+      perche: Consumo di suolo netto zero e divieto di costruire nelle aree a pericolo più alto proteggono il territorio e preparano agli effetti del clima.
+    compromesso: Lo Stato spende 0,8 miliardi l'anno in prevenzione per risparmiare dopo i disastri; le famiglie pagano un premio assicurativo, ma chi ha ISEE basso riceve un aiuto, quindi la linea rossa è rispettata.
+  03-P5:
+    keynesiana:
+      giudizio: neutra
+      perche: La misura sposta fondi agricoli già esistenti tra aziende, con effetti piccoli sulla domanda complessiva.
+    austriaca:
+      giudizio: con riserve
+      perche: Togliere pagamenti per ettaro senza risultati è giusto, ma decidere dall'alto quali risultati pagare resta una forma di pianificazione agricola.
+    istituzionale:
+      giudizio: con riserve
+      perche: Pagare risultati invece degli ettari riduce le rendite, ma misurare carbonio, acqua e biodiversità azienda per azienda chiede controlli che gli enti pagatori oggi faticano a fare.
+    comportamentale:
+      giudizio: con riserve
+      perche: Le piccole aziende evitano contratti complessi; la consulenza gratuita aiuta, ma i contratti a risultato vanno provati prima di estenderli.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Misure da satellite, biometano dai reflui e consulenza diffondono nuove tecniche e nuove fonti di reddito nelle aziende agricole.
+    ecologica:
+      giudizio: favorevole
+      perche: Pagare carbonio nel suolo, acqua pulita e biodiversità riconosce il valore del capitale naturale che oggi il mercato non paga.
+    compromesso: 'Costerebbe 0,5 miliardi l''anno, pagati da chi riceve pagamenti per ettaro senza risultati e gasolio agevolato; le piccole aziende ricevono consulenza gratuita. Esclusa dall''intermedio: nessun effetto oggi.'
+  04-P1:
+    keynesiana:
+      giudizio: favorevole
+      perche: Sostenere la gestione delle opere PNRR evita che restino chiuse, protegge l'investimento fatto e mantiene servizi e posti di lavoro locali.
+    austriaca:
+      giudizio: contraria
+      perche: 'Pagare con soldi pubblici la gestione di opere costruite senza piano premia scelte sbagliate: se un''opera non regge i suoi costi, il segnale va ascoltato, non coperto.'
+    istituzionale:
+      giudizio: favorevole
+      perche: Pagare solo se l'opera è davvero usata e vietare nuove opere senza piano di gestione decennale cambia gli incentivi a costruire e poi abbandonare.
+    comportamentale:
+      giudizio: con riserve
+      perche: Il contributo che cala ogni anno spinge i Comuni a organizzarsi, ma molti rischiano di rimandare il problema fino al quinto anno.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Le opere usate possono aumentare la produttività locale, ma la misura protegge strutture esistenti più che favorire innovazione.
+    ecologica:
+      giudizio: con riserve
+      perche: Riusare opere già costruite evita nuovo consumo di suolo, ma la misura non chiede che la gestione riduca energia o emissioni.
+    compromesso: Costerebbe fino a 1,2 miliardi in un anno e poi zero dal 2031; i cittadini mantengono servizi nelle nuove opere, ma dal quinto anno i Comuni piccoli pagano da soli. Esclusa dall'intermedio.
+  04-P2:
+    keynesiana:
+      giudizio: favorevole
+      perche: Sistemare case popolari vuote crea lavoro nell'edilizia e riduce gli affitti pesanti, lasciando alle famiglie più reddito da spendere.
+    austriaca:
+      giudizio: contraria
+      perche: Agenzie pubbliche per l'affitto, canoni concordati e imposta al 5% per alcuni contratti spostano il mercato invece di aumentare l'offerta togliendo vincoli a costruire e affittare.
+    istituzionale:
+      giudizio: con riserve
+      perche: Contratti pluriennali e riassegnazione entro un anno sono buoni impegni, ma gli enti delle case popolari hanno spesso mostrato lentezza e poca capacità.
+    comportamentale:
+      giudizio: favorevole
+      perche: Molti proprietari non affittano per paura di non riavere la casa; la garanzia di canone e riconsegna risponde proprio a questo timore.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Affitti più accessibili nei capoluoghi aiutano le persone a spostarsi verso il lavoro, ma la misura non punta direttamente sull'innovazione.
+    ecologica:
+      giudizio: favorevole
+      perche: Recuperare 60.000 case vuote evita di costruirne di nuove, risparmiando suolo e materiali.
+    compromesso: Costerebbe 0,95 miliardi l'anno, pagati da chi ristruttura seconde case senza affittarle a canone concordato; il beneficio va alle famiglie con redditi bassi in affitto. Esclusa dall'intermedio, il beneficio oggi manca.
+  04-P3:
+    keynesiana:
+      giudizio: favorevole
+      perche: Comprare treni e aggiungere corse è un investimento pubblico che crea lavoro e riduce le spese di trasporto delle famiglie con reddito basso.
+    austriaca:
+      giudizio: contraria
+      perche: Un fondo che cresce da solo con l'inflazione e un abbonamento a 39 euro fissano un prezzo politico lontano dai costi e rendono la spesa difficile da ridurre.
+    istituzionale:
+      giudizio: con riserve
+      perche: Premiare l'offerta reale invece della spesa passata migliora gli incentivi, ma la versione piena è stata segnalata in contrasto con le competenze delle Regioni.
+    comportamentale:
+      giudizio: favorevole
+      perche: 'Prima l''offerta, poi il prezzo segue le prove: le persone cambiano mezzo soprattutto se il servizio è frequente e puntuale, non solo se costa meno.'
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Treni nuovi e trasporti migliori allargano i mercati del lavoro, ma la misura non mira direttamente a nuove tecnologie o imprese.
+    ecologica:
+      giudizio: favorevole
+      perche: Spostare persone dall'auto al treno, finanziato togliendo sussidi ai carburanti, riduce le emissioni dei trasporti e il numero di auto.
+    compromesso: 'Costerebbe 2,3 miliardi l''anno per più treni e tariffe ridotte per giovani e redditi bassi; pagano autotrasporto e strade meno utili. Esclusa dall''intermedio: i pendolari più poveri aspettano ancora.'
+  04-P4:
+    keynesiana:
+      giudizio: con riserve
+      perche: Valutare meglio le grandi opere evita sprechi, ma fino a 6 mesi di esame possono rallentare investimenti utili in fasi di economia debole.
+    austriaca:
+      giudizio: favorevole
+      perche: Confrontare ogni opera con le alternative e pubblicare dati e modelli limita gli investimenti decisi per ragioni politiche invece che per utilità reale.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un ufficio indipendente e l'obbligo per il Governo di spiegare in pubblico se ignora un giudizio negativo riducono il peso dei promotori interessati.
+    comportamentale:
+      giudizio: favorevole
+      perche: Le grandi opere soffrono di eccesso di ottimismo su costi e tempi; un esame esterno con confronto tra alternative corregge proprio questo errore.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Scegliere le infrastrutture con più rendimento sposta risorse verso opere che aumentano davvero la produttività del Paese.
+    ecologica:
+      giudizio: favorevole
+      perche: Inserire scenari climatici nella valutazione di ogni opera sopra 500 milioni tiene conto dei rischi ambientali di lungo periodo.
+    compromesso: Costa pochissimo e fa risparmiare sulle opere sbagliate; il prezzo è fino a 6 mesi di attesa in più prima di decidere, a carico dei territori che aspettano l'opera. Nessuna tensione con la linea rossa.
+  04-P5:
+    keynesiana:
+      giudizio: con riserve
+      perche: Garantire servizi minimi ovunque protegge la domanda dei territori più poveri, ma finanziarli richiederà spesa che la proposta, senza fondi nuovi, non indica.
+    austriaca:
+      giudizio: con riserve
+      perche: Più autonomia porta le decisioni vicino a chi ha le informazioni; bloccarla finché tutto è calcolato e finanziato ovunque rischia di fermarla a lungo.
+    istituzionale:
+      giudizio: favorevole
+      perche: Intese di 10 anni con valutazione e clausola di rientro, e voto vincolante del Parlamento, rendono l'autonomia reversibile e controllabile.
+    comportamentale:
+      giudizio: neutra
+      perche: La proposta riguarda regole tra Stato e Regioni e non dipende da comportamenti individuali verificabili con esperimenti.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La misura regola i rapporti tra Stato e Regioni e non ha un legame diretto con innovazione e produttività.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta riguarda il riparto delle competenze e non ha effetti ambientali diretti.
+    compromesso: 'Costo zero, ma le Regioni che chiedono autonomia aspettano; in cambio i cittadini dei territori con meno servizi, spesso più poveri, sono protetti: rispetta la linea rossa, anche se i servizi minimi restano da finanziare.'
+  04-P6:
+    keynesiana:
+      giudizio: favorevole
+      perche: Presidi, indennità per circa 35.000 operatori e trasporti aggiungono spesa e lavoro in aree interne dove l'economia locale è debole.
+    austriaca:
+      giudizio: contraria
+      perche: Indennità per circa 35.000 persone e 500 presidi pagati dallo Stato vanno contro i segnali su dove conviene vivere e rischiano di diventare spesa permanente.
+    istituzionale:
+      giudizio: con riserve
+      perche: Obiettivi misurati sui tempi di accesso sono utili, ma contratti tra Stato, Regione e unioni di Comuni dipendono da enti piccoli che spesso non hanno personale per attuarli.
+    comportamentale:
+      giudizio: con riserve
+      perche: Un'indennità legata a 5 anni di permanenza può trattenere il personale, ma servono prove che basti contro l'isolamento delle aree interne.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Telemedicina e scuole in rete diffondono tecnologia, ma la misura punta a mantenere servizi più che a creare crescita produttiva.
+    ecologica:
+      giudizio: con riserve
+      perche: Servizi vicini e trasporto a chiamata riducono gli spostamenti in auto, ma la misura non affronta il costo ambientale dei viaggi lunghi in auto.
+    compromesso: Lo Stato spende 0,42 miliardi l'anno per servizi più vicini nelle aree interne, dove vivono molti anziani e persone fragili; i piccoli Comuni perdono la gestione autonoma. Rispetta la linea rossa.
+  05-C1:
+    keynesiana:
+      giudizio: favorevole
+      perche: Squadre stabili di tutor, educatori e mediatori creano lavoro subito e, riducendo l'abbandono, aumentano i redditi futuri dei ragazzi.
+    austriaca:
+      giudizio: contraria
+      perche: Un indice di fragilità calcolato dal centro e squadre pagate dallo Stato decidono dall'alto chi aiutare e come, invece di lasciare scegliere scuole e famiglie.
+    istituzionale:
+      giudizio: favorevole
+      perche: 'Il rifinanziamento dopo 3 anni dipende dai risultati misurati dall''INVALSI: è un vincolo credibile contro la spesa che continua per abitudine.'
+    comportamentale:
+      giudizio: favorevole
+      perche: Il tutoraggio intensivo di matematica ha tra le prove sperimentali più solide nell'istruzione, e il sistema di allerta segnala senza decidere da solo.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Meno abbandono e più competenze di base in matematica aumentano il capitale umano, una delle fonti principali della crescita di lungo periodo.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda scuola e abbandono e non ha effetti ambientali diretti.
+    compromesso: Lo Stato spende 0,25 miliardi l'anno, tolti ad altri programmi, per le scuole più fragili, e rinuncia al taglio dei posti legato al calo degli alunni per proteggerle. Rispetta la linea rossa.
+  05-C2:
+    keynesiana:
+      giudizio: con riserve
+      perche: Formare gli adulti aiuta l'occupazione nel tempo, ma la misura usa soprattutto fondi esistenti riordinati e aggiunge poca domanda nuova.
+    austriaca:
+      giudizio: favorevole
+      perche: Una dote che la persona spende presso l'ente che sceglie dà potere di scelta all'utente e fa competere gli enti di formazione.
+    istituzionale:
+      giudizio: favorevole
+      perche: Pagare una parte all'ente solo a corso completato e accreditare chi certifica le competenze riduce i corsi che esistono solo per incassare fondi.
+    comportamentale:
+      giudizio: con riserve
+      perche: Chi ha meno studi usa poco i conti formativi, come mostrano esperienze estere; una dote più alta da sola potrebbe non superare l'inerzia.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Formare chi fa mestieri esposti all'intelligenza artificiale aiuta i lavoratori ad adattarsi alle nuove tecnologie e sostiene la produttività.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta riguarda la formazione degli adulti e non ha effetti ambientali rilevanti.
+    compromesso: Spende 0,45 miliardi l'anno riordinando fondi esistenti; ne beneficiano adulti senza diploma e lavoratori a rischio, mentre perdono le imprese che usano il Fondo Nuove Competenze. Rispetta la linea rossa.
+  05-C3:
+    keynesiana:
+      giudizio: con riserve
+      perche: La nuova Agenzia è utile, ma senza fondi in più la spesa pubblica in ricerca resta bassa e i contratti PNRR in scadenza non vengono sostituiti.
+    austriaca:
+      giudizio: con riserve
+      perche: Bandi con calendario fisso e valutazione esterna sono regole chiare, ma una nuova Agenzia centrale decide comunque quale ricerca premiare al posto di atenei e imprese.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un'Agenzia indipendente con valutazione internazionale e tempi certi riduce discrezionalità e clientele nella scelta dei progetti, purché la nomina dei vertici resti autonoma dalla politica.
+    comportamentale:
+      giudizio: con riserve
+      perche: Tempi certi e carriera prevedibile possono trattenere giovani ricercatori, ma senza risorse nuove è dubbio che bastino a ridurre davvero le partenze verso l'estero.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Regole migliori e un percorso di carriera unico aiutano la ricerca, motore dell'innovazione, ma lasciare la spesa allo 0,54% del PIL frena la crescita della conoscenza.
+    ecologica:
+      giudizio: neutra
+      perche: La riforma riguarda il governo dei bandi di ricerca e non tocca direttamente consumi di risorse naturali o emissioni.
+    compromesso: Lo Stato risparmia scegliendo la versione solo regole, ma chi ha un contratto di ricerca PNRR in scadenza resta senza ponte; la linea rossa non è toccata perché nessuno a basso reddito paga.
+  05-C4:
+    keynesiana:
+      giudizio: favorevole
+      perche: Borse garantite e residenze pubbliche sostengono il reddito delle famiglie a basso reddito, soprattutto al Sud, e la spesa in costruzioni crea lavoro.
+    austriaca:
+      giudizio: contraria
+      perche: Raddoppiare gli ITS per obiettivo pubblico e costruire residenze a canone ridotto crea posti e alloggi decisi dallo Stato, non dalla domanda di imprese e studenti.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un livello essenziale nazionale rende il diritto alla borsa esigibile ovunque, togliendo la lotteria regionale degli idonei senza borsa.
+    comportamentale:
+      giudizio: favorevole
+      perche: Le prove mostrano che aiuti certi e noti in anticipo spingono più studenti poveri a iscriversi; servirà misurare se le passerelle ITS-laurea vengono davvero usate.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Più laureati e tecnici superiori alzano il capitale umano, condizione per adottare nuove tecnologie e far crescere la produttività.
+    ecologica:
+      giudizio: con riserve
+      perche: Riusare immobili pubblici dismessi per le residenze evita nuovo consumo di suolo, ma le ristrutturazioni devono rispettare standard energetici alti.
+    compromesso: 'Lo Stato spende 0,45 miliardi l''anno togliendo agevolazioni fiscali e altri programmi; ne beneficiano studenti poveri, soprattutto del Sud: la misura rispetta la linea rossa, anzi protegge i più fragili.'
+  05-C5:
+    keynesiana:
+      giudizio: favorevole
+      perche: Aprire le scuole il pomeriggio con attività gratis per i ragazzi poveri porta spesa e lavoro nelle periferie più fragili.
+    austriaca:
+      giudizio: contraria
+      perche: Spostare soldi dai bonus individuali a un'offerta pubblica vicino a casa toglie alle famiglie la scelta su come usarli, anche se togliere i nodi di responsabilità è utile.
+    istituzionale:
+      giudizio: favorevole
+      perche: Patti di comunità tra scuola, Comune e associazioni e regole nazionali sulla responsabilità rimuovono il blocco che oggi tiene chiusi i plessi.
+    comportamentale:
+      giudizio: con riserve
+      perche: Un'offerta vicino a casa e gratuita riduce le barriere alla partecipazione, ma l'effetto su sedentarietà e giovani inattivi va misurato prima di estendere oltre le 1.500 scuole.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La misura riguarda sport e tempo libero dei ragazzi e ha un legame solo indiretto con innovazione e produttività.
+    ecologica:
+      giudizio: favorevole
+      perche: Usare edifici scolastici già esistenti invece di costruirne di nuovi è un buon uso del patrimonio, e le accise sui prodotti dannosi fanno pagare un costo sociale.
+    compromesso: Si spostano soldi dalla Carta Valore dei neodiplomati con ISEE sopra 35.000 euro alle scuole fragili; le accise sulla salute pesano anche su chi ha poco, punto da tenere sotto controllo per la linea rossa.
+  05-C6:
+    keynesiana:
+      giudizio: neutra
+      perche: Sono solo regole sul curricolo e sulle prove, senza effetti sulla spesa, sulla domanda o sull'occupazione.
+    austriaca:
+      giudizio: con riserve
+      perche: Vietare all'intelligenza artificiale le decisioni sui voti tutela le persone, ma un curricolo uniforme deciso dal Ministero limita la sperimentazione libera delle singole scuole.
+    istituzionale:
+      giudizio: favorevole
+      perche: Una regola chiara che l'intelligenza artificiale non decide voti, ammissioni o sanzioni protegge diritti e responsabilità; resta debole senza formazione finanziata per applicarla.
+    comportamentale:
+      giudizio: con riserve
+      perche: Più prove scritte in classe e orali limitano la delega cieca agli strumenti, ma senza formazione dei docenti l'applicazione sarà disomogenea e poco misurabile.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Insegnare l'uso critico della tecnologia prepara al lavoro futuro, ma senza investimento nei docenti la scuola resta indietro rispetto alle imprese che la adottano.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta riguarda regole didattiche e non ha effetti ambientali rilevanti.
+    compromesso: Nessuna spesa per lo Stato, ma il costo ricade sulle scuole che devono cambiare le prove senza formazione finanziata; la linea rossa non è toccata, ma le scuole più deboli rischiano di restare indietro.
+  06-C1:
+    keynesiana:
+      giudizio: con riserve
+      perche: Le regole possono ridurre le attese a costo zero, ma senza la garanzia finanziata le famiglie continuano a pagare di tasca propria 42,4 miliardi.
+    austriaca:
+      giudizio: con riserve
+      perche: Mettere nel centro unico anche le agende private accreditate aumenta la trasparenza, ma sospendere la libera professione è un divieto amministrativo che non tocca le cause del ritardo.
+    istituzionale:
+      giudizio: favorevole
+      perche: Agende tutte visibili, criteri vincolanti per le priorità e controlli su chi prescrive troppe urgenze colpiscono rendite e opacità, anche se il diritto non diventa ancora esigibile.
+    comportamentale:
+      giudizio: favorevole
+      perche: Il richiamo attivo dei pazienti contrasta l'inerzia e libera posti prenotati e non usati; misure simili hanno ridotto le mancate presentazioni in diversi studi.
+    schumpeteriana:
+      giudizio: neutra
+      perche: È una riorganizzazione delle prenotazioni sanitarie con effetti limitati su innovazione e produttività del Paese.
+    ecologica:
+      giudizio: neutra
+      perche: Le regole sulle liste d'attesa non hanno effetti ambientali significativi.
+    compromesso: Lo Stato non spende e scarica gli oneri organizzativi sulle Regioni; chi aspetta una visita ottiene regole migliori ma non un diritto esigibile, e chi non può pagare il privato continua ad aspettare.
+  06-C2:
+    keynesiana:
+      giudizio: favorevole
+      perche: Borse, indennità nelle aree carenti e assunzioni di infermieri sono spesa che crea lavoro stabile e servizi; la proposta è fuori dall'intermedio solo per mancanza di coperture.
+    austriaca:
+      giudizio: contraria
+      perche: Borse vincolate al servizio pubblico, ore obbligatorie e passaggio a dipendenti dei medici di famiglia sostituiscono scelte libere con obblighi e 2,5 miliardi di spesa nuova.
+    istituzionale:
+      giudizio: con riserve
+      perche: Dare più compiti agli infermieri corregge il mix di professioni, ma la riforma passa da un contratto nazionale dove i medici di famiglia possono frenarla.
+    comportamentale:
+      giudizio: favorevole
+      perche: Borse legate all'impegno di lavorare tre anni nel pubblico usano un vincolo semplice per trattenere personale; le prove su incentivi simili per zone carenti sono incoraggianti.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: L'infermiere di pratica avanzata e il lavoro in squadra sono innovazione organizzativa che può alzare la produttività dell'assistenza ai malati cronici.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda il personale sanitario e non ha effetti diretti su emissioni o risorse naturali.
+    compromesso: Servirebbero 2,5 miliardi l'anno da redditi alti, fumatori e fornitori non sanitari, in cambio di più infermieri per malati cronici e aree carenti; fuori dall'intermedio, l'attesa la pagano i pazienti dei territori scoperti.
+  06-C3:
+    keynesiana:
+      giudizio: favorevole
+      perche: Un fondo di 0,8 miliardi per far funzionare le Case della Comunità trasforma investimenti fermi in servizi e posti di lavoro sul territorio.
+    austriaca:
+      giudizio: contraria
+      perche: Un fondo nazionale vincolato di 0,8 miliardi fa nascere servizi da un piano centrale e non dalla domanda, pagati con più accise e meno agevolazioni.
+    istituzionale:
+      giudizio: con riserve
+      perche: Contratti e pagamento sui risultati sono buoni, ma i poteri sostitutivi dello Stato sulle Regioni sono stati usati poco, e mancano i medici per riempire le Case.
+    comportamentale:
+      giudizio: con riserve
+      perche: Pagare in base ai risultati può funzionare, ma le prove mostrano anche il rischio di curare gli indicatori invece dei pazienti; serve una misura indipendente come quella di Agenas.
+    schumpeteriana:
+      giudizio: neutra
+      perche: È soprattutto spesa di gestione di servizi territoriali, con effetti modesti su innovazione e crescita.
+    ecologica:
+      giudizio: favorevole
+      perche: Usare strutture già costruite con il PNRR evita sprechi di materiali, e cure vicino a casa riducono spostamenti e accessi impropri agli ospedali.
+    compromesso: 'Lo Stato spende 0,8 miliardi l''anno presi da redditi tra 50.000 e 120.000 euro, fumatori e fornitori; ne beneficiano anziani e malati cronici: la linea rossa è rispettata, salvo il peso delle accise.'
+  06-C4:
+    keynesiana:
+      giudizio: con riserve
+      perche: Un budget di cura sostiene famiglie e lavoro di cura, ma il pilota in 20 ambiti è troppo piccolo per pesare su redditi e occupazione.
+    austriaca:
+      giudizio: con riserve
+      perche: Un budget usabile dalla famiglia lascia libertà di scelta, ma premiare solo alcuni servizi accreditati e una valutazione unica centralizzata limitano quella libertà.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un solo punto di accesso con INPS, azienda sanitaria e Comune riduce la frammentazione tra enti, e chi ha l'accompagnamento non perde diritti.
+    comportamentale:
+      giudizio: favorevole
+      perche: 'Si prova in 20 ambiti per tre anni e si misura se il budget fa emergere lavoro regolare: esattamente l''approccio di sperimentare prima di estendere.'
+    schumpeteriana:
+      giudizio: neutra
+      perche: La misura riguarda l'assistenza agli anziani e ha legami deboli con innovazione e produttività.
+    ecologica:
+      giudizio: neutra
+      perche: Il budget di cura per anziani non ha effetti ambientali rilevanti.
+    compromesso: Il pilota costa poco e lo paga l'Europa, ma fuori dai 20 ambiti le famiglie con anziani non autosufficienti continuano ad aspettare; nessuno perde l'accompagnamento, quindi la linea rossa è rispettata.
+  06-C5:
+    keynesiana:
+      giudizio: favorevole
+      perche: Portare la salute mentale al 5% del fondo sanitario significa assumere circa 14.000 persone, spesa che sostiene lavoro e capacità di lavorare dei giovani.
+    austriaca:
+      giudizio: contraria
+      perche: Una quota di bilancio vincolata che cresce ogni anno irrigidisce la spesa sanitaria, e assorbire il bonus psicologo toglie alla persona la scelta del professionista.
+    istituzionale:
+      giudizio: favorevole
+      perche: Dare la quota vincolata solo alle Regioni che rispettano standard di personale collega i soldi a risultati verificabili e non al solo stanziamento.
+    comportamentale:
+      giudizio: con riserve
+      perche: Servizi per i 14-25 anni e psicologo di base riducono le barriere all'accesso, ma l'effetto sugli accessi in pronto soccorso va valutato per gradi.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Una migliore salute mentale dei giovani protegge il capitale umano futuro, ma 3,4 miliardi l'anno tolgono spazio ad altri investimenti in crescita.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta riguarda i servizi di salute mentale e non tocca ambiente o risorse naturali.
+    compromesso: Servirebbero 3,4 miliardi l'anno da accise, redditi alti e tagli, in cambio di cure per giovani con disagio psichico; il bonus psicologo sostituito dal pubblico può creare un'attesa per chi oggi lo usa.
+  06-C6:
+    keynesiana:
+      giudizio: neutra
+      perche: Si spostano risorse dentro il fondo sanitario senza spesa aggiuntiva, quindi l'effetto sulla domanda complessiva è trascurabile.
+    austriaca:
+      giudizio: con riserve
+      perche: Più farmaci equivalenti e biosimilari aumentano la concorrenza, ma il budget unico resta un tetto amministrativo e i rimborsi legati agli esiti richiedono molta pianificazione.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un tetto unico al posto di tetti separati riduce i contenziosi, e spostare alla prevenzione solo i risparmi accertati è una regola credibile.
+    comportamentale:
+      giudizio: favorevole
+      perche: Più screening e vaccinazioni hanno prove solide di efficacia; pagare i farmaci costosi in base agli esiti lega la spesa a risultati misurati.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Usare le valutazioni europee velocizza l'arrivo dei farmaci nuovi, ma contratti legati agli esiti e pressione sui prezzi possono ridurre gli incentivi a innovare.
+    ecologica:
+      giudizio: neutra
+      perche: Il riordino della spesa farmaceutica non ha effetti ambientali significativi.
+    compromesso: A spesa invariata si tolgono margini alle aziende farmaceutiche e ad altri capitoli sanitari per dare più prevenzione a tutti; nessun costo diretto per le persone fragili, la linea rossa è rispettata.
+  07-C1:
+    keynesiana:
+      giudizio: favorevole
+      perche: Stabilizzare 1.500 persone dell'Ufficio per il processo evita di perdere posti di lavoro e capacità quando finiscono i fondi PNRR.
+    austriaca:
+      giudizio: con riserve
+      perche: Tempi più brevi delle cause aiutano contratti e mercati, ma stabilizzare con concorso riservato rischia di aggiungere personale senza verifica di merito aperta.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un cruscotto pubblico trimestrale per tribunale su tempi e arretrati crea responsabilità, e la giustizia civile rapida è una regola chiave per l'economia.
+    comportamentale:
+      giudizio: favorevole
+      perche: Il pilota in 20 tribunali confrontati con tribunali simili dopo 24 mesi è un disegno da valutazione seria prima di estendere.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Lo smistamento digitale delle cause porta tecnologia nella giustizia, e processi più rapidi favoriscono investimenti e nuove imprese.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda l'organizzazione dei tribunali e non ha effetti ambientali rilevanti.
+    compromesso: Lo Stato sposta 0,10 miliardi dentro il bilancio della Giustizia per avere cause più rapide; chi vive vicino ai tribunali fuori dal pilota aspetta ancora, ma nessuno a basso reddito paga.
+  07-C2:
+    keynesiana:
+      giudizio: con riserve
+      perche: Assumere 1.000 persone negli uffici per l'esecuzione esterna crea lavoro, ma l'effetto sulla domanda è piccolo e il taglio alla custodia lo compensa in parte.
+    austriaca:
+      giudizio: con riserve
+      perche: Ridurre il carcere per pene brevi costa meno allo Stato, ma nuovi uffici e valutazioni d'ufficio aumentano il peso della macchina pubblica.
+    istituzionale:
+      giudizio: favorevole
+      perche: Una statistica ufficiale sulla recidiva e la valutazione d'ufficio delle misure alternative rendono il sistema misurabile e applicano davvero regole oggi sulla carta.
+    comportamentale:
+      giudizio: favorevole
+      perche: La valutazione d'ufficio supera l'inerzia di chi oggi non chiede la misura, e le prove indicano meno recidiva con pene scontate nella comunità per i casi a basso rischio.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La proposta riguarda l'esecuzione delle pene, con legami deboli con innovazione e produttività.
+    ecologica:
+      giudizio: favorevole
+      perche: Parte della misura si paga riformando i sussidi dannosi per l'ambiente, che smettono di premiare attività inquinanti.
+    compromesso: Lo Stato spende 0,25 miliardi l'anno e spera di risparmiare sul carcere; ne beneficiano detenuti a basso rischio e sicurezza futura, con un rischio politico se una persona ammessa commette un reato grave.
+  07-C3:
+    keynesiana:
+      giudizio: con riserve
+      perche: Stimare il fabbisogno di lavoro aiuta le imprese a trovare persone, ma tagliare le convenzioni dei centri di accoglienza riduce redditi e lavoro in quel settore.
+    austriaca:
+      giudizio: con riserve
+      perche: 'Più dati sui nulla osta sono utili, ma stimare il fabbisogno di lavoro per settore è pianificazione: solo il mercato sa davvero quali lavoratori servono.'
+    istituzionale:
+      giudizio: favorevole
+      perche: Un Osservatorio indipendente e l'obbligo di motivare gli scostamenti del decreto flussi rendono le scelte verificabili, qualunque sia la linea politica.
+    comportamentale:
+      giudizio: favorevole
+      perche: Decidere l'asilo entro 6 mesi in 3 Commissioni su circa 40, con valutazione, permette di capire cosa funziona prima di cambiare tutto.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Far incontrare meglio lavoratori stranieri e imprese aiuta la crescita, ma la misura migliora i dati più che attirare competenze qualificate.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta riguarda dati e procedure su migrazione e asilo, senza effetti ambientali rilevanti.
+    compromesso: Lo Stato spende poco e risparmia sui centri di accoglienza; i richiedenti asilo aspettano meno nelle 3 Commissioni pilota, ma i tagli all'accoglienza possono pesare su persone fragili e vanno controllati.
+  07-C4:
+    keynesiana:
+      giudizio: favorevole
+      perche: Prestiti agevolati e fondi di coesione per ristrutturare i beni confiscati portano lavori e attività economiche in territori spesso poveri.
+    austriaca:
+      giudizio: con riserve
+      perche: Prestiti senza fondo perduto sono meglio dei sussidi, ma 200 persone e nuove sedi rafforzano un'Agenzia statale invece di vendere più beni al mercato.
+    istituzionale:
+      giudizio: favorevole
+      perche: Dati aperti sullo stato di ogni bene, con i tempi di ogni fase, rendono visibili ritardi e responsabilità e rafforzano la fiducia nello Stato contro la criminalità.
+    comportamentale:
+      giudizio: con riserve
+      perche: Pubblicare i tempi spinge gli enti ad agire, ma senza contributi i Comuni più poveri possono non chiedere i prestiti, come la proposta stessa ammette.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Rilanciare le aziende confiscate può salvare imprese e lavoro, ma molte sono poco competitive e il fondo rischia di tenere in vita attività senza futuro.
+    ecologica:
+      giudizio: favorevole
+      perche: Riusare immobili esistenti evita nuovo consumo di suolo, e parte della misura si paga riducendo sussidi dannosi per l'ambiente.
+    compromesso: 'Lo Stato usa prestiti invece di contributi per risparmiare, ma così i Comuni più poveri rischiano di non riusare i beni confiscati: è un punto di tensione con l''attenzione ai territori fragili.'
+  07-C5:
+    keynesiana:
+      giudizio: con riserve
+      perche: Spesa militare crescente sostiene industria e lavoro, ma 32 miliardi l'anno coperti con tagli e tasse tolgono domanda e servizi altrove.
+    austriaca:
+      giudizio: contraria
+      perche: Un piano decennale fino al 3,5% del PIL sposta enormi risorse dalle scelte private allo Stato, con coperture che il programma stesso giudica insufficienti.
+    istituzionale:
+      giudizio: con riserve
+      perche: Relazione annuale verificata dalla Corte dei conti e acquisti comuni europei aiutano, ma una spesa così grande crea rischi di rendite e di cattura da parte dei fornitori.
+    comportamentale:
+      giudizio: con riserve
+      perche: Non ci sono prove che legare la spesa a un obiettivo in percentuale del PIL produca più sicurezza; conta come si spende, non quanto.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: La spesa per la difesa può generare ricerca e tecnologia, soprattutto con progetti comuni europei, ma toglie fondi a scuola e ricerca civile.
+    ecologica:
+      giudizio: contraria
+      perche: Le coperture togliendo spazio alle politiche per il clima e una forte crescita di mezzi militari aumentano consumi di energia e materiali.
+    compromesso: Più sicurezza costerebbe 32 miliardi l'anno, oltre ogni copertura disponibile, togliendo spazio a sanità, scuola e clima; la linea rossa sarebbe a rischio, motivo per cui la proposta è esclusa.
+  07-C6:
+    keynesiana:
+      giudizio: favorevole
+      perche: Centri regionali, formazione e assunzioni di tecnici sono investimento pubblico che protegge servizi essenziali e crea lavoro qualificato.
+    austriaca:
+      giudizio: con riserve
+      perche: La sicurezza informatica degli enti pubblici è un compito pubblico, ma servizi gratis offerti da centri regionali tolgono agli enti la responsabilità di proteggersi.
+    istituzionale:
+      giudizio: favorevole
+      perche: Condividere monitoraggio e risposta agli incidenti supera la debolezza dei Comuni piccoli, che da soli non hanno competenze né scala.
+    comportamentale:
+      giudizio: favorevole
+      perche: Formazione di base ed esercitazioni annuali agiscono sull'errore umano, causa frequente degli attacchi; il risultato va misurato con tempi di ripristino e incidenti.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Una pubblica amministrazione digitale sicura è base per servizi innovativi, e la domanda di competenze cyber stimola un settore tecnologico in crescita.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda la sicurezza informatica e non ha effetti ambientali rilevanti.
+    compromesso: Servirebbero 0,35 miliardi l'anno dalle agevolazioni fiscali per proteggere ospedali e Comuni; restandone fuori, lo Stato risparmia ma chi usa quei servizi resta esposto agli attacchi informatici.
+  08-P1:
+    keynesiana:
+      giudizio: neutra
+      perche: 'Costa 15 milioni l''anno pagati con meno consulenze: nessun effetto apprezzabile su domanda e occupazione.'
+    austriaca:
+      giudizio: con riserve
+      perche: Un parere non vincolante non distorce le scelte, ma affidare a un'Assemblea il peso tra valori dà l'illusione che l'impatto delle leggi si possa calcolare dall'alto.
+    istituzionale:
+      giudizio: con riserve
+      perche: Valutazioni pubbliche aiutano, ma pesi tra i valori fissati da un'Assemblea sorteggiata e stime fatte con l'intelligenza artificiale rischiano di essere contestate e poi ignorate.
+    comportamentale:
+      giudizio: con riserve
+      perche: Obbligare il Governo a spiegarsi può cambiare i comportamenti, ma l'Assemblea sorteggiata con una sola sessione l'anno va provata e valutata.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Usare l'intelligenza artificiale nella valutazione delle leggi è innovazione nel modo di governare, con regole fissate prima degli obblighi europei.
+    ecologica:
+      giudizio: favorevole
+      perche: Rendere visibili gli effetti delle leggi sulle generazioni future aiuta a non scaricare sul domani costi ambientali e di bilancio.
+    compromesso: 'Costa 15 milioni tolti alle consulenze e obbliga il Governo a motivare le scelte; i cittadini vedono chi guadagna e chi perde: nessuna vera tensione con la linea rossa.'
+  08-P2:
+    keynesiana:
+      giudizio: neutra
+      perche: È una riforma delle procedure parlamentari senza effetti sulla spesa o sulla domanda.
+    austriaca:
+      giudizio: favorevole
+      perche: Vietare gli emendamenti estranei nei decreti e valutare le leggi costose porta norme più semplici e prevedibili per cittadini e imprese.
+    istituzionale:
+      giudizio: favorevole
+      perche: Scambiare il voto a data certa con la fine dei decreti omnibus allinea gli incentivi del Governo e riduce le norme infilate per gruppi di interesse.
+    comportamentale:
+      giudizio: con riserve
+      perche: Le clausole di valutazione spesso restano sulla carta; l'obiettivo del 90% attuato nel 2031 dovrà essere controllato davvero, non solo dichiarato.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Regole più chiare e stabili aiutano gli investimenti, ma l'effetto su innovazione e produttività è indiretto e lento.
+    ecologica:
+      giudizio: neutra
+      perche: La riforma del processo legislativo non ha effetti ambientali diretti.
+    compromesso: 'Il Governo perde agilità sui decreti omnibus ma ottiene il voto a data certa; cittadini e imprese guadagnano leggi più chiare, senza costi per le persone: nessuna vera tensione con la linea rossa.'
+  08-P3:
+    keynesiana:
+      giudizio: neutra
+      perche: Una clausola di stabilità della legge elettorale a costo zero non incide su domanda e occupazione.
+    austriaca:
+      giudizio: favorevole
+      perche: Regole del gioco stabili e note per tempo, che le maggioranze non possono cambiare a proprio favore, sono il tipo di regola semplice che questa scuola preferisce.
+    istituzionale:
+      giudizio: favorevole
+      perche: Impedire a chi governa di cambiare la legge elettorale vicino al voto limita l'abuso delle regole, e il rapporto pubblico dopo ogni elezione misura la rappresentanza.
+    comportamentale:
+      giudizio: con riserve
+      perche: Regole stabili aumentano la fiducia, ma senza il voto dove si vive per studio o lavoro gli ostacoli pratici all'affluenza restano.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La stabilità delle regole elettorali ha legami molto deboli con innovazione e crescita.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta riguarda le regole elettorali e non ha effetti ambientali.
+    compromesso: 'Nessun costo; le maggioranze future perdono libertà di cambiare le regole vicino al voto, mentre chi studia o lavora lontano da casa aspetta ancora il voto dove vive: la linea rossa non è toccata.'
+  08-P4:
+    keynesiana:
+      giudizio: favorevole
+      perche: Un fondo europeo per beni pubblici comuni e il rimborso del debito comune con risorse europee evitano tagli nazionali che deprimerebbero la domanda.
+    austriaca:
+      giudizio: contraria
+      perche: Nuove tasse europee e un fondo comune aumentano spesa e potere centrale a Bruxelles, allontanando le decisioni da cittadini e mercati.
+    istituzionale:
+      giudizio: con riserve
+      perche: Il legame con lo stato di diritto è utile, ma nuove tasse e un fondo europeo allontanano spesa e responsabilità dagli elettori e aprono spazi alle lobby a Bruxelles.
+    comportamentale:
+      giudizio: neutra
+      perche: L'esito dipende da un negoziato tra Stati, dove le prove su comportamenti individuali hanno poco da dire.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Un fondo europeo per reti e ricerca permette investimenti di scala che i singoli Stati non fanno da soli.
+    ecologica:
+      giudizio: favorevole
+      perche: Risorse dal mercato delle emissioni e dalla tassa sul carbonio alle frontiere fanno pagare l'inquinamento e finanziano l'adattamento al clima.
+    compromesso: 'Nessun costo nazionale: pagherebbero grandi imprese e settori inquinanti; il rischio è che i fondi europei si spostino da coesione e agricoltura, colpendo territori più deboli, punto da sorvegliare.'
+  08-P5:
+    keynesiana:
+      giudizio: con riserve
+      perche: Bloccare l'aiuto in valore nominale evita tagli, ma lasciarlo allo 0,30% del reddito non sostiene la crescita dei Paesi partner e i loro scambi.
+    austriaca:
+      giudizio: con riserve
+      perche: Valutare e chiudere i programmi inefficaci va bene, ma l'aiuto pubblico tra Stati resta un trasferimento che può creare dipendenza e rendite nei Paesi riceventi.
+    istituzionale:
+      giudizio: favorevole
+      perche: Contare a parte i costi di accoglienza e valutare in modo indipendente i programmi, anche del Piano Mattei, rende l'aiuto onesto e verificabile.
+    comportamentale:
+      giudizio: favorevole
+      perche: Usare l'1% dei nuovi programmi per valutazioni che confrontano chi riceve l'aiuto con chi no è proprio il metodo sperimentale di Duflo e Banerjee.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La misura migliora la qualità dell'aiuto, ma ha effetti limitati su innovazione e produttività in Italia.
+    ecologica:
+      giudizio: con riserve
+      perche: Valutare meglio l'aiuto è utile, ma senza più risorse non cresce il sostegno ai Paesi poveri per adattarsi al clima che cambia.
+    compromesso: Lo Stato non spende di più e chiede più rigore, ma l'aiuto non cresce e le persone povere dei Paesi partner ricevono meno dello 0,7% promesso; in Italia nessuno a basso reddito paga.
+  08-P6:
+    keynesiana:
+      giudizio: favorevole
+      perche: Voucher temporanei per entrare in nuovi mercati sostengono la domanda estera per le piccole imprese, utile se i mercati tradizionali rallentano.
+    austriaca:
+      giudizio: contraria
+      perche: Voucher pubblici per entrare in India o nel Golfo premiano scelte che le imprese conoscono meglio dello Stato e spesso farebbero comunque da sole.
+    istituzionale:
+      giudizio: favorevole
+      perche: Uno sportello unico di ICE, SACE e SIMEST riduce la frammentazione, e la chiusura della misura senza 2 euro di export per euro pubblico è una regola credibile.
+    comportamentale:
+      giudizio: favorevole
+      perche: Misurare l'effetto con un gruppo di controllo e chiudere se non funziona è il modo corretto di provare un incentivo prima di renderlo stabile.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Entrare in mercati nuovi spinge le piccole imprese a crescere, imparare e innovare, e riduce la dipendenza da pochi clienti.
+    ecologica:
+      giudizio: con riserve
+      perche: Aiutare le imprese ad adeguarsi alle regole su carbonio e deforestazione è positivo, ma più export verso mercati lontani aumenta trasporti ed emissioni.
+    compromesso: Lo Stato risparmia 0,4 miliardi lasciando fuori la misura, ma le piccole imprese del Sud restano più esposte a dazi e crisi; nella versione piena alcune filiere agricole perderebbero, con compensazioni temporanee.
+  09-C1:
+    keynesiana:
+      giudizio: neutra
+      perche: Pubblicare dati e codice delle analisi costa 70 milioni l'anno senza effetti apprezzabili sulla domanda.
+    austriaca:
+      giudizio: favorevole
+      perche: Dati e modelli pubblici permettono a chiunque di controllare i conti dello Stato, mettendo a nudo le pretese di chi pianifica dall'alto.
+    istituzionale:
+      giudizio: favorevole
+      perche: Rifare i conti delle scelte pubbliche con dati e codice aperti toglie alle amministrazioni la possibilità di mostrare solo gli scenari favorevoli.
+    comportamentale:
+      giudizio: favorevole
+      perche: 'Rendere riproducibili le analisi è la base del metodo delle prove: senza dati aperti non si può verificare se una misura funziona.'
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Software aperto e dati pubblici sono conoscenza riusabile da ricerca e imprese, una fonte di innovazione a basso costo.
+    ecologica:
+      giudizio: neutra
+      perche: La trasparenza delle analisi non ha effetti ambientali diretti, anche se aiuta a verificare gli impatti delle leggi sul clima.
+    compromesso: 'Costa 70 milioni l''anno tolti alle consulenze e chiede più lavoro alle amministrazioni, che perdono la libertà di mostrare solo scenari favorevoli; i cittadini guadagnano controllo: nessuna vera tensione con la linea rossa.'
+  09-C2:
+    keynesiana:
+      giudizio: con riserve
+      perche: Meno pratiche per persone e imprese è utile, ma lasciare l'adeguamento a risorse proprie degli enti può gravare sui Comuni piccoli già in difficoltà.
+    austriaca:
+      giudizio: favorevole
+      perche: Non chiedere dati che lo Stato già ha riduce il peso della burocrazia sui cittadini senza spesa nuova e senza nuovi uffici.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un diritto esigibile, un cruscotto ente per ente e un indennizzo pagato da chi sbaglia allineano gli incentivi delle amministrazioni con quelli dei cittadini.
+    comportamentale:
+      giudizio: favorevole
+      perche: Togliere passaggi e documenti riduce la fatica che allontana le persone dai servizi online; vedere chi ha consultato i propri dati aumenta la fiducia.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Usare davvero la piattaforma dati costruita con il PNRR aumenta la produttività della pubblica amministrazione e libera tempo per le imprese.
+    ecologica:
+      giudizio: neutra
+      perche: Il principio di chiedere i dati una volta sola ha effetti ambientali trascurabili.
+    compromesso: 'Lo Stato non spende, ma gli enti inadempienti pagano indennizzi e i Comuni piccoli rischiano ritardi; le persone, anche anziane o meno esperte, risparmiano tempo e carte: la linea rossa è rispettata.'
+  09-C3:
+    keynesiana:
+      giudizio: favorevole
+      perche: 3.000 tecnici nei Comuni piccoli del Sud e delle aree interne aiutano a spendere fondi e pagare prima le imprese, con effetti positivi sulle economie locali.
+    austriaca:
+      giudizio: con riserve
+      perche: Sostituire consulenze esterne con personale pubblico può costare meno, ma crea un nuovo corpo statale centrale invece di lasciare ai Comuni la scelta dei fornitori.
+    istituzionale:
+      giudizio: favorevole
+      perche: Stazioni appaltanti qualificate e una carriera tecnica nazionale riducono errori e rischi di corruzione nelle gare dei Comuni troppo piccoli per farle bene.
+    comportamentale:
+      giudizio: con riserve
+      perche: L'adesione volontaria rispetta i Comuni ma può lasciare fuori proprio i più deboli; il confronto tra aderenti e non aderenti aiuterà a capire l'effetto.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Portare informatica e dati nei piccoli Comuni colma un divario di competenze, e trattenere i tecnici esperti del PNRR conserva capitale umano.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda le competenze tecniche dei Comuni e non ha effetti ambientali diretti.
+    compromesso: A spesa invariata si spostano assunzioni da profili generici a tecnici e si tagliano consulenze; ne beneficiano i piccoli Comuni del Sud, mentre chi cerca posti amministrativi generici ne trova meno.
+  09-C4:
+    keynesiana:
+      giudizio: con riserve
+      perche: Senza contributo statale i piccoli enti pagano i canoni con i propri bilanci e potrebbero tagliare altri servizi locali proprio quando la spesa corrente cresce.
+    austriaca:
+      giudizio: favorevole
+      perche: La clausola di uscita e i formati aperti permettono di cambiare fornitore, aumentano la concorrenza e non creano nuovi sussidi né nuova spesa.
+    istituzionale:
+      giudizio: favorevole
+      perche: Clausole di uscita, prezzi massimi Consip e risparmi pubblicati riducono il rischio di restare legati a un solo fornitore e rendono controllabili i risultati.
+    comportamentale:
+      giudizio: con riserve
+      perche: 'Gli enti piccoli, davanti a canoni nuovi in bilancio, potrebbero tornare per inerzia ai server locali: serve misurare chi abbandona il cloud e perché.'
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Servizi trasferibili in formati aperti abbassano le barriere per nuovi fornitori e spingono l'amministrazione verso tecnologie più moderne e sicure.
+    ecologica:
+      giudizio: con riserve
+      perche: Dismettere server locali poco efficienti riduce l'energia usata, ma la proposta non chiede di misurare consumi ed emissioni dei centri dati.
+    compromesso: Lo Stato risparmia senza fondo, ma i piccoli enti pagano i canoni dai propri bilanci e rischiano meno servizi locali; nessun costo diretto sui redditi bassi, tensione sui Comuni poveri.
+  09-C5:
+    keynesiana:
+      giudizio: neutra
+      perche: 'La spesa è piccola, 0,08 miliardi, e coperta da tagli di licenze: non cambia in modo rilevante domanda e occupazione.'
+    austriaca:
+      giudizio: con riserve
+      perche: Un assistente pubblico unico sostituisce le licenze del mercato e concentra le scelte tecnologiche in un'agenzia, con il rischio di uno strumento poco aggiornato.
+    istituzionale:
+      giudizio: favorevole
+      perche: Albo pubblico dei sistemi, valutazione d'impatto pubblicata e revisione umana motivata rendono controllabile chi decide con algoritmi e proteggono i diritti.
+    comportamentale:
+      giudizio: con riserve
+      perche: 'La revisione umana rischia di diventare una firma automatica, perché le persone tendono a fidarsi della macchina: servono controlli a campione sulle revisioni.'
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Formazione su intelligenza artificiale e dati per tutto il personale e modelli aperti condivisi aumentano il capitale umano e la diffusione della tecnologia.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta riguarda regole e competenze digitali; l'energia usata dall'assistente condiviso non è un tema centrale del testo.
+    compromesso: Costo piccolo coperto da tagli di licenze; ci guadagnano le persone protette da revisione umana, ma chi vive fuori da aree interne e Mezzogiorno attende l'aiuto digitale; linea rossa rispettata.
+  01-P7:
+    keynesiana:
+      giudizio: favorevole
+      perche: Rimborsi automatici entro luglio e crediti oggi persi restituiti alle famiglie, 0,15 miliardi l'anno, sostengono i redditi di chi spende quasi tutto.
+    austriaca:
+      giudizio: con riserve
+      perche: 'Semplificare è utile, ma il silenzio-assenso dà allo Stato il potere di fissare il conto: chi non controlla accetta errori a proprio danno.'
+    istituzionale:
+      giudizio: favorevole
+      perche: Un conto di una pagina con diritto di correzione online o allo sportello riduce costi di adempimento e rende visibile ciò che il fisco già sa.
+    comportamentale:
+      giudizio: favorevole
+      perche: Il conto che diventa definitivo senza risposta sfrutta l'inerzia a favore delle persone, come in Danimarca dove l'80% non tocca nulla.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La misura semplifica un adempimento per famiglie e pensionati ma non tocca innovazione, imprese o produttività.
+    ecologica:
+      giudizio: neutra
+      perche: Il conto fiscale precompilato non ha effetti ambientali rilevanti.
+    compromesso: Lo Stato spende 0,15 miliardi in crediti oggi persi e ci guadagnano pensionati e famiglie; resta in attesa chi lavora con sola certificazione unica e non dichiara; linea rossa rispettata.
+  01-P8:
+    keynesiana:
+      giudizio: con riserve
+      perche: Togliere detrazioni a circa 7 milioni di persone riduce un po' i redditi disponibili, anche se le somme sono di poche decine di euro.
+    austriaca:
+      giudizio: favorevole
+      perche: Eliminare agevolazioni piccole che orientano le scelte di spesa rende il fisco più neutrale e semplice, senza nuovi interventi.
+    istituzionale:
+      giudizio: favorevole
+      perche: Meno agevolazioni significa meno documenti, meno controlli e meno spazio per piccole rendite difese da gruppi organizzati, come assicurazioni e settori specifici.
+    comportamentale:
+      giudizio: favorevole
+      perche: Detrazioni da 44 o 53 euro chiedono scontrini e tempo e cambiano poco le scelte; toglierle avvicina la dichiarazione automatica.
+    schumpeteriana:
+      giudizio: neutra
+      perche: Le detrazioni abolite su veterinario e assicurazioni vita non incidono su innovazione o produttività.
+    ecologica:
+      giudizio: neutra
+      perche: Le detrazioni toccate non hanno legami con l'ambiente.
+    compromesso: Lo Stato risparmia e semplifica togliendo poche decine di euro l'anno a circa 7 milioni di persone; non è una perdita grave per i redditi bassi, e restano le detrazioni per disabilità.
+  01-P9:
+    keynesiana:
+      giudizio: neutra
+      perche: 'Gli importi restano uguali per tutti: nessun effetto sulla domanda finché non si riduce lo scalino tra 32.000 e 40.000 euro.'
+    austriaca:
+      giudizio: con riserve
+      perche: Una sola formula semplifica, ma resta un prelievo del 54% sull'euro in più tra 32.000 e 40.000 euro, che scoraggia lavoro e straordinari.
+    istituzionale:
+      giudizio: favorevole
+      perche: Unire tre strumenti nati in anni diversi rende la regola più leggibile e prepara una correzione trasparente della progressività.
+    comportamentale:
+      giudizio: con riserve
+      perche: Le persone capiranno meglio la busta paga, ma lo scalino che punisce gli aumenti resta e continua a frenare chi valuta più ore.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Semplificare aiuta, ma l'aliquota effettiva al 54% sui redditi medi resta un freno a impegno, carriera e mobilità dei lavoratori qualificati.
+    ecologica:
+      giudizio: neutra
+      perche: Il riordino delle detrazioni da lavoro non ha effetti ambientali.
+    compromesso: 'Nessuna tensione reale: costo zero e nessuno perde, ma chi guadagna tra 32.000 e 40.000 euro aspetta ancora il taglio dello scalino del 54%.'
+  01-P10:
+    keynesiana:
+      giudizio: con riserve
+      perche: Più gettito dagli autonomi toglie reddito a piccole attività; l'effetto è limitato se la lettera permette di correggere con sanzioni ridotte.
+    austriaca:
+      giudizio: con riserve
+      perche: 'Accettabile usare solo dati già posseduti, ma incroci estesi tra agenzie aumentano il potere dello Stato sui privati: lo Statuto delle garanzie deve reggere.'
+    istituzionale:
+      giudizio: favorevole
+      perche: Registro pubblico dei modelli di rischio, audit, contraddittorio e Garante per i dati rendono i controlli mirati e limitano abusi e arbitrio.
+    comportamentale:
+      giudizio: favorevole
+      perche: Le lettere che invitano a correggere hanno prove sperimentali di efficacia; il passo graduale prima dell'accertamento aumenta l'adesione spontanea.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Ridurre l'evasione toglie il vantaggio sleale a chi non paga e aiuta le imprese oneste e più produttive a crescere.
+    ecologica:
+      giudizio: neutra
+      perche: I controlli su redditi e contributi non hanno effetti ambientali diretti.
+    compromesso: Lo Stato recupera gettito con poca spesa e chi paga il giusto ci guadagna; il rischio di errori sui piccoli autonomi è contenuto da lettera, contraddittorio e garanzie scritte.
+  01-P11:
+    keynesiana:
+      giudizio: neutra
+      perche: 'La versione scelta è solo una valutazione: non sposta spesa né redditi in modo rilevante.'
+    austriaca:
+      giudizio: favorevole
+      perche: Chiudere la lotteria se l'effetto netto è nullo elimina un incentivo pubblico che distorce le scelte di pagamento e costa senza risultati provati.
+    istituzionale:
+      giudizio: favorevole
+      perche: Valutazione indipendente entro 12 mesi con dati pubblicati e regola di chiusura creano disciplina sulle misure che altrimenti restano per inerzia.
+    comportamentale:
+      giudizio: favorevole
+      perche: 'Le lotterie sfruttano la tendenza a sopravvalutare piccole probabilità: è giusto verificare con dati se cambiano davvero la richiesta di scontrino.'
+    schumpeteriana:
+      giudizio: neutra
+      perche: L'accordo sui pagamenti elettronici delle piccole spese aiuta poco la diffusione tecnologica; il resto non tocca innovazione.
+    ecologica:
+      giudizio: neutra
+      perche: Valutare lotteria e cashback non ha effetti ambientali.
+    compromesso: 'Nessuna tensione reale: costo zero e più rigore sulla spesa; perde solo chi partecipa alla lotteria degli scontrini se la valutazione la chiude.'
+  01-P12:
+    keynesiana:
+      giudizio: favorevole
+      perche: Rateazione automatica e niente condoni puntano sul recupero graduale, senza strette improvvise di liquidità sulle piccole imprese in difficoltà.
+    austriaca:
+      giudizio: favorevole
+      perche: Meno adempimenti per le piccole partite IVA e la fine dei condoni rendono le regole più semplici e prevedibili.
+    istituzionale:
+      giudizio: favorevole
+      perche: Zero condoni rompe l'aspettativa del prossimo perdono, e togliere dal magazzino i crediti irrecuperabili concentra la riscossione dove rende.
+    comportamentale:
+      giudizio: favorevole
+      perche: Registri precompilati da confermare e rateazione online automatica riducono la complessità che porta a rimandare i pagamenti.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Meno tempo speso in burocrazia lascia alle piccole imprese più energie per il lavoro e rende più semplice aprire un'attività.
+    ecologica:
+      giudizio: neutra
+      perche: La riscossione fiscale non ha effetti ambientali.
+    compromesso: Lo Stato riscuote di più senza condoni e le piccole partite IVA hanno meno adempimenti; la rateazione automatica evita strette improvvise su chi è in difficoltà, linea rossa rispettata.
+  09-C6:
+    keynesiana:
+      giudizio: neutra
+      perche: La misura cambia valutazioni e procedure senza toccare occupazione pubblica né spesa in modo rilevante; i tagli all'esternalizzazione sono piccoli.
+    austriaca:
+      giudizio: con riserve
+      perche: Indicatori fissati dal centro misurano male il valore dei servizi senza prezzi e possono spingere gli uffici a curare il numero, non il cittadino.
+    istituzionale:
+      giudizio: favorevole
+      perche: Indicatori pubblicati, limite del 30% alle valutazioni massime e dati disciplinari per ente rendono la dirigenza responsabile dei risultati.
+    comportamentale:
+      giudizio: con riserve
+      perche: 'Il piano di miglioramento scritto con la persona è utile, ma quote fisse di valutazione possono ridurre motivazione e collaborazione: va sperimentato prima.'
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Misurare tempi, arretrati ed errori crea pressione a migliorare l'organizzazione e la produttività degli uffici pubblici.
+    ecologica:
+      giudizio: neutra
+      perche: La valutazione del personale pubblico non ha effetti ambientali.
+    compromesso: Più servizi misurati per cittadini e imprese a costo quasi nullo; il peso ricade su dirigenti e personale poco impegnato, con il piano di miglioramento come tutela prima di ogni sanzione.
+  09-C7:
+    keynesiana:
+      giudizio: favorevole
+      perche: Nessun licenziamento per automazione e tempo liberato spostato su sportelli e arretrati proteggono l'occupazione e migliorano i servizi.
+    austriaca:
+      giudizio: con riserve
+      perche: Il vincolo del 70% del tempo liberato a mansioni decise dall'alto e la garanzia del posto impediscono di usare il risparmio dove serve di più.
+    istituzionale:
+      giudizio: favorevole
+      perche: Il patto firmato prima con i sindacati e la certificazione annuale delle ore da AgID e Ragioneria riducono resistenze e annunci senza riscontro.
+    comportamentale:
+      giudizio: con riserve
+      perche: 'Le ore liberate dichiarate tendono a essere gonfiate: la certificazione esterna è utile ma serve un confronto con uffici non automatizzati.'
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Automatizzare i lavori ripetitivi con formazione retribuita per chi cambia mansione è il modo in cui la tecnologia aumenta la produttività.
+    ecologica:
+      giudizio: neutra
+      perche: L'automazione delle pratiche d'ufficio non ha effetti ambientali rilevanti.
+    compromesso: Lo Stato guadagna efficienza e tempi più rapidi, i cittadini sportelli migliori; i risparmi sono rinviati perché nessuno perde il posto e le sostituzioni calano solo dopo la certificazione.
+  09-C8:
+    keynesiana:
+      giudizio: con riserve
+      perche: La scelta di non sostituire chi va in pensione riduce nel tempo l'occupazione pubblica, che nelle aree deboli sostiene domanda e redditi.
+    austriaca:
+      giudizio: favorevole
+      perche: Decidere per ogni uscita se il posto serve ancora evita di replicare automaticamente la struttura e libera risorse.
+    istituzionale:
+      giudizio: favorevole
+      perche: Decisioni motivate e pubbliche nel piano dei fabbisogni rendono visibili le scelte e limitano assunzioni per abitudine o per clientela.
+    comportamentale:
+      giudizio: favorevole
+      perche: Contrasta l'inerzia di sostituire lo stesso profilo; l'affiancamento di 4 mesi conserva conoscenze che spesso si perdono senza accorgersene.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Usare i pensionamenti per assumere nuovi profili e riqualificare 50.000 persone aggiorna le competenze, soprattutto nei sistemi informativi.
+    ecologica:
+      giudizio: neutra
+      perche: Il ricambio del personale pubblico non ha effetti ambientali.
+    compromesso: Lo Stato può non sostituire posti automatizzati e risparmiare; il rischio è meno servizi nei piccoli Comuni, attenuato dall'affiancamento di 4 mesi e dal fatto che nessuno è spinto a uscire.
+  08-P7:
+    keynesiana:
+      giudizio: neutra
+      perche: 'Un cruscotto dei rischi nelle gare è una regola di trasparenza: i risparmi stimati sono piccoli e il loro uso non è deciso dalla proposta.'
+    austriaca:
+      giudizio: favorevole
+      perche: Più concorrenza nelle gare e meno offerte uniche fanno funzionare i prezzi come segnali; il cruscotto non sanziona in automatico.
+    istituzionale:
+      giudizio: favorevole
+      perche: Dati aperti, indicatore di completezza per ente e validazione indipendente dei falsi allarmi colpiscono rendite e reticenza senza gogna per le persone.
+    comportamentale:
+      giudizio: favorevole
+      perche: Il confronto pubblico con l'atteso nazionale spinge gli enti a migliorare, e la misura dei falsi allarmi evita di inseguire indicatori sbagliati.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Gare con più concorrenti aprono il mercato pubblico a imprese nuove e più efficienti invece che ai soliti fornitori.
+    ecologica:
+      giudizio: neutra
+      perche: Il cruscotto dei rischi negli appalti non riguarda l'ambiente.
+    compromesso: 'Nessuna tensione reale: costo minimo, possibili risparmi di circa 0,29 miliardi e beneficio per tutti; pagano consulenze esterne e enti poco trasparenti, non le persone.'
+  05-C7:
+    keynesiana:
+      giudizio: favorevole
+      perche: Risorse stabili, 0,19 miliardi l'anno, alle scuole più svantaggiate senza tagli all'organico sostengono i territori deboli e lavoro educativo.
+    austriaca:
+      giudizio: contraria
+      perche: Una quota per alunno decisa dal centro, con il 70% legato a un menu nazionale, toglie a chi conosce gli alunni la scelta su come spendere.
+    istituzionale:
+      giudizio: favorevole
+      perche: Una quota fissa senza bando, rendicontata in dati aperti, sostituisce fondi temporanei assegnati a chi sa scrivere progetti.
+    comportamentale:
+      giudizio: favorevole
+      perche: Il menu usa interventi con prove sperimentali, come il tutoraggio in piccoli gruppi, e l'assegnazione senza domanda evita che le scuole più deboli restino escluse.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Migliorare la matematica degli alunni più svantaggiati aumenta il capitale umano futuro, base della produttività.
+    ecologica:
+      giudizio: neutra
+      perche: Il fondo per le scuole svantaggiate non ha effetti ambientali.
+    compromesso: Lo Stato spende 0,19 miliardi togliendo agevolazioni fiscali, a favore di 700.000 alunni svantaggiati; le scuole perdono libertà sul 70% dei fondi; la linea rossa è rispettata e anzi rafforzata.
+  05-C8:
+    keynesiana:
+      giudizio: con riserve
+      perche: Il pilota è piccolo e temporaneo, 0,03 miliardi; l'effetto su lavoro e servizi locali dipende dall'estensione dopo il 2029.
+    austriaca:
+      giudizio: con riserve
+      perche: È nuova spesa pubblica per servizi culturali, ma il pilota con fondi europei limita il rischio e lascia decidere se estendere.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un pilota in 3 Regioni con obiettivi misurati prima di fissare regole nazionali è un modo credibile di decidere.
+    comportamentale:
+      giudizio: favorevole
+      perche: Orari estesi in autoservizio e biblioteche di rete nelle scuole riducono gli ostacoli pratici all'uso; il pilota permette di misurare l'effetto.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Più lettura e accesso ai libri rafforzano competenze di base e capitale umano.
+    ecologica:
+      giudizio: neutra
+      perche: Le biblioteche hanno effetti ambientali trascurabili; il prestito condiviso è comunque un uso efficiente delle risorse.
+    compromesso: Spesa piccola e temporanea con fondi europei; ne beneficiano studenti e residenti di 3 Regioni, mentre gli altri aspettano l'esito del pilota; nessun costo su redditi bassi.
+  05-C9:
+    keynesiana:
+      giudizio: favorevole
+      perche: Sconti dell'80% ai giovani con ISEE basso e attività nelle scuole sostengono la domanda per il settore culturale.
+    austriaca:
+      giudizio: con riserve
+      perche: Le esperienze culturali scelte dalla scuola e la tariffa sussidiata orientano consumi decisi dallo Stato e pesano per il 40% su soggetti culturali e Comuni.
+    istituzionale:
+      giudizio: favorevole
+      perche: Avviso pubblico per scegliere le esperienze e valutazione prima di toccare le carte per i diciottenni rendono le decisioni controllabili.
+    comportamentale:
+      giudizio: favorevole
+      perche: La tariffa che si attiva da sola sull'app IO supera la mancata richiesta tipica dei bonus, e l'esperienza in orario scolastico raggiunge tutti.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La partecipazione culturale può aiutare la creatività, ma la proposta non incide in modo diretto su innovazione o produttività.
+    ecologica:
+      giudizio: neutra
+      perche: La misura non ha effetti ambientali rilevanti.
+    compromesso: Spesa piccola e temporanea; ci guadagnano giovani con ISEE fino a 15.000 euro nei territori pilota, gli altri aspettano; il 40% dello sconto pesa su soggetti culturali e Comuni.
+  02-C7:
+    keynesiana:
+      giudizio: favorevole
+      perche: Finanziamento stabile di 0,09 miliardi per équipe e alloggi sostiene redditi e lavoro sociale nelle città dove si concentra il bisogno.
+    austriaca:
+      giudizio: con riserve
+      perche: Un nuovo livello essenziale crea spesa permanente; meglio sarebbe liberare l'offerta di case, ma dare un contratto proprio rispetta la scelta della persona.
+    istituzionale:
+      giudizio: favorevole
+      perche: Rendere l'intervento un livello essenziale con obiettivi di permanenza nell'alloggio supera i fondi a scadenza del PNRR.
+    comportamentale:
+      giudizio: favorevole
+      perche: 'Housing First ha prove sperimentali solide: dare prima la casa, senza condizioni preliminari, tiene in alloggio la grande maggioranza delle persone.'
+    schumpeteriana:
+      giudizio: neutra
+      perche: La misura è di protezione sociale e non riguarda innovazione o crescita della produttività.
+    ecologica:
+      giudizio: neutra
+      perche: L'accoglienza delle persone senza dimora non ha effetti ambientali rilevanti.
+    compromesso: Lo Stato spende 0,09 miliardi l'anno per persone senza dimora, tra le più fragili; costano agevolazioni tagliate e meno posti di dormitorio, da riconvertire senza lasciare nessuno senza riparo.
+  06-C8:
+    keynesiana:
+      giudizio: favorevole
+      perche: Più ore di cura a domicilio e 500 squadre di infermieri aumentano occupazione qualificata e sostengono famiglie con anziani.
+    austriaca:
+      giudizio: con riserve
+      perche: Squadre autonome usano la conoscenza locale degli infermieri, ma restano 0,10 miliardi di spesa nuova pagata con accise, decisa dal centro.
+    istituzionale:
+      giudizio: favorevole
+      perche: Pagare a ora di cura invece che a visita corregge un incentivo sbagliato negli appalti; la partenza a scaglioni permette il confronto.
+    comportamentale:
+      giudizio: favorevole
+      perche: La partenza con distretti di confronto è un buon disegno per misurare se il modello olandese funziona anche in Italia prima di estenderlo.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: È un'innovazione organizzativa che può aumentare la produttività della cura e ridurre i ricoveri evitabili.
+    ecologica:
+      giudizio: neutra
+      perche: L'organizzazione dell'assistenza domiciliare non ha effetti ambientali rilevanti.
+    compromesso: 'Non è un risparmio: 0,10 miliardi l''anno per più ore di cura a casa agli anziani fragili, pagati da chi fuma e da spese non sanitarie; linea rossa rispettata.'
+  06-C9:
+    keynesiana:
+      giudizio: con riserve
+      perche: 'Il pilota temporaneo con fondi europei è piccolo: senza fondi stabili dopo il 2029 il lavoro creato rischia di sparire.'
+    austriaca:
+      giudizio: con riserve
+      perche: È un nuovo servizio pubblico, ma il pilota con valutazione e il ruolo limitato, senza diagnosi a scuola, contengono il rischio.
+    istituzionale:
+      giudizio: favorevole
+      perche: Collegare le équipe alla Casa della Comunità, con consenso dei genitori e dati solo nel fascicolo sanitario, dà regole chiare e tutela la privacy.
+    comportamentale:
+      giudizio: favorevole
+      perche: Un punto di ascolto dentro la scuola riduce vergogna e attese, e il pilota con valutazione a confronto misura l'effetto prima di estendere.
+    schumpeteriana:
+      giudizio: neutra
+      perche: Il benessere psicologico aiuta l'apprendimento, ma la misura non riguarda direttamente innovazione o produttività.
+    ecologica:
+      giudizio: neutra
+      perche: Le équipe di benessere a scuola non hanno effetti ambientali.
+    compromesso: Spesa piccola e temporanea per studenti di 100 reti di scuole; gli altri aspettano il pilota, e senza fondi stabili dopo il 2029 i ragazzi seguiti rischiano di perdere il servizio.
+  01-P13:
+    keynesiana:
+      giudizio: favorevole
+      perche: Il rimborso in denaro entro 90 giorni alle giovani imprese sostiene investimenti in ricerca anche quando le imprese non hanno utili.
+    austriaca:
+      giudizio: con riserve
+      perche: Regole fisse e chiusura del patent box semplificano, ma resta un sussidio che sceglie quali spese premiare al posto del mercato.
+    istituzionale:
+      giudizio: favorevole
+      perche: Regole stabili per 5 anni e certificazione preventiva che vincola il fisco tolgono l'incertezza e il contenzioso dei recuperi tardivi.
+    comportamentale:
+      giudizio: con riserve
+      perche: 'La certezza aiuta, ma non ci sono prove che le piccole imprese reagiscano al 13%: andrebbe misurato quanta ricerca è davvero aggiuntiva.'
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Spostare il sostegno dal patent box delle grandi imprese alla ricerca delle piccole e giovani imprese è coerente con la crescita trainata dall'innovazione.
+    ecologica:
+      giudizio: neutra
+      perche: Il credito non distingue la ricerca utile all'ambiente da quella che non lo è.
+    compromesso: Esclusa dal programma intermedio; la versione piena costerebbe 0,30 miliardi quasi coperti dal patent box, spostando benefici dalle grandi alle piccole imprese; nessun effetto diretto sui redditi bassi.
+  01-P14:
+    keynesiana:
+      giudizio: favorevole
+      perche: La domanda pubblica di soluzioni nuove sostiene investimenti delle imprese, anche se il pilota da 0,03 miliardi è piccolo.
+    austriaca:
+      giudizio: con riserve
+      perche: Le amministrazioni scelgono quali problemi finanziare e rischiano di sbagliare, ma la gara tra imprese e la proprietà intellettuale privata limitano il danno.
+    istituzionale:
+      giudizio: favorevole
+      perche: Tre fasi con selezione, valutazione obbligatoria e prosecuzione solo se positiva danno disciplina e scadenze chiare.
+    comportamentale:
+      giudizio: favorevole
+      perche: Partire con 3 sfide e una valutazione prima di estendere è il modo giusto per capire se gli enti poi comprano davvero le soluzioni.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Lo Stato come primo cliente di soluzioni nuove, con il 60% di piccole e medie imprese tra i vincitori, è una politica per missioni classica.
+    ecologica:
+      giudizio: favorevole
+      perche: Le sfide su protezione civile ed energia possono produrre soluzioni utili alla transizione e all'adattamento al clima.
+    compromesso: Spesa piccola e temporanea con fondi europei tolti ad altri progetti; i cittadini avranno servizi migliori solo dopo anni di prove e se la valutazione è positiva.
+  01-P15:
+    keynesiana:
+      giudizio: neutra
+      perche: 'La versione scelta è solo regole e non aggiunge capitale: effetti sulla domanda trascurabili.'
+    austriaca:
+      giudizio: favorevole
+      perche: Togliere ostacoli, regole chiare e decisione entro 60 giorni senza nuovi fondi pubblici lascia al mercato scegliere quali imprese crescono.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un regolamento tipo con quota dell'ateneo fissata e tempi certi riduce arbitrio e lungaggini negli atenei.
+    comportamentale:
+      giudizio: favorevole
+      perche: Il congedo con diritto di rientro riduce la paura di perdere il posto, che frena chi fa ricerca dal fondare un'impresa.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Le regole aiutano a creare spin-off, ma senza capitale di rischio aggiuntivo, oggi allo 0,07% del PIL, molte imprese non cresceranno.
+    ecologica:
+      giudizio: neutra
+      perche: Le regole sugli spin-off non riguardano l'ambiente.
+    compromesso: 'Nessuna tensione reale: costo zero, beneficio per chi fa ricerca e fonda imprese; gli atenei perdono un po'' di libertà sulle condizioni.'
+  05-C10:
+    keynesiana:
+      giudizio: con riserve
+      perche: 'I voucher temporanei sono piccoli: senza una regola stabile, i centri nati con il PNRR rischiano di ridurre personale dopo il 2026.'
+    austriaca:
+      giudizio: con riserve
+      perche: Dare voucher alle imprese lascia decidere alla domanda, ma resta un sussidio pubblico all'acquisto di ricerca che le imprese potrebbero pagare da sole.
+    istituzionale:
+      giudizio: favorevole
+      perche: Il pilota misura la domanda reale prima di creare la rete e lega il sostegno ai risultati, limitando la sopravvivenza di centri inutili.
+    comportamentale:
+      giudizio: favorevole
+      perche: Il pilota con voucher in 5 centri è un test concreto di quanto le piccole imprese comprano ricerca, prima di decidere la rete.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Collegare centri di ricerca e piccole imprese, come nel modello Fraunhofer, è un motore di trasferimento tecnologico e produttività.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta non orienta la ricerca applicata verso obiettivi ambientali.
+    compromesso: Spesa piccola e temporanea; ne beneficiano le piccole imprese che comprano ricerca, mentre i centri senza clienti perdono sostegno e il loro personale può restare senza lavoro.
+  04-P7:
+    keynesiana:
+      giudizio: favorevole
+      perche: Un fondo decennale per ultimo miglio, porti e terminal è investimento pubblico stabile che sostiene lavoro e domanda.
+    austriaca:
+      giudizio: con riserve
+      perche: Regole stabili aiutano, ma premiare un modo di trasporto contro un altro è un sussidio che sposta le scelte delle imprese.
+    istituzionale:
+      giudizio: favorevole
+      perche: Unire incentivi annuali e incerti in un fondo di 10 anni dà regole credibili, e lo sportello doganale unico riduce i costi burocratici.
+    comportamentale:
+      giudizio: con riserve
+      perche: Le imprese investono solo con regole certe, ma non ci sono prove che un premio per il traffico in più cambi molto le abitudini logistiche.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Documenti digitali, treni da 750 metri e porti più efficienti aumentano la produttività della logistica.
+    ecologica:
+      giudizio: favorevole
+      perche: 'Si paga riducendo i rimborsi sul gasolio dei camion e fa pagare di più le navi che inquinano in porto: il costo ambientale ricade su chi lo causa.'
+    compromesso: Esclusa dal programma intermedio; la versione piena costerebbe 0,27 miliardi pagati in parte dagli autotrasportatori con meno rimborsi sul gasolio, a favore di chi vive lungo strade con meno camion.
+  04-P8:
+    keynesiana:
+      giudizio: favorevole
+      perche: Le risorse restano al settore dell'autotrasporto e sostengono investimenti nel rinnovo delle flotte, senza togliere reddito netto alle imprese.
+    austriaca:
+      giudizio: con riserve
+      perche: Le aste al costo più basso per tonnellata di CO2 sono uno strumento di mercato, ma resta un sussidio pubblico a una tecnologia scelta.
+    istituzionale:
+      giudizio: favorevole
+      perche: Il tetto di 200 euro per tonnellata evitata e le aste trasparenti legano la spesa ai risultati e limitano i favori.
+    comportamentale:
+      giudizio: con riserve
+      perche: 'Le piccole imprese esitano davanti a tecnologie nuove: la riserva aiuta, ma servono dati su chi partecipa davvero alle aste.'
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Sostenere i primi camion a zero emissioni e la rete di ricarica accelera la diffusione di una tecnologia nuova.
+    ecologica:
+      giudizio: favorevole
+      perche: Togliere gli sconti sui pedaggi ai camion più inquinanti elimina un sussidio dannoso e premia chi riduce le emissioni.
+    compromesso: Le risorse restano al settore; le imprese con camion vecchi perdono gli sconti sui pedaggi e i piccoli padroncini possono soffrire, attenuato dalla riserva nelle aste; benefici di aria pulita per tutti.
+  04-P9:
+    keynesiana:
+      giudizio: con riserve
+      perche: Obbligare piccole imprese e negozi a cambiare furgone senza aiuti pesa sui loro conti e può ridurre investimenti e lavoro.
+    austriaca:
+      giudizio: contraria
+      perche: 'Vietare per legge i furgoni non elettrici nei centri impone una tecnologia: meglio far pagare il costo dell''inquinamento e lasciare scegliere a imprese e negozi.'
+    istituzionale:
+      giudizio: favorevole
+      perche: Classi, permessi e segnaletica uguali in tutta Italia, con 4 anni di preavviso, sostituiscono regole diverse in ogni Comune.
+    comportamentale:
+      giudizio: favorevole
+      perche: Una scadenza chiara e lontana aiuta le imprese a programmare il cambio dei mezzi, come mostrano i Paesi Bassi.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Un mercato nazionale prevedibile per i furgoni elettrici accelera la diffusione della tecnologia e degli investimenti nella logistica.
+    ecologica:
+      giudizio: favorevole
+      perche: Consegne a emissioni zero nei centri riducono smog, rumore e CO2 dove vivono più persone.
+    compromesso: Costo zero per lo Stato, aria pulita per chi vive nei centri; il costo del cambio furgone cade su piccole imprese e negozi senza aiuti, un punto che mette alla prova la linea rossa.
+  09-C9:
+    keynesiana:
+      giudizio: favorevole
+      perche: 'Nessun licenziamento e ore spostate verso servizi sociali che mancano: la domanda e l''occupazione non calano, e il costo del pilota è piccolo e coperto da fondi europei.'
+    austriaca:
+      giudizio: con riserve
+      perche: Una nuova squadra centrale e un catalogo di lavori decisi dall'alto rischiano di pianificare dove serve il lavoro, invece di lasciarlo scegliere agli enti.
+    istituzionale:
+      giudizio: favorevole
+      perche: Registro pubblico delle ore liberate, consultazione dei sindacati e tetto ai posti non sostituiti creano regole verificabili e riducono il rischio di risparmi solo annunciati.
+    comportamentale:
+      giudizio: favorevole
+      perche: Si parte con un pilota in tre amministrazioni, si misurano le ore prima di estendere e i passaggi di lavoro restano volontari, il che aiuta l'adesione.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Portare l'intelligenza artificiale dentro gli enti, misurando il tempo liberato, è un modo concreto per far crescere la produttività del settore pubblico.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda organizzazione e lavoro negli uffici pubblici e non tocca in modo rilevante risorse naturali o emissioni.
+    compromesso: Lo Stato libera ore e riduce posti solo con i pensionamenti, chi riceve servizi sociali ne guadagna; il costo è l'attesa del pilota e nessuno è licenziato, quindi la linea rossa è rispettata.
+  06-C10:
+    keynesiana:
+      giudizio: con riserve
+      perche: Spostare persone verso Case della Comunità sostiene i servizi, ma sostituire solo l'80% dei pensionamenti riduce i posti per i giovani che cercano lavoro.
+    austriaca:
+      giudizio: con riserve
+      perche: Automatizzare la burocrazia sanitaria è utile, ma un programma nazionale guidato da Agenas rischia di imporre strumenti uguali a realtà diverse.
+    istituzionale:
+      giudizio: favorevole
+      perche: 'Nessuna decisione su priorità o esenzioni è automatica e le ore liberate vanno in un registro: regole chiare che proteggono pazienti e controllano i risultati.'
+    comportamentale:
+      giudizio: favorevole
+      perche: Un pilota in 10 aziende sanitarie e il passaggio volontario con formazione pagata rispettano le resistenze delle persone e permettono di vedere se funziona.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Usare strumenti già provati per automatizzare prenotazioni e fatture libera capitale umano verso compiti di cura, con più produttività nel servizio sanitario.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riorganizza il lavoro amministrativo in sanità e non ha effetti ambientali rilevanti.
+    compromesso: 'Più agilità negli uffici e più personale per infermieri e Case della Comunità; pagano i giovani con meno concorsi amministrativi, mentre pazienti fragili non perdono nulla: linea rossa rispettata.'
+  09-C10:
+    keynesiana:
+      giudizio: favorevole
+      perche: 'Spendere in tempo i fondi europei evita di perderli: più investimenti arrivano a imprese e Comuni e sostengono la domanda, soprattutto nel Mezzogiorno.'
+    austriaca:
+      giudizio: con riserve
+      perche: 'Accelerare l''istruttoria è utile, ma il problema di fondo resta: bandi e contributi pubblici che orientano le scelte di imprese e Comuni.'
+    istituzionale:
+      giudizio: favorevole
+      perche: 'Decide sempre la persona, lo strumento cita l''articolo del bando e la valutazione è affidata a chi non l''ha costruito: buone garanzie contro errori e conflitti.'
+    comportamentale:
+      giudizio: favorevole
+      perche: Il kit facoltativo riduce la complessità per chi fa domanda e il confronto con bandi istruiti a mano è un test serio prima di estendere.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Usare strumenti digitali per i controlli ripetitivi rende più produttiva la pubblica amministrazione e libera i funzionari per le eccezioni.
+    ecologica:
+      giudizio: neutra
+      perche: La misura cambia come si istruiscono i bandi, non cosa si finanzia; l'effetto ambientale dipende dai contenuti dei bandi.
+    compromesso: Istruttorie più rapide salvano fondi europei e danno contributi prima a cittadini, imprese e Comuni; non c'è una vera tensione, il costo è temporaneo e lo pagano le società di assistenza esterna.
+  01-P16:
+    keynesiana:
+      giudizio: con riserve
+      perche: Tetti rigidi per ministero e tutte le entrate inattese al deficit riducono lo spazio per sostenere la domanda in una fase debole.
+    austriaca:
+      giudizio: favorevole
+      perche: Un limite chiaro alla spesa di ogni ministero frena la crescita dello Stato e impedisce di spendere entrate inattese in nuovi interventi.
+    istituzionale:
+      giudizio: favorevole
+      perche: 'Superare il tetto richiede una legge motivata e una nota dell''Ufficio parlamentare di bilancio: regola credibile che riduce le richieste di fondi in corso d''anno.'
+    comportamentale:
+      giudizio: con riserve
+      perche: Sapere prima quanto si avrà aiuta a programmare, ma ci sono poche prove che tetti per ministero non vengano aggirati con deroghe.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Conti stabili aiutano gli investimenti privati, ma tetti stretti possono comprimere spese per ricerca e istruzione che fanno crescere la produttività.
+    ecologica:
+      giudizio: favorevole
+      perche: Ridurre il debito alleggerisce il peso lasciato alle generazioni future, purché i tetti non taglino gli investimenti per il clima.
+    compromesso: Conti più ordinati e meno interessi per i giovani, contro meno flessibilità in corso d'anno; la linea rossa va vigilata, perché un tetto stretto può comprimere servizi usati da chi ha redditi bassi.
+  01-P17:
+    keynesiana:
+      giudizio: neutra
+      perche: 'La misura migliora l''analisi della spesa ma non decide tagli né aumenti: l''effetto sulla domanda dipende da cosa farà poi il Parlamento.'
+    austriaca:
+      giudizio: favorevole
+      perche: Esaminare ogni anno 15-25 miliardi di spesa e costringere il Governo a spiegare i suoi no aiuta a eliminare spese senza risultati.
+    istituzionale:
+      giudizio: favorevole
+      perche: Il principio «rispetta o spiega» e la stima pubblica dei programmi elettorali riducono il potere dei numeri controllati solo dal Governo.
+    comportamentale:
+      giudizio: favorevole
+      perche: 'Le revisioni propongono opzioni basate su dati e risultati, e i risparmi non si contano finché non sono tagliati per legge: approccio prudente e basato su prove.'
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Rivedere la spesa libera risorse che possono andare a usi più produttivi, come ricerca e capitale umano.
+    ecologica:
+      giudizio: neutra
+      perche: Rafforzare l'Ufficio parlamentare di bilancio non tocca di per sé l'ambiente, salvo che le revisioni includano costi ambientali.
+    compromesso: 'Più controllo sulla spesa senza tagli automatici: il Governo perde potere sui numeri, chi usa i servizi guadagna spesa più efficace; nessuna tensione reale con la linea rossa.'
+  01-P18:
+    keynesiana:
+      giudizio: favorevole
+      perche: Aggiornare l'Assegno di inclusione entro 2 mesi da un cambio di reddito sostiene subito chi perde il lavoro, quando la spesa serve di più.
+    austriaca:
+      giudizio: con riserve
+      perche: Prestazioni più precise sono un passo avanti, ma concentrare i dati di redditi tra INPS e Agenzia delle entrate rafforza molto il potere dello Stato.
+    istituzionale:
+      giudizio: favorevole
+      perche: Accessi tracciati e visibili alla persona, parere del Garante e valutazione d'impatto sono garanzie concrete contro l'abuso dei dati.
+    comportamentale:
+      giudizio: favorevole
+      perche: Usare dati già trasmessi evita domande in più alle famiglie, che spesso non chiedono l'ISEE corrente per complessità, e il pilota viene valutato.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La misura migliora i pagamenti del welfare ma non incide in modo rilevante su innovazione o produttività delle imprese.
+    ecologica:
+      giudizio: neutra
+      perche: Si tratta di dati e prestazioni sociali, senza effetti rilevanti su risorse naturali o emissioni.
+    compromesso: Lo Stato paga meno somme non dovute e chi perde il lavoro riceve aiuto entro 2 mesi; il prezzo è più concentrazione di dati personali, non costi per i redditi bassi, che ne beneficiano.
+  02-C8:
+    keynesiana:
+      giudizio: con riserve
+      perche: Il correttore che riduce la rivalutazione delle pensioni alte può togliere reddito spendibile proprio quando la spesa pubblica supera le previsioni.
+    austriaca:
+      giudizio: favorevole
+      perche: Obbligare a coprire dentro il sistema pensionistico ogni uscita anticipata impedisce promesse oggi pagate da altri domani.
+    istituzionale:
+      giudizio: favorevole
+      perche: Una regola automatica, con stima per generazione e confronto pubblico tra Ragioneria e Ufficio di bilancio, limita le scelte di corto respiro dei governi.
+    comportamentale:
+      giudizio: con riserve
+      perche: 'Il legame con l''aspettativa di vita è stato più volte attenuato: le regole automatiche funzionano solo se la politica non le sospende, e qui servono prove.'
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Contenere la spesa per pensioni lascia più risorse per istruzione, ricerca e lavoro dei giovani, che sostengono la crescita futura.
+    ecologica:
+      giudizio: favorevole
+      perche: Non lasciare debiti pensionistici scoperti alle generazioni future è coerente con l'attenzione al lungo periodo, anche se la misura non tocca l'ambiente.
+    compromesso: 'Pensioni sostenibili per i giovani; il costo, solo se scatta il correttore, cade su circa 1 milione di pensioni oltre 6 volte il minimo, mentre gli assegni bassi restano protetti: linea rossa rispettata.'
+  02-C9:
+    keynesiana:
+      giudizio: favorevole
+      perche: Continuare l'aiuto a chi cerca lavoro dopo la fine del programma GOL sostiene occupazione e redditi, con un tasso di occupazione molto sotto la media europea.
+    austriaca:
+      giudizio: con riserve
+      perche: I centri per l'impiego pubblici conoscono poco il mercato; meglio la riduzione degli incentivi all'assunzione senza effetto, prevista insieme.
+    istituzionale:
+      giudizio: favorevole
+      perche: Obiettivi misurabili e revisione del percorso se non dà +5 punti di occupazione rendono la spesa responsabile dei risultati.
+    comportamentale:
+      giudizio: favorevole
+      perche: 'L''estrazione casuale in 10 province valutata da INAPP e Banca d''Italia è un vero esperimento: si saprà con prove se il percorso funziona.'
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Orientamento, formazione breve e tirocinio per chi è lontano dal lavoro aumentano il capitale umano e la partecipazione al lavoro.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda le politiche del lavoro e non ha effetti ambientali rilevanti.
+    compromesso: Spesa una tantum europea per aiutare chi è più lontano dal lavoro, contro meno incentivi alle imprese che assumerebbero comunque; il gruppo estratto senza percorso attende, ed è un test delicato della linea rossa.
+  01-P19:
+    keynesiana:
+      giudizio: favorevole
+      perche: Tassare gli utili fermi nelle holding spinge a distribuirli o reinvestirli, trasformando risparmio inattivo in spesa o investimenti.
+    austriaca:
+      giudizio: con riserve
+      perche: Le regole sui reinvestimenti, le soglie e la riserva per acquisizioni rendono il fisco più complesso e possono influenzare dove le famiglie mettono il capitale.
+    istituzionale:
+      giudizio: con riserve
+      perche: Chiude un canale per pagare meno, ma soglie, reinvestimenti, riserve e holding estere creano regole molto complesse, difficili da controllare e facili da aggirare.
+    comportamentale:
+      giudizio: con riserve
+      perche: Franchigie di 100.000 euro e soglie precise invitano a riorganizzazioni per restarne fuori; mancano stime ufficiali su quanto valgano questi canali.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Esentando i reinvestimenti in imprese e beni strumentali, la regola spinge i capitali fermi verso attività produttive e nuove imprese.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda la tassazione dei dividendi e non tocca in modo diretto risorse naturali o emissioni.
+    compromesso: Più entrate e stessa imposta sullo stesso reddito, pagate solo da famiglie con holding oltre 100.000 euro di proventi fermi; nessun costo per i redditi bassi, linea rossa rispettata.
+  01-P21:
+    keynesiana:
+      giudizio: neutra
+      perche: 'Il gettito è contenuto e riguarda patrimoni alti con bassa propensione a spendere: l''effetto sulla domanda complessiva è piccolo.'
+    austriaca:
+      giudizio: con riserve
+      perche: Tassare la successione di polizze rende più costoso trasmettere il risparmio e rafforza il controllo statale sui patrimoni privati.
+    istituzionale:
+      giudizio: favorevole
+      perche: Distinguere polizze di vera protezione da contenitori finanziari e riaprire il registro dei titolari effettivi chiude scappatoie usate da pochi.
+    comportamentale:
+      giudizio: con riserve
+      perche: Il test del 10% di rischio è semplice, ma chi pianifica patrimoni cercherà nuovi strumenti; servono dati per vedere se il gettito arriva davvero.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La misura tocca strumenti finanziari di trasmissione del patrimonio, con effetti limitati su innovazione e investimenti produttivi.
+    ecologica:
+      giudizio: neutra
+      perche: Le regole su polizze e trust non hanno effetti rilevanti su ambiente e risorse naturali.
+    compromesso: 'Lo Stato recupera gettito da polizze e trust usati per pagare meno; pagano patrimoni oltre le franchigie, mentre le polizze di vera protezione non cambiano: nessuna tensione con la linea rossa.'
+  01-P22:
+    keynesiana:
+      giudizio: neutra
+      perche: 'Il gettito aggiuntivo è modesto e pagato in 10 rate: l''effetto sulla domanda è piccolo in un senso o nell''altro.'
+    austriaca:
+      giudizio: con riserve
+      perche: Classificare liquidità e titoli come passivi con soglie fisse è arbitrario e può punire riserve prudenti che le imprese tengono per le crisi.
+    istituzionale:
+      giudizio: favorevole
+      perche: 'L''esenzione resta per chi continua un''impresa operativa e si toglie a chi usa holding di soli titoli: meno rendite legate alla forma giuridica.'
+    comportamentale:
+      giudizio: con riserve
+      perche: Le famiglie potrebbero riorganizzare le holding per sembrare operative; l'obiettivo di imprese ancora attive dopo 5 anni va misurato davvero.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Proteggere il passaggio d'impresa aiuta la continuità, ma tassare le plusvalenze alla vendita può frenare la cessione a gestori più capaci.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda l'imposta di successione e non ha effetti diretti sull'ambiente.
+    compromesso: 'Più gettito e più equità tra eredi; pagano solo eredi di grandi patrimoni passivi o plusvalenze oltre 1 milione, mentre chi continua un''impresa e chi sta sotto le franchigie non paga: linea rossa rispettata.'
+  01-P23:
+    keynesiana:
+      giudizio: neutra
+      perche: Produrre statistiche e seguire i grandi patrimoni non cambia in modo diretto la domanda; il recupero atteso va a ridurre il deficit.
+    austriaca:
+      giudizio: con riserve
+      perche: Conoscere chi paga quanto è utile, ma un'unità dedicata ai grandi patrimoni rischia di diventare un controllo mirato su poche persone.
+    istituzionale:
+      giudizio: favorevole
+      perche: Dati ufficiali sulle aliquote effettive e sul gettito dei regimi speciali rendono trasparente chi beneficia delle regole fiscali.
+    comportamentale:
+      giudizio: favorevole
+      perche: L'accordo di collaborazione con sanzioni ridotte solo per i rischi comunicati prima premia la trasparenza invece di contare solo sulla paura.
+    schumpeteriana:
+      giudizio: neutra
+      perche: Statistiche e controlli fiscali non incidono in modo rilevante su innovazione e produttività.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda dati e fisco sui redditi alti, senza effetti ambientali rilevanti.
+    compromesso: Un piccolo costo per avere dati su chi paga quanto e più gettito dai grandi patrimoni; il peso del controllo cade solo su redditi molto alti, nessuna tensione con la linea rossa.
+  08-P8:
+    keynesiana:
+      giudizio: neutra
+      perche: Le regole sulle lobby non toccano spesa pubblica, domanda o occupazione in modo rilevante.
+    austriaca:
+      giudizio: con riserve
+      perche: Meno favori ai gruppi organizzati è positivo, ma un registro obbligatorio con sanzioni aggiunge burocrazia a chi vuole solo parlare con i decisori.
+    istituzionale:
+      giudizio: favorevole
+      perche: Registro unico per tutti, sindacati compresi, agenda pubblica e impronta legislativa rendono visibile chi influenza le leggi e riducono il rischio di cattura.
+    comportamentale:
+      giudizio: con riserve
+      perche: La trasparenza funziona se qualcuno legge i dati; obblighi molto ampi possono spingere a contatti informali non registrati.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Limitare l'accesso privilegiato delle imprese già forti aiuta i nuovi arrivati, che oggi non hanno canali verso i decisori.
+    ecologica:
+      giudizio: neutra
+      perche: Le regole valgono per tutti gli interessi; possono rendere visibile la pressione dei settori inquinanti, ma l'effetto ambientale è indiretto.
+    compromesso: 'Più trasparenza a costo quasi nullo per lo Stato; pagano in obblighi lobbisti, decisori e grandi donatori, mentre cittadini e associazioni restano liberi: nessuna tensione reale con la linea rossa.'
+  08-P9:
+    keynesiana:
+      giudizio: neutra
+      perche: Verificare dichiarazioni e porte girevoli non incide su domanda, spesa o occupazione in modo significativo.
+    austriaca:
+      giudizio: con riserve
+      perche: Ridurre i conflitti di interesse è giusto, ma una nuova sezione di 70 persone con accesso ai dati fiscali amplia i poteri di controllo pubblico.
+    istituzionale:
+      giudizio: favorevole
+      perche: Verifiche di merito sulle dichiarazioni, pareri vincolanti sulle porte girevoli e ritorno del periodo di attesa chiudono il divario tra regole e pratica.
+    comportamentale:
+      giudizio: favorevole
+      perche: Il controllo a sorteggio del 20% rende credibile la verifica per tutti a basso costo, e nessun obbligo nuovo sotto i 15.000 abitanti evita carichi inutili.
+    schumpeteriana:
+      giudizio: neutra
+      perche: Regole più chiare sui conflitti aiutano la fiducia, ma l'effetto su innovazione e crescita è indiretto.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda integrità e incarichi pubblici e non ha effetti ambientali rilevanti.
+    compromesso: Pochi milioni per verifiche che proteggono la fiducia dei cittadini; il costo è per i titolari di incarichi di vertice e per le imprese che attendono il parere, non per le persone fragili.
+  08-P10:
+    keynesiana:
+      giudizio: neutra
+      perche: La dichiarazione del titolare effettivo non cambia il volume degli appalti né la domanda; ne migliora la qualità.
+    austriaca:
+      giudizio: favorevole
+      perche: Una sola dichiarazione digitale verificata in automatico, con correzione possibile delle omissioni, riduce i controlli a mano e protegge la concorrenza leale.
+    istituzionale:
+      giudizio: favorevole
+      perche: Sapere chi controlla davvero chi vince le gare fa emergere società schermo e conflitti prima dell'aggiudicazione, non solo a indagine aperta.
+    comportamentale:
+      giudizio: favorevole
+      perche: Dichiarare una sola volta nel fascicolo digitale riduce la fatica e gli errori; la pubblicazione dei nomi sopra 1 milione aumenta l'attenzione.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Gare più pulite premiano le imprese più capaci invece di quelle meglio collegate, con più concorrenza negli appalti.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda la trasparenza delle imprese negli appalti e non ha effetti diretti sull'ambiente.
+    compromesso: Lo Stato risparmia controlli a mano e i cittadini hanno gare più pulite; il costo è un adempimento una tantum per le imprese e la pubblicazione dei nomi, nessuna tensione con la linea rossa.
+  08-P11:
+    keynesiana:
+      giudizio: neutra
+      perche: 'Controlli a sorteggio e piani di correzione sono regole di governo della spesa: non cambiano in modo rilevante domanda e occupazione.'
+    austriaca:
+      giudizio: con riserve
+      perche: Controllare chi spende fondi pubblici è giusto, ma più ispezioni non risolvono il problema di troppa spesa decisa dall'alto.
+    istituzionale:
+      giudizio: favorevole
+      perche: Il sorteggio pubblico di 300 enti rende ogni ente controllabile e fa salire il rischio per chi distrae fondi contando di non essere segnalato.
+    comportamentale:
+      giudizio: favorevole
+      perche: Si basa su prove dal Brasile, dove i controlli sorteggiati hanno ridotto la corruzione, e un gruppo non sorteggiato permette di misurare l'effetto.
+    schumpeteriana:
+      giudizio: neutra
+      perche: Migliorare il controllo sui fondi aiuta l'efficienza degli investimenti, ma non incide direttamente su innovazione e tecnologia.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda i controlli sulla spesa e non tocca in modo diretto l'ambiente.
+    compromesso: 'Pochi milioni per proteggere i fondi destinati ai territori; il costo sono alcune settimane di lavoro per 300 enti estratti, senza oneri per le persone: nessuna tensione con la linea rossa.'
+  07-C7:
+    keynesiana:
+      giudizio: favorevole
+      perche: Ridurre la paura della firma con un reato stretto e pareri preventivi può sbloccare appalti e investimenti pubblici oggi rallentati.
+    austriaca:
+      giudizio: con riserve
+      perche: Un reato tassativo è meglio di uno vago, ma premi pagati a chi segnala possono creare incentivi distorti e segnalazioni interessate.
+    istituzionale:
+      giudizio: favorevole
+      perche: Punire solo l'abuso voluto di regole scritte, con sanzioni minori all'ANAC e protezione per chi segnala, rende la regola credibile senza paralizzare gli uffici.
+    comportamentale:
+      giudizio: favorevole
+      perche: Proteggere chi segue un parere scritto riduce la paura che blocca le decisioni, e la revisione dopo 3 anni misura gli effetti reali.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Meno corruzione nelle gare e nelle autorizzazioni premia le imprese più capaci e rende meno rischioso entrare nei mercati pubblici.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda il diritto penale dei pubblici ufficiali e non ha effetti ambientali diretti.
+    compromesso: Amministrazione più agile senza paura della firma, contro il rischio di lasciare impuniti abusi non intenzionali; i cittadini guadagnano tutela e chi segnala ha assistenza, nessun costo per i redditi bassi.
+  01-P24:
+    keynesiana:
+      giudizio: favorevole
+      perche: Un minimo d'imposta su patrimoni oltre 50 milioni, con bassa propensione a spendere, finanzia misure per le imprese con effetti limitati sulla domanda.
+    austriaca:
+      giudizio: contraria
+      perche: Tassare ogni anno il patrimonio, comprese quote d'impresa non quotate, richiede valutazioni arbitrarie e toglie capitale a chi investe.
+    istituzionale:
+      giudizio: con riserve
+      perche: Colpisce solo chi paga poco rispetto a ciò che ha e misura i grandi patrimoni, ma valutazioni e uscite all'estero mettono alla prova l'applicazione.
+    comportamentale:
+      giudizio: con riserve
+      perche: Le prove sulle imposte patrimoniali mostrano fughe e pianificazione; gli obiettivi su partenze e investimenti vanno misurati prima di contare sul gettito.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Il pagamento rateale delle quote d'impresa aiuta, ma un'imposta annua sul capitale può ridurre gli investimenti e il rischio degli imprenditori.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda l'equità fiscale sui grandi patrimoni e non tocca direttamente l'ambiente.
+    compromesso: Gettito da circa 2.100 persone con oltre 50 milioni che pagano poco, in cambio di rischi di fuga e investimenti più bassi; nessun costo per i redditi bassi, linea rossa rispettata.
+  01-P25:
+    keynesiana:
+      giudizio: favorevole
+      perche: Il 24% sugli utili lasciati in azienda spinge le piccole imprese a reinvestire, sostenendo investimenti e lavoro.
+    austriaca:
+      giudizio: favorevole
+      perche: 'Tassare allo stesso modo gli utili reinvestiti qualunque sia la forma giuridica toglie una distorsione: la scelta la fa l''impresa, non il fisco.'
+    istituzionale:
+      giudizio: con riserve
+      perche: La clausola di protezione è utile, ma la vecchia IRI fu abrogata con effetto retroattivo, e legarla all'imposta sui grandi patrimoni la rende fragile.
+    comportamentale:
+      giudizio: con riserve
+      perche: 'L''adesione è facoltativa e la regola è nuova: serve vedere quante imprese scelgono il regime e se reinvestono davvero, senza prelievi mascherati.'
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Più utili reinvestiti nelle imprese di persone aiutano la loro crescita e rafforzano il patrimonio delle piccole imprese.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda la tassazione delle imprese e non ha effetti ambientali diretti.
+    compromesso: Le imprese di persone che reinvestono pagano meno, con un costo di 0,63 miliardi l'anno coperto dall'imposta sui grandi patrimoni; la linea rossa va vigilata se servissero le altre coperture del caso prudente.
+  09-C11:
+    keynesiana:
+      giudizio: con riserve
+      perche: 'Non sostituire i pensionamenti riduce i posti pubblici, ma il risparmio torna come tasse più basse sul lavoro: l''effetto sulla domanda è in parte compensato.'
+    austriaca:
+      giudizio: favorevole
+      perche: Ridurre i posti resi inutili dalle macchine e restituire l'80% del risparmio come meno tasse rende più snello lo Stato.
+    istituzionale:
+      giudizio: favorevole
+      perche: 'Il risparmio conta solo se la spesa scende davvero, società partecipate e appalti compresi, ed è certificato dalla Ragioneria: chiude le vie di elusione note.'
+    comportamentale:
+      giudizio: favorevole
+      perche: Usare i pensionamenti invece dei licenziamenti riduce la resistenza, e il premio del 20% per chi resta allinea gli incentivi di chi lavora.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Trasformare la produttività dell'automazione in meno tasse sul lavoro fa arrivare i benefici dell'innovazione a tutta l'economia.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda personale pubblico e fisco sul lavoro, senza effetti ambientali rilevanti.
+    compromesso: 'Stato più snello e tasse sul lavoro più basse, anche per i redditi bassi con il trattamento integrativo; aspetta chi sperava in un concorso, e tempi e servizi non devono peggiorare: linea rossa rispettata.'
+  01-P26:
+    keynesiana:
+      giudizio: con riserve
+      perche: Il sostegno alle piccole imprese aiuta investimenti nel Mezzogiorno, ma pagarlo con tagli ad altre spese dei ministeri ne riduce l'effetto netto sulla domanda.
+    austriaca:
+      giudizio: contraria
+      perche: Pagare il 50% della spesa e indicare un catalogo pubblico di fornitori orienta il mercato e premia scelte che molte imprese avrebbero fatto da sole.
+    istituzionale:
+      giudizio: favorevole
+      perche: Porta unica, esperti senza interessi commerciali e ultimo 30% al fornitore solo se la soluzione è in uso riducono sprechi e rendite.
+    comportamentale:
+      giudizio: favorevole
+      perche: Il check-up gratuito abbassa la barriera delle competenze e la partenza per province estratte a sorte permette all'Istat di misurare l'effetto.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Diffondere l'intelligenza artificiale nelle piccole imprese, oggi in ritardo, aumenta produttività e competenze, soprattutto dove l'adozione è più bassa.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda l'adozione digitale delle piccole imprese; i consumi energetici dei servizi digitali non sono considerati ma restano limitati.
+    compromesso: 'Piccole imprese, soprattutto nel Mezzogiorno, guadagnano competenze e produttività; il costo viene da tagli ad altre spese dei ministeri, che non devono toccare servizi per persone fragili: linea rossa da verificare.'
+  09-C12:
+    keynesiana:
+      giudizio: con riserve
+      perche: Ricollocare 20.000 persone mantiene l'occupazione, ma chiudere funzioni e ridurre i concorsi può pesare sulla domanda se il risparmio non torna subito.
+    austriaca:
+      giudizio: favorevole
+      perche: Riesaminare tutte le funzioni e chiudere quelle inutili, senza farle ricrescere per cinque anni, riduce davvero il peso dello Stato.
+    istituzionale:
+      giudizio: con riserve
+      perche: Voto annuale e divieto di ricrescita sono buone regole, ma rivedere tutte le funzioni in tre anni chiede capacità che le passate revisioni della spesa non hanno avuto.
+    comportamentale:
+      giudizio: con riserve
+      perche: L'esperienza canadese è incoraggiante, ma i casi britannico e portoghese mostrano risparmi non dimostrati; la mobilità può diventare parcheggio.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Spostare persone da funzioni automatizzabili a servizi che mancano, con riqualificazione pagata, usa meglio il capitale umano pubblico.
+    ecologica:
+      giudizio: neutra
+      perche: La riorganizzazione delle funzioni pubbliche non ha effetti ambientali rilevanti.
+    compromesso: 'Risparmio certificato diviso tra tasse, servizi carenti e debito; il costo cade su chi lavora nelle funzioni chiuse, che deve spostarsi, con tutele per chi assiste familiari disabili: test serio della linea rossa.'
+  09-C13:
+    keynesiana:
+      giudizio: favorevole
+      perche: 'Il risparmio resta al Comune per servizi in più o tributi più bassi e i servizi non possono scendere: nessun taglio della domanda locale.'
+    austriaca:
+      giudizio: con riserve
+      perche: Il confronto con lo standard aiuta, ma un fabbisogno calcolato dal centro non vede le conoscenze locali che spiegano le differenze tra Comuni.
+    istituzionale:
+      giudizio: favorevole
+      perche: Dati pubblici, diritto di risposta del Comune e scostamento sempre visibile creano responsabilità verso i cittadini senza punizioni dall'alto.
+    comportamentale:
+      giudizio: con riserve
+      perche: Piano facoltativo e premio limitato rispettano l'autonomia, ma con incentivi così deboli molti Comuni potrebbero non aderire.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Confrontare Comuni che fanno la stessa cosa diffonde le pratiche migliori e spinge a usare meglio le risorse locali.
+    ecologica:
+      giudizio: neutra
+      perche: La misura riguarda l'efficienza della spesa comunale e non ha effetti ambientali diretti.
+    compromesso: Il risparmio resta al Comune e i servizi non possono scendere, quindi i residenti guadagnano servizi o tributi più bassi; perdono i fornitori cari, nessun costo per le persone fragili.

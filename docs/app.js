@@ -106,6 +106,7 @@
       if (p) return [p.file_varianti, "motore/proposte.csv", "motore/esito_proposte.csv", "motore/punteggi_A.csv", "motore/punteggi_B.csv", "motore/punteggi_C.csv", "giuridico/conformita.csv"];
       if (b === "coperture") return ["programma/coperture_menu.csv", "giuridico/conformita.csv"];
       if (b === "ai") return ["programma/ai_pagina.yaml", "dati/serie/09_personale_funzioni_centrali.csv"];
+      if (b === "scuole") return ["programma/lenti_economiche.yaml"];
       if (b === "busta-paga") return ["programma/busta_paga.yaml", "analisi/chi_paga/parametri.yaml", "docs/busta.js"];
       const sc = params.get("scenario") || RIF_ID;
       if (b === "una-pagina") return ["programma/schema.yaml", SCENARI_FILE.has(sc) ? `programma/selezione_${sc}.csv` : ""];
@@ -477,7 +478,7 @@
     ["Per te", [["per-me", "Che cosa cambia per me", "#/programma/per-me"], ["busta-paga", "La tua busta paga", "#/programma/busta-paga"], ["valori", "I tuoi valori", "#/programma/valori"]]],
     ["Il programma", [["una-pagina", "In una pagina", "#/programma/una-pagina"], ["sintesi", "In sintesi", "#/programma/sintesi"], ["proposte", "Tutte le proposte", "#/programma", () => D.proposte.length], ["mappa", "La mappa dei ministeri", "#/programma/mappa"], ["pronto", "Pronto domani", "#/programma/pronto"]]],
     ["I conti", [["coperture", "Come si paga", "#/programma/coperture"], ["chi-paga", "Chi paga davvero", "#/programma/chi-paga"]]],
-    ["Approfondimenti", [["ai", "AI e Stato", "#/programma/ai"], ["equita", "Equità", "#/programma/equita"], ["strategia", "Strategia", "#/programma/strategia"], ["confronti", "Confronti", "#/programma/confronti"], ["proponi", "Proponi un programma", "#/programma/proponi"]]],
+    ["Approfondimenti", [["ai", "AI e Stato", "#/programma/ai"], ["scuole", "Le scuole economiche", "#/programma/scuole"], ["equita", "Equità", "#/programma/equita"], ["strategia", "Strategia", "#/programma/strategia"], ["confronti", "Confronti", "#/programma/confronti"], ["proponi", "Proponi un programma", "#/programma/proponi"]]],
   ];
   const schedeProgramma = (k) => {
     const g = GRUPPI_PROG.find((x) => x[1].some((v) => v[0] === k)) || GRUPPI_PROG[1];
@@ -614,6 +615,48 @@
           <td data-etichetta="Che cosa fa">${breveEResto(v.descrizione, 160)}${v.strumento ? `<small>Strumento: ${esc(v.strumento)}</small>` : ""}</td></tr>`;
       }).join("")}</tbody></table></div>`;
   }
+  // ---------- le lenti delle scuole economiche (programma/lenti_economiche.yaml): argomenti, non voti
+  const GIUDIZIO_LENTE = { favorevole: ["favorevole", "thumbs-up", "Favorevole"], "con riserve": ["attenzione", "circle-alert", "Con riserve"], contraria: ["critico", "thumbs-down", "Contraria"], neutra: ["", "minus", "Non rilevante"] };
+  const LENTI = (D.lenti || {}).scuole || [];
+  const letturaLenti = (id) => ((D.lenti || {}).proposte || {})[id];
+  const nLenti = (c) => { const n = (k) => c[k] || 0; return `${n("favorevole")} ${n("favorevole") === 1 ? "favorevole" : "favorevoli"}, ${n("con riserve")} con riserve, ${n("contraria")} ${n("contraria") === 1 ? "contraria" : "contrarie"}`; };
+  const contaLenti = (l) => LENTI.reduce((a, sc) => { const g = (l[sc.id] || {}).giudizio; a[g] = (a[g] || 0) + 1; return a; }, {});
+  function sezioneLenti(id) {
+    const l = letturaLenti(id);
+    if (!l || !LENTI.length) return "";
+    const c = contaLenti(l);
+    return `<section class="blocco" id="lenti" aria-labelledby="h-lenti">
+      <h2 id="h-lenti">Che cosa ne direbbero sei scuole economiche <small>argomenti da punti di vista diversi, non un voto</small></h2>
+      ${l.compromesso ? `<p class="lenti-compromesso">${icona("scale")}<span><strong>Il compromesso:</strong> ${esc(l.compromesso)}</span></p>` : ""}
+      <p class="nota">${nLenti(c)}${c.neutra ? `, ${c.neutra} senza nulla di rilevante da dire` : ""}.</p>
+      <div class="lenti-griglia">${LENTI.map((sc) => { const x = l[sc.id] || {}; return `<div class="card lente"><p class="lente-testa"><strong>${esc(sc.nome)}</strong> ${chip(GIUDIZIO_LENTE[x.giudizio] || ["", "circle-dot", x.giudizio || "—"])}</p><p>${esc(x.perche || "")}</p></div>`; }).join("")}</div>
+      <p class="nota">Letture scritte da agenti AI con una griglia comune, per mostrare gli argomenti di scuole diverse: non cambiano i punteggi del panel né le scelte del programma, che restano guidati dai valori della Carta. <a href="#/programma/scuole">Le sei scuole e la mappa di tutte le proposte</a>.</p>
+    </section>`;
+  }
+  function scuoleEconomiche(params) {
+    const P = (D.lenti || {}).proposte || {};
+    const ids = Object.keys(P).filter((id) => proposta(id));
+    if (!ids.length) return `${schedeProgramma("scuole")}${vuoto("Le letture non sono ancora disponibili.")}`;
+    const righe = ids.map((id) => ({ id, p: proposta(id), c: contaLenti(P[id]), l: P[id] }));
+    const consenso = righe.slice().sort((a, b) => (b.c.favorevole || 0) - (a.c.favorevole || 0) || (a.c.contraria || 0) - (b.c.contraria || 0)).slice(0, 10);
+    const divide = righe.filter((r) => (r.c.favorevole || 0) >= 2 && (r.c.contraria || 0) >= 1).sort((a, b) => ((b.c.contraria || 0) + (b.c["con riserve"] || 0)) - ((a.c.contraria || 0) + (a.c["con riserve"] || 0))).slice(0, 10);
+    const voce = (r) => `<li><a href="${linkP(r.id)}">${esc(tit(r.p.titolo))}</a> <span class="codice">${esc(r.id)}</span> <span class="nota">· ${nLenti(r.c)}</span></li>`;
+    const sigla = { favorevole: "＋", "con riserve": "±", contraria: "−", neutra: "·" };
+    return `${schedeProgramma("scuole")}
+      <p class="risposta">GovernAI non sceglie una scuola economica, come non sceglie un unico peso tra i valori. Per ogni proposta mostra come la leggerebbero sei scuole di pensiero diverse e qual è il compromesso tra risparmio e agilità dello Stato da un lato, benessere e benefici per le persone dall'altro.</p>
+      <div class="avviso info"><div class="avviso-titolo">${icona("scale")}Prima i valori</div><p>Le lenti non decidono nulla. Le scelte del programma restano guidate dai dieci valori della Carta e dalle sue linee rosse: nessun costo scaricato su chi ha redditi bassi o è in condizioni di fragilità. Le scuole servono a vedere gli argomenti a favore e contro, e a capire dove un risparmio dello Stato rischia di pesare sulle persone.</p></div>
+      <section class="sezione"><h2>Le sei scuole</h2><div class="lenti-griglia">${LENTI.map((sc) => `<div class="card lente"><p class="lente-testa"><strong>${esc(sc.nome)}</strong></p><p>${esc(sc.idea)}</p><p class="nota">Guarda: ${esc(sc.guarda)}. Autori: ${esc(sc.persone)}.</p></div>`).join("")}</div></section>
+      <div class="griglia g2-d sezione">
+        <section><h2>Le proposte che convincono scuole lontane</h2><p class="nota">Più scuole favorevoli, meno contrarie: argomenti solidi da più punti di vista.</p><ol class="elenco-punti">${consenso.map(voce).join("")}</ol></section>
+        <section><h2>Le proposte che dividono</h2><p class="nota">Almeno due scuole favorevoli e almeno una contraria: qui la scelta dipende dai valori.</p><ol class="elenco-punti">${divide.map(voce).join("")}</ol></section>
+      </div>
+      <details class="richiudibile sezione"><summary>${icona("table")}Tutte le ${righe.length} proposte, scuola per scuola<span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo">
+        <p class="nota">＋ favorevole · ± con riserve · − contraria · · non rilevante</p>
+        <div class="tabella-scorre"><table class="tabella a-card lenti-tab"><thead><tr><th>Proposta</th>${LENTI.map((sc) => `<th>${esc(sc.nome.split(" ")[0])}</th>`).join("")}</tr></thead><tbody>
+        ${righe.map((r) => `<tr><td class="principale"><a href="${linkP(r.id)}">${esc(tit(r.p.titolo).split(":")[0])}</a> <span class="codice">${esc(r.id)}</span></td>${LENTI.map((sc) => { const g = (r.l[sc.id] || {}).giudizio; return `<td class="lente-cella ${esc(String(g || "").replace(" ", "-"))}" data-etichetta="${esc(sc.nome)}" title="${esc((r.l[sc.id] || {}).perche || "")}">${sigla[g] || "—"}</td>`; }).join("")}</tr>`).join("")}
+        </tbody></table></div></div></details>
+      <p class="nota">Letture scritte da agenti AI il 29 novembre 2026 con una griglia comune, non riviste da una persona: <code>programma/lenti_economiche.yaml</code>.</p>`;
+  }
   function schedaProposta(id) {
     const p = proposta(id);
     if (!p) return nonTrovato(`Nessuna proposta con codice «${id}».`);
@@ -635,7 +678,7 @@
     const peggiore = giur.reduce((a, r) => (GRAVITA_GIUR[r.esito] ?? 0) > (GRAVITA_GIUR[a] ?? -1) ? r.esito : a, null);
     const q4 = (D.quattro_domande || {})[p.id];
     const B = bilancio(p, m, q4, medie, peggiore, S);
-    const voci = [["bilancio", "Il bilancio in breve"], ["in-breve", "In breve"], ...(q4 ? [["ragionamento", "Perché, come, chi"]] : []), ["valori", "Effetto sui valori"], ["varianti", "Varianti"], ["controlli", "Controlli"], ["obiettivi", "Obiettivi"], ["governo", "Governo ombra"], ["testo", "Testo completo"], ["fonti", "Fonti e metodo"]];
+    const voci = [["bilancio", "Il bilancio in breve"], ["in-breve", "In breve"], ...(q4 ? [["ragionamento", "Perché, come, chi"]] : []), ["valori", "Effetto sui valori"], ...(letturaLenti(p.id) ? [["lenti", "Scuole economiche"]] : []), ["varianti", "Versioni"], ["controlli", "Controlli"], ["obiettivi", "Obiettivi"], ["governo", "Governo ombra"], ["testo", "Testo completo"], ["fonti", "Fonti e metodo"]];
     const esitoDec = dec ? (deroga ? ["attenzione", "git-branch", "Accolta con deroga"] : ESITO_DEC[dec.esito] || ["", "circle-dashed", dec.esito]) : null;
     const collegati = [
       ...scadenze.map((s) => `<li>${icona("landmark")}<a href="#/controlli/europa">${esc(s.atto)}</a> <span class="nota">scadenza UE ${dataBreve(s.data)}</span></li>`),
@@ -691,6 +734,8 @@
               <p class="nota">Prima metà della classifica nel ${Math.round(p.p_prima_meta * 100)}% delle combinazioni di pesi; posizione tra ${p.rango[0]}ª e ${p.rango[1]}ª.${p.trainanti ? ` Sale se si dà più peso a: ${esc(p.trainanti)}.` : ""} <a href="#/programma/valori">Prova i tuoi pesi</a></p>`
               : vuoto("Il panel non ha ancora valutato questa proposta.")}
           </section>
+
+          ${sezioneLenti(p.id)}
 
           <section class="blocco" id="varianti" aria-labelledby="h-varianti">
             <h2 id="h-varianti">Le versioni a confronto <small>quanto si fa, quanto costa, che cosa si ottiene · costi: stime GovernAI</small></h2>
@@ -2202,6 +2247,7 @@
       else if (b === "proponi") { html = proponi(params); titolo = "Proponi un programma"; }
       else if (b === "strategia") { html = strategia(); titolo = "Strategia oceano blu"; }
       else if (b === "ai") { html = aiPagina(); titolo = "L'AI come chiave per l'Italia"; }
+      else if (b === "scuole") { html = scuoleEconomiche(params); titolo = "Le scuole economiche"; }
       else if (b === "chi-paga") { html = chiPaga(params); titolo = "Chi paga davvero"; }
       else if (b === "confronti") { html = confronti(params); titolo = "Confronti"; }
       else if (b === "sintesi") { html = sintesi(); titolo = "Le idee in sintesi"; }

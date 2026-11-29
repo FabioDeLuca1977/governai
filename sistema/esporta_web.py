@@ -654,6 +654,7 @@ def main() -> int:
         "oceano_blu": yaml.safe_load(leggi(RADICE / "programma" / "oceano_blu.yaml")) if (RADICE / "programma" / "oceano_blu.yaml").exists() else {},
         "ai": yaml.safe_load(leggi(RADICE / "programma" / "ai_pagina.yaml")) if (RADICE / "programma" / "ai_pagina.yaml").exists() else {},
         "busta": busta_paga(),
+        "lenti": yaml.safe_load(leggi(RADICE / "programma" / "lenti_economiche.yaml")) if (RADICE / "programma" / "lenti_economiche.yaml").exists() else {},
         "bilancio_breve": yaml.safe_load(leggi(RADICE / "programma" / "bilancio_breve.yaml")) if (RADICE / "programma" / "bilancio_breve.yaml").exists() else {},
         "numeri": {"cifre_verificate": 334, "proposte": len(proposte),
                    "varianti": int(var.drop_duplicates(["proposta_id", "variante"]).shape[0]),
