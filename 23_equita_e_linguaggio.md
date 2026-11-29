@@ -1,6 +1,6 @@
 # GovernAI — Equità e linguaggio inclusivo
 
-*Capitolo del programma, scritto il 9 novembre 2026 e aggiornato il 12, il 13, il 14, il 15, il 16, il 21 e il 29 novembre 2026 dopo le scelte sulla sanità, sui bandi, sulla disabilità, sulle coperture nuove, sull'equità fiscale, sull'intelligenza artificiale, sui Comuni e sulla giustizia. Scenario di riferimento: intermedio (`programma/selezione_intermedio.md`), 8,81 mld l'anno (9,4 prima delle verifiche delle coperture del 13 e del 14 novembre). Tutti i numeri vengono da file del repository, con la fonte indicata. Dove un dato manca, lo scriviamo: "dato da acquisire".*
+*Capitolo del programma, scritto il 9 novembre 2026 e aggiornato il 12, il 13, il 14, il 15, il 16, il 21 e il 29 novembre 2026 dopo le scelte sulla sanità, sui bandi, sulla disabilità, sulle coperture nuove, sull'equità fiscale, sull'intelligenza artificiale, sui Comuni e sulla giustizia. Scenario di riferimento: intermedio (`programma/selezione_intermedio.md`), 8,83 mld l'anno (9,4 prima delle verifiche delle coperture del 13 e del 14 novembre). Tutti i numeri vengono da file del repository, con la fonte indicata. Dove un dato manca, lo scriviamo: "dato da acquisire".*
 
 ## In breve
 

@@ -989,3 +989,13 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C8,EQU,1,2,2,M,no,"Colpisce le disuguaglianze per reddito, famiglia e territorio: aiuto parziale, soglia familiare, Mezzogiorno e stranieri più spesso in custodia"
 07-C8,SIC,0,0,0,M,no,"Verifica della custodia non automatica, con esigenze cautelari ed eccezioni dell'art. 275 mantenute; rischio residuo se i braccialetti mancano"
 07-C8,CIT,0,1,1,B,no,Più persone possono far valere i propri diritti anche in mediazione; nessun coinvolgimento diretto della cittadinanza
+07-C9,RIS,1,1,2,M,no,"Tempi ragionevoli uguali ovunque (art. 111), richiesta di accelerazione che non toglie l'indennizzo Pinto, provvedimenti aperti solo anonimi e niente famiglia e minori"
+07-C9,FID,1,2,2,M,no,"Livelli verde-giallo-rosso, esiti per tribunale e sentenze aperte rendono la giustizia verificabile e prevedibile; senza intesa decide il CSM"
+07-C9,INN,1,1,2,M,no,"Metodi di gestione provati (CEPEJ, Stati Uniti) e fabbisogno ponderato del lavoro come in Germania; efficacia legata alla cultura locale degli uffici"
+07-C9,BEN,0,1,1,M,no,"Cause più rapide per famiglie e imprese nei tribunali in ritardo; effetto indiretto, il personale è contato in 07-C1 e 07-C8"
+07-C9,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+07-C9,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+07-C9,FUT,0,1,1,M,no,Meno arretrato trasmesso al futuro e indennizzi Pinto evitati non contati; costo piccolo su capitoli indicati
+07-C9,EQU,1,2,2,M,no,Obiettivo esplicito di uguaglianza tra tribunali: 32 dei 37 uffici in difficoltà sono al Sud e ricevono aiuto automatico
+07-C9,SIC,0,0,0,M,no,"Penale aperto solo se definitivo e anonimo, esclusi reati sessuali, divieto di profilare i giudici, parere del Garante; effetto netto trascurabile"
+07-C9,CIT,0,1,1,M,no,Dati aperti e richiesta di accelerazione rendono cittadini e imprese parte attiva; nessun coinvolgimento nel fissare le soglie

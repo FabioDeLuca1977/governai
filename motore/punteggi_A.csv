@@ -989,3 +989,13 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C8,EQU,1,2,2,M,no,Riduce insieme il divario di reddito (patrocinio parziale e soglia familiare) e quello territoriale nei tempi; giova a stranieri e poveri in custodia
 07-C8,SIC,0,0,0,M,no,"Sostituzione della custodia non automatica, con eccezioni di legge ed esigenze cautelari; appelli più rapidi; rischi e benefici si compensano"
 07-C8,CIT,0,0,1,B,no,Aiuto in mediazione e cruscotto pubblico per tribunale rafforzano il rispetto delle regole; effetto civico indiretto
+07-C9,RIS,1,1,2,M,no,"Richiesta di accelerazione con priorità dal capo dell'ufficio, senza perdere l'indennizzo Pinto; esiti più uniformi; indicatori per ufficio, mai per singolo giudice"
+07-C9,FID,1,2,2,M,no,"Tempi ed esiti pubblici per tribunale, sentenze anonime aperte, indicatori usati per valutare chi dirige; CSM decide se manca l'intesa col Ministro"
+07-C9,INN,0,1,2,M,no,"Fabbisogno ponderato validato, metodi di gestione delle cause di provata efficacia e dati aperti modernizzano l'organizzazione"
+07-C9,BEN,0,1,1,M,no,Cause più rapide dove oggi durano di più; effetto in parte già contato con le risorse di 07-C1 e 07-C8
+07-C9,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+07-C9,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+07-C9,FUT,0,1,1,M,no,Costo minimo coperto su capitoli informatici indicati; meno arretrato e indennizzi Pinto nel tempo
+07-C9,EQU,0,1,2,M,no,"Obiettivo esplicito di convergenza: nessun tribunale oltre il 50% sopra la mediana e aiuto automatico ai tribunali in rosso, soprattutto al Sud"
+07-C9,SIC,0,0,1,B,no,"Tempi certi anche nel penale; banca dati senza materie sensibili, divieto di profilare i giudici e parere del Garante evitano rischi per la privacy"
+07-C9,CIT,0,1,1,B,no,Cittadini e parti vedono i tempi del proprio tribunale e possono chiedere l'accelerazione; nessuna partecipazione diretta

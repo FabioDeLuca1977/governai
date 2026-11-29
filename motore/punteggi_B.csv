@@ -411,7 +411,7 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 06-C6,CIT,0,0,0,M,no,Nessun effetto rilevante su partecipazione o responsabilità civica
 07-C1,RIS,1,2,2,M,no,Tempi ragionevoli del processo (art. 111) tutelano i diritti; triage solo organizzativo e contestabile dalle parti
 07-C1,FID,2,2,2,M,no,Cruscotto trimestrale per tribunale e giustizia più rapida rafforzano legalità e fiducia
-07-C1,INN,1,1,1,M,no,Triage digitale nel processo telematico e certezza del diritto favoriscono credito e investimenti
+07-C1,INN,1,1,2,M,no,Triage digitale e personale assegnato con livelli della Carta e fabbisogno ponderato: risorse che seguono il lavoro vero
 07-C1,BEN,0,1,1,M,no,"Famiglie e PMI ottengono tutela piu rapida su crediti, sfratti e lavoro"
 07-C1,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
 07-C1,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
@@ -989,3 +989,13 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 07-C8,EQU,1,2,2,M,no,"Soglia per familiare, aiuto parziale a scaglioni, priorità ai tribunali del Mezzogiorno e meno custodia per poveri e stranieri: riduce divari di reddito e territorio"
 07-C8,SIC,0,0,0,M,no,"Verifica della custodia non automatica, restano esigenze cautelari ed eccezioni dell'art. 275; appelli più rapidi; effetto netto trascurabile"
 07-C8,CIT,0,1,1,B,no,Patrocinio automatico in mediazione favorisce soluzioni concordate; giustizia accessibile rafforza la fiducia nel far valere i propri diritti
+07-C9,RIS,1,2,2,M,no,"Durata ragionevole (art. 111) in ogni tribunale, richiesta di accelerazione che non toglie l'indennizzo Pinto, divieto di profilare i giudici, tutela di famiglia e minori"
+07-C9,FID,2,2,2,M,no,"Tempi ed esiti per ufficio pubblici ogni semestre, banca dati delle sentenze anonime aperta, soglie triennali con decisione finale del CSM: più trasparenza e prevedibilità"
+07-C9,INN,1,1,2,M,no,Rilevazione del carico a campione come in Germania e metodi di gestione delle cause provati; dipende dalla qualità dei dati dei registri
+07-C9,BEN,0,1,1,M,no,Cause più rapide e decisioni più prevedibili per famiglie e imprese nei tribunali in rosso; effetto indiretto e graduale
+07-C9,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+07-C9,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+07-C9,FUT,0,0,1,B,no,"Costo minimo su capitoli indicati; meno arretrato trasferito al futuro, risparmi Pinto non contati"
+07-C9,EQU,1,2,2,M,no,Obiettivo esplicito di uguaglianza tra tribunali entro il 2031; 32 dei 37 tribunali in difficoltà sono nel Mezzogiorno e ricevono sostegno automatico
+07-C9,SIC,0,1,1,B,no,"Processi penali più rapidi rafforzano la certezza della pena; dati solo aggregati e anonimi, parere del Garante e nessuna profilazione"
+07-C9,CIT,0,1,1,B,no,La parte può chiedere tempi certi e i cittadini possono confrontare i tribunali con dati aperti; nessuna partecipazione diretta

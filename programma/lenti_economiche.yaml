@@ -795,6 +795,26 @@ proposte:
       giudizio: neutra
       perche: La proposta non riguarda l'uso delle risorse naturali né le emissioni.
     compromesso: Lo Stato spende 0,14 miliardi l'anno e spera di recuperarne una parte con meno indennizzi per la lentezza e meno giornate di carcere; ne beneficiano famiglie con redditi bassi e medi, chi vive nei distretti più lenti e chi è in custodia senza condanna, con il rischio che le domande di aiuto crescano più del previsto.
+  07-C9:
+    keynesiana:
+      giudizio: neutra
+      perche: La spesa è minima e non sposta la domanda; conta solo indirettamente, se cause più rapide liberano crediti bloccati.
+    austriaca:
+      giudizio: con riserve
+      perche: Regole chiare, tempi prevedibili e tabelle comuni aiutano chi fa contratti; ma soglie fissate dall'alto e una nuova misurazione centrale rischiano di diventare burocrazia che non cambia il lavoro nei tribunali.
+    istituzionale:
+      giudizio: favorevole
+      perche: Trasforma obiettivi che oggi non hanno conseguenze in regole con dati pubblici e sostegno automatico, rispettando chi decide sui magistrati; tempi uniformi e decisioni prevedibili sono il cuore della qualità delle istituzioni.
+    comportamentale:
+      giudizio: favorevole
+      perche: Priorità alle cause vecchie e meno cause in parallelo hanno prove di efficacia; la pubblicazione del livello verde, giallo o rosso spinge i capi degli uffici ad agire, ma va controllato il rischio di chiudere prima le cause facili.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Tempi certi nei tribunali più lenti riducono un costo per chi investe al Sud, ma l'effetto sull'innovazione passa solo attraverso la giustizia commerciale, che non è il centro della proposta.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta non riguarda l'uso delle risorse naturali né le emissioni.
+    compromesso: Lo Stato spende circa 12 milioni l'anno per misurare e rendere pubblici i tempi, e sposta verso i tribunali più lenti personale già previsto; ne beneficiano le persone che oggi aspettano di più solo per il luogo in cui vivono, con il rischio che gli indicatori spingano a chiudere prima le cause semplici.
   07-C3:
     keynesiana:
       giudizio: con riserve
