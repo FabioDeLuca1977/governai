@@ -90,3 +90,29 @@ Nessuna revisione necessaria.
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 14.06  coperture 11.98  proposte 89/100  -> selezione_riferimento.md
 - ottimizza.py (momento): spesa 14.06  coperture 11.98  proposte 88/100  -> selezione_momento.md
+
+## 6. Nota del livello AI
+
+*Revisione del lunedì 30/11/2026, scritta sul bollettino più recente (29/11).*
+
+**Cosa è successo**
+
+- Nessun documento ufficiale nuovo e nessuna revisione richiesta: capienze dei fondi, gettiti delle coperture e conformità giuridica restano invariati.
+- Il quadro macro non cambia: inflazione al 5,6%, PIL fermo nel terzo trimestre, spread a 126 punti base (+37,5 in un mese), debito al 139,9% del PIL, fiducia dei consumatori a -24,9. Le cinque allerte durano da almeno quattro settimane.
+- Sono state archiviate 48 serie, quasi tutte su giustizia, Comuni, appalti e opere: è lavoro di ricerca, non un cambio del momento. Anche i sette cambi di variante vengono dalle proposte nuove (07-C8, 07-C9, 09-C13), non dai dati.
+- Il programma del momento costa 14,06 mld l'anno ed è finanziato senza deficit.
+- Due problemi tecnici: lo script 07c non parte (manca il modulo `pymupdf`) e il modulo europa si ferma su un testo mancante, per la seconda settimana.
+
+**Opzioni sostenibili per il momento**
+
+1. Tenere 02-C1 in variante piena, come già fa il programma del momento: protegge i redditi reali senza usare coperture.
+2. Non aggiungere spesa permanente finché lo spread non rientra, e tenere sospesa 07-C5.
+3. A parità di saldo, far partire per ultime le coperture che pesano sui consumi (IVA, accise): la fiducia è in calo da un anno.
+4. Dare precedenza alle misure regolatorie a costo basso, a partire dagli obblighi UE scaduti senza misura italiana (direttiva 2024/869 su piombo e diisocianati: costo da verificare).
+5. Tenere il riesame della seduta sui conti dell'8/11, che la verifica quotidiana segnala da rifare.
+
+**Decisioni che spettano alle persone**
+
+- Se e quando convocare il Consiglio: quattro domande e un riesame aspettano dall'8-12/11.
+- Se trattare le allerte che durano da un mese come stato stabile, rivedendo le soglie.
+- Se collegare una proposta del programma alla direttiva 2024/869.

@@ -28,3 +28,10 @@
 - **Gli obblighi UE senza proposta.** La direttiva 2024/869 (piombo e diisocianati) ha il termine scaduto, la messa in mora e zero misure italiane, ma nessuna proposta del programma la collega. Le scadenze critiche senza proposta andrebbero mostrate a parte nel bollettino: sono le più facili da trasformare in misure a basso costo.
 - **Errore del modulo europa.** Un testo mancante blocca l'esame degli atti UE del giorno. Un file assente dovrebbe saltare il singolo atto, non fermare il modulo.
 - **Coda del Consiglio ancora ferma.** Terza settimana con le stesse quattro domande in attesa: l'attività quotidiana non basta a smaltirla.
+
+### 2026-11-30
+
+- **Un mese di allerte uguali.** Le cinque allerte sono le stesse dal 9/11 e i valori mensili non si sono mossi: il bollettino ripete ogni giorno la stessa notizia. Conviene che mostri da quanti giorni dura ogni allerta e segnali solo l'ingresso, l'uscita e i peggioramenti.
+- **Le serie archiviate non sono un segnale.** 48 serie cambiate in un giorno vengono dagli script di ricerca nuovi (giustizia, Comuni, appalti, opere), non dalle fonti. Come per i cambi di variante notati il 16/11, il bollettino dovrebbe separare ciò che cambia alla fonte da ciò che cambia perché il progetto ha aggiunto dati.
+- **Errori che si ripetono.** L'errore del modulo europa è alla seconda settimana e si aggiunge lo script 07c fermo per un modulo mancante (`pymupdf`) nell'ambiente automatico. Un errore che dura più di tre giorni andrebbe portato in cima al bollettino, non lasciato nel registro tecnico.
+- **Coda del Consiglio: quarta settimana.** Le stesse quattro domande e un riesame, con due sedute che la verifica indica da riesaminare. Le previsioni registrate (95, di cui 10 verificate) invecchiano senza sedute nuove.
