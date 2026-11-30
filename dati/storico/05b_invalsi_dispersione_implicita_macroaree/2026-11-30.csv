@@ -1,0 +1,43 @@
+area,anno,disp_implicita_ultimo_anno
+Nord Ovest,2019,2.7
+Nord Ovest,2021,4.6
+Nord Ovest,2022,3.9
+Nord Ovest,2023,3.5
+Nord Ovest,2024,3.0
+Nord Ovest,2025,4.3
+Nord Ovest,2026,3.0
+Nord Est,2019,2.6
+Nord Est,2021,3.9
+Nord Est,2022,3.5
+Nord Est,2023,3.0
+Nord Est,2024,2.5
+Nord Est,2025,3.6
+Nord Est,2026,2.5
+Centro,2019,7.2
+Centro,2021,9.6
+Centro,2022,9.2
+Centro,2023,8.0
+Centro,2024,6.1
+Centro,2025,8.9
+Centro,2026,6.7
+Sud,2019,11.5
+Sud,2021,17.7
+Sud,2022,16.4
+Sud,2023,15.2
+Sud,2024,11.8
+Sud,2025,14.1
+Sud,2026,10.2
+Sud e Isole,2019,14.5
+Sud e Isole,2021,17.5
+Sud e Isole,2022,16.6
+Sud e Isole,2023,13.6
+Sud e Isole,2024,9.2
+Sud e Isole,2025,12.5
+Sud e Isole,2026,9.5
+Italia,2019,7.5
+Italia,2021,9.8
+Italia,2022,9.7
+Italia,2023,8.7
+Italia,2024,6.6
+Italia,2025,8.7
+Italia,2026,6.3

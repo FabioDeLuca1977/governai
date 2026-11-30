@@ -1,0 +1,6 @@
+tipo,ricoveri,milioni_euro,quota_ricoveri_pct,quota_spesa_pct
+Alta complessità,114150,1305.0,17.0,44.2
+Media e bassa complessità,351000,942.0,52.3,31.9
+DRG a rischio di inappropriatezza,75740,145.0,11.3,4.9
+"Mobilità casuale (vacanze, lavoro)",105000,478.0,15.6,16.2
+Mobilità apparente (domicilio diverso dalla residenza),24280,84.0,3.6,2.8

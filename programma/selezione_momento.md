@@ -102,8 +102,8 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | 01-P28 | Fisco che risponde, uguale ovunque: tempi garantiti, liti alla pari, squadre di giudici dove l'arretrato è più vecchio, catasto corretto dove sbaglia di più | PIENA | 1,0 | 0,11 | 98% |
 | 09-C12 | Riesame delle funzioni con l'AI: chiudere quello che una macchina fa bene, spostare le persone dove servono | PIENA | 1,0 | 0,02 | 98% |
 | 04-P11 | Casa alla pari: test contro la discriminazione, dalla casa rifugio a una casa propria, fine dei ghetti, case accessibili, alloggi per chi lavora e studia in città | PIENA | 1,0 | 0,25 | 97% |
-| 07-C8 | Giustizia alla pari: aiuto legale per famiglie e ceto medio, tempi uguali tra territori, carcere solo quando serve | PIENA | 1,0 | 0,14 | 97% |
 | 01-P26 | AI nelle piccole imprese: una sola porta, soluzioni per settore, pagamento a risultato | PIENA | 1,0 | 0,08 | 97% |
+| 07-C8 | Giustizia alla pari: aiuto legale per famiglie e ceto medio, tempi uguali tra territori, carcere solo quando serve | PIENA | 1,0 | 0,14 | 97% |
 | 07-C7 | Direttiva anticorruzione recepita bene, con un reato stretto e tutele contro la paura della firma, e sostegno a chi segnala | PIENA | 1,0 | 0,01 | 97% |
 | 01-P22 | Eredità: l'impresa che lavora resta esente, il patrimonio passivo no; gli eredi mantengono il costo fiscale oltre 1 mln | PIENA | 1,0 | 0,00 | 96% |
 | 01-P10 | Controlli mirati con garanzie: usare meglio i dati che il fisco ha già, senza sorvegliare tutti | PIENA | 1,0 | 0,10 | 95% |
@@ -111,11 +111,11 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | 02-C8 | Aggancio protetto e correttore automatico e temporaneo sulla spesa pensionistica | PIENA | 1,0 | 0,00 | 94% |
 | 05-C5 | Scuole aperte come presidi di comunita' | ESSENZIALE | 0,5 | 0,20 | 93% |
 | 01-P3 | IVA in tempo reale | PIENA | 1,0 | 0,15 | 92% |
+| 01-P13 | Un solo credito per la ricerca: stabile, piu' forte per le piccole imprese, certificato prima di spendere | ZERO | 0,2 | 0,01 | 92% |
 | 07-C4 | Dal bene confiscato al bene comune | PIENA | 1,0 | 0,15 | 91% |
-| 01-P13 | Un solo credito per la ricerca: stabile, piu' forte per le piccole imprese, certificato prima di spendere | ZERO | 0,2 | 0,01 | 91% |
 | 04-P8 | Camion a zero emissioni: patto per la transizione dell'autotrasporto | ZERO | 0,2 | 0,00 | 89% |
 | 02-C12 | Contratti in tempo, appalti che pagano il contratto, tirocini che formano | PIENA | 1,0 | 0,11 | 89% |
-| 07-C6 | Scudo cyber territoriale | PILOTA | 0,2 | 0,03 | 86% |
+| 07-C6 | Scudo cyber territoriale | PILOTA | 0,2 | 0,03 | 87% |
 | 09-C8 | Staffetta delle competenze: il ricambio generazionale come occasione di riqualificazione | PIENA | 1,0 | 0,23 | 83% |
 | 09-C7 | Automazione dei processi ripetitivi con riallocazione garantita | ESSENZIALE | 0,5 | 0,07 | 82% |
 | 01-P7 | Dichiarazione zero: lo Stato fa il conto, chi dichiara controlla | ESSENZIALE | 0,6 | 0,15 | 77% |
@@ -123,7 +123,7 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | 01-P5 | Energia a prezzo stabile per le PMI (PPA rinnovabili) | PIENA | 1,0 | 0,35 | 73% |
 | 05-C9 | Zaino culturale a scuola e tariffa sociale della cultura | PIENA | 1,0 | 0,20 | 63% |
 | 04-P9 | Consegne pulite in citta': zone a emissioni zero per le merci | PIENA | 1,0 | 0,07 | 60% |
-| 09-C5 | AI nella PA con le mani sul volante | PIENA | 1,0 | 0,22 | 57% |
+| 09-C5 | AI nella PA con le mani sul volante | PIENA | 1,0 | 0,22 | 58% |
 | 01-P6 | Turismo che ripaga i territori: tassa di soggiorno intelligente | ESSENZIALE | 0,7 | 0,05 | 53% |
 | 01-P15 | Dalla scoperta all'impresa: prove di fattibilita', regole per gli spin-off, fondo di fondi deep tech | PIENA | 1,0 | 0,10 | 52% |
 | 05-C1 | Nessuna esclusione: squadre di prossimita' contro la dispersione | ESSENZIALE | 0,6 | 0,13 | 33% |
@@ -237,22 +237,22 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 Restano fuori perché, con le risorse disponibili, altre misure danno più valore per euro, oppure perché il loro effetto netto sui valori è negativo. *Rientrano se si trovano coperture aggiuntive.*
 
 - 01-P14 Sfide Italia: la pubblica amministrazione compra innovazione in tre fasi (scelta in 17% delle combinazioni di pesi)
-- 02-C11 Nessun giovane perso: andare a cercare chi ha smesso, giovani madri, servizio civile (scelta in 16% delle combinazioni di pesi)
+- 02-C11 Nessun giovane perso: andare a cercare chi ha smesso, giovani madri, servizio civile (scelta in 18% delle combinazioni di pesi)
 - 02-C4 Reddito di inclusione universale (scelta in 0% delle combinazioni di pesi)
 - 02-C9 Politiche attive dopo il PNRR: nucleo minimo di GOL (scelta in 20% delle combinazioni di pesi)
-- 03-P5 Contratto agro-climatico (scelta in 11% delle combinazioni di pesi)
+- 03-P5 Contratto agro-climatico (scelta in 8% delle combinazioni di pesi)
 - 04-P1 Patto di continuita' post-PNRR (scelta in 0% delle combinazioni di pesi)
 - 04-P2 Casa a canone giusto (scelta in 0% delle combinazioni di pesi)
 - 04-P7 Dal porto al treno: piu' merci sul ferro (scelta in 23% delle combinazioni di pesi)
 - 05-C10 Rete nazionale per la ricerca applicata sul modello Fraunhofer (scelta in 0% delle combinazioni di pesi)
-- 05-C8 Biblioteche di comunita' (scelta in 60% delle combinazioni di pesi)
+- 05-C8 Biblioteche di comunita' (scelta in 59% delle combinazioni di pesi)
 - 06-C11 Sanità alla pari: dentista di base e ticket giusti per chi ha meno, e il servizio va a cercare chi non viene (scelta in 0% delle combinazioni di pesi)
 - 06-C2 Patto per il personale infermieristico e la medicina generale (scelta in 0% delle combinazioni di pesi)
 - 06-C4 Budget di cura per la non autosufficienza (scelta in 0% delle combinazioni di pesi)
 - 06-C5 Salute mentale al 5% (scelta in 0% delle combinazioni di pesi)
 - 06-C9 Equipe di benessere scolastico in rete con la Casa della Comunita' (scelta in 39% delle combinazioni di pesi)
 - 07-C5 Difesa: percorso NATO 3,5% vincolato a efficienza europea (scelta in 0% delle combinazioni di pesi)
-- 08-P6 Export resiliente (scelta in 2% delle combinazioni di pesi)
+- 08-P6 Export resiliente (scelta in 3% delle combinazioni di pesi)
 
 ## Uso dei fondi
 

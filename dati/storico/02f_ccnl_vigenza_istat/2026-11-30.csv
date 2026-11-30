@@ -1,0 +1,69 @@
+contratto,peso_monte_retributivo_pct,stipula,decorrenza_dal,decorrenza_al,scadenza,mesi_dalla_scadenza_a_set2026,scaduto_a_set2026
+Presidenza del Consiglio dei Ministri,0.018,28-Ott-25,Gen-19,Dic-21,2021-12,57,True
+Attività dei vigili del fuoco direttivi,0.015,23-Giu-25,Gen-22,Dic-24,2024-12,21,True
+Attività dei vigili del fuoco impiegati,0.283,23-Giu-25,Gen-22,Dic-24,2024-12,21,True
+Forze dell'ordine a ordinamento militare,1.78,24-Mar-25,Gen-22,Dic-24,2024-12,21,True
+Servizio Sanitario Nazionale,4.347,27-Ott-25,Gen-22,Dic-24,2024-12,21,True
+Regioni e autonomie locali,2.689,23-Feb-26,Gen-22,Dic-24,2024-12,21,True
+Militari - Difesa,1.257,24-Mar-25,Gen-22,Dic-24,2024-12,21,True
+Forze dell'ordine a ordinamento civile,1.369,24-Mar-25,Gen-22,Dic-24,2024-12,21,True
+Legno e prodotti in legno,1.22,20-Giu-23,Gen-23,Dic-25,2025-12,9,True
+Servizi socio assistenziali (Uneba),0.42,20-Dic-24,Gen-23,Dic-25,2025-12,9,True
+Servizi socio assistenziali_legacoop,1.635,26-Gen-24,Gen-23,Dic-25,2025-12,9,True
+Abi,3.835,23-Nov-23,Nov-23,Mar-26,2026-03,6,True
+Pelli e cuoio,0.272,26-Mag-23,Apr-23,Mar-26,2026-03,6,True
+Conciarie,0.132,07-Mar-24,Lug-23,Giu-26,2026-06,3,True
+Agenzie fiscali,0.347,06-Ago-26,Gen-25,Dic-27,2027-12,0,False
+Agenzie recapiti espressi,0.014,14-Nov-23,Nov-23,Dic-26,2026-12,0,False
+Agricoltura - Impiegati,0.181,18-Giu-24,Gen-24,Dic-27,2027-12,0,False
+Autorimesse e autonoleggio,0.184,09-Dic-25,Gen-25,Dic-27,2027-12,0,False
+Assicurazioni,0.436,13-Mag-26,Mag-26,Mag-28,2028-05,0,False
+Agricoltura - Operai,2.012,28-Mag-26,Gen-26,Dic-29,2029-12,0,False
+Conservatori,0.088,01-Lug-26,Gen-25,Dic-27,2027-12,0,False
+Commercio,13.859,22-Mar-24,Apr-23,Mar-27,2027-03,0,False
+Chimiche,1.948,15-Apr-25,Lug-25,Giu-28,2028-06,0,False
+Distribuzione moderna organizzata,1.105,23-Apr-24,Apr-23,Mar-27,2027-03,0,False
+Enti pubblici non economici,0.283,06-Ago-26,Gen-25,Dic-27,2027-12,0,False
+Estrazione minerali energetici e petrolifere,0.445,16-Apr-25,Gen-25,Dic-27,2027-12,0,False
+Energia elettrica,0.534,11-Feb-25,Gen-25,Dic-27,2027-12,0,False
+Edilizia,3.77,28-Gen-25,Feb-25,Giu-28,2028-06,0,False
+Fiat,0.633,06-Giu-25,Gen-25,Dic-26,2026-12,0,False
+Calzature,0.376,17-Lug-24,Gen-23,Dic-26,2026-12,0,False
+"Cemento, calce e gesso",0.082,08-Mag-25,Gen-25,Dic-27,2027-12,0,False
+Carta e cartotecnica,0.437,10-Feb-26,Apr-26,Dic-28,2028-12,0,False
+Ceramica,0.224,22-Lug-24,Lug-24,Giu-27,2027-06,0,False
+Alimentari,2.076,01-Mar-24,Dic-23,Nov-27,2027-11,0,False
+Autoferrotranvieri,0.789,11-Dic-24,Gen-24,Dic-26,2026-12,0,False
+Alberghi,2.148,05-Lug-24,Lug-24,Dic-27,2027-12,0,False
+Lavanderia industriale,0.15,19-Mag-26,Gen-26,Dic-28,2028-12,0,False
+Laterizi e manufatti in cemento,0.134,31-Ott-25,Ott-25,Set-28,2028-09,0,False
+Lapidei,0.222,15-Lug-25,Apr-25,Mar-28,2028-03,0,False
+Grafici editori,0.697,19-Dic-23,Gen-24,Dic-26,2026-12,0,False
+Gas e acqua,0.502,08-Mag-25,Gen-25,Dic-27,2027-12,0,False
+Gomma e materie plastiche,1.454,10-Dic-25,Gen-26,Dic-28,2028-12,0,False
+Estrazione minerali solidi,0.01,11-Lug-25,Apr-25,Mar-28,2028-03,0,False
+Ministeri,0.934,06-Ago-26,Gen-25,Dic-27,2027-12,0,False
+Poste,0.875,23-Lug-24,Gen-24,Dic-27,2027-12,0,False
+Pubblici esercizi,2.242,05-Giu-24,Giu-24,Dic-27,2027-12,0,False
+Radio e televisioni private,0.077,03-Nov-25,Gen-25,Dic-27,2027-12,0,False
+Pulizia locali,1.612,13-Giu-25,Giu-25,Dic-28,2028-12,0,False
+Rai,0.09,16-Lug-24,Gen-23,Dic-26,2026-12,0,False
+Metalmeccanica,17.044,22-Nov-25,Nov-25,Giu-28,2028-06,0,False
+Mobilità - attività ferroviarie,0.55,22-Mag-25,Gen-24,Dic-26,2026-12,0,False
+Logistica,3.782,06-Dic-24,Gen-25,Dic-27,2027-12,0,False
+Scuola privata laica,0.202,13-Lug-24,Gen-24,Dic-27,2027-12,0,False
+Scuola,9.058,01-Lug-26,Gen-25,Dic-27,2027-12,0,False
+Ricerca (I-VIII),0.278,01-Lug-26,Gen-25,Dic-27,2027-12,0,False
+Scuola privata religiosa,0.149,03-Lug-24,Gen-26,Dic-27,2027-12,0,False
+Servizi portuali,0.116,08-Ott-24,Gen-24,Dic-26,2026-12,0,False
+Servizi a terra aeroporti,0.252,04-Giu-25,Gen-25,Dic-27,2027-12,0,False
+Servizio smaltimento rifiuti - aziende municipalizzate,0.372,09-Dic-25,Gen-25,Dic-27,2027-12,0,False
+Servizio smaltimento rifiuti - aziende private,0.541,09-Dic-25,Gen-25,Dic-27,2027-12,0,False
+Società e consorzi autostradali,0.13,26-Giu-26,Lug-25,Giu-28,2028-06,0,False
+Studi professionali,1.364,16-Feb-24,Feb-24,Feb-27,2027-02,0,False
+Telecomunicazioni,0.82,11-Nov-25,Nov-26,Dic-28,2028-12,0,False
+"Tessili, vestiario e maglierie",1.467,11-Nov-24,Apr-24,Mar-27,2027-03,0,False
+Trasporti marittimi,0.156,11-Lug-24,Lug-24,Dic-26,2026-12,0,False
+Università - non docenti,0.36,01-Lug-26,Gen-25,Dic-27,2027-12,0,False
+Vetro,0.255,09-Apr-26,Gen-26,Dic-28,2028-12,0,False
+Vigilanza privata,0.515,30-Mag-23,Giu-23,Dic-26,2026-12,0,False

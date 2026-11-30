@@ -1,0 +1,253 @@
+anno,regione,ripartizione,area,punteggio,sotto_soglia_60
+2021,Piemonte,Nord,prevenzione,86,False
+2021,Piemonte,Nord,distrettuale,84,False
+2021,Piemonte,Nord,ospedaliera,81,False
+2021,Valle d'Aosta,Nord,prevenzione,45,True
+2021,Valle d'Aosta,Nord,distrettuale,49,True
+2021,Valle d'Aosta,Nord,ospedaliera,53,True
+2021,Lombardia,Nord,prevenzione,87,False
+2021,Lombardia,Nord,distrettuale,93,False
+2021,Lombardia,Nord,ospedaliera,85,False
+2021,PA Bolzano,Nord,prevenzione,52,True
+2021,PA Bolzano,Nord,distrettuale,68,False
+2021,PA Bolzano,Nord,ospedaliera,81,False
+2021,PA Trento,Nord,prevenzione,93,False
+2021,PA Trento,Nord,distrettuale,79,False
+2021,PA Trento,Nord,ospedaliera,97,False
+2021,Veneto,Nord,prevenzione,85,False
+2021,Veneto,Nord,distrettuale,96,False
+2021,Veneto,Nord,ospedaliera,85,False
+2021,Friuli-Venezia Giulia,Nord,prevenzione,85,False
+2021,Friuli-Venezia Giulia,Nord,distrettuale,79,False
+2021,Friuli-Venezia Giulia,Nord,ospedaliera,78,False
+2021,Liguria,Nord,prevenzione,73,False
+2021,Liguria,Nord,distrettuale,86,False
+2021,Liguria,Nord,ospedaliera,74,False
+2021,Emilia-Romagna,Nord,prevenzione,91,False
+2021,Emilia-Romagna,Nord,distrettuale,96,False
+2021,Emilia-Romagna,Nord,ospedaliera,94,False
+2021,Toscana,Centro,prevenzione,91,False
+2021,Toscana,Centro,distrettuale,95,False
+2021,Toscana,Centro,ospedaliera,88,False
+2021,Umbria,Centro,prevenzione,92,False
+2021,Umbria,Centro,distrettuale,74,False
+2021,Umbria,Centro,ospedaliera,82,False
+2021,Marche,Centro,prevenzione,83,False
+2021,Marche,Centro,distrettuale,89,False
+2021,Marche,Centro,ospedaliera,86,False
+2021,Lazio,Centro,prevenzione,81,False
+2021,Lazio,Centro,distrettuale,78,False
+2021,Lazio,Centro,ospedaliera,77,False
+2021,Abruzzo,Mezzogiorno,prevenzione,78,False
+2021,Abruzzo,Mezzogiorno,distrettuale,68,False
+2021,Abruzzo,Mezzogiorno,ospedaliera,69,False
+2021,Molise,Mezzogiorno,prevenzione,83,False
+2021,Molise,Mezzogiorno,distrettuale,65,False
+2021,Molise,Mezzogiorno,ospedaliera,49,True
+2021,Campania,Mezzogiorno,prevenzione,78,False
+2021,Campania,Mezzogiorno,distrettuale,58,True
+2021,Campania,Mezzogiorno,ospedaliera,63,False
+2021,Puglia,Mezzogiorno,prevenzione,68,False
+2021,Puglia,Mezzogiorno,distrettuale,62,False
+2021,Puglia,Mezzogiorno,ospedaliera,80,False
+2021,Basilicata,Mezzogiorno,prevenzione,80,False
+2021,Basilicata,Mezzogiorno,distrettuale,64,False
+2021,Basilicata,Mezzogiorno,ospedaliera,64,False
+2021,Calabria,Mezzogiorno,prevenzione,53,True
+2021,Calabria,Mezzogiorno,distrettuale,49,True
+2021,Calabria,Mezzogiorno,ospedaliera,59,True
+2021,Sicilia,Mezzogiorno,prevenzione,46,True
+2021,Sicilia,Mezzogiorno,distrettuale,62,False
+2021,Sicilia,Mezzogiorno,ospedaliera,75,False
+2021,Sardegna,Mezzogiorno,prevenzione,62,False
+2021,Sardegna,Mezzogiorno,distrettuale,49,True
+2021,Sardegna,Mezzogiorno,ospedaliera,59,True
+2022,Piemonte,Nord,prevenzione,89,False
+2022,Piemonte,Nord,distrettuale,87,False
+2022,Piemonte,Nord,ospedaliera,87,False
+2022,Valle d'Aosta,Nord,prevenzione,48,True
+2022,Valle d'Aosta,Nord,distrettuale,47,True
+2022,Valle d'Aosta,Nord,ospedaliera,55,True
+2022,Lombardia,Nord,prevenzione,90,False
+2022,Lombardia,Nord,distrettuale,95,False
+2022,Lombardia,Nord,ospedaliera,86,False
+2022,PA Bolzano,Nord,prevenzione,54,True
+2022,PA Bolzano,Nord,distrettuale,77,False
+2022,PA Bolzano,Nord,ospedaliera,75,False
+2022,PA Trento,Nord,prevenzione,94,False
+2022,PA Trento,Nord,distrettuale,76,False
+2022,PA Trento,Nord,ospedaliera,98,False
+2022,Veneto,Nord,prevenzione,94,False
+2022,Veneto,Nord,distrettuale,96,False
+2022,Veneto,Nord,ospedaliera,91,False
+2022,Friuli-Venezia Giulia,Nord,prevenzione,71,False
+2022,Friuli-Venezia Giulia,Nord,distrettuale,73,False
+2022,Friuli-Venezia Giulia,Nord,ospedaliera,75,False
+2022,Liguria,Nord,prevenzione,61,False
+2022,Liguria,Nord,distrettuale,87,False
+2022,Liguria,Nord,ospedaliera,77,False
+2022,Emilia-Romagna,Nord,prevenzione,96,False
+2022,Emilia-Romagna,Nord,distrettuale,96,False
+2022,Emilia-Romagna,Nord,ospedaliera,94,False
+2022,Toscana,Centro,prevenzione,87,False
+2022,Toscana,Centro,distrettuale,96,False
+2022,Toscana,Centro,ospedaliera,92,False
+2022,Umbria,Centro,prevenzione,80,False
+2022,Umbria,Centro,distrettuale,84,False
+2022,Umbria,Centro,ospedaliera,84,False
+2022,Marche,Centro,prevenzione,61,False
+2022,Marche,Centro,distrettuale,91,False
+2022,Marche,Centro,ospedaliera,91,False
+2022,Lazio,Centro,prevenzione,74,False
+2022,Lazio,Centro,distrettuale,72,False
+2022,Lazio,Centro,ospedaliera,81,False
+2022,Abruzzo,Mezzogiorno,prevenzione,49,True
+2022,Abruzzo,Mezzogiorno,distrettuale,62,False
+2022,Abruzzo,Mezzogiorno,ospedaliera,73,False
+2022,Molise,Mezzogiorno,prevenzione,51,True
+2022,Molise,Mezzogiorno,distrettuale,61,False
+2022,Molise,Mezzogiorno,ospedaliera,68,False
+2022,Campania,Mezzogiorno,prevenzione,70,False
+2022,Campania,Mezzogiorno,distrettuale,56,True
+2022,Campania,Mezzogiorno,ospedaliera,69,False
+2022,Puglia,Mezzogiorno,prevenzione,76,False
+2022,Puglia,Mezzogiorno,distrettuale,70,False
+2022,Puglia,Mezzogiorno,ospedaliera,80,False
+2022,Basilicata,Mezzogiorno,prevenzione,68,False
+2022,Basilicata,Mezzogiorno,distrettuale,62,False
+2022,Basilicata,Mezzogiorno,ospedaliera,78,False
+2022,Calabria,Mezzogiorno,prevenzione,37,True
+2022,Calabria,Mezzogiorno,distrettuale,35,True
+2022,Calabria,Mezzogiorno,ospedaliera,64,False
+2022,Sicilia,Mezzogiorno,prevenzione,47,True
+2022,Sicilia,Mezzogiorno,distrettuale,58,True
+2022,Sicilia,Mezzogiorno,ospedaliera,78,False
+2022,Sardegna,Mezzogiorno,prevenzione,47,True
+2022,Sardegna,Mezzogiorno,distrettuale,50,True
+2022,Sardegna,Mezzogiorno,ospedaliera,69,False
+2023,Piemonte,Nord,prevenzione,93,False
+2023,Piemonte,Nord,distrettuale,90,False
+2023,Piemonte,Nord,ospedaliera,87,False
+2023,Valle d'Aosta,Nord,prevenzione,77,False
+2023,Valle d'Aosta,Nord,distrettuale,35,True
+2023,Valle d'Aosta,Nord,ospedaliera,53,True
+2023,Lombardia,Nord,prevenzione,95,False
+2023,Lombardia,Nord,distrettuale,76,False
+2023,Lombardia,Nord,ospedaliera,86,False
+2023,PA Bolzano,Nord,prevenzione,58,True
+2023,PA Bolzano,Nord,distrettuale,82,False
+2023,PA Bolzano,Nord,ospedaliera,62,False
+2023,PA Trento,Nord,prevenzione,98,False
+2023,PA Trento,Nord,distrettuale,83,False
+2023,PA Trento,Nord,ospedaliera,97,False
+2023,Veneto,Nord,prevenzione,98,False
+2023,Veneto,Nord,distrettuale,96,False
+2023,Veneto,Nord,ospedaliera,94,False
+2023,Friuli-Venezia Giulia,Nord,prevenzione,81,False
+2023,Friuli-Venezia Giulia,Nord,distrettuale,81,False
+2023,Friuli-Venezia Giulia,Nord,ospedaliera,73,False
+2023,Liguria,Nord,prevenzione,54,True
+2023,Liguria,Nord,distrettuale,85,False
+2023,Liguria,Nord,ospedaliera,80,False
+2023,Emilia-Romagna,Nord,prevenzione,97,False
+2023,Emilia-Romagna,Nord,distrettuale,89,False
+2023,Emilia-Romagna,Nord,ospedaliera,92,False
+2023,Toscana,Centro,prevenzione,95,False
+2023,Toscana,Centro,distrettuale,95,False
+2023,Toscana,Centro,ospedaliera,96,False
+2023,Umbria,Centro,prevenzione,93,False
+2023,Umbria,Centro,distrettuale,80,False
+2023,Umbria,Centro,ospedaliera,84,False
+2023,Marche,Centro,prevenzione,74,False
+2023,Marche,Centro,distrettuale,83,False
+2023,Marche,Centro,ospedaliera,91,False
+2023,Lazio,Centro,prevenzione,63,False
+2023,Lazio,Centro,distrettuale,68,False
+2023,Lazio,Centro,ospedaliera,85,False
+2023,Abruzzo,Mezzogiorno,prevenzione,54,True
+2023,Abruzzo,Mezzogiorno,distrettuale,45,True
+2023,Abruzzo,Mezzogiorno,ospedaliera,83,False
+2023,Molise,Mezzogiorno,prevenzione,58,True
+2023,Molise,Mezzogiorno,distrettuale,73,False
+2023,Molise,Mezzogiorno,ospedaliera,62,False
+2023,Campania,Mezzogiorno,prevenzione,62,False
+2023,Campania,Mezzogiorno,distrettuale,72,False
+2023,Campania,Mezzogiorno,ospedaliera,72,False
+2023,Puglia,Mezzogiorno,prevenzione,74,False
+2023,Puglia,Mezzogiorno,distrettuale,69,False
+2023,Puglia,Mezzogiorno,ospedaliera,85,False
+2023,Basilicata,Mezzogiorno,prevenzione,68,False
+2023,Basilicata,Mezzogiorno,distrettuale,52,True
+2023,Basilicata,Mezzogiorno,ospedaliera,69,False
+2023,Calabria,Mezzogiorno,prevenzione,68,False
+2023,Calabria,Mezzogiorno,distrettuale,40,True
+2023,Calabria,Mezzogiorno,ospedaliera,69,False
+2023,Sicilia,Mezzogiorno,prevenzione,49,True
+2023,Sicilia,Mezzogiorno,distrettuale,44,True
+2023,Sicilia,Mezzogiorno,ospedaliera,80,False
+2023,Sardegna,Mezzogiorno,prevenzione,65,False
+2023,Sardegna,Mezzogiorno,distrettuale,67,False
+2023,Sardegna,Mezzogiorno,ospedaliera,60,False
+2024,Piemonte,Nord,prevenzione,95,False
+2024,Piemonte,Nord,distrettuale,90,False
+2024,Piemonte,Nord,ospedaliera,87,False
+2024,Valle d'Aosta,Nord,prevenzione,86,False
+2024,Valle d'Aosta,Nord,distrettuale,64,False
+2024,Valle d'Aosta,Nord,ospedaliera,63,False
+2024,Lombardia,Nord,prevenzione,96,False
+2024,Lombardia,Nord,distrettuale,89,False
+2024,Lombardia,Nord,ospedaliera,85,False
+2024,PA Bolzano,Nord,prevenzione,59,True
+2024,PA Bolzano,Nord,distrettuale,83,False
+2024,PA Bolzano,Nord,ospedaliera,64,False
+2024,PA Trento,Nord,prevenzione,98,False
+2024,PA Trento,Nord,distrettuale,79,False
+2024,PA Trento,Nord,ospedaliera,94,False
+2024,Veneto,Nord,prevenzione,96,False
+2024,Veneto,Nord,distrettuale,95,False
+2024,Veneto,Nord,ospedaliera,97,False
+2024,Friuli-Venezia Giulia,Nord,prevenzione,88,False
+2024,Friuli-Venezia Giulia,Nord,distrettuale,85,False
+2024,Friuli-Venezia Giulia,Nord,ospedaliera,75,False
+2024,Liguria,Nord,prevenzione,93,False
+2024,Liguria,Nord,distrettuale,84,False
+2024,Liguria,Nord,ospedaliera,73,False
+2024,Emilia-Romagna,Nord,prevenzione,97,False
+2024,Emilia-Romagna,Nord,distrettuale,94,False
+2024,Emilia-Romagna,Nord,ospedaliera,91,False
+2024,Toscana,Centro,prevenzione,96,False
+2024,Toscana,Centro,distrettuale,94,False
+2024,Toscana,Centro,ospedaliera,90,False
+2024,Umbria,Centro,prevenzione,95,False
+2024,Umbria,Centro,distrettuale,82,False
+2024,Umbria,Centro,ospedaliera,77,False
+2024,Marche,Centro,prevenzione,65,False
+2024,Marche,Centro,distrettuale,85,False
+2024,Marche,Centro,ospedaliera,87,False
+2024,Lazio,Centro,prevenzione,81,False
+2024,Lazio,Centro,distrettuale,75,False
+2024,Lazio,Centro,ospedaliera,81,False
+2024,Abruzzo,Mezzogiorno,prevenzione,80,False
+2024,Abruzzo,Mezzogiorno,distrettuale,74,False
+2024,Abruzzo,Mezzogiorno,ospedaliera,75,False
+2024,Molise,Mezzogiorno,prevenzione,70,False
+2024,Molise,Mezzogiorno,distrettuale,62,False
+2024,Molise,Mezzogiorno,ospedaliera,60,False
+2024,Campania,Mezzogiorno,prevenzione,61,False
+2024,Campania,Mezzogiorno,distrettuale,80,False
+2024,Campania,Mezzogiorno,ospedaliera,68,False
+2024,Puglia,Mezzogiorno,prevenzione,85,False
+2024,Puglia,Mezzogiorno,distrettuale,76,False
+2024,Puglia,Mezzogiorno,ospedaliera,81,False
+2024,Basilicata,Mezzogiorno,prevenzione,70,False
+2024,Basilicata,Mezzogiorno,distrettuale,64,False
+2024,Basilicata,Mezzogiorno,ospedaliera,71,False
+2024,Calabria,Mezzogiorno,prevenzione,66,False
+2024,Calabria,Mezzogiorno,distrettuale,52,True
+2024,Calabria,Mezzogiorno,ospedaliera,71,False
+2024,Sicilia,Mezzogiorno,prevenzione,49,True
+2024,Sicilia,Mezzogiorno,distrettuale,73,False
+2024,Sicilia,Mezzogiorno,ospedaliera,74,False
+2024,Sardegna,Mezzogiorno,prevenzione,81,False
+2024,Sardegna,Mezzogiorno,distrettuale,65,False
+2024,Sardegna,Mezzogiorno,ospedaliera,66,False

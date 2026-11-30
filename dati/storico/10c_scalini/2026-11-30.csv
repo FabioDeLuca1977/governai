@@ -1,0 +1,19 @@
+famiglia,ral_soglia,perdita_netta_euro,voci_che_cambiano,aumento_lordo_per_recuperare_euro
+a_persona_sola,9365.0,364.0,"irpef_add, ti_somma",520
+a_persona_sola,16520.0,127.0,"irpef_add, ti_somma",200
+a_persona_sola,38545.0,63.0,irpef_add,180
+b_coppia_secondo_percettore,3130.0,685.0,"irpef_add, det_coniuge",720
+b_coppia_secondo_percettore,9365.0,364.0,"irpef_add, ti_somma",520
+b_coppia_secondo_percettore,16520.0,127.0,"irpef_add, ti_somma",200
+b_coppia_secondo_percettore,38545.0,63.0,irpef_add,200
+b_coppia_secondo_percettore,44050.0,718.0,bonus_madri,1580
+b2_coppia_primo_45mila,3130.0,670.0,"irpef_add, det_coniuge",700
+b2_coppia_primo_45mila,9365.0,364.0,"irpef_add, ti_somma",520
+b2_coppia_primo_45mila,16520.0,127.0,"irpef_add, ti_somma",220
+b2_coppia_primo_45mila,38545.0,63.0,irpef_add,200
+b2_coppia_primo_45mila,44050.0,718.0,bonus_madri,1580
+c_genitore_solo,9365.0,369.0,"irpef_add, ti_somma",4200
+c_genitore_solo,12310.0,476.0,adi,660
+c_genitore_solo,16520.0,127.0,"irpef_add, ti_somma",200
+c_genitore_solo,38545.0,63.0,irpef_add,180
+c_genitore_solo,44050.0,718.0,bonus_madri,1420

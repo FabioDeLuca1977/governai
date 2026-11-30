@@ -1,0 +1,13 @@
+sesso,eta,istruzione_bassa,laurea,divario_anni,anno,fonte
+M,30,49.9,54.1,4.2,2022,ISTAT RA 2026
+F,30,54.4,57.2,2.8,2022,ISTAT RA 2026
+M,65,18.3,20.9,2.6,2022,ISTAT RA 2026
+F,65,21.6,23.6,2.0,2022,ISTAT RA 2026
+F,30,54.4,56.3,1.9,2012,Eurostat demo_mlexpecedu
+F,30,54.6,56.1,1.5,2017,Eurostat demo_mlexpecedu
+F,65,22.0,22.5,0.5,2012,Eurostat demo_mlexpecedu
+F,65,22.4,22.0,-0.4,2017,Eurostat demo_mlexpecedu
+M,30,48.9,52.6,3.7,2012,Eurostat demo_mlexpecedu
+M,30,50.2,53.8,3.6,2017,Eurostat demo_mlexpecedu
+M,65,18.1,19.3,1.2,2012,Eurostat demo_mlexpecedu
+M,65,19.1,20.1,1.0,2017,Eurostat demo_mlexpecedu

@@ -1,0 +1,22 @@
+regione,rischio_disp_implicita_III_media_2026,disp_implicita_ultimo_anno_2026,mezzogiorno
+Valle d'Aosta,7.4,2.5,False
+Piemonte,11.0,3.2,False
+Liguria,12.8,4.6,False
+Lombardia,8.1,2.6,False
+Bolzano,8.2,4.1,False
+Trento,7.2,1.3,False
+Veneto,6.9,1.9,False
+Friuli-Venezia Giulia,6.3,1.7,False
+Emilia-Romagna,9.5,3.4,False
+Toscana,10.6,5.4,False
+Umbria,8.4,6.1,False
+Marche,7.9,4.5,False
+Lazio,11.8,8.1,False
+Abruzzo,11.3,7.0,True
+Molise,13.8,8.4,True
+Campania,18.0,12.6,True
+Puglia,14.6,6.5,True
+Basilicata,15.4,8.5,True
+Calabria,19.5,9.1,True
+Sicilia,22.6,9.2,True
+Sardegna,20.2,11.9,True

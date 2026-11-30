@@ -1,0 +1,32 @@
+misura,euro,nota
+percentile 5 (pesato contribuenti),443.0,
+percentile 10 (pesato contribuenti),509.0,
+percentile 25 (pesato contribuenti),553.0,
+percentile 50 (pesato contribuenti),596.0,
+percentile 75 (pesato contribuenti),689.0,
+percentile 90 (pesato contribuenti),789.0,
+percentile 95 (pesato contribuenti),840.0,
+minimo tra i Comuni,0.0,
+massimo tra i Comuni,922.0,
+Comuni con il massimo,,"SALERNO, AVELLINO, NAPOLI, AFRAGOLA, OSPEDALETTO D'ALPINOLO"
+media pesata ABRUZZO,652.0,"min 455, max 673"
+media pesata BASILICATA,521.0,"min 335, max 553"
+media pesata BOLZANO,8.0,"min 0, max 136"
+media pesata CALABRIA,680.0,"min 471, max 798"
+media pesata CAMPANIA,837.0,"min 622, max 922"
+media pesata EMILIA ROMAGNA,634.0,"min 436, max 654"
+media pesata FRIULI VENEZIA GIULIA,488.0,"min 335, max 553"
+media pesata LAZIO,699.0,"min 471, max 716"
+media pesata LIGURIA,555.0,"min 335, max 608"
+media pesata LOMBARDIA,572.0,"min 378, max 596"
+media pesata MARCHE,586.0,"min 426, max 590"
+media pesata MOLISE,757.0,"min 578, max 795"
+media pesata PIEMONTE,763.0,"min 571, max 789"
+media pesata PUGLIA,664.0,"min 460, max 787"
+media pesata SARDEGNA,474.0,"min 335, max 553"
+media pesata SICILIA,550.0,"min 335, max 616"
+media pesata TOSCANA,567.0,"min 388, max 606"
+media pesata TRENTO,1.0,"min 0, max 90"
+media pesata UMBRIA,536.0,"min 335, max 553"
+media pesata VALLE D'AOSTA,382.0,"min 335, max 471"
+media pesata VENETO,536.0,"min 335, max 553"

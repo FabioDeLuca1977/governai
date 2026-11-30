@@ -1,0 +1,9 @@
+parametro,valore_nominale,fisso_dal,valore_reale_2025_ai_prezzi_dell_anno_di_introduzione,perdita_reale_pct,nota
+Soglia di 28.000 euro tra aliquota bassa e media (esiste dal 2007),28000.0,2007,19665.0,29.8,
+Soglia di 50.000 euro per l'aliquota del 43% (dal 2022),50000.0,2022,45937.0,8.1,
+No tax area lavoro dipendente 8.500 euro (dal 2024),8500.0,2024,8363.0,1.6,
+Trattamento integrativo: reddito massimo 15.000 euro (dal 2022),15000.0,2022,13781.0,8.1,
+Detrazione massima lavoro dipendente 1.955 euro (dal 2024),1955.0,2024,1924.0,1.6,
+Ulteriore detrazione: azzeramento a 40.000 euro (dal 2025),40000.0,2025,40000.0,0.0,
+Detrazione coniuge a carico 690 euro (dal 2007),690.0,2007,485.0,29.8,
+"Coniuge a carico: reddito massimo 2.840,51 euro (5,5 milioni di lire, dal 1995)",2840.51,1996,1565.0,44.9,"per il 1995 si usa l'indice 1996, primo anno della serie"

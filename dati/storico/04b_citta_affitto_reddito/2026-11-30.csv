@@ -1,0 +1,9 @@
+citta,canone_ordL_2016_eur_m2,canone_ordL_2025_eur_m2,canone_ordT_2025_eur_m2,var_canone_2016_2025_pct,reddito_medio_2016,reddito_medio_2024,reddito_mediano_2016_stima,reddito_mediano_2024_stima,var_reddito_mediano_2016_2024_pct,reddito_lavoro_dipendente_medio_2024,affitto_60m2_mese_2025,affitto_60m2_su_reddito_mediano_pct,affitto_60m2_su_reddito_medio_pct,affitto_60m2_su_reddito_dipendente_pct,affitto_60m2_su_reddito_mediano_2016_pct,prezzo_medio_abitazione_2016,prezzo_medio_abitazione_2025,prezzo_su_reddito_mediano_2025,prezzo_su_reddito_mediano_2016,trovato_ri2026,trovato_ri2017
+Roma,115.6,162.2,132.5,40.3,26961,32501,19763,24108,22.0,29490,811,40.4,29.9,33.0,35.1,284600.0,270200.0,11.2,14.4,True,True
+Milano,138.8,206.0,166.9,48.4,33430,41865,21344,25919,21.4,38766,1030,47.7,29.5,31.9,39.0,318300.0,439700.0,17.0,14.9,True,True
+Napoli,70.8,91.8,82.1,29.7,21338,25360,15721,18751,19.3,22164,459,29.4,21.7,24.9,27.0,219300.0,200500.0,10.7,13.9,True,True
+Torino,77.4,113.3,98.1,46.4,25194,30059,19670,23679,20.4,27601,566,28.7,22.6,24.6,23.6,181100.0,185700.0,7.8,9.2,True,True
+Palermo,53.2,68.5,64.0,28.8,20710,24846,15920,19552,22.8,21677,342,21.0,16.5,19.0,20.0,137300.0,132800.0,6.8,8.6,True,True
+Genova,65.2,87.1,79.4,33.6,23799,27902,19412,22860,17.8,24801,436,22.9,18.7,21.1,20.2,219400.0,180400.0,7.9,11.3,True,True
+Bologna,103.5,156.3,119.9,51.0,27628,33307,20994,25724,22.5,28936,782,36.5,28.2,32.4,29.6,257000.0,268200.0,10.4,12.2,True,True
+Firenze,108.3,167.0,120.6,54.2,26365,31941,20098,24212,20.5,27250,835,41.4,31.4,36.8,32.3,293500.0,283700.0,11.7,14.6,True,True
