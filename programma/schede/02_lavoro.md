@@ -23,34 +23,37 @@ Il pacchetto con tutte le ESSENZIALI costa **4,6 mld/anno a regime** (2030), con
 
 ## 02-C1 — Soglia di dignità: salario minimo contrattuale garantito
 
+*Aggiornata il 30 novembre 2026: il decreto-legge 62/2026 («Primo Maggio», convertito a giugno 2026) ha già reso legge una parte di questa proposta. Nel settore privato il trattamento economico complessivo del contratto più rappresentativo è il minimo (art. 7). Gli incentivi alle assunzioni spettano solo a chi lo paga. Il codice del contratto va in busta paga (art. 11). CNEL, INPS, ISTAT, INAPP e INL costruiscono indicatori sull'adeguatezza delle paghe (artt. 8-9). C'è un anticipo per i contratti scaduti (art. 10). La scheda ora completa quella legge invece di ripeterla (`benchmark/lavoro_salari.md`). L'anticipo per i contratti già scaduti è in 02-C12. Gli ispettori spostati dagli uffici sono in 02-C13. I riferimenti al DL 62/2026 vanno verificati sul testo coordinato in Gazzetta Ufficiale.*
+
 **Problema in un dato.** Il **10,2%** delle persone occupate con 18 anni e più è a rischio di povertà nel 2025, contro l'8,3% nella UE (Eurostat, EU-SILC `ilc_iw01`, serie `02_working_poor`). Le retribuzioni contrattuali orarie reali sono **−10,2%** a settembre 2026 rispetto a gennaio 2021 (elaborazione GovernAI su ISTAT, *Retribuzioni contrattuali* 30/10/2026, ed Eurostat HICP; serie `02_retribuzioni_contrattuali_reali`).
 
-**Soluzione.**
-- Per legge, il trattamento economico complessivo (TEC) del CCNL più rappresentativo del settore è la retribuzione «proporzionata e sufficiente» dell'art. 36 Cost., per tutto il personale dipendente.
-- Una Commissione indipendente propone ogni anno una soglia oraria di garanzia, con i criteri della Direttiva 2022/2041.
-- Si rafforzano i controlli INL, così che il pavimento valga davvero.
+**Soluzione.** Quattro interventi per completare la legge «Primo Maggio».
+- **Rappresentatività misurata.** Si stabiliscono per legge i criteri per dire quale contratto è il più rappresentativo: iscritti, voti nelle elezioni delle RSU, lavoratori a cui si applica. Il DL 62/2026 non li fissa. Oggi il 60% dei 1.038 contratti depositati al CNEL copre lo 0,4% dei dipendenti, e i contratti con minimi bassi riguardano circa 160.000 persone.
+- **Soglia di garanzia.** Una Commissione indipendente propone ogni anno una soglia oraria, con i criteri della direttiva 2022/2041. La soglia vale dove manca un contratto di riferimento o dove anche quel contratto paga sotto la soglia: è il caso della vigilanza privata, su cui la Cassazione si è pronunciata nel 2023.
+- **Appalti e subappalti.** Si dice in modo esplicito che il minimo del contratto di riferimento vale anche negli appalti e nei subappalti privati.
+- **Più ispettori**, così che il minimo valga davvero.
 
 **Varianti**
 
 | Variante | Contenuto | Costo 2027 / 2028 / 2029 / regime | Intensità | Copertura |
 |---|---|---|---|---|
-| PIENA | TEC + soglia vincolante + 1.500 ispettori + sgravio temporaneo per le micro-imprese 2028-30 | 0,15 / 0,35 / 0,50 / **0,35** (2031) | 1 | RIALLOCAZIONE 0,15 + SPESE_FISCALI 0,20 |
-| **ESSENZIALE** | TEC + soglia dove manca un CCNL rappresentativo o dove il suo minimo è sotto soglia + 750 ispettori | 0,10 / 0,18 / 0,20 / **0,20** (2029) | 0,65 | RIALLOCAZIONE 0,10 + SPESE_FISCALI 0,10 |
-| ZERO | Solo certificazione della rappresentatività e TEC come parametro; Commissione consultiva senza oneri | 0 | 0,35 | invarianza |
+| PIENA | Criteri di rappresentatività + soglia vincolante + appalti e subappalti + 1.500 ispettori + sgravio temporaneo per le micro-imprese 2028-30 | 0,15 / 0,35 / 0,50 / **0,35** (2031) | 1 | RIALLOCAZIONE 0,15 + SPESE_FISCALI 0,20 |
+| **ESSENZIALE** | Criteri di rappresentatività + soglia dove manca un CCNL rappresentativo o dove il suo minimo è sotto soglia + appalti e subappalti + 750 ispettori | 0,10 / 0,18 / 0,20 / **0,20** (2029) | 0,65 | RIALLOCAZIONE 0,10 + SPESE_FISCALI 0,10 |
+| ZERO | Solo criteri di rappresentatività, estensione esplicita ad appalti e subappalti e Commissione consultiva senza oneri | 0 | 0,35 | invarianza |
 
 **Articolato normativo essenziale (variante ESSENZIALE)**
 
-> **Art. 1 (Finalità).** 1. In attuazione degli articoli 36 e 39 della Costituzione e della direttiva (UE) 2022/2041, la presente legge assicura a ogni persona con rapporto di lavoro subordinato una retribuzione proporzionata e sufficiente e contrasta l'applicazione di contratti collettivi stipulati da soggetti privi di effettiva rappresentatività.
+> **Art. 1 (Finalità).** 1. In attuazione degli articoli 36 e 39 della Costituzione e della direttiva (UE) 2022/2041, e a completamento del decreto-legge n. 62 del 2026, la presente legge assicura a ogni persona con rapporto di lavoro subordinato una retribuzione proporzionata e sufficiente e contrasta l'applicazione di contratti collettivi stipulati da soggetti privi di effettiva rappresentatività.
 >
-> **Art. 2 (Retribuzione minima di riferimento).** 1. Per ciascun settore, il trattamento economico complessivo previsto dal contratto collettivo nazionale stipulato dalle associazioni comparativamente più rappresentative, individuato ai sensi dell'articolo 3, costituisce la retribuzione proporzionata e sufficiente ai sensi dell'articolo 36 della Costituzione per le lavoratrici e i lavoratori del settore, qualunque sia il contratto applicato. 2. Il comma 1 si applica anche al personale impiegato negli appalti pubblici e privati e nei subappalti.
+> **Art. 2 (Appalti e subappalti).** 1. Il trattamento economico complessivo minimo di cui all'articolo 7 del decreto-legge n. 62 del 2026 [verificare la numerazione nel testo coordinato] è dovuto anche al personale impiegato negli appalti e nei subappalti privati di opere e servizi; il committente è obbligato in solido ai sensi dell'articolo 29, comma 2, del decreto legislativo 10 settembre 2003, n. 276. 2. Per gli appalti pubblici resta fermo l'articolo 11 del codice dei contratti pubblici.
 >
-> **Art. 3 (Misurazione della rappresentatività).** 1. Il CNEL e l'INPS certificano ogni anno la rappresentatività delle organizzazioni sindacali e datoriali, sulla base dei dati sulle iscrizioni, sui voti nelle elezioni delle RSU e sul numero di lavoratrici e lavoratori a cui si applica ciascun contratto, e pubblicano l'elenco dei contratti di riferimento per codice ATECO. 2. Le modalità sono definite con decreto del Ministro del lavoro, sentite le parti sociali, entro 120 giorni.
+> **Art. 3 (Misurazione della rappresentatività).** 1. Ai fini dell'articolo 7 del decreto-legge n. 62 del 2026, il CNEL e l'INPS certificano ogni anno la rappresentatività delle organizzazioni sindacali e datoriali, sulla base dei dati sulle iscrizioni, sui voti nelle elezioni delle RSU e sul numero di lavoratrici e lavoratori a cui si applica ciascun contratto, e pubblicano l'elenco dei contratti di riferimento per codice ATECO. 2. Le modalità sono definite con decreto del Ministro del lavoro, sentite le parti sociali, entro 120 giorni.
 >
-> **Art. 4 (Commissione per la soglia di garanzia).** 1. È istituita presso il CNEL la Commissione per la retribuzione di garanzia, composta da tre rappresentanti delle lavoratrici e dei lavoratori, tre delle parti datoriali e tre componenti indipendenti di comprovata competenza nominati dal Presidente della Repubblica su proposta dei Presidenti delle Camere. 2. Entro il 30 giugno di ogni anno la Commissione propone una soglia oraria lorda di garanzia, motivata sulla base degli indicatori dell'articolo 5 della direttiva (UE) 2022/2041. 3. La soglia si applica ai rapporti di lavoro dei settori privi di un contratto di riferimento e a quelli in cui il TEC del contratto di riferimento è inferiore alla soglia. 4. Il Governo può discostarsi dalla proposta solo con una relazione motivata alle Camere.
+> **Art. 4 (Commissione per la soglia di garanzia).** 1. È istituita presso il CNEL la Commissione per la retribuzione di garanzia, composta da tre rappresentanti delle lavoratrici e dei lavoratori, tre delle parti datoriali e tre componenti indipendenti di comprovata competenza nominati d'intesa dai Presidenti delle Camere. 2. Entro il 30 giugno di ogni anno la Commissione propone una soglia oraria lorda di garanzia, motivata sulla base degli indicatori dell'articolo 5 della direttiva (UE) 2022/2041. 3. Entro il 30 settembre di ogni anno la soglia è adottata con decreto del Presidente del Consiglio dei ministri, su proposta del Ministro del lavoro e delle politiche sociali, e si applica, dal 1° gennaio successivo, ai rapporti di lavoro dei settori privi di un contratto di riferimento e a quelli in cui il TEC del contratto di riferimento è inferiore alla soglia. 4. Il Governo può discostarsi dalla proposta della Commissione solo con una relazione motivata trasmessa alle Camere insieme al decreto.
 >
-> **Art. 5 (Controlli).** 1. La dotazione organica dell'Ispettorato nazionale del lavoro è aumentata di 750 unità di personale ispettivo, da assumere nel biennio 2027-2028. 2. L'INPS e l'Agenzia delle entrate trasmettono all'INL, attraverso la piattaforma nazionale dati, le anomalie retributive individuate con controlli incrociati.
+> **Art. 5 (Controlli).** 1. La dotazione organica dell'Ispettorato nazionale del lavoro è aumentata di [1.500 / 750 / 0] unità di personale ispettivo, da assumere mediante concorso pubblico nel [triennio 2027-2029 / biennio 2027-2028], nei limiti delle risorse di cui all'articolo 6. 2. L'INPS e l'Agenzia delle entrate trasmettono all'INL, attraverso la piattaforma nazionale dati, le anomalie retributive individuate con controlli incrociati, utilizzando anche il codice del contratto applicato di cui all'articolo 11 del decreto-legge n. 62 del 2026.
 >
-> **Art. 6 (Copertura finanziaria).** 1. Agli oneri, pari a 0,10 mld nel 2027, 0,18 mld nel 2028 e 0,20 mld annui dal 2029, si provvede per 0,10 mld annui con la riduzione delle autorizzazioni di spesa per incentivi all'assunzione non selettivi iscritti nello stato di previsione del Ministero del lavoro e per la parte restante con le maggiori entrate derivanti dal riordino delle spese fiscali di cui alla legge di bilancio.
+> **Art. 6 (Copertura finanziaria).** 1. Agli oneri, pari a 0,10 mld nel 2027, 0,18 mld nel 2028 e 0,20 mld annui dal 2029, si provvede per 0,10 mld annui mediante corrispondente riduzione delle autorizzazioni di spesa per incentivi all'assunzione indicate, per capitolo e per anno, nell'allegato e per la parte restante mediante corrispondente riduzione dell'accantonamento del fondo speciale di parte corrente dello stato di previsione del Ministero dell'economia e delle finanze, alimentato in legge di bilancio con misure di riordino delle spese fiscali indicate e quantificate.
 
 **Cronoprogramma**
 - **Primi 100 giorni.** Il Consiglio dei ministri approva il ddl. Il Ministero del lavoro (MLPS) convoca le parti sociali sul metodo di misurazione. CNEL e INPS avviano l'incrocio delle banche dati sui contratti, oltre 1.000 CCNL depositati.
@@ -63,10 +66,10 @@ Il pacchetto con tutte le ESSENZIALI costa **4,6 mld/anno a regime** (2030), con
 |---|---|---|---|
 | Occupati 18+ a rischio di povertà | 10,2%, 2025 (Eurostat `ilc_iw01`) | 9,5% | 8,5% (media UE 2025: 8,3%) |
 | Retribuzioni contrattuali orarie reali rispetto a gen. 2021 | −10,2%, set. 2026 (ISTAT + HICP, elaborazione GovernAI) | −6% | −3% |
-| Dipendenti pagati sotto il contratto di riferimento o la soglia | base da costruire con INPS-CNEL entro il 2027 | −50% rispetto alla base | sotto il 2% |
+| Dipendenti pagati sotto il contratto di riferimento o la soglia | base dal rapporto previsto dall'articolo 9 del DL 62/2026 | −50% rispetto alla base | sotto il 2% |
 
 **Rischi di attuazione e mitigazione**
-- *Art. 39 Cost.*: un'estensione erga omnes «diretta» dei contratti è a rischio. La norma usa invece il TEC come parametro dell'art. 36, che è la strada seguita dalla giurisprudenza di legittimità.
+- *Art. 39 Cost.*: un'estensione erga omnes «diretta» dei contratti è a rischio. Il DL 62/2026 usa il TEC come parametro dell'art. 36, la strada seguita dalla giurisprudenza di legittimità, e questa scheda ne misura soltanto la rappresentatività. I criteri devono restare oggettivi e verificabili.
 - *Sommerso nelle micro-imprese del Sud*: soglia applicata solo dove serve, più controlli incrociati INPS-Entrate. Lo sgravio della PIENA resta come opzione dopo la valutazione.
 - *Opposizione di parte delle parti sociali*: la soglia è un pavimento e non sostituisce il contratto. La Commissione ha composizione paritetica.
 - *Misurazione contestata*: dati e metodo sono pubblici, con ricorso al giudice amministrativo sull'elenco.

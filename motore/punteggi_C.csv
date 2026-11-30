@@ -119,16 +119,16 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 01-P9,EQU,-1,0,0,M,no,"Beneficio concentrato sui decili 8-9, nulla ai redditi bassi; corregge però uno scalino iniquo"
 01-P9,SIC,0,0,0,A,no,Nessun effetto su sicurezza o privacy
 01-P9,CIT,0,0,0,A,no,Nessun effetto rilevante su partecipazione o reciprocità
-02-C1,RIS,1,2,2,M,no,"Soglia di dignità del lavoro; protegge donne, giovani e stranieri sovrarappresentati nei bassi salari"
-02-C1,FID,1,1,1,M,no,"Commissione indipendente, rappresentatività certificata e più ispezioni contro il lavoro irregolare"
-02-C1,INN,0,0,1,B,no,Spinge fuori dal mercato chi compete solo sul costo del lavoro; effetto incerto
-02-C1,BEN,1,2,2,M,no,Aumenta i salari delle lavoratrici e dei lavoratori poveri; rischio di posti persi nelle micro-imprese del Sud
+02-C1,RIS,1,1,1,M,no,Completa un minimo già in legge: soglia dove i contratti pagano troppo poco e tutela esplicita nei subappalti; effetto aggiuntivo più piccolo
+02-C1,FID,1,1,2,M,no,"Rappresentatività certificata da CNEL e INPS contro i contratti pirata, Commissione indipendente e più ispezioni"
+02-C1,INN,0,0,1,B,no,Spinge fuori chi compete solo sul costo del lavoro con contratti minori; effetto incerto
+02-C1,BEN,1,1,1,M,no,Alza la paga di circa 160.000 persone con minimi bassi e di chi lavora nei subappalti; il grosso dell'effetto è già nel DL 62/2026
 02-C1,APC,0,0,0,M,no,Nessun effetto rilevante su istruzione o cultura
 02-C1,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
-02-C1,FUT,0,0,0,B,no,"Più contributi da un lato, rischio sommerso dall'altro; effetto netto incerto"
-02-C1,EQU,1,2,2,M,no,"Alza i salari più bassi di donne, giovani e Sud; rischio di sommerso nelle aree a bassa produttività"
+02-C1,FUT,0,0,0,B,no,"Più contributi e meno sommerso con gli ispettori, sgravio temporaneo per le micro-imprese; effetto netto piccolo"
+02-C1,EQU,1,1,1,M,no,"Aiuta i salari più bassi in vigilanza, subappalti e settori con contratti pirata, spesso donne, giovani e Sud"
 02-C1,SIC,0,0,0,A,no,Nessun effetto su sicurezza o controllo; la sicurezza economica sta in BEN
-02-C1,CIT,0,1,1,M,no,Valorizza le parti sociali e favorisce l'emersione contributiva
+02-C1,CIT,0,1,1,M,no,Rafforza le parti sociali davvero rappresentative e favorisce l'emersione contributiva
 02-C2,RIS,1,2,2,M,no,Nido come diritto e congedo paterno riducono il modello unico di genere e ampliano la libertà di scelta
 02-C2,FID,0,1,1,M,no,Un LEP esigibile al posto di bonus frammentati rende lo Stato più prevedibile
 02-C2,INN,0,0,0,M,no,Politica familiare senza effetti diretti sull'innovazione

@@ -119,16 +119,16 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 01-P9,EQU,0,0,0,M,no,"Corregge un'anomalia contraria all'art. 53, ma il beneficio va ai decili 8-9 e non alle persone più povere"
 01-P9,SIC,0,0,0,A,no,Nessun effetto su sicurezza e controllo
 01-P9,CIT,0,1,1,B,no,Premia chi lavora di più e riduce la convenienza del sommerso su straordinari e aumenti
-02-C1,RIS,1,2,2,M,no,Attua la retribuzione sufficiente dell'art. 36: dignità del lavoro per i meno tutelati
-02-C1,FID,0,1,1,M,no,Rappresentatività certificata e soglia motivata in Parlamento rendono le regole salariali più trasparenti
-02-C1,INN,0,0,1,B,no,"Spinta a competere su produttivita' anziche' sul costo del lavoro, effetto incerto"
-02-C1,BEN,1,2,1,M,no,Aumenti per i salari piu' bassi; rischio sommerso e perdita posti nelle micro-imprese del Sud
+02-C1,RIS,1,1,1,M,no,"Completa l'art. 36 già attuato dal DL 62/2026: soglia di garanzia dove il contratto paga troppo poco, minimo anche nei subappalti"
+02-C1,FID,0,1,1,M,no,Criteri di legge sulla rappresentatività e Commissione indipendente rendono trasparente quale contratto vale e perché
+02-C1,INN,0,0,1,B,no,"Spinta a competere su produttività anziché sul costo del lavoro, effetto incerto"
+02-C1,BEN,0,1,1,M,no,Aumenti per circa 160.000 lavoratori con contratti pirata o minimi bassi e più rispetto del minimo grazie agli ispettori; rischio sommerso nelle micro-imprese
 02-C1,APC,0,0,0,A,no,Nessun effetto diretto su istruzione o cultura
 02-C1,BPA,0,0,0,A,no,Nessun effetto su patrimonio o accoglienza
-02-C1,FUT,0,0,1,B,no,Salari piu' alti migliorano pensioni contributive future; costo pubblico basso
-02-C1,EQU,2,2,2,M,no,"Guadagnano lavoratrici e lavoratori a basso salario, donne, giovani e Sud; rischio di sommerso nelle aree deboli"
+02-C1,FUT,0,0,1,B,no,Salari più alti migliorano le pensioni contributive future; costo pubblico basso
+02-C1,EQU,1,1,2,M,no,"Guadagnano i lavoratori meno tutelati di vigilanza, subappalti e contratti pirata, spesso al Sud; effetto aggiuntivo al DL 62/2026 più ristretto"
 02-C1,SIC,0,0,0,A,no,Nessun effetto su sicurezza
-02-C1,CIT,0,1,1,M,no,Il lavoro regolare conviene; ruolo delle parti sociali nella Commissione
+02-C1,CIT,0,1,1,M,no,Il lavoro regolare conviene; ruolo delle parti sociali misurato con criteri pubblici
 02-C2,RIS,1,2,2,M,no,Libertà di scelta delle famiglie e parità di genere nella cura
 02-C2,FID,0,0,0,M,no,Effetto trascurabile su trasparenza
 02-C2,INN,0,0,0,M,no,Nessun effetto rilevante sull'innovazione

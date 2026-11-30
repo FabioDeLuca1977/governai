@@ -119,16 +119,16 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 01-P9,EQU,0,0,0,M,no,"Corregge un'anomalia di progressività ma il beneficio va ai decili 8-9, non alle persone più povere"
 01-P9,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
 01-P9,CIT,0,1,1,B,no,Marginale più bassa riduce il disincentivo a lavorare di più e a dichiarare
-02-C1,RIS,1,2,2,M,no,Retribuzione proporzionata e sufficiente (art. 36) per tutti i dipendenti
-02-C1,FID,0,1,1,M,no,Commissione indipendente con dati e metodo pubblici; regola certa
-02-C1,INN,0,0,0,B,no,"Spinta alla produttivita incerta, compensata dal rischio per imprese a bassa produttivita"
-02-C1,BEN,1,1,1,M,no,Aumenti per i salari piu bassi con salari reali a meno 10 per cento; possibili effetti occupazionali al Sud
+02-C1,RIS,1,1,1,M,no,Completa il DL 62/2026 che già garantisce il minimo del contratto più rappresentativo: soglia di garanzia dove anche quel contratto paga troppo poco (art. 36)
+02-C1,FID,1,1,1,M,no,Criteri oggettivi di rappresentatività contro i contratti pirata e Commissione con metodo pubblico; resta il vincolo dell'art. 39 Cost.
+02-C1,INN,0,0,0,B,no,"Spinta alla produttività incerta, compensata dal rischio per imprese a bassa produttività"
+02-C1,BEN,0,1,1,M,no,Effetto aggiuntivo rispetto alla legge vigente limitato a circa 160.000 persone con minimi bassi e ai subappalti; possibili effetti occupazionali al Sud
 02-C1,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
 02-C1,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
-02-C1,FUT,0,0,1,B,no,Pensioni contributive piu adeguate; copertura da recupero evasione non crea spazio sotto il tetto
-02-C1,EQU,2,2,2,M,no,Alza il pavimento per le lavoratrici e i lavoratori poveri; rischio di sommerso nelle micro-imprese del Sud
+02-C1,FUT,0,0,1,B,no,Pensioni contributive più adeguate per chi ha paghe basse; nessun deficit
+02-C1,EQU,1,1,1,M,no,"Alza il pavimento per vigilanza, subappalti e contratti pirata; gran parte dell'effetto sui lavoratori poveri è già nel DL 62/2026"
 02-C1,SIC,0,0,0,M,no,Nessun effetto rilevante sulla sicurezza
-02-C1,CIT,0,1,1,B,no,Lavoro che paga e controlli sul rispetto delle regole rafforzano la reciprocità
+02-C1,CIT,0,1,1,B,no,Più ispettori e regole chiare sul contratto applicabile rafforzano il rispetto delle regole e la reciprocità
 02-C2,RIS,1,2,2,M,no,Pari opportunità di genere e cura condivisa tra padri e madri
 02-C2,FID,0,0,0,M,no,Nessun effetto rilevante sulla trasparenza istituzionale
 02-C2,INN,0,0,0,M,no,Nessun effetto rilevante su innovazione
