@@ -2155,3 +2155,43 @@ proposte:
       giudizio: neutra
       perche: La misura riguarda l'efficienza della spesa comunale e non ha effetti ambientali diretti.
     compromesso: Il risparmio resta al Comune e i servizi non possono scendere, quindi i residenti guadagnano servizi o tributi più bassi; perdono i fornitori cari, nessun costo per le persone fragili.
+  01-P27:
+    keynesiana:
+      giudizio: favorevole
+      perche: Restituisce reddito a chi guadagna poco e spende quasi tutto, e frena il drenaggio fiscale che toglie potere d'acquisto quando l'inflazione sale.
+    austriaca:
+      giudizio: con riserve
+      perche: Togliere gli scalini migliora gli incentivi a lavorare e limitare il drenaggio frena l'aumento silenzioso delle tasse; ma detrazioni rimborsabili e compensazioni agli enti allargano la spesa.
+    istituzionale:
+      giudizio: favorevole
+      perche: Una regola che obbliga a dichiarare l'aliquota effettiva di ogni nuova soglia e una tabella annuale del drenaggio rendono il fisco più prevedibile e trasparente.
+    comportamentale:
+      giudizio: favorevole
+      perche: Le persone reagiscono agli scalini visibili e ai conguagli inattesi; un'uscita graduale rende il lavoro in più chiaramente conveniente.
+    schumpeteriana:
+      giudizio: neutra
+      perche: L'effetto su innovazione e produttività è indiretto, limitato a un po' più di lavoro dei redditi bassi.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta non riguarda l'uso delle risorse naturali.
+    compromesso: Lo Stato spende 0,45 miliardi l'anno nella versione essenziale, pagati con il riordino delle agevolazioni fiscali; ne beneficiano i redditi bassi e chi esce da un sussidio, con il rischio che l'indicizzazione della versione piena costi sempre di più.
+  01-P28:
+    keynesiana:
+      giudizio: con riserve
+      perche: Rimborsi più rapidi danno liquidità alle piccole imprese, ma più IMU sulle seconde case e una riscossione più forte tolgono reddito; l'effetto sulla domanda è piccolo.
+    austriaca:
+      giudizio: con riserve
+      perche: Tempi certi e spese di lite alla pari proteggono il contribuente dallo Stato; ma rendite riviste e riscossione più forte aumentano il prelievo, se i Comuni non abbassano le aliquote.
+    istituzionale:
+      giudizio: favorevole
+      perche: Obiettivi di servizio pubblicati per regione, parità delle parti nel processo e una base imponibile più vicina ai valori reali rafforzano la fiducia nel fisco.
+    comportamentale:
+      giudizio: favorevole
+      perche: Una lettera prima dell'accertamento e il calcolo precompilato dei tributi locali aumentano l'adempimento spontaneo con meno costi.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Liti più rapide riducono l'incertezza che, secondo la Banca d'Italia, porta le piccole imprese a ridurre l'attività o a chiudere.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta non riguarda l'uso delle risorse naturali.
+    compromesso: Lo Stato spende 0,11 miliardi l'anno con le spese di funzionamento delle agenzie fiscali; ne beneficiano contribuenti e piccole imprese, soprattutto al Sud, e pagano di più le società che non pagano e chi ha seconde case con rendite troppo basse.

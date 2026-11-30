@@ -1,0 +1,24 @@
+regione,erogato_euro,giorni_domanda_liquidazione,giorni_liquidazione_pagamento,giorni_totali_medi,entro_90_giorni_in_media
+Centro operativo di Pescara,1049919790,56,7,63,True
+Abruzzo,708992010,80,7,87,True
+Basilicata,94098700,82,7,89,True
+Calabria,108179290,65,7,72,True
+Campania,965389449,73,7,80,True
+Emilia Romagna,2245587257,64,7,71,True
+Friuli Venezia Giulia,279286304,44,7,51,True
+Lazio,3079963355,66,7,73,True
+Liguria,518883333,78,7,85,True
+Lombardia,5904299400,78,7,85,True
+Marche,194334095,59,7,66,True
+Molise,33826731,72,7,79,True
+Piemonte,1384516193,68,7,75,True
+Puglia,478198548,61,7,68,True
+Sardegna,192579575,59,7,66,True
+Sicilia,341939539,68,7,75,True
+Toscana,1009397368,55,7,62,True
+Trento,250097484,59,7,66,True
+Bolzano,417733347,83,7,90,True
+Umbria,185862105,57,7,64,True
+Valle d'Aosta,22648955,76,7,83,True
+Veneto,1366019397,68,7,75,True
+Italia,20831752226,68,7,75,True

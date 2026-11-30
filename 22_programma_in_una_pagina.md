@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Un Paese dove chi nasce, studia, lavora e invecchia trova servizi che funzionano, e dove le scelte di oggi non pesano sui conti delle generazioni future. | Ogni misura pagata senza deficit: tagli di spesa nei ministeri, meno sussidi dannosi (tra cui il gasolio agevolato per autotrasporto e agricoltura) e agevolazioni inefficaci, accise su tabacco, alcol e bevande zuccherate, forfettario più alto tra 50.000 e 85.000 euro di ricavi e rivalutazione ridotta delle pensioni più alte dal 2030. Le misure incerte partono come sperimentazioni. | Con indicatori pubblici, aggiornati ogni anno, con base e obiettivo a 5 anni: nidi, abbandono scolastico, persone laureate, ricerca, produttività, cure, acqua, giustizia. | Famiglie con bambine e bambini piccoli, studentesse e studenti delle scuole più fragili, giovani, imprese che innovano, chi vive in territori a rischio, chi paga le tasse e chi usa giustizia e servizi pubblici. |
 
-**I conti:** 10,27 mld l'anno di spesa nuova, 91 misure su 106, coperture per 8,47 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
+**I conti:** 10,18 mld l'anno di spesa nuova, 93 misure su 108, coperture per 8,47 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
 
 ## Ce l'avremo fatta se…
 
@@ -61,14 +61,14 @@
 
 ## Cura e protezione quando serve
 
-*10 misure su 13 · 2,46 mld l'anno*
+*10 misure su 13 · 1,81 mld l'anno*
 
 **Perché.** Nessuna persona deve rinunciare a curarsi o restare sola quando è fragile: chi ha una malattia, le persone anziane non autosufficienti, le persone con disabilità, chi vive in strada. *Valori: Benessere, Equità, Rispetto e diversità.*
 
 **Come.** Case della Comunità che funzionano, squadre infermieristiche di quartiere per l'assistenza a casa, meno burocrazia negli uffici sanitari, regole per accorciare le attese, Housing First (prima una casa, poi il resto) e sperimentazioni su povertà e non autosufficienza.
 
-- 06-C11 Sanità alla pari: dentista di base e ticket giusti per chi ha meno, e il servizio va a cercare chi non viene (piena, 1,15 mld)
 - 06-C3 Case della Comunità vive (essenziale, 0,80 mld)
+- 06-C11 Sanità alla pari: dentista di base e ticket giusti per chi ha meno, e il servizio va a cercare chi non viene (essenziale, 0,50 mld)
 - 02-C5 Progetto di vita esigibile e lavoro per le persone con disabilità (pilota, 0,15 mld)
 - 06-C4 Budget di cura per la non autosufficienza (pilota, 0,10 mld)
 - 06-C8 Squadre infermieristiche autonome di quartiere per l'ADI (essenziale, 0,10 mld)
@@ -169,13 +169,15 @@
 
 ## Fisco semplice e conti onesti
 
-*11 misure su 11 · 0,37 mld l'anno*
+*13 misure su 13 · 0,93 mld l'anno*
 
 **Perché.** Pagare le tasse deve essere semplice e giusto. Ogni scelta pubblica deve dire chi paga e quando, senza scaricare debiti sulle generazioni future. *Valori: Fiducia e trasparenza, Responsabilità verso il futuro, Equità.*
 
 **Come.** Dichiarazione già pronta che vale se non la contesti, controlli IVA in tempo reale, nessun condono, agevolazioni fiscali a scadenza, valutazione a 30 anni delle leggi e delle grandi opere.
 
+- 01-P27 Fisco senza scalini: addizionali, coniuge a carico e Assegno di inclusione con uscita graduale, detrazioni sanitarie anche per chi non paga IRPEF, drenaggio fiscale in chiaro (essenziale, 0,45 mld)
 - 01-P7 Dichiarazione zero: lo Stato fa il conto, chi dichiara controlla (essenziale, 0,15 mld)
+- 01-P28 Fisco che risponde, uguale ovunque: tempi garantiti, liti alla pari, squadre di giudici dove l'arretrato è più vecchio, catasto corretto dove sbaglia di più (piena, 0,11 mld)
 - 01-P3 IVA in tempo reale (essenziale, 0,08 mld)
 - 01-P10 Controlli mirati con garanzie: usare meglio i dati che il fisco ha già, senza sorvegliare tutti (essenziale, 0,06 mld)
 - 01-P12 Pagare è semplice, condonare no: semplificazione, riscossione efficace, sanzioni proporzionate (essenziale, 0,04 mld)

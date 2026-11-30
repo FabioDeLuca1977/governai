@@ -1,0 +1,41 @@
+tema,indicatore,valore,unita,anno,fonte,url
+drenaggio,Dipendenti senza carichi: beneficio delle riforme IRPEF 2014-2024,3.0,% reddito imponibile,2014-2024,"UPB, Rapporto sulla politica di bilancio, cap. 4 (estratto giugno 2024), fig. 4.12",https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,Dipendenti senza carichi: drenaggio fiscale 2014-2024,3.6,% reddito imponibile,2014-2024,idem,https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,Dipendenti: saldo riforme meno drenaggio 2014-2024,-0.6,% reddito imponibile,2014-2024,idem,https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,Pensionati: saldo riforme meno drenaggio 2014-2024,-1.0,% reddito imponibile (circa),2014-2024,idem,https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,Operai: drenaggio 2014-2024,4.0,% reddito,2014-2024,"idem, fig. 4.13",https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,Impiegati: drenaggio 2014-2024,3.7,% reddito,2014-2024,"idem, fig. 4.13",https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,Saldo per decile di reddito equivalente: 4° decile,-1.07,% reddito disponibile,2014-2024,"idem, fig. 4.14",https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,Saldo per decile di reddito equivalente: 5° decile,-0.86,% reddito disponibile,2014-2024,"idem, fig. 4.14",https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,Saldo per decile di reddito equivalente: 10° decile,-0.78,% reddito disponibile,2014-2024,"idem, fig. 4.14",https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,"Saldo medio, tutti i decili",-0.72,% reddito disponibile,2014-2024,"idem, fig. 4.14",https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,Perdita reddito disponibile dipendente a 25.000 euro rispetto al 2014 a parità di potere d'acquisto,-351.0,euro,2024,"idem, fig. 4.11",https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,Aggravio a 100.000 euro rispetto al 2014 a parità di potere d'acquisto,-1000.0,euro (poco più di),2024,"idem, fig. 4.11",https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+drenaggio,"Drenaggio per 2 punti di inflazione, regole 2025",3262.0,milioni di euro,2025,"UPB, Rapporto sulla politica di bilancio 2025 (11/6/2025), via Teleborsa",https://www.teleborsa.it/News/2025/06/12/fisco-con-la-nuova-irpef-aumenta-il-fiscal-drag-21.html
+drenaggio,"Drenaggio per 2 punti di inflazione, regole 2022",2892.0,milioni di euro,2022,idem,https://www.teleborsa.it/News/2025/06/12/fisco-con-la-nuova-irpef-aumenta-il-fiscal-drag-21.html
+drenaggio,Dipendenti 10.000-32.000 euro: aliquota media 2026 sotto quella del sistema 2021 indicizzato,-2.5,punti (circa 2-3),2026,"UPB, presentazione Marino 29/1/2026 (audizione ddl bilancio 2026)",https://www.upbilancio.it/wp-content/uploads/2026/01/Presentazione-Marino_29_01_2026.pdf
+drenaggio,"Drenaggio 2019-2023 dipendenti e pensionati, definizione tradizionale (salari)",12.2,miliardi,2019-2023,"OCPI, Galli e Ferraro, 31/10/2025",https://osservatoriocpi.unicatt.it/pubblicazioni/2025/fiscal-drag-facciamo-chiarezza-sui-numeri-12-miliardi-o-25.html
+drenaggio,"Drenaggio 2019-2023 dipendenti e pensionati, definizione sui prezzi",18.5,miliardi,2019-2023,idem,https://osservatoriocpi.unicatt.it/pubblicazioni/2025/fiscal-drag-facciamo-chiarezza-sui-numeri-12-miliardi-o-25.html
+drenaggio,Inflazione IPCA ottobre 2026 su ottobre 2025,5.6,%,2026,"Banca d'Italia, audizione Brandolini 12/11/2026",https://www.bancaditalia.it/pubblicazioni/interventi-vari/int-var-2026/Brandolini_audizione_12.11.2026.pdf
+incapienti,Contribuenti con imposta netta zero,8.7,milioni,a.i. 2024,"MEF-DF, Analisi dei dati IRPEF a.i. 2024, par. 1.8",https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/analisi_dati_2024_irpef.pdf
+incapienti,Contribuenti che di fatto non versano IRPEF (anche per trattamento integrativo),11.3,milioni,a.i. 2024,idem,https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/analisi_dati_2024_irpef.pdf
+incapienti,Dipendenti e pensionati con imposta azzerata dalle sole detrazioni da lavoro e pensione,4.1,milioni,a.i. 2024,"idem, par. 3.2",https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/analisi_dati_2024_irpef.pdf
+incapienti,Imposta azzerata da detrazioni per familiari e oneri,1.2,milioni,a.i. 2024,"idem, par. 3.2",https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/analisi_dati_2024_irpef.pdf
+incapienti,Beneficiari trattamento integrativo,4.8,milioni,a.i. 2024,"idem, par. 1.9",https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/analisi_dati_2024_irpef.pdf
+incapienti,Trattamento integrativo spettante,4.1,miliardi,a.i. 2024,idem,https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/analisi_dati_2024_irpef.pdf
+incapienti,"Parte del trattamento che è un trasferimento oltre l'imposta (2,6 mln persone)",1.3,miliardi,a.i. 2024,idem,https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/analisi_dati_2024_irpef.pdf
+incapienti,Persone che hanno restituito in tutto o in parte il trattamento integrativo,2.3,milioni,a.i. 2024,idem,https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/analisi_dati_2024_irpef.pdf
+incapienti,Trattamento integrativo restituito in dichiarazione,1.0,miliardi,a.i. 2024,idem,https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/analisi_dati_2024_irpef.pdf
+incapienti,Detrazioni per oneri teoriche,6313.0,milioni,a.i. 2021,"UPB, Focus 4/2024, tab. 1 (microsimulazione)",https://www.upbilancio.it/wp-content/uploads/2024/04/Sintesi-Focus-4_2024_Detrazioni.pdf
+incapienti,Detrazioni per oneri effettivamente fruite,5819.0,milioni,a.i. 2021,idem,https://www.upbilancio.it/wp-content/uploads/2024/04/Sintesi-Focus-4_2024_Detrazioni.pdf
+incapienti,Detrazioni per oneri perse per incapienza (differenza),494.0,milioni,a.i. 2021,calcolo GovernAI su UPB Focus 4/2024,https://www.upbilancio.it/wp-content/uploads/2024/04/Sintesi-Focus-4_2024_Detrazioni.pdf
+incapienti,"Spese sanitarie dichiarate non detraibili per incapienza (21,3 - 20,5 mld)",0.8,miliardi di spesa,a.i. 2021,"UPB, Focus 4/2024, nota 9",https://www.upbilancio.it/wp-content/uploads/2024/04/Sintesi-Focus-4_2024_Detrazioni.pdf
+aliquote,AME media 35-40 mila di imponibile prima della riforma 2022,66.5,%,2021,"Banca d'Italia, QEF 748 (2023)",https://www.bancaditalia.it/pubblicazioni/qef/2023-0748/QEF_748_23.pdf
+aliquote,AME media dei dipendenti: prima e dopo le riforme 2022,41.4,"% (da 42,5)",2022,idem,https://www.bancaditalia.it/pubblicazioni/qef/2023-0748/QEF_748_23.pdf
+aliquote,Aliquota effettiva da partecipazione media di disoccupati e inattivi,20.9,"% (da 22,9)",2022,idem,https://www.bancaditalia.it/pubblicazioni/qef/2023-0748/QEF_748_23.pdf
+aliquote,Quota della riduzione AEP dovuta all'AUU attribuibile alla maggiorazione per genitori entrambi lavoratori,100.0,%,2022,idem,https://www.bancaditalia.it/pubblicazioni/qef/2023-0748/QEF_748_23.pdf
+aliquote,Picco AME con la decontribuzione 2023-24 (soglie 25.000 e 35.000),100.0,% (oltre),2024,"UPB, cap. 4 (2024), par. 4.2.1",https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+aliquote,Perdita alla soglia di 35.000 euro con la decontribuzione 2024,1100.0,euro,2024,idem,https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf
+prestazioni,Nuclei con ADI a dicembre 2025,647.0,migliaia,2025,"INPS, Osservatorio ADI-SFL, report 3/2/2026",https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/osservatorio-adi-sfl/Report%20ADI_SFL_2026_01.pdf
+prestazioni,Importo medio ADI dicembre 2025,697.0,euro al mese,2025,idem,https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/osservatorio-adi-sfl/Report%20ADI_SFL_2026_01.pdf
+prestazioni,Beneficiari SFL dicembre 2025,84.8,migliaia,2025,idem,https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/osservatorio-adi-sfl/Report%20ADI_SFL_2026_01.pdf

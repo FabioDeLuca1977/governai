@@ -182,19 +182,19 @@ missioni:
     valori: [FID, FUT, EQU]
     come: "Dichiarazione già pronta che vale se non la contesti, controlli IVA in tempo reale, nessun condono, agevolazioni fiscali a scadenza, valutazione a 30 anni delle leggi e delle grandi opere."
     sostenibilita: "Costa poco ed è pagata spostando spesa esistente. L'evasione recuperata non paga nuova spesa: riduce il deficit. Detrazioni e scontrini: solo riordino a costo zero. I controlli mirati restano fuori."
-    proposte: [01-P1, 01-P2, 01-P3, 01-P7, 01-P8, 01-P9, 01-P10, 01-P11, 01-P12, 02-C3, 04-P4]
+    proposte: [01-P1, 01-P2, 01-P3, 01-P7, 01-P8, 01-P9, 01-P10, 01-P11, 01-P12, 02-C3, 04-P4, 01-P27, 01-P28]
     indicatori: [01-P3-a, 01-P2-a, 01-P1-a, 04-P4-a]
     chi:
       - gruppo: "Chi usa il 730 e chi ha una pensione con la sola Certificazione Unica"
         quanti: "circa 25,2 milioni di contribuenti con il 730, più chi ha una pensione e la sola CU"
         fonte: "MEF-DF, Sintesi dati dichiarazioni 2024 (scheda 01-P7)"
         cosa_cambia: "La dichiarazione arriva già fatta e vale se non la si contesta; rimborsi automatici."
-        proposte: [01-P7, 01-P8, 01-P9]
+        proposte: [01-P7, 01-P8, 01-P9, 01-P27]
       - gruppo: "Piccole partite IVA (regime forfetario e semplificato)"
         quanti: "da stimare"
         fonte: "da stimare"
         cosa_cambia: "IVA e redditi precompilati dalle fatture, rateazione automatica online, sanzioni proporzionate e nessun condono."
-        proposte: [01-P12]
+        proposte: [01-P12, 01-P28]
       - gruppo: "Contribuenti e imprese in regola"
         quanti: "42,8 milioni di contribuenti IRPEF"
         fonte: "MEF-DF, Sintesi dati dichiarazioni 2024 (scheda 01-P7)"

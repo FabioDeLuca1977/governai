@@ -1059,3 +1059,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 05-C12,EQU,1,2,2,M,no,"Mirata a Sud, famiglie con ISEE basso e alunni stranieri, con rimborso pieno ai Comuni: riduce il peso della classe e del reddito sui risultati"
 05-C12,SIC,0,0,0,A,no,Nessun effetto su sicurezza o sorveglianza
 05-C12,CIT,0,1,1,B,no,Integrazione linguistica e classi miste favoriscono coesione e partecipazione dei nuovi cittadini
+01-P27,RIS,0,1,1,M,no,"Toglie scalini che puniscono chi lavora di più, in particolare chi riceve l'Assegno di inclusione e il coniuge che inizia a lavorare"
+01-P27,FID,1,1,1,M,no,Tabella pubblica del drenaggio per decile e regola sulle soglie rendono visibili aumenti di tasse oggi nascosti; oltre il tetto ogni aggiornamento passa dal Parlamento
+01-P27,INN,0,0,0,A,no,Nessun effetto rilevante sull'innovazione
+01-P27,BEN,0,1,1,M,no,Più reddito netto e lavoro conveniente per redditi bassi e secondi percettori; pagano i titolari delle spese fiscali tagliate
+01-P27,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+01-P27,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+01-P27,FUT,0,0,0,M,no,Indicizzazione con tetto di 2 mld l'anno coperto per intero dal riordino delle spese fiscali; oltre il tetto decide e copre la legge di bilancio
+01-P27,EQU,1,1,2,M,no,"Restituisce il drenaggio ai redditi bassi, dà le detrazioni sanitarie agli incapienti e aiuta i secondi percettori; distribuzione dei tagli alle spese fiscali ignota"
+01-P27,SIC,0,0,0,A,no,Nessun effetto su sicurezza o sorveglianza
+01-P27,CIT,0,1,1,B,no,Lavorare di più conviene sempre: rafforza la reciprocità tra sostegno e impegno
+01-P28,RIS,1,1,2,M,no,"Contribuente trattato alla pari: spese di lite simmetriche, contraddittorio prima delle sanzioni automatiche, patrocinio per le liti piccole"
+01-P28,FID,1,2,2,M,no,"Tempi garantiti e pubblicati per regione e sede, interessi automatici se lo Stato ritarda; lettere sotto 1.000 euro seguite da accertamento se non si risponde"
+01-P28,INN,0,1,1,M,no,IMU e TARI precompilate e verifica di riscuotibilità prima della cartella modernizzano l'amministrazione fiscale
+01-P28,BEN,0,1,1,M,no,"Rimborsi più rapidi e meno accertamenti inutili sui piccoli; più IMU per chi ha seconde case sottovalutate, se i Comuni non abbassano le aliquote"
+01-P28,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+01-P28,BPA,0,0,0,B,no,Revisione delle rendite nei centri storici senza effetti apprezzabili su patrimonio o accoglienza
+01-P28,FUT,0,1,1,M,no,"Costo minimo, più riscossione su società con grandi debiti e IMU locale; catasto più vicino al mercato prepara la revisione degli estimi"
+01-P28,EQU,1,2,2,M,no,"Riduce il divario di tempi del Sud, sposta i controlli dai piccoli a chi può pagare, corregge rendite che favoriscono i centri ricchi"
+01-P28,SIC,0,0,0,M,no,Misure cautelari sulle società solo con segnali documentati e garanzie dello Statuto del contribuente; nessun effetto su sicurezza
+01-P28,CIT,0,1,1,M,no,"Fisco più equo e trasparente, anche sul conto locale, favorisce l'adempimento spontaneo e la lealtà fiscale"

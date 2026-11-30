@@ -1059,3 +1059,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 05-C12,EQU,2,2,2,M,no,"Punta sui divari più forti: tempo pieno al Sud, figli di non diplomati, stranieri appena arrivati e famiglie con ISEE basso"
 05-C12,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
 05-C12,CIT,0,1,1,B,no,Italiano per lo studio e classi miste favoriscono integrazione e convivenza; nessuna partecipazione diretta prevista
+01-P27,RIS,1,1,1,M,no,"Nessun euro guadagnato fa perdere soldi, detrazioni sanitarie anche agli incapienti; chi trova lavoro con l'ADI non è penalizzato"
+01-P27,FID,1,1,2,M,no,"Tabella annuale del drenaggio per decile, soglie basse aggiornate con regola automatica entro un tetto, aliquota marginale dichiarata: fisco più prevedibile"
+01-P27,INN,0,0,0,A,no,Nessun effetto rilevante su innovazione e produttività
+01-P27,BEN,1,2,2,M,no,"Coppie, genitori soli con ADI e redditi bassi tengono di più e sono protetti dal drenaggio; chi perde spese fiscali riordinate paga il conto"
+01-P27,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+01-P27,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+01-P27,FUT,0,0,0,M,no,"Indicizzazione cumulata con tetto di 2 mld coperto da spese fiscali, 2,45 mld totali senza deficit; oltre il tetto decide e copre la legge di bilancio"
+01-P27,EQU,1,2,2,M,no,"Protegge redditi bassi, incapienti e quarto decile dal drenaggio in modo stabile; l'uscita graduale sposta parte dello scalino su una fascia più larga"
+01-P27,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+01-P27,CIT,1,1,1,M,no,Lavorare e dichiarare di più conviene sempre: meno trappole della povertà e incentivi a uscire dal sommerso
+01-P28,RIS,1,1,1,M,no,"Parità tra contribuente e fisco nelle spese di lite, diritto a spiegare prima delle sanzioni, patrocinio per le liti piccole; abitazione principale esente"
+01-P28,FID,2,2,2,M,no,"Tempi garantiti pubblicati per regione e sede, interessi automatici se non rispettati, rapporti catastali pubblici: fisco più affidabile e verificabile"
+01-P28,INN,0,0,1,B,no,IMU e TARI precompilate e servizio nazionale di riscossione semplificano; effetto modesto su innovazione
+01-P28,BEN,0,0,0,M,no,"Rimborsi più rapidi e meno accertamenti piccoli, ma IMU più alta sulle seconde case con rendite corrette: effetti che si compensano"
+01-P28,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+01-P28,BPA,0,0,0,M,no,Rendite aggiornate dopo i bonus edilizi e immobili fantasma iscritti; nessun effetto rilevante su paesaggio e accoglienza
+01-P28,FUT,0,1,1,M,no,"Costo basso, riscossione verso società con grandi debiti e più IMU incassata ai Comuni rafforzano i conti, non contati come copertura"
+01-P28,EQU,1,1,2,M,no,"Appelli più rapidi al Sud, catasto corretto dove gli scarti sono maggiori, controlli spostati dai piccoli alle società che possono pagare"
+01-P28,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+01-P28,CIT,1,1,1,M,no,Lettere invece di accertamenti e IMU precompilata favoriscono l'adempimento spontaneo; conto del fisco locale visibile in dichiarazione

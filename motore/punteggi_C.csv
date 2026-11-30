@@ -1059,3 +1059,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 05-C12,EQU,1,2,2,M,no,"Colpisce i divari per territorio, classe, reddito e origine: Palermo 6,8% contro Milano 97% di tempo pieno"
 05-C12,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
 05-C12,CIT,0,1,1,M,no,"Tempo pieno su richiesta, criteri delle classi scelti dalla scuola e italiano per lo studio rafforzano partecipazione e autonomia"
+01-P27,RIS,1,1,1,M,no,"Nessuno perde soldi guadagnando un euro in più: lavoro e secondo reddito rispettati, anche per chi riceve l'Assegno di inclusione"
+01-P27,FID,1,1,2,M,no,"Tabella annuale del drenaggio, regola delle soglie e aggiornamento automatico entro un tetto rendono il fisco più prevedibile"
+01-P27,INN,0,0,0,A,no,Nessun effetto rilevante sull'innovazione
+01-P27,BEN,1,2,2,M,no,Redditi bassi protetti dal drenaggio fiscale e senza scalini; chi sta nella fascia di uscita graduale ha aliquote marginali un po' più alte
+01-P27,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+01-P27,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+01-P27,FUT,0,0,0,M,no,"Indicizzazione con tetto di 2 mld coperto, oltre decide la legge di bilancio; 2,35 mld su riordino delle spese fiscali conteso"
+01-P27,EQU,1,2,2,M,no,"Restituisce il drenaggio ai redditi bassi, che ci hanno perso di più, e aiuta genitori soli e incapienti con le spese sanitarie"
+01-P27,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+01-P27,CIT,0,1,1,M,no,Lavorare conviene di più per chi riceve l'Assegno e per i secondi percettori: più reciprocità e autonomia
+01-P28,RIS,1,1,1,M,no,"Parità delle parti sulle spese di lite, contraddittorio prima delle sanzioni automatiche, patrocinio per le liti piccole"
+01-P28,FID,1,2,2,M,no,"Tempi per regione e sede pubblicati, interessi automatici, catasto più vicino al reale con atti motivati: Stato più affidabile"
+01-P28,INN,0,0,1,B,no,IMU precompilata e verifica di riscuotibilità con i dati: innovazione amministrativa modesta
+01-P28,BEN,0,1,1,M,no,Rimborsi più rapidi e rate automatiche per i piccoli debiti; più IMU per chi ha seconde case sottostimate se il Comune non abbassa l'aliquota
+01-P28,APC,0,0,0,A,no,Nessun effetto su istruzione o cultura
+01-P28,BPA,0,0,1,B,no,Iscrizione degli immobili fantasma e dati per zona aiutano a contrastare l'abusivismo; effetto indiretto
+01-P28,FUT,0,1,1,M,no,"Più riscossione dalle società con grandi debiti e dai tributi locali, 0,3-0,8 mld ai Comuni non contati; costo piccolo"
+01-P28,EQU,1,2,2,M,no,"Riduce i divari territoriali nei tempi e nell'IMU riscossa, corregge rendite che favoriscono i centri rispetto alle periferie"
+01-P28,SIC,0,0,0,A,no,Misure cautelari sulle società solo con segnali documentati e garanzie dello Statuto; nessun effetto sulla sicurezza
+01-P28,CIT,1,1,1,M,no,Invito all'adempimento spontaneo prima dell'accertamento e conto del fisco locale in chiaro favoriscono la lealtà fiscale

@@ -868,3 +868,106 @@ Fino a 100.000 € di utile trattenuto la ESSENZIALE coincide con il 24% senza t
 - `programma/coperture_menu.csv`: FN13 e FN14 da `benchmark/finale_coperture_holding.csv` (legate a 01-P19), FN12 da `benchmark/finale_coperture_patrimoniale.csv`; FN11 non entra (niente PIENA di 01-P24).
 - `programma/ottimizza.py`: i legami FN12, FN13, FN14 e `01-P25:ESSENZIALE → 01-P24:ESSENZIALE` sono già scritti.
 - `programma/quattro_domande_01_03.yaml`: blocchi 01-P19, 01-P24, 01-P25 da `benchmark/finale_quattro_domande.yaml`.
+
+## 01-P28 — Fisco che risponde, uguale ovunque: tempi garantiti, liti alla pari, catasto corretto dove sbaglia di più
+
+*Aggiunta il 30 novembre 2026 dopo la ricerca sull'equità del fisco (`benchmark/fisco_equita.md`, con `benchmark/fisco_amministrazione.md`, `fisco_territori.md`, `fisco_aliquote.md`; dati `dati/serie/10b_*`, `10d_*`). Scelte politiche di chi guida il progetto: tempi garantiti e liti alla pari tra contribuente e fisco, con lo stesso metodo delle regole sui tempi dei tribunali (07-C9); per il catasto, correggere subito le rendite più sbagliate, con l'abitazione principale sempre esente, invece di una riforma piena. Integra 01-P10 (controlli) e 01-P12 (riscossione); è un primo passo verso la revisione degli estimi di SF13, senza sostituirla.*
+
+**Problema in un dato.** Davanti al fisco conta chi sei e dove abiti (Corte dei conti, Relazione sul rendiconto 2025; MEF, Relazione sul contenzioso tributario 2024; *Gli immobili in Italia 2026*):
+- **Appello lento al Sud.** Un appello tributario dura in media 1.057 giorni nel Mezzogiorno e 798 nel Centro-Nord: 1.894 nelle Marche, 1.761 in Puglia. A fine 2024 il 34,6% degli appelli era pendente da oltre due anni.
+- **Sospensioni fuori termine.** La legge chiede di decidere entro 30 giorni la domanda di sospendere un atto: ci si riesce nel 6,7% dei casi.
+- **Spese di lite non simmetriche.** Quando vince l'ufficio, le spese sono a carico del contribuente nel 63% delle sentenze di primo grado; quando vince il contribuente, sono a carico dell'ufficio nel 58%. In appello è 56% contro 42%.
+- **Controlli a pioggia sui piccoli.** Il 36% degli accertamenti chiede meno di 516 euro. Un accertamento su tre verso le piccole imprese si chiude perché il contribuente non risponde, e quindi probabilmente non si incasserà mai.
+- **Il debito non riscosso è soprattutto delle società.** Le società di capitali sono il 7,8% dei debitori ma hanno il 52% del debito non riscosso; lo Stato ne recupera il 7,6%.
+- **Catasto fermo al 1988-89.** Il valore IMU di una seconda casa è in media la metà del valore di mercato, ma va dal 69% in Molise al 29% in Trentino-Alto Adige. Dentro le città il prezzo tra centro e periferia varia fino a 3 volte (Roma).
+- **IMU riscossa meno al Sud.** I Comuni incassano il 78% dell'IMU dovuta, il 63% in Calabria.
+
+**Soluzione.** Sei interventi: tempi garantiti, liti alla pari, squadre di giudici dove l'arretrato è più vecchio, controlli e riscossione verso chi può pagare, catasto corretto dove sbaglia di più, tributi locali riscossi ovunque e in chiaro.
+
+1. **Tempi garantiti, pubblicati per regione e per sede**:
+   - rimborsi IVA: il 90% entro 90 giorni;
+   - rimborsi IRPEF senza sostituto d'imposta: il 90% entro 120 giorni;
+   - domande di sospensione decise entro 30 giorni;
+   - appelli pendenti da oltre due anni sotto il 15%.
+
+   Se il tempo non è rispettato, gli interessi al contribuente scattano da soli e sono più alti.
+2. **Liti alla pari**:
+   - le spese di lite seguono la stessa regola chiunque vinca;
+   - per le liti fino a 5.000 euro il gratuito patrocinio arriva fino a 20.000 euro di reddito;
+   - prima delle sanzioni che nascono da un controllo automatico, il contribuente può spiegare.
+3. **Squadre di giudici dove l'arretrato è più vecchio**: giudici applicati anche a distanza nelle corti d'appello con più cause oltre due anni e nelle corti di primo grado più lente (Catania, Foggia). I concorsi per i magistrati tributari di professione danno priorità a queste sedi.
+4. **Controlli e riscossione verso chi può pagare**:
+   - sotto 1.000 euro di imposta, una lettera che invita a mettersi in regola invece dell'accertamento, salvo frodi e recidivi;
+   - prima di affidare una cartella, si verifica se il debito si può riscuotere;
+   - un'unità dedicata alle società con debiti oltre 100.000 euro, con misure cautelari ai primi segni di svuotamento;
+   - per le persone con debiti sotto 5.000 euro, rateizzazione automatica e poi discarico.
+5. **Catasto: subito le rendite più sbagliate**:
+   - la revisione per microzone, che già esiste per legge, diventa obbligatoria dove i valori di mercato si discostano di più;
+   - l'Agenzia aggiorna d'ufficio le rendite delle case ristrutturate con i bonus edilizi e iscrive gli immobili fantasma;
+   - il Dipartimento delle finanze pubblica il rapporto tra valore di mercato e catastale per provincia, zona ed epoca di costruzione;
+   - l'abitazione principale resta esente e le agevolazioni per l'acquisto della prima casa non cambiano;
+   - il Comune può abbassare l'aliquota per lasciare invariato il gettito.
+6. **IMU e TARI riscosse ovunque, e il conto del fisco locale in chiaro**:
+   - nei Comuni che incassano meno del 70%, IMU precompilata con il modello di pagamento inviato a casa e servizio nazionale di riscossione, su richiesta del Comune;
+   - la dichiarazione precompilata mostra addizionali, IMU e TARI, con il confronto con la media nazionale per lo stesso reddito.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e sei gli interventi | 0,03 / 0,09 / 0,11 → 0,11 (2029) | 1 | RIALLOCAZIONE 0,11 |
+| ESSENZIALE | Tempi garantiti, spese di lite alla pari, squadre di giudici, controlli e riscossione verso chi può pagare, catasto corretto dove sbaglia di più, conto del fisco locale; senza estensione del gratuito patrocinio e senza servizio nazionale di riscossione locale | 0,02 / 0,05 / 0,07 → 0,07 (2029) | 0,7 | RIALLOCAZIONE 0,07 |
+| ZERO | Pubblicazione dei tempi per regione e sede, spese di lite alla pari, lettere invece degli accertamenti sotto 1.000 euro, pubblicazione dei rapporti tra valori catastali e di mercato | 0,003 / 0,003 / 0,003 → 0,003 | 0,3 | RIALLOCAZIONE 0,003 |
+
+**Costi stimati da GovernAI:**
+- tempi garantiti e pubblicazione dei dati: 1-3 milioni;
+- spese di lite alla pari: 10-30 milioni, in parte recuperati con meno liti;
+- gratuito patrocinio: circa 10 milioni;
+- squadre di giudici: 15-30 milioni oltre la spesa già finanziata dalla riforma del 2022;
+- revisione delle rendite: 10-20 milioni per l'Agenzia;
+- servizio di riscossione locale: 20-40 milioni.
+
+La riscossione verso chi può pagare usa personale esistente.
+
+**Gettito ai Comuni (non contato come copertura):**
+- rendite corrette: 0,1-0,4 miliardi di IMU in più sulle seconde case e sugli immobili non abitativi, se i Comuni non abbassano le aliquote;
+- cinque punti in più di riscossione dove oggi si incassa meno: 0,2-0,4 miliardi.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, 24, 53 e 97 della Costituzione, la presente legge garantisce tempi certi e uguali in tutto il territorio nel rapporto tra contribuente e amministrazione finanziaria, parità delle parti nel processo tributario e una base imponibile immobiliare più vicina ai valori reali.
+>
+> **Art. 2 (Tempi garantiti).** 1. Con decreto del Ministro dell'economia e delle finanze sono fissati, per l'Agenzia delle entrate, gli obiettivi di servizio per i rimborsi: per l'imposta sul valore aggiunto, almeno il 90 per cento entro novanta giorni dalla richiesta completa; per le imposte sui redditi senza sostituto d'imposta, almeno il 90 per cento entro centoventi giorni dalla liquidazione della dichiarazione. 2. L'Agenzia delle entrate e il Dipartimento della giustizia tributaria pubblicano ogni trimestre, per regione e per sede, i tempi dei rimborsi, la durata dei giudizi, la quota delle istanze di sospensione decise entro trenta giorni e la quota delle cause pendenti da oltre due anni. 3. Per i rimborsi erogati oltre i termini del comma 1 gli interessi previsti dalla legge sono dovuti d'ufficio, maggiorati di [due] punti, senza istanza del contribuente. L'onere è valutato e soggetto al monitoraggio di cui all'articolo 17, commi 12 e seguenti, della legge 31 dicembre 2009, n. 196.
+>
+> **Art. 3 (Parità delle parti nel processo tributario).** 1. All'articolo [x] del testo unico della giustizia tributaria di cui al decreto legislativo 14 novembre 2024, n. 175 [disposizione sulle spese del giudizio, da verificare], è aggiunto il seguente periodo: "Il provvedimento che compensa le spese indica in modo specifico le ragioni gravi ed eccezionali; non costituiscono tali ragioni la natura pubblica della parte né la complessità generica della materia." Il Dipartimento della giustizia tributaria pubblica ogni anno le condanne alle spese e le compensazioni distinte per parte vittoriosa, grado e sede. 2. Per le controversie di valore non superiore a 5.000 euro il limite di reddito per l'ammissione al patrocinio a spese dello Stato nel processo tributario, di cui agli articoli 76 e 138 e seguenti del decreto del Presidente della Repubblica 30 maggio 2002, n. 115 [articoli da verificare], è elevato a [20.000] euro, fermi gli aumenti per i familiari conviventi. L'onere è valutato e soggetto a monitoraggio. 3. Il contraddittorio preventivo previsto dall'articolo 6-bis della legge 27 luglio 2000, n. 212, si applica anche agli atti automatizzati da cui derivano sanzioni diverse da quelle per violazioni formali, individuati con il decreto previsto dal comma 2 del medesimo articolo, salvo che il contribuente abbia già ricevuto la comunicazione di cui all'articolo 2 del decreto legislativo 18 dicembre 1997, n. 462, con la possibilità di presentare chiarimenti.
+>
+> **Art. 4 (Smaltimento dell'arretrato).** 1. Il Consiglio di presidenza della giustizia tributaria, secondo criteri predeterminati e pubblici, dispone ogni anno applicazioni straordinarie di giudici tributari, anche da remoto, alle corti di giustizia tributaria di secondo grado nelle quali la quota di cause pendenti da oltre due anni supera il [30] per cento e alle corti di primo grado con durata media superiore a [600] giorni. 2. Nei concorsi per magistrato tributario i posti sono assegnati con priorità alle stesse sedi. 3. Si provvede nei limiti delle risorse dell'articolo 9.
+>
+> **Art. 5 (Controlli e riscossione mirati).** 1. Per maggiori imposte inferiori a [1.000] euro per periodo d'imposta, salvo i casi di frode, recidiva o omessa dichiarazione, l'Agenzia delle entrate invia prima una comunicazione per l'adempimento spontaneo ai sensi dell'articolo 1, commi 634 e seguenti, della legge 23 dicembre 2014, n. 190. Se entro novanta giorni il contribuente non si mette in regola né fornisce chiarimenti, l'Agenzia procede all'accertamento; i termini di decadenza sono prorogati di centoventi giorni. 2. Prima di avviare le azioni di recupero, l'Agenzia delle entrate-Riscossione verifica, con i dati dell'archivio dei rapporti finanziari di cui all'articolo 7 del decreto del Presidente della Repubblica 29 settembre 1973, n. 605, e dei pubblici registri, la riscuotibilità del credito e ne comunica l'esito all'ente creditore, nel rispetto delle misure stabilite con provvedimento del direttore dell'Agenzia, sentito il Garante per la protezione dei dati personali. 3. Presso l'Agenzia delle entrate-Riscossione opera un'unità dedicata ai debitori diversi dalle persone fisiche con carichi superiori a [100.000] euro, che richiede o adotta tempestivamente, quando ne ricorrono i presupposti di legge, le misure cautelari di cui all'articolo 22 del decreto legislativo 18 dicembre 1997, n. 472, e agli articoli 77 e 86 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602. 4. Per le persone fisiche con carichi complessivi inferiori a [5.000] euro, la cartella indica un piano di rateizzazione, che si intende accettato con il pagamento della prima rata, salva la facoltà di pagare in unica soluzione; restano ferme le regole sulla rateizzazione e sul discarico dei crediti non riscossi di cui al decreto legislativo 29 luglio 2024, n. 110.
+>
+> **Art. 6 (Rendite catastali più vicine al valore reale).** 1. Nei Comuni in cui il rapporto tra il valore di mercato rilevato dall'Osservatorio del mercato immobiliare e il valore catastale medio di una microzona si discosta di oltre il [35] per cento dall'analogo rapporto relativo all'insieme delle microzone comunali, l'Agenzia delle entrate avvia d'ufficio, sentito il Comune, la revisione prevista dall'articolo 1, comma 335, della legge 30 dicembre 2004, n. 311. Gli atti di revisione indicano i dati della microzona e i rapporti che hanno determinato la revisione e sono notificati a ciascun intestatario. 2. Per le unità immobiliari oggetto di interventi agevolati con le detrazioni edilizie che ne hanno modificato la consistenza o la classe, l'Agenzia procede ai sensi dell'articolo 1, comma 336, della legge 30 dicembre 2004, n. 311, invitando l'intestatario all'aggiornamento e, in mancanza, attribuendo la rendita con oneri a suo carico. Per le unità non dichiarate si applica l'articolo 19 del decreto-legge 31 maggio 2010, n. 78. 3. Resta ferma l'esenzione dall'imposta municipale propria dell'abitazione principale prevista dall'articolo 1, comma 740, della legge 27 dicembre 2019, n. 160. Per i trasferimenti dell'abitazione principale soggetti all'articolo 1, comma 497, della legge 23 dicembre 2005, n. 266, e ai fini del calcolo dell'ISEE dell'abitazione principale, per [cinque] anni continua ad applicarsi la rendita precedente alla revisione. Gli effetti della revisione sulle capacità fiscali usate per il riparto del fondo di solidarietà comunale sono neutralizzati per lo stesso periodo. 4. Il Comune può ridurre le aliquote dell'imposta municipale propria per mantenere invariato il gettito. 5. Il Dipartimento delle finanze pubblica ogni anno il rapporto tra valore di mercato e valore catastale per provincia, zona dell'Osservatorio ed epoca di costruzione.
+>
+> **Art. 7 (Tributi locali riscossi ovunque e in chiaro).** 1. I Comuni che riscuotono meno del [70] per cento dell'imposta municipale propria o della tassa sui rifiuti dovuta possono chiedere all'Agenzia delle entrate l'invio ai contribuenti del calcolo precompilato e del modello di pagamento e affidare la riscossione all'Agenzia delle entrate-Riscossione ai sensi dell'articolo 2, comma 2, del decreto-legge 22 ottobre 2016, n. 193; il miglioramento della riscossione è premiato con un contributo a valere su un fondo distinto dal fondo di solidarietà comunale, ripartito con intesa in Conferenza Stato-città ed autonomie locali. 2. La dichiarazione precompilata riporta le addizionali, l'imposta municipale propria e la tassa sui rifiuti dovute, con il confronto con la media nazionale per lo stesso reddito.
+>
+> **Art. 8 (Monitoraggio).** Il Ministro dell'economia e delle finanze riferisce ogni anno alle Camere sul raggiungimento degli obiettivi degli articoli 2, 4 e 5, per regione.
+>
+> **Art. 9 (Copertura finanziaria).** Agli oneri, pari a [30 / 20 / 3] milioni per il 2027, [90 / 50 / 3] per il 2028 e [110 / 70 / 3] milioni annui dal 2029, si provvede: a) quanto a [x] milioni annui, mediante corrispondente riduzione delle somme trasferite alle agenzie fiscali in base alle convenzioni di cui all'articolo 59 del decreto legislativo 30 luglio 1999, n. 300, indicate per capitolo nell'allegato; b) per la parte restante, mediante corrispondente riduzione dell'accantonamento del fondo speciale di parte corrente dello stato di previsione del Ministero dell'economia e delle finanze, alimentato in legge di bilancio con le misure indicate e quantificate. Gli oneri degli articoli 2, comma 3, e 3, comma 2, sono valutati e soggetti al monitoraggio di cui all'articolo 17, commi 12 e seguenti, della legge 31 dicembre 2009, n. 196.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Decreto sugli obiettivi di servizio; prima pubblicazione dei tempi per regione e sede; elenco delle corti con più arretrato; tavola dei rapporti tra valori catastali e di mercato | Ministero dell'economia e delle finanze, Agenzia delle entrate, Dipartimento della giustizia tributaria, Consiglio di presidenza |
+| 12 mesi | Squadre di giudici nelle corti d'appello più lente; lettere invece degli accertamenti piccoli; unità per le società con grandi debiti; prime revisioni per microzone | Consiglio di presidenza, Agenzia delle entrate e Riscossione, Comuni |
+| Fine legislatura | Obiettivi di servizio raggiunti in tutte le regioni; valutazione dei Comuni che usano il servizio nazionale di riscossione | Corte dei conti, Dipartimento delle finanze |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Cause d'appello pendenti da oltre due anni | 34,6% (2024) | 25% | 15% |
+| Istanze di sospensione decise entro 30 giorni | 6,7% (2024) | 50% | 90% |
+| Divario tra Mezzogiorno e Centro-Nord nella durata dell'appello | 259 giorni (1.057 contro 798) | 150 | 60 |
+| Accertamenti chiusi perché il contribuente non risponde | 28,9% (2025) | 20% | 15% |
+| Recupero sui carichi delle persone giuridiche | 7,6% | 9% | 10% |
+| IMU riscossa sul dovuto, regione più bassa | 63% (Calabria, 2023) | 68% | 72% |
+
+**Rischi e mitigazione.** Tempi garantiti che spingono a decidere in fretta: si pubblica anche la quota di sentenze riformate in appello. Liti che crescono perché costano meno al contribuente: la regola sulle spese vale nei due sensi e il patrocinio è limitato alle liti piccole e ai redditi bassi. Rendite riviste viste come una nuova tassa: abitazione principale esente, Comuni liberi di abbassare le aliquote, dati pubblici sugli scarti. Riscossione più forte sulle società: misure cautelari solo con segnali documentati di svuotamento, con le garanzie dello Statuto del contribuente. *Controllo giuridico del 30 novembre 2026: compatibile con condizioni (Costituzione, fisco e diritto UE). Le regole del processo vanno scritte nel nuovo testo unico della giustizia tributaria; la regola sulle spese di lite è già uguale per le due parti, quindi si chiede di motivare ogni compensazione e di pubblicare i dati; le lettere sotto 1.000 euro sono seguite dall'accertamento se il contribuente non risponde, senza perdere i termini; le rendite riviste vanno motivate per microzona e senza effetti indesiderati su ISEE e imposte d'acquisto. Le correzioni sono recepite.*
