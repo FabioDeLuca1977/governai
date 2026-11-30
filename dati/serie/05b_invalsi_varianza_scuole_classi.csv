@@ -1,0 +1,37 @@
+grado,materia,area,tra_scuole,tra_classi,nelle_classi,scuola_piu_classe
+II primaria,Italiano,Nord Ovest,13,7,80,20
+II primaria,Matematica,Nord Ovest,17,9,75,26
+II primaria,Italiano,Nord Est,8,7,85,15
+II primaria,Matematica,Nord Est,10,9,80,19
+II primaria,Italiano,Centro,12,7,81,19
+II primaria,Matematica,Centro,14,9,78,23
+II primaria,Italiano,Sud,16,9,75,25
+II primaria,Matematica,Sud,19,11,70,30
+II primaria,Italiano,Sud e Isole,21,10,69,31
+II primaria,Matematica,Sud e Isole,22,17,61,39
+II primaria,Italiano,Italia,14,7,79,21
+II primaria,Matematica,Italia,17,10,73,27
+V primaria,Italiano,Nord Ovest,14,6,80,20
+V primaria,Matematica,Nord Ovest,13,9,78,22
+V primaria,Italiano,Nord Est,11,5,85,16
+V primaria,Matematica,Nord Est,11,7,82,18
+V primaria,Italiano,Centro,11,6,83,17
+V primaria,Matematica,Centro,16,8,76,24
+V primaria,Italiano,Sud,17,9,74,26
+V primaria,Matematica,Sud,19,15,66,34
+V primaria,Italiano,Sud e Isole,16,15,69,31
+V primaria,Matematica,Sud e Isole,18,21,61,39
+V primaria,Italiano,Italia,15,6,79,21
+V primaria,Matematica,Italia,16,11,73,27
+III secondaria I grado,Italiano,Nord Ovest,11,4,85,15
+III secondaria I grado,Matematica,Nord Ovest,13,3,85,16
+III secondaria I grado,Italiano,Nord Est,7,3,90,10
+III secondaria I grado,Matematica,Nord Est,8,2,90,10
+III secondaria I grado,Italiano,Centro,6,2,92,8
+III secondaria I grado,Matematica,Centro,8,4,88,12
+III secondaria I grado,Italiano,Sud,15,9,76,24
+III secondaria I grado,Matematica,Sud,15,13,72,28
+III secondaria I grado,Italiano,Sud e Isole,19,15,65,34
+III secondaria I grado,Matematica,Sud e Isole,15,26,59,41
+III secondaria I grado,Italiano,Italia,12,5,82,17
+III secondaria I grado,Matematica,Italia,15,5,80,20

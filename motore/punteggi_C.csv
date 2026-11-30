@@ -1039,3 +1039,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 02-C11,EQU,1,2,2,M,no,"Mirata su chi è più escluso: giovani donne e straniere regolari, genitori soli, disagio psichico e territori con più NEET"
 02-C11,SIC,0,0,0,M,no,"Solo l'indicazione di fermo da sei mesi e i recapiti, per dodici mesi, niente dati sanitari né AI per scegliere chi contattare"
 02-C11,CIT,1,1,2,M,no,Servizio civile più grande e giovani che tornano protagonisti: impegno civico e reciprocità
+05-C11,RIS,1,2,2,M,no,Diritto allo studio degli alunni con disabilità con sostegno stabile e continuo (Convenzione ONU); sostegno dovuto garantito anche se RA60 rende meno
+05-C11,FID,0,1,1,M,no,Posti in deroga ricorrenti diventano organico e copertura scritta anno per anno: meno precarietà e regole più prevedibili
+05-C11,INN,0,0,0,M,no,Nessun effetto rilevante sull'innovazione
+05-C11,BEN,1,1,2,M,no,"Più benessere per 377.000 alunni con disabilità e le loro famiglie, assistenti garantiti a chi oggi ne è privo"
+05-C11,APC,1,2,2,M,no,"Docenti specializzati e continuità del docente di ruolo migliorano gli apprendimenti; pochi specializzati disponibili, soprattutto al Nord"
+05-C11,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+05-C11,FUT,0,1,1,M,no,"Pagata con il calo degli alunni per legge e, per il resto, con il riordino delle spese fiscali; interventi ridotti se il gettito manca"
+05-C11,EQU,1,2,2,M,no,"Riduce i divari tra Regioni negli assistenti (da 2,3 a 9,3 alunni ciascuno) e tra alunni con e senza disabilità"
+05-C11,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+05-C11,CIT,0,0,1,M,no,Famiglia può chiedere la conferma del docente e progetto di vita collegato; effetto modesto su partecipazione
+05-C12,RIS,1,2,2,M,no,"Italiano come diritto per chi arriva, classi miste senza criterio di origine decise dal consiglio di istituto, orientamento senza pregiudizi"
+05-C12,FID,0,1,1,M,no,"INVALSI pubblica la variabilità tra classi e la mappa del tempo pieno; dati orientativi aggregati, mai per valutare gli insegnanti"
+05-C12,INN,0,0,0,M,no,Nessun effetto rilevante sull'innovazione
+05-C12,BEN,1,2,2,M,no,"Tempo pieno garantito su richiesta aiuta il lavoro delle madri al Sud, libri e mensa gratuiti come livello essenziale per ISEE basso"
+05-C12,APC,1,2,2,M,no,"Più tempo scuola, classi eterogenee, tutoraggio dei ragazzi bravi svantaggiati e italiano L2; mense da costruire prima al Sud"
+05-C12,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+05-C12,FUT,0,1,2,M,no,"Capitale umano e lavoro femminile migliorano il futuro; riuso dei posti scritto per legge, interventi ridotti se rende meno"
+05-C12,EQU,1,2,2,M,no,"Colpisce i divari per territorio, classe, reddito e origine: Palermo 6,8% contro Milano 97% di tempo pieno"
+05-C12,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+05-C12,CIT,0,1,1,M,no,"Tempo pieno su richiesta, criteri delle classi scelti dalla scuola e italiano per lo studio rafforzano partecipazione e autonomia"

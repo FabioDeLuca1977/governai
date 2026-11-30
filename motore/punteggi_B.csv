@@ -1039,3 +1039,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 02-C11,EQU,1,2,2,M,no,"Punta su chi i servizi non vedono: giovani donne, madri e padri soli, stranieri regolari, più svantaggiati e con disturbi psichici"
 02-C11,SIC,0,0,0,M,no,"Solo indicazione di inattività e recapiti per dodici mesi, nessun dato su salute o prestazioni e nessuna AI per scegliere chi contattare: nessuna profilazione"
 02-C11,CIT,1,1,1,M,no,20.000 posti di servizio civile in più con aggancio al lavoro e terzo settore: giovani che contribuiscono alla comunità
+05-C11,RIS,2,2,2,M,no,"Diritto allo studio degli alunni con disabilità (artt. 3, 34, 38 Cost.): docente specializzato di ruolo per il ciclo, assistente come livello essenziale, sostegno dovuto sempre garantito"
+05-C11,FID,0,1,1,M,no,Posti ricorrenti resi stabili e standard nazionale per gli assistenti rendono il servizio più prevedibile; copertura da certificare dalla Ragioneria
+05-C11,INN,0,0,0,A,no,Nessun effetto rilevante su innovazione e produttività
+05-C11,BEN,1,1,1,M,no,Meno cambi di insegnante e assistenza certa alleggeriscono famiglie e alunni con disabilità; effetto concreto ma su una platea limitata
+05-C11,APC,1,2,2,M,no,Docenti specializzati e stabili e lo stesso insegnante per il ciclo migliorano l'inclusione; pochi specializzati disponibili al Nord nel breve
+05-C11,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+05-C11,FUT,0,0,0,M,no,Nessun deficit: riuso dei posti per legge solo tramite cessazioni e fondo speciale per il resto; usa il dividendo demografico invece di risparmiarlo
+05-C11,EQU,1,2,2,M,no,"Fondo per gli assistenti ripartito secondo il bisogno riduce divari da 2,3 a 9,3 alunni per assistente tra Regioni; aiuta famiglie che non pagano supporti privati"
+05-C11,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+05-C11,CIT,0,1,1,B,no,Famiglie possono chiedere la conferma dell'insegnante e collegamento al progetto di vita; scuola più inclusiva per tutta la classe
+05-C12,RIS,1,1,1,M,no,"Italiano L2 come diritto dei neo arrivati, classi miste senza criterio di origine decise dal consiglio di istituto, dati orientativi mai per valutare i docenti"
+05-C12,FID,0,1,1,M,no,"Variabilità tra classi pubblicata da INVALSI, copertura anno per anno scritta per legge; interventi ridotti se il riuso dei posti rende meno"
+05-C12,INN,0,0,0,M,no,Nessun effetto rilevante su innovazione e produttività
+05-C12,BEN,1,2,2,M,no,Tempo pieno garantito su richiesta delle famiglie aiuta il lavoro delle madri; libri e mensa gratuiti per ISEE basso come livello essenziale con rimborso ai Comuni
+05-C12,APC,1,2,2,M,no,"Più tempo scuola al Sud, classi eterogenee, L2 e tutoraggio dei bravi svantaggiati alzano le competenze di base; dipende dalle mense e dai docenti"
+05-C12,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+05-C12,FUT,0,1,1,M,no,"Capitale umano e conciliazione lavoro-famiglia aiutano demografia e crescita; nessun deficit, mense una tantum con fondi europei"
+05-C12,EQU,2,2,2,M,no,"Punta sui divari più forti: tempo pieno al Sud, figli di non diplomati, stranieri appena arrivati e famiglie con ISEE basso"
+05-C12,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+05-C12,CIT,0,1,1,B,no,Italiano per lo studio e classi miste favoriscono integrazione e convivenza; nessuna partecipazione diretta prevista

@@ -1,0 +1,15 @@
+standard,unita,valutate,lo_rispettano,di_cui_mezzogiorno,mezzogiorno_valutate,chi_lo_rispetta_nel_mezzogiorno,quota_alunni_coperti
+Tempo pieno >= 40% degli alunni della primaria statale (2024/25),regioni,18,10,2,8,"Basilicata, Sardegna",0.633
+Tempo pieno >= 50% degli alunni della primaria statale (2024/25),regioni,18,7,1,8,Basilicata,0.507
+"Tempo pieno >= 40%, per provincia (2024/25)",province,104,45,8,38,,0.465
+"Tempo pieno >= 25%, per provincia (2024/25)",province,104,74,16,38,,0.668
+Rischio dispersione implicita in III media <= 10% (2026),regioni,21,9,0,8,,
+Rischio dispersione implicita in III media <= 15% (2026),regioni,21,16,3,8,"Abruzzo, Molise, Puglia",
+Dispersione implicita all'ultimo anno <= 5% (2026),regioni,21,10,0,8,,
+Sotto i traguardi in III media <= 40% sia in Italiano sia in Matematica (2026),regioni,21,7,0,8,,
+Sotto i traguardi all'ultimo anno <= 50% in Matematica (2026),regioni,21,13,2,8,"Abruzzo, Puglia",
+"Abbandono precoce 18-24 <= 9% (obiettivo UE 2030, dato 2025)",regioni,19,14,4,7,"Abruzzo, Basilicata, Calabria, Puglia",
+Supplenti su posti comuni <= 10% (2024/25),regioni,18,3,3,8,"Campania, Puglia, Sicilia",
+"Supplenti su posti comuni <= 10%, per provincia (2024/25)",province,104,21,20,38,,
+"Supplenti sul sostegno <= 40%, per provincia (2024/25)",province,104,10,10,38,,
+Mensa in almeno metà dei plessi di primaria (2018/19),regioni,18,3,0,8,,0.148

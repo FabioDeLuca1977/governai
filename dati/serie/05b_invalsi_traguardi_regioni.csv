@@ -1,0 +1,1847 @@
+figura,grado,materia,regione,anno,quota_traguardi,quota_sotto_traguardi,mezzogiorno
+3.3.2.3,V primaria,Inglese Reading (A1),Valle d'Aosta,2019,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Valle d'Aosta,2021,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Valle d'Aosta,2022,0.97,0.03,False
+3.3.2.3,V primaria,Inglese Reading (A1),Valle d'Aosta,2023,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Valle d'Aosta,2024,0.98,0.02,False
+3.3.2.3,V primaria,Inglese Reading (A1),Valle d'Aosta,2025,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Valle d'Aosta,2026,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Piemonte,2018,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Piemonte,2019,0.89,0.11,False
+3.3.2.3,V primaria,Inglese Reading (A1),Piemonte,2021,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Piemonte,2022,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Piemonte,2023,0.87,0.13,False
+3.3.2.3,V primaria,Inglese Reading (A1),Piemonte,2024,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Piemonte,2025,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Piemonte,2026,0.9,0.1,False
+3.3.2.3,V primaria,Inglese Reading (A1),Liguria,2018,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Liguria,2019,0.89,0.11,False
+3.3.2.3,V primaria,Inglese Reading (A1),Liguria,2021,0.92,0.08,False
+3.3.2.3,V primaria,Inglese Reading (A1),Liguria,2022,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Liguria,2023,0.88,0.12,False
+3.3.2.3,V primaria,Inglese Reading (A1),Liguria,2024,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Liguria,2025,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Liguria,2026,0.92,0.08,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lombardia,2018,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lombardia,2019,0.92,0.08,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lombardia,2021,0.94,0.06,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lombardia,2022,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lombardia,2023,0.89,0.11,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lombardia,2024,0.96,0.04,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lombardia,2025,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lombardia,2026,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Bolzano,2018,0.94,0.06,False
+3.3.2.3,V primaria,Inglese Reading (A1),Bolzano,2019,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Bolzano,2021,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Bolzano,2022,0.98,0.02,False
+3.3.2.3,V primaria,Inglese Reading (A1),Bolzano,2023,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Bolzano,2024,0.96,0.04,False
+3.3.2.3,V primaria,Inglese Reading (A1),Bolzano,2025,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Bolzano,2026,0.98,0.02,False
+3.3.2.3,V primaria,Inglese Reading (A1),Trento,2018,0.96,0.04,False
+3.3.2.3,V primaria,Inglese Reading (A1),Trento,2019,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Trento,2021,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Trento,2022,0.96,0.04,False
+3.3.2.3,V primaria,Inglese Reading (A1),Trento,2023,0.89,0.11,False
+3.3.2.3,V primaria,Inglese Reading (A1),Trento,2024,0.98,0.02,False
+3.3.2.3,V primaria,Inglese Reading (A1),Trento,2025,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Trento,2026,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Veneto,2018,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Veneto,2019,0.9,0.1,False
+3.3.2.3,V primaria,Inglese Reading (A1),Veneto,2021,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Veneto,2022,0.98,0.02,False
+3.3.2.3,V primaria,Inglese Reading (A1),Veneto,2023,0.9,0.1,False
+3.3.2.3,V primaria,Inglese Reading (A1),Veneto,2024,0.96,0.04,False
+3.3.2.3,V primaria,Inglese Reading (A1),Veneto,2025,0.9,0.1,False
+3.3.2.3,V primaria,Inglese Reading (A1),Veneto,2026,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Friuli-Venezia Giulia,2018,0.94,0.06,False
+3.3.2.3,V primaria,Inglese Reading (A1),Friuli-Venezia Giulia,2019,0.89,0.11,False
+3.3.2.3,V primaria,Inglese Reading (A1),Friuli-Venezia Giulia,2021,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Friuli-Venezia Giulia,2022,0.96,0.04,False
+3.3.2.3,V primaria,Inglese Reading (A1),Friuli-Venezia Giulia,2023,0.9,0.1,False
+3.3.2.3,V primaria,Inglese Reading (A1),Friuli-Venezia Giulia,2024,0.94,0.06,False
+3.3.2.3,V primaria,Inglese Reading (A1),Friuli-Venezia Giulia,2025,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Friuli-Venezia Giulia,2026,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Emilia-Romagna,2018,0.94,0.06,False
+3.3.2.3,V primaria,Inglese Reading (A1),Emilia-Romagna,2019,0.88,0.12,False
+3.3.2.3,V primaria,Inglese Reading (A1),Emilia-Romagna,2021,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Emilia-Romagna,2022,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Emilia-Romagna,2023,0.9,0.1,False
+3.3.2.3,V primaria,Inglese Reading (A1),Emilia-Romagna,2024,0.96,0.04,False
+3.3.2.3,V primaria,Inglese Reading (A1),Emilia-Romagna,2025,0.92,0.08,False
+3.3.2.3,V primaria,Inglese Reading (A1),Emilia-Romagna,2026,0.92,0.08,False
+3.3.2.3,V primaria,Inglese Reading (A1),Toscana,2018,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Toscana,2019,0.87,0.13,False
+3.3.2.3,V primaria,Inglese Reading (A1),Toscana,2021,0.92,0.08,False
+3.3.2.3,V primaria,Inglese Reading (A1),Toscana,2022,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Toscana,2023,0.87,0.13,False
+3.3.2.3,V primaria,Inglese Reading (A1),Toscana,2024,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Toscana,2025,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Toscana,2026,0.92,0.08,False
+3.3.2.3,V primaria,Inglese Reading (A1),Umbria,2018,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Umbria,2019,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Umbria,2021,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Umbria,2022,0.97,0.03,False
+3.3.2.3,V primaria,Inglese Reading (A1),Umbria,2023,0.92,0.08,False
+3.3.2.3,V primaria,Inglese Reading (A1),Umbria,2024,0.96,0.04,False
+3.3.2.3,V primaria,Inglese Reading (A1),Umbria,2025,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Umbria,2026,0.96,0.04,False
+3.3.2.3,V primaria,Inglese Reading (A1),Marche,2018,0.94,0.06,False
+3.3.2.3,V primaria,Inglese Reading (A1),Marche,2019,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Marche,2021,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Marche,2022,0.96,0.04,False
+3.3.2.3,V primaria,Inglese Reading (A1),Marche,2023,0.9,0.1,False
+3.3.2.3,V primaria,Inglese Reading (A1),Marche,2024,0.96,0.04,False
+3.3.2.3,V primaria,Inglese Reading (A1),Marche,2025,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Marche,2026,0.94,0.06,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lazio,2018,0.94,0.06,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lazio,2019,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lazio,2021,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lazio,2022,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lazio,2023,0.85,0.15,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lazio,2024,0.95,0.05,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lazio,2025,0.93,0.07,False
+3.3.2.3,V primaria,Inglese Reading (A1),Lazio,2026,0.91,0.09,False
+3.3.2.3,V primaria,Inglese Reading (A1),Abruzzo,2018,0.92,0.08,True
+3.3.2.3,V primaria,Inglese Reading (A1),Abruzzo,2019,0.85,0.15,True
+3.3.2.3,V primaria,Inglese Reading (A1),Abruzzo,2021,0.9,0.1,True
+3.3.2.3,V primaria,Inglese Reading (A1),Abruzzo,2022,0.94,0.06,True
+3.3.2.3,V primaria,Inglese Reading (A1),Abruzzo,2023,0.9,0.1,True
+3.3.2.3,V primaria,Inglese Reading (A1),Abruzzo,2024,0.96,0.04,True
+3.3.2.3,V primaria,Inglese Reading (A1),Abruzzo,2025,0.92,0.08,True
+3.3.2.3,V primaria,Inglese Reading (A1),Abruzzo,2026,0.94,0.06,True
+3.3.2.3,V primaria,Inglese Reading (A1),Molise,2018,0.93,0.07,True
+3.3.2.3,V primaria,Inglese Reading (A1),Molise,2019,0.9,0.1,True
+3.3.2.3,V primaria,Inglese Reading (A1),Molise,2021,0.94,0.06,True
+3.3.2.3,V primaria,Inglese Reading (A1),Molise,2022,0.95,0.05,True
+3.3.2.3,V primaria,Inglese Reading (A1),Molise,2023,0.9,0.1,True
+3.3.2.3,V primaria,Inglese Reading (A1),Molise,2024,0.96,0.04,True
+3.3.2.3,V primaria,Inglese Reading (A1),Molise,2025,0.94,0.06,True
+3.3.2.3,V primaria,Inglese Reading (A1),Molise,2026,0.93,0.07,True
+3.3.2.3,V primaria,Inglese Reading (A1),Campania,2018,0.87,0.13,True
+3.3.2.3,V primaria,Inglese Reading (A1),Campania,2019,0.85,0.15,True
+3.3.2.3,V primaria,Inglese Reading (A1),Campania,2021,0.89,0.11,True
+3.3.2.3,V primaria,Inglese Reading (A1),Campania,2022,0.91,0.09,True
+3.3.2.3,V primaria,Inglese Reading (A1),Campania,2023,0.87,0.13,True
+3.3.2.3,V primaria,Inglese Reading (A1),Campania,2024,0.93,0.07,True
+3.3.2.3,V primaria,Inglese Reading (A1),Campania,2025,0.88,0.12,True
+3.3.2.3,V primaria,Inglese Reading (A1),Campania,2026,0.9,0.1,True
+3.3.2.3,V primaria,Inglese Reading (A1),Puglia,2018,0.93,0.07,True
+3.3.2.3,V primaria,Inglese Reading (A1),Puglia,2019,0.88,0.12,True
+3.3.2.3,V primaria,Inglese Reading (A1),Puglia,2021,0.89,0.11,True
+3.3.2.3,V primaria,Inglese Reading (A1),Puglia,2022,0.95,0.05,True
+3.3.2.3,V primaria,Inglese Reading (A1),Puglia,2023,0.86,0.14,True
+3.3.2.3,V primaria,Inglese Reading (A1),Puglia,2024,0.95,0.05,True
+3.3.2.3,V primaria,Inglese Reading (A1),Puglia,2025,0.89,0.11,True
+3.3.2.3,V primaria,Inglese Reading (A1),Puglia,2026,0.91,0.09,True
+3.3.2.3,V primaria,Inglese Reading (A1),Basilicata,2018,0.92,0.08,True
+3.3.2.3,V primaria,Inglese Reading (A1),Basilicata,2019,0.89,0.11,True
+3.3.2.3,V primaria,Inglese Reading (A1),Basilicata,2021,0.92,0.08,True
+3.3.2.3,V primaria,Inglese Reading (A1),Basilicata,2022,0.95,0.05,True
+3.3.2.3,V primaria,Inglese Reading (A1),Basilicata,2023,0.84,0.16,True
+3.3.2.3,V primaria,Inglese Reading (A1),Basilicata,2024,0.94,0.06,True
+3.3.2.3,V primaria,Inglese Reading (A1),Basilicata,2025,0.89,0.11,True
+3.3.2.3,V primaria,Inglese Reading (A1),Basilicata,2026,0.9,0.1,True
+3.3.2.3,V primaria,Inglese Reading (A1),Calabria,2018,0.88,0.12,True
+3.3.2.3,V primaria,Inglese Reading (A1),Calabria,2019,0.83,0.17,True
+3.3.2.3,V primaria,Inglese Reading (A1),Calabria,2021,0.91,0.09,True
+3.3.2.3,V primaria,Inglese Reading (A1),Calabria,2022,0.89,0.11,True
+3.3.2.3,V primaria,Inglese Reading (A1),Calabria,2023,0.79,0.21,True
+3.3.2.3,V primaria,Inglese Reading (A1),Calabria,2024,0.93,0.07,True
+3.3.2.3,V primaria,Inglese Reading (A1),Calabria,2025,0.86,0.14,True
+3.3.2.3,V primaria,Inglese Reading (A1),Calabria,2026,0.89,0.11,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sicilia,2018,0.87,0.13,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sicilia,2019,0.82,0.18,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sicilia,2021,0.87,0.13,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sicilia,2022,0.89,0.11,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sicilia,2023,0.78,0.22,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sicilia,2024,0.91,0.09,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sicilia,2025,0.87,0.13,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sicilia,2026,0.87,0.13,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sardegna,2018,0.88,0.12,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sardegna,2019,0.81,0.19,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sardegna,2021,0.91,0.09,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sardegna,2022,0.91,0.09,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sardegna,2023,0.79,0.21,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sardegna,2024,0.9,0.1,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sardegna,2025,0.86,0.14,True
+3.3.2.3,V primaria,Inglese Reading (A1),Sardegna,2026,0.84,0.16,True
+3.3.2.4,V primaria,Inglese Listening (A1),Valle d'Aosta,2019,0.93,0.07,False
+3.3.2.4,V primaria,Inglese Listening (A1),Valle d'Aosta,2021,0.91,0.09,False
+3.3.2.4,V primaria,Inglese Listening (A1),Valle d'Aosta,2022,0.94,0.06,False
+3.3.2.4,V primaria,Inglese Listening (A1),Valle d'Aosta,2023,0.87,0.13,False
+3.3.2.4,V primaria,Inglese Listening (A1),Valle d'Aosta,2024,0.95,0.05,False
+3.3.2.4,V primaria,Inglese Listening (A1),Valle d'Aosta,2025,0.91,0.09,False
+3.3.2.4,V primaria,Inglese Listening (A1),Valle d'Aosta,2026,0.91,0.09,False
+3.3.2.4,V primaria,Inglese Listening (A1),Piemonte,2018,0.79,0.21,False
+3.3.2.4,V primaria,Inglese Listening (A1),Piemonte,2019,0.86,0.14,False
+3.3.2.4,V primaria,Inglese Listening (A1),Piemonte,2021,0.83,0.17,False
+3.3.2.4,V primaria,Inglese Listening (A1),Piemonte,2022,0.89,0.11,False
+3.3.2.4,V primaria,Inglese Listening (A1),Piemonte,2023,0.83,0.17,False
+3.3.2.4,V primaria,Inglese Listening (A1),Piemonte,2024,0.91,0.09,False
+3.3.2.4,V primaria,Inglese Listening (A1),Piemonte,2025,0.89,0.11,False
+3.3.2.4,V primaria,Inglese Listening (A1),Piemonte,2026,0.83,0.17,False
+3.3.2.4,V primaria,Inglese Listening (A1),Liguria,2018,0.77,0.23,False
+3.3.2.4,V primaria,Inglese Listening (A1),Liguria,2019,0.85,0.15,False
+3.3.2.4,V primaria,Inglese Listening (A1),Liguria,2021,0.82,0.18,False
+3.3.2.4,V primaria,Inglese Listening (A1),Liguria,2022,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Liguria,2023,0.83,0.17,False
+3.3.2.4,V primaria,Inglese Listening (A1),Liguria,2024,0.86,0.14,False
+3.3.2.4,V primaria,Inglese Listening (A1),Liguria,2025,0.86,0.14,False
+3.3.2.4,V primaria,Inglese Listening (A1),Liguria,2026,0.9,0.1,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lombardia,2018,0.83,0.17,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lombardia,2019,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lombardia,2021,0.86,0.14,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lombardia,2022,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lombardia,2023,0.85,0.15,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lombardia,2024,0.9,0.1,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lombardia,2025,0.89,0.11,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lombardia,2026,0.86,0.14,False
+3.3.2.4,V primaria,Inglese Listening (A1),Bolzano,2018,0.91,0.09,False
+3.3.2.4,V primaria,Inglese Listening (A1),Bolzano,2019,0.92,0.08,False
+3.3.2.4,V primaria,Inglese Listening (A1),Bolzano,2021,0.91,0.09,False
+3.3.2.4,V primaria,Inglese Listening (A1),Bolzano,2022,0.95,0.05,False
+3.3.2.4,V primaria,Inglese Listening (A1),Bolzano,2023,0.94,0.06,False
+3.3.2.4,V primaria,Inglese Listening (A1),Bolzano,2024,0.9,0.1,False
+3.3.2.4,V primaria,Inglese Listening (A1),Bolzano,2025,0.89,0.11,False
+3.3.2.4,V primaria,Inglese Listening (A1),Bolzano,2026,0.95,0.05,False
+3.3.2.4,V primaria,Inglese Listening (A1),Trento,2018,0.92,0.08,False
+3.3.2.4,V primaria,Inglese Listening (A1),Trento,2019,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Trento,2021,0.89,0.11,False
+3.3.2.4,V primaria,Inglese Listening (A1),Trento,2022,0.93,0.07,False
+3.3.2.4,V primaria,Inglese Listening (A1),Trento,2023,0.86,0.14,False
+3.3.2.4,V primaria,Inglese Listening (A1),Trento,2024,0.93,0.07,False
+3.3.2.4,V primaria,Inglese Listening (A1),Trento,2025,0.9,0.1,False
+3.3.2.4,V primaria,Inglese Listening (A1),Trento,2026,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Veneto,2018,0.84,0.16,False
+3.3.2.4,V primaria,Inglese Listening (A1),Veneto,2019,0.87,0.13,False
+3.3.2.4,V primaria,Inglese Listening (A1),Veneto,2021,0.87,0.13,False
+3.3.2.4,V primaria,Inglese Listening (A1),Veneto,2022,0.91,0.09,False
+3.3.2.4,V primaria,Inglese Listening (A1),Veneto,2023,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Veneto,2024,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Veneto,2025,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Veneto,2026,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Friuli-Venezia Giulia,2018,0.83,0.17,False
+3.3.2.4,V primaria,Inglese Listening (A1),Friuli-Venezia Giulia,2019,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Friuli-Venezia Giulia,2021,0.89,0.11,False
+3.3.2.4,V primaria,Inglese Listening (A1),Friuli-Venezia Giulia,2022,0.87,0.13,False
+3.3.2.4,V primaria,Inglese Listening (A1),Friuli-Venezia Giulia,2023,0.87,0.13,False
+3.3.2.4,V primaria,Inglese Listening (A1),Friuli-Venezia Giulia,2024,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Friuli-Venezia Giulia,2025,0.91,0.09,False
+3.3.2.4,V primaria,Inglese Listening (A1),Friuli-Venezia Giulia,2026,0.9,0.1,False
+3.3.2.4,V primaria,Inglese Listening (A1),Emilia-Romagna,2018,0.84,0.16,False
+3.3.2.4,V primaria,Inglese Listening (A1),Emilia-Romagna,2019,0.86,0.14,False
+3.3.2.4,V primaria,Inglese Listening (A1),Emilia-Romagna,2021,0.85,0.15,False
+3.3.2.4,V primaria,Inglese Listening (A1),Emilia-Romagna,2022,0.91,0.09,False
+3.3.2.4,V primaria,Inglese Listening (A1),Emilia-Romagna,2023,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Emilia-Romagna,2024,0.92,0.08,False
+3.3.2.4,V primaria,Inglese Listening (A1),Emilia-Romagna,2025,0.9,0.1,False
+3.3.2.4,V primaria,Inglese Listening (A1),Emilia-Romagna,2026,0.9,0.1,False
+3.3.2.4,V primaria,Inglese Listening (A1),Toscana,2018,0.85,0.15,False
+3.3.2.4,V primaria,Inglese Listening (A1),Toscana,2019,0.85,0.15,False
+3.3.2.4,V primaria,Inglese Listening (A1),Toscana,2021,0.86,0.14,False
+3.3.2.4,V primaria,Inglese Listening (A1),Toscana,2022,0.86,0.14,False
+3.3.2.4,V primaria,Inglese Listening (A1),Toscana,2023,0.87,0.13,False
+3.3.2.4,V primaria,Inglese Listening (A1),Toscana,2024,0.92,0.08,False
+3.3.2.4,V primaria,Inglese Listening (A1),Toscana,2025,0.89,0.11,False
+3.3.2.4,V primaria,Inglese Listening (A1),Toscana,2026,0.9,0.1,False
+3.3.2.4,V primaria,Inglese Listening (A1),Umbria,2018,0.87,0.13,False
+3.3.2.4,V primaria,Inglese Listening (A1),Umbria,2019,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Umbria,2021,0.82,0.18,False
+3.3.2.4,V primaria,Inglese Listening (A1),Umbria,2022,0.9,0.1,False
+3.3.2.4,V primaria,Inglese Listening (A1),Umbria,2023,0.9,0.1,False
+3.3.2.4,V primaria,Inglese Listening (A1),Umbria,2024,0.92,0.08,False
+3.3.2.4,V primaria,Inglese Listening (A1),Umbria,2025,0.95,0.05,False
+3.3.2.4,V primaria,Inglese Listening (A1),Umbria,2026,0.92,0.08,False
+3.3.2.4,V primaria,Inglese Listening (A1),Marche,2018,0.83,0.17,False
+3.3.2.4,V primaria,Inglese Listening (A1),Marche,2019,0.9,0.1,False
+3.3.2.4,V primaria,Inglese Listening (A1),Marche,2021,0.86,0.14,False
+3.3.2.4,V primaria,Inglese Listening (A1),Marche,2022,0.89,0.11,False
+3.3.2.4,V primaria,Inglese Listening (A1),Marche,2023,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Marche,2024,0.89,0.11,False
+3.3.2.4,V primaria,Inglese Listening (A1),Marche,2025,0.94,0.06,False
+3.3.2.4,V primaria,Inglese Listening (A1),Marche,2026,0.91,0.09,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lazio,2018,0.83,0.17,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lazio,2019,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lazio,2021,0.85,0.15,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lazio,2022,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lazio,2023,0.79,0.21,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lazio,2024,0.85,0.15,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lazio,2025,0.88,0.12,False
+3.3.2.4,V primaria,Inglese Listening (A1),Lazio,2026,0.85,0.15,False
+3.3.2.4,V primaria,Inglese Listening (A1),Abruzzo,2018,0.77,0.23,True
+3.3.2.4,V primaria,Inglese Listening (A1),Abruzzo,2019,0.83,0.17,True
+3.3.2.4,V primaria,Inglese Listening (A1),Abruzzo,2021,0.78,0.22,True
+3.3.2.4,V primaria,Inglese Listening (A1),Abruzzo,2022,0.84,0.16,True
+3.3.2.4,V primaria,Inglese Listening (A1),Abruzzo,2023,0.84,0.16,True
+3.3.2.4,V primaria,Inglese Listening (A1),Abruzzo,2024,0.9,0.1,True
+3.3.2.4,V primaria,Inglese Listening (A1),Abruzzo,2025,0.91,0.09,True
+3.3.2.4,V primaria,Inglese Listening (A1),Abruzzo,2026,0.88,0.12,True
+3.3.2.4,V primaria,Inglese Listening (A1),Molise,2018,0.84,0.16,True
+3.3.2.4,V primaria,Inglese Listening (A1),Molise,2019,0.88,0.12,True
+3.3.2.4,V primaria,Inglese Listening (A1),Molise,2021,0.84,0.16,True
+3.3.2.4,V primaria,Inglese Listening (A1),Molise,2022,0.86,0.14,True
+3.3.2.4,V primaria,Inglese Listening (A1),Molise,2023,0.85,0.15,True
+3.3.2.4,V primaria,Inglese Listening (A1),Molise,2024,0.9,0.1,True
+3.3.2.4,V primaria,Inglese Listening (A1),Molise,2025,0.9,0.1,True
+3.3.2.4,V primaria,Inglese Listening (A1),Molise,2026,0.85,0.15,True
+3.3.2.4,V primaria,Inglese Listening (A1),Campania,2018,0.67,0.33,True
+3.3.2.4,V primaria,Inglese Listening (A1),Campania,2019,0.78,0.22,True
+3.3.2.4,V primaria,Inglese Listening (A1),Campania,2021,0.76,0.24,True
+3.3.2.4,V primaria,Inglese Listening (A1),Campania,2022,0.77,0.23,True
+3.3.2.4,V primaria,Inglese Listening (A1),Campania,2023,0.77,0.23,True
+3.3.2.4,V primaria,Inglese Listening (A1),Campania,2024,0.83,0.17,True
+3.3.2.4,V primaria,Inglese Listening (A1),Campania,2025,0.83,0.17,True
+3.3.2.4,V primaria,Inglese Listening (A1),Campania,2026,0.81,0.19,True
+3.3.2.4,V primaria,Inglese Listening (A1),Puglia,2018,0.74,0.26,True
+3.3.2.4,V primaria,Inglese Listening (A1),Puglia,2019,0.83,0.17,True
+3.3.2.4,V primaria,Inglese Listening (A1),Puglia,2021,0.74,0.26,True
+3.3.2.4,V primaria,Inglese Listening (A1),Puglia,2022,0.79,0.21,True
+3.3.2.4,V primaria,Inglese Listening (A1),Puglia,2023,0.76,0.24,True
+3.3.2.4,V primaria,Inglese Listening (A1),Puglia,2024,0.83,0.17,True
+3.3.2.4,V primaria,Inglese Listening (A1),Puglia,2025,0.84,0.16,True
+3.3.2.4,V primaria,Inglese Listening (A1),Puglia,2026,0.81,0.19,True
+3.3.2.4,V primaria,Inglese Listening (A1),Basilicata,2018,0.78,0.22,True
+3.3.2.4,V primaria,Inglese Listening (A1),Basilicata,2019,0.83,0.17,True
+3.3.2.4,V primaria,Inglese Listening (A1),Basilicata,2021,0.79,0.21,True
+3.3.2.4,V primaria,Inglese Listening (A1),Basilicata,2022,0.85,0.15,True
+3.3.2.4,V primaria,Inglese Listening (A1),Basilicata,2023,0.79,0.21,True
+3.3.2.4,V primaria,Inglese Listening (A1),Basilicata,2024,0.85,0.15,True
+3.3.2.4,V primaria,Inglese Listening (A1),Basilicata,2025,0.86,0.14,True
+3.3.2.4,V primaria,Inglese Listening (A1),Basilicata,2026,0.78,0.22,True
+3.3.2.4,V primaria,Inglese Listening (A1),Calabria,2018,0.7,0.3,True
+3.3.2.4,V primaria,Inglese Listening (A1),Calabria,2019,0.77,0.23,True
+3.3.2.4,V primaria,Inglese Listening (A1),Calabria,2021,0.8,0.2,True
+3.3.2.4,V primaria,Inglese Listening (A1),Calabria,2022,0.7,0.3,True
+3.3.2.4,V primaria,Inglese Listening (A1),Calabria,2023,0.7,0.3,True
+3.3.2.4,V primaria,Inglese Listening (A1),Calabria,2024,0.76,0.24,True
+3.3.2.4,V primaria,Inglese Listening (A1),Calabria,2025,0.8,0.2,True
+3.3.2.4,V primaria,Inglese Listening (A1),Calabria,2026,0.77,0.23,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sicilia,2018,0.7,0.3,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sicilia,2019,0.74,0.26,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sicilia,2021,0.78,0.22,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sicilia,2022,0.73,0.27,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sicilia,2023,0.68,0.32,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sicilia,2024,0.75,0.25,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sicilia,2025,0.76,0.24,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sicilia,2026,0.78,0.22,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sardegna,2018,0.66,0.34,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sardegna,2019,0.68,0.32,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sardegna,2021,0.72,0.28,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sardegna,2022,0.75,0.25,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sardegna,2023,0.67,0.33,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sardegna,2024,0.66,0.34,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sardegna,2025,0.75,0.25,True
+3.3.2.4,V primaria,Inglese Listening (A1),Sardegna,2026,0.72,0.28,True
+4.1.2.2,III secondaria I grado,Italiano,Valle d'Aosta,2018,0.73,0.27,False
+4.1.2.2,III secondaria I grado,Italiano,Valle d'Aosta,2019,0.71,0.29,False
+4.1.2.2,III secondaria I grado,Italiano,Valle d'Aosta,2021,0.69,0.31,False
+4.1.2.2,III secondaria I grado,Italiano,Valle d'Aosta,2022,0.72,0.28,False
+4.1.2.2,III secondaria I grado,Italiano,Valle d'Aosta,2023,0.7,0.3,False
+4.1.2.2,III secondaria I grado,Italiano,Valle d'Aosta,2024,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Valle d'Aosta,2025,0.66,0.34,False
+4.1.2.2,III secondaria I grado,Italiano,Valle d'Aosta,2026,0.63,0.37,False
+4.1.2.2,III secondaria I grado,Italiano,Piemonte,2018,0.7,0.3,False
+4.1.2.2,III secondaria I grado,Italiano,Piemonte,2019,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Piemonte,2021,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Piemonte,2022,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Piemonte,2023,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Piemonte,2024,0.62,0.38,False
+4.1.2.2,III secondaria I grado,Italiano,Piemonte,2025,0.6,0.4,False
+4.1.2.2,III secondaria I grado,Italiano,Piemonte,2026,0.58,0.42,False
+4.1.2.2,III secondaria I grado,Italiano,Liguria,2018,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Liguria,2019,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Liguria,2021,0.62,0.38,False
+4.1.2.2,III secondaria I grado,Italiano,Liguria,2022,0.61,0.39,False
+4.1.2.2,III secondaria I grado,Italiano,Liguria,2023,0.6,0.4,False
+4.1.2.2,III secondaria I grado,Italiano,Liguria,2024,0.59,0.41,False
+4.1.2.2,III secondaria I grado,Italiano,Liguria,2025,0.56,0.44,False
+4.1.2.2,III secondaria I grado,Italiano,Liguria,2026,0.55,0.45,False
+4.1.2.2,III secondaria I grado,Italiano,Lombardia,2018,0.73,0.27,False
+4.1.2.2,III secondaria I grado,Italiano,Lombardia,2019,0.71,0.29,False
+4.1.2.2,III secondaria I grado,Italiano,Lombardia,2021,0.66,0.34,False
+4.1.2.2,III secondaria I grado,Italiano,Lombardia,2022,0.67,0.33,False
+4.1.2.2,III secondaria I grado,Italiano,Lombardia,2023,0.67,0.33,False
+4.1.2.2,III secondaria I grado,Italiano,Lombardia,2024,0.66,0.34,False
+4.1.2.2,III secondaria I grado,Italiano,Lombardia,2025,0.63,0.37,False
+4.1.2.2,III secondaria I grado,Italiano,Lombardia,2026,0.61,0.39,False
+4.1.2.2,III secondaria I grado,Italiano,Bolzano,2018,0.63,0.37,False
+4.1.2.2,III secondaria I grado,Italiano,Bolzano,2019,0.61,0.39,False
+4.1.2.2,III secondaria I grado,Italiano,Bolzano,2021,0.56,0.44,False
+4.1.2.2,III secondaria I grado,Italiano,Bolzano,2022,0.56,0.44,False
+4.1.2.2,III secondaria I grado,Italiano,Bolzano,2023,0.54,0.46,False
+4.1.2.2,III secondaria I grado,Italiano,Bolzano,2024,0.52,0.48,False
+4.1.2.2,III secondaria I grado,Italiano,Bolzano,2025,0.47,0.53,False
+4.1.2.2,III secondaria I grado,Italiano,Bolzano,2026,0.46,0.54,False
+4.1.2.2,III secondaria I grado,Italiano,Trento,2018,0.73,0.27,False
+4.1.2.2,III secondaria I grado,Italiano,Trento,2019,0.72,0.28,False
+4.1.2.2,III secondaria I grado,Italiano,Trento,2021,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Trento,2022,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Trento,2023,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Trento,2024,0.65,0.35,False
+4.1.2.2,III secondaria I grado,Italiano,Trento,2025,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Trento,2026,0.62,0.38,False
+4.1.2.2,III secondaria I grado,Italiano,Veneto,2018,0.71,0.29,False
+4.1.2.2,III secondaria I grado,Italiano,Veneto,2019,0.7,0.3,False
+4.1.2.2,III secondaria I grado,Italiano,Veneto,2021,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Veneto,2022,0.67,0.33,False
+4.1.2.2,III secondaria I grado,Italiano,Veneto,2023,0.67,0.33,False
+4.1.2.2,III secondaria I grado,Italiano,Veneto,2024,0.66,0.34,False
+4.1.2.2,III secondaria I grado,Italiano,Veneto,2025,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Veneto,2026,0.62,0.38,False
+4.1.2.2,III secondaria I grado,Italiano,Friuli-Venezia Giulia,2018,0.74,0.26,False
+4.1.2.2,III secondaria I grado,Italiano,Friuli-Venezia Giulia,2019,0.72,0.28,False
+4.1.2.2,III secondaria I grado,Italiano,Friuli-Venezia Giulia,2021,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Friuli-Venezia Giulia,2022,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Friuli-Venezia Giulia,2023,0.66,0.34,False
+4.1.2.2,III secondaria I grado,Italiano,Friuli-Venezia Giulia,2024,0.65,0.35,False
+4.1.2.2,III secondaria I grado,Italiano,Friuli-Venezia Giulia,2025,0.63,0.37,False
+4.1.2.2,III secondaria I grado,Italiano,Friuli-Venezia Giulia,2026,0.62,0.38,False
+4.1.2.2,III secondaria I grado,Italiano,Emilia-Romagna,2018,0.7,0.3,False
+4.1.2.2,III secondaria I grado,Italiano,Emilia-Romagna,2019,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Emilia-Romagna,2021,0.65,0.35,False
+4.1.2.2,III secondaria I grado,Italiano,Emilia-Romagna,2022,0.65,0.35,False
+4.1.2.2,III secondaria I grado,Italiano,Emilia-Romagna,2023,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Emilia-Romagna,2024,0.62,0.38,False
+4.1.2.2,III secondaria I grado,Italiano,Emilia-Romagna,2025,0.6,0.4,False
+4.1.2.2,III secondaria I grado,Italiano,Emilia-Romagna,2026,0.58,0.42,False
+4.1.2.2,III secondaria I grado,Italiano,Toscana,2018,0.69,0.31,False
+4.1.2.2,III secondaria I grado,Italiano,Toscana,2019,0.67,0.33,False
+4.1.2.2,III secondaria I grado,Italiano,Toscana,2021,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Toscana,2022,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Toscana,2023,0.63,0.37,False
+4.1.2.2,III secondaria I grado,Italiano,Toscana,2024,0.62,0.38,False
+4.1.2.2,III secondaria I grado,Italiano,Toscana,2025,0.61,0.39,False
+4.1.2.2,III secondaria I grado,Italiano,Toscana,2026,0.58,0.42,False
+4.1.2.2,III secondaria I grado,Italiano,Umbria,2018,0.71,0.29,False
+4.1.2.2,III secondaria I grado,Italiano,Umbria,2019,0.7,0.3,False
+4.1.2.2,III secondaria I grado,Italiano,Umbria,2021,0.67,0.33,False
+4.1.2.2,III secondaria I grado,Italiano,Umbria,2022,0.7,0.3,False
+4.1.2.2,III secondaria I grado,Italiano,Umbria,2023,0.7,0.3,False
+4.1.2.2,III secondaria I grado,Italiano,Umbria,2024,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Umbria,2025,0.67,0.33,False
+4.1.2.2,III secondaria I grado,Italiano,Umbria,2026,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Marche,2018,0.73,0.27,False
+4.1.2.2,III secondaria I grado,Italiano,Marche,2019,0.72,0.28,False
+4.1.2.2,III secondaria I grado,Italiano,Marche,2021,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Marche,2022,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Marche,2023,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Marche,2024,0.67,0.33,False
+4.1.2.2,III secondaria I grado,Italiano,Marche,2025,0.65,0.35,False
+4.1.2.2,III secondaria I grado,Italiano,Marche,2026,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Lazio,2018,0.69,0.31,False
+4.1.2.2,III secondaria I grado,Italiano,Lazio,2019,0.68,0.32,False
+4.1.2.2,III secondaria I grado,Italiano,Lazio,2021,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Lazio,2022,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Lazio,2023,0.64,0.36,False
+4.1.2.2,III secondaria I grado,Italiano,Lazio,2024,0.62,0.38,False
+4.1.2.2,III secondaria I grado,Italiano,Lazio,2025,0.6,0.4,False
+4.1.2.2,III secondaria I grado,Italiano,Lazio,2026,0.58,0.42,False
+4.1.2.2,III secondaria I grado,Italiano,Abruzzo,2018,0.68,0.32,True
+4.1.2.2,III secondaria I grado,Italiano,Abruzzo,2019,0.67,0.33,True
+4.1.2.2,III secondaria I grado,Italiano,Abruzzo,2021,0.64,0.36,True
+4.1.2.2,III secondaria I grado,Italiano,Abruzzo,2022,0.64,0.36,True
+4.1.2.2,III secondaria I grado,Italiano,Abruzzo,2023,0.64,0.36,True
+4.1.2.2,III secondaria I grado,Italiano,Abruzzo,2024,0.64,0.36,True
+4.1.2.2,III secondaria I grado,Italiano,Abruzzo,2025,0.63,0.37,True
+4.1.2.2,III secondaria I grado,Italiano,Abruzzo,2026,0.6,0.4,True
+4.1.2.2,III secondaria I grado,Italiano,Molise,2018,0.67,0.33,True
+4.1.2.2,III secondaria I grado,Italiano,Molise,2019,0.66,0.34,True
+4.1.2.2,III secondaria I grado,Italiano,Molise,2021,0.62,0.38,True
+4.1.2.2,III secondaria I grado,Italiano,Molise,2022,0.6,0.4,True
+4.1.2.2,III secondaria I grado,Italiano,Molise,2023,0.65,0.35,True
+4.1.2.2,III secondaria I grado,Italiano,Molise,2024,0.61,0.39,True
+4.1.2.2,III secondaria I grado,Italiano,Molise,2025,0.61,0.39,True
+4.1.2.2,III secondaria I grado,Italiano,Molise,2026,0.6,0.4,True
+4.1.2.2,III secondaria I grado,Italiano,Campania,2018,0.55,0.45,True
+4.1.2.2,III secondaria I grado,Italiano,Campania,2019,0.55,0.45,True
+4.1.2.2,III secondaria I grado,Italiano,Campania,2021,0.51,0.49,True
+4.1.2.2,III secondaria I grado,Italiano,Campania,2022,0.52,0.48,True
+4.1.2.2,III secondaria I grado,Italiano,Campania,2023,0.54,0.46,True
+4.1.2.2,III secondaria I grado,Italiano,Campania,2024,0.52,0.48,True
+4.1.2.2,III secondaria I grado,Italiano,Campania,2025,0.51,0.49,True
+4.1.2.2,III secondaria I grado,Italiano,Campania,2026,0.51,0.49,True
+4.1.2.2,III secondaria I grado,Italiano,Puglia,2018,0.62,0.38,True
+4.1.2.2,III secondaria I grado,Italiano,Puglia,2019,0.62,0.38,True
+4.1.2.2,III secondaria I grado,Italiano,Puglia,2021,0.58,0.42,True
+4.1.2.2,III secondaria I grado,Italiano,Puglia,2022,0.57,0.43,True
+4.1.2.2,III secondaria I grado,Italiano,Puglia,2023,0.59,0.41,True
+4.1.2.2,III secondaria I grado,Italiano,Puglia,2024,0.59,0.41,True
+4.1.2.2,III secondaria I grado,Italiano,Puglia,2025,0.58,0.42,True
+4.1.2.2,III secondaria I grado,Italiano,Puglia,2026,0.57,0.43,True
+4.1.2.2,III secondaria I grado,Italiano,Basilicata,2018,0.62,0.38,True
+4.1.2.2,III secondaria I grado,Italiano,Basilicata,2019,0.62,0.38,True
+4.1.2.2,III secondaria I grado,Italiano,Basilicata,2021,0.59,0.41,True
+4.1.2.2,III secondaria I grado,Italiano,Basilicata,2022,0.6,0.4,True
+4.1.2.2,III secondaria I grado,Italiano,Basilicata,2023,0.61,0.39,True
+4.1.2.2,III secondaria I grado,Italiano,Basilicata,2024,0.6,0.4,True
+4.1.2.2,III secondaria I grado,Italiano,Basilicata,2025,0.58,0.42,True
+4.1.2.2,III secondaria I grado,Italiano,Basilicata,2026,0.6,0.4,True
+4.1.2.2,III secondaria I grado,Italiano,Calabria,2018,0.52,0.48,True
+4.1.2.2,III secondaria I grado,Italiano,Calabria,2019,0.51,0.49,True
+4.1.2.2,III secondaria I grado,Italiano,Calabria,2021,0.49,0.51,True
+4.1.2.2,III secondaria I grado,Italiano,Calabria,2022,0.49,0.51,True
+4.1.2.2,III secondaria I grado,Italiano,Calabria,2023,0.51,0.49,True
+4.1.2.2,III secondaria I grado,Italiano,Calabria,2024,0.5,0.5,True
+4.1.2.2,III secondaria I grado,Italiano,Calabria,2025,0.49,0.51,True
+4.1.2.2,III secondaria I grado,Italiano,Calabria,2026,0.49,0.51,True
+4.1.2.2,III secondaria I grado,Italiano,Sicilia,2018,0.53,0.47,True
+4.1.2.2,III secondaria I grado,Italiano,Sicilia,2019,0.52,0.48,True
+4.1.2.2,III secondaria I grado,Italiano,Sicilia,2021,0.49,0.51,True
+4.1.2.2,III secondaria I grado,Italiano,Sicilia,2022,0.49,0.51,True
+4.1.2.2,III secondaria I grado,Italiano,Sicilia,2023,0.5,0.5,True
+4.1.2.2,III secondaria I grado,Italiano,Sicilia,2024,0.48,0.52,True
+4.1.2.2,III secondaria I grado,Italiano,Sicilia,2025,0.47,0.53,True
+4.1.2.2,III secondaria I grado,Italiano,Sicilia,2026,0.46,0.54,True
+4.1.2.2,III secondaria I grado,Italiano,Sardegna,2018,0.6,0.4,True
+4.1.2.2,III secondaria I grado,Italiano,Sardegna,2019,0.6,0.4,True
+4.1.2.2,III secondaria I grado,Italiano,Sardegna,2021,0.54,0.46,True
+4.1.2.2,III secondaria I grado,Italiano,Sardegna,2022,0.56,0.44,True
+4.1.2.2,III secondaria I grado,Italiano,Sardegna,2023,0.54,0.46,True
+4.1.2.2,III secondaria I grado,Italiano,Sardegna,2024,0.52,0.48,True
+4.1.2.2,III secondaria I grado,Italiano,Sardegna,2025,0.51,0.49,True
+4.1.2.2,III secondaria I grado,Italiano,Sardegna,2026,0.49,0.51,True
+4.2.2.2,III secondaria I grado,Matematica,Valle d'Aosta,2018,0.7,0.3,False
+4.2.2.2,III secondaria I grado,Matematica,Valle d'Aosta,2019,0.7,0.3,False
+4.2.2.2,III secondaria I grado,Matematica,Valle d'Aosta,2021,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Valle d'Aosta,2022,0.7,0.3,False
+4.2.2.2,III secondaria I grado,Matematica,Valle d'Aosta,2023,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Valle d'Aosta,2024,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Valle d'Aosta,2025,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Valle d'Aosta,2026,0.63,0.37,False
+4.2.2.2,III secondaria I grado,Matematica,Piemonte,2018,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Piemonte,2019,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Piemonte,2021,0.59,0.41,False
+4.2.2.2,III secondaria I grado,Matematica,Piemonte,2022,0.61,0.39,False
+4.2.2.2,III secondaria I grado,Matematica,Piemonte,2023,0.6,0.4,False
+4.2.2.2,III secondaria I grado,Matematica,Piemonte,2024,0.6,0.4,False
+4.2.2.2,III secondaria I grado,Matematica,Piemonte,2025,0.59,0.41,False
+4.2.2.2,III secondaria I grado,Matematica,Piemonte,2026,0.57,0.43,False
+4.2.2.2,III secondaria I grado,Matematica,Liguria,2018,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Liguria,2019,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Liguria,2021,0.58,0.42,False
+4.2.2.2,III secondaria I grado,Matematica,Liguria,2022,0.57,0.43,False
+4.2.2.2,III secondaria I grado,Matematica,Liguria,2023,0.56,0.44,False
+4.2.2.2,III secondaria I grado,Matematica,Liguria,2024,0.56,0.44,False
+4.2.2.2,III secondaria I grado,Matematica,Liguria,2025,0.55,0.45,False
+4.2.2.2,III secondaria I grado,Matematica,Liguria,2026,0.54,0.46,False
+4.2.2.2,III secondaria I grado,Matematica,Lombardia,2018,0.71,0.29,False
+4.2.2.2,III secondaria I grado,Matematica,Lombardia,2019,0.7,0.3,False
+4.2.2.2,III secondaria I grado,Matematica,Lombardia,2021,0.63,0.37,False
+4.2.2.2,III secondaria I grado,Matematica,Lombardia,2022,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Lombardia,2023,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Lombardia,2024,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Lombardia,2025,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Lombardia,2026,0.62,0.38,False
+4.2.2.2,III secondaria I grado,Matematica,Bolzano,2018,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Bolzano,2019,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Bolzano,2021,0.57,0.43,False
+4.2.2.2,III secondaria I grado,Matematica,Bolzano,2022,0.57,0.43,False
+4.2.2.2,III secondaria I grado,Matematica,Bolzano,2023,0.56,0.44,False
+4.2.2.2,III secondaria I grado,Matematica,Bolzano,2024,0.55,0.45,False
+4.2.2.2,III secondaria I grado,Matematica,Bolzano,2025,0.52,0.48,False
+4.2.2.2,III secondaria I grado,Matematica,Bolzano,2026,0.48,0.52,False
+4.2.2.2,III secondaria I grado,Matematica,Trento,2018,0.75,0.25,False
+4.2.2.2,III secondaria I grado,Matematica,Trento,2019,0.75,0.25,False
+4.2.2.2,III secondaria I grado,Matematica,Trento,2021,0.69,0.31,False
+4.2.2.2,III secondaria I grado,Matematica,Trento,2022,0.69,0.31,False
+4.2.2.2,III secondaria I grado,Matematica,Trento,2023,0.69,0.31,False
+4.2.2.2,III secondaria I grado,Matematica,Trento,2024,0.67,0.33,False
+4.2.2.2,III secondaria I grado,Matematica,Trento,2025,0.68,0.32,False
+4.2.2.2,III secondaria I grado,Matematica,Trento,2026,0.66,0.34,False
+4.2.2.2,III secondaria I grado,Matematica,Veneto,2018,0.71,0.29,False
+4.2.2.2,III secondaria I grado,Matematica,Veneto,2019,0.71,0.29,False
+4.2.2.2,III secondaria I grado,Matematica,Veneto,2021,0.66,0.34,False
+4.2.2.2,III secondaria I grado,Matematica,Veneto,2022,0.67,0.33,False
+4.2.2.2,III secondaria I grado,Matematica,Veneto,2023,0.67,0.33,False
+4.2.2.2,III secondaria I grado,Matematica,Veneto,2024,0.67,0.33,False
+4.2.2.2,III secondaria I grado,Matematica,Veneto,2025,0.66,0.34,False
+4.2.2.2,III secondaria I grado,Matematica,Veneto,2026,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Friuli-Venezia Giulia,2018,0.73,0.27,False
+4.2.2.2,III secondaria I grado,Matematica,Friuli-Venezia Giulia,2019,0.72,0.28,False
+4.2.2.2,III secondaria I grado,Matematica,Friuli-Venezia Giulia,2021,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Friuli-Venezia Giulia,2022,0.67,0.33,False
+4.2.2.2,III secondaria I grado,Matematica,Friuli-Venezia Giulia,2023,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Friuli-Venezia Giulia,2024,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Friuli-Venezia Giulia,2025,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Friuli-Venezia Giulia,2026,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Emilia-Romagna,2018,0.68,0.32,False
+4.2.2.2,III secondaria I grado,Matematica,Emilia-Romagna,2019,0.67,0.33,False
+4.2.2.2,III secondaria I grado,Matematica,Emilia-Romagna,2021,0.62,0.38,False
+4.2.2.2,III secondaria I grado,Matematica,Emilia-Romagna,2022,0.63,0.37,False
+4.2.2.2,III secondaria I grado,Matematica,Emilia-Romagna,2023,0.62,0.38,False
+4.2.2.2,III secondaria I grado,Matematica,Emilia-Romagna,2024,0.61,0.39,False
+4.2.2.2,III secondaria I grado,Matematica,Emilia-Romagna,2025,0.61,0.39,False
+4.2.2.2,III secondaria I grado,Matematica,Emilia-Romagna,2026,0.59,0.41,False
+4.2.2.2,III secondaria I grado,Matematica,Toscana,2018,0.67,0.33,False
+4.2.2.2,III secondaria I grado,Matematica,Toscana,2019,0.66,0.34,False
+4.2.2.2,III secondaria I grado,Matematica,Toscana,2021,0.62,0.38,False
+4.2.2.2,III secondaria I grado,Matematica,Toscana,2022,0.62,0.38,False
+4.2.2.2,III secondaria I grado,Matematica,Toscana,2023,0.61,0.39,False
+4.2.2.2,III secondaria I grado,Matematica,Toscana,2024,0.62,0.38,False
+4.2.2.2,III secondaria I grado,Matematica,Toscana,2025,0.61,0.39,False
+4.2.2.2,III secondaria I grado,Matematica,Toscana,2026,0.59,0.41,False
+4.2.2.2,III secondaria I grado,Matematica,Umbria,2018,0.69,0.31,False
+4.2.2.2,III secondaria I grado,Matematica,Umbria,2019,0.68,0.32,False
+4.2.2.2,III secondaria I grado,Matematica,Umbria,2021,0.62,0.38,False
+4.2.2.2,III secondaria I grado,Matematica,Umbria,2022,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Umbria,2023,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Umbria,2024,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Umbria,2025,0.66,0.34,False
+4.2.2.2,III secondaria I grado,Matematica,Umbria,2026,0.63,0.37,False
+4.2.2.2,III secondaria I grado,Matematica,Marche,2018,0.7,0.3,False
+4.2.2.2,III secondaria I grado,Matematica,Marche,2019,0.71,0.29,False
+4.2.2.2,III secondaria I grado,Matematica,Marche,2021,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Marche,2022,0.66,0.34,False
+4.2.2.2,III secondaria I grado,Matematica,Marche,2023,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Marche,2024,0.66,0.34,False
+4.2.2.2,III secondaria I grado,Matematica,Marche,2025,0.65,0.35,False
+4.2.2.2,III secondaria I grado,Matematica,Marche,2026,0.64,0.36,False
+4.2.2.2,III secondaria I grado,Matematica,Lazio,2018,0.62,0.38,False
+4.2.2.2,III secondaria I grado,Matematica,Lazio,2019,0.61,0.39,False
+4.2.2.2,III secondaria I grado,Matematica,Lazio,2021,0.56,0.44,False
+4.2.2.2,III secondaria I grado,Matematica,Lazio,2022,0.56,0.44,False
+4.2.2.2,III secondaria I grado,Matematica,Lazio,2023,0.55,0.45,False
+4.2.2.2,III secondaria I grado,Matematica,Lazio,2024,0.56,0.44,False
+4.2.2.2,III secondaria I grado,Matematica,Lazio,2025,0.55,0.45,False
+4.2.2.2,III secondaria I grado,Matematica,Lazio,2026,0.54,0.46,False
+4.2.2.2,III secondaria I grado,Matematica,Abruzzo,2018,0.62,0.38,True
+4.2.2.2,III secondaria I grado,Matematica,Abruzzo,2019,0.62,0.38,True
+4.2.2.2,III secondaria I grado,Matematica,Abruzzo,2021,0.56,0.44,True
+4.2.2.2,III secondaria I grado,Matematica,Abruzzo,2022,0.57,0.43,True
+4.2.2.2,III secondaria I grado,Matematica,Abruzzo,2023,0.58,0.42,True
+4.2.2.2,III secondaria I grado,Matematica,Abruzzo,2024,0.59,0.41,True
+4.2.2.2,III secondaria I grado,Matematica,Abruzzo,2025,0.59,0.41,True
+4.2.2.2,III secondaria I grado,Matematica,Abruzzo,2026,0.56,0.44,True
+4.2.2.2,III secondaria I grado,Matematica,Molise,2018,0.59,0.41,True
+4.2.2.2,III secondaria I grado,Matematica,Molise,2019,0.57,0.43,True
+4.2.2.2,III secondaria I grado,Matematica,Molise,2021,0.53,0.47,True
+4.2.2.2,III secondaria I grado,Matematica,Molise,2022,0.55,0.45,True
+4.2.2.2,III secondaria I grado,Matematica,Molise,2023,0.55,0.45,True
+4.2.2.2,III secondaria I grado,Matematica,Molise,2024,0.54,0.46,True
+4.2.2.2,III secondaria I grado,Matematica,Molise,2025,0.55,0.45,True
+4.2.2.2,III secondaria I grado,Matematica,Molise,2026,0.54,0.46,True
+4.2.2.2,III secondaria I grado,Matematica,Campania,2018,0.46,0.54,True
+4.2.2.2,III secondaria I grado,Matematica,Campania,2019,0.46,0.54,True
+4.2.2.2,III secondaria I grado,Matematica,Campania,2021,0.39,0.61,True
+4.2.2.2,III secondaria I grado,Matematica,Campania,2022,0.42,0.58,True
+4.2.2.2,III secondaria I grado,Matematica,Campania,2023,0.42,0.58,True
+4.2.2.2,III secondaria I grado,Matematica,Campania,2024,0.43,0.57,True
+4.2.2.2,III secondaria I grado,Matematica,Campania,2025,0.43,0.57,True
+4.2.2.2,III secondaria I grado,Matematica,Campania,2026,0.44,0.56,True
+4.2.2.2,III secondaria I grado,Matematica,Puglia,2018,0.55,0.45,True
+4.2.2.2,III secondaria I grado,Matematica,Puglia,2019,0.55,0.45,True
+4.2.2.2,III secondaria I grado,Matematica,Puglia,2021,0.51,0.49,True
+4.2.2.2,III secondaria I grado,Matematica,Puglia,2022,0.5,0.5,True
+4.2.2.2,III secondaria I grado,Matematica,Puglia,2023,0.5,0.5,True
+4.2.2.2,III secondaria I grado,Matematica,Puglia,2024,0.52,0.48,True
+4.2.2.2,III secondaria I grado,Matematica,Puglia,2025,0.52,0.48,True
+4.2.2.2,III secondaria I grado,Matematica,Puglia,2026,0.51,0.49,True
+4.2.2.2,III secondaria I grado,Matematica,Basilicata,2018,0.53,0.47,True
+4.2.2.2,III secondaria I grado,Matematica,Basilicata,2019,0.55,0.45,True
+4.2.2.2,III secondaria I grado,Matematica,Basilicata,2021,0.49,0.51,True
+4.2.2.2,III secondaria I grado,Matematica,Basilicata,2022,0.51,0.49,True
+4.2.2.2,III secondaria I grado,Matematica,Basilicata,2023,0.51,0.49,True
+4.2.2.2,III secondaria I grado,Matematica,Basilicata,2024,0.5,0.5,True
+4.2.2.2,III secondaria I grado,Matematica,Basilicata,2025,0.52,0.48,True
+4.2.2.2,III secondaria I grado,Matematica,Basilicata,2026,0.52,0.48,True
+4.2.2.2,III secondaria I grado,Matematica,Calabria,2018,0.42,0.58,True
+4.2.2.2,III secondaria I grado,Matematica,Calabria,2019,0.41,0.59,True
+4.2.2.2,III secondaria I grado,Matematica,Calabria,2021,0.37,0.63,True
+4.2.2.2,III secondaria I grado,Matematica,Calabria,2022,0.38,0.62,True
+4.2.2.2,III secondaria I grado,Matematica,Calabria,2023,0.39,0.61,True
+4.2.2.2,III secondaria I grado,Matematica,Calabria,2024,0.39,0.61,True
+4.2.2.2,III secondaria I grado,Matematica,Calabria,2025,0.41,0.59,True
+4.2.2.2,III secondaria I grado,Matematica,Calabria,2026,0.41,0.59,True
+4.2.2.2,III secondaria I grado,Matematica,Sicilia,2018,0.43,0.57,True
+4.2.2.2,III secondaria I grado,Matematica,Sicilia,2019,0.43,0.57,True
+4.2.2.2,III secondaria I grado,Matematica,Sicilia,2021,0.38,0.62,True
+4.2.2.2,III secondaria I grado,Matematica,Sicilia,2022,0.38,0.62,True
+4.2.2.2,III secondaria I grado,Matematica,Sicilia,2023,0.39,0.61,True
+4.2.2.2,III secondaria I grado,Matematica,Sicilia,2024,0.38,0.62,True
+4.2.2.2,III secondaria I grado,Matematica,Sicilia,2025,0.38,0.62,True
+4.2.2.2,III secondaria I grado,Matematica,Sicilia,2026,0.38,0.62,True
+4.2.2.2,III secondaria I grado,Matematica,Sardegna,2018,0.49,0.51,True
+4.2.2.2,III secondaria I grado,Matematica,Sardegna,2019,0.49,0.51,True
+4.2.2.2,III secondaria I grado,Matematica,Sardegna,2021,0.43,0.57,True
+4.2.2.2,III secondaria I grado,Matematica,Sardegna,2022,0.45,0.55,True
+4.2.2.2,III secondaria I grado,Matematica,Sardegna,2023,0.42,0.58,True
+4.2.2.2,III secondaria I grado,Matematica,Sardegna,2024,0.43,0.57,True
+4.2.2.2,III secondaria I grado,Matematica,Sardegna,2025,0.42,0.58,True
+4.2.2.2,III secondaria I grado,Matematica,Sardegna,2026,0.41,0.59,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Valle d'Aosta,2018,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Valle d'Aosta,2019,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Valle d'Aosta,2021,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Valle d'Aosta,2022,0.85,0.15,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Valle d'Aosta,2023,0.89,0.11,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Valle d'Aosta,2024,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Valle d'Aosta,2025,0.87,0.13,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Valle d'Aosta,2026,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Piemonte,2018,0.78,0.22,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Piemonte,2019,0.8,0.2,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Piemonte,2021,0.79,0.21,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Piemonte,2022,0.81,0.19,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Piemonte,2023,0.83,0.17,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Piemonte,2024,0.83,0.17,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Piemonte,2025,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Piemonte,2026,0.83,0.17,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Liguria,2018,0.77,0.23,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Liguria,2019,0.8,0.2,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Liguria,2021,0.79,0.21,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Liguria,2022,0.79,0.21,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Liguria,2023,0.8,0.2,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Liguria,2024,0.8,0.2,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Liguria,2025,0.82,0.18,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Liguria,2026,0.81,0.19,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lombardia,2018,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lombardia,2019,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lombardia,2021,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lombardia,2022,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lombardia,2023,0.87,0.13,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lombardia,2024,0.87,0.13,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lombardia,2025,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lombardia,2026,0.87,0.13,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Bolzano,2018,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Bolzano,2019,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Bolzano,2021,0.85,0.15,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Bolzano,2022,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Bolzano,2023,0.87,0.13,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Bolzano,2024,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Bolzano,2025,0.87,0.13,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Bolzano,2026,0.85,0.15,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Trento,2018,0.85,0.15,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Trento,2019,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Trento,2021,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Trento,2022,0.89,0.11,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Trento,2023,0.9,0.1,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Trento,2024,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Trento,2025,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Trento,2026,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Veneto,2018,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Veneto,2019,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Veneto,2021,0.85,0.15,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Veneto,2022,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Veneto,2023,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Veneto,2024,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Veneto,2025,0.89,0.11,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Veneto,2026,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Friuli-Venezia Giulia,2018,0.87,0.13,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Friuli-Venezia Giulia,2019,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Friuli-Venezia Giulia,2021,0.85,0.15,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Friuli-Venezia Giulia,2022,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Friuli-Venezia Giulia,2023,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Friuli-Venezia Giulia,2024,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Friuli-Venezia Giulia,2025,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Friuli-Venezia Giulia,2026,0.89,0.11,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Emilia-Romagna,2018,0.81,0.19,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Emilia-Romagna,2019,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Emilia-Romagna,2021,0.82,0.18,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Emilia-Romagna,2022,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Emilia-Romagna,2023,0.85,0.15,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Emilia-Romagna,2024,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Emilia-Romagna,2025,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Emilia-Romagna,2026,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Toscana,2018,0.79,0.21,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Toscana,2019,0.81,0.19,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Toscana,2021,0.8,0.2,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Toscana,2022,0.81,0.19,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Toscana,2023,0.82,0.18,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Toscana,2024,0.83,0.17,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Toscana,2025,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Toscana,2026,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Umbria,2018,0.79,0.21,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Umbria,2019,0.82,0.18,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Umbria,2021,0.79,0.21,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Umbria,2022,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Umbria,2023,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Umbria,2024,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Umbria,2025,0.87,0.13,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Umbria,2026,0.87,0.13,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Marche,2018,0.82,0.18,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Marche,2019,0.85,0.15,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Marche,2021,0.83,0.17,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Marche,2022,0.84,0.16,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Marche,2023,0.86,0.14,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Marche,2024,0.87,0.13,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Marche,2025,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Marche,2026,0.88,0.12,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lazio,2018,0.76,0.24,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lazio,2019,0.79,0.21,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lazio,2021,0.77,0.23,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lazio,2022,0.79,0.21,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lazio,2023,0.81,0.19,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lazio,2024,0.82,0.18,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lazio,2025,0.83,0.17,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Lazio,2026,0.83,0.17,False
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Abruzzo,2018,0.74,0.26,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Abruzzo,2019,0.78,0.22,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Abruzzo,2021,0.76,0.24,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Abruzzo,2022,0.78,0.22,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Abruzzo,2023,0.82,0.18,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Abruzzo,2024,0.83,0.17,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Abruzzo,2025,0.84,0.16,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Abruzzo,2026,0.83,0.17,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Molise,2018,0.71,0.29,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Molise,2019,0.74,0.26,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Molise,2021,0.74,0.26,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Molise,2022,0.75,0.25,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Molise,2023,0.79,0.21,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Molise,2024,0.81,0.19,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Molise,2025,0.82,0.18,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Molise,2026,0.8,0.2,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Campania,2018,0.6,0.4,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Campania,2019,0.66,0.34,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Campania,2021,0.64,0.36,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Campania,2022,0.67,0.33,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Campania,2023,0.72,0.28,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Campania,2024,0.76,0.24,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Campania,2025,0.77,0.23,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Campania,2026,0.77,0.23,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Puglia,2018,0.67,0.33,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Puglia,2019,0.72,0.28,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Puglia,2021,0.69,0.31,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Puglia,2022,0.72,0.28,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Puglia,2023,0.76,0.24,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Puglia,2024,0.79,0.21,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Puglia,2025,0.81,0.19,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Puglia,2026,0.8,0.2,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Basilicata,2018,0.63,0.37,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Basilicata,2019,0.7,0.3,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Basilicata,2021,0.67,0.33,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Basilicata,2022,0.71,0.29,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Basilicata,2023,0.75,0.25,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Basilicata,2024,0.78,0.22,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Basilicata,2025,0.8,0.2,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Basilicata,2026,0.79,0.21,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Calabria,2018,0.55,0.45,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Calabria,2019,0.6,0.4,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Calabria,2021,0.59,0.41,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Calabria,2022,0.62,0.38,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Calabria,2023,0.68,0.32,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Calabria,2024,0.72,0.28,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Calabria,2025,0.73,0.27,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Calabria,2026,0.74,0.26,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sicilia,2018,0.56,0.44,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sicilia,2019,0.61,0.39,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sicilia,2021,0.61,0.39,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sicilia,2022,0.62,0.38,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sicilia,2023,0.66,0.34,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sicilia,2024,0.7,0.3,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sicilia,2025,0.71,0.29,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sicilia,2026,0.71,0.29,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sardegna,2018,0.61,0.39,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sardegna,2019,0.66,0.34,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sardegna,2021,0.65,0.35,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sardegna,2022,0.67,0.33,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sardegna,2023,0.7,0.3,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sardegna,2024,0.72,0.28,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sardegna,2025,0.73,0.27,True
+4.3.2.3,III secondaria I grado,Inglese Reading (A2),Sardegna,2026,0.73,0.27,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Valle d'Aosta,2018,0.7,0.3,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Valle d'Aosta,2019,0.8,0.2,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Valle d'Aosta,2021,0.74,0.26,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Valle d'Aosta,2022,0.78,0.22,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Valle d'Aosta,2023,0.79,0.21,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Valle d'Aosta,2024,0.78,0.22,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Valle d'Aosta,2025,0.82,0.18,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Valle d'Aosta,2026,0.83,0.17,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Piemonte,2018,0.6,0.4,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Piemonte,2019,0.64,0.36,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Piemonte,2021,0.64,0.36,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Piemonte,2022,0.67,0.33,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Piemonte,2023,0.69,0.31,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Piemonte,2024,0.71,0.29,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Piemonte,2025,0.73,0.27,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Piemonte,2026,0.73,0.27,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Liguria,2018,0.59,0.41,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Liguria,2019,0.64,0.36,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Liguria,2021,0.63,0.37,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Liguria,2022,0.65,0.35,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Liguria,2023,0.65,0.35,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Liguria,2024,0.69,0.31,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Liguria,2025,0.7,0.3,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Liguria,2026,0.71,0.29,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lombardia,2018,0.68,0.32,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lombardia,2019,0.73,0.27,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lombardia,2021,0.72,0.28,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lombardia,2022,0.75,0.25,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lombardia,2023,0.76,0.24,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lombardia,2024,0.79,0.21,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lombardia,2025,0.8,0.2,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lombardia,2026,0.8,0.2,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Bolzano,2018,0.76,0.24,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Bolzano,2019,0.81,0.19,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Bolzano,2021,0.8,0.2,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Bolzano,2022,0.8,0.2,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Bolzano,2023,0.82,0.18,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Bolzano,2024,0.83,0.17,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Bolzano,2025,0.85,0.15,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Bolzano,2026,0.85,0.15,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Trento,2018,0.73,0.27,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Trento,2019,0.78,0.22,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Trento,2021,0.78,0.22,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Trento,2022,0.8,0.2,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Trento,2023,0.82,0.18,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Trento,2024,0.81,0.19,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Trento,2025,0.82,0.18,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Trento,2026,0.83,0.17,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Veneto,2018,0.71,0.29,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Veneto,2019,0.73,0.27,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Veneto,2021,0.73,0.27,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Veneto,2022,0.74,0.26,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Veneto,2023,0.76,0.24,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Veneto,2024,0.79,0.21,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Veneto,2025,0.81,0.19,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Veneto,2026,0.82,0.18,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Friuli-Venezia Giulia,2018,0.74,0.26,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Friuli-Venezia Giulia,2019,0.78,0.22,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Friuli-Venezia Giulia,2021,0.74,0.26,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Friuli-Venezia Giulia,2022,0.78,0.22,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Friuli-Venezia Giulia,2023,0.78,0.22,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Friuli-Venezia Giulia,2024,0.81,0.19,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Friuli-Venezia Giulia,2025,0.81,0.19,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Friuli-Venezia Giulia,2026,0.83,0.17,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Emilia-Romagna,2018,0.67,0.33,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Emilia-Romagna,2019,0.72,0.28,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Emilia-Romagna,2021,0.71,0.29,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Emilia-Romagna,2022,0.74,0.26,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Emilia-Romagna,2023,0.74,0.26,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Emilia-Romagna,2024,0.77,0.23,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Emilia-Romagna,2025,0.78,0.22,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Emilia-Romagna,2026,0.78,0.22,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Toscana,2018,0.61,0.39,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Toscana,2019,0.65,0.35,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Toscana,2021,0.65,0.35,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Toscana,2022,0.67,0.33,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Toscana,2023,0.68,0.32,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Toscana,2024,0.72,0.28,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Toscana,2025,0.74,0.26,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Toscana,2026,0.75,0.25,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Umbria,2018,0.6,0.4,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Umbria,2019,0.65,0.35,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Umbria,2021,0.63,0.37,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Umbria,2022,0.7,0.3,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Umbria,2023,0.73,0.27,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Umbria,2024,0.74,0.26,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Umbria,2025,0.77,0.23,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Umbria,2026,0.77,0.23,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Marche,2018,0.66,0.34,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Marche,2019,0.7,0.3,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Marche,2021,0.7,0.3,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Marche,2022,0.71,0.29,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Marche,2023,0.73,0.27,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Marche,2024,0.77,0.23,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Marche,2025,0.79,0.21,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Marche,2026,0.79,0.21,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lazio,2018,0.55,0.45,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lazio,2019,0.59,0.41,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lazio,2021,0.59,0.41,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lazio,2022,0.62,0.38,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lazio,2023,0.64,0.36,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lazio,2024,0.67,0.33,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lazio,2025,0.69,0.31,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Lazio,2026,0.7,0.3,False
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Abruzzo,2018,0.53,0.47,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Abruzzo,2019,0.57,0.43,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Abruzzo,2021,0.56,0.44,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Abruzzo,2022,0.62,0.38,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Abruzzo,2023,0.64,0.36,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Abruzzo,2024,0.68,0.32,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Abruzzo,2025,0.7,0.3,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Abruzzo,2026,0.7,0.3,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Molise,2018,0.48,0.52,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Molise,2019,0.51,0.49,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Molise,2021,0.54,0.46,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Molise,2022,0.56,0.44,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Molise,2023,0.62,0.38,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Molise,2024,0.64,0.36,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Molise,2025,0.67,0.33,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Molise,2026,0.66,0.34,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Campania,2018,0.34,0.66,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Campania,2019,0.38,0.62,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Campania,2021,0.4,0.6,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Campania,2022,0.45,0.55,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Campania,2023,0.49,0.51,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Campania,2024,0.53,0.47,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Campania,2025,0.55,0.45,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Campania,2026,0.56,0.44,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Puglia,2018,0.41,0.59,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Puglia,2019,0.45,0.55,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Puglia,2021,0.48,0.52,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Puglia,2022,0.5,0.5,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Puglia,2023,0.53,0.47,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Puglia,2024,0.58,0.42,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Puglia,2025,0.61,0.39,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Puglia,2026,0.62,0.38,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Basilicata,2018,0.37,0.63,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Basilicata,2019,0.41,0.59,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Basilicata,2021,0.43,0.57,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Basilicata,2022,0.5,0.5,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Basilicata,2023,0.51,0.49,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Basilicata,2024,0.56,0.44,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Basilicata,2025,0.59,0.41,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Basilicata,2026,0.61,0.39,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Calabria,2018,0.3,0.7,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Calabria,2019,0.33,0.67,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Calabria,2021,0.35,0.65,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Calabria,2022,0.39,0.61,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Calabria,2023,0.43,0.57,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Calabria,2024,0.47,0.53,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Calabria,2025,0.49,0.51,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Calabria,2026,0.51,0.49,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sicilia,2018,0.31,0.69,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sicilia,2019,0.34,0.66,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sicilia,2021,0.36,0.64,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sicilia,2022,0.39,0.61,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sicilia,2023,0.43,0.57,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sicilia,2024,0.47,0.53,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sicilia,2025,0.49,0.51,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sicilia,2026,0.5,0.5,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sardegna,2018,0.38,0.62,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sardegna,2019,0.43,0.57,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sardegna,2021,0.44,0.56,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sardegna,2022,0.48,0.52,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sardegna,2023,0.51,0.49,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sardegna,2024,0.55,0.45,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sardegna,2025,0.56,0.44,True
+4.3.2.4,III secondaria I grado,Inglese Listening (A2),Sardegna,2026,0.58,0.42,True
+5.1.2.3,II secondaria II grado,Italiano,Valle d'Aosta,2019,0.85,0.15,False
+5.1.2.3,II secondaria II grado,Italiano,Valle d'Aosta,2022,0.72,0.28,False
+5.1.2.3,II secondaria II grado,Italiano,Valle d'Aosta,2023,0.72,0.28,False
+5.1.2.3,II secondaria II grado,Italiano,Valle d'Aosta,2024,0.72,0.28,False
+5.1.2.3,II secondaria II grado,Italiano,Valle d'Aosta,2025,0.74,0.26,False
+5.1.2.3,II secondaria II grado,Italiano,Valle d'Aosta,2026,0.58,0.42,False
+5.1.2.3,II secondaria II grado,Italiano,Piemonte,2019,0.76,0.24,False
+5.1.2.3,II secondaria II grado,Italiano,Piemonte,2022,0.72,0.28,False
+5.1.2.3,II secondaria II grado,Italiano,Piemonte,2023,0.68,0.32,False
+5.1.2.3,II secondaria II grado,Italiano,Piemonte,2024,0.72,0.28,False
+5.1.2.3,II secondaria II grado,Italiano,Piemonte,2025,0.69,0.31,False
+5.1.2.3,II secondaria II grado,Italiano,Piemonte,2026,0.64,0.36,False
+5.1.2.3,II secondaria II grado,Italiano,Liguria,2019,0.72,0.28,False
+5.1.2.3,II secondaria II grado,Italiano,Liguria,2022,0.66,0.34,False
+5.1.2.3,II secondaria II grado,Italiano,Liguria,2023,0.63,0.37,False
+5.1.2.3,II secondaria II grado,Italiano,Liguria,2024,0.66,0.34,False
+5.1.2.3,II secondaria II grado,Italiano,Liguria,2025,0.61,0.39,False
+5.1.2.3,II secondaria II grado,Italiano,Liguria,2026,0.55,0.45,False
+5.1.2.3,II secondaria II grado,Italiano,Lombardia,2019,0.81,0.19,False
+5.1.2.3,II secondaria II grado,Italiano,Lombardia,2022,0.76,0.24,False
+5.1.2.3,II secondaria II grado,Italiano,Lombardia,2023,0.73,0.27,False
+5.1.2.3,II secondaria II grado,Italiano,Lombardia,2024,0.67,0.33,False
+5.1.2.3,II secondaria II grado,Italiano,Lombardia,2025,0.71,0.29,False
+5.1.2.3,II secondaria II grado,Italiano,Lombardia,2026,0.69,0.31,False
+5.1.2.3,II secondaria II grado,Italiano,Bolzano,2019,0.68,0.32,False
+5.1.2.3,II secondaria II grado,Italiano,Bolzano,2022,0.57,0.43,False
+5.1.2.3,II secondaria II grado,Italiano,Bolzano,2023,0.58,0.42,False
+5.1.2.3,II secondaria II grado,Italiano,Bolzano,2024,0.51,0.49,False
+5.1.2.3,II secondaria II grado,Italiano,Bolzano,2025,0.62,0.38,False
+5.1.2.3,II secondaria II grado,Italiano,Bolzano,2026,0.49,0.51,False
+5.1.2.3,II secondaria II grado,Italiano,Trento,2019,0.83,0.17,False
+5.1.2.3,II secondaria II grado,Italiano,Trento,2022,0.76,0.24,False
+5.1.2.3,II secondaria II grado,Italiano,Trento,2023,0.88,0.12,False
+5.1.2.3,II secondaria II grado,Italiano,Trento,2024,0.75,0.25,False
+5.1.2.3,II secondaria II grado,Italiano,Trento,2025,0.78,0.22,False
+5.1.2.3,II secondaria II grado,Italiano,Trento,2026,0.68,0.32,False
+5.1.2.3,II secondaria II grado,Italiano,Veneto,2019,0.84,0.16,False
+5.1.2.3,II secondaria II grado,Italiano,Veneto,2022,0.78,0.22,False
+5.1.2.3,II secondaria II grado,Italiano,Veneto,2023,0.74,0.26,False
+5.1.2.3,II secondaria II grado,Italiano,Veneto,2024,0.71,0.29,False
+5.1.2.3,II secondaria II grado,Italiano,Veneto,2025,0.68,0.32,False
+5.1.2.3,II secondaria II grado,Italiano,Veneto,2026,0.7,0.3,False
+5.1.2.3,II secondaria II grado,Italiano,Friuli-Venezia Giulia,2019,0.79,0.21,False
+5.1.2.3,II secondaria II grado,Italiano,Friuli-Venezia Giulia,2022,0.75,0.25,False
+5.1.2.3,II secondaria II grado,Italiano,Friuli-Venezia Giulia,2023,0.74,0.26,False
+5.1.2.3,II secondaria II grado,Italiano,Friuli-Venezia Giulia,2024,0.71,0.29,False
+5.1.2.3,II secondaria II grado,Italiano,Friuli-Venezia Giulia,2025,0.7,0.3,False
+5.1.2.3,II secondaria II grado,Italiano,Friuli-Venezia Giulia,2026,0.7,0.3,False
+5.1.2.3,II secondaria II grado,Italiano,Emilia-Romagna,2019,0.75,0.25,False
+5.1.2.3,II secondaria II grado,Italiano,Emilia-Romagna,2022,0.7,0.3,False
+5.1.2.3,II secondaria II grado,Italiano,Emilia-Romagna,2023,0.63,0.37,False
+5.1.2.3,II secondaria II grado,Italiano,Emilia-Romagna,2024,0.71,0.29,False
+5.1.2.3,II secondaria II grado,Italiano,Emilia-Romagna,2025,0.64,0.36,False
+5.1.2.3,II secondaria II grado,Italiano,Emilia-Romagna,2026,0.64,0.36,False
+5.1.2.3,II secondaria II grado,Italiano,Toscana,2019,0.69,0.31,False
+5.1.2.3,II secondaria II grado,Italiano,Toscana,2022,0.63,0.37,False
+5.1.2.3,II secondaria II grado,Italiano,Toscana,2023,0.65,0.35,False
+5.1.2.3,II secondaria II grado,Italiano,Toscana,2024,0.6,0.4,False
+5.1.2.3,II secondaria II grado,Italiano,Toscana,2025,0.6,0.4,False
+5.1.2.3,II secondaria II grado,Italiano,Toscana,2026,0.57,0.43,False
+5.1.2.3,II secondaria II grado,Italiano,Umbria,2019,0.72,0.28,False
+5.1.2.3,II secondaria II grado,Italiano,Umbria,2022,0.65,0.35,False
+5.1.2.3,II secondaria II grado,Italiano,Umbria,2023,0.66,0.34,False
+5.1.2.3,II secondaria II grado,Italiano,Umbria,2024,0.67,0.33,False
+5.1.2.3,II secondaria II grado,Italiano,Umbria,2025,0.64,0.36,False
+5.1.2.3,II secondaria II grado,Italiano,Umbria,2026,0.61,0.39,False
+5.1.2.3,II secondaria II grado,Italiano,Marche,2019,0.75,0.25,False
+5.1.2.3,II secondaria II grado,Italiano,Marche,2022,0.69,0.31,False
+5.1.2.3,II secondaria II grado,Italiano,Marche,2023,0.64,0.36,False
+5.1.2.3,II secondaria II grado,Italiano,Marche,2024,0.63,0.37,False
+5.1.2.3,II secondaria II grado,Italiano,Marche,2025,0.62,0.38,False
+5.1.2.3,II secondaria II grado,Italiano,Marche,2026,0.66,0.34,False
+5.1.2.3,II secondaria II grado,Italiano,Lazio,2019,0.72,0.28,False
+5.1.2.3,II secondaria II grado,Italiano,Lazio,2022,0.67,0.33,False
+5.1.2.3,II secondaria II grado,Italiano,Lazio,2023,0.63,0.37,False
+5.1.2.3,II secondaria II grado,Italiano,Lazio,2024,0.61,0.39,False
+5.1.2.3,II secondaria II grado,Italiano,Lazio,2025,0.64,0.36,False
+5.1.2.3,II secondaria II grado,Italiano,Lazio,2026,0.62,0.38,False
+5.1.2.3,II secondaria II grado,Italiano,Abruzzo,2019,0.68,0.32,True
+5.1.2.3,II secondaria II grado,Italiano,Abruzzo,2022,0.63,0.37,True
+5.1.2.3,II secondaria II grado,Italiano,Abruzzo,2023,0.61,0.39,True
+5.1.2.3,II secondaria II grado,Italiano,Abruzzo,2024,0.63,0.37,True
+5.1.2.3,II secondaria II grado,Italiano,Abruzzo,2025,0.65,0.35,True
+5.1.2.3,II secondaria II grado,Italiano,Abruzzo,2026,0.62,0.38,True
+5.1.2.3,II secondaria II grado,Italiano,Molise,2019,0.63,0.37,True
+5.1.2.3,II secondaria II grado,Italiano,Molise,2022,0.58,0.42,True
+5.1.2.3,II secondaria II grado,Italiano,Molise,2023,0.65,0.35,True
+5.1.2.3,II secondaria II grado,Italiano,Molise,2024,0.54,0.46,True
+5.1.2.3,II secondaria II grado,Italiano,Molise,2025,0.62,0.38,True
+5.1.2.3,II secondaria II grado,Italiano,Molise,2026,0.57,0.43,True
+5.1.2.3,II secondaria II grado,Italiano,Campania,2019,0.58,0.42,True
+5.1.2.3,II secondaria II grado,Italiano,Campania,2022,0.54,0.46,True
+5.1.2.3,II secondaria II grado,Italiano,Campania,2023,0.53,0.47,True
+5.1.2.3,II secondaria II grado,Italiano,Campania,2024,0.52,0.48,True
+5.1.2.3,II secondaria II grado,Italiano,Campania,2025,0.54,0.46,True
+5.1.2.3,II secondaria II grado,Italiano,Campania,2026,0.56,0.44,True
+5.1.2.3,II secondaria II grado,Italiano,Puglia,2019,0.6,0.4,True
+5.1.2.3,II secondaria II grado,Italiano,Puglia,2022,0.59,0.41,True
+5.1.2.3,II secondaria II grado,Italiano,Puglia,2023,0.55,0.45,True
+5.1.2.3,II secondaria II grado,Italiano,Puglia,2024,0.55,0.45,True
+5.1.2.3,II secondaria II grado,Italiano,Puglia,2025,0.58,0.42,True
+5.1.2.3,II secondaria II grado,Italiano,Puglia,2026,0.62,0.38,True
+5.1.2.3,II secondaria II grado,Italiano,Basilicata,2019,0.6,0.4,True
+5.1.2.3,II secondaria II grado,Italiano,Basilicata,2022,0.57,0.43,True
+5.1.2.3,II secondaria II grado,Italiano,Basilicata,2023,0.6,0.4,True
+5.1.2.3,II secondaria II grado,Italiano,Basilicata,2024,0.56,0.44,True
+5.1.2.3,II secondaria II grado,Italiano,Basilicata,2025,0.58,0.42,True
+5.1.2.3,II secondaria II grado,Italiano,Basilicata,2026,0.57,0.43,True
+5.1.2.3,II secondaria II grado,Italiano,Calabria,2019,0.53,0.47,True
+5.1.2.3,II secondaria II grado,Italiano,Calabria,2022,0.57,0.43,True
+5.1.2.3,II secondaria II grado,Italiano,Calabria,2023,0.51,0.49,True
+5.1.2.3,II secondaria II grado,Italiano,Calabria,2024,0.48,0.52,True
+5.1.2.3,II secondaria II grado,Italiano,Calabria,2025,0.51,0.49,True
+5.1.2.3,II secondaria II grado,Italiano,Calabria,2026,0.46,0.54,True
+5.1.2.3,II secondaria II grado,Italiano,Sicilia,2019,0.57,0.43,True
+5.1.2.3,II secondaria II grado,Italiano,Sicilia,2022,0.58,0.42,True
+5.1.2.3,II secondaria II grado,Italiano,Sicilia,2023,0.51,0.49,True
+5.1.2.3,II secondaria II grado,Italiano,Sicilia,2024,0.55,0.45,True
+5.1.2.3,II secondaria II grado,Italiano,Sicilia,2025,0.52,0.48,True
+5.1.2.3,II secondaria II grado,Italiano,Sicilia,2026,0.5,0.5,True
+5.1.2.3,II secondaria II grado,Italiano,Sardegna,2019,0.53,0.47,True
+5.1.2.3,II secondaria II grado,Italiano,Sardegna,2022,0.52,0.48,True
+5.1.2.3,II secondaria II grado,Italiano,Sardegna,2023,0.58,0.42,True
+5.1.2.3,II secondaria II grado,Italiano,Sardegna,2024,0.57,0.43,True
+5.1.2.3,II secondaria II grado,Italiano,Sardegna,2025,0.54,0.46,True
+5.1.2.3,II secondaria II grado,Italiano,Sardegna,2026,0.51,0.49,True
+5.2.2.3,II secondaria II grado,Matematica,Valle d'Aosta,2019,0.72,0.28,False
+5.2.2.3,II secondaria II grado,Matematica,Valle d'Aosta,2022,0.64,0.36,False
+5.2.2.3,II secondaria II grado,Matematica,Valle d'Aosta,2023,0.64,0.36,False
+5.2.2.3,II secondaria II grado,Matematica,Valle d'Aosta,2024,0.72,0.28,False
+5.2.2.3,II secondaria II grado,Matematica,Valle d'Aosta,2025,0.59,0.41,False
+5.2.2.3,II secondaria II grado,Matematica,Valle d'Aosta,2026,0.53,0.47,False
+5.2.2.3,II secondaria II grado,Matematica,Piemonte,2019,0.72,0.28,False
+5.2.2.3,II secondaria II grado,Matematica,Piemonte,2022,0.66,0.34,False
+5.2.2.3,II secondaria II grado,Matematica,Piemonte,2023,0.63,0.37,False
+5.2.2.3,II secondaria II grado,Matematica,Piemonte,2024,0.66,0.34,False
+5.2.2.3,II secondaria II grado,Matematica,Piemonte,2025,0.62,0.38,False
+5.2.2.3,II secondaria II grado,Matematica,Piemonte,2026,0.58,0.42,False
+5.2.2.3,II secondaria II grado,Matematica,Liguria,2019,0.65,0.35,False
+5.2.2.3,II secondaria II grado,Matematica,Liguria,2022,0.52,0.48,False
+5.2.2.3,II secondaria II grado,Matematica,Liguria,2023,0.57,0.43,False
+5.2.2.3,II secondaria II grado,Matematica,Liguria,2024,0.59,0.41,False
+5.2.2.3,II secondaria II grado,Matematica,Liguria,2025,0.52,0.48,False
+5.2.2.3,II secondaria II grado,Matematica,Liguria,2026,0.51,0.49,False
+5.2.2.3,II secondaria II grado,Matematica,Lombardia,2019,0.77,0.23,False
+5.2.2.3,II secondaria II grado,Matematica,Lombardia,2022,0.7,0.3,False
+5.2.2.3,II secondaria II grado,Matematica,Lombardia,2023,0.67,0.33,False
+5.2.2.3,II secondaria II grado,Matematica,Lombardia,2024,0.64,0.36,False
+5.2.2.3,II secondaria II grado,Matematica,Lombardia,2025,0.66,0.34,False
+5.2.2.3,II secondaria II grado,Matematica,Lombardia,2026,0.65,0.35,False
+5.2.2.3,II secondaria II grado,Matematica,Bolzano,2019,0.66,0.34,False
+5.2.2.3,II secondaria II grado,Matematica,Bolzano,2022,0.52,0.48,False
+5.2.2.3,II secondaria II grado,Matematica,Bolzano,2023,0.6,0.4,False
+5.2.2.3,II secondaria II grado,Matematica,Bolzano,2024,0.49,0.51,False
+5.2.2.3,II secondaria II grado,Matematica,Bolzano,2025,0.56,0.44,False
+5.2.2.3,II secondaria II grado,Matematica,Bolzano,2026,0.47,0.53,False
+5.2.2.3,II secondaria II grado,Matematica,Trento,2019,0.85,0.15,False
+5.2.2.3,II secondaria II grado,Matematica,Trento,2022,0.74,0.26,False
+5.2.2.3,II secondaria II grado,Matematica,Trento,2023,0.86,0.14,False
+5.2.2.3,II secondaria II grado,Matematica,Trento,2024,0.74,0.26,False
+5.2.2.3,II secondaria II grado,Matematica,Trento,2025,0.81,0.19,False
+5.2.2.3,II secondaria II grado,Matematica,Trento,2026,0.69,0.31,False
+5.2.2.3,II secondaria II grado,Matematica,Veneto,2019,0.82,0.18,False
+5.2.2.3,II secondaria II grado,Matematica,Veneto,2022,0.71,0.29,False
+5.2.2.3,II secondaria II grado,Matematica,Veneto,2023,0.72,0.28,False
+5.2.2.3,II secondaria II grado,Matematica,Veneto,2024,0.67,0.33,False
+5.2.2.3,II secondaria II grado,Matematica,Veneto,2025,0.63,0.37,False
+5.2.2.3,II secondaria II grado,Matematica,Veneto,2026,0.67,0.33,False
+5.2.2.3,II secondaria II grado,Matematica,Friuli-Venezia Giulia,2019,0.78,0.22,False
+5.2.2.3,II secondaria II grado,Matematica,Friuli-Venezia Giulia,2022,0.69,0.31,False
+5.2.2.3,II secondaria II grado,Matematica,Friuli-Venezia Giulia,2023,0.67,0.33,False
+5.2.2.3,II secondaria II grado,Matematica,Friuli-Venezia Giulia,2024,0.68,0.32,False
+5.2.2.3,II secondaria II grado,Matematica,Friuli-Venezia Giulia,2025,0.68,0.32,False
+5.2.2.3,II secondaria II grado,Matematica,Friuli-Venezia Giulia,2026,0.64,0.36,False
+5.2.2.3,II secondaria II grado,Matematica,Emilia-Romagna,2019,0.74,0.26,False
+5.2.2.3,II secondaria II grado,Matematica,Emilia-Romagna,2022,0.63,0.37,False
+5.2.2.3,II secondaria II grado,Matematica,Emilia-Romagna,2023,0.6,0.4,False
+5.2.2.3,II secondaria II grado,Matematica,Emilia-Romagna,2024,0.65,0.35,False
+5.2.2.3,II secondaria II grado,Matematica,Emilia-Romagna,2025,0.58,0.42,False
+5.2.2.3,II secondaria II grado,Matematica,Emilia-Romagna,2026,0.58,0.42,False
+5.2.2.3,II secondaria II grado,Matematica,Toscana,2019,0.65,0.35,False
+5.2.2.3,II secondaria II grado,Matematica,Toscana,2022,0.57,0.43,False
+5.2.2.3,II secondaria II grado,Matematica,Toscana,2023,0.61,0.39,False
+5.2.2.3,II secondaria II grado,Matematica,Toscana,2024,0.58,0.42,False
+5.2.2.3,II secondaria II grado,Matematica,Toscana,2025,0.6,0.4,False
+5.2.2.3,II secondaria II grado,Matematica,Toscana,2026,0.53,0.47,False
+5.2.2.3,II secondaria II grado,Matematica,Umbria,2019,0.67,0.33,False
+5.2.2.3,II secondaria II grado,Matematica,Umbria,2022,0.54,0.46,False
+5.2.2.3,II secondaria II grado,Matematica,Umbria,2023,0.6,0.4,False
+5.2.2.3,II secondaria II grado,Matematica,Umbria,2024,0.61,0.39,False
+5.2.2.3,II secondaria II grado,Matematica,Umbria,2025,0.58,0.42,False
+5.2.2.3,II secondaria II grado,Matematica,Umbria,2026,0.58,0.42,False
+5.2.2.3,II secondaria II grado,Matematica,Marche,2019,0.71,0.29,False
+5.2.2.3,II secondaria II grado,Matematica,Marche,2022,0.59,0.41,False
+5.2.2.3,II secondaria II grado,Matematica,Marche,2023,0.62,0.38,False
+5.2.2.3,II secondaria II grado,Matematica,Marche,2024,0.6,0.4,False
+5.2.2.3,II secondaria II grado,Matematica,Marche,2025,0.6,0.4,False
+5.2.2.3,II secondaria II grado,Matematica,Marche,2026,0.64,0.36,False
+5.2.2.3,II secondaria II grado,Matematica,Lazio,2019,0.59,0.41,False
+5.2.2.3,II secondaria II grado,Matematica,Lazio,2022,0.51,0.49,False
+5.2.2.3,II secondaria II grado,Matematica,Lazio,2023,0.53,0.47,False
+5.2.2.3,II secondaria II grado,Matematica,Lazio,2024,0.47,0.53,False
+5.2.2.3,II secondaria II grado,Matematica,Lazio,2025,0.5,0.5,False
+5.2.2.3,II secondaria II grado,Matematica,Lazio,2026,0.5,0.5,False
+5.2.2.3,II secondaria II grado,Matematica,Abruzzo,2019,0.62,0.38,True
+5.2.2.3,II secondaria II grado,Matematica,Abruzzo,2022,0.54,0.46,True
+5.2.2.3,II secondaria II grado,Matematica,Abruzzo,2023,0.55,0.45,True
+5.2.2.3,II secondaria II grado,Matematica,Abruzzo,2024,0.55,0.45,True
+5.2.2.3,II secondaria II grado,Matematica,Abruzzo,2025,0.55,0.45,True
+5.2.2.3,II secondaria II grado,Matematica,Abruzzo,2026,0.59,0.41,True
+5.2.2.3,II secondaria II grado,Matematica,Molise,2019,0.56,0.44,True
+5.2.2.3,II secondaria II grado,Matematica,Molise,2022,0.48,0.52,True
+5.2.2.3,II secondaria II grado,Matematica,Molise,2023,0.57,0.43,True
+5.2.2.3,II secondaria II grado,Matematica,Molise,2024,0.56,0.44,True
+5.2.2.3,II secondaria II grado,Matematica,Molise,2025,0.55,0.45,True
+5.2.2.3,II secondaria II grado,Matematica,Molise,2026,0.5,0.5,True
+5.2.2.3,II secondaria II grado,Matematica,Campania,2019,0.44,0.56,True
+5.2.2.3,II secondaria II grado,Matematica,Campania,2022,0.39,0.61,True
+5.2.2.3,II secondaria II grado,Matematica,Campania,2023,0.38,0.62,True
+5.2.2.3,II secondaria II grado,Matematica,Campania,2024,0.4,0.6,True
+5.2.2.3,II secondaria II grado,Matematica,Campania,2025,0.43,0.57,True
+5.2.2.3,II secondaria II grado,Matematica,Campania,2026,0.47,0.53,True
+5.2.2.3,II secondaria II grado,Matematica,Puglia,2019,0.52,0.48,True
+5.2.2.3,II secondaria II grado,Matematica,Puglia,2022,0.44,0.56,True
+5.2.2.3,II secondaria II grado,Matematica,Puglia,2023,0.47,0.53,True
+5.2.2.3,II secondaria II grado,Matematica,Puglia,2024,0.47,0.53,True
+5.2.2.3,II secondaria II grado,Matematica,Puglia,2025,0.45,0.55,True
+5.2.2.3,II secondaria II grado,Matematica,Puglia,2026,0.54,0.46,True
+5.2.2.3,II secondaria II grado,Matematica,Basilicata,2019,0.53,0.47,True
+5.2.2.3,II secondaria II grado,Matematica,Basilicata,2022,0.42,0.58,True
+5.2.2.3,II secondaria II grado,Matematica,Basilicata,2023,0.47,0.53,True
+5.2.2.3,II secondaria II grado,Matematica,Basilicata,2024,0.51,0.49,True
+5.2.2.3,II secondaria II grado,Matematica,Basilicata,2025,0.47,0.53,True
+5.2.2.3,II secondaria II grado,Matematica,Basilicata,2026,0.48,0.52,True
+5.2.2.3,II secondaria II grado,Matematica,Calabria,2019,0.42,0.58,True
+5.2.2.3,II secondaria II grado,Matematica,Calabria,2022,0.37,0.63,True
+5.2.2.3,II secondaria II grado,Matematica,Calabria,2023,0.38,0.62,True
+5.2.2.3,II secondaria II grado,Matematica,Calabria,2024,0.4,0.6,True
+5.2.2.3,II secondaria II grado,Matematica,Calabria,2025,0.4,0.6,True
+5.2.2.3,II secondaria II grado,Matematica,Calabria,2026,0.38,0.62,True
+5.2.2.3,II secondaria II grado,Matematica,Sicilia,2019,0.43,0.57,True
+5.2.2.3,II secondaria II grado,Matematica,Sicilia,2022,0.37,0.63,True
+5.2.2.3,II secondaria II grado,Matematica,Sicilia,2023,0.35,0.65,True
+5.2.2.3,II secondaria II grado,Matematica,Sicilia,2024,0.38,0.62,True
+5.2.2.3,II secondaria II grado,Matematica,Sicilia,2025,0.34,0.66,True
+5.2.2.3,II secondaria II grado,Matematica,Sicilia,2026,0.38,0.62,True
+5.2.2.3,II secondaria II grado,Matematica,Sardegna,2019,0.39,0.61,True
+5.2.2.3,II secondaria II grado,Matematica,Sardegna,2022,0.31,0.69,True
+5.2.2.3,II secondaria II grado,Matematica,Sardegna,2023,0.43,0.57,True
+5.2.2.3,II secondaria II grado,Matematica,Sardegna,2024,0.43,0.57,True
+5.2.2.3,II secondaria II grado,Matematica,Sardegna,2025,0.34,0.66,True
+5.2.2.3,II secondaria II grado,Matematica,Sardegna,2026,0.4,0.6,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Valle d'Aosta,2019,0.81,0.19,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Valle d'Aosta,2021,0.75,0.25,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Valle d'Aosta,2022,0.72,0.28,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Valle d'Aosta,2023,0.67,0.33,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Valle d'Aosta,2024,0.7,0.3,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Valle d'Aosta,2025,0.66,0.34,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Valle d'Aosta,2026,0.61,0.39,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Piemonte,2019,0.74,0.26,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Piemonte,2021,0.59,0.41,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Piemonte,2022,0.6,0.4,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Piemonte,2023,0.59,0.41,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Piemonte,2024,0.64,0.36,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Piemonte,2025,0.57,0.43,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Piemonte,2026,0.58,0.42,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Liguria,2019,0.7,0.3,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Liguria,2021,0.56,0.44,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Liguria,2022,0.57,0.43,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Liguria,2023,0.53,0.47,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Liguria,2024,0.61,0.39,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Liguria,2025,0.53,0.47,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Liguria,2026,0.56,0.44,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lombardia,2019,0.78,0.22,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lombardia,2021,0.64,0.36,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lombardia,2022,0.66,0.34,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lombardia,2023,0.64,0.36,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lombardia,2024,0.68,0.32,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lombardia,2025,0.62,0.38,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lombardia,2026,0.63,0.37,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Bolzano,2019,0.69,0.31,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Bolzano,2021,0.55,0.45,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Bolzano,2022,0.52,0.48,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Bolzano,2023,0.5,0.5,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Bolzano,2024,0.56,0.44,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Bolzano,2025,0.52,0.48,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Bolzano,2026,0.51,0.49,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Trento,2019,0.83,0.17,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Trento,2021,0.71,0.29,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Trento,2022,0.69,0.31,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Trento,2023,0.67,0.33,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Trento,2024,0.69,0.31,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Trento,2025,0.62,0.38,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Trento,2026,0.61,0.39,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Veneto,2019,0.77,0.23,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Veneto,2021,0.66,0.34,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Veneto,2022,0.66,0.34,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Veneto,2023,0.65,0.35,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Veneto,2024,0.69,0.31,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Veneto,2025,0.63,0.37,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Veneto,2026,0.65,0.35,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Friuli-Venezia Giulia,2019,0.79,0.21,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Friuli-Venezia Giulia,2021,0.66,0.34,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Friuli-Venezia Giulia,2022,0.65,0.35,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Friuli-Venezia Giulia,2023,0.65,0.35,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Friuli-Venezia Giulia,2024,0.71,0.29,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Friuli-Venezia Giulia,2025,0.64,0.36,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Friuli-Venezia Giulia,2026,0.65,0.35,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Emilia-Romagna,2019,0.72,0.28,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Emilia-Romagna,2021,0.58,0.42,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Emilia-Romagna,2022,0.59,0.41,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Emilia-Romagna,2023,0.59,0.41,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Emilia-Romagna,2024,0.63,0.37,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Emilia-Romagna,2025,0.58,0.42,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Emilia-Romagna,2026,0.59,0.41,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Toscana,2019,0.67,0.33,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Toscana,2021,0.53,0.47,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Toscana,2022,0.53,0.47,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Toscana,2023,0.52,0.48,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Toscana,2024,0.59,0.41,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Toscana,2025,0.51,0.49,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Toscana,2026,0.52,0.48,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Umbria,2019,0.68,0.32,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Umbria,2021,0.53,0.47,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Umbria,2022,0.55,0.45,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Umbria,2023,0.54,0.46,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Umbria,2024,0.59,0.41,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Umbria,2025,0.54,0.46,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Umbria,2026,0.57,0.43,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Marche,2019,0.68,0.32,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Marche,2021,0.54,0.46,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Marche,2022,0.54,0.46,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Marche,2023,0.55,0.45,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Marche,2024,0.59,0.41,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Marche,2025,0.53,0.47,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Marche,2026,0.54,0.46,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lazio,2019,0.61,0.39,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lazio,2021,0.49,0.51,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lazio,2022,0.49,0.51,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lazio,2023,0.48,0.52,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lazio,2024,0.55,0.45,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lazio,2025,0.48,0.52,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Lazio,2026,0.51,0.49,False
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Abruzzo,2019,0.6,0.4,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Abruzzo,2021,0.51,0.49,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Abruzzo,2022,0.51,0.49,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Abruzzo,2023,0.51,0.49,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Abruzzo,2024,0.57,0.43,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Abruzzo,2025,0.51,0.49,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Abruzzo,2026,0.53,0.47,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Molise,2019,0.57,0.43,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Molise,2021,0.53,0.47,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Molise,2022,0.48,0.52,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Molise,2023,0.51,0.49,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Molise,2024,0.53,0.47,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Molise,2025,0.5,0.5,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Molise,2026,0.5,0.5,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Campania,2019,0.5,0.5,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Campania,2021,0.34,0.66,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Campania,2022,0.35,0.65,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Campania,2023,0.34,0.66,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Campania,2024,0.4,0.6,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Campania,2025,0.4,0.6,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Campania,2026,0.43,0.57,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Puglia,2019,0.58,0.42,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Puglia,2021,0.39,0.61,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Puglia,2022,0.45,0.55,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Puglia,2023,0.46,0.54,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Puglia,2024,0.52,0.48,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Puglia,2025,0.49,0.51,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Puglia,2026,0.53,0.47,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Basilicata,2019,0.56,0.44,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Basilicata,2021,0.45,0.55,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Basilicata,2022,0.46,0.54,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Basilicata,2023,0.48,0.52,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Basilicata,2024,0.53,0.47,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Basilicata,2025,0.49,0.51,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Basilicata,2026,0.52,0.48,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Calabria,2019,0.45,0.55,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Calabria,2021,0.31,0.69,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Calabria,2022,0.35,0.65,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Calabria,2023,0.38,0.62,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Calabria,2024,0.43,0.57,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Calabria,2025,0.43,0.57,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Calabria,2026,0.45,0.55,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sicilia,2019,0.5,0.5,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sicilia,2021,0.38,0.62,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sicilia,2022,0.38,0.62,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sicilia,2023,0.38,0.62,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sicilia,2024,0.46,0.54,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sicilia,2025,0.43,0.57,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sicilia,2026,0.47,0.53,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sardegna,2019,0.55,0.45,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sardegna,2021,0.42,0.58,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sardegna,2022,0.42,0.58,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sardegna,2023,0.42,0.58,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sardegna,2024,0.5,0.5,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sardegna,2025,0.42,0.58,True
+6.1.2.3,Ultimo anno secondaria II grado,Italiano,Sardegna,2026,0.46,0.54,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Valle d'Aosta,2019,0.76,0.24,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Valle d'Aosta,2021,0.7,0.3,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Valle d'Aosta,2022,0.65,0.35,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Valle d'Aosta,2023,0.64,0.36,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Valle d'Aosta,2024,0.59,0.41,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Valle d'Aosta,2025,0.61,0.39,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Valle d'Aosta,2026,0.54,0.46,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Piemonte,2019,0.71,0.29,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Piemonte,2021,0.57,0.43,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Piemonte,2022,0.6,0.4,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Piemonte,2023,0.59,0.41,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Piemonte,2024,0.61,0.39,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Piemonte,2025,0.55,0.45,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Piemonte,2026,0.57,0.43,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Liguria,2019,0.66,0.34,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Liguria,2021,0.52,0.48,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Liguria,2022,0.55,0.45,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Liguria,2023,0.53,0.47,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Liguria,2024,0.54,0.46,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Liguria,2025,0.5,0.5,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Liguria,2026,0.52,0.48,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lombardia,2019,0.76,0.24,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lombardia,2021,0.63,0.37,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lombardia,2022,0.66,0.34,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lombardia,2023,0.65,0.35,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lombardia,2024,0.66,0.34,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lombardia,2025,0.62,0.38,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lombardia,2026,0.63,0.37,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Bolzano,2019,0.67,0.33,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Bolzano,2021,0.55,0.45,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Bolzano,2022,0.54,0.46,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Bolzano,2023,0.56,0.44,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Bolzano,2024,0.54,0.46,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Bolzano,2025,0.5,0.5,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Bolzano,2026,0.49,0.51,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Trento,2019,0.81,0.19,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Trento,2021,0.73,0.27,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Trento,2022,0.73,0.27,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Trento,2023,0.72,0.28,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Trento,2024,0.72,0.28,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Trento,2025,0.64,0.36,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Trento,2026,0.64,0.36,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Veneto,2019,0.77,0.23,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Veneto,2021,0.66,0.34,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Veneto,2022,0.67,0.33,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Veneto,2023,0.67,0.33,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Veneto,2024,0.68,0.32,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Veneto,2025,0.63,0.37,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Veneto,2026,0.65,0.35,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Friuli-Venezia Giulia,2019,0.77,0.23,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Friuli-Venezia Giulia,2021,0.67,0.33,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Friuli-Venezia Giulia,2022,0.68,0.32,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Friuli-Venezia Giulia,2023,0.67,0.33,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Friuli-Venezia Giulia,2024,0.68,0.32,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Friuli-Venezia Giulia,2025,0.63,0.37,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Friuli-Venezia Giulia,2026,0.64,0.36,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Emilia-Romagna,2019,0.72,0.28,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Emilia-Romagna,2021,0.6,0.4,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Emilia-Romagna,2022,0.61,0.39,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Emilia-Romagna,2023,0.62,0.38,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Emilia-Romagna,2024,0.62,0.38,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Emilia-Romagna,2025,0.58,0.42,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Emilia-Romagna,2026,0.59,0.41,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Toscana,2019,0.65,0.35,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Toscana,2021,0.54,0.46,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Toscana,2022,0.54,0.46,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Toscana,2023,0.54,0.46,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Toscana,2024,0.56,0.44,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Toscana,2025,0.5,0.5,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Toscana,2026,0.53,0.47,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Umbria,2019,0.63,0.37,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Umbria,2021,0.5,0.5,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Umbria,2022,0.53,0.47,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Umbria,2023,0.54,0.46,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Umbria,2024,0.55,0.45,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Umbria,2025,0.5,0.5,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Umbria,2026,0.52,0.48,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Marche,2019,0.66,0.34,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Marche,2021,0.53,0.47,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Marche,2022,0.54,0.46,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Marche,2023,0.55,0.45,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Marche,2024,0.56,0.44,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Marche,2025,0.51,0.49,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Marche,2026,0.53,0.47,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lazio,2019,0.53,0.47,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lazio,2021,0.43,0.57,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lazio,2022,0.43,0.57,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lazio,2023,0.44,0.56,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lazio,2024,0.46,0.54,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lazio,2025,0.41,0.59,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Lazio,2026,0.46,0.54,False
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Abruzzo,2019,0.55,0.45,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Abruzzo,2021,0.45,0.55,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Abruzzo,2022,0.48,0.52,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Abruzzo,2023,0.48,0.52,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Abruzzo,2024,0.5,0.5,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Abruzzo,2025,0.45,0.55,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Abruzzo,2026,0.5,0.5,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Molise,2019,0.57,0.43,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Molise,2021,0.55,0.45,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Molise,2022,0.5,0.5,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Molise,2023,0.49,0.51,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Molise,2024,0.49,0.51,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Molise,2025,0.46,0.54,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Molise,2026,0.45,0.55,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Campania,2019,0.47,0.53,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Campania,2021,0.32,0.68,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Campania,2022,0.32,0.68,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Campania,2023,0.32,0.68,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Campania,2024,0.36,0.64,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Campania,2025,0.37,0.63,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Campania,2026,0.42,0.58,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Puglia,2019,0.54,0.46,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Puglia,2021,0.36,0.64,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Puglia,2022,0.42,0.58,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Puglia,2023,0.44,0.56,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Puglia,2024,0.48,0.52,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Puglia,2025,0.45,0.55,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Puglia,2026,0.5,0.5,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Basilicata,2019,0.54,0.46,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Basilicata,2021,0.42,0.58,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Basilicata,2022,0.44,0.56,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Basilicata,2023,0.46,0.54,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Basilicata,2024,0.5,0.5,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Basilicata,2025,0.47,0.53,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Basilicata,2026,0.48,0.52,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Calabria,2019,0.41,0.59,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Calabria,2021,0.27,0.73,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Calabria,2022,0.31,0.69,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Calabria,2023,0.35,0.65,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Calabria,2024,0.38,0.62,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Calabria,2025,0.41,0.59,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Calabria,2026,0.43,0.57,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sicilia,2019,0.44,0.56,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sicilia,2021,0.33,0.67,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sicilia,2022,0.33,0.67,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sicilia,2023,0.34,0.66,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sicilia,2024,0.39,0.61,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sicilia,2025,0.38,0.62,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sicilia,2026,0.42,0.58,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sardegna,2019,0.41,0.59,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sardegna,2021,0.3,0.7,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sardegna,2022,0.31,0.69,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sardegna,2023,0.31,0.69,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sardegna,2024,0.35,0.65,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sardegna,2025,0.3,0.7,True
+6.2.2.3,Ultimo anno secondaria II grado,Matematica,Sardegna,2026,0.33,0.67,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Valle d'Aosta,2019,0.65,0.35,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Valle d'Aosta,2021,0.66,0.34,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Valle d'Aosta,2022,0.66,0.34,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Valle d'Aosta,2023,0.63,0.37,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Valle d'Aosta,2024,0.65,0.35,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Valle d'Aosta,2025,0.65,0.35,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Valle d'Aosta,2026,0.65,0.35,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Piemonte,2019,0.6,0.4,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Piemonte,2021,0.53,0.47,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Piemonte,2022,0.57,0.43,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Piemonte,2023,0.58,0.42,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Piemonte,2024,0.62,0.38,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Piemonte,2025,0.56,0.44,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Piemonte,2026,0.62,0.38,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Liguria,2019,0.57,0.43,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Liguria,2021,0.53,0.47,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Liguria,2022,0.55,0.45,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Liguria,2023,0.55,0.45,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Liguria,2024,0.59,0.41,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Liguria,2025,0.54,0.46,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Liguria,2026,0.6,0.4,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lombardia,2019,0.68,0.32,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lombardia,2021,0.62,0.38,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lombardia,2022,0.64,0.36,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lombardia,2023,0.66,0.34,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lombardia,2024,0.69,0.31,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lombardia,2025,0.64,0.36,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lombardia,2026,0.69,0.31,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Bolzano,2019,0.68,0.32,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Bolzano,2021,0.64,0.36,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Bolzano,2022,0.67,0.33,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Bolzano,2023,0.67,0.33,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Bolzano,2024,0.66,0.34,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Bolzano,2025,0.67,0.33,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Bolzano,2026,0.63,0.37,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Trento,2019,0.74,0.26,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Trento,2021,0.69,0.31,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Trento,2022,0.66,0.34,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Trento,2023,0.69,0.31,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Trento,2024,0.69,0.31,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Trento,2025,0.63,0.37,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Trento,2026,0.67,0.33,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Veneto,2019,0.67,0.33,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Veneto,2021,0.63,0.37,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Veneto,2022,0.65,0.35,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Veneto,2023,0.67,0.33,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Veneto,2024,0.69,0.31,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Veneto,2025,0.66,0.34,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Veneto,2026,0.7,0.3,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Friuli-Venezia Giulia,2019,0.71,0.29,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Friuli-Venezia Giulia,2021,0.67,0.33,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Friuli-Venezia Giulia,2022,0.67,0.33,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Friuli-Venezia Giulia,2023,0.69,0.31,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Friuli-Venezia Giulia,2024,0.72,0.28,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Friuli-Venezia Giulia,2025,0.68,0.32,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Friuli-Venezia Giulia,2026,0.73,0.27,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Emilia-Romagna,2019,0.63,0.37,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Emilia-Romagna,2021,0.57,0.43,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Emilia-Romagna,2022,0.6,0.4,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Emilia-Romagna,2023,0.63,0.37,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Emilia-Romagna,2024,0.65,0.35,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Emilia-Romagna,2025,0.61,0.39,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Emilia-Romagna,2026,0.67,0.33,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Toscana,2019,0.55,0.45,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Toscana,2021,0.49,0.51,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Toscana,2022,0.51,0.49,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Toscana,2023,0.55,0.45,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Toscana,2024,0.58,0.42,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Toscana,2025,0.51,0.49,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Toscana,2026,0.58,0.42,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Umbria,2019,0.54,0.46,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Umbria,2021,0.47,0.53,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Umbria,2022,0.5,0.5,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Umbria,2023,0.54,0.46,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Umbria,2024,0.57,0.43,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Umbria,2025,0.52,0.48,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Umbria,2026,0.59,0.41,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Marche,2019,0.56,0.44,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Marche,2021,0.51,0.49,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Marche,2022,0.51,0.49,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Marche,2023,0.56,0.44,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Marche,2024,0.58,0.42,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Marche,2025,0.53,0.47,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Marche,2026,0.6,0.4,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lazio,2019,0.51,0.49,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lazio,2021,0.46,0.54,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lazio,2022,0.48,0.52,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lazio,2023,0.51,0.49,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lazio,2024,0.55,0.45,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lazio,2025,0.49,0.51,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Lazio,2026,0.56,0.44,False
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Abruzzo,2019,0.46,0.54,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Abruzzo,2021,0.44,0.56,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Abruzzo,2022,0.46,0.54,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Abruzzo,2023,0.5,0.5,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Abruzzo,2024,0.56,0.44,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Abruzzo,2025,0.5,0.5,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Abruzzo,2026,0.58,0.42,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Molise,2019,0.46,0.54,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Molise,2021,0.5,0.5,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Molise,2022,0.47,0.53,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Molise,2023,0.5,0.5,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Molise,2024,0.54,0.46,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Molise,2025,0.52,0.48,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Molise,2026,0.56,0.44,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Campania,2019,0.47,0.53,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Campania,2021,0.38,0.62,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Campania,2022,0.4,0.6,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Campania,2023,0.44,0.56,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Campania,2024,0.47,0.53,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Campania,2025,0.44,0.56,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Campania,2026,0.54,0.46,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Puglia,2019,0.48,0.52,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Puglia,2021,0.36,0.64,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Puglia,2022,0.44,0.56,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Puglia,2023,0.49,0.51,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Puglia,2024,0.55,0.45,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Puglia,2025,0.51,0.49,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Puglia,2026,0.61,0.39,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Basilicata,2019,0.41,0.59,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Basilicata,2021,0.42,0.58,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Basilicata,2022,0.43,0.57,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Basilicata,2023,0.5,0.5,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Basilicata,2024,0.55,0.45,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Basilicata,2025,0.51,0.49,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Basilicata,2026,0.6,0.4,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Calabria,2019,0.38,0.62,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Calabria,2021,0.31,0.69,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Calabria,2022,0.37,0.63,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Calabria,2023,0.46,0.54,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Calabria,2024,0.5,0.5,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Calabria,2025,0.48,0.52,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Calabria,2026,0.57,0.43,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sicilia,2019,0.42,0.58,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sicilia,2021,0.37,0.63,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sicilia,2022,0.39,0.61,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sicilia,2023,0.43,0.57,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sicilia,2024,0.51,0.49,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sicilia,2025,0.45,0.55,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sicilia,2026,0.55,0.45,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sardegna,2019,0.38,0.62,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sardegna,2021,0.36,0.64,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sardegna,2022,0.37,0.63,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sardegna,2023,0.4,0.6,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sardegna,2024,0.46,0.54,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sardegna,2025,0.41,0.59,True
+6.3.2.3,Ultimo anno secondaria II grado,Inglese Reading (B2),Sardegna,2026,0.48,0.52,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Valle d'Aosta,2019,0.5,0.5,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Valle d'Aosta,2021,0.52,0.48,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Valle d'Aosta,2022,0.6,0.4,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Valle d'Aosta,2023,0.57,0.43,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Valle d'Aosta,2024,0.62,0.38,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Valle d'Aosta,2025,0.65,0.35,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Valle d'Aosta,2026,0.67,0.33,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Piemonte,2019,0.42,0.58,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Piemonte,2021,0.44,0.56,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Piemonte,2022,0.46,0.54,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Piemonte,2023,0.49,0.51,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Piemonte,2024,0.53,0.47,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Piemonte,2025,0.5,0.5,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Piemonte,2026,0.55,0.45,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Liguria,2019,0.39,0.61,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Liguria,2021,0.4,0.6,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Liguria,2022,0.44,0.56,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Liguria,2023,0.45,0.55,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Liguria,2024,0.49,0.51,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Liguria,2025,0.46,0.54,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Liguria,2026,0.5,0.5,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lombardia,2019,0.51,0.49,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lombardia,2021,0.51,0.49,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lombardia,2022,0.54,0.46,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lombardia,2023,0.57,0.43,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lombardia,2024,0.6,0.4,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lombardia,2025,0.58,0.42,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lombardia,2026,0.62,0.38,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Bolzano,2019,0.62,0.38,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Bolzano,2021,0.59,0.41,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Bolzano,2022,0.61,0.39,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Bolzano,2023,0.65,0.35,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Bolzano,2024,0.66,0.34,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Bolzano,2025,0.68,0.32,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Bolzano,2026,0.67,0.33,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Trento,2019,0.62,0.38,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Trento,2021,0.59,0.41,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Trento,2022,0.59,0.41,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Trento,2023,0.63,0.37,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Trento,2024,0.66,0.34,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Trento,2025,0.62,0.38,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Trento,2026,0.66,0.34,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Veneto,2019,0.5,0.5,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Veneto,2021,0.51,0.49,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Veneto,2022,0.54,0.46,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Veneto,2023,0.57,0.43,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Veneto,2024,0.6,0.4,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Veneto,2025,0.59,0.41,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Veneto,2026,0.63,0.37,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Friuli-Venezia Giulia,2019,0.56,0.44,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Friuli-Venezia Giulia,2021,0.54,0.46,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Friuli-Venezia Giulia,2022,0.58,0.42,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Friuli-Venezia Giulia,2023,0.61,0.39,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Friuli-Venezia Giulia,2024,0.64,0.36,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Friuli-Venezia Giulia,2025,0.62,0.38,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Friuli-Venezia Giulia,2026,0.67,0.33,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Emilia-Romagna,2019,0.48,0.52,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Emilia-Romagna,2021,0.47,0.53,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Emilia-Romagna,2022,0.5,0.5,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Emilia-Romagna,2023,0.54,0.46,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Emilia-Romagna,2024,0.56,0.44,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Emilia-Romagna,2025,0.55,0.45,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Emilia-Romagna,2026,0.6,0.4,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Toscana,2019,0.38,0.62,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Toscana,2021,0.38,0.62,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Toscana,2022,0.42,0.58,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Toscana,2023,0.45,0.55,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Toscana,2024,0.48,0.52,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Toscana,2025,0.46,0.54,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Toscana,2026,0.5,0.5,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Umbria,2019,0.34,0.66,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Umbria,2021,0.35,0.65,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Umbria,2022,0.39,0.61,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Umbria,2023,0.42,0.58,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Umbria,2024,0.46,0.54,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Umbria,2025,0.43,0.57,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Umbria,2026,0.47,0.53,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Marche,2019,0.37,0.63,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Marche,2021,0.38,0.62,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Marche,2022,0.4,0.6,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Marche,2023,0.44,0.56,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Marche,2024,0.47,0.53,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Marche,2025,0.45,0.55,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Marche,2026,0.48,0.52,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lazio,2019,0.33,0.67,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lazio,2021,0.34,0.66,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lazio,2022,0.37,0.63,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lazio,2023,0.39,0.61,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lazio,2024,0.43,0.57,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lazio,2025,0.4,0.6,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Lazio,2026,0.45,0.55,False
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Abruzzo,2019,0.26,0.74,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Abruzzo,2021,0.29,0.71,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Abruzzo,2022,0.33,0.67,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Abruzzo,2023,0.36,0.64,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Abruzzo,2024,0.4,0.6,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Abruzzo,2025,0.38,0.62,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Abruzzo,2026,0.42,0.58,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Molise,2019,0.24,0.76,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Molise,2021,0.29,0.71,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Molise,2022,0.31,0.69,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Molise,2023,0.33,0.67,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Molise,2024,0.34,0.66,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Molise,2025,0.35,0.65,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Molise,2026,0.36,0.64,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Campania,2019,0.2,0.8,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Campania,2021,0.19,0.81,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Campania,2022,0.21,0.79,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Campania,2023,0.22,0.78,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Campania,2024,0.26,0.74,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Campania,2025,0.24,0.76,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Campania,2026,0.28,0.72,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Puglia,2019,0.22,0.78,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Puglia,2021,0.23,0.77,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Puglia,2022,0.26,0.74,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Puglia,2023,0.29,0.71,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Puglia,2024,0.33,0.67,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Puglia,2025,0.31,0.69,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Puglia,2026,0.35,0.65,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Basilicata,2019,0.19,0.81,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Basilicata,2021,0.22,0.78,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Basilicata,2022,0.24,0.76,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Basilicata,2023,0.28,0.72,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Basilicata,2024,0.3,0.7,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Basilicata,2025,0.3,0.7,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Basilicata,2026,0.33,0.67,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Calabria,2019,0.15,0.85,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Calabria,2021,0.16,0.84,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Calabria,2022,0.19,0.81,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Calabria,2023,0.21,0.79,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Calabria,2024,0.25,0.75,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Calabria,2025,0.23,0.77,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Calabria,2026,0.25,0.75,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sicilia,2019,0.18,0.82,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sicilia,2021,0.19,0.81,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sicilia,2022,0.21,0.79,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sicilia,2023,0.23,0.77,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sicilia,2024,0.28,0.72,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sicilia,2025,0.26,0.74,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sicilia,2026,0.29,0.71,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sardegna,2019,0.23,0.77,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sardegna,2021,0.25,0.75,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sardegna,2022,0.28,0.72,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sardegna,2023,0.29,0.71,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sardegna,2024,0.35,0.65,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sardegna,2025,0.34,0.66,True
+6.3.2.4,Ultimo anno secondaria II grado,Inglese Listening (B2),Sardegna,2026,0.35,0.65,True

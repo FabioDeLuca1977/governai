@@ -1,0 +1,114 @@
+# Scuola e famiglie: quanto contano il reddito e il titolo di studio dei genitori su risultati, scelte e costi
+
+*Nota di ricerca del 30 novembre 2026 per l'area 05. Bozza scritta da un agente AI, non rivista da una persona. Non rifà 05-C1 (squadre anti-dispersione con tutoraggio di matematica alla primaria), 05-C7 (quota svantaggio con menu di interventi provati), 05-C4 (borse e ITS), 05-C9 (zaino culturale) né 02-C10 (apprendistato e primo lavoro). Dove le azioni candidate si sovrappongono lo dico.*
+
+Script nuovo: `dati/script/05c_scuola_famiglie.py`. Scarica gli indici dei prezzi Eurostat (HICP) e registra a mano le cifre trascritte dai PDF. Serie in `dati/serie/`: `05c_prezzi_scuola.csv` (scaricata), `05c_divari_apprendimenti.csv`, `05c_scelte_abbandono.csv`, `05c_costi_famiglie.csv` e `05c_interventi_valutati.csv` (trascritte). Registro: `_registro_05c.csv`.
+
+Legenda: **[Fatto]** dato ufficiale, testo normativo o risultato pubblicato di uno studio; **[Stima]** calcolo con un'ipotesi dichiarata; **[Valutazione]** giudizio.
+
+Fonti lette in testo integrale: il Rapporto nazionale INVALSI 2025, la sintesi INVALSI di PISA 2025, la nota Paese di PISA 2022 tradotta da INVALSI, l'audizione ISTAT del 7/10/2025, il Profilo dei diplomati AlmaDiploma 2025, i lavori di Carlana e coautori (NBER 35701, *Econometrica* 2022, NBER 32272) e il Tema di discussione 1423 della Banca d'Italia. Le cifre sui costi per le famiglie vengono invece quasi tutte da **articoli di stampa** che citano indagini di associazioni di consumatori: le segno con «stampa».
+
+---
+
+## 1. Risultati: il divario c'è, è nella media OCSE e passa soprattutto tra scuole
+
+- **[Fatto] PISA 2022.** In matematica il quarto di studenti più avvantaggiato supera il quarto più svantaggiato di **85 punti** (media OCSE 93). Il divario è stabile dal 2012. Lo status socio-economico (indice ESCS) spiega il **13%** della variabilità dei risultati (OCSE 15%). L'**11%** degli studenti svantaggiati arriva nel quarto migliore del Paese, cioè è «resiliente» (OCSE 10%). Tra gli studenti migranti il 52% è svantaggiato. A parità di ESCS il loro divario di 30 punti non è più significativo. https://www.invalsi.it/wp-content/uploads/2025/05/countrynote_ITA_translated.pdf
+- **[Fatto] PISA 2025** (sintesi INVALSI, settembre 2026). Il divario tra avvantaggiati e svantaggiati è di **79 punti** in lettura e matematica e di 80 in scienze, oltre un livello di competenza. L'ESCS spiega l'11% della variabilità in matematica e scienze. I resilienti sono il **12,5%** (OCSE 11,9%). In matematica, però, **quasi uno studente svantaggiato su due** resta sotto il livello base. Il quadro è fermo dal 2022. *Avvertenza*: la nota Paese OCSE in inglese dice che per l'Italia gli standard di campionamento non sono stati pienamente rispettati, mentre quella italiana dice il contrario. Va chiarito prima di usare i dati 2025 come riferimento. https://www.invalsi.it/wp-content/uploads/2026/09/PISA_2025_Sintesi-risultati.pdf
+- **[Fatto] INVALSI 2025, il peso della scuola che frequenti.** Nei modelli del Rapporto, a fine III media un ESCS familiare più alto vale **+6,7 punti** in matematica per il singolo studente. Se però è tutta la scuola ad accogliere studenti più avvantaggiati si aggiungono **+10,8 punti**. In italiano i valori sono +2,0 e +10,3. All'ultimo anno delle superiori l'effetto individuale scende a +1,3 punti in matematica, mentre quello della scuola resta a +10,9: dopo la scelta dell'indirizzo, la disuguaglianza passa quasi tutta **tra scuole e indirizzi**. https://invalsi-areaprove.cineca.it/docs/2025/Rilevazioni_Nazionali/Rapporto/Rapporto%20prove%20INVALSI%202025.pdf (par. 3.3.3, 3.4.3, 4.7.3)
+- **[Fatto]** La quota di variabilità dei risultati dovuta alla scuola e alla classe frequentata è del **27%** in matematica in II e V primaria e del 20% in III media. La soglia di accettabilità indicata dall'INVALSI è il 15%. Nel 2025 questi valori sono **più alti** che nel 2023: le classi sono più diverse tra loro. Stesso Rapporto, par. 5.2.
+- **[Fatto]** Il rischio di dispersione implicita (competenze di base molto basse) a fine III media è sceso al **12,3%** (15,1% nel 2019). Tra chi ha un ESCS sotto la media è però **più che doppio** (+7,4 punti). All'ultimo anno delle superiori la dispersione implicita è all'8,7%: 3,9% nei licei, 10,8% nei tecnici, 22,8% nei professionali, quasi doppia nelle famiglie svantaggiate. Stesso Rapporto, par. 5.3.
+- **[Valutazione]** L'Italia non è un caso estremo per il peso della famiglia sui risultati a 15 anni. Il problema specifico italiano è la **separazione per scuole, classi e indirizzi**, che cresce già dalla primaria e poi si cristallizza con la scelta a 13-14 anni.
+
+## 2. La scelta dell'indirizzo: famiglia, voti e consiglio orientativo
+
+- **[Fatto] Chi sceglie il liceo** (AlmaDiploma 2025, diplomati delle scuole aderenti). Lo sceglie il **73,4%** dei figli di laureati, il 47,0% dei figli di diplomati e il **32,5%** di chi ha genitori senza diploma. Hanno almeno un genitore laureato il 74,7% dei diplomati del liceo classico, il 51,6% dei liceali, il 24,2% dei tecnici e il 14,3% dei professionali. A parità di altre condizioni (regressione logistica), avere genitori laureati moltiplica per **oltre tre** la probabilità di andare al liceo. Il voto di III media pesa ancora di più: va al liceo il 13,6% di chi esce con 6 e l'88,1% di chi esce con 10. https://www.almadiploma.it/info/pdf/scuole/profilo2025/02_Profilo-dei-Diplomati-2025.pdf
+- **[Fatto] Il consiglio orientativo non è neutro.** Carlana, Miserocchi e Patacchini (NBER WP 35701, settembre 2026, dati nazionali MIM-INVALSI) mostrano che, tra gli studenti nel 20% migliore in matematica, riceve il consiglio per i licei classico o scientifico il **51%** di quelli di basso status, contro il 62% di quelli di alto status. Il divario è di 16,3 punti. A parità di prove, scuola e caratteristiche resta di **7,8 punti**, e di 4,8 anche a parità di voti dati dai docenti. Nelle vignette con profili identici in cui cambia solo la famiglia, i docenti consigliano i licei impegnativi **6,2 punti meno spesso** (−17%) ai profili di basso status. Inoltre sovrastimano le bocciature dei bravi studenti svantaggiati. Un consiglio per il liceo è associato a 46-62 punti in più di probabilità di iscriversi, e il legame è forte soprattutto per le famiglie di basso status. https://www.nber.org/papers/w35701 (working paper, non ancora pubblicato su rivista)
+- **[Fatto]** Uno studio sperimentale di Brunello, Crocè, Giustinelli e Rocco (IZA DP 17331, 2024) trova lo stesso gradiente nelle aspettative dei docenti sul successo degli studenti nei diversi indirizzi, e mostra che cambia con la personalità del docente. https://docs.iza.org/dp17331.pdf
+- **[Fatto] Studenti immigrati.** Gli immigrati maschi bravi si iscrivono meno ai licei e ai tecnici dei nativi con gli stessi risultati alle prove: il divario arriva a **16 punti** nel quinto migliore e resta anche a parità di istruzione e lavoro dei genitori (Carlana, La Ferrara e Pinotti, *Econometrica* 2022). I docenti di matematica con stereotipi impliciti più forti danno voti più bassi agli immigrati a parità di prova standardizzata (Alesina, Carlana, La Ferrara e Pinotti, *AER* 2024). https://www.econometricsociety.org/doi/10.3982/ECTA17458 ; https://www.aeaweb.org/articles?id=10.1257/aer.20191184
+- **[Fatto] Dopo il diploma.** Si iscrive all'università il **66,4%** dei diplomati dei licei, il 38,6% dei tecnici e il 19,2% dei professionali (MIM, Ufficio statistico 2022, citato in NBER 35701). Intende solo studiare il 73,7% dei figli di laureati, contro il 44,4% dei figli di genitori senza diploma (AlmaDiploma 2025).
+- **[Fatto]** Il D.M. 229 del 14/11/2024 ha introdotto un modello nazionale di consiglio di orientamento. Non prevede di restituire ai docenti dati sugli esiti dei loro consigli passati. https://istruzioneveneto.gov.it/wp-content/uploads/2024/11/m_pi.AOOGABMI.Registro-DecretiR.0000229.14-11-2024.pdf
+- **[Valutazione]** La scelta a 13-14 anni concentra due svantaggi: le famiglie meno istruite si fidano di più del consiglio della scuola, e il consiglio è più prudente proprio con i loro figli bravi. È un punto d'intervento **economico** perché l'informazione esiste già nei dati MIM e INVALSI.
+
+## 3. Abbandono e ritardo
+
+- **[Fatto]** Nel 2024 è uscito presto dalla scuola (18-24 anni, al più la licenza media e fuori dalla formazione) il **22,8%** dei giovani con genitori al più con licenza media. La quota scende al **5,3%** se almeno un genitore è diplomato e all'**1,2%** se è laureato. La media è 9,8% (definizione ISTAT), 24,3% tra gli stranieri. https://www.istat.it/wp-content/uploads/2025/10/Istat-Audizione-poverta-educativa-7-ottobre-2025.pdf
+- **[Fatto]** Il nido segue lo stesso gradiente già prima della scuola: lo frequenta il 49,3% dei figli di laureati e il 22,1% dei figli di genitori con al più l'obbligo (2023/24, stessa audizione).
+- **[Fatto]** Dispersione implicita a fine III media: 32,2% tra chi ha almeno un anno di ritardo, contro l'11,0% di chi è in regola (INVALSI 2025). Il divario di bocciature tra immigrati e nativi bravi si chiude con l'intervento EOP (sezione 5).
+- **Ripetenze per ESCS: non trovate.** Le tavole PISA (Volume II, B1.4.x) e INVALSI non le danno nel testo che ho letto.
+
+## 4. Quanto costa la scuola «gratuita»
+
+- **[Fatto, stampa]** Libri di testo e dizionari per il 2026/27, secondo Federconsumatori: **562 €** in prima media e **805 €** in prima superiore. Con il corredo si arriva a 1.235 e 1.479 €. Le stime includono i testi «consigliati». https://www.open.online/2026/09/02/caro-scuola-2026-corredo-libri-costi-famiglie/
+- **[Fatto]** I tetti di spesa del MIM riguardano solo i testi obbligatori, si adeguano all'inflazione programmata (DM 58/2025) e si riducono del 10% o del 30% con testi digitali o misti. https://mim.gov.it/documents/20182/8782792/m_pi.AOODGOSV.REGISTRO+UFFICIALE%28U%29.0014536.08-04-2025.pdf
+- **[Fatto] Prezzi** (Eurostat HICP, Italia, serie scaricata). Dal 2021 al 2025 i prezzi dei libri di testo sono saliti del **13,2%**, contro il 18,4% dell'indice generale. Cancelleria +21,7%, mense +8,0%. Dal 2015 i libri seguono l'inflazione (+25,1% contro +24,3%).
+- **[Valutazione]** Il «caro libri» viene più dalla quantità adottata, dai testi consigliati e dal corredo che dal prezzo unitario dei libri. Per questo un tetto più basso aiuta poco: per le famiglie povere servono libri **gratuiti o in prestito**.
+- **[Fatto, stampa]** Mensa: in media **85 € al mese** per un figlio all'infanzia o alla primaria (Cittadinanzattiva, VIII indagine, capoluoghi di provincia, famiglia di 3 persone). In Sardegna 61-64 €. https://www.orizzontescuola.it/mense-scolastiche-85-euro-il-costo-medio-al-mese-per-famiglie-3-rispetto-al-2023-indagine-cittadinanzattiva/
+- **[Fatto, stampa]** Le famiglie hanno versato alle scuole statali **224 milioni** di contributi volontari nel 2023, il 17,5% in meno del 2019, con i cali più forti al Sud (dati di bilancio MIM, sezione «Bilanci» di dati.istruzione.it). Le scuole con famiglie più povere raccolgono meno e quindi hanno meno risorse per gite, laboratori e dispositivi. https://www.tecnicadellascuola.it/scuola-in-crisi-crollano-i-contributi-volontari-e-ne-risentono-gli-studenti-piu-fragili-i-dati-del-mim
+- **[Fatto] Aiuti pubblici alle famiglie.**
+  - Fondo per i libri gratuiti o semigratuiti (L. 448/1998, art. 27): **136 milioni** per il 2025/26 (DM 542/2025); circa 139 milioni per il 2026/27 secondo la stampa. Le soglie ISEE le fissano le Regioni (per esempio 13.000 € in Sicilia).
+  - Borse di studio statali per le superiori: **37,7 milioni** nel 2025 (DM 201/2025), da 150 a 500 € per ISEE fino a 15.748,78 €.
+  - Detrazione IRPEF del 19% sulle spese di istruzione: circa **513 milioni** di minor gettito (anno d'imposta 2021, stima UPB via Osservatorio CPI), che comprende anche l'università. Il tetto per alunno è salito da 800 a 1.000 € dal 2025.
+  - Fonti: https://mim.gov.it/documents/20182/8782792/m_pi.AOODPIT.REGISTRO+DECRETI+DIPARTIMENTALI%28R%29.0000542.18-03-2025.pdf ; https://www.unisannio.it/sites/default/files/sito/pagina-base/allegati/DM%20201_31-10-2025-2.pdf ; https://osservatoriocpi.unicatt.it/ocpi-Le%20detrazioni%20fiscali%20per%20spese%20sanitarie.pdf
+- **[Valutazione]** Lo Stato spende per la detrazione circa il triplo di quanto spende per i libri gratuiti e le borse insieme (513 contro circa 174 milioni). La detrazione va a chi ha IRPEF da pagare e spende di più, quindi esclude gli incapienti. È probabilmente regressiva, ma il MEF non pubblica la distribuzione per reddito: da verificare.
+- **[Fatto, stampa] Ripetizioni private.** Le indagini di piattaforme private stimano 400-450 € l'anno per studente, con un 34-50% di studenti che ne fa uso e un mercato da 0,5-1 miliardo, in gran parte non dichiarato. Non c'è un dato ufficiale per reddito. https://www.orizzontescuola.it/ripetizioni-in-italia-la-tariffa-media-e-di-13-euro-allora-per-le-lezioni-di-persona-e-15-euro-online-lindagine/
+
+## 5. Che cosa funziona, con prove e costi
+
+| Intervento | Effetto | Metodo | Costo per studente |
+|---|---|---|---|
+| **TOP**, tutoraggio online di studenti universitari volontari, 3 ore a settimana, scuole medie (Carlana e La Ferrara, *AER* 2025) | **+0,23 DS** in matematica (2020), +0,20 (2022); più ore, più effetto; in gruppo meno | RCT | **circa 50 €** (organizzazione e supporto pedagogico, 2020) |
+| **EOP**, orientamento con psicologi (13 incontri, 2 con i genitori) e tutoraggio per immigrati bravi in II-III media (*Econometrica* 2022) | maschi: **+8/9 punti** di iscrizione a licei e tecnici (base 67%), divario con i nativi chiuso, bocciature ridotte, +0,19 DS in matematica; ricadute positive sui compagni immigrati | RCT in 5 città del Nord | non pubblicato; rendimento sociale stimato 6,6-8,8% |
+| **Ritorno ai docenti dei dati** sui consigli passati e sugli esiti dei loro ex studenti (NBER 35701) | nei docenti con grandi divari, il divario di consiglio tra bravi studenti di basso e alto status scende da **15,6 a 1,5 punti**; iscrizioni dei maschi bravi di basso status ai licei impegnativi **+12,9/+15,9 punti**; nessun danno sui risultati del primo anno | RCT, 1.104 docenti in 221 scuole | basso: un rapporto personalizzato per docente da dati già esistenti (non quantificato) |
+| Mostrare ai docenti il proprio test di stereotipo implicito prima dei voti (*AER* 2024) | divario di voto nativi-immigrati ridotto (−27% secondo la sintesi Harvard CID, da verificare) | esperimento | trascurabile |
+| **Tempo pieno** alla primaria (Banca d'Italia TD 1423) | +0,05 DS in matematica in II e V, **svanisce in III media**; madri **+2,2 punti** di occupazione; le famiglie svantaggiate lo chiedono e lo ottengono meno | variabili strumentali | alto (organico e mensa) |
+| Informazioni su costi e rendimenti dell'università all'ultimo anno (Abbiati, Argentin, Barone e Schizzerotto) | corregge le percezioni ma **non aumenta** le iscrizioni; i figli di genitori poco istruiti scelgono corsi più brevi | RCT, oltre 9.000 studenti | basso |
+| Tutoraggio 2 a 1 ad alta intensità in orario scolastico (Saga, Chicago; *AER* 2023) | **+0,18/0,40 DS** in matematica | due RCT | 3.500-4.300 $ l'anno |
+
+Fonti: https://www.nber.org/papers/w32272 ; https://www.econometricsociety.org/doi/10.3982/ECTA17458 ; https://www.nber.org/papers/w35701 ; https://www.bancaditalia.it/pubblicazioni/temi-discussione/2023/2023-1423/index.html ; https://irvapp.fbk.eu/publications/detail/information-matters-but-it-is-not-enough-a-field-experiment-on-the-causal-effect-of-information-barriers-for-participation-in-higher-education/ ; https://www.nber.org/papers/w28531
+
+- **[Fatto] PNRR contro la dispersione.** I DM 170/2022 e 19/2024 hanno distribuito circa **1,25 miliardi**, prima alle scuole più fragili e poi a tutte. Agenda Sud (DM 176/2023) ha dato circa 34 milioni a 245 scuole del Mezzogiorno. Non ho trovato una **valutazione controfattuale**. Maria Prodi (lavoce.info, 21/11/2025) nota che l'abbandono esplicito scende, ma gli apprendimenti INVALSI alle superiori non migliorano. https://astrid-online.it/static/upload/protected/mari/maria-prodi-21-11-25.pdf
+- **[Valutazione]** Gli interventi che cambiano le **scelte** dei bravi studenti svantaggiati costano poco e hanno effetti grandi (EOP, ritorno dei dati ai docenti). Il tutoraggio con studenti universitari offre il miglior rapporto tra effetto e costo che ho trovato sugli apprendimenti. Il tempo pieno e le campagne di sola informazione rendono poco sugli apprendimenti.
+
+## 6. Che cosa i dati non dicono
+
+- **Risultati per quartile ESCS.** Il Rapporto INVALSI 2025 dà i risultati di italiano e matematica per quartile ESCS solo in **grafici**, non in tabelle. Ho trascritto i coefficienti dei modelli e le quote scritte nel testo. Le tabelle per quartile andrebbero chieste al Servizio statistico INVALSI o ricavate dai microdati.
+- **Ripetenze per titolo di studio dei genitori**: non trovate in forma ufficiale.
+- **AlmaDiploma** copre solo le scuole aderenti, non è un campione nazionale. La sua quota di figli di laureati (38,2%) è probabilmente più alta di quella della popolazione.
+- **NBER 35701** è un working paper non ancora rivisto da una rivista. Le cifre vanno ricontrollate alla pubblicazione.
+- **PISA 2025**: le due note OCSE (inglese e italiana) si contraddicono sul rispetto degli standard di campionamento per l'Italia.
+- **Spesa delle famiglie per reddito.** Non ho trovato una tavola ISTAT sulla spesa per libri, mense, gite e ripetizioni per quinto di reddito. Le cifre su libri e corredo sono stime di associazioni di consumatori e includono i testi consigliati. Quelle sulle ripetizioni vengono da piattaforme private con campioni autoselezionati.
+- **Contributi volontari per scuola.** Il dato di 224 milioni l'ho letto solo sulla stampa. I bilanci MIM in dati aperti permetterebbero di legarli all'ESCS di scuola: è il prossimo passo.
+- **Detrazione per istruzione**: manca la distribuzione per reddito, e il dato di costo (2021) non distingue scuola e università.
+- **Costo dell'EOP** per studente: non pubblicato. Le stime qui sotto sono ordini di grandezza.
+- **Gite e dispositivi**: nessun dato nazionale sulla spesa delle famiglie né su chi rinuncia alle gite per costo.
+- **Effetti dei libri gratuiti** sugli apprendimenti: non ho trovato valutazioni causali. È una misura di equità dei costi, non di apprendimento.
+
+## 7. Azioni candidate (ordini di grandezza)
+
+Numeri di base, da verificare sui dati MIM: una coorte di circa **540.000** alunni per anno di corso (circa 7 milioni di studenti su 13 anni); circa **4,2 milioni** di studenti nella secondaria di I e II grado.
+
+**A. «Consiglio con i dati»: restituire ai docenti gli esiti dei loro consigli orientativi.** Ogni anno il MIM e l'INVALSI mandano a ogni consiglio di classe di III media un rapporto con le scelte e gli esiti al primo e secondo anno delle superiori dei loro ex studenti. Il rapporto mostra il divario di consiglio per status a parità di risultati e i tassi reali di successo nei licei dei bravi studenti svantaggiati. Il modello nazionale del D.M. 229/2024 si aggiorna per riportare le prove INVALSI accanto al consiglio. Si comincia con un RCT a scaglioni per misurare l'effetto su scala nazionale.
+- *Costo* **[Stima]**: 3-5 milioni una tantum per il sistema di dati, poi 2-4 milioni l'anno: **meno di 0,01 miliardi**.
+- *Effetto atteso*: dall'RCT, divario dimezzato o annullato nei docenti con grandi divari.
+- *Sovrapposizioni*: nessuna con le schede esistenti; affine a 05-C6 (strumenti per chi insegna). Si può aggiungere una formazione breve sugli stereotipi, con il test personale facoltativo (Alesina e altri).
+
+**B. «Talenti senza rete»: orientamento e tutoraggio per i bravi studenti svantaggiati in II e III media.** È il modello EOP esteso dagli immigrati a tutti gli studenti del quarto ESCS più basso con buoni risultati INVALSI in V primaria. Prevede 13 incontri con orientatori psicologi, di cui 2 con i genitori, e un tutoraggio leggero.
+- *Platea* **[Stima]**: circa 135.000 alunni a coorte nel quarto ESCS basso, di cui circa il 40% con buoni risultati, cioè circa **50.000 l'anno**.
+- *Costo* **[Stima]**: 600-1.000 € per studente → **0,03-0,05 miliardi l'anno**. Pilota con RCT in 3 Regioni: circa 5 milioni.
+- *Sovrapposizioni*: diversa da 05-C1, che lavora sulle scuole a rischio di abbandono, e da 05-C4, che riguarda il post-diploma. Può entrare nel menu di 05-C7.
+
+**C. Tutoraggio online di studenti universitari, riconosciuto con crediti formativi (modello TOP), per le scuole medie.** Gli atenei riconoscono crediti agli studenti tutor (tipicamente di area educativa e STEM). Il MIM finanzia il coordinamento pedagogico e l'abbinamento con gli alunni di basso ESCS e risultati fragili, a 3 ore a settimana individuali.
+- *Costo* **[Stima]**: 100-200 € per alunno (TOP costava circa 50 € nel 2020 con volontari; si aggiungono coordinatori pagati, formazione e dispositivi). Per 100.000 alunni l'anno: **0,01-0,02 miliardi**.
+- *Sovrapposizioni*: forte con 05-C1 (tutoraggio intensivo di matematica alla primaria) e con il menu di 05-C7 (tutoraggio in piccoli gruppi). **Proposta**: inserirlo come canale di erogazione a basso costo dentro 05-C7, esteso alle medie, più che come scheda a sé.
+
+**D. «Scuola senza costi nascosti»: libri in comodato gratuito e mensa gratuita per ISEE basso.**
+- *Libri*: libri gratuiti o in comodato d'uso nella secondaria per gli studenti con ISEE fino a circa 15.700 €.
+  - *Platea* **[Stima]**: circa il 30% degli studenti, cioè circa 1,25 milioni.
+  - *Costo* **[Stima]**: circa 300 € l'anno in media su tutti gli anni di corso, cioè circa 0,38 miliardi lordi; meno i 136 milioni dell'art. 27 e i 38 milioni delle borse, restano **circa 0,2 miliardi netti**. Con un vero comodato, in cui le scuole comprano e riusano i libri per 3-4 anni, il costo scende a **circa 0,1 miliardi**.
+- *Mensa*: gratuita alla primaria per ISEE basso.
+  - *Costo* **[Stima]**: circa il 20% di circa 1,2 milioni di alunni che usano la mensa × circa 650 € l'anno = **circa 0,15 miliardi lordi**, meno le riduzioni che i Comuni già applicano (non quantificate).
+- *Prove*: deboli sugli apprendimenti; la ragione è l'equità dei costi. Per il tempo pieno c'è un effetto sul lavoro delle madri.
+- *Copertura possibile*: una revisione della detrazione del 19% sulle spese di istruzione (circa 0,5 miliardi). **È una scelta politica**: va decisa con l'agente coperture e serve prima la distribuzione per reddito.
+- *Sovrapposizioni*: 05-C9 (tariffa sociale per la cultura, stessa logica ISEE); 05-C5 (scuole aperte).
+
+**Che cosa non fare** **[Valutazione]**: campagne di sola informazione sull'università (prove nulle sulle iscrizioni) e altri fondi a pioggia contro la dispersione senza valutazione (il PNRR non ne ha prodotta una).

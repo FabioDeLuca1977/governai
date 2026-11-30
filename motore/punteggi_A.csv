@@ -1039,3 +1039,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 02-C11,EQU,1,2,2,M,no,"Mirata a giovani straniere, genitori soli e NEET più svantaggiati che Garanzia Giovani non raggiungeva; esclusi gli stranieri irregolari"
 02-C11,SIC,0,0,0,M,no,"Dati minimi: solo segnale di inattività e recapiti per dodici mesi, niente salute o prestazioni, niente AI; nessun rischio di schedatura rilevante"
 02-C11,CIT,1,1,2,M,no,"Servizio civile più grande, tramite il Fondo nazionale, coinvolge i giovani nella comunità e valorizza il terzo settore"
+05-C11,RIS,1,2,2,M,no,"Diritto all'inclusione degli alunni con disabilità (artt. 3, 34, 38 Cost.): docenti specializzati, continuità per il ciclo e assistenti garantiti"
+05-C11,FID,0,1,1,M,no,Posti ricorrenti in organico e assistenti come livello essenziale; copertura scritta per legge anno per anno con sostegno dovuto sempre garantito
+05-C11,INN,0,0,0,A,no,Nessun effetto rilevante sull'innovazione
+05-C11,BEN,1,1,1,M,no,Più benessere per alunni con disabilità e famiglie; meno precarietà per gli insegnanti di sostegno
+05-C11,APC,1,2,2,M,no,"Specializzazione e continuità didattica migliorano apprendimenti e inclusione; pochi specializzati disponibili nel breve, soprattutto al Nord"
+05-C11,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+05-C11,FUT,0,0,0,M,no,"Spesa permanente pagata con posti liberati dal calo degli alunni e fondo speciale, non in deficit; si rinuncia al dividendo demografico per il debito"
+05-C11,EQU,1,2,2,M,no,"Riduce i divari tra Regioni negli assistenti (da 2,3 a 9,3 alunni ciascuno) e protegge gli alunni più fragili"
+05-C11,SIC,0,0,0,A,no,Nessun effetto su sicurezza o sorveglianza
+05-C11,CIT,0,1,1,B,no,Famiglie possono chiedere la continuità; collegamento al progetto di vita rafforza autonomia e partecipazione
+05-C12,RIS,1,1,2,M,no,"Italiano L2 come diritto, orientamento senza pregiudizi, classi miste senza criterio di origine e decise dal consiglio di istituto"
+05-C12,FID,0,1,1,M,no,INVALSI pubblica la variabilità tra classi; dati sui consigli orientativi aggregati e mai usati per valutare gli insegnanti; copertura scritta per legge
+05-C12,INN,0,0,1,B,no,Uso dei dati sugli esiti per migliorare l'orientamento; innovazione modesta
+05-C12,BEN,0,1,2,M,no,"Mensa gratuita come livello essenziale e tempo pieno su richiesta aiutano nutrizione dei bambini e lavoro delle madri, soprattutto al Sud"
+05-C12,APC,1,2,2,M,no,"Tempo pieno garantito, classi eterogenee, italiano L2, tutoraggio e libri gratuiti alzano le competenze di chi parte svantaggiato"
+05-C12,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+05-C12,FUT,0,1,1,M,no,"Posti liberati dal calo degli alunni per legge e fondo speciale, interventi ridotti se la copertura rende meno; capitale umano e lavoro delle madri aiutano la demografia"
+05-C12,EQU,1,2,2,M,no,"Mirata a Sud, famiglie con ISEE basso e alunni stranieri, con rimborso pieno ai Comuni: riduce il peso della classe e del reddito sui risultati"
+05-C12,SIC,0,0,0,A,no,Nessun effetto su sicurezza o sorveglianza
+05-C12,CIT,0,1,1,B,no,Integrazione linguistica e classi miste favoriscono coesione e partecipazione dei nuovi cittadini

@@ -1515,6 +1515,46 @@ proposte:
       giudizio: neutra
       perche: La proposta non orienta la ricerca applicata verso obiettivi ambientali.
     compromesso: Spesa piccola e temporanea; ne beneficiano le piccole imprese che comprano ricerca, mentre i centri senza clienti perdono sostegno e il loro personale può restare senza lavoro.
+  05-C11:
+    keynesiana:
+      giudizio: con riserve
+      perche: Stabilizzare il personale dà certezza di reddito a decine di migliaia di insegnanti, ma la spesa è in gran parte già pagata ai supplenti e l'effetto sulla domanda è piccolo.
+    austriaca:
+      giudizio: con riserve
+      perche: Pagarlo con meno posti comuni, senza nuove tasse, è corretto; ma un diritto generale all'assistente e la continuità per legge irrigidiscono la gestione delle scuole.
+    istituzionale:
+      giudizio: favorevole
+      perche: Trasforma una spesa ricorrente gestita in emergenza in posti stabili e in un diritto con standard nazionali, riducendo le differenze tra Regioni.
+    comportamentale:
+      giudizio: favorevole
+      perche: La continuità con lo stesso adulto conta molto per gli alunni con disabilità; la specializzazione pagata elimina la barriera per chi già lavora.
+    schumpeteriana:
+      giudizio: neutra
+      perche: La proposta riguarda l'inclusione scolastica, con legami deboli con innovazione e produttività.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta non riguarda l'uso delle risorse naturali.
+    compromesso: Lo Stato spende 0,65 miliardi l'anno riusando i posti che il calo degli alunni libera; ne beneficiano gli alunni con disabilità e le loro famiglie, con il rischio che la copertura si riduca se una legge futura taglia prima quei posti.
+  05-C12:
+    keynesiana:
+      giudizio: favorevole
+      perche: Il tempo pieno libera il lavoro delle madri, soprattutto al Sud, e libri e mensa gratis sostengono il reddito delle famiglie che spendono quasi tutto.
+    austriaca:
+      giudizio: con riserve
+      perche: Libri e mensa per chi ha poco e una detrazione più bassa per i redditi alti sono mirati; ma tempo pieno obbligatorio per provincia e criteri nazionali per le classi tolgono scelta a scuole e famiglie.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un livello minimo di servizio in ogni provincia e dati sui consigli orientativi correggono differenze che oggi dipendono dal territorio e dalla classe, non dal merito.
+    comportamentale:
+      giudizio: favorevole
+      perche: Mostrare agli insegnanti gli esiti dei loro consigli riduce i pregiudizi inconsapevoli, come mostrano studi italiani controllati; l'orientamento aiuta chi non ha una famiglia che lo guida.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Ragazzi bravi che oggi non arrivano al liceo o all'università sono talento perso per l'innovazione; recuperarli amplia la base di competenze del Paese.
+    ecologica:
+      giudizio: neutra
+      perche: L'effetto ambientale è marginale, salvo le mense, che possono servire cibo locale e di stagione.
+    compromesso: Lo Stato spende 0,85 miliardi l'anno riusando i posti che il calo degli alunni libera e riducendo una detrazione per i redditi alti; ne beneficiano i bambini del Sud, le famiglie con poco e le madri che lavorano, con il rischio di tempi lunghi per costruire le mense.
   04-P7:
     keynesiana:
       giudizio: favorevole
