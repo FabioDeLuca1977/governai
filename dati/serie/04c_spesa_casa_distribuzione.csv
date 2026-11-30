@@ -1,0 +1,14 @@
+voce,tipo,costo_2026_mln,quota_40pct_piu_poveri,quota_40_80,quota_20pct_piu_ricchi,metodo,mln_al_40pct_piu_poveri,mln_al_20pct_piu_ricchi
+Bonus edilizi IRPEF (tutte le detrazioni per lavori sulla casa),spesa fiscale,37970.8,5.6,29.9,64.5,"come le detrazioni edilizie dichiarate nel 2024 (sez. III-A, III-C e IV del quadro RP); i crediti ceduti non sono osservati",2126.0,24491.0
+Esenzione IMU sull'abitazione principale,spesa fiscale,5602.0,20.5,40.5,39.0,come la rendita dell'abitazione principale dedotta in dichiarazione (proxy del valore catastale),1148.0,2185.0
+Deduzione della rendita dell'abitazione principale (IRPEF),spesa fiscale,3762.8,10.0,38.7,51.3,rendita dedotta per aliquota marginale stimata della classe,376.0,1930.0
+Cedolare secca sugli affitti,spesa fiscale,3353.9,1.8,11.6,86.6,base della cedolare per (aliquota marginale stimata meno 21%); ignora la quota al 10% del canone concordato,60.0,2904.0
+Registro al 2% e catastale fissa sulla prima casa,spesa fiscale,3073.2,11.1,49.6,39.3,nessun dato per reddito: si usa la distribuzione degli interessi sul mutuo (ipotesi debole),341.0,1208.0
+Detrazione interessi del mutuo sull'abitazione principale,spesa fiscale,1380.7,11.1,49.6,39.3,interessi dichiarati (detrazione 19%),153.0,543.0
+"Detrazioni per l'affitto dell'abitazione principale (inquilini, giovani, studenti fuori sede esclusi)",spesa fiscale,347.5,41.2,57.3,1.5,detrazioni sez. V del quadro RP (comprende l'affitto di terreni agricoli),143.0,5.0
+Fondo inquilini morosi incolpevoli (2026),spesa diretta,22.0,90.0,10.0,0.0,"ipotesi: accesso con ISEE basso, 90% al 40% più povero",20.0,0.0
+Fondo sostegno affitto L. 431/1998 (2026),spesa diretta,0.0,90.0,10.0,0.0,"ipotesi: accesso con ISEE basso, 90% al 40% più povero",0.0,0.0
+Fondo per genitori separati o divorziati in affitto (2026),spesa diretta,20.0,90.0,10.0,0.0,"ipotesi: accesso con ISEE basso, 90% al 40% più povero",18.0,0.0
+Totale spese fiscali per la casa,totale,55490.9,7.8,32.2,59.9,media ponderata per il costo,4328.0,33239.0
+Totale senza bonus edilizi,totale,17520.1,12.7,37.2,50.1,media ponderata per il costo,2225.0,8778.0
+Totale con i fondi diretti,totale,55532.9,7.9,32.2,59.9,media ponderata per il costo,4387.0,33264.0

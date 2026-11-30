@@ -1079,3 +1079,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 01-P28,EQU,1,2,2,M,no,"Riduce i divari territoriali nei tempi e nell'IMU riscossa, corregge rendite che favoriscono i centri rispetto alle periferie"
 01-P28,SIC,0,0,0,A,no,Misure cautelari sulle società solo con segnali documentati e garanzie dello Statuto; nessun effetto sulla sicurezza
 01-P28,CIT,1,1,1,M,no,Invito all'adempimento spontaneo prima dell'accertamento e conto del fisco locale in chiaro favoriscono la lealtà fiscale
+04-P10,RIS,1,2,2,M,no,"Casa come condizione di dignità per chi paga troppo o non ha garanti; limiti agli affitti brevi proporzionati, motivati e a tempo per i proprietari"
+04-P10,FID,1,1,1,M,no,"Mappa ufficiale canone-reddito, elenco dei Comuni aggiornato con i dati, contributo solo con contratto registrato"
+04-P10,INN,0,0,0,A,no,Nessun effetto rilevante sull'innovazione
+04-P10,BEN,1,2,2,M,no,"Contributo a circa 770.000 famiglie e sfratti prevenuti; rischio che una parte vada nei canoni, limitato dal tetto per zona"
+04-P10,APC,0,0,0,M,no,"Garanzia per gli studenti fuori sede, effetto marginale su istruzione e cultura"
+04-P10,BPA,0,1,1,M,no,Limiti agli affitti brevi dove svuotano i quartieri tengono i residenti nei centri storici; gestori turistici perdono
+04-P10,FUT,0,0,1,M,no,"Giovani più autonomi; 1,45 mld permanenti con SF28 che matura lentamente e fondo speciale nei primi anni"
+04-P10,EQU,1,2,2,M,no,"Sposta la spesa pubblica per la casa verso i due quinti più poveri, oggi all'8% contro il 60% al quinto più ricco"
+04-P10,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+04-P10,CIT,0,1,1,M,no,Contratti registrati premiati e Comuni che governano gli affitti brevi con i dati; responsabilità locale
+04-P11,RIS,1,2,2,M,no,"Contrasta la discriminazione per origine, aiuta donne che escono dalla violenza e chi vive in ghetti e campi, mai sgomberi senza alternativa"
+04-P11,FID,0,1,1,M,no,Test pubblici per città e piattaforma rendono visibile la discriminazione; risultati solo aggregati
+04-P11,INN,0,0,0,A,no,Nessun effetto rilevante sull'innovazione
+04-P11,BEN,1,1,2,M,no,"Ascensori per anziani e disabili ai piani alti, casa per le donne e per i braccianti; quote riservate tolgono posti ad altri in graduatoria"
+04-P11,APC,0,1,1,M,no,Posti letto per studenti a canone ridotto per 15 anni e alloggi per insegnanti neoassunti nelle città care
+04-P11,BPA,0,1,1,M,no,"Case vuote delle aree interne usate per medici, insegnanti e anziani: territori più vivi"
+04-P11,FUT,0,0,1,M,no,Servizi che restano nelle aree interne e costi modesti; foresterie da finanziare con fondi PNRR non spesi
+04-P11,EQU,1,2,2,M,no,"Mirata su stranieri, donne, braccianti, anziani e disabili; contributo ascensori legato all'ISEE al posto di un bonus per tutti"
+04-P11,SIC,1,1,1,M,no,Più case rifugio e uscita sicura dalla violenza; alloggi per forze di polizia nelle città care
+04-P11,CIT,0,0,1,M,no,Uscita dai campi con accompagnamento e imprese agricole che contribuiscono: integrazione e reciprocità

@@ -486,3 +486,164 @@ Serie in `dati/serie/04_*.csv` (Eurostat `ilc_lvho07c`, `road_eqs_carhab`, `env_
 ### Fonti dei dati usati
 
 Vedi `benchmark/logistica_green.md` per l'elenco completo con link. Principali: Eurostat `tran_hv_frmod` (2024); ISPRA, *Le emissioni nazionali di gas serra – Settore Trasporti 2024* (2026); Fermerci/RFI via Shipping Italy e Teleborsa (2026, fonte di settore); decreto MIT 30 maggio 2025 (risorse autotrasporto); ICCT e UNRAE (immatricolazioni 2025-26); Clean Cities Campaign (Paesi Bassi, 2025); regolamento (UE) 2023/1804 (AFIR); direttiva (UE) 2022/362 (Eurovignetta).
+
+---
+
+## 04-P10 — Affitto che si può pagare: un contributo vero a chi è in affitto e ha poco, garanzia pubblica per chi non ha garanti, affitti brevi con un limite dove svuotano i quartieri
+
+*Aggiunta il 30 novembre 2026 dopo la ricerca sull'equità della casa (`benchmark/casa_equita.md`, con `benchmark/casa_territori.md`, `casa_redditi.md`, `casa_gruppi.md`; dati `dati/serie/04b_*`, `04c_*`, `04d_*`). Scelte politiche di chi guida il progetto: aiutare chi è in affitto con un contributo nazionale pagato dall'INPS, mirato a chi ha meno; pagarlo rendendo i bonus edilizi più bassi per i redditi alti (copertura SF28); permettere ai Comuni di limitare gli affitti brevi dove superano una soglia nel quartiere; per i giovani puntare sull'affitto. Complementare a 04-P2, che aumenta l'offerta di case a canone sociale, e a 02-C7, che risponde alla grave marginalità.*
+
+**Problema in un dato.**
+- **A chi vanno i soldi pubblici per la casa.** Lo Stato spende per la casa circa 55 miliardi l'anno in agevolazioni fiscali: il 60% va al 20% più ricco dei contribuenti, l'8% al 40% più povero (stima GovernAI sul Rapporto spese fiscali 2025 e sulle dichiarazioni 2024). Agli inquilini con poco va quasi nulla: il fondo per l'affitto (L. 431/1998, art. 11) aveva 330 milioni nel 2022 ed è a zero dal 2023.
+- **Chi non ce la fa.** Circa 527.000 famiglie del quinto più povero pagano di solo affitto più del 40% del reddito (Banca d'Italia, indagine sui bilanci delle famiglie 2022). Nel 2025 gli sfratti emessi sono stati 37.122, il 72% per morosità.
+- **Le città.** Un appartamento di 60 m² costa il 48% del reddito mediano a Milano, il 41% a Firenze, il 40% a Roma, il 37% a Bologna (OMI e MEF, 2025). Dal 2016 gli affitti sono saliti del 29-54% nelle grandi città, i redditi del 18-23%.
+- **Affitti brevi.** Nei centri di Firenze e Venezia le case intere in affitto breve sono il 76-77% degli annunci della città (Inside Airbnb, fonte non ufficiale).
+- **Chi non ha garanti.** Il 51% dei 25-34enni vive con i genitori (UE 30%). Chi non ha una famiglia che garantisce spesso non trova casa: il deposito di più mensilità e la fideiussione lo escludono.
+
+**Soluzione.** Cinque interventi: un contributo nazionale all'affitto per chi ha poco, una garanzia pubblica per chi non ha garanti, un fondo stabile contro gli sfratti, limiti agli affitti brevi dove svuotano i quartieri e una mappa ufficiale di quanto costa abitare.
+1. **Contributo all'affitto nazionale.** Le famiglie in affitto con ISEE basso ricevono dall'INPS, senza bandi comunali, un contributo che paga la parte del canone oltre il 35% del reddito, fino a 2.400 euro l'anno. Vale solo per contratti registrati. Il contributo è pieno con il canone concordato o sotto un tetto per zona OMI, ridotto negli altri casi, così che non faccia solo salire gli affitti: in Francia ogni euro di aiuto ha alzato gli affitti di circa 78 centesimi (Fack, 2006). Dal contributo si toglie la quota affitto già pagata con l'Assegno di inclusione.
+2. **Garanzia pubblica sull'affitto.** Per under 35, studenti fuori sede, lavoratori a termine o stagionali e chi si è appena trasferito senza un garante, lo Stato garantisce gratuitamente il proprietario per 12 mesi di canone e i danni, al posto della fideiussione e dei depositi di più mensilità. Il modello è Visale in Francia.
+3. **Prima della porta.** Il fondo per la morosità incolpevole diventa stabile a 100 milioni l'anno. La prefettura segnala ai servizi sociali ogni sfratto per morosità prima dell'esecuzione, per cercare una casa prima dello sgombero.
+4. **Affitti brevi con un limite dove svuotano i quartieri.** Dove le case intere in affitto breve superano il 5% delle abitazioni della zona OMI, con i dati del codice identificativo nazionale, il Comune può chiedere un'autorizzazione per le case intere che non sono la residenza del proprietario o fissare un tetto di notti. Sotto la soglia non cambia nulla.
+5. **Mappa ufficiale della casa accessibile.** Ogni anno MEF-OMI e ISTAT pubblicano, per Comune e zona OMI, il rapporto tra canone e reddito. Ogni tre anni l'elenco dei Comuni ad alta tensione abitativa, fermo al 2003, viene rifatto con una soglia basata sui dati.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Contributo all'affitto oltre il 35% del reddito per i due quinti più poveri + garanzia pubblica + fondo morosità a 100 milioni + affitti brevi con soglia + mappa | 0,05 / 0,70 / 1,45 → 1,45 (2029) | 1 | SPESE_FISCALI 1,45 |
+| ESSENZIALE | Contributo che cresce con la copertura: prima per chi paga oltre il 50% del reddito, poi oltre il 40% entro il 2033 + garanzia pubblica + fondo morosità + affitti brevi con soglia + mappa | 0,03 / 0,20 / 0,40 → 1,05 (2033) | 0,7 | SPESE_FISCALI 1,05 |
+| PILOTA | Contributo in 10 città sopra soglia con valutazione + garanzia pubblica + affitti brevi con soglia + mappa | 0,03 / 0,15 / 0,20 → 0,20 (2028) | 0,2 | SPESE_FISCALI 0,20 |
+| ZERO | Affitti brevi con soglia, mappa ufficiale e nuovo elenco dei Comuni ad alta tensione abitativa, segnalazione degli sfratti ai servizi sociali | 0,003 / 0,003 / 0,003 → 0,003 | 0,15 | RIALLOCAZIONE 0,003 |
+
+**Costi stimati da GovernAI:**
+- contributo all'affitto 1,1-1,3 miliardi, per circa 770.000 famiglie con 1.400 euro medi, sui microdati della Banca d'Italia; 0,85-1,0 con la soglia del 40%;
+- garanzia pubblica 0,03-0,06 miliardi, per 100.000 garanzie con il 5-8% di sinistri;
+- fondo morosità 0,08 miliardi in più dei 22 milioni attuali;
+- mappa e controlli 2-5 milioni.
+
+Il contributo costa meno se si toglie per intero la quota affitto dell'Assegno di inclusione e se è attiva 04-P2, che dà un'integrazione del canone a chi è nelle agenzie sociali.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 2, 3 e 47 della Costituzione, la presente legge sostiene l'accesso all'abitazione in locazione delle famiglie con redditi bassi e di chi non dispone di garanzie familiari, e consente ai Comuni di governare la diffusione delle locazioni brevi dove riduce l'offerta per i residenti.
+>
+> **Art. 2 (Contributo nazionale all'affitto).** 1. Ai nuclei familiari residenti in un'abitazione principale condotta in locazione con contratto registrato, con ISEE non superiore a [18.000] euro, è riconosciuto un contributo pari alla parte del canone annuo che eccede il [35] per cento del reddito familiare, entro il limite di [2.400] euro annui. 2. Il contributo è pieno per i contratti a canone concordato di cui all'articolo 2, comma 3, della legge 9 dicembre 1998, n. 431, e per i canoni non superiori al limite per zona fissato con decreto sulla base dei valori dell'Osservatorio del mercato immobiliare; negli altri casi è ridotto al [50] per cento. 3. Il contributo è erogato dall'INPS, su domanda, con le modalità dell'assegno unico universale, ed è ridotto della componente per la locazione dell'Assegno di inclusione eventualmente percepita. 4. Il contributo è ridotto delle integrazioni del canone pagate con fondi regionali o comunali per lo stesso periodo. 5. Il contributo spetta ai cittadini italiani, ai cittadini dell'Unione europea e agli stranieri regolarmente soggiornanti, senza requisiti di durata della residenza. 6. L'onere è valutato e soggetto al monitoraggio di cui all'articolo 17, commi 12 e seguenti, della legge 31 dicembre 2009, n. 196. 7. Il fondo di cui all'articolo 11 della legge 9 dicembre 1998, n. 431, è destinato agli interventi regionali complementari al contributo.
+>
+> **Art. 2-bis (Gradualità).** [Solo nella versione essenziale] Fino al 2032 la soglia di cui all'articolo 2, comma 1, è fissata al [50] per cento e si riduce ogni anno, fino al [40] per cento dal 2033, con decreto del Ministro dell'economia e delle finanze, in misura corrispondente alle maggiori entrate accertate della rimodulazione delle detrazioni per interventi edilizi (misura SF28).
+>
+> **Art. 3 (Garanzia pubblica sull'affitto).** È istituita presso il Ministero delle infrastrutture e dei trasporti, con gestione affidata a Consap, una garanzia gratuita a favore del locatore, fino a dodici mensilità di canone e ai danni all'immobile, per i contratti registrati stipulati da persone di età inferiore a 35 anni, studenti fuori sede, lavoratori con contratto a termine o stagionale e persone che hanno trasferito la residenza nel Comune nei dodici mesi precedenti, prive di un garante, con canone non superiore al limite di cui all'articolo 2, comma 2. In deroga all'articolo 11 della legge 27 luglio 1978, n. 392, il deposito cauzionale per tali contratti non può superare una mensilità. Per le perdite attese è istituito un fondo con dotazione di [x] milioni annui; l'importo complessivo garantito non supera [y] milioni ed è iscritto nell'elenco delle garanzie di cui all'articolo 31 della legge 31 dicembre 2009, n. 196.
+>
+> **Art. 4 (Prevenzione degli sfratti).** 1. Il fondo per gli inquilini morosi incolpevoli è determinato in [100] milioni di euro annui. 2. La cancelleria del giudice comunica ai servizi sociali del Comune di residenza dell'intimato ogni provvedimento di convalida di sfratto per morosità entro cinque giorni dalla sua adozione; il prefetto informa gli stessi servizi della data fissata per l'esecuzione con la forza pubblica. Sono comunicati solo i dati necessari al contatto, con le modalità stabilite con decreto del Ministro della giustizia, sentito il Garante per la protezione dei dati personali. 3. Il fondo di cui al comma 1 è quello previsto dall'articolo 6, comma 5, del decreto-legge 31 agosto 2013, n. 102.
+>
+> **Art. 5 (Locazioni brevi).** 1. Nelle zone in cui le unità immobiliari intere destinate a locazione breve, rilevate con il codice identificativo nazionale, superano il [5] per cento delle abitazioni della zona dell'Osservatorio del mercato immobiliare, il Comune può subordinare a autorizzazione le nuove locazioni brevi di unità intere diverse dall'abitazione di residenza del locatore, o fissare un numero massimo di notti all'anno. 2. Le misure sono motivate con i dati della zona, sono proporzionate, valgono per non più di cinque anni rinnovabili e non si applicano sotto la soglia. I criteri per il rilascio delle autorizzazioni sono chiari, oggettivi, resi pubblici in anticipo e non discriminatori; se il numero delle autorizzazioni è limitato, sono assegnate con procedura imparziale e per una durata limitata. Le autorizzazioni e le locazioni in corso alla data della delibera restano valide fino alla loro scadenza. 2-bis. Le unità sono individuate con il codice identificativo nazionale di cui all'articolo 13-ter del decreto-legge 18 ottobre 2023, n. 145. Sono fatte salve le leggi regionali e le disposizioni statali speciali che prevedono misure analoghe. 3. I dati sono acquisiti dalle piattaforme ai sensi del regolamento (UE) 2024/1028.
+>
+> **Art. 6 (Mappa della casa accessibile).** Il Dipartimento delle finanze e l'Agenzia delle entrate, d'intesa con l'ISTAT, pubblicano ogni anno, per Comune e zona dell'Osservatorio del mercato immobiliare, il rapporto tra canone e reddito. L'elenco dei Comuni ad alta tensione abitativa, adottato con la delibera CIPE 13 novembre 2003, n. 87, è aggiornato ogni tre anni sulla base di questi dati, con soglia definita con decreto del Ministro delle infrastrutture e dei trasporti, sentita la Conferenza unificata.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [50] milioni per il 2027, [700] per il 2028 e [1.450] milioni annui dal 2029, si provvede: a) quanto a [x] milioni per il 2028, [y] per il 2029 e [z] annui dal [anno], con le maggiori entrate derivanti dall'articolo [SF28] della presente legge; b) per la parte restante di ciascun anno, mediante corrispondente riduzione dell'accantonamento del fondo speciale di parte corrente dello stato di previsione del Ministero dell'economia e delle finanze, alimentato in legge di bilancio con le misure di riordino delle spese fiscali indicate e quantificate.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; decreto sui limiti di canone per zona; prima mappa della casa accessibile; convenzione con Consap | Ministero delle infrastrutture e dei trasporti, Ministero del lavoro, INPS, Dipartimento delle finanze |
+| 12 mesi | Garanzia pubblica operativa; prime domande del contributo all'affitto; Comuni sopra soglia con le prime regole sugli affitti brevi | INPS, Consap, Comuni |
+| Fine legislatura | Valutazione: famiglie aiutate, effetto sui canoni, sfratti evitati | UPB, Banca d'Italia, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Famiglie del quinto più povero con costo della casa oltre il 40% del reddito | 20,6% (2025, Eurostat) | 15% | 10% |
+| Sfratti per morosità eseguiti con la forza pubblica | 18.292 (2025) | 14.000 | 10.000 |
+| Garanzie pubbliche sull'affitto attive | 0 | 50.000 | 100.000 |
+| Quota della spesa pubblica per la casa che va al 40% più povero | circa 8% (2026, stima GovernAI) | 11% | 14% |
+
+**Rischi e mitigazione.**
+- **Contributo che fa salire gli affitti:** contributo pieno solo con canone concordato o sotto il tetto per zona, e valutazione sull'effetto sui canoni.
+- **Sovrapposizione con l'Assegno di inclusione:** la quota affitto già pagata si sottrae.
+- **Affitti brevi e diritto di proprietà:** limite solo sopra soglia, motivato con i dati, a tempo.
+- **Garanzia che premia gli inquilini che non pagano:** recupero del credito da parte di Consap e tetto di canone.
+- **Copertura che cresce piano:** i bonus edilizi si pagano in dieci rate, quindi il risparmio arriva un decimo l'anno; nei primi anni serve il fondo speciale.
+*Controllo giuridico del 30 novembre 2026: compatibile con condizioni (Costituzione, fisco e diritto UE). Il contributo è un livello essenziale uguale in tutta Italia e non può chiedere cittadinanza o anni di residenza; la garanzia pubblica va a chi non ha un garante, non per nazionalità, ed è iscritta tra le garanzie dello Stato; i limiti agli affitti brevi seguono criteri chiari, pubblici e proporzionati, come chiede la Corte di giustizia UE, con regole transitorie; la quota del fondo speciale va fissata anno per anno finché SF28 non rende. Le correzioni sono recepite.*
+
+---
+
+## 04-P11 — Casa alla pari: niente porte chiuse per l'origine, dalla casa rifugio a una casa propria, fine dei ghetti, case accessibili e alloggi per chi lavora e studia in città
+
+*Aggiunta il 30 novembre 2026 dopo la ricerca sull'equità della casa (`benchmark/casa_equita.md`, con `benchmark/casa_gruppi.md`, `casa_territori.md`, `casa_redditi.md`; dati `dati/serie/04b_*`, `04c_*`, `04d_*`). Raccoglie le misure per i gruppi che trovano porte chiuse anche quando possono pagare. Le scelte politiche sono quelle di 04-P10: aiutare chi è in affitto e, per i giovani, puntare sull'affitto. Non rifà Housing First (02-C7) né le comunità abitative per anziani (`benchmark/comunita_abitative_anziani.md`).*
+
+**Problema in un dato.**
+- **Origine.** Nell'unico test italiano con richieste per lettera a proprietari reali, gli annunci di affitto rispondevano al 62% dei nomi italiani, al 50% dei nomi dell'Est Europa e al 44% dei nomi arabi (Baldini e Federici, 2011, 41 città). Il 42,6% degli stranieri adulti vive in una casa sovraffollata, contro il 20,3% degli italiani (Eurostat, 2025).
+- **Violenza.** Le case rifugio sono 0,17 ogni 10.000 donne, 0,10 al Centro e al Sud. Il 10% delle donne che ne escono torna dal maltrattante (ISTAT, 2024).
+- **Ghetti e campi.** Almeno 10.000 braccianti vivono in 150 insediamenti informali (Ministero del lavoro e ANCI, 2022). Dei 200 milioni del PNRR per superarli ne sono stati spesi circa 25.
+- **Anziani.** Il 30% delle famiglie di soli anziani vive dal secondo piano in su senza ascensore: circa 2,1 milioni di famiglie (stima GovernAI su Eurostat). Le persone con limitazioni gravi sono in ritardo con affitto, mutuo o bollette nel 17% dei casi, contro il 7% degli altri.
+- **Chi lavora e studia in città.** Per un insegnante o un infermiere neoassunto, 60 m² costano circa il 59% dello stipendio netto a Milano e il 46% a Roma (stima GovernAI). I posti letto pubblici per studenti coprono meno dell'8% degli 830.000 fuori sede.
+
+**Soluzione.** Sei interventi: test contro la discriminazione negli affitti, una casa per chi esce dalla violenza, fine dei ghetti e dei campi, ascensori per chi ha poco, alloggi per chi lavora e studia nelle città care e case vuote delle aree interne per medici e insegnanti.
+1. **Test contro la discriminazione.** Ogni anno UNAR e università fanno test per corrispondenza sugli annunci di affitto in 20 città, con nomi stranieri, persone con disabilità e madri sole, e pubblicano i risultati per città e piattaforma. Gli annunci con esclusioni esplicite vengono rimossi e le agenzie recidive sanzionate.
+2. **Dalla casa rifugio alla casa propria.** Le donne che escono dalle case rifugio e le madri sole sotto sfratto hanno una quota riservata negli alloggi popolari recuperati e nelle agenzie sociali per l'affitto. Per 12-24 mesi hanno un contributo all'affitto e l'accompagnamento del centro antiviolenza. Le case rifugio crescono fino ad almeno 0,25 ogni 10.000 donne in ogni regione.
+3. **Fine dei ghetti e dei campi.** Con i fondi PNRR non spesi e la coesione:
+   - foresterie diffuse e alloggi in affitto per circa 10.000 braccianti, con un contributo delle imprese agricole che assumono stagionali;
+   - uscita dai campi rom verso case ordinarie in cinque anni, con accompagnamento, con un'alternativa offerta prima di ogni sgombero a chi è più fragile.
+4. **Case accessibili.** Per le famiglie con persone oltre i 75 anni o con limitazioni gravi che vivono ai piani alti senza ascensore: contributo legato all'ISEE per ascensori, servoscala e adattamenti, dal 50 al 70% del costo. Sostituisce il bonus per le barriere architettoniche, che oggi va a tutti senza distinzioni. Si censiscono gli alloggi popolari accessibili.
+5. **Alloggi per chi lavora e studia in città.** Nelle città dove l'affitto supera la soglia di 04-P10:
+   - i nuovi assunti nella scuola, nella sanità e nella sicurezza hanno per 3-5 anni un alloggio con canone al 25% dello stipendio, con contratti delle agenzie sociali o con alloggi pubblici;
+   - i posti letto per studenti costruiti con il PNRR restano a canone ridotto per almeno 15 anni.
+6. **Case vuote dove servono servizi.** Nelle aree interne, dove in 2.182 Comuni più di metà delle case non è abitata da residenti, il Comune prende in affitto con garanzia pubblica case vuote per medici, insegnanti e comunità abitative per anziani.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e sei gli interventi | 0,05 / 0,15 / 0,25 → 0,25 (2029) | 1 | SPESE_FISCALI 0,20; RIALLOCAZIONE 0,05; COESIONE_2127 (ghetti e campi, una tantum 2027-29) |
+| ESSENZIALE | Test contro la discriminazione, dalla casa rifugio alla casa propria, fine dei ghetti, alloggi per chi lavora e studia in città; contributo per gli adattamenti solo agli over 75 con ISEE sotto 25.000 euro | 0,03 / 0,09 / 0,15 → 0,15 (2029) | 0,6 | SPESE_FISCALI 0,10; RIALLOCAZIONE 0,05; COESIONE_2127 (una tantum) |
+| ZERO | Test contro la discriminazione, rimozione degli annunci con esclusioni esplicite, censimento degli alloggi popolari accessibili, posti letto PNRR vincolati a canone ridotto | 0,005 / 0,005 / 0,005 → 0,005 | 0,2 | RIALLOCAZIONE 0,005 |
+
+**Costi stimati da GovernAI, a regime ogni anno:**
+- test contro la discriminazione: 3-6 milioni;
+- casa rifugio e contributo: 0,03-0,04 miliardi;
+- accompagnamento fuori da ghetti e campi: 0,02-0,03 miliardi;
+- contributo per l'accessibilità: 0,10-0,15 miliardi, al netto del bonus barriere che sostituisce;
+- alloggi per chi lavora in città: 0,03-0,045 miliardi;
+- case vuote nelle aree interne: 0,01-0,03 miliardi.
+
+In più, una tantum dalla coesione per i ghetti e i campi: 0,15-0,25 miliardi in tre anni. Le quote riservate negli alloggi popolari e nelle agenzie sociali funzionano pienamente solo se è attiva 04-P2. Senza 04-P2 valgono per le graduatorie ERP esistenti.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 2, 3 e 47 della Costituzione, del decreto legislativo 9 luglio 2003, n. 215, degli articoli 43 e 44 del decreto legislativo 25 luglio 1998, n. 286, della legge 1° marzo 2006, n. 67, e del decreto legislativo 11 aprile 2006, n. 198, la presente legge rimuove gli ostacoli all'accesso all'abitazione per motivi di origine, disabilità, età, genere o condizione lavorativa.
+>
+> **Art. 2 (Test contro la discriminazione).** L'Ufficio nazionale antidiscriminazioni razziali, con università selezionate con procedura pubblica, svolge ogni anno test per corrispondenza sugli annunci di locazione in almeno venti città e ne pubblica i risultati aggregati per città e piattaforma. Gli esiti possono essere utilizzati come elementi di fatto, anche di carattere statistico, ai sensi dell'articolo 28, comma 4, del decreto legislativo 1° settembre 2011, n. 150. Gli annunci di locazione che contengono esclusioni basate sull'origine, sulla nazionalità, sulla disabilità o sul genere costituiscono contenuti illeciti; le piattaforme li rimuovono su segnalazione o su ordine dell'autorità, ai sensi del regolamento (UE) 2022/2065. I dati raccolti nei test sono trattati per finalità di ricerca con le garanzie dell'articolo 89 del regolamento (UE) 2016/679 e pubblicati solo in forma aggregata.
+>
+> **Art. 3 (Dalla casa rifugio alla casa propria).** 1. Con intesa in Conferenza unificata è definita, come condizione per l'accesso ai fondi statali per l'edilizia residenziale pubblica e per le agenzie sociali per l'affitto, una quota non inferiore al [10] per cento delle assegnazioni e dei contratti riservata alle donne in uscita dalle case rifugio e ai nuclei monogenitoriali sottoposti a sfratto. Per le donne in uscita dalle case rifugio non si applicano requisiti di durata della residenza nel Comune o nella Regione. 2. Alle donne in uscita dalle case rifugio è riconosciuto per dodici mesi, rinnovabili una volta, un contributo all'affitto. 3. Il riparto del fondo per le case rifugio assicura almeno [0,25] posti ogni 10.000 donne in ogni regione entro il 2031.
+>
+> **Art. 4 (Insediamenti informali e campi).** Con le risorse dei programmi della politica di coesione 2021-2027, previa modifica approvata dalla Commissione europea e con spese entro il 31 dicembre 2029, e del Fondo sviluppo e coesione, sono finanziati foresterie e alloggi diffusi a gestione pubblica, aperti ai lavoratori agricoli della zona, con un corrispettivo a carico dei datori di lavoro che vi alloggiano i propri dipendenti, e l'uscita dai campi rom verso abitazioni ordinarie entro cinque anni. Gli sgomberi di insediamenti abitati sono preceduti, salvo urgenza per la sicurezza delle persone, dall'offerta di una sistemazione alternativa alle persone vulnerabili, ai sensi dell'articolo 11 del decreto-legge 20 febbraio 2017, n. 14.
+>
+> **Art. 5 (Casa accessibile).** Ai nuclei con un componente di età superiore a 75 anni o con limitazioni gravi, residenti ai piani superiori al primo senza ascensore, è riconosciuto un contributo per l'installazione di ascensori, servoscala e adattamenti, pari a una quota dal 50 al 70 per cento della spesa decrescente con l'ISEE. Il contributo è erogato attraverso il fondo di cui agli articoli 9 e 10 della legge 9 gennaio 1989, n. 13, ripartito tra le Regioni d'intesa in Conferenza unificata. Per la stessa spesa la detrazione di cui all'articolo 16-bis del testo unico delle imposte sui redditi spetta solo sulla parte rimasta a carico. [Se l'articolo 119-ter del decreto-legge 19 maggio 2020, n. 34, è ancora vigente: Dalla stessa data l'articolo 119-ter è abrogato.]
+>
+> **Art. 6 (Alloggi per chi lavora e studia).** 1. Nei Comuni ad alta tensione abitativa individuati ai sensi dell'articolo [6 di 04-P10], una quota degli alloggi pubblici non destinati all'edilizia residenziale pubblica e dei contratti delle agenzie sociali è destinata per non più di cinque anni al personale neoassunto della scuola, del servizio sanitario, anche delle strutture accreditate, e delle forze di polizia, con canone non superiore al 25 per cento della retribuzione netta, secondo criteri pubblici. 2. I posti letto per studenti finanziati dopo la data di entrata in vigore della presente legge con risorse pubbliche restano destinati a canone ridotto per almeno quindici anni; per quelli già finanziati con il PNRR il vincolo può essere esteso mediante accordo con il gestore, con eventuale compensazione.
+>
+> **Art. 7 (Case vuote nelle aree interne).** I Comuni delle aree interne possono prendere in locazione abitazioni non occupate da destinare a personale sanitario, insegnanti e comunità abitative per anziani, con il concorso di un fondo per i canoni di [x] milioni annui ripartito con intesa in Conferenza unificata.
+>
+> **Art. 8 (Copertura finanziaria).** Agli oneri, pari a [50] milioni per il 2027, [150] per il 2028 e [250] milioni annui dal 2029, si provvede, quanto a [x] milioni annui, con la quota delle maggiori entrate dell'articolo [SF28] non destinata all'articolo [7 di 04-P10] e, per la parte restante, mediante riduzione delle autorizzazioni di spesa per il funzionamento dei ministeri indicate, per capitolo e per anno, nell'allegato; agli interventi una tantum dell'articolo 4 si provvede nei limiti delle risorse della politica di coesione 2021-2027 riprogrammate.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; bando per i test contro la discriminazione; riprogrammazione dei fondi per i ghetti; censimento degli alloggi popolari accessibili | UNAR, Ministero del lavoro, Ministero delle infrastrutture, Regioni |
+| 12 mesi | Primo rapporto dei test; prime donne con contributo in uscita dalle case rifugio; primi cantieri delle foresterie; primi contributi per gli ascensori | UNAR, università, centri antiviolenza, Comuni, INPS |
+| Fine legislatura | Ghetti principali chiusi; case rifugio almeno a 0,25 ogni 10.000 donne in ogni regione; valutazione | Ministero del lavoro, Dipartimento pari opportunità, ISTAT |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Divario di risposte agli annunci tra nomi italiani e stranieri | 13-18 punti (2011) | primo test nel 2028 | dimezzato rispetto al primo test |
+| Case rifugio ogni 10.000 donne, Centro e Sud | 0,10 (2024) | 0,18 | 0,25 |
+| Braccianti negli insediamenti informali | almeno 10.000 (2022) | 5.000 | meno di 1.000 |
+| Famiglie di soli anziani ai piani alti senza ascensore | 30,2% (2025) | 27% | 24% |
+
+**Rischi e mitigazione.**
+- **Test contro la discriminazione visti come una schedatura dei proprietari:** si pubblicano solo risultati aggregati e la sanzione va alle agenzie recidive.
+- **Foresterie che restano vuote:** si costruiscono vicino ai luoghi di lavoro, con il contributo delle imprese e i trasporti.
+- **Contributo per gli ascensori che va ai condomini ricchi:** è legato all'ISEE di chi ci vive.
+- **Quote riservate che tolgono posti ad altri in graduatoria:** sono quote piccole e funzionano meglio se aumenta l'offerta con 04-P2.
+*Controllo giuridico del 30 novembre 2026: serve un passaggio prima (intesa con le Regioni per le quote nelle case popolari), fisco e diritto UE con condizioni. La prova della discriminazione segue il d.lgs. 150/2011; le piattaforme rimuovono gli annunci su segnalazione; dal 2027 per ghetti e campi ci sono solo i fondi di coesione, gli alloggi per i braccianti sono pubblici e aperti a tutti i lavoratori della zona, e prima di ogni sgombero si offre un'alternativa a chi è più fragile; il contributo per gli ascensori passa dal fondo della legge 13/1989. Le correzioni sono recepite.*

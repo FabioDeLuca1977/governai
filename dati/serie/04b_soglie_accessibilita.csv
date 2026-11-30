@@ -1,0 +1,5 @@
+soglia_affitto_60m2_su_reddito,citta_su_8_reddito_mediano,citta_su_8_reddito_medio,regioni_su_19_reddito_mediano,regioni_su_19_reddito_medio,capoluoghi_su_20_estremi_gii_reddito_medio,elenco_citta_mediano,elenco_regioni_mediano
+25%,6,4,3,0,1,"Roma, Milano, Napoli, Torino, Bologna, Firenze","Lazio, Lombardia, Toscana"
+30%,4,1,0,0,0,"Roma, Milano, Bologna, Firenze",
+35%,4,0,0,0,0,"Roma, Milano, Bologna, Firenze",
+40%,3,0,0,0,0,"Roma, Milano, Firenze",

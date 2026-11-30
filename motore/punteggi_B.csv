@@ -1079,3 +1079,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 01-P28,EQU,1,1,2,M,no,"Appelli più rapidi al Sud, catasto corretto dove gli scarti sono maggiori, controlli spostati dai piccoli alle società che possono pagare"
 01-P28,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
 01-P28,CIT,1,1,1,M,no,Lettere invece di accertamenti e IMU precompilata favoriscono l'adempimento spontaneo; conto del fisco locale visibile in dichiarazione
+04-P10,RIS,1,2,2,M,no,"Contributo e garanzia pubblica evitano sfratti e porte chiuse a chi non ha garanti; limite agli affitti brevi proporzionato, solo sopra soglia e motivato"
+04-P10,FID,1,1,1,M,no,"Contributo INPS automatico senza bandi comunali, mappa ufficiale canone/reddito ed elenco dei Comuni ad alta tensione aggiornato con dati"
+04-P10,INN,0,0,0,A,no,Nessun effetto rilevante su innovazione e produttività
+04-P10,BEN,1,2,2,M,no,770.000 famiglie con ISEE basso pagano meno di affitto e meno sfratti; contributo legato a canoni concordati limita la crescita degli affitti
+04-P10,APC,0,1,1,B,no,Garanzia pubblica per studenti fuori sede e under 35 facilita lo studio e l'autonomia lontano da casa
+04-P10,BPA,1,1,1,M,no,Limite agli affitti brevi dove superano il 5% riporta residenti nei centri storici; perdono parte del reddito i proprietari di case turistiche
+04-P10,FUT,0,0,0,B,no,"Spesa permanente di 1,45 mld coperta da SF28 che cresce in dieci rate e dal fondo speciale nei primi anni; giovani più autonomi aiutano la demografia"
+04-P10,EQU,2,2,2,M,no,"Sposta aiuti per la casa, oggi al 60% verso il quinto più ricco, verso inquilini con ISEE basso, giovani e lavoratori precari"
+04-P10,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+04-P10,CIT,0,1,1,B,no,Contributo solo per contratti registrati favorisce l'emersione degli affitti in nero e la legalità
+04-P11,RIS,2,2,2,M,no,"Contrasto alla discriminazione per origine, uscita dalla violenza, fine dei ghetti e dei campi senza sgomberi senza alternativa, case accessibili"
+04-P11,FID,1,1,1,M,no,Test annuali UNAR-università pubblicati per città e piattaforma rendono visibile la discriminazione; risultati solo aggregati
+04-P11,INN,0,0,0,A,no,Nessun effetto rilevante su innovazione e produttività
+04-P11,BEN,1,1,2,M,no,"Ascensori per anziani ai piani alti, case per madri sole e donne uscite dalle case rifugio, alloggi dignitosi per i braccianti"
+04-P11,APC,0,1,1,M,no,Posti letto per studenti vincolati 15 anni e alloggi per insegnanti neoassunti nelle città care aiutano scuola e università
+04-P11,BPA,0,1,1,B,no,"Case vuote delle aree interne riusate per medici, insegnanti e anziani tengono vivi i territori; effetto su piccola scala"
+04-P11,FUT,0,0,1,B,no,"Costo permanente modesto; foresterie e campi con fondi PNRR non spesi e coesione, a rischio di scadenza; meno spopolamento nel lungo"
+04-P11,EQU,2,2,2,M,no,"Punta su chi trova porte chiuse anche potendo pagare: stranieri, donne vittime di violenza, anziani e disabili, braccianti, rom"
+04-P11,SIC,1,1,1,M,no,Più case rifugio e uscita stabile dalla violenza riducono il ritorno dal maltrattante; foresterie sottraggono braccianti ai ghetti del caporalato
+04-P11,CIT,0,1,1,B,no,Uscita dai ghetti e dai campi con accompagnamento favorisce integrazione e vita di comunità; nessuna partecipazione diretta

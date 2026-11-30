@@ -1615,6 +1615,46 @@ proposte:
       giudizio: favorevole
       perche: Consegne a emissioni zero nei centri riducono smog, rumore e CO2 dove vivono più persone.
     compromesso: Costo zero per lo Stato, aria pulita per chi vive nei centri; il costo del cambio furgone cade su piccole imprese e negozi senza aiuti, un punto che mette alla prova la linea rossa.
+  04-P10:
+    keynesiana:
+      giudizio: favorevole
+      perche: Il contributo va a famiglie povere che spendono quasi tutto e riduce gli sfratti; è pagato con una detrazione più bassa per redditi alti che risparmiano di più.
+    austriaca:
+      giudizio: contraria
+      perche: Un sussidio all'affitto tende a far salire i canoni e i limiti agli affitti brevi restringono l'uso della proprietà; meglio togliere vincoli all'offerta di case.
+    istituzionale:
+      giudizio: favorevole
+      perche: Sostituisce bandi comunali a singhiozzo con un diritto nazionale gestito dall'INPS, e dà ai Comuni regole chiare e basate sui dati per gli affitti brevi.
+    comportamentale:
+      giudizio: favorevole
+      perche: Un contributo automatico raggiunge chi non partecipa ai bandi; la garanzia pubblica toglie la paura del proprietario verso chi non ha garanti.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Aiutare i giovani a muoversi verso le città dove c'è lavoro migliora l'incontro tra lavoro e competenze, ma senza nuove case una parte dell'aiuto finisce nei canoni.
+    ecologica:
+      giudizio: neutra
+      perche: Il contributo non incide sui consumi di energia; ridurre le detrazioni per i redditi alti può rallentare un po' i lavori di efficienza energetica.
+    compromesso: Lo Stato spende 1,45 miliardi l'anno spostandoli dai bonus edilizi dei redditi alti alle famiglie povere in affitto, con il rischio che una parte del contributo si trasformi in canoni più alti dove le case mancano.
+  04-P11:
+    keynesiana:
+      giudizio: con riserve
+      perche: Ascensori, foresterie e alloggi per i lavoratori sostengono un po' l'edilizia; la spesa è piccola e l'effetto sulla domanda modesto.
+    austriaca:
+      giudizio: con riserve
+      perche: Combattere la discriminazione e chiudere i ghetti protegge diritti fondamentali; ma quote riservate e test sui proprietari aggiungono vincoli al mercato.
+    istituzionale:
+      giudizio: favorevole
+      perche: Test pubblici, quote nelle case popolari e regole contro gli sgomberi senza alternativa rendono effettivi diritti già scritti nella legge antidiscriminazione.
+    comportamentale:
+      giudizio: favorevole
+      perche: Mostrare dove e quanto si discrimina riduce i comportamenti scorretti, come nei test ripetuti a Gand; un contributo legato all'ISEE arriva a chi ha davvero bisogno.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Alloggi per insegnanti e infermieri nelle città care aiutano a coprire i posti vacanti; l'effetto su innovazione e produttività è indiretto.
+    ecologica:
+      giudizio: neutra
+      perche: Foresterie e adattamenti hanno effetti ambientali piccoli; le case vuote delle aree interne riusate evitano nuovo consumo di suolo.
+    compromesso: Lo Stato spende 0,25 miliardi l'anno più una spesa una tantum dalla coesione; ne beneficiano stranieri, donne che escono dalla violenza, braccianti, anziani e lavoratori dei servizi pubblici, mentre pagano chi ha redditi alti e fa lavori sulla casa e le imprese agricole.
   09-C9:
     keynesiana:
       giudizio: favorevole

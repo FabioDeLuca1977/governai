@@ -1,0 +1,27 @@
+dato,valore,unita,fonte,url,trovato
+Alloggi gestiti dagli enti Federcasa,823734.0,alloggi,"Federcasa-Nomisma, Osservatorio nazionale ERP 2024/25 (23.4.2026), via Il Sole 24 Ore e rinnovabili.it",,
+di cui ERP,797034.0,alloggi,come sopra,,
+ERP non assegnabili per manutenzione straordinaria,61300.0,alloggi,"come sopra (7,7% dello stock)",,
+ERP occupati abusivamente,22700.0,alloggi,come sopra,,
+Famiglie in graduatoria ERP,650000.0,famiglie,"Federcasa, memoria Camera 19.5.2026",https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.90828.19-05-2026-12-28-54.481.pdf,True
+Alloggi ERP temporaneamente non assegnabili,60000.0,alloggi,"Federcasa, memoria Camera 19.5.2026",https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.90828.19-05-2026-12-28-54.481.pdf,True
+Alloggi ERP totali (stima SVIMEZ 2025),900000.0,alloggi,"Camera, tema Politiche abitative (3.7.2026)",https://temi.camera.it/leg19/temi/politiche-abitative.html,
+"Alloggi ERP totali (ANCE, audizione 12.3.2026)",980000.0,alloggi,come sopra,https://temi.camera.it/leg19/temi/politiche-abitative.html,
+Alloggi ERP vuoti (ANCE),80000.0,alloggi,come sopra,https://temi.camera.it/leg19/temi/politiche-abitative.html,
+Provvedimenti di sfratto l'anno (almeno),40000.0,provvedimenti,SVIMEZ 2025 via Camera,https://temi.camera.it/leg19/temi/politiche-abitative.html,
+Fondo affitti (L. 431/1998) dal 2023,0.0,mln euro,Camera: nessuna risorsa statale dal 2023,https://temi.camera.it/leg19/temi/politiche-abitative.html,
+"Piano Casa DL 66/2026, recupero ERP 2026-2030",970.0,mln euro,"Federcasa, memoria Camera 19.5.2026",https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.90828.19-05-2026-12-28-54.481.pdf,True
+"ERP non assegnabili, Lombardia",17352.0,alloggi,Il Sole 24 Ore su censimento Federcasa 2024-2025 (fonte secondaria),https://en.ilsole24ore.com/art/council-houses-lombardy-record-empty-housing-plan-concentrated-north-AIctrpfC,
+"ERP non assegnabili, Veneto",6474.0,alloggi,Il Sole 24 Ore su censimento Federcasa 2024-2025 (fonte secondaria),https://en.ilsole24ore.com/art/council-houses-lombardy-record-empty-housing-plan-concentrated-north-AIctrpfC,
+"ERP non assegnabili, Emilia-Romagna",5374.0,alloggi,Il Sole 24 Ore su censimento Federcasa 2024-2025 (fonte secondaria),https://en.ilsole24ore.com/art/council-houses-lombardy-record-empty-housing-plan-concentrated-north-AIctrpfC,
+"ERP non assegnabili, Liguria",4266.0,alloggi,Il Sole 24 Ore su censimento Federcasa 2024-2025 (fonte secondaria),https://en.ilsole24ore.com/art/council-houses-lombardy-record-empty-housing-plan-concentrated-north-AIctrpfC,
+"ERP non assegnabili, Toscana",4265.0,alloggi,Il Sole 24 Ore su censimento Federcasa 2024-2025 (fonte secondaria),https://en.ilsole24ore.com/art/council-houses-lombardy-record-empty-housing-plan-concentrated-north-AIctrpfC,
+"ERP non assegnabili, Piemonte",3836.0,alloggi,Il Sole 24 Ore su censimento Federcasa 2024-2025 (fonte secondaria),https://en.ilsole24ore.com/art/council-houses-lombardy-record-empty-housing-plan-concentrated-north-AIctrpfC,
+"ERP non assegnabili, Nord",42378.0,alloggi,Il Sole 24 Ore su censimento Federcasa 2024-2025 (fonte secondaria),https://en.ilsole24ore.com/art/council-houses-lombardy-record-empty-housing-plan-concentrated-north-AIctrpfC,
+"ERP non assegnabili, Centro",8823.0,alloggi,Il Sole 24 Ore su censimento Federcasa 2024-2025 (fonte secondaria),https://en.ilsole24ore.com/art/council-houses-lombardy-record-empty-housing-plan-concentrated-north-AIctrpfC,
+"ERP non assegnabili, Sud e Isole",10098.0,alloggi,Il Sole 24 Ore su censimento Federcasa 2024-2025 (fonte secondaria),https://en.ilsole24ore.com/art/council-houses-lombardy-record-empty-housing-plan-concentrated-north-AIctrpfC,
+ERP (Federcasa) per 100 famiglie residenti [stima],3.0,per 100 famiglie,elaborazione su Federcasa e GII 2026 tab. 1.6,https://www.agenziaentrate.gov.it/portale/documents/20143/10400870/Gli+immobili+in+Italia+2026_Capitolo+1.pdf/119fbfbc-d54a-daae-8619-0bd84bb42f99,
+ERP (stima SVIMEZ 900.000) per 100 famiglie [stima],3.4,per 100 famiglie,elaborazione,https://www.agenziaentrate.gov.it/portale/documents/20143/10400870/Gli+immobili+in+Italia+2026_Capitolo+1.pdf/119fbfbc-d54a-daae-8619-0bd84bb42f99,
+ERP (Federcasa) su totale abitazioni [stima],2.2,%,elaborazione,https://www.agenziaentrate.gov.it/portale/documents/20143/10400870/Gli+immobili+in+Italia+2026_Capitolo+1.pdf/119fbfbc-d54a-daae-8619-0bd84bb42f99,
+Graduatorie ERP per 100 alloggi ERP [stima],82.0,domande per 100 alloggi,elaborazione,https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.90828.19-05-2026-12-28-54.481.pdf,
+Media OCSE / UE di alloggi sociali in affitto sul totale abitazioni,7.0,% (UE 8%),"OCSE, Affordable Housing Database PH4.2 (agg. 24.11.2025); Italia nella fascia 2-10%",https://webfs.oecd.org/Els-com/Affordable_Housing_Database/PH4-2-Social-rental-housing-stock.pdf,

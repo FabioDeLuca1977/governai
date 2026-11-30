@@ -1,0 +1,7 @@
+gruppo,anno,persone,metodo
+Stranieri residenti,2025,5371251,popolazione totale meno cittadini italiani (Eurostat migr_pop1ctz)
+Stranieri di 18 anni e più (stima),2025,4360746,stranieri meno under 15 e 3/5 dei 15-19enni
+Stranieri adulti in abitazione sovraffollata (stima),2025,1857678,stranieri 18+ × 42.6% (ilc_lvho15); italiani 20.3%
+Stranieri adulti con costo abitativo oltre il 40% del reddito (stima),2025,684637,stranieri 18+ × 15.7% (ilc_lvho25); italiani 4.3%
+Residenti di 25-34 anni,2025,6233035,"Eurostat demo_pjan, somma età 25-34"
+25-34enni che vivono con i genitori (stima),2025,3160149,residenti 25-34 × 50.7% (ilc_lvps08)

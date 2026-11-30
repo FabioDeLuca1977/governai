@@ -1079,3 +1079,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 01-P28,EQU,1,2,2,M,no,"Riduce il divario di tempi del Sud, sposta i controlli dai piccoli a chi può pagare, corregge rendite che favoriscono i centri ricchi"
 01-P28,SIC,0,0,0,M,no,Misure cautelari sulle società solo con segnali documentati e garanzie dello Statuto del contribuente; nessun effetto su sicurezza
 01-P28,CIT,0,1,1,M,no,"Fisco più equo e trasparente, anche sul conto locale, favorisce l'adempimento spontaneo e la lealtà fiscale"
+04-P10,RIS,1,2,2,M,no,"Casa come diritto per chi ha poco e per chi non ha garanti, stranieri regolari compresi; limite agli affitti brevi proporzionato, solo sopra soglia e motivato"
+04-P10,FID,1,1,1,M,no,"Contributo INPS senza bandi comunali, mappa ufficiale canone/reddito ed elenco dei Comuni in tensione basato sui dati"
+04-P10,INN,0,0,0,A,no,Nessun effetto rilevante sull'innovazione
+04-P10,BEN,1,2,2,M,no,Circa 770.000 famiglie pagano meno affitto e meno sfratti; rischio di aumento dei canoni limitato dal tetto per zona
+04-P10,APC,0,0,1,B,no,Garanzia pubblica aiuta gli studenti fuori sede a trovare casa
+04-P10,BPA,0,1,2,M,no,Limiti agli affitti brevi dove svuotano i centri storici li mantengono abitati; perdono una parte di reddito i proprietari di case turistiche
+04-P10,FUT,0,0,1,B,no,"Spesa permanente coperta dalla riduzione graduale dei bonus edilizi, che rende poco nei primi anni; autonomia dei giovani aiuta la demografia"
+04-P10,EQU,2,2,2,M,no,Sposta la spesa pubblica per la casa dal quinto più ricco ai due quinti più poveri e a chi non ha una famiglia che garantisce
+04-P10,SIC,0,0,0,M,no,"Prevenzione degli sfratti con i servizi sociali; dati del codice identificativo usati per zona, non per sorvegliare"
+04-P10,CIT,0,1,1,M,no,Contributo solo con contratti registrati riduce gli affitti in nero; Comuni con strumenti per governare il proprio territorio
+04-P11,RIS,2,2,2,M,no,"Contrasta la discriminazione per origine e disabilità, protegge donne che escono dalla violenza, chiude ghetti e campi senza sgomberi senza alternativa"
+04-P11,FID,1,1,1,M,no,"Test annuali pubblicati per città e piattaforma, sanzioni alle agenzie recidive; risultati solo aggregati"
+04-P11,INN,0,0,0,A,no,Nessun effetto rilevante sull'innovazione
+04-P11,BEN,1,1,2,M,no,"Case accessibili per anziani ai piani alti, alloggi dignitosi per braccianti, case per chi lavora nei servizi pubblici in città care"
+04-P11,APC,0,1,1,M,no,Posti letto per studenti vincolati a canone ridotto per 15 anni e alloggi per insegnanti neoassunti
+04-P11,BPA,0,1,1,M,no,"Case vuote delle aree interne usate per medici, insegnanti e anziani tengono vivi i territori"
+04-P11,FUT,0,0,1,B,no,"Costo contenuto, in parte compensato dal bonus barriere sostituito; fondi PNRR non spesi usati una tantum"
+04-P11,EQU,2,2,2,M,no,"Mirata a stranieri, donne vittime di violenza, rom, braccianti, anziani e disabili con ISEE basso"
+04-P11,SIC,1,1,1,M,no,Più case rifugio e uscita protetta riducono il ritorno dal maltrattante; foresterie sottraggono i braccianti al caporalato
+04-P11,CIT,0,1,1,B,no,Contributo delle imprese agricole e accompagnamento verso una casa ordinaria favoriscono reciprocità e integrazione

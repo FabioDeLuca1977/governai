@@ -1,0 +1,12 @@
+dato,valore,unita,trovato
+Comuni in cui il canone di 100 m2 supera il 30% del reddito medio dei residenti (2023),697.0,comuni,True
+Comuni a bassa sostenibilità (canone 100 m2 tra il 15% e il 30% del reddito medio),4138.0,comuni,True
+Comuni ad alta sostenibilità (canone 100 m2 sotto il 15% del reddito medio),657.0,comuni,True
+Comuni esclusi (meno di 10 contratti),2415.0,comuni,True
+"Peso medio nazionale del canone di 100 m2 sul 30% del reddito medio, 2018",0.95,rapporto,True
+"Peso medio nazionale del canone di 100 m2 sul 30% del reddito medio, 2023",0.92,rapporto,True
+Comuni con sostenibilità peggiorata di oltre il 10% (2018-2023),752.0,comuni,True
+Nuovi locatari 2023,1486143.0,persone,True
+Quota under 36 tra i nuovi locatari 2023,54.0,%,True
+Reddito medio dei locatari 2023,25080.0,euro,True
+"Reddito medio dei locatari under 36, 2023",18541.0,euro,True

@@ -146,7 +146,7 @@ missioni:
     valori: [FUT, SIC, BPA]
     come: "Fondo stabile contro frane e alluvioni, assicurazione della casa con adesione automatica, reti idriche, servizi nelle aree interne, più merci sul treno, camion e consegne urbane a emissioni zero."
     sostenibilita: "Si paga soprattutto con l'uscita graduale dai sussidi al gasolio entro il 2035 e con fondi europei. Treni per pendolari, casa a canone giusto e agricoltura per il clima restano fuori."
-    proposte: [03-P1, 03-P2, 03-P3, 03-P4, 03-P5, 04-P1, 04-P2, 04-P3, 04-P5, 04-P6, 04-P7, 04-P8, 04-P9]
+    proposte: [03-P1, 03-P2, 03-P3, 03-P4, 03-P5, 04-P1, 04-P2, 04-P3, 04-P5, 04-P6, 04-P7, 04-P8, 04-P9, 04-P10, 04-P11]
     indicatori: [03-P3-a, 03-P4-a, 04-P7-a, 03-P1-b]
     chi:
       - gruppo: "Chi vive nelle zone a rischio frana"
