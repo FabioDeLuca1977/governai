@@ -38,7 +38,7 @@ missioni:
     valori: [APC, EQU, FUT]
     come: "Più posti al nido dove mancano e congedo più lungo per i papà. Squadre contro l'abbandono e più fondi alle scuole fragili. Borse di studio garantite e ITS (scuole tecniche superiori) triplicati."
     sostenibilita: "Si paga con il riordino di bonus e agevolazioni e con tagli di spesa nei ministeri, senza tagli al personale della scuola; fondi europei per le sperimentazioni. Nido in versione ridotta; biblioteche, cultura e psicologi a scuola solo sperimentali."
-    proposte: [02-C2, 02-C6, 05-C1, 05-C2, 05-C4, 05-C5, 05-C6, 05-C7, 05-C8, 05-C9, 06-C9]
+    proposte: [02-C2, 02-C6, 05-C1, 05-C2, 05-C4, 05-C5, 05-C6, 05-C7, 05-C8, 05-C9, 06-C9, 02-C11]
     indicatori: [02-C2-b, 05-C1-a, 05-C4-a, 02-C2-c]
     chi:
       - gruppo: "Famiglie con figlie e figli sotto i 3 anni"
@@ -110,7 +110,7 @@ missioni:
     valori: [INN, FUT, APC]
     come: "Un solo credito d'imposta per la ricerca, stabile e più forte per le piccole imprese; la pubblica amministrazione (PA) compra innovazione; un fondo per le imprese tecnologiche; centri di ricerca al servizio delle imprese."
     sostenibilita: "Inserite per scelta politica: il panel le mette in coda. Si pagano chiudendo il patent box (sconto sui brevetti) e tagliando incentivi inefficaci. Salario minimo: solo regole. La misura sui gradini dimensionali delle imprese (01-P4) resta fuori."
-    proposte: [01-P4, 01-P5, 01-P6, 01-P13, 01-P14, 01-P15, 01-P26, 02-C1, 05-C3, 05-C10, 08-P6]
+    proposte: [01-P4, 01-P5, 01-P6, 01-P13, 01-P14, 01-P15, 01-P26, 02-C1, 05-C3, 05-C10, 08-P6, 02-C10]
     indicatori: [01-P13-a, 01-P4-c, 01-P15-a, 02-C1-b]
     chi:
       - gruppo: "Imprese che fanno ricerca, soprattutto quelle sotto i 50 addetti"

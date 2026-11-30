@@ -939,11 +939,11 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 01-P25,EQU,0,0,0,M,no,"Parità orizzontale tra SNC e SRL compensata da meno progressività per redditi d'impresa sopra 50.000 euro; rinvio, non esenzione"
 01-P25,SIC,0,0,0,A,no,Nessun effetto sulla sicurezza
 01-P25,CIT,0,1,1,B,no,"Premia chi reinveste nell'impresa e lascia scelta autonoma, con regole di prelievo chiare"
-09-C11,RIS,0,0,-1,M,no,"Niente eccedenze né disponibilità, graduatorie salve, intesa e tributi locali facoltativi; nel lungo periodo meno ingressi per chi cerca lavoro pubblico"
+09-C11,RIS,0,0,0,M,no,Niente licenziamenti né disponibilità e un apprendista under 30 ogni cinque posti non sostituiti compensa in parte i minori ingressi
 09-C11,FID,1,2,2,M,no,"Certificazione RGS con contraddittorio, Camere e UPB, fondo vincolato e tetto alla riduzione effettiva; il Governo deve solo proporre il taglio"
 09-C11,INN,0,1,1,M,no,"Lega l'automazione a un risparmio misurato per servizio; effetto indiretto, dipende interamente dalla riuscita di 09-C7"
 09-C11,BEN,0,1,1,B,no,"Detrazione o trattamento integrativo per il lavoro e premio di un anno a chi resta, importi modesti; rischio di carichi nelle segreterie scolastiche"
-09-C11,APC,0,0,0,M,no,"Nessuna misura formativa propria; possibile riduzione del personale amministrativo scolastico, limitata dal vincolo di non peggiorare i tempi"
+09-C11,APC,0,0,1,M,no,Apprendisti under 30 con tutor pagati dal risparmio certificato portano formazione sul lavoro nella pubblica amministrazione
 09-C11,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
 09-C11,FUT,0,1,1,M,no,"Riduzioni di spesa effettive e permanenti, nessuna copertura ex ante e taglio rideterminato se i risparmi mancano; nulla va al debito"
 09-C11,EQU,0,0,-1,M,no,"Trattamento integrativo raggiunge i redditi bassi e vale ovunque; tributi locali calano negli enti più capaci e al Sud meno posti pubblici"
@@ -1019,3 +1019,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 06-C12,EQU,1,2,2,M,no,"Obiettivi LEA e centri di riferimento al Sud, rientro delle cure semplici; le Regioni che attraggono perdono entrate"
 06-C12,SIC,0,0,0,A,no,Dati collegati dall'ISTAT con codici pseudonimi e parere del Garante; nessun effetto rilevante sulla sicurezza
 06-C12,CIT,0,1,1,M,no,Semaforo sugli esiti alla prenotazione permette scelte informate; nessun coinvolgimento diretto nelle decisioni
+02-C10,RIS,0,1,1,M,no,Primo lavoro con formazione vera e selezione pubblica negli enti; tutela la dignità di chi entra nel lavoro
+02-C10,FID,0,1,1,M,no,"Aiuto pagato al completamento, esoneri toccati elencati, apprendisti PA solo dopo il risparmio certificato e valutazione controfattuale"
+02-C10,INN,0,1,2,M,no,Competenze apprese sul lavoro e credito limitato e sperimentale per i tutor nelle imprese che introducono l'AI
+02-C10,BEN,0,1,2,M,no,Più lavoro stabile per i giovani; imprese e giovani diplomati non NEET perdono gli sgravi generici
+02-C10,APC,1,2,2,M,no,Apprendistato duale da 12.000 a 60.000 con formazione pubblica come livello essenziale; obiettivo ambizioso che dipende dalle Regioni
+02-C10,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+02-C10,FUT,0,1,1,M,no,"Meno giovani bloccati nel precariato e più capitale umano; 0,75 mld permanenti su riordino delle spese fiscali conteso"
+02-C10,EQU,1,1,2,M,no,"Incentivi solo per NEET e senza diploma, rimborso maggiore dove i NEET sono di più; rischio di peso morto come in Francia"
+02-C10,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+02-C10,CIT,0,1,1,M,no,"Lavoro e formazione insieme: diritti e doveri per giovani e imprese, apprendisti anche nella pubblica amministrazione"
+02-C11,RIS,1,1,2,M,no,"Offerta volontaria senza conseguenze, minori contattati tramite scuola e famiglia, affiancamento per disturbi psichici, percorso per genitori soli"
+02-C11,FID,0,1,1,M,no,"Sportelli come livello essenziale con intesa, avviati a sorte con valutazione controfattuale indipendente"
+02-C11,INN,0,0,1,M,no,Sportello unico sul modello finlandese è innovazione organizzativa nei servizi; effetto modesto
+02-C11,BEN,0,1,2,B,no,"Salute mentale, casa e lavoro nello stesso posto riducono l'esclusione duratura; prove deboli sugli inattivi"
+02-C11,APC,0,1,1,M,no,"Formazione e diploma per i giovani genitori, competenze certificate nel servizio civile"
+02-C11,BPA,0,0,0,M,no,"Servizio civile può toccare progetti culturali, ma nessun effetto rilevante su patrimonio o accoglienza"
+02-C11,FUT,0,1,1,M,no,"Meno giovani esclusi a lungo e sostegno ai genitori giovani; 0,45 mld permanenti su spese fiscali contese"
+02-C11,EQU,1,2,2,M,no,"Mirata su chi è più escluso: giovani donne e straniere regolari, genitori soli, disagio psichico e territori con più NEET"
+02-C11,SIC,0,0,0,M,no,"Solo l'indicazione di fermo da sei mesi e i recapiti, per dodici mesi, niente dati sanitari né AI per scegliere chi contattare"
+02-C11,CIT,1,1,2,M,no,Servizio civile più grande e giovani che tornano protagonisti: impegno civico e reciprocità

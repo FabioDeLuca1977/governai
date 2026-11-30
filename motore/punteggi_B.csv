@@ -939,14 +939,14 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 01-P25,EQU,0,0,0,M,no,"Parità orizzontale tra SNC e SRL, ma il vantaggio va a redditi d'impresa medio-alti, non ai dipendenti"
 01-P25,SIC,0,0,0,A,no,Nessun effetto su sicurezza e controllo
 01-P25,CIT,0,1,1,B,no,"La forma d'impresa la sceglie l'impresa, non il fisco; presunzioni sui prelievi mascherati chiedono responsabilità"
-09-C11,RIS,0,0,-1,M,no,"Niente eccedenze né disponibilità, concorsi e risarcimento salvi, intesa con gli enti; nel lungo meno posti amministrativi per chi cerca lavoro"
+09-C11,RIS,0,0,0,M,no,Niente eccedenze né disponibilità; un apprendista under 30 ogni cinque posti non sostituiti attenua la perdita di ingressi per chi cerca lavoro
 09-C11,FID,1,2,2,M,no,"Certificazione RGS con contraddittorio, trasmessa alle Camere; fondo vincolato e riduzione effettiva; parere UPB ora facoltativo, controfattuale ancora complesso"
 09-C11,INN,0,1,1,M,no,"Premia l'automazione efficace al netto delle macchine; premio del 20% per un solo anno e non consolidabile, incentivo debole per gli enti"
 09-C11,BEN,0,1,1,B,no,"Detrazione o trattamento integrativo e premio a chi resta, importi incerti; la legge di bilancio deve solo proporli; rischio di uffici sguarniti"
-09-C11,APC,0,0,0,M,no,Nessun effetto rilevante su istruzione e formazione; la riqualificazione resta in 09-C8 e 09-C7
+09-C11,APC,0,1,1,M,no,"Apprendisti under 30 con tutor nella PA, pagati dal risparmio certificato: formazione sul lavoro per giovani"
 09-C11,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
 09-C11,FUT,0,1,1,B,no,"Solo riduzioni permanenti e certificate finanziano il taglio, senza deficit; il risparmio va in tasse e non in debito, durata incerta"
-09-C11,EQU,0,0,-1,B,no,"Trattamento integrativo raggiunge redditi bassi; ma enti in dissesto o piano di rientro, spesso al Sud, non riducono tributi e perdono posti"
+09-C11,EQU,0,0,0,B,no,"Apprendisti e trattamento integrativo compensano in parte i minori ingressi; enti in dissesto, spesso al Sud, non riducono tributi"
 09-C11,SIC,0,0,0,M,no,Nessun effetto rilevante sulla sicurezza; i rischi informatici dell'automazione sono già in 09-C7 e 09-C5
 09-C11,CIT,0,1,1,M,no,"Dividendo visibile ai contribuenti, reciprocità fiscale; tributi locali lasciati alla scelta dei consigli e confronto sindacale; nessuna partecipazione diretta"
 01-P26,RIS,0,0,0,M,no,"Informazione a tutti i lavoratori e divieto di usare i dati per controllarli; avvio a sorte temporaneo con misure vigenti accessibili"
@@ -1019,3 +1019,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 06-C12,EQU,1,2,2,M,no,"Punta sui LEA del Mezzogiorno, centri di riferimento al Sud e rientro della mobilità; le Regioni che attraggono perdono entrate gradualmente"
 06-C12,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza; dati collegati dall'ISTAT con codici pseudonimi e parere del Garante
 06-C12,CIT,0,1,1,B,no,Semaforo sugli esiti e dati aperti permettono ai pazienti di scegliere informati e chiedere conto alle Regioni
+02-C10,RIS,0,1,1,M,no,Primo lavoro vero con formazione invece di contratti a termine senza prospettiva; nessun obbligo per i giovani e procedure selettive pubbliche nella PA
+02-C10,FID,0,1,1,M,no,"Aiuto pagato al completamento, elenco degli esoneri toccati, monitoraggio trimestrale pubblico e selezioni pubbliche negli enti; valutazione prima di estendere"
+02-C10,INN,0,1,1,M,no,"Credito per i tutor al 30%, limitato e triennale, nelle imprese che introducono l'AI mantiene la gavetta; competenze utili alla produttività"
+02-C10,BEN,1,1,2,M,no,Più giovani passano da lavori instabili a lavoro con formazione; salire da 12.000 a 60.000 duali è ambizioso e dipende dalle imprese
+02-C10,APC,1,2,2,M,no,"Apprendistato duale con formazione pubblica garantita e tutor ha prove solide (Germania, Svizzera); competenze certificate per 50.000 NEET l'anno"
+02-C10,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+02-C10,FUT,0,1,1,M,no,"Spesa permanente di 0,75 mld su spese fiscali, senza deficit; capitale umano dei giovani e minore emigrazione aiutano la sostenibilità futura"
+02-C10,EQU,1,2,2,M,no,Incentivi solo per ex NEET e senza diploma riducono il peso morto; formazione pubblica dell'apprendistato come livello essenziale riduce il divario tra Regioni
+02-C10,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+02-C10,CIT,0,1,1,M,no,"Reciprocità: aiuti all'impresa legati a un piano formativo, giovani che si formano lavorando; nessuna partecipazione diretta"
+02-C11,RIS,1,1,1,M,no,"Offerta volontaria senza conseguenze sui sussidi, affiancamento per chi ha disturbi psichici e sostegno alle giovani madri: aiuto senza umiliare"
+02-C11,FID,0,0,0,M,no,Sportello unico riduce la frammentazione dei servizi; nessun effetto rilevante su trasparenza e affidabilità delle istituzioni
+02-C11,INN,0,0,0,M,no,Nessun effetto rilevante su innovazione e produttività
+02-C11,BEN,1,1,1,M,no,"Salute mentale, casa e lavoro nello stesso sportello; affiancamento individuale ha prove solide, la ricerca attiva degli inattivi prove deboli"
+02-C11,APC,1,1,1,M,no,"Percorsi verso diploma e formazione pagata per giovani madri, competenze certificate nel servizio civile"
+02-C11,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+02-C11,FUT,0,0,1,B,no,"Spesa permanente su spese fiscali senza deficit; meno giovani esclusi dal lavoro riducono i costi futuri, effetto incerto"
+02-C11,EQU,1,2,2,M,no,"Punta su chi i servizi non vedono: giovani donne, madri e padri soli, stranieri regolari, più svantaggiati e con disturbi psichici"
+02-C11,SIC,0,0,0,M,no,"Solo indicazione di inattività e recapiti per dodici mesi, nessun dato su salute o prestazioni e nessuna AI per scegliere chi contattare: nessuna profilazione"
+02-C11,CIT,1,1,1,M,no,20.000 posti di servizio civile in più con aggancio al lavoro e terzo settore: giovani che contribuiscono alla comunità

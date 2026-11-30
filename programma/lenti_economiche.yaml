@@ -1775,6 +1775,46 @@ proposte:
       giudizio: neutra
       perche: La misura riguarda le politiche del lavoro e non ha effetti ambientali rilevanti.
     compromesso: Spesa una tantum europea per aiutare chi è più lontano dal lavoro, contro meno incentivi alle imprese che assumerebbero comunque; il gruppo estratto senza percorso attende, ed è un test delicato della linea rossa.
+  02-C10:
+    keynesiana:
+      giudizio: favorevole
+      perche: Più occupazione giovane e salari d'ingresso sostengono la domanda, e la spesa va a giovani che spendono; il primo lavoro pagato in parte dallo Stato funziona meglio quando la domanda è debole.
+    austriaca:
+      giudizio: con riserve
+      perche: Togliere gli sgravi che non servono è giusto e l'apprendistato è formazione decisa dalle imprese; ma un programma pubblico di primo lavoro e un credito d'imposta per i tutor aggiungono spesa e scelte del pubblico dove dovrebbe decidere il mercato.
+    istituzionale:
+      giudizio: favorevole
+      perche: Costruisce l'istituzione che in Italia manca, un apprendistato duale con formazione garantita e tutor, lega gli aiuti al risultato e rende misurabile l'effetto dell'AI sulle assunzioni dei giovani.
+    comportamentale:
+      giudizio: favorevole
+      perche: Pagare l'impresa soprattutto al completamento cambia gli incentivi, e un primo lavoro vero dà ai giovani l'esperienza che i selezionatori chiedono; il rischio è che le imprese assumano solo per l'aiuto.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Formare i giovani sul lavoro mentre arriva l'AI preserva il ricambio delle competenze da cui nascono innovazione e produttività; senza gavetta oggi mancano gli esperti di domani.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta riguarda l'ingresso nel lavoro, con legami deboli con l'uso delle risorse naturali.
+    compromesso: Lo Stato spende 0,75 miliardi l'anno e toglie gli sgravi che non servono; ne beneficiano i giovani senza una rete che apra porte, con il rischio che una parte degli aiuti vada a contratti che ci sarebbero stati comunque.
+  02-C11:
+    keynesiana:
+      giudizio: favorevole
+      perche: Riportare al lavoro o allo studio chi si è ritirato aumenta reddito e occupazione nel tempo; la spesa per servizi e servizio civile sostiene anche la domanda locale.
+    austriaca:
+      giudizio: contraria
+      perche: Sportelli, operatori e posti di servizio civile pagati dallo Stato allargano la spesa pubblica con prove di efficacia deboli; meglio togliere gli ostacoli all'assunzione e lasciare spazio a famiglie e terzo settore.
+    istituzionale:
+      giudizio: favorevole
+      perche: Un solo punto di accesso per servizi oggi divisi tra tanti uffici, con dati condivisi e avvio a fasi estratte a sorte per valutare, è il modo di rendere i servizi responsabili dei risultati.
+    comportamentale:
+      giudizio: favorevole
+      perche: Chi si è ritirato non si presenta da solo, quindi il contatto attivo, l'affiancamento individuale e i servizi nello stesso posto riducono gli ostacoli psicologici e pratici al rientro.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Recuperare giovani inattivi amplia le persone che possono imparare e innovare, ma il legame con la produttività è indiretto e lontano nel tempo.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta riguarda l'inclusione dei giovani, con legami deboli con l'uso delle risorse naturali.
+    compromesso: Lo Stato spende 0,45 miliardi l'anno; ne beneficiano i giovani che si sono ritirati e le giovani madri, con il rischio che i risultati sugli inattivi, ancora poco provati, siano più piccoli del previsto.
   01-P19:
     keynesiana:
       giudizio: favorevole

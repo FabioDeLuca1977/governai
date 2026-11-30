@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Un Paese dove chi nasce, studia, lavora e invecchia trova servizi che funzionano, e dove le scelte di oggi non pesano sui conti delle generazioni future. | Ogni misura pagata senza deficit: tagli di spesa nei ministeri, meno sussidi dannosi (tra cui il gasolio agevolato per autotrasporto e agricoltura) e agevolazioni inefficaci, accise su tabacco, alcol e bevande zuccherate, forfettario più alto tra 50.000 e 85.000 euro di ricavi e rivalutazione ridotta delle pensioni più alte dal 2030. Le misure incerte partono come sperimentazioni. | Con indicatori pubblici, aggiornati ogni anno, con base e obiettivo a 5 anni: nidi, abbandono scolastico, persone laureate, ricerca, produttività, cure, acqua, giustizia. | Famiglie con bambine e bambini piccoli, studentesse e studenti delle scuole più fragili, giovani, imprese che innovano, chi vive in territori a rischio, chi paga le tasse e chi usa giustizia e servizi pubblici. |
 
-**I conti:** 9,38 mld l'anno di spesa nuova, 87 misure su 102, coperture per 7,53 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
+**I conti:** 9,51 mld l'anno di spesa nuova, 89 misure su 104, coperture per 7,61 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
 
 ## Ce l'avremo fatta se…
 
@@ -21,7 +21,7 @@
 
 ## Crescere e imparare, a ogni età
 
-*11 misure su 11 · 3,62 mld l'anno*
+*12 misure su 12 · 3,67 mld l'anno*
 
 **Perché.** Ogni bambina e ogni bambino deve poter partire alla pari, ovunque nasca. Nido, scuola e studio dopo il diploma sono la base di una vita libera e di un Paese che cresce. *Valori: Apprendimento e cultura, Equità, Responsabilità verso il futuro.*
 
@@ -33,6 +33,7 @@
 - 05-C1 Nessuna esclusione: squadre di prossimità contro la dispersione (piena, 0,25 mld)
 - 05-C5 Scuole aperte come presidi di comunità (essenziale, 0,20 mld)
 - 05-C7 Quota svantaggio nel finanziamento delle scuole (essenziale, 0,19 mld)
+- 02-C11 Nessun giovane perso: andare a cercare chi ha smesso, giovani madri, servizio civile (pilota, 0,05 mld)
 - 05-C8 Biblioteche di comunità (pilota, 0,03 mld)
 - 06-C9 Equipe di benessere scolastico in rete con la Casa della Comunità (pilota, 0,03 mld)
 - 05-C9 Zaino culturale a scuola e tariffa sociale della cultura (pilota, 0,02 mld)
@@ -95,7 +96,7 @@
 
 ## Lavoro, ricerca e imprese che crescono
 
-*8 misure su 11 · 0,31 mld l'anno*
+*9 misure su 12 · 0,39 mld l'anno*
 
 **Perché.** Produttività e salari sono fermi da anni. Più ricerca e innovazione nelle imprese, soprattutto piccole, servono a creare lavoro migliore e pagato meglio. *Valori: Innovazione, Responsabilità verso il futuro, Apprendimento e cultura.*
 
@@ -103,6 +104,7 @@
 
 - 01-P5 Energia a prezzo stabile per le PMI (PPA rinnovabili) (essenziale, 0,15 mld)
 - 01-P26 AI nelle piccole imprese: una sola porta, soluzioni per settore, pagamento a risultato (piena, 0,08 mld)
+- 02-C10 Gavetta garantita: apprendistato vero, primo lavoro con formazione, incentivi solo dove servono (pilota, 0,08 mld)
 - 05-C10 Rete nazionale per la ricerca applicata sul modello Fraunhofer (pilota, 0,05 mld)
 - 01-P14 Sfide Italia: la pubblica amministrazione compra innovazione in tre fasi (pilota, 0,03 mld)
 - 01-P6 Turismo che ripaga i territori: tassa di soggiorno intelligente (solo regole, costo zero)
@@ -268,25 +270,26 @@
 | FN02 Abolizione dal 2028 delle detrazioni 19% per premi assicurativi vita e infortuni (salvi i premi per non autosufficienza e per la tutela di persone con disabilità grave) e per spese veterinarie | Persone capienti titolari di polizze vita/infortuni o proprietarie di animali, distribuite su tutti i decili dal quarto in su | 0,25 |
 | SF10 Iperammortamento (L. 199/2025 c. 427-436): riduzione della maggiorazione base per investimenti non qualificati, mantenuta per 4.0, immateriali e transizione (proposta area 01) | Imprese che investono in beni strumentali ordinari | 0,20 |
 | SF02 Regime forfetario: aliquota sostitutiva 20% (invece di 15%) sul reddito corrispondente ai ricavi tra 50.000 e 85.000 €; nessun cambio sotto 50.000 € né alla soglia IVA | Lavoratrici e lavoratori autonomi e piccole imprese forfetarie con ricavi tra 50.000 e 85.000 € | 0,20 |
-| SF16 Nuovo patent box (art. 6 DL 146/2021): nessun nuovo ingresso dal 2027 e uscita graduale per chi è già nel regime; risorse vincolate al credito unico per la ricerca (01-P13) | Imprese con redditi da beni immateriali, in prevalenza con almeno 500 addetti (ISTAT) | 0,20 |
 | RA14 Codice degli incentivi: riordino completo, con abrogazione delle linee di incentivo alle imprese senza addizionalità dimostrata, oltre RA04 | Imprese beneficiarie di incentivi | 0,20 |
+| SF16 Nuovo patent box (art. 6 DL 146/2021): nessun nuovo ingresso dal 2027 e uscita graduale per chi è già nel regime; risorse vincolate al credito unico per la ricerca (01-P13) | Imprese con redditi da beni immateriali, in prevalenza con almeno 500 addetti (ISTAT) | 0,20 |
 | RA05 Abrogazione della riduzione del payback farmaceutico per le aziende che investono (DDL 2027 art. 71; R-SAN1, area 06) | Industria farmaceutica | 0,16 |
+| SAD05 Auto aziendali (TR.SI.04a): fine del regime transitorio per i contratti ante 2025 dal 2028 e percentuale imponibile dal 50% al 60% per i veicoli a combustione | Personale dipendente con auto aziendale a uso promiscuo; imprese (costo del welfare aziendale) | 0,15 |
 | SAD02 Gasolio agricolo (EN.SI.21): accisa dal 22% al 40% dell'aliquota normale in 5 anni, con credito per piccole aziende e montagna (mezzi a basse emissioni, biometano) | Aziende agricole, florovivaistiche, silvicole e della pesca in acque interne che usano gasolio agevolato | 0,15 |
 | AS03 Sugar tax: raddoppio delle aliquote dal 2029, dopo il primo anno di applicazione | Chi consuma bevande zuccherate; produttori (spinta a riformulare) | 0,15 |
 | RA15 Incentivi all'assunzione (esoneri contributivi e linee di spesa del Ministero del lavoro) senza effetto aggiuntivo dimostrato: riduzione per le sole assunzioni successive all'entrata in vigore, dopo valutazione controfattuale INAPP-INPS; esclusi gli incentivi per persone con disabilità e il collocamento mirato; al netto della quota già usata da 02-C1 (0,10-0,15); vincolata a 02-C9 | Imprese che assumono giovani, donne o nelle ZES e che avrebbero assunto comunque; in parte le persone assunte, se l'incentivo era traslato sui salari | 0,15 |
 | SF22 Previdenza complementare (art. 8 d.lgs. 252/2005; art. 10 c. 1 lett. e-bis TUIR): per chi ha reddito oltre 50.000 € il risparmio d'imposta sui contributi dedotti non supera il 33% (oggi 43%); tetto di deduzione e regole invariati per tutti gli altri | Persone iscritte a fondi pensione con reddito complessivo oltre 50.000 €; nessun effetto sotto i 50.000 € | 0,15 |
 | AS02 Tabacco riscaldato e sigarette elettroniche: accisa avvicinata a quella delle sigarette tradizionali equivalenti (dal livello attuale a circa il 60-70%) | Chi consuma prodotti da inalazione senza combustione | 0,15 |
-| SAD05 Auto aziendali (TR.SI.04a): fine del regime transitorio per i contratti ante 2025 dal 2028 e percentuale imponibile dal 50% al 60% per i veicoli a combustione | Personale dipendente con auto aziendale a uso promiscuo; imprese (costo del welfare aziendale) | 0,15 |
 | SAD03 Accisa sul cherosene dei voli nazionali (EN.SI.04b) al 50% dell'aliquota normale in 3 anni; esenti le rotte in continuità territoriale (OSP) con Sardegna, Sicilia e isole minori | Compagnie aeree e chi viaggia sui voli nazionali non OSP | 0,12 |
-| RA07 Riserva di una quota delle facoltà assunzionali da turnover ai profili tecnici (ICT, appalti, progettazione) al posto dei profili amministrativi generici (R09-1, area 09) | Chi si candida a profili generici; uffici che non sostituiscono il personale | 0,10 |
 | TS01 Imposta di soggiorno: tetto massimo +2 €/notte nei comuni ad alta intensità turistica, con vincolo di destinazione a casa per residenti, trasporti e patrimonio | Chi pernotta nei comuni ad alta pressione turistica | 0,10 |
-| RA06 SSN: tetto di legge alla spesa per beni e servizi non sanitari degli enti, con gare centralizzate, e riduzione corrispondente del FSN (R-SAN2, area 06) | Fornitori non sanitari del SSN | 0,10 |
+| RA07 Riserva di una quota delle facoltà assunzionali da turnover ai profili tecnici (ICT, appalti, progettazione) al posto dei profili amministrativi generici (R09-1, area 09) | Chi si candida a profili generici; uffici che non sostituiscono il personale | 0,10 |
 | SF23 Libera professione intramuraria dei medici del SSN (art. 52 c. 1 lett. a-bis TUIR): i compensi contano nel reddito al 100% invece che al 75%, come gli altri redditi di lavoro | Medici e dirigenti sanitari del SSN che svolgono attività intramoenia, con redditi in prevalenza alti | 0,10 |
+| RA06 SSN: tetto di legge alla spesa per beni e servizi non sanitari degli enti, con gare centralizzate, e riduzione corrispondente del FSN (R-SAN2, area 06) | Fornitori non sanitari del SSN | 0,10 |
 | SAD08 Abolizione di quattro SAD energetici minori: deduzione forfetaria gestori carburanti (EN.SI.18), accisa ridotta gas grandi consumatori (EN.SI.20), GPL industriale (EN.SI.15), esenzione oli lubrificanti (EN.SI.03) | Gestori di impianti di distribuzione, grandi consumatori industriali di gas, imprese gomma/plastica | 0,10 |
+| SF05 Abrogazione delle spese fiscali minori e senza valutazione (fascia 10-20 mln e parte delle misure sotto 10 mln), con clausola di scadenza per le nuove | Chi beneficia di agevolazioni minori e frammentate | 0,08 |
 | RB04 Carta del docente: quota di circa 150 € vincolata alla formazione su AI e didattica, al posto di acquisti liberi (proposta area 05) | Docenti di ruolo e supplenti annuali (minor libertà d'uso) | 0,08 |
 | SF21 Piani individuali di risparmio (PIR ordinari L. 232/2016 e PIR-PMI alternativi art. 136 DL 34/2020): nessuna nuova sottoscrizione agevolata dal 2028; i piani già aperti mantengono l'esenzione alle regole attuali; il sostegno alle PMI passa a strumenti diretti (fondo di fondi CDP, area 01) | Persone con risparmio finanziario medio-alto che aprirebbero nuovi PIR dal 2028; chi ha già un piano non perde nulla | 0,08 |
 | SF07 Fondi sanitari integrativi: deducibilità dei contributi (3.615,20 €) decrescente oltre 75.000 € di reddito, e stesso limite per i piani sanitari aziendali esenti (SF-SAN2, area 06) | Persone iscritte ai fondi sanitari con reddito oltre 75.000 € | 0,08 |
-| SF05 Abrogazione delle spese fiscali minori e senza valutazione (fascia 10-20 mln e parte delle misure sotto 10 mln), con clausola di scadenza per le nuove | Chi beneficia di agevolazioni minori e frammentate | 0,08 |
+| RB02 Bonus nuovi nati 1.000 € (360 mln/anno, ISEE ≤40.000 €) assorbito in una maggiorazione dell'Assegno unico nel primo anno di vita per ISEE ≤25.000 € | Famiglie con una nuova nascita e ISEE tra 25.000 e 40.000 € | 0,08 |
 | RA01 Acquisti centralizzati: obbligo Consip/soggetti aggregatori esteso a nuove categorie merceologiche per le amministrazioni centrali, con prezzi di riferimento vincolanti e taglio corrispondente degli stanziamenti | Fornitori della PA (prezzi più bassi), in parte PMI locali | 0,07 |
 | AS04 Superalcolici: accisa sull'alcol etilico +20% (birra e vino esclusi); integra AS-SAN2 dell'area 06 | Chi consuma superalcolici; produttori | 0,07 |
 | SF03 Tonnage tax e credito d'imposta armatoriale: rimodulazione con coefficienti legati a emissioni e bandiera UE, tetto al beneficio | Imprese armatoriali | 0,05 |
@@ -313,8 +316,8 @@
 | RA32 Concessioni demaniali marittime turistico-ricreative: adozione del decreto sui canoni previsto dal DL 131/2024 (scaduto il 31/3/2025), con canoni legati al valore dell'area e alla redditività, applicati alle concessioni assegnate con le gare entro il 2027; riscossione coattiva dei canoni richiesti e non versati | Concessionari degli stabilimenti balneari; in parte la clientela, tramite i prezzi | 0,03 |
 | RA50 Ippica: sovvenzioni statali al settore (MASAF cap. 2295 interventi per lo sviluppo del settore ippico, 99,5 mln; cap. 2297 sovvenzioni alle società di corse, 37,1 mln; rendiconto 2025) ridotte del 25-40% in 3 anni dal 2028; restano vigilanza, antidoping e benessere dei cavalli (cap. 2298); il settore si finanzia di più con le scommesse ippiche, come in Francia (PMU) e Regno Unito (prelievo sui bookmaker) | Società di corse e ippodromi, proprietari e allevatori di cavalli da corsa (premi più bassi); in parte i lavoratori degli ippodromi | 0,03 |
 | RA51 TV e radio locali: contributi statali (Fondo per il pluralismo e l'innovazione dell'informazione, quota MIMIT per l'emittenza locale, cap. 3125: 129,6 mln nel 2025) ridotti del 25-35% dal 2028; il resto va solo alle emittenti che producono informazione locale con giornalisti assunti; nessun contributo a chi trasmette soprattutto televendite | Emittenti radiotelevisive locali commerciali, soprattutto quelle con poca informazione propria; in parte i loro dipendenti | 0,03 |
-| SAD10 Gasolio e GPL da riscaldamento nelle zone svantaggiate (EN.SI.22a/b): agevolazione sostituita in 4 anni da un contributo per pompe di calore e biomassa efficiente, con salvaguardia per ISEE ≤15.000 € | Famiglie in zone montane, Sardegna e isole minori che si scaldano con gasolio o GPL | 0,02 |
 | SAD09 Contributi agli impianti di risalita (AL.SD.17): metà riconvertita in un fondo per l'adattamento del turismo montano, metà risparmiata | Gestori di impianti di risalita e comprensori sciistici | 0,02 |
+| SAD10 Gasolio e GPL da riscaldamento nelle zone svantaggiate (EN.SI.22a/b): agevolazione sostituita in 4 anni da un contributo per pompe di calore e biomassa efficiente, con salvaguardia per ISEE ≤15.000 € | Famiglie in zone montane, Sardegna e isole minori che si scaldano con gasolio o GPL | 0,02 |
 | RA02 Locazioni passive: piano di rientro negli immobili pubblici accelerato, obiettivo -20% dei canoni entro il 2030 | Soggetti privati che affittano immobili alla PA | 0,02 |
 | RA03 Consulenze, studi, auto di servizio e rappresentanza: tetto del 20% sotto la spesa 2025 dei capitoli dedicati | Consulenze esterne, società di noleggio | 0,02 |
 | FN14 Dividendi operativi fermi nella holding personale, oltre FN13 (solo con 01-P19 PIENA): franchigia ridotta da 500.000 a 100.000 euro l'anno per gruppo familiare; holding estere controllate da residenti trattate come le italiane (stessa base, franchigia, reinvestimenti anche all'estero, tempi), con credito per le imposte estere sugli stessi utili; imposta pagata direttamente dal socio quando la holding è estera | Soci di controllo di holding personali con 100.000-500.000 euro l'anno di dividendi operativi fermi; soci residenti di holding estere | 0,02 |

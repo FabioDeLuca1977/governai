@@ -90,6 +90,7 @@ tasse:
       persona: "circa 180 €"
       irpef: "4,0%"
   ipotesi:
+    - "Dal 30 novembre 2026, per ogni cinque posti non sostituiti si assume un apprendista under 30 (02-C10): circa un sesto del risparmio paga gli apprendisti e il taglio delle tasse in tabella si riduce in proporzione."
     - "Posti non sostituiti in tutto, quando la misura è a regime dopo circa dieci anni: lo scenario centrale usa la stima di 130.000 posti della pubblica amministrazione «probabilmente riallocati» con l'AI (Implement Consulting Group per Google, 2025), quello alto i 218.000 «a rischio sostituzione» (FPA, 2024), quello prudente circa un terzo del centrale. I posti si liberano solo con le uscite per pensione, fino a circa 120.000 l'anno."
     - "Costo di un posto circa 60.000 euro l'anno con gli oneri; le macchine costano il 25% di quanto si risparmia sul personale; del risparmio netto l'80% va alle tasse e il 20% è il premio per chi resta (da 0,45 a 2 mld)."
     - "Per persona: diviso per i 42,8 milioni di contribuenti IRPEF (MEF, anno d'imposta 2024) e confrontato con 197,4 mld di IRPEF netta. Il taglio andrebbe soprattutto ai lavoratori, con la detrazione per il lavoro o il trattamento integrativo, quindi per ciascuno di loro sarebbe più alto."
