@@ -1,15 +1,17 @@
-# Bollettino GovernAI — 2026-11-29
+# Bollettino GovernAI — 2026-11-30
 
-*Generato automaticamente da `sistema/pipeline.py` alle 15:30. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 09:37. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: demo_r_pjanaggr3, hlth_cd_asdr2, ilc_li01
+- Dataset Eurostat aggiornati: demo_pjanbroad, hlth_dh030, hlth_ehis_pa7e, hlth_ehis_un1i, hlth_hlye, hlth_rs_bdltc, hlth_sha11_hchf, hlth_silc_02, hlth_silc_05, hlth_silc_09, hlth_silc_10, hlth_silc_11
 - File ufficiali aggiornati: 1
-- Serie cambiate e archiviate in `dati/storico/`: 07b_distretti, 07b_durata_civile_uffici, 07b_durata_penale_uffici, 07b_pendenze_arretrato_uffici, 07b_pinto_pagamenti, 07b_sintesi_territori, 07c_capitoli_bilancio, 07c_cepej, 07c_contributo_unificato, 07c_contributo_unificato_gettito, 07c_irpef_classi, 07c_mediazione_2025, 07c_patrocinio_civile, 07c_patrocinio_penale, 07c_scoreboard_2026, 07c_soglia_poverta, 07c_spese_difensori, 07d_area_penale_esterna, 07d_costo_carcere_comunita, 07d_disciplinari_ingiusta_detenzione, 07d_esiti_custodia_cautelare, 07d_indicatori_equita, 07d_ingressi_liberta, 07d_misure_cautelari_ingiusta_detenzione, 07d_pena_residua, 07d_popolazione_confronto, 07d_posizione_giuridica_dettaglio, 07d_posizione_giuridica_semestrale, 07d_rendiconto_riparazioni, 07d_space_confronto, 07d_suicidi_decessi, 07d_titolo_studio, 07d_usciti_legge_199, 07e_sla_soglie, 07e_sla_uffici, 09c_comuni_efficienza_classi, 09c_comuni_efficienza_funzioni, 09c_comuni_efficienza_regioni, 09d_appalti_offerta_unica_classi, 09d_appalti_offerta_unica_regioni, 09d_appalti_offerta_unica_totale, 09d_appalti_ribasso_per_offerte, 09e_stanziamenti_non_spesi_anni, 09e_stanziamenti_non_spesi_capitoli, 09e_stanziamenti_non_spesi_gruppi, 09f_opere_costi_varianti, 09f_opere_tempi, 09g_partecipate_tusp
-- Documenti nuovi sulle pagine osservate: 0
-- Problemi: 07c_giustizia_accesso.py ERRORE: ModuleNotFoundError: No module named 'pymupdf'
+- Serie cambiate e archiviate in `dati/storico/`: 06b_mobilita_tipi_2025, 06b_mortalita_evitabile_it_ue, 06b_nsg_punteggi_regioni, 06b_pne_volumi_strutture, 06b_regioni_equita, 06b_standard_regioni, 06c_alpi, 06c_detrazione_sanitaria_fasce, 06c_detrazione_sanitaria_ventili, 06c_oms_protezione_finanziaria, 06c_oop_funzioni, 06c_regioni_accesso, 06c_rinuncia_ehis_2019, 06c_rinuncia_quintili, 06c_spesa_privata_erogatori, 06c_spese_fiscali_salute, 06c_ticket, 06d_accesso_prevenzione_consultori, 06d_adi_rsa_regioni, 06d_aiuti_anziani_pda, 06d_anni_vita_sana_65, 06d_cronici_istruzione, 06d_cronici_reddito, 06d_multimorbilita_istruzione, 06d_nascita_stranieri, 06d_posti_ltc_65piu, 06d_prevenzione_gruppi, 06d_rinuncia_disabilita, 06d_rinuncia_istat, 06d_rinuncia_reddito, 06d_salute_cattiva_istruzione, 06d_salute_cattiva_reddito, 06d_salute_mentale_quadro, 06d_salute_mentale_regioni, 06d_speranza_vita_istruzione, 06d_spesa_ltc_finanziamento
+- Documenti nuovi sulle pagine osservate: 3
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=ce0c7573-2155-4d5a-ad07-1bdad72814dd
+  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg
+  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg
 
 ## 2. Cruscotto
 
@@ -52,67 +54,46 @@
 
 ## 4. Programma del momento
 
-Il programma di riferimento (tutte le coperture, nucleo robusto prima) costa **14,06 mld/anno**; il programma adattato al momento costa **14,06 mld/anno**. Entrambi sono finanziati senza deficit.
+Il programma di riferimento (tutte le coperture, nucleo robusto prima) costa **14,00 mld/anno**; il programma adattato al momento costa **13,99 mld/anno**. Entrambi sono finanziati senza deficit.
 
 **Differenze rispetto al riferimento** (effetto delle allerte):
 
 - 02-C1: ZERO → PIENA
-- 04-P7: PILOTA → esclusa
-- 06-C9: PIENA → ESSENZIALE
-- 07-C6: PIENA → ESSENZIALE
+- 05-C5: PIENA → ESSENZIALE
+- 05-C6: ESSENZIALE → ZERO
+- 06-C9: ESSENZIALE → esclusa
 
 **Cambiamenti rispetto al bollettino precedente:**
 
-- 01-P14: ESSENZIALE → esclusa
-- 01-P6: ESSENZIALE → PIENA
-- 04-P7: PILOTA → esclusa
-- 06-C9: PIENA → ESSENZIALE
-- 07-C8: esclusa → PIENA
-- 07-C9: esclusa → PIENA
-- 09-C13: esclusa → PIENA
+- 01-P6: PIENA → ESSENZIALE
+- 02-C10: esclusa → ESSENZIALE
+- 02-C11: esclusa → ESSENZIALE
+- 03-P5: ESSENZIALE → esclusa
+- 05-C5: PIENA → ESSENZIALE
+- 05-C6: ESSENZIALE → ZERO
+- 06-C12: esclusa → PIENA
+- 06-C9: ESSENZIALE → esclusa
 
 Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-Nessuna revisione necessaria.
+**3 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=ce0c7573-2155-4d5a-ad07-1bdad72814dd → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 3, file 1, documenti nuovi 0, serie cambiate 48, errori 0
+- sentinella: sentinella: mirato; Eurostat aggiornati 12, file 1, documenti nuovi 3, serie cambiate 36, errori 0
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
 - legislazione: archivio GU: 968 atti, 968 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- ERRORE europa: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/governai/governai/europa/archivio/testi/2026/32026H03925.txt'
+- europa: europa: 1033 atti GU L in archivio, 305 negli ultimi 30 giorni; 147 direttive con termine (24 critiche, 9 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 24
+- giurisprudenza: pronunce citate: 81; verificate: 81; da controllare: []
 - costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
 - consiglio: 95 previsioni, 0 verificate oggi, 10 verificate in totale
 - verifica sedute: 2 attive, 0 confermate, 2 da riesaminare
 - controlla.py: avvisi: 0  ->  bilancio.md
 - decidi.py: -> esito.md, esito_proposte.csv
-- ottimizza.py (riferimento): spesa 14.06  coperture 11.98  proposte 89/100  -> selezione_riferimento.md
-- ottimizza.py (momento): spesa 14.06  coperture 11.98  proposte 88/100  -> selezione_momento.md
-
-## 6. Nota del livello AI
-
-*Revisione del lunedì 30/11/2026, scritta sul bollettino più recente (29/11).*
-
-**Cosa è successo**
-
-- Nessun documento ufficiale nuovo e nessuna revisione richiesta: capienze dei fondi, gettiti delle coperture e conformità giuridica restano invariati.
-- Il quadro macro non cambia: inflazione al 5,6%, PIL fermo nel terzo trimestre, spread a 126 punti base (+37,5 in un mese), debito al 139,9% del PIL, fiducia dei consumatori a -24,9. Le cinque allerte durano da almeno quattro settimane.
-- Sono state archiviate 48 serie, quasi tutte su giustizia, Comuni, appalti e opere: è lavoro di ricerca, non un cambio del momento. Anche i sette cambi di variante vengono dalle proposte nuove (07-C8, 07-C9, 09-C13), non dai dati.
-- Il programma del momento costa 14,06 mld l'anno ed è finanziato senza deficit.
-- Due problemi tecnici: lo script 07c non parte (manca il modulo `pymupdf`) e il modulo europa si ferma su un testo mancante, per la seconda settimana.
-
-**Opzioni sostenibili per il momento**
-
-1. Tenere 02-C1 in variante piena, come già fa il programma del momento: protegge i redditi reali senza usare coperture.
-2. Non aggiungere spesa permanente finché lo spread non rientra, e tenere sospesa 07-C5.
-3. A parità di saldo, far partire per ultime le coperture che pesano sui consumi (IVA, accise): la fiducia è in calo da un anno.
-4. Dare precedenza alle misure regolatorie a costo basso, a partire dagli obblighi UE scaduti senza misura italiana (direttiva 2024/869 su piombo e diisocianati: costo da verificare).
-5. Tenere il riesame della seduta sui conti dell'8/11, che la verifica quotidiana segnala da rifare.
-
-**Decisioni che spettano alle persone**
-
-- Se e quando convocare il Consiglio: quattro domande e un riesame aspettano dall'8-12/11.
-- Se trattare le allerte che durano da un mese come stato stabile, rivedendo le soglie.
-- Se collegare una proposta del programma alla direttiva 2024/869.
+- ottimizza.py (riferimento): spesa 14.00  coperture 11.91  proposte 90/104  -> selezione_riferimento.md
+- ottimizza.py (momento): spesa 13.99  coperture 11.91  proposte 89/104  -> selezione_momento.md

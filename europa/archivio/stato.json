@@ -1,5 +1,5 @@
 {
- "ultima_data_gu": "2026-11-29",
+ "ultima_data_gu": "2026-11-30",
  "inizio": "2026-09-09",
  "infrazioni_prima_esecuzione": "2026-11-08",
  "dpe_aggiornamenti": [
@@ -40,16 +40,16 @@
    "url": "https://www.affarieuropei.gov.it/it/attivita/procedure-dinfrazione/stato-delle-infrazioni/infrazioni-11-dicembre-2025/"
   }
  ],
- "ultima_esecuzione": "2026-11-29T09:08:10",
+ "ultima_esecuzione": "2026-11-30T09:36:32",
  "fonti": {
-  "cellar_gu_l": "ok: 0 atti nuovi dal 2026-11-21",
+  "cellar_gu_l": "ok: 12 atti nuovi dal 2026-11-22",
   "cellar_testi": "0/0 testi di direttive",
-  "cellar_direttive": "ok: 148 direttive con termine tra 2023-11-29 e 2028-11-29",
-  "cellar_proposte": "ok: 51 proposte dal 2026-09-30",
+  "cellar_direttive": "ok: 148 direttive con termine tra 2023-11-30 e 2028-11-30",
+  "cellar_proposte": "ok: 50 proposte dal 2026-10-01",
   "cellar_semestre": "ok: 17 documenti",
   "ecfin_edp": "ok: 9 passaggi",
   "eurinfra": "ok: 85 procedure (il sito dichiara 85)",
   "dpe_aggiornamenti": "ok: 10 aggiornamenti"
  },
- "richieste": 25
+ "richieste": 24
 }
