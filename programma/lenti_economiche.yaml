@@ -1895,6 +1895,46 @@ proposte:
       giudizio: neutra
       perche: La proposta riguarda l'inclusione dei giovani, con legami deboli con l'uso delle risorse naturali.
     compromesso: Lo Stato spende 0,45 miliardi l'anno; ne beneficiano i giovani che si sono ritirati e le giovani madri, con il rischio che i risultati sugli inattivi, ancora poco provati, siano più piccoli del previsto.
+  02-C12:
+    keynesiana:
+      giudizio: favorevole
+      perche: Rinnovi più rapidi e tariffe che seguono i contratti sostengono i salari reali e la domanda delle famiglie che spendono quasi tutto.
+    austriaca:
+      giudizio: contraria
+      perche: Un anticipo per legge sui contratti scaduti e tariffe pubbliche indicizzate ai rinnovi riducono la libertà delle parti e irrigidiscono i costi.
+    istituzionale:
+      giudizio: favorevole
+      perche: Lega gli sconti fiscali ai rinnovi puntuali, rende pubblico il contratto applicato negli appalti e misura le paghe per provincia, con regole chiare e verificabili.
+    comportamentale:
+      giudizio: favorevole
+      perche: Perdere uno sconto fiscale se si rinnova tardi è un incentivo semplice e visibile per le parti.
+    schumpeteriana:
+      giudizio: con riserve
+      perche: Tirocini più seri migliorano le competenze, ma tariffe indicizzate possono ridurre la spinta all'efficienza nei servizi appaltati.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta non riguarda l'uso delle risorse naturali.
+    compromesso: Lo Stato spende 0,11 miliardi l'anno per pagare negli appalti i rinnovi dei contratti; ne beneficiano i dipendenti con contratti scaduti e i lavoratori dei servizi esternalizzati, con meno autonomia per le parti sociali e costi più alti per gli enti.
+  02-C13:
+    keynesiana:
+      giudizio: favorevole
+      perche: Più madri e donne del Sud al lavoro aumentano il reddito delle famiglie e l'occupazione dove è più bassa.
+    austriaca:
+      giudizio: con riserve
+      perche: Far rispettare le regole su sicurezza e discriminazione è compito dello Stato; ma il diritto a chiedere orari e il calcolo dei divari per impresa aggiungono adempimenti.
+    istituzionale:
+      giudizio: favorevole
+      perche: Ispezioni mirate con un campione casuale, dati pubblici sugli infortuni e sanzioni che scattano davvero rafforzano l'applicazione delle leggi già esistenti.
+    comportamentale:
+      giudizio: favorevole
+      perche: Una risposta scritta e motivata a una richiesta di orario e una conciliazione prima della dimissione cambiano la scelta di molte madri.
+    schumpeteriana:
+      giudizio: favorevole
+      perche: Riconoscere in fretta i titoli esteri e tenere al lavoro le madri istruite evita di sprecare competenze.
+    ecologica:
+      giudizio: neutra
+      perche: La proposta non riguarda l'uso delle risorse naturali.
+    compromesso: Lo Stato spende 0,05 miliardi l'anno spostando personale e spese di funzionamento; ne beneficiano madri, donne del Sud, lavoratori stranieri e chi lavora nei subappalti a rischio, con qualche adempimento in più per le imprese.
   01-P19:
     keynesiana:
       giudizio: favorevole

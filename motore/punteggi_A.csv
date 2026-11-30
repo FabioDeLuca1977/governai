@@ -1099,3 +1099,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 04-P11,EQU,2,2,2,M,no,"Mirata a stranieri, donne vittime di violenza, rom, braccianti, anziani e disabili con ISEE basso"
 04-P11,SIC,1,1,1,M,no,Più case rifugio e uscita protetta riducono il ritorno dal maltrattante; foresterie sottraggono i braccianti al caporalato
 04-P11,CIT,0,1,1,B,no,Contributo delle imprese agricole e accompagnamento verso una casa ordinaria favoriscono reciprocità e integrazione
+02-C12,RIS,1,1,1,M,no,"Paga dignitosa anche quando il rinnovo tarda e nei subappalti; l'anticipo è un acconto assorbito, rispettando l'autonomia delle parti sociali"
+02-C12,FID,1,1,1,M,no,"Mappa pubblica delle paghe, contratto applicato pubblicato negli appalti e liste di controllo per l'Ispettorato"
+02-C12,INN,0,0,0,A,no,Nessun effetto rilevante sull'innovazione
+02-C12,BEN,1,1,1,M,no,Salari reali recuperati per milioni in attesa di rinnovo e per chi lavora negli appalti; meno tirocini nei lavori non qualificati e tariffe pubbliche più alte
+02-C12,APC,0,1,1,M,no,"Tirocini limitati a quelli che formano davvero, con indennità che li rende accessibili a chi non ha sostegno familiare"
+02-C12,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+02-C12,FUT,0,0,0,M,no,Costo piccolo e coperto; tariffe agganciate ai rinnovi aumentano in automatico la spesa per servizi
+02-C12,EQU,1,1,2,M,no,"Aiuta i lavoratori a bassa paga di pulizie, mense, vigilanza e cura, spesso donne e stranieri"
+02-C12,SIC,0,0,0,A,no,Nessun effetto su sicurezza o sorveglianza
+02-C12,CIT,0,1,1,B,no,Spinge le parti sociali a rinnovare in tempo e i committenti a rispondere della catena: responsabilità condivisa
+02-C13,RIS,1,2,2,M,no,"Contrasta discriminazioni per maternità e origine, dà ai genitori il diritto a chiedere orari con rifiuto motivato, riconosce i titoli degli stranieri"
+02-C13,FID,1,1,2,M,no,"Divari di paga per impresa, ispezioni mirate con campione casuale, test di discriminazione e dati sugli infortuni pubblici"
+02-C13,INN,0,0,1,B,no,Incrocio pseudonimizzato tra pronto soccorso e INAIL e formula di rischio per gli ispettori migliorano i controlli
+02-C13,BEN,1,1,2,M,no,"Meno dimissioni delle madri, meno infortuni gravi, lavoro più adatto alle competenze degli stranieri"
+02-C13,APC,0,1,1,M,no,Riconoscimento dei titoli esteri entro 90 giorni valorizza le competenze dei laureati stranieri
+02-C13,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+02-C13,FUT,0,1,1,M,no,"Più occupazione femminile sostiene crescita, contributi e scelte di natalità; costo minimo"
+02-C13,EQU,1,2,2,M,no,"Mirata alle donne del Sud, alle madri con bassa istruzione e ai lavoratori stranieri"
+02-C13,SIC,1,1,2,M,no,"Sospensione della patente dopo infortuni mortali, responsabilità solidale nei subappalti e controlli dove gli infortuni non sono denunciati"
+02-C13,CIT,0,1,1,B,no,Regole che premiano le imprese in regola e licenza a carico degli intermediari favoriscono il rispetto delle regole

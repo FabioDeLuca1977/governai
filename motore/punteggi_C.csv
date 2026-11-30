@@ -1099,3 +1099,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 04-P11,EQU,1,2,2,M,no,"Mirata su stranieri, donne, braccianti, anziani e disabili; contributo ascensori legato all'ISEE al posto di un bonus per tutti"
 04-P11,SIC,1,1,1,M,no,Più case rifugio e uscita sicura dalla violenza; alloggi per forze di polizia nelle città care
 04-P11,CIT,0,0,1,M,no,Uscita dai campi con accompagnamento e imprese agricole che contribuiscono: integrazione e reciprocità
+02-C12,RIS,1,1,2,M,no,Retribuzione proporzionata (art. 36) anche negli appalti e tirocini che non sono lavoro sottopagato; incentivi ai rinnovi rispettano l'autonomia delle parti
+02-C12,FID,1,1,1,M,no,"Mappa pubblica delle paghe, contratto applicato pubblicato in banca dati e controlli mirati dell'Ispettorato"
+02-C12,INN,0,0,0,A,no,Nessun effetto rilevante sull'innovazione
+02-C12,BEN,1,2,2,M,no,Salari reali che recuperano con rinnovi puntuali e tariffe agganciate; possibili meno servizi a parità di spesa e meno tirocini
+02-C12,APC,0,1,1,M,no,Tirocini pagati e limitati ai percorsi che formano; i più lontani dal lavoro passano al primo lavoro di 02-C10
+02-C12,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+02-C12,FUT,0,0,1,B,no,"Costo piccolo, ma tariffe più alte per Comuni e ASL coperte con priorità nei riparti e gettito SF29 molto incerto"
+02-C12,EQU,1,1,2,M,no,"Aiuta i lavoratori a basso salario di cooperative sociali, pulizie e vigilanza, in gran parte donne; tirocinanti meglio tutelati"
+02-C12,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+02-C12,CIT,0,1,1,M,no,Premia le parti sociali che rinnovano in tempo e rende il committente responsabile lungo la catena: reciprocità
+02-C13,RIS,1,2,2,M,no,"Contrasta la discriminazione per maternità e origine, conciliazione prima delle dimissioni, titoli esteri riconosciuti"
+02-C13,FID,1,1,1,M,no,"Ispezioni con campione casuale per misurare l'irregolarità vera, divari di paga e infortuni per provincia pubblicati"
+02-C13,INN,0,0,0,A,no,Nessun effetto rilevante sull'innovazione
+02-C13,BEN,1,1,2,M,no,"Madri che restano al lavoro, meno part-time non scelto e luoghi di lavoro più sicuri; piccole imprese con obbligo di motivare"
+02-C13,APC,0,0,1,M,no,Riconoscimento rapido dei titoli esteri valorizza le competenze dei laureati stranieri
+02-C13,BPA,0,0,0,A,no,"Nessun effetto su patrimonio, paesaggio o accoglienza"
+02-C13,FUT,0,1,1,M,no,Più occupazione femminile aiuta demografia e sostenibilità; costo piccolo coperto da spese di funzionamento
+02-C13,EQU,1,2,2,M,no,"Mirata su madri con bassa istruzione, Sud, stranieri e lavoratori dei subappalti; divari di paga resi visibili"
+02-C13,SIC,1,1,1,M,no,Patente sospesa dopo un infortunio mortale e infortuni nascosti trovati incrociando i dati pseudonimizzati del pronto soccorso
+02-C13,CIT,0,1,1,M,no,"Legalità nel lavoro, licenza per gli intermediari e responsabilità dei committenti; conciliazione invece del conflitto"

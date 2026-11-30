@@ -711,3 +711,159 @@ Costi stimati da GovernAI: ricerca attiva e sportelli 0,15-0,20 miliardi; giovan
 | NEET ancora NEET dopo un anno | 52,3% (2024-2025, ISTAT) | 45% | 40% |
 
 **Rischi e mitigazione.** Contatti percepiti come controllo: offerta volontaria, nessuna conseguenza sui sussidi, dati usati solo per offrire servizi. Sportelli che si aggiungono ai servizi esistenti senza coordinarli: un solo punto di accesso con operatori dei servizi già esistenti. Servizio civile usato come lavoro a basso costo: progetti con formazione certificata e controlli. Prove deboli sugli inattivi: avvio a fasi e valutazione controfattuale prima di estendere. Dati personali: solo l'indicazione «fermo da sei mesi» e i recapiti, conservati al massimo dodici mesi, nessun dato su salute o prestazioni, nessuna AI per scegliere chi contattare. *Controllo giuridico del 30 novembre 2026: servono le intese con Regioni e Comuni (Costituzione: «serve un passaggio prima»), fisco e diritto europeo condizionati; le correzioni indispensabili sono recepite.*
+
+---
+
+## 02-C12 — Contratti in tempo, appalti che pagano il contratto, tirocini che formano
+
+*Aggiunta il 30 novembre 2026 dopo la ricerca sull'equità del lavoro (`benchmark/lavoro_equita.md`, con `benchmark/lavoro_salari.md`, `lavoro_territori.md`, `lavoro_gruppi.md`; dati `dati/serie/02e_*`, `02f_*`, `02g_*`). Scelte politiche di chi guida il progetto: estendere l'anticipo automatico anche ai contratti già scaduti e dare gli sgravi fiscali sugli aumenti solo a chi rinnova in tempo; nelle gare e negli accreditamenti pubblici, tariffe che seguono i rinnovi del contratto principale; tirocini pagati almeno 500 euro da chi ospita, con limiti nei lavori non qualificati. Completa la legge «Primo Maggio» (DL 62/2026), che ha già reso minimo obbligatorio nel privato il trattamento del contratto più rappresentativo, e la proposta 02-C1, che va aggiornata per non ripetere ciò che è già legge.*
+
+**Problema in un dato.**
+- **Salari reali.** Nel 2025 il salario reale per dipendente a tempo pieno è al 94,1% del 2019, contro 100 nella media UE e 102,7 in Spagna (Eurostat).
+- **Rinnovi in ritardo.** A settembre 2026 aspettano il rinnovo del contratto 2,5 milioni di dipendenti, in media 20,4 mesi nel privato e 23,7 nei servizi. L'86% dei rinnovi 2020-2025 è arrivato almeno tre mesi dopo la scadenza (ISTAT).
+- **Appalti pubblici.** Il contratto delle cooperative sociali, pagate in gran parte da Comuni e ASL, è scaduto a dicembre 2025. Nelle gare la revisione dei prezzi segue indici generali, non i rinnovi dei contratti.
+- **Tirocini.** Nel 2023 sono stati avviati 281.000 tirocini extracurricolari. In quelli per i lavori non qualificati solo il 31% porta a un lavoro entro sei mesi, e l'indennità minima regionale è ancora di 300 euro (ANPAL-INAPP).
+
+**Soluzione.** Quattro interventi: contratti rinnovati in tempo, appalti pubblici che pagano il contratto, tirocini che formano e una mappa pubblica delle paghe.
+1. **Contratti rinnovati in tempo.** L'anticipo automatico previsto dal DL 62/2026 per i contratti scaduti vale, da quando entra in vigore la nuova legge e senza arretrati, anche per quelli che erano già scaduti; si ripete ogni 12 mesi di attesa, per al massimo due volte, e viene assorbito dal rinnovo; le parti possono decidere regole diverse. Le agevolazioni fiscali sugli aumenti dei contratti nazionali firmati dopo la legge valgono solo per i rinnovi arrivati entro 9 mesi dalla scadenza.
+2. **Appalti che pagano il contratto.** Negli appalti e negli accreditamenti di servizi con molto lavoro (pulizie, vigilanza, mense, servizi sociali e di cura), la parte di costo del lavoro della tariffa si aggiorna da sola con gli aumenti del contratto principale. Se un appaltatore o un subappaltatore non paga il contratto, la stazione appaltante trattiene i pagamenti e paga direttamente i lavoratori. Le stazioni appaltanti pubblicano il contratto applicato da appaltatori e subappaltatori.
+3. **Tirocini che formano.** Indennità minima nazionale di 500 euro al mese, pagata da chi ospita. Nei lavori non qualificati il tirocinio è ammesso solo per persone svantaggiate o con un progetto certificato. C'è un tetto di tirocinanti per dipendente, e nessun tirocinio dopo un lavoro nella stessa mansione.
+4. **Mappa pubblica delle paghe.** INPS, ISTAT e CNEL pubblicano ogni anno la paga oraria e la quota di dipendenti pagati sotto il contratto principale, per provincia e settore. Le anomalie diventano liste di controllo per l'Ispettorato.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e quattro gli interventi | 0,005 / 0,06 / 0,11 → 0,11 (2029) | 1 | RIALLOCAZIONE 0,06; SPESE_FISCALI 0,05 |
+| ESSENZIALE | Tariffe che seguono i rinnovi solo per i servizi sociali e di cura accreditati; il resto invariato | 0,005 / 0,04 / 0,07 → 0,07 (2029) | 0,7 | RIALLOCAZIONE 0,04; SPESE_FISCALI 0,03 |
+| ZERO | Anticipo esteso, agevolazioni solo per i rinnovi puntuali, responsabilità solidale, tirocini, mappa; tariffe invariate | 0,002 / 0,002 / 0,002 → 0,002 | 0,4 | RIALLOCAZIONE 0,002 |
+
+**Costi stimati da GovernAI.**
+- **Tariffe che seguono i rinnovi:** circa 0,1 miliardi l'anno a regime per Comuni, ASL e Stato. Il calcolo è grezzo: un rinnovo del 5% sui due terzi pagati dal pubblico di un monte salari delle cooperative sociali di 8-9 miliardi. Per pulizie e vigilanza manca il dato. Non è un costo nuovo: è il costo dei rinnovi che oggi ricade su chi lavora.
+- **Tirocini:** costo pubblico quasi nullo, salvo quelli pagati con i fondi europei per le politiche attive.
+- **Mappa pubblica delle paghe:** 1-2 milioni.
+- **Agevolazioni solo per chi rinnova in tempo:** fanno risparmiare 0-0,1 miliardi, una stima molto incerta (copertura SF29).
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, 36 e 39 della Costituzione, la presente legge favorisce il rinnovo tempestivo dei contratti collettivi, assicura che la spesa pubblica per servizi riconosca i trattamenti dei contratti di riferimento e garantisce che il tirocinio sia formazione e non lavoro sottopagato.
+>
+> **Art. 2 (Contratti rinnovati in tempo).** 1. All'articolo 10 del decreto-legge [data] 2026, n. 62, convertito, con modificazioni, dalla legge [data] 2026, n. 112, sono apportate le seguenti modificazioni: a) l'anticipo spetta, per i periodi di paga successivi alla data di entrata in vigore della presente legge, anche ai lavoratori ai quali si applicano contratti collettivi scaduti prima della data di entrata in vigore del decreto-legge [se non già previsto, da verificare]; b) l'anticipo è riconosciuto per ogni periodo di dodici mesi di vacanza contrattuale, fino a un massimo di [due] periodi, ed è assorbito dagli aumenti del rinnovo; c) le parti firmatarie possono stabilire con accordo una diversa disciplina dell'anticipo. 2. I regimi di imposizione sostitutiva sugli incrementi retributivi previsti dai rinnovi dei contratti collettivi nazionali sottoscritti dopo la data di entrata in vigore della presente legge si applicano ai contratti rinnovati entro nove mesi dalla scadenza della parte economica; per i rinnovi successivi si applicano dal periodo di paga successivo al nono mese dal rinnovo. Il CNEL pubblica l'elenco dei contratti rinnovati entro il termine. Restano fermi i regimi sui premi di risultato di cui all'articolo 1, commi 182 e seguenti, della legge 28 dicembre 2015, n. 208.
+>
+> **Art. 3 (Appalti e accreditamenti).** 1. All'articolo 60 del codice dei contratti pubblici di cui al decreto legislativo 31 marzo 2023, n. 36, è aggiunto il seguente comma: "Nei contratti di servizi ad alta intensità di manodopera, i documenti di gara delle procedure avviate dopo la data di entrata in vigore della presente disposizione prevedono una clausola di revisione per cui la quota del corrispettivo riferita al costo del lavoro, determinata sulla base delle tabelle di cui all'articolo 41, comma 13, è adeguata agli incrementi del contratto collettivo di cui all'articolo 11 dalla data di decorrenza degli stessi." 1-bis. Per gli accordi di accreditamento dei servizi sociali e sociosanitari, i criteri di adeguamento delle tariffe agli incrementi contrattuali e il riparto delle relative risorse sono definiti con intesa in Conferenza unificata. 2. All'articolo 11, comma 6, del codice dei contratti pubblici, l'intervento sostitutivo della stazione appaltante si applica anche alle differenze retributive accertate dall'Ispettorato del lavoro rispetto al contratto collettivo indicato negli atti di gara, per i dipendenti dell'appaltatore e dei subappaltatori [verificare la formulazione vigente]. 3. Le stazioni appaltanti pubblicano nella Banca dati nazionale dei contratti pubblici il contratto collettivo e il relativo codice applicati da appaltatori e subappaltatori.
+>
+> **Art. 4 (Tirocini).** All'articolo 1, comma 721, della legge 30 dicembre 2021, n. 234 [verificare il comma], le linee guida da adottare con accordo in Conferenza Stato-Regioni prevedono altresì: un'indennità minima di [500] euro mensili a carico del soggetto ospitante; il divieto di tirocini extracurricolari nelle professioni non qualificate, salvo per persone svantaggiate o con progetto formativo certificato; un limite al numero di tirocinanti in rapporto ai dipendenti; il divieto di tirocinio per mansioni già svolte con un rapporto di lavoro con lo stesso soggetto.
+>
+> **Art. 5 (Mappa delle retribuzioni).** L'INPS, l'ISTAT e il CNEL, nell'ambito delle attività dell'articolo 9 del decreto-legge n. 62 del 2026, pubblicano ogni anno per provincia e settore la retribuzione oraria e la quota di dipendenti con trattamento inferiore a quello del contratto di riferimento; l'Ispettorato nazionale del lavoro ne tiene conto nella programmazione della vigilanza.
+>
+> **Art. 6 (Copertura finanziaria).** Agli oneri dell'articolo 3, pari a [60] milioni per il 2028 e [110] milioni annui dal 2029, si provvede mediante corrispondente riduzione dell'accantonamento del fondo speciale di parte corrente dello stato di previsione del Ministero dell'economia e delle finanze, alimentato in legge di bilancio con misure indicate e quantificate; le risorse destinate agli enti territoriali sono ripartite con l'intesa di cui all'articolo 3, comma 1-bis. Le maggiori entrate eventualmente derivanti dall'articolo 2, comma 2, accertate a consuntivo, riducono l'accantonamento negli anni successivi. Gli oneri sono soggetti al monitoraggio di cui all'articolo 17, commi 12 e seguenti, della legge 31 dicembre 2009, n. 196.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; norma sull'anticipo; avvio dell'intesa sui tirocini | Ministero del lavoro, MEF, Conferenza Stato-Regioni |
+| 12 mesi | Tariffe agganciate ai rinnovi nelle nuove gare e negli accreditamenti; prima mappa delle retribuzioni | ANAC, Regioni, Comuni, INPS, ISTAT, CNEL |
+| Fine legislatura | Valutazione: tempi di rinnovo, retribuzioni negli appalti, esiti dei tirocini | INAPP, Banca d'Italia, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Attesa media del rinnovo nel settore privato | 20,4 mesi (settembre 2026) | 12 mesi | 9 mesi |
+| Rinnovi arrivati almeno tre mesi dopo la scadenza | 86% (2020-2025) | 60% | 40% |
+| Tirocini nelle professioni non qualificate che portano a un lavoro entro sei mesi | 30,9% (2023) | 40% | 50% |
+| Salario reale per dipendente rispetto al 2019 | 94,1 (2025) | 97 | 100 |
+
+**Rischi e mitigazione.**
+- **Autonomia delle parti sociali:** l'anticipo è un acconto assorbito dal rinnovo e le agevolazioni sono un incentivo, non un obbligo.
+- **Tariffe più alte con meno servizi a parità di spesa:** priorità nei riparti dei fondi sociali e sanitari e monitoraggio.
+- **Meno tirocini:** è l'obiettivo nei lavori non qualificati; chi è lontano dal lavoro ha il primo lavoro con formazione di 02-C10.
+*Controllo giuridico del 30 novembre 2026: serve un passaggio prima (intesa con le Regioni sulle tariffe dei servizi accreditati e sui tirocini), fisco e diritto UE con condizioni. L'anticipo vale senza arretrati, con un tetto e la possibilità per le parti di decidere diversamente; lo sconto fiscale legato ai rinnovi in tempo vale solo per i rinnovi firmati dopo la legge e non tocca i premi di produttività aziendali; l'aggancio delle tariffe vale solo per le gare nuove; la copertura è il fondo speciale. Le leggi del 2026 citate vanno verificate sul testo ufficiale. Le correzioni sono recepite.*
+
+---
+
+## 02-C13 — Lavoro alla pari: madri che non devono lasciare, controlli dove serve, sicurezza che morde, stranieri al loro livello
+
+*Aggiunta il 30 novembre 2026 dopo la ricerca sull'equità del lavoro (`benchmark/lavoro_equita.md`, con `benchmark/lavoro_gruppi.md`, `lavoro_territori.md`, `lavoro_salari.md`; dati `dati/serie/02e_*`, `02f_*`, `02g_*`). Scelte politiche di chi guida il progetto: per i genitori, un diritto a chiedere orari ridotti o flessibili con rifiuto motivato e la convocazione del datore quando una dimissione cita un rifiuto; priorità sulle ore aggiuntive per chi è in part-time non scelto. Le altre misure sono regole e uso migliore del personale esistente, con costi bassi. Non rifà il nido e il congedo dei padri (02-C2), la disabilità (02-C5), le politiche attive (02-C9) e i giovani (02-C10, 02-C11).*
+
+**Problema in un dato.**
+- **Madri.** Lavora il 57,8% delle madri tra 25 e 49 anni con un figlio sotto i 6 anni, contro il 92,7% dei padri. Tra le madri con al massimo la licenza media lavora solo il 26,1%. Nel 2025 si sono dimesse 40.628 madri: il 46% indica la mancanza di servizi, e circa 1.700 dicono che il datore ha rifiutato il part-time o il cambio di orario. Il 46,6% del part-time femminile non è scelto, contro il 16,9% nella UE (INL, Eurostat).
+- **Dove abiti.** In Campania, Sicilia e Calabria lavora meno del 38% delle donne tra 20 e 64 anni, contro il 71,3% nella UE: sono tra le ultime regioni d'Europa. In 27 province su 107 lavora meno della metà delle donne (Eurostat, ISTAT).
+- **Sicurezza.** I lavoratori nati all'estero sono il 22,9% dei morti sul lavoro, contro il 15% del 2021. Al Sud gli infortuni mortali denunciati sono 6,7 ogni 100.000 occupati, contro 5,0 al Centro-Nord, ma gli infortuni non mortali denunciati sono molto meno: segno che molti non vengono denunciati. Nel primo anno la patente a crediti nei cantieri è stata sospesa 6 volte, in un anno con 175 morti nell'edilizia (INAIL, INL).
+- **Ispezioni.** Le ispezioni trovano irregolarità nel 74% dei casi, ma gli ispettori sono 4.366, 219 meno di un anno prima, e circa 900 lavorano almeno in parte in ufficio. In Lombardia ci sono 35 ispezioni ogni 10.000 dipendenti, in Basilicata 224 (Corte dei conti, INL).
+- **Stranieri.** Il 59,5% dei laureati extra UE fa un lavoro che non richiede la laurea, contro il 19,3% degli italiani. Il 25,9% degli stranieri che lavorano è povero. In un test nel Veneto il 16% dei curriculum con nome italiano ha ricevuto risposta, il 5% di quelli con nome nordafricano (Eurostat, studi italiani).
+
+**Soluzione.** Cinque interventi: madri che non devono lasciare il lavoro, divari di paga visibili, controlli dove servono, sicurezza che morde e lavoratori stranieri al loro livello.
+1. **Madri che non devono lasciare.**
+   - I genitori di figli fino a 12 anni hanno diritto a chiedere un orario ridotto o flessibile, e il datore risponde per iscritto entro 30 giorni motivando un eventuale rifiuto.
+   - Se nella convalida delle dimissioni la madre o il padre indica un rifiuto di part-time o di orario, l'Ispettorato convoca il datore per una conciliazione prima che la dimissione diventi definitiva.
+   - Chi è in part-time non scelto ha la precedenza sulle ore aggiuntive e sui posti a tempo pieno.
+2. **Divari di paga visibili.** L'INPS calcola ogni anno, con i dati che ha già, il divario di paga tra donne e uomini di ogni impresa con almeno 50 dipendenti e lo comunica all'impresa, per attuare la direttiva europea sulla trasparenza delle retribuzioni (d.lgs. 96/2026). Lo sgravio per la certificazione di parità resta solo dove il divario si riduce davvero.
+3. **Controlli dove serve.**
+   - Circa 600 amministrativi passano all'Ispettorato da altri ministeri, così gli ispettori che oggi lavorano in ufficio tornano a ispezionare.
+   - I nuovi ispettori vengono distribuiti con una formula pubblica di rischio.
+   - Le ispezioni sono per il 90% mirate sul rischio e per il 10% a campione casuale, per misurare l'irregolarità vera.
+   - Ogni anno si fanno test di discriminazione nelle assunzioni per origine, maternità ed età, con i risultati pubblici.
+4. **Sicurezza che morde.**
+   - Dopo un infortunio mortale con violazioni accertate, la patente a crediti è sospesa subito.
+   - La responsabilità solidale sulla sicurezza si estende ai subappalti della logistica, delle pulizie e della manifattura.
+   - L'INAIL confronta i certificati medici di infortunio con le denunce dei datori: dove la denuncia manca, scatta un controllo.
+   - L'INAIL pubblica i morti ogni 100.000 occupati per paese di nascita, età e provincia.
+5. **Stranieri al loro livello.**
+   - I titoli di studio esteri vengono riconosciuti entro 90 giorni.
+   - Si pubblicano i dati su quante quote del decreto flussi diventano davvero contratti, con una corsia veloce per i datori in regola.
+   - Chi fa da intermediario per il lavoro stagionale deve essere autorizzato come le agenzie per il lavoro, con costi a suo carico.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi | 0,02 / 0,05 / 0,05 → 0,05 (2028) | 1 | RIALLOCAZIONE 0,05 |
+| ESSENZIALE | Madri, divari di paga, controlli dove serve, sicurezza; senza controllo dei certificati di infortunio e senza nuove regole per gli intermediari | 0,01 / 0,03 / 0,03 → 0,03 (2028) | 0,7 | RIALLOCAZIONE 0,03 |
+| ZERO | Diritto a chiedere orari con rifiuto motivato, conciliazione sulle dimissioni, precedenza sulle ore, sospensione della patente dopo un infortunio mortale, dati pubblici su infortuni e decreto flussi | 0,003 / 0,003 / 0,003 → 0,003 | 0,35 | RIALLOCAZIONE 0,003 |
+
+**Costi stimati da GovernAI:**
+- trasferimento di amministrativi all'Ispettorato: 0-25 milioni, con profili liberati da altre amministrazioni;
+- divari di paga calcolati dall'INPS: 2-3 milioni;
+- test di discriminazione: 3-6 milioni;
+- confronto tra certificati di infortunio e denunce: 5-15 milioni una tantum, poi 1-3 l'anno;
+- riconoscimento dei titoli: 5-10 milioni;
+- autorizzazione degli intermediari: pagata da chi la chiede.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, 4, 35, 37 e 41 della Costituzione, la presente legge riduce le disuguaglianze nell'accesso e nella permanenza al lavoro legate al genere, alla genitorialità, all'origine e al territorio, e rafforza la tutela della salute e sicurezza.
+>
+> **Art. 2 (Orari per i genitori).** 1. All'articolo 8 del decreto legislativo 15 giugno 2015, n. 81, dopo il comma 5 è inserito il seguente: "5-bis. I lavoratori genitori di figli fino a dodici anni hanno diritto di chiedere la trasformazione del rapporto a tempo parziale o forme di orario flessibile, compreso il lavoro agile di cui all'articolo 18 della legge 22 maggio 2017, n. 81. Il datore di lavoro risponde per iscritto entro trenta giorni; l'eventuale rifiuto è motivato con riferimento a esigenze organizzative specifiche. Alla scadenza dell'accordo il lavoratore ha diritto di tornare all'orario precedente. La richiesta non può essere causa di trattamenti sfavorevoli né di licenziamento." 2. Quando nella convalida delle dimissioni il lavoratore genitore indica tra le cause il rifiuto di una richiesta di cui al comma 1, l'Ispettorato territoriale, con il consenso del lavoratore, convoca le parti per un tentativo di conciliazione entro quindici giorni; in tal caso l'efficacia della convalida di cui all'articolo 55, comma 4, del decreto legislativo 26 marzo 2001, n. 151, è sospesa e il lavoratore può revocare le dimissioni fino alla conclusione del tentativo. 3. All'articolo 8, comma 6, del decreto legislativo 15 giugno 2015, n. 81, il diritto di precedenza nelle assunzioni a tempo pieno per mansioni equivalenti è esteso a tutti i lavoratori a tempo parziale, anche nell'assegnazione di ore supplementari, fermo l'articolo 10 del decreto legislativo 27 giugno 2022, n. 104.
+>
+> **Art. 3 (Divari di retribuzione).** Ai fini del decreto legislativo n. 96 del 2026, l'INPS calcola ogni anno, sulla base dei flussi retributivi, il divario retributivo di genere di ciascun datore di lavoro con almeno cinquanta dipendenti e lo comunica al datore e alle rappresentanze. L'esonero contributivo per la certificazione della parità di genere spetta se il divario non aumenta.
+>
+> **Art. 4 (Vigilanza).** 1. L'Ispettorato nazionale del lavoro programma la vigilanza con una quota non superiore al 90 per cento di accessi selezionati in base al rischio e una quota di almeno il 10 per cento estratta a campione, e pubblica ogni anno i risultati per regione. 2. Al personale ispettivo è assegnato personale amministrativo proveniente da altre amministrazioni mediante mobilità, nei limiti delle facoltà assunzionali esistenti. 3. L'Ispettorato e l'Ufficio nazionale antidiscriminazioni razziali svolgono ogni anno test di discriminazione nelle procedure di selezione.
+>
+> **Art. 5 (Sicurezza).** 1. All'articolo 27, comma 8, del decreto legislativo 9 aprile 2008, n. 81, la facoltà di sospensione cautelare della patente in caso di infortunio mortale è sostituita da un obbligo, salvo che l'Ispettorato, sentita l'impresa, motivi l'assenza di rischio per la prosecuzione dell'attività; contro il provvedimento è ammesso ricorso [verificare la formulazione vigente del comma 8]. 2. All'articolo 26, comma 4, del decreto legislativo n. 81 del 2008, la responsabilità solidale del committente si estende espressamente ai subappalti nei settori della logistica, dei servizi di pulizia e della manifattura. 3. L'INAIL confronta i certificati medici di infortunio ricevuti ai sensi dell'articolo 53 del decreto del Presidente della Repubblica 30 giugno 1965, n. 1124, con le denunce dei datori di lavoro e segnala all'Ispettorato i casi di mancata denuncia. L'eventuale uso dei dati dei pronto soccorso regionali è disciplinato con regolamento adottato ai sensi dell'articolo 2-sexies del decreto legislativo 30 giugno 2003, n. 196, sentito il Garante per la protezione dei dati personali e previa valutazione d'impatto. L'INAIL pubblica ogni anno gli infortuni ogni 100.000 occupati per paese di nascita, età e provincia.
+>
+> **Art. 6 (Lavoratori stranieri).** 1. I procedimenti di riconoscimento dei titoli professionali conseguiti all'estero di cui al decreto legislativo 9 novembre 2007, n. 206, e al decreto del Presidente della Repubblica 31 agosto 1999, n. 394, e i procedimenti di riconoscimento dei titoli di studio ai sensi della legge 11 luglio 2002, n. 148, si concludono entro novanta giorni dalla presentazione della domanda completa, fermi i termini più brevi previsti dal diritto dell'Unione europea. 2. Il Ministero del lavoro pubblica ogni anno, per provincia e settore, il numero di nulla osta e di contratti di soggiorno effettivamente stipulati rispetto alle quote del decreto flussi. 3. Agli articoli 4 e 5 del decreto legislativo 10 settembre 2003, n. 276, sono aggiunti requisiti specifici per i soggetti che svolgono attività di ricerca, selezione e intermediazione di lavoratori stagionali, anche reclutati all'estero, con criteri non discriminatori e proporzionati e senza obbligo di sede in Italia per gli operatori stabiliti in un altro Stato membro. Gli oneri del procedimento sono a carico dei richiedenti e non possono essere posti a carico dei lavoratori, ai sensi dell'articolo 11 del medesimo decreto.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [20] milioni per il 2027 e [50] milioni annui dal 2028, si provvede mediante corrispondente riduzione delle autorizzazioni di spesa per il funzionamento delle amministrazioni centrali indicate, per capitolo e per anno, nell'allegato.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; piano di mobilità verso l'Ispettorato; formula di rischio per la vigilanza | Ministero del lavoro, INL, Funzione pubblica |
+| 12 mesi | Primi divari di paga calcolati dall'INPS; prime conciliazioni sulle dimissioni; primo confronto tra certificati di infortunio e denunce | INPS, INL, INAIL, Regioni |
+| Fine legislatura | Valutazione: dimissioni delle madri, divari di paga, infortuni nascosti, tempi del riconoscimento dei titoli | INAPP, ISTAT, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Dimissioni convalidate di madri | 40.628 (2025) | 34.000 | 28.000 |
+| Part-time femminile non scelto | 46,6% (2025) | 40% | 33% |
+| Province con occupazione femminile 20-64 sotto il 50% | 27 su 107 (2025) | 22 | 15 |
+| Morti sul lavoro dei nati all'estero ogni 100.000 occupati | circa 6,3 (stima GovernAI, 2025) | 5,0 | 4,0 |
+| Laureati extra UE in lavori che non richiedono la laurea | 59,5% (2025) | 50% | 40% |
+
+**Rischi e mitigazione.**
+- **Imprese piccole che non riescono a concedere orari ridotti:** basta un rifiuto motivato, senza obbligo di accettare.
+- **Ispettori che controllano a caso invece di colpire i peggiori:** il campione casuale è solo il 10% e serve a misurare.
+- **Autorizzazione degli intermediari usata come barriera:** procedura semplice, costi proporzionati e nessun obbligo di sede in Italia per le imprese europee.
+- **Dati personali:** si usano i certificati che l'INAIL riceve già per legge; l'uso di dati sanitari regionali richiede una valutazione d'impatto e il parere del Garante.
+*Controllo giuridico del 30 novembre 2026: compatibile con condizioni (Costituzione, fisco e diritto UE). Il diritto a chiedere orari diversi si scrive nel decreto sul part-time, con il diritto di tornare all'orario di prima e la protezione da ritorsioni, come chiede la direttiva europea; l'Ispettorato convoca il datore solo con il consenso di chi si dimette; la sospensione della patente è motivata e ricorribile. Le correzioni sono recepite.*

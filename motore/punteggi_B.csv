@@ -1099,3 +1099,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 04-P11,EQU,2,2,2,M,no,"Punta su chi trova porte chiuse anche potendo pagare: stranieri, donne vittime di violenza, anziani e disabili, braccianti, rom"
 04-P11,SIC,1,1,1,M,no,Più case rifugio e uscita stabile dalla violenza riducono il ritorno dal maltrattante; foresterie sottraggono braccianti ai ghetti del caporalato
 04-P11,CIT,0,1,1,B,no,Uscita dai ghetti e dai campi con accompagnamento favorisce integrazione e vita di comunità; nessuna partecipazione diretta
+02-C12,RIS,1,1,1,M,no,Retribuzione aggiornata nei tempi (art. 36 Cost.) e tirocini non usati come lavoro gratuito; anticipo come acconto rispetta l'autonomia delle parti sociali
+02-C12,FID,1,1,1,M,no,Contratto applicato pubblicato in BDNCP e mappa annuale delle paghe per provincia e settore rendono visibili le irregolarità
+02-C12,INN,0,0,0,M,no,Nessun effetto rilevante su innovazione e produttività
+02-C12,BEN,1,2,2,M,no,"Salari che seguono i rinnovi per 2,5 milioni in attesa e per i lavoratori degli appalti pubblici; rischio di meno servizi a parità di spesa"
+02-C12,APC,0,1,1,B,no,"Tirocini con indennità e progetto formativo, limitati nei lavori non qualificati: meno tirocini ma più formativi"
+02-C12,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+02-C12,FUT,0,0,0,M,no,"Circa 0,1 mld a regime per Comuni, ASL e Stato coperti da riallocazione e SF29 incerta; nessun deficit"
+02-C12,EQU,1,1,2,M,no,"Aiuta settori a bassa paga e molto femminili come cooperative sociali, pulizie e vigilanza; perdono le imprese che competono sul costo del lavoro"
+02-C12,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+02-C12,CIT,0,1,1,B,no,Responsabilità solidale lungo la catena e incentivo a rinnovare in tempo responsabilizzano committenti e parti sociali
+02-C13,RIS,2,2,2,M,no,"Madri che non devono lasciare il lavoro, test di discriminazione per origine e maternità, stranieri riconosciuti al loro livello"
+02-C13,FID,1,1,2,M,no,"Ispettori distribuiti con formula pubblica di rischio, 10% a campione per misurare l'irregolarità vera, dati INAIL e flussi pubblicati"
+02-C13,INN,0,0,0,M,no,Nessun effetto rilevante su innovazione e produttività
+02-C13,BEN,1,2,2,M,no,"Più madri al lavoro con orari compatibili, meno part-time non scelto, meno infortuni gravi; rifiuto motivato non obbliga le piccole imprese"
+02-C13,APC,0,1,1,M,no,"Titoli esteri riconosciuti in 90 giorni permettono di usare le competenze dei laureati stranieri, oggi sottoccupati nel 59,5% dei casi"
+02-C13,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+02-C13,FUT,0,1,1,B,no,Costi bassi con personale esistente; più occupazione femminile aiuta demografia e sostenibilità delle pensioni
+02-C13,EQU,2,2,2,M,no,"Colpisce i divari più ampi: madri con bassa istruzione, donne del Sud, stranieri, lavoratori dei subappalti"
+02-C13,SIC,1,1,2,M,no,Sospensione immediata della patente a crediti e incrocio pronto soccorso-INAIL contro infortuni nascosti; dati pseudonimizzati con il Garante
+02-C13,CIT,1,1,1,M,no,"Licenza per gli intermediari, vigilanza mirata e conciliazione INL rafforzano legalità e rispetto delle regole sul lavoro"
