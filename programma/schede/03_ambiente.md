@@ -365,3 +365,189 @@ Il cofinanziamento nazionale viene dalla riforma dei SAD agricoli.
 - La riallocazione è di 0,6 mld.
 
 Con P1 PIENA il prelievo SAD dell'area sale a 5,7 mld. Lo sostiene solo un menu SAD vicino al massimo, a spese di P4 e P5 o di altre aree.
+
+---
+
+## 03-P6 — Energia che si può pagare: un buono unico che segue il freddo e il caldo, aiuti mirati nelle crisi, niente buio d'inverno
+
+*Aggiunta il 1° dicembre 2026 dopo la ricerca sull'equità dell'energia (`benchmark/energia_equita.md`, con `benchmark/energia_territori.md`, `energia_redditi.md`, `energia_gruppi.md`; dati `dati/serie/03b_*`, `03c_*`, `03d_*`). Scelte politiche di chi guida il progetto: un buono unico per tutti i combustibili, che sale con il freddo e il caldo del luogo e scende senza scalini; una legge che fissa in anticipo aiuti mirati per la prossima crisi energetica. Non rifà il dividendo climatico (03-P1), di cui può essere il canale di pagamento, né il pool di energia rinnovabile a prezzo di costo (03-P2).*
+
+**Problema in un dato.**
+- **Il bonus non arriva a chi ha freddo.** Le famiglie in povertà energetica sono 2,4 milioni (9,1%, OIPE 2024), il valore più alto di sempre. Meno di una su cinque riceve il bonus sociale elettrico. Le famiglie con il bonus sono scese da 4,6 milioni nel 2023 a 2,7 milioni nel 2025, quando la soglia ISEE è tornata a 9.796 euro. Nel 2023 i bonus hanno ridotto la povertà energetica di appena 0,5 punti (Banca d'Italia).
+- **Dove abiti.** La povertà energetica riguarda il 13,4% delle famiglie del Mezzogiorno e il 5,6% del Centro; in Puglia il 18,1%. Nelle Isole solo il 30% delle famiglie ha il gas di rete: chi si scalda con gasolio, GPL o legna non ha il bonus gas. In Sardegna i bonus gas sono 0,2 ogni 100 famiglie. Per ogni famiglia in povertà energetica ci sono 2,6 bonus elettrici in Campania e 0,36 in Trentino-Alto Adige (ARERA, OIPE).
+- **Caldo.** I gradi giorno di raffrescamento sono 2,8 volte quelli del 1981-1990. Nel 2024 i morti attribuibili al caldo sono stati circa 19.000. La sorveglianza attiva delle persone fragili c'è solo in 22 città. Il 27,1% delle persone sole sopra i 65 anni vive in una casa non abbastanza calda d'inverno (UE 20,6%).
+- **Quanto guadagni.** Nel 2022 luce e gas pesavano il 14,7% del reddito del decimo più povero e il 2,9% del più ricco. Gli aiuti generali contro il caro energia hanno dato 811 euro al quinto più ricco e 468 al più povero (Banca d'Italia, QEF 738).
+- **Prezzi.** Chi consuma meno di 1.000 kWh l'anno paga l'elettricità 0,64 euro/kWh (UE 0,50). I clienti vulnerabili rimasti in maggior tutela pagano circa il 10% in più del servizio assegnato con gara agli altri clienti. Nel 2025 le sanzioni per il telemarketing scorretto di energia e telefonia sono state 520.000 euro in tutto (Eurostat, ARERA, AGCM).
+
+**Soluzione.** Cinque interventi: un buono unico al posto dei bonus luce e gas, aiuti mirati scritti in legge per la prossima crisi, il prezzo migliore per i vulnerabili, nessuno al buio o al freddo, e una misura ufficiale della povertà energetica.
+1. **Un buono energia unico.**
+   - Sostituisce il bonus sociale elettrico e il bonus gas. Spetta in automatico, sulla base dell'ISEE, senza domanda.
+   - L'importo dipende dal numero di persone, dalla zona climatica del comune (freddo d'inverno) e dai gradi giorno di raffrescamento della provincia (caldo d'estate). Una famiglia con una persona sopra i 75 anni, una persona con disabilità o un bambino sotto i 3 anni riceve una maggiorazione estiva.
+   - Vale per tutti i combustibili. Chi ha luce e gas di rete lo riceve come sconto in bolletta. Chi si scalda con gasolio, GPL, legna, pellet o teleriscaldamento lo riceve come accredito dall'INPS, come in Francia. Si può usare anche per piccoli lavori di efficienza.
+   - Senza scalini: pieno fino alla soglia attuale e poi decrescente fino a zero a 15.000 euro di ISEE. Soglie e importi sono fissati per legge per tre anni e aggiornati con i prezzi.
+   - Ogni anno la famiglia riceve un avviso: «Hai ricevuto X euro di buono energia».
+   - Se è attivo il dividendo climatico (03-P1), il suo bonus clima passa dallo stesso buono, senza un canale nuovo.
+2. **Aiuti mirati per la prossima crisi.**
+   - Se il prezzo all'ingrosso dell'elettricità o del gas supera per due mesi una soglia fissata dal Ministero, il buono si estende in automatico fino a 30.000 euro di ISEE, con importi decrescenti, finché il prezzo non torna sotto la soglia.
+   - L'estensione è pagata da un Fondo per le crisi energetiche; oltre il fondo serve una legge che indichi la copertura.
+   - I tagli generalizzati di accise, IVA e oneri, se decisi, durano al massimo sei mesi e arrivano alle Camere con una valutazione di chi ne beneficia per decile di reddito.
+   - Per i carburanti, un contributo per chi ha reddito basso e vive in un comune senza alternativa all'auto.
+3. **Il prezzo migliore per i vulnerabili.**
+   - I clienti vulnerabili ancora in maggior tutela pagano il prezzo del servizio assegnato con gara, se è più basso.
+   - Ogni anno chi ha il buono ed è nel mercato libero riceve dal Sistema informativo integrato il confronto con il servizio per i vulnerabili e può passare con un solo atto.
+   - La conferma scritta di un contratto di energia proposto al telefono, già obbligatoria, vale solo se arriva dopo la scheda di confronto con il servizio per i vulnerabili.
+4. **Nessuno al buio o al freddo.**
+   - Da novembre a marzo chi ha il buono non può avere la fornitura sospesa per morosità: la potenza si riduce e c'è un piano di rientro in 12 rate. Il venditore avvisa i servizi sociali del Comune.
+   - Il bonus per chi usa apparecchi elettromedicali salvavita diventa automatico: su richiesta della persona, l'ASL comunica solo l'uso dell'apparecchio e il suo consumo, senza la diagnosi.
+   - In ogni Comune sopra i 50.000 abitanti c'è un elenco delle persone fragili, con una chiamata attiva nei giorni di allerta per il caldo e un piano freddo d'inverno.
+5. **Una misura ufficiale.** L'ISTAT pubblica ogni anno la povertà energetica per regione, come chiede la direttiva europea sull'efficienza energetica. ARERA pubblica per provincia buoni, morosità e sospensioni. Il Governo manda alle Camere e all'UPB la valutazione per decile di reddito di ogni misura energetica sopra i 500 milioni.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi; buono decrescente fino a 15.000 euro di ISEE, con maggiorazione estiva | 0,01 / 0,25 / 0,33 → 0,33 (2029) | 1 | SAD 0,25; RIALLOCAZIONE 0,04; TARIFFE 0,04 |
+| **ESSENZIALE** | Buono unico per tutti i combustibili, automatico, decrescente fino a 12.000 euro; maggiorazione estiva solo per le famiglie con una persona sopra i 75 anni, una persona con disabilità o un bambino sotto i 3 anni; elenco dei fragili solo nei Comuni sopra i 100.000 abitanti; il resto come la piena | 0,01 / 0,13 / 0,17 → 0,17 (2029) | 0,6 | SAD 0,12; RIALLOCAZIONE 0,02; TARIFFE 0,03 |
+| ZERO | Solo regole: aiuti mirati per la crisi, prezzo migliore per i vulnerabili, conferma scritta dei contratti al telefono, bonus salvavita automatico, niente sospensioni d'inverno, misura ufficiale; i bonus luce e gas restano come oggi | 0,005 / 0,045 / 0,045 → 0,045 (2028) | 0,35 | RIALLOCAZIONE 0,005; TARIFFE 0,04 |
+
+**Costi stimati da GovernAI:**
+- buono decrescente fino a 15.000 euro: 0,2-0,25 miliardi in più rispetto ai bonus di oggi (circa 1,9 milioni di famiglie in più per la luce e 1,4 milioni per il gas, a metà importo in media);
+- accredito a chi si scalda senza rete: 0,03-0,05 miliardi, in parte con il gettito di SAD10, che sostituisce la vecchia agevolazione per il gasolio e il GPL nelle zone svantaggiate;
+- maggiorazione estiva: 0,03-0,06 miliardi;
+- elenco dei fragili e piano freddo: 0,03-0,06 miliardi;
+- bonus salvavita automatico e niente sospensioni d'inverno: 0,02-0,06 miliardi in bolletta;
+- misura ufficiale, avvisi e vigilanza: meno di 0,01 miliardi.
+
+Il costo dei bonus di oggi, circa 1,0-1,3 miliardi l'anno, resta dove è: negli oneri della bolletta. Gli aiuti di crisi non costano nulla negli anni normali. In una crisi come quella del 2022 proteggere i due quinti più poveri costa circa 5-6 miliardi l'anno, contro 16-17 di misure generali: circa 10 miliardi risparmiati per ogni anno di crisi [Stima].
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 2, 3, secondo comma, 32 e 38 della Costituzione e dell'articolo 28 della direttiva (UE) 2019/944, la presente legge assicura alle famiglie in condizione di disagio economico o fisico l'accesso all'energia necessaria per riscaldare e raffrescare l'abitazione, qualunque sia la fonte usata.
+>
+> **Art. 2 (Buono energia).** 1. A decorrere dal 1° gennaio 2028 il bonus sociale per la fornitura di energia elettrica e il bonus sociale per la fornitura di gas naturale sono sostituiti dal buono energia, riconosciuto in modo automatico ai nuclei familiari con ISEE non superiore a [PIENA: 15.000; ESSENZIALE: 12.000] euro. 2. L'importo è pieno fino alla soglia ISEE vigente per i bonus sociali e decresce in modo lineare fino ad annullarsi alla soglia del comma 1. È determinato in base alla numerosità del nucleo, alla zona climatica del comune di residenza, ai gradi giorno di raffrescamento della provincia e alla presenza nel nucleo di persone con più di 75 anni, di persone con disabilità o di bambini sotto i 3 anni. 3. Per le forniture di energia elettrica e di gas naturale il buono è riconosciuto come sconto in bolletta secondo le modalità stabilite dall'ARERA. Per i nuclei che non hanno una fornitura di gas naturale è erogato dall'INPS come accredito annuale, utilizzabile per l'acquisto di qualsiasi combustibile o servizio di riscaldamento e per piccoli interventi di efficienza energetica. 4. Le soglie e gli importi sono stabiliti con decreto del Ministro dell'ambiente e della sicurezza energetica, di concerto con il Ministro dell'economia e delle finanze, sentita l'ARERA, per periodi di tre anni, e sono aggiornati ogni anno in base all'indice dei prezzi al consumo per l'energia. 5. Restano a carico delle componenti tariffarie gli oneri dello sconto in bolletta di cui al comma 3, primo periodo, nei limiti della spesa per i bonus sociali sostenuta nell'anno precedente all'entrata in vigore della presente legge; la spesa ulteriore e l'accredito di cui al comma 3, secondo periodo, sono a carico del bilancio dello Stato. L'aggiornamento di cui al comma 4 è disposto nei limiti delle risorse stanziate; l'onere è valutato e soggetto al monitoraggio di cui all'articolo 17, commi 12 e seguenti, della legge 31 dicembre 2009, n. 196.
+>
+> **Art. 3 (Crisi energetiche).** 1. Quando la media mensile del prezzo all'ingrosso dell'energia elettrica o del gas naturale supera per due mesi consecutivi la soglia stabilita con decreto del Ministro dell'economia e delle finanze, sentita l'ARERA, la soglia ISEE dell'articolo 2 è elevata a 30.000 euro con importi decrescenti, fino al mese successivo al rientro del prezzo sotto la soglia. 2. Le disposizioni che introducono riduzioni generalizzate delle accise, dell'imposta sul valore aggiunto o degli oneri generali di sistema indicano un termine di efficacia non superiore a sei mesi e sono accompagnate da una valutazione dei loro effetti per decile di reddito, trasmessa alle Camere. 3. L'elevazione di cui al comma 1 opera nei limiti del Fondo per le crisi energetiche, istituito nello stato di previsione del Ministero dell'economia e delle finanze con la dotazione stabilita ogni anno dalla legge di bilancio; oltre tale limite è disposta con provvedimento legislativo che ne indica la copertura.
+>
+> **Art. 4 (Clienti vulnerabili).** 1. Ai clienti vulnerabili serviti in maggior tutela si applica, se più basso, il prezzo del servizio a tutele graduali assegnato con procedure concorsuali. 2. Ogni anno il gestore del Sistema informativo integrato invia ai titolari del buono serviti nel mercato libero il confronto con il servizio per i clienti vulnerabili. 3. All'articolo 51, comma 6, del Codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, è aggiunto il seguente periodo: "Per i contratti di fornitura di energia elettrica e di gas naturale, la conferma scritta è valida solo se successiva alla consegna della scheda di confronto prevista dall'ARERA."
+>
+> **Art. 5 (Tutele d'inverno e salvavita).** 1. Dal 1° novembre al 31 marzo la fornitura dei titolari del buono non può essere sospesa per morosità; è ammessa la sola riduzione della potenza, con un piano di rientro in dodici rate; il venditore ne informa i servizi sociali del Comune. 2. Su richiesta dell'interessato, le aziende sanitarie comunicano al Sistema informativo integrato esclusivamente l'uso di apparecchiature elettromedicali salvavita e il relativo fabbisogno di energia, senza dati sulla diagnosi, per riconoscere in modo automatico il bonus per disagio fisico. Le modalità sono stabilite con decreto del Ministro della salute, di concerto con il Ministro dell'ambiente e della sicurezza energetica, ai sensi dell'articolo 2-sexies del decreto legislativo 30 giugno 2003, n. 196, sentito il Garante per la protezione dei dati personali e previa valutazione d'impatto. 3. I Comuni con più di [PIENA: 50.000; ESSENZIALE: 100.000] abitanti tengono, con le aziende sanitarie, un elenco delle persone fragili esposte al caldo e al freddo e organizzano chiamate attive nei giorni di allerta.
+>
+> **Art. 6 (Misura e valutazione).** L'ISTAT pubblica ogni anno l'indicatore della povertà energetica per regione, in attuazione dell'articolo 24 della direttiva (UE) 2023/1791. L'ARERA pubblica ogni anno per provincia i buoni, le morosità e le sospensioni. Il Governo trasmette alle Camere e all'Ufficio parlamentare di bilancio la valutazione per decile di reddito delle misure energetiche di importo superiore a 500 milioni di euro; l'Ufficio può esaminarla nell'ambito delle funzioni di cui all'articolo 18 della legge 24 dicembre 2012, n. 243.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri a carico del bilancio dello Stato, pari a [PIENA: 10 milioni per il 2027, 0,25 miliardi per il 2028 e 0,29 miliardi annui dal 2029] si provvede, per [0,25] miliardi annui, mediante corrispondente riduzione dell'accantonamento del fondo speciale di parte corrente dello stato di previsione del Ministero dell'economia e delle finanze, alimentato in legge di bilancio con le misure di riforma dei sussidi ambientalmente dannosi indicate e quantificate, e per la quota restante mediante riduzione delle autorizzazioni di spesa indicate, per capitolo e per anno, nell'allegato. Gli oneri degli articoli 4 e 5, commi 1 e 2, sono a carico delle componenti tariffarie.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; scambio di dati INPS-SII-ASL; tabelle di zona climatica e di caldo per provincia | MASE, MEF, INPS, ARERA, Garante privacy |
+| 12 mesi | Buono attivo dal 2028; primi accrediti a chi si scalda senza rete; elenchi dei fragili nelle città; prima misura ISTAT | INPS, ARERA, Comuni, ASL, ISTAT |
+| Fine legislatura | Valutazione: famiglie raggiunte, povertà energetica per regione, sospensioni d'inverno, costo per famiglia aiutata | UPB, ISTAT, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Famiglie in povertà energetica | 9,1% (OIPE, 2024) | 8,0% | 7,0% |
+| Famiglie in povertà energetica raggiunte dal buono | meno di 1 su 5 (2024) | 1 su 2 | 2 su 3 |
+| Divario di povertà energetica Mezzogiorno-Centro | 13,4% contro 5,6% (2024) | 11% contro 5% | 9% contro 5% |
+| Famiglie con il bonus per disagio fisico | 86.010 (2025) | 120.000 | tutte quelle con apparecchi salvavita |
+
+**Rischi e mitigazione.**
+- **Il buono per tutti i combustibili sposta risorse:** chi ha freddo in montagna e nelle Isole senza metano riceve di più. L'importo pieno resta a chi ha l'ISEE più basso, quindi il Sud non perde nulla rispetto a oggi.
+- **Accredito usato per altro:** è vincolato a combustibili, servizi di riscaldamento e lavori, con controlli a campione; un uso diverso porta alla restituzione.
+- **La legge sulla crisi non vincola le leggi future:** non lo può fare. Ma un taglio generale deve avere una scadenza e arrivare alle Camere con i suoi effetti per reddito, così il costo si vede prima.
+- **Dati sanitari:** solo su richiesta della persona, solo l'uso dell'apparecchio e non la diagnosi, con un decreto, la valutazione d'impatto e il parere del Garante.
+*Controllo giuridico del 1° dicembre 2026: compatibile con condizioni (Costituzione, fisco e diritto UE). La bolletta paga solo lo sconto in bolletta; l'accredito per gli altri combustibili è a carico del bilancio. L'estensione del buono nelle crisi ha un fondo con la sua dotazione; una legge non può vincolare le leggi future, quindi i tagli generali hanno solo un termine massimo e una valutazione per decile. La conferma scritta dei contratti al telefono esiste già e si aggiunge la scheda di confronto; l'ASL comunica solo l'uso dell'apparecchio salvavita, con un decreto e il parere del Garante. La copertura usa un fondo speciale alimentato da misure indicate in legge di bilancio, non il gettito accertato dopo. Le correzioni sono recepite.*
+
+---
+
+## 03-P7 — Case che consumano meno, bollette giuste: lavori gratuiti per chi ha poco, case popolari con il sole sul tetto, affitti efficienti, sconti all'industria solo a chi investe
+
+*Aggiunta il 1° dicembre 2026 dopo la ricerca sull'equità dell'energia (`benchmark/energia_equita.md`, con `benchmark/energia_gruppi.md`, `energia_territori.md`, `energia_redditi.md`; dati `dati/serie/03b_*`, `03c_*`, `03d_*`). Scelte politiche di chi guida il progetto: classe energetica minima per affittare solo per i grandi proprietari, con aiuti per i piccoli; sconto pieno sulla bolletta alle imprese energivore solo per chi investe, con il risparmio restituito a famiglie e piccole imprese. Usa la quota per gli edifici del Piano sociale per il clima e risorse nazionali diverse da quelle già destinate all'affitto. Non rifà il recupero delle case popolari vuote (04-P2) né il contributo all'affitto (04-P10).*
+
+**Problema in un dato.**
+- **Chi affitta non decide i lavori.** Negli ultimi cinque anni ha fatto lavori di efficienza energetica il 16,7% dei proprietari, l'8,8% degli inquilini e il 5,8% degli inquilini poveri (Eurostat, 2023).
+- **I soldi pubblici sono andati a chi ha di più.** Tra il 40% e il 43% delle famiglie che hanno usato Superbonus ed ecobonus sta nel quinto più ricco (Banca d'Italia). Il Superbonus ha dato 2.393 euro per abitante al Centro-Nord e 1.912 al Mezzogiorno: è andato dove fa più freddo, non dove c'è più povertà energetica (ENEA, OIPE).
+- **Case popolari.** Circa 300.000 alloggi popolari sono nelle classi energetiche peggiori, F e G (Federcasa-Nomisma, dato di stampa da verificare). Chi ci abita ha spesso il reddito più basso e la bolletta più alta per metro quadro.
+- **Bollette.** Le agevolazioni alle imprese energivore valgono circa 2 miliardi l'anno, per 5.381 imprese, il 79% al Nord. Gli altri clienti le pagano con circa 1,47 miliardi, e il 62% di questa cifra viene da famiglie e piccole imprese. Una piccola impresa paga l'elettricità 0,389 euro/kWh: il 36% sopra la media UE e 2,9 volte la grande impresa (ARERA, CSEA, Eurostat).
+- **Dove abiti.** Al Sud ogni cliente ha perso 60 minuti di corrente nel 2024, con 5,6 interruzioni, contro 37 minuti e 2,7 interruzioni al Centro-Nord; nei piccoli comuni della Puglia si arriva a 99 minuti (ARERA). Al Sud ci sono 25 impianti fotovoltaici domestici ogni 1.000 abitanti, al Centro-Nord 33.
+- **Comunità energetiche.** A fine 2025 le comunità energetiche rinnovabili operative avevano circa 18.000 membri (dato GSE riportato dalla stampa): poche, e quasi mai con chi non ha un tetto.
+
+**Soluzione.** Cinque interventi: lavori gratuiti per chi ha poco, case popolari efficienti, affitti efficienti senza togliere case dal mercato, sconti all'industria legati agli investimenti, reti e comunità energetiche che arrivano anche al Sud e a chi è in affitto.
+1. **Lavori gratuiti per chi ha poco.**
+   - Le famiglie con ISEE fino a 15.000 euro che vivono in case di classe F o G ricevono i lavori gratis: isolamento leggero, infissi, pompe di calore, schermature contro il caldo.
+   - Uno sportello pubblico per provincia, con ENEA e gli enti delle case popolari, fa la diagnosi, sceglie l'impresa con gara e segue i lavori, come in Irlanda.
+   - Priorità alle regioni con povertà energetica sopra il 12% e alle zone più calde.
+   - Si usa la quota per gli edifici del Piano sociale per il clima, spostata verso le case peggiori e le famiglie più povere, più un cofinanziamento nazionale.
+2. **Case popolari efficienti, con il sole sul tetto.**
+   - Piano decennale per gli alloggi popolari abitati in classe F e G: isolamento, pompe di calore, fotovoltaico sul tetto e una comunità energetica per ogni caseggiato.
+   - I lavori si fanno con contratti di rendimento energetico: l'impresa è pagata con i risparmi. L'ente gestore tiene una parte dei risparmi per la manutenzione.
+   - Gli inquilini non possono pagare di più in totale, tra canone e bolletta.
+3. **Affitti efficienti.**
+   - Per le società e per chi possiede più di quattro abitazioni: nessun nuovo contratto di affitto per le case in classe G dal 2030 e in classe F dal 2034, con un attestato energetico valido e verificato a campione. Il rinnovo tacito non conta come contratto nuovo.
+   - Chi viola la regola non rende nullo il contratto, che resta valido per l'inquilino: paga una sanzione, deve fare i lavori entro due anni e nel frattempo il canone scende del 10%.
+   - Esenzioni per gli edifici vincolati e quando i lavori costano troppo rispetto al valore della casa.
+   - I piccoli proprietari non hanno obblighi: se affittano a canone concordato ricevono un contributo maggiorato per i lavori.
+   - Dal 2028, quando parte il prezzo europeo della CO₂ sul riscaldamento, il costo si divide tra proprietario e inquilino secondo la classe energetica, come in Germania: il proprietario paga il 10% in classe A e il 90% in classe G.
+4. **Sconti all'industria solo a chi investe.**
+   - Le agevolazioni in bolletta alle imprese energivore restano nei limiti europei, ma sono piene solo per chi realizza le misure della diagnosi energetica o copre almeno metà dei consumi con contratti di energia rinnovabile. Per le altre scendono nella misura richiesta dalle regole europee.
+   - Il risparmio, circa 0,3 miliardi l'anno, riduce la parte degli oneri che oggi pagano famiglie e piccole imprese.
+   - Le nuove regole si notificano alla Commissione europea e valgono dopo la sua autorizzazione, con un periodo transitorio per chi ha già investito contando sulle regole di oggi.
+5. **Reti e comunità energetiche per tutti.**
+   - Il Ministro indica all'ARERA, che resta indipendente, l'obiettivo di portare entro il 2030 la durata delle interruzioni in ogni regione sotto 1,2 volte la media italiana e di rafforzare gli indennizzi automatici per le interruzioni lunghe.
+   - Le comunità energetiche finanziate con fondi pubblici offrono almeno il 20% dei posti alle famiglie con il buono energia (03-P6) e agli inquilini delle case popolari, senza costi di ingresso; i posti non richiesti in sei mesi tornano liberi. L'incentivo più alto per l'energia condivisa con loro parte dopo l'autorizzazione europea.
+   - Il GSE pubblica ogni anno chi fa parte delle comunità energetiche, per Comune.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi; circa 40.000 case l'anno con lavori gratuiti e 30.000 alloggi popolari l'anno | 0,05 / 0,30 / 0,45 → 0,50 (2030) | 1 | SPESE_FISCALI 0,35; TARIFFE 0,15 |
+| ESSENZIALE | Lavori gratuiti e case popolari dimezzati (circa 20.000 e 15.000 l'anno), solo con la quota del Piano sociale per il clima e un cofinanziamento ridotto; obiettivo di qualità delle reti senza indennizzi raddoppiati; il resto come la piena | 0,02 / 0,12 / 0,18 → 0,20 (2030) | 0,55 | SPESE_FISCALI 0,15; TARIFFE 0,05 |
+| **ZERO** | Solo regole: sconti all'industria legati agli investimenti, classe minima per i grandi proprietari, 20% dei posti nelle comunità energetiche, Piano sociale per il clima spostato verso le case F e G, obiettivo di qualità delle reti, dati pubblici | 0,005 / 0,005 / 0,005 → 0,005 | 0,35 | RIALLOCAZIONE 0,005 |
+
+**Costi stimati da GovernAI:**
+- lavori gratuiti: circa 0,6-0,9 miliardi l'anno nella piena, in gran parte dalla quota per gli edifici del Piano sociale per il clima (già programmata, quindi spostata senza costi nuovi), con un cofinanziamento nazionale di 0,15 miliardi;
+- case popolari: 0,12 miliardi l'anno di parte pubblica, il resto pagato con i risparmi e con gli incentivi già esistenti (conto termico, comunità energetiche);
+- contributo ai piccoli proprietari che affittano a canone concordato e sportelli: 0,08 miliardi;
+- qualità delle reti e comunità energetiche: 0,15 miliardi in bolletta, come investimenti remunerati dalle tariffe di distribuzione;
+- sconti all'industria: nessun costo per il bilancio; fino a circa 0,3 miliardi possono spostarsi in bolletta dagli energivori che non investono a famiglie e piccole imprese, secondo quanto consentono le regole europee.
+
+La parte nazionale si paga con risorse generali del bilancio diverse da quelle già destinate all'affitto (04-P10, 04-P11).
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra e decreto legislativo di recepimento della direttiva (UE) 2024/1275)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, secondo comma, 41, 42 e 117 della Costituzione, delle direttive (UE) 2024/1275 e 2023/1791 e del regolamento (UE) 2023/955, la presente legge orienta la spesa pubblica per l'efficienza energetica degli edifici verso le abitazioni peggiori e le famiglie con meno risorse, e distribuisce in modo più equo i costi del sistema elettrico.
+>
+> **Art. 2 (Lavori gratuiti per le famiglie a basso reddito).** 1. Le famiglie con ISEE non superiore a 15.000 euro che abitano in edifici di classe energetica F o G possono ottenere gratuitamente interventi di efficienza energetica e di protezione dal caldo, nei limiti delle risorse del Piano sociale per il clima destinate agli edifici e del fondo di cui al comma 3. 2. In ogni provincia uno sportello unico, costituito dall'ENEA con gli enti gestori dell'edilizia residenziale pubblica, esegue la diagnosi, affida i lavori con procedure di evidenza pubblica e ne verifica i risultati. 3. È istituito presso il Ministero dell'ambiente e della sicurezza energetica il Fondo per il cofinanziamento nazionale, con una dotazione di [PIENA: 0,15; ESSENZIALE: 0,08] miliardi di euro annui dal 2028. Il Governo propone alla Commissione europea la modifica del Piano sociale per il clima necessaria. 4. Le risorse sono assegnate con criteri di bisogno: povertà energetica, classe energetica, gradi giorno di riscaldamento e di raffrescamento.
+>
+> **Art. 3 (Edilizia residenziale pubblica).** 1. Le Regioni e gli enti gestori adottano, d'intesa con lo Stato, piani decennali di riqualificazione energetica degli alloggi di edilizia residenziale pubblica abitati in classe F o G, anche mediante contratti di rendimento energetico ai sensi del decreto legislativo 4 luglio 2014, n. 102, e la costituzione di comunità energetiche rinnovabili. 2. La somma del canone e della spesa energetica dell'inquilino non può aumentare per effetto degli interventi. 3. Una quota dei risparmi, stabilita dal contratto, è destinata alla manutenzione degli alloggi.
+>
+> **Art. 4 (Prestazione minima degli alloggi in locazione).** 1. Dal 1° gennaio 2030 le persone giuridiche e le persone fisiche proprietarie di più di quattro unità abitative non possono stipulare nuovi contratti di locazione abitativa per unità in classe energetica G, e dal 1° gennaio 2034 in classe F. 2. Il divieto non si applica agli edifici vincolati e quando il costo degli interventi necessari supera la soglia stabilita con decreto in rapporto al valore dell'immobile. La classe energetica è accertata con attestato di prestazione energetica in corso di validità. Il rinnovo tacito di un contratto in corso non costituisce nuovo contratto. 2-bis. In caso di violazione il contratto resta valido; al locatore si applica una sanzione amministrativa da 1.000 a 10.000 euro e l'obbligo di eseguire gli interventi entro due anni, durante i quali il canone è ridotto del 10 per cento. 3. Ai proprietari di non più di quattro unità che le locano a canone concordato ai sensi dell'articolo 2, comma 3, della legge 9 dicembre 1998, n. 431, spetta un contributo maggiorato per gli interventi di efficienza. 4. Dall'avvio del sistema di scambio di quote di emissione per gli edifici, il costo del carbonio sulla spesa per il riscaldamento, calcolato in modo forfettario sulla base dei consumi e del prezzo medio delle quote, è a carico del proprietario per una quota crescente con il peggioramento della classe energetica, dal 10 per cento per la classe A al 90 per cento per la classe G; il conduttore la detrae dal canone o dalle spese. Le modalità di calcolo sono stabilite con decreto.
+>
+> **Art. 5 (Agevolazioni alle imprese a forte consumo di energia).** 1. Le agevolazioni sulle componenti degli oneri generali per le imprese a forte consumo di energia elettrica, nei limiti previsti dalla disciplina europea sugli aiuti di Stato per il clima, l'ambiente e l'energia, spettano in misura piena alle imprese che attuano le misure indicate nella diagnosi energetica o che coprono almeno il 50 per cento dei consumi con contratti di acquisto di energia da fonti rinnovabili; per le altre imprese sono ridotte nella misura necessaria a rispettare le condizioni previste dalla disciplina europea. 2. Le minori agevolazioni riducono la componente tariffaria a carico dei clienti domestici e delle piccole imprese in bassa tensione. 3. La disposizione si applica dal secondo anno successivo all'entrata in vigore della presente legge. Le modifiche sono notificate alla Commissione europea ai sensi dell'articolo 108, paragrafo 3, del Trattato sul funzionamento dell'Unione europea e si applicano dalla data dell'autorizzazione.
+>
+> **Art. 6 (Reti e comunità energetiche).** 1. Il Ministro dell'ambiente e della sicurezza energetica, con l'atto di indirizzo di cui all'articolo 2, comma 21, della legge 14 novembre 1995, n. 481, indica all'ARERA, per il periodo regolatorio successivo al 2027, l'obiettivo di ridurre i divari regionali nella continuità del servizio elettrico, proponendo come riferimento una durata delle interruzioni non superiore a 1,2 volte la media nazionale entro il 2030 [PIENA: e il rafforzamento degli indennizzi automatici per le interruzioni prolungate]; l'ARERA ne tiene conto nell'esercizio delle proprie competenze. 2. Le comunità energetiche rinnovabili che ricevono contributi pubblici offrono almeno il 20 per cento dei posti ai titolari del buono energia e agli inquilini di edilizia residenziale pubblica, senza oneri di ingresso; i posti non richiesti entro sei mesi tornano liberi. Per l'energia condivisa con questi membri l'incentivo è maggiorato secondo le modalità stabilite con decreto del Ministro, previa autorizzazione della Commissione europea della modifica del regime di aiuti. 3. Il GSE pubblica ogni anno, per Comune, i membri delle comunità energetiche per categoria.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri a carico del bilancio dello Stato, pari a [PIENA: 50 milioni per il 2027, 0,20 miliardi per il 2028, 0,30 miliardi per il 2029 e 0,35 miliardi annui dal 2030] si provvede mediante corrispondente riduzione dell'accantonamento del fondo speciale di parte corrente dello stato di previsione del Ministero dell'economia e delle finanze, alimentato in legge di bilancio con misure indicate e quantificate diverse da quelle destinate al sostegno all'affitto. Gli oneri dell'articolo 6 sono a carico delle componenti tariffarie.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato e schema di decreto di recepimento della direttiva sugli edifici; proposta di modifica del Piano sociale per il clima; ricognizione degli alloggi popolari F e G | MASE, MIT, MEF, Regioni, Federcasa |
+| 12 mesi | Sportelli attivi in ogni provincia; primi contratti di rendimento nelle case popolari; atto di indirizzo all'ARERA; nuove regole sugli energivori notificate | ENEA, enti gestori, ARERA, GSE |
+| Fine legislatura | Valutazione: case riqualificate per reddito e regione, bollette degli inquilini, interruzioni per regione, membri delle comunità energetiche | ENEA, ISTAT, UPB, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Case di famiglie con ISEE fino a 15.000 euro riqualificate | da rilevare (2026) | 80.000 | 200.000 |
+| Alloggi popolari in classe F o G | circa 300.000 (stampa, da verificare) | 240.000 | 150.000 |
+| Durata delle interruzioni elettriche al Sud | 60 minuti contro 37 al Centro-Nord (2024) | 50 minuti | 45 minuti |
+| Membri delle comunità energetiche con il buono energia o in case popolari | da rilevare (2026) | 20.000 | 60.000 |
+
+**Rischi e mitigazione.**
+- **Grandi proprietari che vendono invece di ristrutturare:** l'obbligo riguarda solo i nuovi contratti, con un calendario noto da anni e le esenzioni per costi sproporzionati; i piccoli proprietari, che sono la maggior parte, non hanno obblighi.
+- **Imprese energivore che spostano la produzione all'estero:** lo sconto resta nei limiti europei, e chi investe lo mantiene pieno; la riduzione riguarda solo chi non fa nemmeno le misure della propria diagnosi.
+- **Lavori gratuiti fatti male o pagati troppo:** gara dello sportello pubblico, verifica a lavori finiti e pagamento legato al risultato.
+- **Fondo sociale per il clima in ritardo:** se il prezzo europeo della CO₂ sul riscaldamento slitta, slitta anche la quota UE; il cofinanziamento nazionale parte comunque, con meno case l'anno.
+*Controllo giuridico del 1° dicembre 2026: compatibile con condizioni; servono l'intesa con le Regioni per le case popolari, l'approvazione europea della modifica del Piano sociale per il clima e la notifica delle nuove regole su energivori e comunità energetiche. Il divieto di affittare case G e F ha una sanzione senza nullità del contratto, esclude i rinnovi taciti e richiede un attestato valido; la ripartizione del costo della CO₂ è scritta in legge. Gli sconti agli energivori si riducono solo nella misura consentita dalle regole europee; all'ARERA, che è indipendente, si danno indirizzi e non obiettivi vincolanti; i posti nelle comunità energetiche sono offerti, non imposti. La copertura non usa SF28, già destinata all'affitto. Le correzioni sono recepite.*

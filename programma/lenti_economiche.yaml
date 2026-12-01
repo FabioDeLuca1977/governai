@@ -375,6 +375,46 @@ proposte:
       giudizio: favorevole
       perche: Pagare carbonio nel suolo, acqua pulita e biodiversità riconosce il valore del capitale naturale che oggi il mercato non paga.
     compromesso: 'Costerebbe 0,5 miliardi l''anno, pagati da chi riceve pagamenti per ettaro senza risultati e gasolio agevolato; le piccole aziende ricevono consulenza gratuita. Esclusa dall''intermedio: nessun effetto oggi.'
+  03-P6:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Dare il sostegno a chi spende tutto il reddito sostiene i consumi, e nelle crisi aiuti mirati costano meno e proteggono di più."
+    austriaca:
+      giudizio: con riserve
+      perche: "Un buono che non distorce la scelta del combustibile è meglio dei prezzi ribassati, ma estende un trasferimento pubblico e lega il prezzo dei vulnerabili a una gara."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Un solo canale automatico, una regola scritta prima della crisi e una misura ufficiale della povertà energetica rendono gli aiuti più prevedibili e verificabili."
+    comportamentale:
+      giudizio: favorevole
+      perche: "L'automatismo supera il mancato uso dei bonus, e l'avviso annuale rende visibile l'aiuto ricevuto."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "La proposta protegge le famiglie ma non cambia molto l'innovazione nel settore."
+    ecologica:
+      giudizio: con riserve
+      perche: "Gli aiuti mirati nelle crisi evitano di ribassare per tutti il prezzo dei fossili, ma il buono paga anche gasolio e GPL."
+    compromesso: "Lo Stato spende circa 0,14 miliardi l'anno nella versione essenziale, con la riforma dei sussidi dannosi; ne beneficiano le famiglie con ISEE basso e chi si scalda senza metano, mentre nelle crisi chi sta sopra le soglie riceve meno di prima."
+  03-P7:
+    keynesiana:
+      giudizio: favorevole
+      perche: "I lavori nelle case e nelle case popolari sono investimenti che sostengono edilizia e occupazione, soprattutto al Sud."
+    austriaca:
+      giudizio: contraria
+      perche: "La classe minima per affittare limita l'uso della proprietà e le condizioni sugli sconti agli energivori sono decise dallo Stato, non dal mercato."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Sportelli pubblici con gare e verifiche, regole scritte in anticipo e sconti legati a impegni misurabili danno incentivi più chiari."
+    comportamentale:
+      giudizio: favorevole
+      perche: "Chi paga la bolletta non decide i lavori: fare i lavori al posto della famiglia e dividere il costo della CO2 con il proprietario supera questo blocco."
+    schumpeteriana:
+      giudizio: favorevole
+      perche: "Contratti di rendimento, comunità energetiche e sconti legati agli investimenti spingono le imprese a innovare."
+    ecologica:
+      giudizio: favorevole
+      perche: "Riduce i consumi delle case peggiori e porta le rinnovabili sui tetti delle case popolari."
+    compromesso: "Nella versione piena lo Stato spende 0,35 miliardi l'anno più la quota UE del Piano sociale per il clima; pagano di più gli energivori che non investono e i grandi proprietari di case inefficienti, ne beneficiano inquilini, famiglie con ISEE basso e piccole imprese."
   04-P1:
     keynesiana:
       giudizio: favorevole

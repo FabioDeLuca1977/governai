@@ -1,0 +1,66 @@
+dato,valore,unita,periodo,fonte,url
+bonus_soglia_isee_2025,9530.0,euro ISEE,2025,"ARERA, I numeri della Relazione annuale 2025 (20.000 con 4+ figli)",https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf
+bonus_soglia_isee_2026,9796.0,euro ISEE,2026,"ARERA, delibera 2/2026/R/com (comunicato 23/1/2026)",https://www.arera.it/comunicati-stampa/dettaglio/bonus-sociali-arera-alza-a-9796-euro-la-soglia-isee-per-laccesso-alle-agevolazioni-per-acqua-luce-gas-e-rifiuti
+bonus_soglia_isee_2023_rafforzata,15000.0,euro ISEE,2023,L. 197/2022 art. 1 c. 17 (via comunicato ARERA),https://www.arera.it/comunicati-stampa/dettaglio/energia-nel-2023-oltre-75-milioni-di-bonus-sociali-24
+bonus_elettrico_beneficiari_2021,2.5,mln,2021,"ARERA, comunicato 19/7/2024 (gas 1,5 mln)",https://www.arera.it/comunicati-stampa/dettaglio/energia-nel-2023-oltre-75-milioni-di-bonus-sociali-24
+bonus_elettrico_beneficiari_2022,3.8,mln,2022,"ARERA, comunicato 19/7/2024 (gas 2,4 mln)",https://www.arera.it/comunicati-stampa/dettaglio/energia-nel-2023-oltre-75-milioni-di-bonus-sociali-24
+bonus_elettrico_beneficiari_2023,4.576,mln,2023,"ARERA, comunicato 19/7/2024 (gas poco più di 3 mln; 7,6 mln bonus, oltre 2,4 mld)",https://www.arera.it/comunicati-stampa/dettaglio/energia-nel-2023-oltre-75-milioni-di-bonus-sociali-24
+bonus_elettrico_beneficiari_2024,2.8,mln,2024,"ARERA, Rapporto bonus sociali 2025, comunicato 17/11/2026 (gas 1,7 mln)",https://www.arera.it/fileadmin/allegati/com_stampa/26/26.11.16_Comunicato_ARERA_Rapporto_Bonus_sociali_energia_2025.pdf
+bonus_elettrico_beneficiari_2025,2.7,mln,2025,"ARERA, Rapporto bonus sociali 2025 (gas oltre 1,6 mln)",https://www.arera.it/fileadmin/allegati/com_stampa/26/26.11.16_Comunicato_ARERA_Rapporto_Bonus_sociali_energia_2025.pdf
+bonus_ordinari_costo_2025,1.3,mld euro,2025,"ARERA, Rapporto bonus sociali 2025 ('quasi'; la Relazione annuale riporta cifre diverse)",https://www.arera.it/fileadmin/allegati/com_stampa/26/26.11.16_Comunicato_ARERA_Rapporto_Bonus_sociali_energia_2025.pdf
+bonus_straordinario_200_famiglie_2025,3.4,mln,2025,"ARERA, Rapporto bonus sociali 2025 (DL 19/2025, ISEE fino a 25.000; 683 mln)",https://www.arera.it/fileadmin/allegati/com_stampa/26/26.11.16_Comunicato_ARERA_Rapporto_Bonus_sociali_energia_2025.pdf
+famiglie_isee_sotto_soglia_2025,4.0,mln (oltre),2025,"ARERA, Relazione annuale 2025 (famiglie con ISEE sotto 9.530 entrate nella procedura)",https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf
+bonus_elettrico_importo_2026_1_2_comp,146.0,euro/anno,2026,"ARERA, delibera 588/2025, tab. 10 (3-4 comp. 186,15; oltre 4: 204,40)",https://www.arera.it/fileadmin/allegati/docs/25/588-2025-R-com-TABELLE.xlsx
+bonus_gas_importo_2026_zona_E_riscald,157.29,euro/anno,2026,"ARERA, delibera 588/2025, tab. 11-12 (solo acqua calda e cottura 39,16)",https://www.arera.it/fileadmin/allegati/docs/25/588-2025-R-com-TABELLE.xlsx
+bonus_automatico_famiglie_mai_domanda_2021,66.0,% dei beneficiari 2021,2021,"ARERA, comunicato giugno 2021: oltre 3 mln, due terzi mai fatto domanda",https://www.arera.it/fileadmin/EN/PRESS/2021/210630eng.pdf
+pod_domestici_maggior_tutela_vulnerabili_2025,3.2,mln,2025,"ARERA, Relazione annuale 2025 (10,4% dei 30,5 mln)",https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf
+pod_domestici_stg_2025,3.0,mln,2025,"ARERA, Relazione annuale 2025 (9,9%)",https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf
+pod_domestici_mercato_libero_2025,24.3,mln,2025,"ARERA, Relazione annuale 2025 (79,7%)",https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf
+prezzo_maggior_tutela_gen2026,27.97,c€/kWh con imposte,gen-2026,"ARERA, Relazione annuale 2025 (cliente 2.000 kWh, 3 kW)",https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf
+prezzo_stg_gen2026,25.3,c€/kWh con imposte,gen-2026,"ARERA, Relazione annuale 2025",https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf
+gas_prezzo_libero_2025,112.4,c€/m3,2025,"ARERA, Relazione annuale 2025 (vulnerabili 93,5)",https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf
+gas_prezzo_vulnerabili_2025,93.5,c€/m3,2025,"ARERA, Relazione annuale 2025",https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf
+risparmio_migliore_offerta_elettricita_2025,114.0,euro/anno,2025,"ARERA, Monitoraggio retail 2025 (rapporto 354/2026, -16%, 2.000 kWh)",https://www.arera.it/fileadmin/allegati/docs/26/354-2026-I-com.pdf
+risparmio_migliore_offerta_gas_2025,195.0,euro/anno,2025,"ARERA, Monitoraggio retail 2025 (-11%, 1.400 Smc)",https://www.arera.it/fileadmin/allegati/docs/26/354-2026-I-com.pdf
+vulnerabili_quota_pod_domestici_dic2025,36.4,%,dic-2025,"ARERA, Monitoraggio retail 2025 (26,1% nel libero, 9,9% in maggior tutela)",https://www.arera.it/fileadmin/allegati/docs/26/354-2026-I-com.pdf
+sospensioni_richieste_libero_elettr_2025,3.3,% punti domestici,2025,"ARERA, Monitoraggio retail 2025, cap. 8 (maggior tutela 2,6; STG 2,1)",https://www.arera.it/fileadmin/allegati/docs/26/354-2026-I-com.pdf
+sospensioni_richieste_libero_gas_2025,2.0,% punti domestici,2025,"ARERA, Monitoraggio retail 2025, cap. 8 (tutela vulnerabili 1,9)",https://www.arera.it/fileadmin/allegati/docs/26/354-2026-I-com.pdf
+bolletta_el_vulnerabili_IVtrim2026,43.43,c€/kWh,IV-2026,"ARERA, comunicato 29/9/2026 (+37,3% sul trimestre)",https://www.arera.it/comunicati-stampa/dettaglio/elettricita-maggior-tutela-373-nel-iv-trimestre-2026-per-i-clienti-vulnerabili
+bolletta_el_quota_materia_energia,68.6,%,IV-2026,"ARERA, comunicato 29/9/2026 (approvvigionamento 63,7 + vendita 4,9)",https://www.arera.it/comunicati-stampa/dettaglio/elettricita-maggior-tutela-373-nel-iv-trimestre-2026-per-i-clienti-vulnerabili
+bolletta_el_quota_rete,14.2,%,IV-2026,"ARERA, comunicato 29/9/2026",https://www.arera.it/comunicati-stampa/dettaglio/elettricita-maggior-tutela-373-nel-iv-trimestre-2026-per-i-clienti-vulnerabili
+bolletta_el_quota_oneri_sistema,7.6,%,IV-2026,"ARERA, comunicato 29/9/2026 (3,32 c€/kWh)",https://www.arera.it/comunicati-stampa/dettaglio/elettricita-maggior-tutela-373-nel-iv-trimestre-2026-per-i-clienti-vulnerabili
+bolletta_el_quota_imposte,9.6,%,IV-2026,"ARERA, comunicato 29/9/2026 (IVA e accise 4,18 c€/kWh)",https://www.arera.it/comunicati-stampa/dettaglio/elettricita-maggior-tutela-373-nel-iv-trimestre-2026-per-i-clienti-vulnerabili
+bolletta_el_spesa_annua_2026,665.38,euro/anno,2026,"ARERA, comunicato 29/9/2026 (2025: 608,72)",https://www.arera.it/comunicati-stampa/dettaglio/elettricita-maggior-tutela-373-nel-iv-trimestre-2026-per-i-clienti-vulnerabili
+bolletta_gas_vulnerabili_set2026,162.02,c€/m3,set-2026,"ARERA, nota 2/10/2026 (cliente tipo 1.100 m3)",https://www.arera.it/fileadmin/allegati/com_stampa/26/Nota_stampa_aggiornamento_mensile_vulnerabili_gas_SETTEMBRE_2026.pdf
+bolletta_gas_quota_imposte,24.41,%,set-2026,"ARERA, nota 2/10/2026 (oneri 3,07; rete 14,93; materia 53,99)",https://www.arera.it/fileadmin/allegati/com_stampa/26/Nota_stampa_aggiornamento_mensile_vulnerabili_gas_SETTEMBRE_2026.pdf
+oipe_famiglie_pe_2024,2.4,mln,2024,"OIPE, La povertà energetica in Italia nel 2024 (17/12/2025): 9,1%, IC 8,4-9,7",https://oipeosservatorio.it/wp-content/uploads/2025/12/2025_PE_ITA_2024.pdf
+oipe_pe_famiglie_con_minori_2024,11.4,%,2024,OIPE 2024,https://oipeosservatorio.it/wp-content/uploads/2025/12/2025_PE_ITA_2024.pdf
+oipe_pe_puglia_2024,18.1,%,2024,"OIPE 2024 (minimo Lazio 5,0)",https://oipeosservatorio.it/wp-content/uploads/2025/12/2025_PE_ITA_2024.pdf
+oipe_bonus_erogati_2024,4.5,mln,2024,"OIPE 2024 su dati ARERA (7,58 mln nel 2023; importi da 2.143 a 453 mln)",https://oipeosservatorio.it/wp-content/uploads/2025/12/2025_PE_ITA_2024.pdf
+oipe_quota_pe_con_bonus_elettrico,20.0,% circa (meno di un quinto),2024,OIPE 2024,https://oipeosservatorio.it/wp-content/uploads/2025/12/2025_PE_ITA_2024.pdf
+pniec2020_obiettivo_pe_2030,7.5,% famiglie (7-8),2030,"PNIEC 2020, citato in Banca d'Italia QEF 1083/2026",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+mercato_libero_quota_famiglie_el_2023,70.7,%,2023,"Banca d'Italia QEF 1083/2026 (gas 74,1%)",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+misure_caro_energia_2022_totale,60.47,mld euro,2022,"Camera-RGS, dossier DFP 8 (marzo 2023)",https://documenti.camera.it/leg19/dossier/testi/DFP008.htm
+misure_2022_azzeramento_oneri,12.447,mld euro,2022,"Camera-RGS, dossier DFP 8 (elettricità 9,015; gas 3,432)",https://documenti.camera.it/leg19/dossier/testi/DFP008.htm
+misure_2022_accise_iva_carburanti,5.955,mld euro,2022,"Camera-RGS, dossier DFP 8",https://documenti.camera.it/leg19/dossier/testi/DFP008.htm
+misure_2022_iva_gas_5,2.489,mld euro,2022,"Camera-RGS, dossier DFP 8",https://documenti.camera.it/leg19/dossier/testi/DFP008.htm
+misure_2022_crediti_imposta_imprese,20.263,mld euro,2022,"Camera-RGS, dossier DFP 8",https://documenti.camera.it/leg19/dossier/testi/DFP008.htm
+misure_2022_bonus_sociale,2.811,mld euro,2022,"Camera-RGS, dossier DFP 8",https://documenti.camera.it/leg19/dossier/testi/DFP008.htm
+misure_2022_indennita_200_150,8.866,mld euro,2022,"Camera-RGS, dossier DFP 8",https://documenti.camera.it/leg19/dossier/testi/DFP008.htm
+misure_set2021_gen2023_bruegel,92.7,mld euro,set-2021/gen-2023,"Bruegel, dataset sulle misure nazionali (stanziamenti)",https://www.bruegel.org/blog-post/fiscal-side-europes-energy-crisis-facts-problems-and-prospects
+bi738_perdita_potere_acquisto_senza_misure,81.3,mld euro,2022,"Banca d'Italia QEF 738 (49,6 con le misure)",https://www.bancaditalia.it/pubblicazioni/qef/2022-0738/QEF_738_22.pdf
+bi738_gini_neutralizzato,70.0,% dell'aumento,2022,"Banca d'Italia QEF 738 (Gini da 34,7 a 36,7 senza misure)",https://www.bancaditalia.it/pubblicazioni/qef/2022-0738/QEF_738_22.pdf
+upb_accise_decile_ricco_su_povero,6.5,volte,2022,"UPB, Flash 2/2022, p. 13, via Pagella Politica (stampa; sito UPB non raggiungibile)",https://www.upbilancio.it/wp-content/uploads/2022/10/Sintesi-Flash-2_2022.pdf
+upb_misure_contenimento_aumento_spesa,46.0,%,2022,"UPB, Flash 2/2022 (via sintesi; primo decile -88%)",https://www.upbilancio.it/wp-content/uploads/2022/10/Sintesi-Flash-2_2022.pdf
+fsc_dotazione_ue_2026_2032,65.0,mld euro,2026-2032,"Commissione UE, orientamenti C/2025/1597 (54,6 se ETS2 dal 2028)",https://eur-lex.europa.eu/eli/C/2025/1597/oj/eng
+fsc_italia_quota_ue,7.02,mld euro,2026-2032,"stampa (Renewable Matter, 7/8/2026), coerente con il 10,81% del Reg. 2023/955",https://www.qualenergia.it/articoli/piano-sociale-per-clima-93-miliardi-pronto-invio-bruxelles/
+piano_sociale_clima_totale,9.3,mld euro,2026-2032,"stampa (QualEnergia): circa 7 UE + 2,3 cofinanziamento",https://www.qualenergia.it/articoli/piano-sociale-per-clima-93-miliardi-pronto-invio-bruxelles/
+piano_sociale_clima_sostegno_reddito,1.34,mld euro,2026-2032,"stampa (QualEnergia, Renewable Matter): 'bonus sociale plus' fino a 400 euro/anno, ISEE fino a 25.000",https://www.qualenergia.it/articoli/piano-sociale-per-clima-93-miliardi-pronto-invio-bruxelles/
+piano_sociale_clima_trasporti,4.6,mld euro,2026-2032,"stampa (QualEnergia): di cui Il mio conto mobilità circa 1,74",https://www.qualenergia.it/articoli/piano-sociale-per-clima-93-miliardi-pronto-invio-bruxelles/
+piano_sociale_clima_edifici,3.3,mld euro,2026-2032,stampa (QualEnergia): soprattutto ERP in classe F-G,https://www.qualenergia.it/articoli/piano-sociale-per-clima-93-miliardi-pronto-invio-bruxelles/
+superbonus_onere_stato_fine2025,124.0,mld euro,2025,ENEA via stampa (Avvenire),https://www.avvenire.it/rubriche/zerovirgola/il-superbonus-ci-e-costato-come-sei-finanziarie-pero_103976
+upb_bonus_edilizi_2008_2019_meta_al_10pct,50.0,% delle detrazioni,2008-2019,"UPB, audizione 16/3/2023 (al 10% più ricco dei contribuenti; oltre il 60% al Nord)",https://www.upbilancio.it/wp-content/uploads/2023/03/Sintesi-Audizione-incentivi-fisc_edil.pdf
+aree_interne_residenti,13.43,mln,2020,"ISTAT, Focus aree interne 2022 (22,7% della popolazione, 3.834 comuni)",https://www.istat.it/it/files/2022/07/FOCUS-AREE-INTERNE-2021.pdf
+aree_interne_periferici_ultraperiferici,5.3,mln (circa),2020,"ISTAT, Focus aree interne 2022 (periferici 7,9%, ultraperiferici circa 1,2%)",https://www.istat.it/it/files/2022/07/FOCUS-AREE-INTERNE-2021.pdf
+comuni_scarse_alternative_auto,766.0,comuni,2024,"T&E/Università della Tuscia via stampa (Teleborsa, 13/10/2026)",https://www.teleborsa.it/DettaglioNews/99_2026-10-13_TLB/Transport-poverty-quasi-una-famiglia-italiana-su-cinque-fatica-a-sostenere-il-costo-della-mobilit.html
+famiglie_poverta_trasporti,4.9,mln,2024,"T&E/Università della Tuscia via stampa (18,46%; 643.189 dei primi tre decili vulnerabili ai carburanti)",https://www.teleborsa.it/DettaglioNews/99_2026-10-13_TLB/Transport-poverty-quasi-una-famiglia-italiana-su-cinque-fatica-a-sostenere-il-costo-della-mobilit.html

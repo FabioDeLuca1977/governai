@@ -1119,3 +1119,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 02-C13,EQU,2,2,2,M,no,"Colpisce i divari più ampi: madri con bassa istruzione, donne del Sud, stranieri, lavoratori dei subappalti"
 02-C13,SIC,1,1,2,M,no,Sospensione immediata della patente a crediti e incrocio pronto soccorso-INAIL contro infortuni nascosti; dati pseudonimizzati con il Garante
 02-C13,CIT,1,1,1,M,no,"Licenza per gli intermediari, vigilanza mirata e conciliazione INL rafforzano legalità e rispetto delle regole sul lavoro"
+03-P6,RIS,2,2,2,M,no,"Niente sospensioni d'inverno, bonus salvavita automatico con consenso, chiamata attiva dei fragili nelle ondate di calore: dignità senza domanda"
+03-P6,FID,1,1,2,M,no,"Buono automatico con avviso annuale, regole di crisi scritte prima, misura ISTAT e valutazione UPB per decile: politica energetica più prevedibile"
+03-P6,INN,0,0,0,M,no,Nessun effetto rilevante su innovazione e produttività
+03-P6,BEN,1,2,2,M,no,"Più famiglie povere scaldano e raffrescano la casa, protezione da caldo per anziani e bambini; importi decrescenti senza scalini"
+03-P6,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+03-P6,BPA,0,1,1,B,no,"Accredito per chi si scalda senza rete aiuta montagna e Isole senza metano, sostenendo la vita nelle aree interne"
+03-P6,FUT,0,1,2,M,no,"Aiuti di crisi mirati evitano circa 10 mld per anno di crisi rispetto ai tagli generali; accredito per gasolio e GPL resta un sostegno fossile"
+03-P6,EQU,2,2,2,M,no,"Raggiunge chi oggi è escluso: senza gas di rete, Sud e Isole, ISEE fino a 15.000; nelle crisi aiuta i due quinti più poveri"
+03-P6,SIC,1,1,1,M,no,"Piano caldo-freddo ed elenco dei fragili riducono i morti per caldo; dati sanitari solo con consenso e parere del Garante"
+03-P6,CIT,0,0,0,M,no,"Conferma scritta dei contratti al telefono tutela i consumatori; nessun effetto rilevante su partecipazione civica"
+03-P7,RIS,1,1,1,M,no,"Case dignitose per inquilini poveri e delle case popolari; obbligo di classe solo per grandi proprietari, con esenzioni e calendario noto"
+03-P7,FID,0,1,1,M,no,"Regole note con anni di anticipo, attestati verificati a campione e GSE che pubblica i membri delle comunità energetiche per Comune"
+03-P7,INN,1,1,2,M,no,"Contratti di rendimento, pompe di calore, fotovoltaico e comunità energetiche per caseggiato; sconti agli energivori legati agli investimenti"
+03-P7,BEN,1,2,2,M,no,"Bollette più basse e case più sane per chi ha poco, senza aumenti per gli inquilini ERP; piccole imprese pagano meno oneri"
+03-P7,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+03-P7,BPA,0,1,1,B,no,"Riqualificazione del patrimonio abitativo popolare, edifici vincolati esentati; effetto modesto su paesaggio e accoglienza"
+03-P7,FUT,1,2,2,M,no,"Meno emissioni e consumi nelle case peggiori, nessun deficit con Piano sociale per il clima e SF28; rischio di ritardo dei fondi europei"
+03-P7,EQU,2,2,2,M,no,"Lavori gratuiti alle famiglie povere, inquilini e Sud; sposta 0,3 mld di oneri da famiglie e piccole imprese agli energivori che non investono"
+03-P7,SIC,0,0,1,B,no,"Reti più affidabili al Sud e indennizzi raddoppiati aumentano la resilienza elettrica nel lungo periodo"
+03-P7,CIT,0,1,1,M,no,"Comunità energetiche con posti riservati a inquilini ERP e famiglie con il buono: partecipazione attiva alla produzione di energia"
