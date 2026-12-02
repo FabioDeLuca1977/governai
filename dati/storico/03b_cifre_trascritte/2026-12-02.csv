@@ -1,0 +1,70 @@
+tema,voce,valore,unita,anno,fonte,url
+povertà energetica,Famiglie in povertà energetica (OIPE),9.1,% famiglie,2024,OIPE via Banca d'Italia QEF 1083/2026,https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+povertà energetica,Famiglie in povertà energetica (OIPE),2426985.0,famiglie,2024,"CGIA su OIPE, tab. 1",https://www.qualenergia.it/wp-content/uploads/2026/04/Poverta-energetica-Cgia-mestre.pdf
+povertà energetica,Incidenza nel Mezzogiorno,13.4,% famiglie,2024,"CGIA su OIPE, tab. 1",https://www.qualenergia.it/wp-content/uploads/2026/04/Poverta-energetica-Cgia-mestre.pdf
+povertà energetica,Incidenza nel Centro,5.6,% famiglie,2024,"CGIA su OIPE, tab. 1",https://www.qualenergia.it/wp-content/uploads/2026/04/Poverta-energetica-Cgia-mestre.pdf
+povertà energetica,Incidenza nel Nord-Ovest,8.1,% famiglie,2024,"CGIA su OIPE, tab. 1",https://www.qualenergia.it/wp-content/uploads/2026/04/Poverta-energetica-Cgia-mestre.pdf
+povertà energetica,Incidenza nel Nord-Est,7.3,% famiglie,2024,"CGIA su OIPE, tab. 1",https://www.qualenergia.it/wp-content/uploads/2026/04/Poverta-energetica-Cgia-mestre.pdf
+povertà energetica,Povertà energetica con bonus sociali (stima Istat-Banca d'Italia),9.0,% famiglie,2023,"QEF 1083/2026, tab. 4.1",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+povertà energetica,Povertà energetica senza bonus sociali (stima),9.5,% famiglie,2023,"QEF 1083/2026, tab. 4.1",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+povertà energetica,Povertà energetica con bonus sociali (stima),7.7,% famiglie,2022,"QEF 1083/2026, tab. 4.1",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+povertà energetica,Povertà energetica senza bonus sociali (stima),8.6,% famiglie,2022,"QEF 1083/2026, tab. 4.1",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+povertà energetica,Quota di famiglie in povertà energetica che riceve il bonus elettrico,20.0,% (meno di un quinto),2024,QEF 1083/2026 cita OIPE 2025,https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+povertà energetica,Famiglie in povertà energetica: componente LIHC,1300000.0,famiglie,2024,"OIPE, slide Valbonesi (ACLI, 26/6/2026)",https://static.acli.it/wp-content/uploads/2026/06/slide-Paola-Valbonesi-poverta-energetica.pdf
+povertà energetica,Famiglie in povertà energetica: componente nascosta (riscaldamento a zero),1100000.0,famiglie,2024,"OIPE, slide Valbonesi (ACLI, 26/6/2026)",https://static.acli.it/wp-content/uploads/2026/06/slide-Paola-Valbonesi-poverta-energetica.pdf
+accesso al gas,Famiglie con almeno un punto di riconsegna gas (mercato libero) - Nord-Est,81.1,% famiglie,2023,"QEF 1083/2026, tab. 6.1 (HBS-SII)",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+accesso al gas,Famiglie con almeno un punto di riconsegna gas (mercato libero) - Nord-Ovest,76.6,% famiglie,2023,"QEF 1083/2026, tab. 6.1",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+accesso al gas,Famiglie con almeno un punto di riconsegna gas (mercato libero) - Centro,73.0,% famiglie,2023,"QEF 1083/2026, tab. 6.1",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+accesso al gas,Famiglie con almeno un punto di riconsegna gas (mercato libero) - Sud,56.8,% famiglie,2023,"QEF 1083/2026, tab. 6.1",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+accesso al gas,Famiglie con almeno un punto di riconsegna gas (mercato libero) - Isole,30.2,% famiglie,2023,"QEF 1083/2026, tab. 6.1",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+accesso al gas,Famiglie con almeno un punto di riconsegna gas (mercato libero) - Italia,67.9,% famiglie,2023,"QEF 1083/2026, tab. 6.1",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+accesso al gas,Famiglie con almeno un punto di prelievo elettrico (mercato libero) - Italia,71.3,% famiglie,2023,"QEF 1083/2026, tab. 6.1",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+bonus sociali,Nuclei con bonus elettrico per disagio economico,2674148.0,nuclei,2025,"ARERA 413/2026/I/com, tab. 2",https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+bonus sociali,Nuclei con bonus gas per disagio economico,1605488.0,nuclei,2025,"ARERA 413/2026/I/com, tab. 2",https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+bonus sociali,"Nuclei con contributo straordinario (classi X, Y, Z)",3417660.0,nuclei,2025,ARERA 413/2026/I/com,https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+bonus sociali,Importo del contributo straordinario,683.0,mln euro,2025,ARERA 413/2026/I/com,https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+bonus sociali,Bonus gas per zona climatica A/B,4.24,% dei bonus gas,2025,"ARERA 413/2026/I/com, tab. 3",https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+bonus sociali,Bonus gas per zona climatica C,24.98,% dei bonus gas,2025,"ARERA 413/2026/I/com, tab. 3",https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+bonus sociali,Bonus gas per zona climatica D,26.84,% dei bonus gas,2025,"ARERA 413/2026/I/com, tab. 3",https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+bonus sociali,Bonus gas per zona climatica E,42.87,% dei bonus gas,2025,"ARERA 413/2026/I/com, tab. 3",https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+bonus sociali,Bonus gas per zona climatica F,1.07,% dei bonus gas,2025,"ARERA 413/2026/I/com, tab. 3",https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+bonus sociali,Bonus elettrici riconosciuti nelle Isole,18.67,% dei bonus elettrici,2025,"ARERA 413/2026/I/com, tab. 4",https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+bonus sociali,Bonus gas riconosciuti nelle Isole,7.5,% dei bonus gas,2025,"ARERA 413/2026/I/com, tab. 4",https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+bonus sociali,"Bonus riconosciuti dal SII in rapporto agli aventi diritto con fornitura (mancati: 0,3%)",99.7,%,2025,ARERA 413/2026/I/com,https://www.arera.it/fileadmin/allegati/docs/26/413-2026-I-com.pdf
+edifici,"APE in classe F o G, Italia (edifici residenziali, APE richiesti nel 2025)",46.0,% APE,2025,"SAIE su dati SIAPE-ENEA, via Teleborsa 24/9/2026",https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,APE in classe F o G - Campania,61.0,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,APE in classe F o G - Lazio,59.0,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,APE in classe F o G - Toscana,59.0,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,APE in classe F o G - Basilicata,57.0,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,APE in classe F o G - Molise,56.0,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,APE in classe F o G - Puglia,55.0,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,APE in classe F o G - Umbria,54.0,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,APE in classe A1-A4 - Valle d'Aosta,20.0,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,APE in classe A1-A4 - Bolzano,18.7,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,APE in classe A1-A4 - Lombardia,18.0,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,APE in classe A1-A4 - Italia,11.0,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,"APE in classe F o G - province massime (Isernia, Rieti, Enna)",70.0,% APE,2025,SAIE su dati SIAPE-ENEA,https://www.teleborsa.it/DettaglioNews/183_2026-09-24_TLB/Efficienza-energetica-il-46-degli-edifici-certificati-nel-2025-in-classe-F-o-G.html
+edifici,"APE in classe F o G, Italia, residenziale (APE emessi nel 2024)",45.3,% APE,2024,"ENEA-CTI, RACEE 2025, executive summary",https://italiainclassea.enea.it/filesystemMedia/1/2025/10/2f16ffcb3d0eecb5a29f7c132b1c2856.pdf
+edifici,APE nel SIAPE (archivio nazionale),8.5,milioni,2026,"QEF 1083/2026, nota 5",https://www.bancaditalia.it/pubblicazioni/qef/2026-1083/QEF_1083_26.pdf
+prezzi,"PUN Index GME, media annua",115.32,euro/MWh,2025,GME (serie 03_pun_gme),https://www.mercatoelettrico.org
+prezzi,Prezzo zonale medio maggio 2026 - Nord e Centro Nord,123.0,euro/MWh,2026,"GME, newsletter giugno 2026",https://www.mercatoelettrico.org/Portals/0/Documents/Newsletter/20260615Newsletter.pdf
+prezzi,Prezzo zonale medio maggio 2026 - altre zone (minimo),111.0,euro/MWh,2026,"GME, newsletter giugno 2026",https://www.mercatoelettrico.org/Portals/0/Documents/Newsletter/20260615Newsletter.pdf
+prezzi,Prezzo zonale medio maggio 2026 - altre zone (massimo),114.0,euro/MWh,2026,"GME, newsletter giugno 2026",https://www.mercatoelettrico.org/Portals/0/Documents/Newsletter/20260615Newsletter.pdf
+prezzi,PUN Index GME maggio 2026,119.35,euro/MWh,2026,"GME, newsletter giugno 2026",https://www.mercatoelettrico.org/Portals/0/Documents/Newsletter/20260615Newsletter.pdf
+prezzi,Prezzo zonale baseload dicembre 2025 - Nord,115.5,euro/MWh,2025,"GME, dati di sintesi dicembre 2025",https://www.mercatoelettrico.org/Portals/0/Documents/it-IT/202512_Dati_di_sintesi_mensile.pdf
+prezzi,Prezzo zonale baseload dicembre 2025 - Calabria,114.69,euro/MWh,2025,"GME, dati di sintesi dicembre 2025",https://www.mercatoelettrico.org/Portals/0/Documents/it-IT/202512_Dati_di_sintesi_mensile.pdf
+prezzi,Prezzo zonale baseload dicembre 2025 - Sicilia,115.0,euro/MWh,2025,"GME, dati di sintesi dicembre 2025",https://www.mercatoelettrico.org/Portals/0/Documents/it-IT/202512_Dati_di_sintesi_mensile.pdf
+prezzi,Prezzo medio del gas sul mercato a marzo 2026 (dopo il conflitto in Iran),53.0,euro/MWh,2026,"CGIA su GME, 11/4/2026",https://www.qualenergia.it/wp-content/uploads/2026/04/Poverta-energetica-Cgia-mestre.pdf
+prezzi,Prezzo medio dell'elettricità sul mercato a marzo 2026,143.0,euro/MWh,2026,"CGIA su GME, 11/4/2026",https://www.qualenergia.it/wp-content/uploads/2026/04/Poverta-energetica-Cgia-mestre.pdf
+sussidi,Agevolazione gasolio da riscaldamento nelle zone svantaggiate (EN.SI.22a),49.9,mln euro,2025,"MASE, Catalogo SAD/SAF VIII ed.",https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf
+sussidi,Agevolazione GPL da riscaldamento nelle zone svantaggiate (EN.SI.22b),70.5,mln euro,2025,"MASE, Catalogo SAD/SAF VIII ed.",https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf
+sussidi,IVA agevolata 10% sul gas domestico (IVA.11),431.6,mln euro,2025,"MASE, Catalogo SAD/SAF VIII ed.",https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf
+rinnovabili,Impianti fotovoltaici in esercizio,2090496.0,impianti,2025,"GSE, Rapporto statistico FV 2025",https://www.gse.it/documenti_site/Documenti%20GSE/Rapporti%20statistici/Solare%20Fotovoltaico%20-%20Rapporto%20Statistico%202025.pdf
+rinnovabili,Potenza fotovoltaica installata,43687.0,MW,2025,"GSE, Rapporto statistico FV 2025",https://www.gse.it/documenti_site/Documenti%20GSE/Rapporti%20statistici/Solare%20Fotovoltaico%20-%20Rapporto%20Statistico%202025.pdf
+rinnovabili,Impianti fotovoltaici residenziali,1782028.0,impianti,2025,"GSE, Rapporto statistico FV 2025, tab. 24",https://www.gse.it/documenti_site/Documenti%20GSE/Rapporti%20statistici/Solare%20Fotovoltaico%20-%20Rapporto%20Statistico%202025.pdf
+rinnovabili,Valore dell'energia prodotta dal FV residenziale (autoconsumo più immissione),2058.0,mln euro,2025,"GSE, Rapporto statistico FV 2025, nota 11",https://www.gse.it/documenti_site/Documenti%20GSE/Rapporti%20statistici/Solare%20Fotovoltaico%20-%20Rapporto%20Statistico%202025.pdf
+rinnovabili,"Configurazioni di autoconsumo diffuso (GSE, dicembre 2025)",1561.0,configurazioni,2025,Legambiente su dati GSE,https://www.legambiente.it/wp-content/uploads/2026/03/CERS_PositionPaper2026_web.pdf
+rinnovabili,"Comunità energetiche rinnovabili (GSE, dicembre 2025)",904.0,CER,2025,Legambiente su dati GSE,https://www.legambiente.it/wp-content/uploads/2026/03/CERS_PositionPaper2026_web.pdf
+rinnovabili,Utenti delle CER (dicembre 2025),8653.0,utenti,2025,Legambiente su dati GSE,https://www.legambiente.it/wp-content/uploads/2026/03/CERS_PositionPaper2026_web.pdf
+rinnovabili,CER in esercizio al 30/6/2026 (definizione GSE),3630.0,CER,2026,GSE via Legambiente/associazioni (stampa),https://www.meteoweb.eu/2026/06/comunita-energetiche-associazioni-in-allarme-il-taglio-dei-fondi-frena-la-spinta-dei-territori/1001943528/
+rinnovabili,"Fondi PNRR per le CER dopo la revisione (contributo 40%, comuni fino a 50.000 abitanti)",795.5,mln euro,2026,Italia Solare via stampa,https://www.meteoweb.eu/2026/06/comunita-energetiche-associazioni-in-allarme-il-taglio-dei-fondi-frena-la-spinta-dei-territori/1001943528/

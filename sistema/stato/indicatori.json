@@ -8,11 +8,11 @@
    "BEN",
    "FUT"
   ],
-  "periodo": "2026-10",
+  "periodo": "2026-11",
   "valore": 5.6,
-  "delta": 1.4,
-  "delta12": 4.3,
-  "provvisorio": false,
+  "delta": 0.0,
+  "delta12": 4.5,
+  "provvisorio": true,
   "stato": "ok"
  },
  {
