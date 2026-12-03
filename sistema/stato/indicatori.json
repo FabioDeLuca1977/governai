@@ -24,10 +24,10 @@
    "BEN",
    "RIS"
   ],
-  "periodo": "2026-09",
-  "valore": 6.3,
+  "periodo": "2026-10",
+  "valore": 6.5,
   "delta": 0.1,
-  "delta12": 0.4,
+  "delta12": 0.8,
   "provvisorio": false,
   "stato": "ok"
  },
@@ -40,10 +40,10 @@
    "APC",
    "FUT"
   ],
-  "periodo": "2026-09",
-  "valore": 19.9,
-  "delta": -0.4,
-  "delta12": -0.6,
+  "periodo": "2026-10",
+  "valore": 21.8,
+  "delta": 0.8,
+  "delta12": 2.7,
   "provvisorio": false,
   "stato": "ok"
  },
@@ -88,9 +88,9 @@
    "INN"
   ],
   "periodo": "2026-Q3",
-  "valore": 0.0,
-  "delta": -0.2,
-  "delta12": -0.2,
+  "valore": 0.1,
+  "delta": -0.1,
+  "delta12": -0.1,
   "provvisorio": false,
   "stato": "ok"
  },

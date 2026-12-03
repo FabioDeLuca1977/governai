@@ -1,0 +1,549 @@
+DECRETO 20 novembre 2026
+Definizione delle specifiche del foglio di servizio elettronico per il servizio di noleggio con conducente (NCC).
+(GU Serie Generale n. 281 del 2026-12-02; https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06278/sg)
+
+IL CAPO DIPARTIMENTO
+per i trasporti e la navigazione
+del Ministero delle infrastrutture
+e dei trasporti
+
+di concerto con
+
+IL CAPO DELLA POLIZIA
+direttore generale della pubblica sicurezza
+del Ministero dell'interno
+
+Visto l'art. 117, comma 2, lettere e), m) e r) della Costituzione,
+che riserva alla competenza dello Stato le materie afferenti alla
+tutela della concorrenza, alla determinazione dei livelli essenziali
+delle prestazioni concernenti i diritti civili e sociali che devono
+essere garantiti su tutto il territorio nazionale nonche' al
+coordinamento informativo statistico e informatico dei dati
+dell'amministrazione statale, regionale e locale;
+Vista la legge 15 gennaio 1992, n. 21 e, in particolare, l'art. 11,
+comma 4, come modificato dall'art. 10-bis, comma l, lettera e), del
+decreto-legge 14 dicembre 2018, n. 135, convertito con modificazioni,
+dalla legge 11 febbraio 2019, n. 12, ai sensi del quale «Nel servizio
+di noleggio con conducente e' previsto l'obbligo di compilazione e
+tenuta da parte del conducente di un foglio di servizio in formato
+elettronico, le cui specifiche sono stabilite dal Ministero delle
+infrastrutture e dei trasporti con proprio decreto, adottato di
+concerto con il Ministero dell'interno»;
+Visto il decreto del Ministero delle infrastrutture e dei trasporti
+16 ottobre 2024, n. 226, adottato di concerto con il Ministero
+dell'interno, che disciplina le modalita' di tenuta e compilazione
+del foglio di servizio elettronico di cui all'art. 11, comma 4, della
+legge 15 gennaio 1992, n. 21, ai fini dello svolgimento del servizio
+di noleggio con conducente effettuato esclusivamente mediante
+autovettura o motocarrozzetta;
+Vista la circolare del Ministero delle infrastrutture e dei
+trasporti 3 dicembre 2024, prot. n. 34247, recante chiarimenti in
+ordine alle modalita' di funzionamento del sistema informatico per la
+compilazione e gestione del foglio di servizio elettronico;
+Vista la circolare del Ministero delle infrastrutture e dei
+trasporti, 23 dicembre 2024, prot. n. 36861, recante il programma
+progressivo di rilascio delle funzionalita' del registro elettronico
+NCC e taxi e del foglio di servizio elettronico;
+Vista la legge regionale della Calabria 7 agosto 2023, n. 37 e, in
+particolare, l'art. 2-bis, comma 1, introdotto dall'art. l, comma 1,
+della legge regionale della Calabria 28 gennaio 2025, n. 8, ai sensi
+del quale «Al fine di fronteggiare l'incremento della domanda e
+garantire i servizi di trasporto in considerazione dell'aumento dei
+flussi turistici verso la Calabria, anche la Regione, considerata la
+valenza regionale del servizio, rilascia titoli autorizzatori,
+nell'ambito del territorio della Regione Calabria, per lo svolgimento
+del servizio di noleggio con conducente (NCC) di cui alla legge n.
+21/1992»;
+Vista la sentenza della Corte costituzionale n. 163/2025,
+depositata in data 4 novembre 2025;
+Viste le sentenze n. 15272/25, 15273/25, 15284/25, 15288/25,
+19502/25, 19503/25, 19504/25 e 23624/25 del Tribunale amministrativo
+regionale del Lazio di accoglimento dei ricorsi presentati dalle
+associazioni di categoria del servizio di noleggio con conducente che
+- nel merito - hanno annullato il citato decreto n. 226 del 2024 e
+gli atti presupposti e conseguenziali, per le ragioni enucleate nelle
+medesime sentenze;
+Considerato che la sentenza del Tribunale amministrativo regionale
+del Lazio n. 15273/25, al punto 44, rileva che «Alla luce delle
+considerazioni che precedono, il collegio ritiene che il decreto
+interministeriale impugnato risulti affetto da un vizio genetico
+insanabile, derivante dall'esercizio ultra vires della funzione
+amministrativa attribuita e dalla radicale carenza di copertura
+legislativa. Non si tratta di singole disposizioni eccedenti,
+emendabili in sede giudiziale, ma di un impianto organico che ha
+travalicato il perimetro assegnato dalla legge e ha introdotto una
+disciplina sostanziale dell'attivita' NCC sotto forma di disciplina
+tecnica. L'illegittimita' risulta quindi estesa all'intero
+provvedimento, il cui annullamento integrale si impone»;
+Considerato che, in relazione alla disciplina recata dall'art. 4,
+comma 3, del citato decreto n. 226 del 2024, e dal correlato punto 4
+della richiamata circolare n. 34247 del 2024, concernente i servizi
+svolti con modello B, ossia con partenza da luogo diverso dalla
+rimessa, la Corte costituzionale, nella sentenza n. 163/2025, ha
+ravvisato una «(...) violazione del principio di proporzionalita',
+attuata peraltro con una indiretta riproposizione di vincoli che
+questa Corte ha gia' reputato eccedenti la materia "tutela della
+concorrenza" e che da siffatta violazione discenderebbe "(...) una
+indebita interferenza con la competenza regionale residuale
+"trasporto pubblico locale", alla quale afferisce la regolamentazione
+delle modalita' di esercizio del servizio NCC»;
+Considerato che la Corte costituzionale, con la citata sentenza,
+fornisce un indirizzo interpretativo univoco nel ritenere che dalla
+disciplina prevista dagli articoli 2, comma l, lettere h) ed m), e 5
+del decreto n. 226 del 2024, nonche' dal correlato punto 4 della
+richiamata circolare n. 34247 del 2024, afferente alle definizioni di
+«committente» e di «contratto di durata» e alla compilazione del
+foglio di servizio per i contratti di durata, si evincerebbe un
+divieto per l'esercente il servizio NCC di stipulare contratti di
+trasporto di durata con soggetti che svolgano, «anche in via
+indiretta», attivita' di intermediazione, da cui deriverebbe, ad
+avviso della medesima Corte, che «La violazione del principio di
+proporzionalita' nel perseguimento del fine che legittima il richiamo
+alla competenza legislativa statale, di cui all'art. 117, secondo
+comma, lettera e), della Costituzione, determina, anche in questo
+caso, una indebita interferenza con la materia di competenza
+regionale residuale «trasporto pubblico locale»;
+Considerato altresi' che, ad avviso della Corte costituzionale, «La
+scelta di imporre un sistema centralizzato, sviluppato dallo Stato,
+risulta eccedente rispetto alla finalita' di assicurare la verifica
+telematica dei dati contenuti nel foglio di servizio. Le attivita' di
+controllo, infatti, possono ben essere garantite attraverso soluzioni
+alternative piu' rispettose della libera iniziativa economica privata
+e dell'autonomia organizzativa degli operatori economici ...» e che
+«Per converso, l'imposizione di un'applicazione proprietaria,
+accessibile solo mediante Sistema pubblico di identita' digitale
+(SPID) o Carta d'identita' elettronica (CIE) e non interoperabile con
+altri strumenti tecnologici (...) si pone in contrasto con il
+principio di neutralita' tecnologica»;
+Considerato che le sentenze del Tribunale amministrativo regionale
+del Lazio sopra citate individuano le ragioni dell'annullamento nel
+fatto che il decreto impugnato si porrebbe al di fuori dei limiti
+tracciati dal legislatore con l'articolo 11, comma 4, della legge n.
+21 del 1992, che, ad avviso del Tribunale amministrativo regionale
+del Lazio, si limiterebbe ad introdurre l'obbligo per i conducenti di
+redigere il foglio in formato elettronico, in luogo di quello
+cartaceo gia' previsto nel regime previgente;
+Valutato che, in forza dell'interpretazione fornita dai giudici di
+merito, la suddetta norma avrebbe attribuito al Ministero il solo
+potere di definire le «specifiche» del foglio di servizio
+elettronico, ossia il formato digitale, la firma, le modalita' di
+conservazione e l'obbligo di esibizione ma non il potere di
+introdurre una nuova disciplina sostanziale del servizio o di
+istituire un sistema centralizzato per la compilazione del foglio di
+servizio elettronico, soggetto a vincoli informatici, temporali o
+operativi;
+Considerato che le pronunce giurisdizionali intervenute non hanno
+revocato in dubbio i vincoli previsti a legislazione vigente per
+l'esercizio del servizio di noleggio con conducente, ne'
+disconosciuto gli specifici obblighi di compilazione del foglio di
+servizio che rilevano ai fini del presente decreto, i quali
+afferiscono:
+a) ai sensi dell'articolo 3, comma 3, della citata legge n. 21
+del 1992, all'obbligo di disporre, in base a valido titolo giuridico,
+di una sede o rimessa nel territorio del comune che ha rilasciato
+l'autorizzazione, ferma la possibilita' di disporre di ulteriori
+rimesse nell'ambito territoriale individuato dall'art. 3, comma 3,
+della medesima legge;
+b) ai sensi del combinato disposto degli articoli 3, comma l, e
+11, comma 4, della suddetta legge, all'obbligo di ricevere la
+richiesta ovvero la prenotazione, per una determinata prestazione a
+tempo o viaggio presso la sede o la rimessa, anche mediante
+l'utilizzo di strumenti tecnologici;
+c) ai sensi del combinato disposto dell'all'art. 3, comma 2, e
+dell'art. 11, commi 3, secondo periodo, e 4-ter, della medesima
+legge, all'obbligo di stazionamento dei mezzi all'interno delle
+rimesse, ferma restando la possibilita' di fermata su suolo pubblico
+solo durante l'attesa del cliente che ha effettuato la prenotazione
+del servizio e nel corso dell'effettiva prestazione del servizio
+stesso;
+Preso atto che la Corte costituzionale, con la sentenza sopra
+citata, «accertata la carenza di competenza statale con riferimento a
+tutti i profili di' disciplina oggetto dei due ricorsi». ha disposto
+l'annullamento in parte qua degli atti impugnati;
+Preso atto che il Tribunale amministrativo regionale del Lazio, con
+la sentenza n. 15273/25, ha rilevato che l'annullamento del decreto
+impugnato «non preclude, in linea teorica, la possibilita' per
+l'Amministrazione di esercitare nuovamente il potere attribuito de
+iure condito laddove ne sussistano i presupposti, a condizione
+tuttavia che tale riedizione avvenga nel rigoroso rispetto del
+perimetro tracciato dalla legge e dei principi generali
+dell'ordinamento», precisando che «Il punto di partenza obbligato e'
+costituito dal dettato dell'art. 11, comma 4, della legge 15 gennaio
+1992, n. 21, nella formulazione risultante dalle modifiche
+legislative piu' recenti» e che «Rientra nei limiti del potere
+riconosciuto al Ministero la determinazione dei contenuti informativi
+minimi del foglio elettronico, purche' questi siano strettamente
+coerenti con quelli prescritti dalla legge (targa, conducente, dati
+temporali e chilometrici del servizio, fruitore del servizio) o
+logicamente connessi a finalita' di controllo e tracciabilita'
+effettiva»;
+Valutata la necessita' di garantire piena ed esaustiva esecuzione
+alle decisioni del Tribunale amministrativo regionale del Lazio, nei
+termini prospettati dalle sentenze del medesimo giudice
+amministrativo sia nella fase cautelare che di merito, attraverso
+l'adozione di un nuovo decreto attuativo dell'art. 11, comma 4, della
+legge n. 21 del 1992, integralmente sostitutivo del decreto del
+Ministero delle infrastrutture e dei trasporti 16 ottobre 2024, n.
+226, e il conseguente annullamento delle circolari applicative delle
+disposizioni censurate adottate dal medesimo Ministero;
+Acquisito il parere del Garante per la protezione dei dati
+personali, reso nell'adunanza del 23 settembre 2026 e trasmesso in
+data 30 settembre 2026;
+
+Decreta:
+
+Art. 1
+
+Definizioni
+
+1. Ai fini del presente decreto, si intende per:
+a) «applicativi informatici»: i servizi e sistemi informatici
+utilizzati dai vettori NCC per la compilazione e la tenuta del foglio
+di servizio elettronico, sviluppati, gestiti e mantenuti nel rispetto
+dei requisiti di qualita' del software previsti dalla norma ISO/IEC
+25010 e nell'ambito di un sistema di gestione della sicurezza delle
+informazioni certificato secondo la norma UNI CEI ISO/IEC 27001, come
+successivamente aggiornate o sostituite, ovvero secondo standard
+equivalenti;
+b) «arrivo»: luogo di termine di un servizio NCC, che coincide
+con una rimessa nella disponibilita' del vettore NCC o con le aree
+di' cui all'art. 11, commi 5 e 6, della legge 15 gennaio 1992, n. 21;
+c) «inizio servizio NCC»: luogo, data e orario di prelevamento
+dell'utente del servizio;
+d) «fine servizio NCC»: luogo, data e orario di arrivo a
+destinazione dell'utente del servizio;
+e) «ente territorialmente competente»: il comune, la regione, la
+provincia o la citta' metropolitana competente al rilascio
+dell'autorizzazione per l'esercizio del servizio di noleggio con
+conducente (NCC);
+f) «operatore abilitato»: il soggetto titolare di autorizzazione
+al servizio di noleggio con conducente (NCC), rilasciata ai sensi
+della normativa vigente;
+g) «partenza»: luogo di partenza da una rimessa nella
+disponibilita' del vettore ovvero dalle aree di cui all'art. 11,
+commi 5 e 6, della legge 15 gennaio 1992, n. 21, per svolgere un
+servizio NCC, oppure partenza dalla fine del servizio NCC precedente
+per svolgere quello successivo;
+h) «utente»: il soggetto che usufruisce del servizio NCC.
+
+Art. 2
+
+Oggetto, finalita' e ambito di applicazione
+
+1. Il presente decreto disciplina le specifiche del foglio di
+servizio elettronico per il servizio di noleggio con conducente (NCC)
+di cui all'art. 11, comma 4, della legge 15 gennaio 1992, n. 21 al
+fine di garantire che, a decorrere dal termine di cui all'art. 8,
+comma 1, gli operatori di cui al comma 3 provvedano alla compilazione
+e tenuta del documento esclusivamente in formato elettronico, ad
+integrale sostituzione della versione cartacea di cui al medesimo
+art. 11, comma 4, sesto periodo, della legge 15 gennaio 1992, n. 21.
+2. Il foglio di servizio di cui al comma 1, nel rispetto delle
+previsioni della legge 15 gennaio 1992, n. 21, costituisce lo
+strumento di controllo finalizzato alla verifica della regolarita'
+dello svolgimento del servizio NCC, con particolare riferimento al
+rispetto delle condizioni e delle modalita' di esercizio previste
+dalla normativa vigente.
+3. Sono soggetti all'obbligo di compilazione e tenuta del foglio di
+servizio elettronico gli operatori abilitati all'esercizio del
+servizio NCC, regolarmente iscritti al registro elettronico NCC e
+Taxi - Rent, istituito ai sensi dell'articolo 10-bis, comma 3, del
+decreto-legge 14 dicembre 2018, n. 135, convertito, con
+modificazioni, dalla legge 11 febbraio 2019, n. 12, ad esclusione dei
+servizi di noleggio effettuati mediante natanti o veicoli a trazione
+animale.
+4. Sono esclusi dall'obbligo di cui al comma 3 i servizi NCC
+effettuati dai veicoli immatricolati per il servizio di noleggio con
+conducente autorizzati allo stazionamento su aree pubbliche destinate
+al servizio di taxi ai sensi dell'art. 11, comma 5, della legge 15
+gennaio 1992, n. 21, limitatamente ai servizi esercitati nei comuni
+competenti al rilascio dell'autorizzazione di cui al medesimo art.
+11, comma 5.
+
+Art. 3
+
+Contenuti essenziali del foglio
+di servizio elettronico
+
+I. Nel foglio di servizio elettronico sono obbligatoriamente
+riportati per tutta la durata del servizio i dati personali e le
+informazioni strettamente necessari al perseguimento delle finalita'
+di cui all'art. 11, comma 4, della legge 15 gennaio 1992, n. 21. In
+particolare, sono riportati i seguenti dati:
+a) la targa del veicolo;
+b) il nominativo del conducente;
+c) la data, il luogo e i chilometri di partenza e arrivo;
+d) l'orario di' inizio servizio, la destinazione e l'orario di
+fine servizio;
+e) il nominativo dell'utente del servizio.
+2. I dati personali di cui al comma 1, lettere a), b) ed e), sono
+sottoposti, senza ritardo rispetto alla chiusura del singolo
+servizio, a un processo di pseudonimizzazione, nel rispetto dei
+diritti e delle liberta' delle persone fisiche i cui dati sono
+oggetto di trattamento, ferma restando la possibilita' per le
+autorita' competenti all'esercizio delle funzioni di vigilanza e
+controllo di accedere ai medesimi dati nell'esercizio delle proprie
+funzioni, secondo le modalita' previste dalla normativa vigente. A
+tal fine, gli applicativi informatici garantiscono la consultabilita'
+completa dei dati di cui al comma 1 su richiesta delle autorita' di
+cui al presente comma.
+3. 1 dati personali dell'utente del servizio di cui al precedente
+comma 1, lettera e), sono trattati esclusivamente ai sensi dell'art.
+11, comma 4, della legge 15 gennaio 1992, n. 21 e, in ogni caso, nei
+limiti di quanto necessario e proporzionato alle finalita'
+istituzionali perseguite dai soggetti preposti ai controlli
+successivi allo svolgimento del servizio, secondo quanto previsto
+dall'art. 6, comma 3, del presente decreto, e nel rispetto dei
+principi di liceita', minimizzazione, integrita' e riservatezza di
+cui all'art. 5, paragrafo 1, lettere a), c) e f), e all'art. 6,
+paragrafo 3, lettera b), del regolamento (UE) 2016/679.
+4. Ai fini della compilazione dei dati di cui al comma 1, ciascun
+foglio di servizio specifica la natura del servizio a tempo o a
+viaggio secondo le modalita' di cui all'art. 5.
+
+Art. 4
+
+Principi e misure minime di sicurezza
+degli applicativi informatici
+
+1. Gli applicativi infornatici utilizzati per la generazione, la
+compilazione e la tenuta del foglio di servizio elettronico sono
+sviluppati, gestiti e messi a disposizione nel rispetto del principio
+di neutralita' tecnologica e dei seguenti principi e misure minime di
+sicurezza:
+a) riservatezza, mediante cifratura dei dati personali sia
+durante la trasmissione su rete sia nella conservazione, con gestione
+protetta delle relative credenziali di accesso e chiavi
+crittografiche;
+b) controllo degli accessi logici, mediante autenticazione dei
+soggetti abilitati, con misure rafforzate per gli accessi
+amministrativi, attribuzione di profili differenziati secondo il
+principio del minimo privilegio e revoca tempestiva delle utenze non
+piu' necessarie;
+c) integrita', mediante misure idonee a prevenire l'alterazione,
+la modifica o la cancellazione non autorizzata dei dati registrati e
+a rilevarne eventuali manomissioni;
+d) tracciabilita', mediante la registrazione inalterabile degli
+accessi e delle operazioni effettuate sui dati, limitatamente a
+quanto necessario ad assicurare la tracciabilita' medesima, con
+conservazione dei relativi log in forma protetta per un periodo non
+superiore a quello necessario al conseguimento delle finalita' per le
+quali sono trattati;
+e) disponibilita' e continuita', mediante l'esecuzione di copie
+di sicurezza dei dati e procedure di ripristino verificabili, idonee
+a garantire la fruibilita' del servizio in caso di incidente o
+malfunzionamento;
+f) minimizzazione e limitazione della finalita', mediante il
+trattamento dei soli dati necessari alle finalita' previste dal
+presente decreto;
+g) protezione dei dati fin dalla progettazione e per impostazione
+predefinita, ai sensi dell'art. 25 del regolamento (UE) 2016/679, con
+configurazioni predefinite orientate alla maggiore tutela dei dati;
+h) gestione degli aggiornamenti e delle vulnerabilita', mediante
+un processo di tempestiva individuazione e correzione delle
+vulnerabilita' di sicurezza e di costante aggiornamento dei
+componenti tecnologici utilizzati;
+i) gestione degli incidenti di sicurezza, mediante procedure
+idonee a rilevare, gestire e segnalare tempestivamente le violazioni
+di sicurezza e dei dati personali.
+2. I soggetti responsabili della realizzazione, della gestione e
+della messa a disposizione degli applicativi informatici adottano
+misure tecniche e organizzative adeguate al rischio, ai sensi
+dell'art. 32 del regolamento (UE) 2016/679, nonche' proporzionate
+alle finalita' di controllo e tracciabilita' perseguite dal presente
+decreto.
+
+Art. 5
+
+Compilazione e tenuta del foglio
+di servizio elettronico
+
+1. Ai fini dell'assolvimento dell'obbligo di compilazione e tenuta
+del foglio di servizio in formato elettronico, i soggetti di cui
+all'art. 2, comma 3, utilizzano applicativi informatici nel rispetto
+delle seguenti condizioni:
+a) il foglio di servizio elettronico e' redatto mediante
+l'inserimento dei dati obbligatori di cui all'art. 3 ed e'
+contraddistinto da un codice identificativo, attribuito
+automaticamente dall'applicativo informatico, che deve essere
+riportato sul medesimo foglio di servizio, al fine di consentirne
+l'individuazione univoca;
+b) ciascun foglio di servizio elettronico e' riferito a un unico
+servizio di trasporto e a un unico vettore; non sono ammesse
+modalita' di compilazione cumulativa del foglio di servizio
+elettronico per una pluralita' di servizi;
+c) ciascun foglio di servizio elettronico e' generato prima della
+partenza e chiuso al termine del servizio o, in caso di rientro in
+rimessa, all'arrivo; in caso di servizio a tempo, ciascun foglio di
+servizio elettronico e' generato prima della partenza e chiuso al
+termine dell'ultimo spostamento effettuato nell'ambito del medesimo
+servizio e in favore del medesimo cliente o, in caso di rientro in
+rimessa, all'arrivo. La chiusura relativa all'arrivo e' effettuata
+sul foglio dell'ultimo servizio svolto;
+d) l'inizio e la fine del servizio sono registrati dal conducente
+mediante l'attivazione di appositi segnali di comando presenti
+nell'applicativo informatico;
+e) dopo la generazione del foglio di servizio, eventuali
+annullamenti o modifiche sono tracciati con le modalita' di cui alla
+lettera m); l'applicativo informatico provvede in modalita'
+automatizzata all'acquisizione e registrazione dei dati relativi al
+luogo e orario di partenza e arrivo, al luogo e orario di inizio e
+fine servizio; ciascuna rilevazione automatizzata e' accompagnata
+dall'apposizione di una marca temporale o di altro meccanismo
+equivalente, secondo quanto previsto alla lettera f);
+f) il foglio di servizio elettronico e' associato a una marca
+temporale o ad altro meccanismo equivalente, idoneo a garantire la
+certezza della data e dell'ora di generazione, di modifica dei dati
+di cui alla lettera e) e di registrazione, nonche' la relativa
+integrita' e immodificabilita', fermo restando che l'acquisizione
+automatizzata dei dati e' limitata alle informazioni strettamente
+necessarie alle verifiche di cui all'art. 6;
+g) e' garantita identificabilita' del soggetto che effettua la
+compilazione;
+h) il foglio di servizio elettronico e' protetto da misure di
+sicurezza logica adeguate a prevenire alterazioni non autorizzate dei
+dati;
+i) il foglio di servizio elettronico e' strutturato in modo tale
+da garantire la conservazione dei dati originari e da impedirne la
+modifica o la sovrascrittura successiva alla registrazione, salvo
+quanto previsto dalle lettere e) e m);
+l) il foglio di servizio elettronico deve essere immediatamente
+leggibile mediante strumenti elettronici ed esportabile in formati
+standard aperti e non proprietari idonei alla consultazione e alla
+conservazione nel tempo;
+m) eventuali modifiche o annullamenti in caso di errori nella
+generazione del foglio di servizio elettronico sono consentiti
+esclusivamente mediante funzionalita' che assicurino la
+tracciabilita' delle operazioni, la conservazione dei dati originari
+senza cancellazione o sovrascrittura, nonche' l'evidenza delle
+informazioni annullate o modificate, con indicazione della data,
+dell'ora e del soggetto che ha effettuato l'operazione. Ciascuna
+versione del foglio di servizio elettronico costituisce parte
+integrante della relativa evidenza documentale;
+n) i fogli di servizio elettronici relativi ai servizi svolti
+successivamente all'ultima partenza dalla rimessa devono essere resi
+immediatamente accessibili, su richiesta degli organi di polizia
+stradale di cui all'art. 12 del decreto legislativo 30 aprile 1992,
+n. 285, mediante consultazione nelle modalita' di cui all'art. 6. Ove
+richiesto, i fogli di servizio elettronici di cui al primo periodo
+devono essere successivamente trasmessi ai medesimi organi con
+modalita' telematiche idonee a garantirne l'integrita', la
+leggibilita' e la completezza informativa, in modo tale da consentire
+la tracciabilita' delle eventuali modifiche o annullamenti
+intervenuti;
+o) in caso di malfunzionamento degli strumenti tecnologici
+utilizzati per la compilazione, documentato in modo automatizzato da
+apposita funzionalita' dell'applicativo informatico, ciascun foglio
+di servizio e' redatto su supporto cartaceo limitatamente al periodo
+del malfunzionamento e il relativo documento deve essere esibito su
+richiesta degli organi di polizia stradale nei termini di cui alla
+lettera n), e conservato nel rispetto delle disposizioni di cui
+all'art. 6, comma 3.
+2. Ciascun foglio di servizio elettronico riporta gli estremi delle
+certificazioni di cui all'art. 1, comma 1, lettera a), per lo
+specifico applicativo informatico di compilazione e tenuta del foglio
+di servizio elettronico.
+3. Eventuali fogli di servizio prodotti tramite applicativi
+informatici che non rispettano le specifiche di cui al comma 1 o che
+risultano privi delle certificazioni di cui all'art. l, comma 1,
+lettera a), non consentono di comprovare l'assolvimento dell'obbligo
+di cui all'art. 11, comma 4, della legge 15 gennaio 1992, n. 21.
+
+Art. 6
+
+Modalita' tecniche
+di esibizione e accesso
+
+1. Ai fini del controllo su strada, il conducente del veicolo in
+servizio NCC rende disponibili, su richiesta degli organi di polizia
+stradale di cui all'art. 12 del decreto legislativo 30 aprile 1992,
+n. 285, mediante l'utilizzo degli applicativi informatici, i fogli di
+servizio e i rispettivi codici identificativi, secondo una delle
+seguenti modalita':
+a) consultazione diretta dei fogli di servizio elettronico
+generati o registrati dall'applicativo per il tramite del dispositivo
+digitale in uso al conducente e contestuale invio di copia dei
+medesimi attraverso l'applicativo informatico;
+b) scansione di un QR code generato dall'applicativo che consente
+di estrarre copia digitale dei fogli di servizio.
+2. In caso di controllo successivo allo svolgimento del servizio, i
+vettori NCC soddisfano, direttamente o per il tramite dei gestori
+degli applicativi informatici, in ogni caso a titolo non oneroso, le
+richieste di accesso ai fogli di servizio elettronico generati e
+registrati sull'applicativo presentate dai seguenti soggetti a cio'
+autorizzati, nei limiti di quanto strettamente necessario
+all'esercizio delle rispettive funzioni istituzionali, nonche' nel
+rispetto del principio di minimizzazione dei dati di cui all'art. 5,
+paragrafo I, lettera c), del regolamento (UE) 2016/679 e della
+normativa vigente in materia di protezione dei dati personali:
+a) organi di polizia stradale di cui all'art. 12 del decreto
+legislativo 30 aprile 1992, n. 285, ai fini dello svolgimento dei
+controlli di cui al precedente art. 11 del medesimo decreto
+legislativo;
+b) ente territoriale competente, tramite il personale appositamente
+autorizzato, limitatamente ai servizi svolti dai vettori titolari di
+autorizzazioni rilasciate dai medesimi e ai dati strettamente
+necessari alla verifica della validita' e del corretto utilizzo
+dell'autorizzazione.
+3. Al fine di garantire la messa a disposizione dei fogli di
+servizio alle autorita' competenti all'esercizio delle funzioni di
+vigilanza e controllo, nel rispetto dell'art. 11, comma 4, della
+legge 15 gennaio 1992, n. 21, nonche' del principio di limitazione
+della conservazione dei dati di cui all'art. 5, paragrafo I, lettera
+e), del regolamento (UE) 2016/679 e della normativa vigente in
+materia di protezione dei dati personali, i gestori degli applicativi
+informatici assicurano la conservazione degli stessi per un periodo
+strettamente necessario alle finalita' del trattamento.
+
+Art. 7
+
+Riservatezza dei dati
+
+I. I soggetti di cui all'art. 2, comma 3, in qualita' di titolari
+del trattamento dei dati personali effettuato mediante l'applicazione
+informatica utilizzata ai fini dell'assolvimento dell'obbligo di
+compilazione e tenuta del foglio di servizio elettronico, assicurano
+che tale trattamento rispetti la normativa vigente in materia di
+protezione dei dati, inclusi i principi di protezione dei dati di cui
+agli articoli 5, 24, 25 e 32 del regolamento (UE) 2016/679, e che il
+medesimo sia effettuato ai soli fini dell'esecuzione delle attivita'
+previste dal presente decreto.
+2. 11 titolare del trattamento dei dati, cui competono le decisioni
+in merito ai mezzi del trattamento per il perseguimento delle
+finalita' previste dalla legge, puo', nei limiti previsti dal
+presente decreto, affidare specifiche operazioni di trattamento a
+soggetti terzi, che agiscono in qualita' di responsabili del
+trattamento, previo accordo con gli stessi sulla protezione dei dati,
+ai sensi dell'art. 28 del regolamento (UE) 2016/679.
+3. Le misure tecniche e organizzative di cui all'art. 32 del
+regolamento (UE) 2016/679 sono indicate nelle specifiche
+dell'applicazione informatica utilizzata dai soggetti di cui all'art.
+2, comma 3.
+
+Art. 8
+
+Disposizioni transitorie e finali
+
+1. Decorsi sei mesi dalla data di entrata in vigore del presente
+decreto, l'obbligo di compilazione e tenuta del foglio di servizio e'
+assolto dai soggetti di cui all'art. 2, comma 3, esclusivamente in
+formato elettronico, tramite l'utilizzo di applicativi informatici.
+2. Fino al termine di cui al comma 1, il foglio di servizio
+elettronico e' compilato e tenuto in modalita' cartacea.
+3. In conformita' a quanto statuito dalla Corte costituzionale
+nella sentenza n. 163/2025, nonche' al fine di ottemperare alle
+sentenze del Tribunale amministrativo regionale del Lazio citate in
+premessa, il presente decreto sostituisce integralmente il decreto
+del Ministero delle infrastrutture e dei trasporti 16 ottobre 2024,
+n. 226, che e' conseguentemente abrogato.
+
+Roma, 20 novembre 2026
+
+Il Capo Dipartimento
+per i trasporti
+e la navigazione
+Riazzola
+Il Capo della Polizia
+direttore generale
+della pubblica sicurezza
+Pisani

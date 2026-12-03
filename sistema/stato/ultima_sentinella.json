@@ -1,31 +1,21 @@
 {
- "data": "2026-12-02T01:49:47",
+ "data": "2026-12-03T06:45:42",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [
-  "env_ac_cur",
-  "hlth_dhc140",
-  "ilc_enevh_01",
-  "ilc_enevh_02",
-  "ilc_hcmp03",
-  "ilc_lvhe11",
-  "ilc_lvhe12",
-  "ilc_lvhe13",
-  "ilc_lvhe15",
   "nama_10_gdp",
   "nama_10_lp_ulc",
-  "nrg_pc_202",
-  "nrg_pc_204",
-  "nrg_pc_204_c",
-  "nrg_pc_205",
-  "nrg_pc_205_c",
-  "prc_hicp_minr",
+  "namq_10_gdp",
+  "nrg_ind_ren",
   "road_eqr_carpda",
-  "tour_occ_nim"
+  "road_eqs_carpda",
+  "une_rt_m"
  ],
  "file_aggiornati": [
+  "https://www.camera.it/temiap/2025/07/08/OCD177-8213.pdf",
   "https://www.camera.it/temiap/2025/07/14/OCD177-8245.pdf",
   "https://www.camera.it/temiap/2026/06/30/OCD177-9089.pdf",
   "https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf",
+  "https://www.de.mef.gov.it/modules/documenti_it/attivo_patrimonio/partecipazioni_2023/dati_partecipazioni_anno_2023.csv",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
  "documenti_nuovi": [
@@ -36,52 +26,7 @@
     "05",
     "06"
    ],
-   "documento": "https://www.istat.it/comunicato-stampa/bambini-e-ragazzi-con-certificazione-di-disabilita-anno-2024/"
-  },
-  {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/comunicato-stampa/conti-economici-trimestrali-iii-trimestre-2026/"
-  },
-  {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dei-servizi-iii-trimestre-2026/"
-  },
-  {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/documenti/microdati/"
-  },
-  {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/notizia/poster-scientifici-della-sedicesima-conferenza-nazionale-di-statistica/"
-  },
-  {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/produzione-editoriale/un-secolo-di-statistica-ufficiale-italiana-1926-2026/"
+   "documento": "https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-ottobre-2026/"
   },
   {
    "pagina": "Corte dei conti",
@@ -89,7 +34,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=78207d4b-32f2-4856-a668-73a77cc9aab9"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=02db37ac-c393-4f8c-9a4d-24a2914e914b"
   },
   {
    "pagina": "Corte dei conti",
@@ -97,7 +42,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=b4bfeefc-7adc-4e0f-a17c-25dca89e1655"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=7b6d8689-8619-4841-8510-0aa1ea3410b2"
   },
   {
    "pagina": "Corte dei conti",
@@ -105,7 +50,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=f101cc7a-03b8-4531-b484-d4b9220daa7c"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=d4a1f20d-c937-4ab4-ba77-1db366cbe645"
   },
   {
    "pagina": "Corte dei conti",
@@ -113,7 +58,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=d747eb24-d86f-4d7b-839a-7c866762e98c"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=efd2df68-ef75-4da4-8302-3a91497490bd"
   },
   {
    "pagina": "Gazzetta Ufficiale",
@@ -129,7 +74,7 @@
     "08",
     "09"
    ],
-   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg"
+   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/sg"
   },
   {
    "pagina": "Gazzetta Ufficiale",
@@ -145,7 +90,7 @@
     "08",
     "09"
    ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-01&numeroGazzetta=93"
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-02&numeroGazzetta=138"
   },
   {
    "pagina": "Gazzetta Ufficiale",
@@ -161,7 +106,7 @@
     "08",
     "09"
    ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-01&numeroGazzetta=139"
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/corte_costituzionale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-02&numeroGazzetta=48"
   },
   {
    "pagina": "Gazzetta Ufficiale",
@@ -177,18 +122,7 @@
     "08",
     "09"
    ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-01&numeroGazzetta=280"
-  },
-  {
-   "pagina": "EUR-Lex - Gazzetta ufficiale UE",
-   "aree": [
-    "00",
-    "01",
-    "03",
-    "08",
-    "09"
-   ],
-   "documento": "https://eur-lex.europa.eu/statistics/statistics.html"
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-02&numeroGazzetta=281"
   }
  ],
  "errori": [],
@@ -196,60 +130,21 @@
   "00_macro.py": "ok",
   "00c_congiuntura.py": "ok",
   "01_economia.py": "ok",
-  "02_lavoro.py": "ok",
   "03_ambiente.py": "ok",
-  "03c_energia_redditi.py": "ok",
   "03d_energia_gruppi.py": "ok",
+  "04_infrastrutture.py": "ERRORE: ModuleNotFoundError: No module named 'pymupdf'",
   "06c_sanita_accesso.py": "ok",
-  "07c_giustizia_accesso.py": "ERRORE: requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/658002af-c4ee-4731-8daf-8dfa4f64567f.csv",
+  "07c_giustizia_accesso.py": "ERRORE: KeyError: 'result'",
+  "09g_partecipate_tusp.py": "ok",
   "10c_fisco_aliquote.py": "ok",
   "bm_benchmark.py": "ok"
  },
  "serie_cambiate": [
-  "00c_inflazione_annua",
-  "03_circolarita_materiali",
-  "03b_cifre_trascritte",
-  "03b_continuita_elettrica_regioni",
-  "03b_fotovoltaico_cer_regioni",
-  "03b_gradi_giorno",
-  "03b_poverta_energetica_bonus_regioni",
-  "03b_quadro_correlazioni",
-  "03b_quadro_regioni",
-  "03b_spesa_energia_fonte_regioni_2013",
-  "03b_superbonus_regioni",
-  "03b_ue_arretrati_bollette",
-  "03b_ue_componenti_prezzo_elettrico",
-  "03b_ue_prezzi_famiglie",
-  "03b_ue_riscaldamento",
-  "03c_caro_energia_quinti",
-  "03c_cifre_trascritte",
-  "03c_componenti_prezzo_elettrico",
-  "03c_ets2_costo_quinti",
-  "03c_eurostat_poverta_energetica",
-  "03c_ibf_bonus_casa_quinti",
-  "03c_ibf_energia_decili",
-  "03c_ibf_reazioni_rincari",
-  "03c_prezzi_fasce_consumo",
-  "03c_spesa_energia_quinti_istat",
+  "00c_disoccupazione_mensile",
+  "00c_pil_trimestrale",
   "03d_auto_nuove_elettriche",
-  "03d_bollette_arretrate_famiglie",
-  "03d_casa_fredda_anno_costruzione",
-  "03d_casa_fredda_disabilita",
-  "03d_casa_fredda_famiglie",
-  "03d_cifre_trascritte",
-  "03d_componenti_prezzo_imprese",
-  "03d_cosa_funziona",
-  "03d_estate_non_fresca_quintili",
-  "03d_inverno_cittadinanza",
-  "03d_inverno_disabilita",
-  "03d_inverno_eta_poverta",
-  "03d_inverno_famiglie",
-  "03d_lavori_efficienza_titolo",
-  "03d_prezzi_elettricita_famiglie_fasce",
-  "03d_prezzi_elettricita_imprese_fasce",
-  "03d_stime_gruppi",
-  "03d_titolo_cittadinanza",
-  "bm_01_produttivita_ora"
+  "bm_01_produttivita_ora",
+  "bm_03_rinnovabili_quota"
  ],
  "modalita": "mirato"
 }

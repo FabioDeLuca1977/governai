@@ -2,7 +2,7 @@
 
 *Generato da `programma/ottimizza.py`. Tutto finanziato nello scenario prudente: niente deficit, niente risparmi non certificati, gettito minimo delle coperture.*
 
-Vincoli di scenario: forzate —, escluse ['07-C5'], prioritarie per il momento ['01-P5', '02-C1', '02-C4', '03-P2', '04-P2', '04-P3'], coperture fino al livello tutti.
+Vincoli di scenario: forzate —, escluse ['07-C5'], prioritarie per il momento ['01-P5', '02-C1', '02-C4', '03-P2', '04-P2', '04-P3', '05-C1', '05-C2', '05-C4'], coperture fino al livello tutti.
 
 Priorità al nucleo robusto (Carta, regola 7): **attiva**.
 
@@ -22,7 +22,7 @@ Priorità al nucleo robusto (Carta, regola 7): **attiva**.
 | Voce | mld €/anno a regime |
 |---|---|
 | Spesa delle misure scelte | 15,71 |
-| di cui su risorse generali | 13,32 |
+| di cui su risorse generali | 13,33 |
 | Gettito minimo delle coperture attivate (risorse generali) | 13,33 |
 | Gettito minimo delle coperture attivate (totale) | 13,55 |
 | Proposte nel programma | 96 su 114 |
@@ -47,6 +47,7 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | 02-C10 | Gavetta garantita: apprendistato vero, primo lavoro con formazione, incentivi solo dove servono | ESSENZIALE | 0,5 | 0,37 | 100% |
 | 07-C1 | Giustizia a regime: Ufficio per il processo e triage digitale | ESSENZIALE | 0,7 | 0,32 | 100% |
 | 05-C11 | Sostegno che resta: insegnanti di sostegno stabili e specializzati, lo stesso insegnante ogni anno, assistenti garantiti | ESSENZIALE | 0,5 | 0,30 | 100% |
+| 05-C1 | Nessuna esclusione: squadre di prossimita' contro la dispersione | PIENA | 1,0 | 0,25 | 100% |
 | 07-C2 | Pena utile: misure di comunita' contro il sovraffollamento | ESSENZIALE | 0,6 | 0,25 | 100% |
 | 07-C3 | Governance dei flussi migratori fondata sui dati | ESSENZIALE | 0,6 | 0,25 | 100% |
 | 09-C3 | Squadre tecniche della Repubblica: pool di competenze per i piccoli enti | ESSENZIALE | 0,5 | 0,22 | 100% |
@@ -94,41 +95,40 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | 01-P18 | Registro mensile dei redditi Entrate-INPS per conto fiscale e prestazioni | PIENA | 1,0 | 0,04 | 99% |
 | 09-C11 | Dividendo dell'automazione: meno posti nelle attività ripetitive, meno tasse, regole contro l'elusione | PIENA | 1,0 | 0,01 | 99% |
 | 05-C3 | Carriere della ricerca | ZERO | 0,1 | 0,00 | 99% |
-| 03-P7 | Case che consumano meno, bollette giuste: lavori gratuiti per chi ha poco, case popolari efficienti, affitti efficienti, sconti all'industria solo a chi investe | ESSENZIALE | 0,6 | 0,20 | 99% |
 | 09-C12 | Riesame delle funzioni con l'AI: chiudere quello che una macchina fa bene, spostare le persone dove servono | PIENA | 1,0 | 0,02 | 99% |
+| 08-P3 | Regole del gioco stabili (legge elettorale, voto fuorisede) | ESSENZIALE | 0,6 | 0,01 | 99% |
+| 03-P7 | Case che consumano meno, bollette giuste: lavori gratuiti per chi ha poco, case popolari efficienti, affitti efficienti, sconti all'industria solo a chi investe | ESSENZIALE | 0,6 | 0,20 | 98% |
 | 01-P1 | Bilancio generazionale: ogni legge dichiara chi paga e quando | PIENA | 1,0 | 0,02 | 98% |
-| 08-P3 | Regole del gioco stabili (legge elettorale, voto fuorisede) | ESSENZIALE | 0,6 | 0,01 | 98% |
-| 08-P9 | Integrità di chi decide: dichiarazioni verificate, conflitti di interessi e porte girevoli | PIENA | 1,0 | 0,01 | 97% |
-| 04-P8 | Camion a zero emissioni: patto per la transizione dell'autotrasporto | ZERO | 0,2 | 0,00 | 97% |
-| 02-C7 | Housing First dopo il PNRR | PIENA | 1,0 | 0,15 | 97% |
-| 01-P28 | Fisco che risponde, uguale ovunque: tempi garantiti, liti alla pari, squadre di giudici dove l'arretrato è più vecchio, catasto corretto dove sbaglia di più | PIENA | 1,0 | 0,11 | 97% |
+| 08-P9 | Integrità di chi decide: dichiarazioni verificate, conflitti di interessi e porte girevoli | PIENA | 1,0 | 0,01 | 98% |
 | 09-C1 | Stato a vetro: infrastruttura aperta per l'analisi delle politiche | PIENA | 1,0 | 0,07 | 97% |
+| 02-C7 | Housing First dopo il PNRR | PIENA | 1,0 | 0,15 | 96% |
+| 01-P28 | Fisco che risponde, uguale ovunque: tempi garantiti, liti alla pari, squadre di giudici dove l'arretrato è più vecchio, catasto corretto dove sbaglia di più | PIENA | 1,0 | 0,11 | 96% |
 | 01-P10 | Controlli mirati con garanzie: usare meglio i dati che il fisco ha già, senza sorvegliare tutti | PIENA | 1,0 | 0,10 | 95% |
+| 04-P8 | Camion a zero emissioni: patto per la transizione dell'autotrasporto | ZERO | 0,2 | 0,00 | 95% |
+| 07-C8 | Giustizia alla pari: aiuto legale per famiglie e ceto medio, tempi uguali tra territori, carcere solo quando serve | PIENA | 1,0 | 0,14 | 95% |
 | 01-P26 | AI nelle piccole imprese: una sola porta, soluzioni per settore, pagamento a risultato | PIENA | 1,0 | 0,08 | 95% |
-| 07-C8 | Giustizia alla pari: aiuto legale per famiglie e ceto medio, tempi uguali tra territori, carcere solo quando serve | PIENA | 1,0 | 0,14 | 94% |
+| 01-P4 | Crescere conviene: eliminare i gradini dimensionali | ZERO | 0,2 | 0,01 | 94% |
 | 01-P22 | Eredità: l'impresa che lavora resta esente, il patrimonio passivo no; gli eredi mantengono il costo fiscale oltre 1 mln | PIENA | 1,0 | 0,00 | 94% |
-| 01-P7 | Dichiarazione zero: lo Stato fa il conto, chi dichiara controlla | ESSENZIALE | 0,6 | 0,15 | 93% |
 | 07-C7 | Direttiva anticorruzione recepita bene, con un reato stretto e tutele contro la paura della firma, e sostegno a chi segnala | PIENA | 1,0 | 0,01 | 93% |
-| 01-P4 | Crescere conviene: eliminare i gradini dimensionali | ZERO | 0,2 | 0,01 | 92% |
+| 01-P7 | Dichiarazione zero: lo Stato fa il conto, chi dichiara controlla | ESSENZIALE | 0,6 | 0,15 | 92% |
 | 02-C8 | Aggancio protetto e correttore automatico e temporaneo sulla spesa pensionistica | PIENA | 1,0 | 0,00 | 92% |
-| 07-C6 | Scudo cyber territoriale | PILOTA | 0,2 | 0,03 | 90% |
-| 03-P6 | Energia che si può pagare: buono unico che segue il freddo e il caldo, aiuti mirati nelle crisi, niente buio d'inverno | ESSENZIALE | 0,6 | 0,17 | 89% |
-| 02-C1 | Salario minimo contrattuale garantito | PIENA | 1,0 | 0,35 | 88% |
-| 04-P11 | Casa alla pari: test contro la discriminazione, dalla casa rifugio a una casa propria, fine dei ghetti, case accessibili, alloggi per chi lavora e studia in città | PIENA | 1,0 | 0,25 | 86% |
-| 01-P13 | Un solo credito per la ricerca: stabile, piu' forte per le piccole imprese, certificato prima di spendere | ZERO | 0,2 | 0,01 | 85% |
-| 01-P3 | IVA in tempo reale | PIENA | 1,0 | 0,15 | 85% |
-| 07-C4 | Dal bene confiscato al bene comune | PIENA | 1,0 | 0,15 | 83% |
+| 02-C1 | Salario minimo contrattuale garantito | PIENA | 1,0 | 0,35 | 89% |
+| 07-C6 | Scudo cyber territoriale | PILOTA | 0,2 | 0,03 | 89% |
+| 03-P6 | Energia che si può pagare: buono unico che segue il freddo e il caldo, aiuti mirati nelle crisi, niente buio d'inverno | ESSENZIALE | 0,6 | 0,17 | 88% |
+| 04-P11 | Casa alla pari: test contro la discriminazione, dalla casa rifugio a una casa propria, fine dei ghetti, case accessibili, alloggi per chi lavora e studia in città | PIENA | 1,0 | 0,25 | 87% |
+| 01-P3 | IVA in tempo reale | PIENA | 1,0 | 0,15 | 84% |
+| 09-C7 | Automazione dei processi ripetitivi con riallocazione garantita | ESSENZIALE | 0,5 | 0,07 | 84% |
 | 05-C6 | AI a scuola | ZERO | 0,2 | 0,00 | 83% |
-| 02-C12 | Contratti in tempo, appalti che pagano il contratto, tirocini che formano | PIENA | 1,0 | 0,11 | 79% |
-| 09-C7 | Automazione dei processi ripetitivi con riallocazione garantita | ESSENZIALE | 0,5 | 0,07 | 77% |
-| 09-C8 | Staffetta delle competenze: il ricambio generazionale come occasione di riqualificazione | PIENA | 1,0 | 0,23 | 72% |
-| 01-P5 | Energia a prezzo stabile per le PMI (PPA rinnovabili) | PIENA | 1,0 | 0,35 | 69% |
-| 04-P9 | Consegne pulite in citta': zone a emissioni zero per le merci | PIENA | 1,0 | 0,07 | 59% |
-| 09-C5 | AI nella PA con le mani sul volante | PIENA | 1,0 | 0,22 | 55% |
-| 01-P15 | Dalla scoperta all'impresa: prove di fattibilita', regole per gli spin-off, fondo di fondi deep tech | ZERO | 0,2 | 0,00 | 55% |
-| 05-C9 | Zaino culturale a scuola e tariffa sociale della cultura | PIENA | 1,0 | 0,20 | 47% |
-| 01-P6 | Turismo che ripaga i territori: tassa di soggiorno intelligente | ESSENZIALE | 0,7 | 0,05 | 40% |
-| 05-C1 | Nessuna esclusione: squadre di prossimita' contro la dispersione | ESSENZIALE | 0,6 | 0,13 | 39% |
+| 07-C4 | Dal bene confiscato al bene comune | PIENA | 1,0 | 0,15 | 83% |
+| 02-C12 | Contratti in tempo, appalti che pagano il contratto, tirocini che formano | PIENA | 1,0 | 0,11 | 77% |
+| 09-C8 | Staffetta delle competenze: il ricambio generazionale come occasione di riqualificazione | PIENA | 1,0 | 0,23 | 71% |
+| 01-P5 | Energia a prezzo stabile per le PMI (PPA rinnovabili) | PIENA | 1,0 | 0,35 | 62% |
+| 04-P9 | Consegne pulite in citta': zone a emissioni zero per le merci | PIENA | 1,0 | 0,07 | 58% |
+| 01-P15 | Dalla scoperta all'impresa: prove di fattibilita', regole per gli spin-off, fondo di fondi deep tech | ZERO | 0,2 | 0,00 | 56% |
+| 09-C5 | AI nella PA con le mani sul volante | ESSENZIALE | 0,6 | 0,08 | 55% |
+| 05-C9 | Zaino culturale a scuola e tariffa sociale della cultura | PIENA | 1,0 | 0,20 | 45% |
+| 05-C8 | Biblioteche di comunita' | PILOTA | 0,1 | 0,03 | 45% |
+| 01-P6 | Turismo che ripaga i territori: tassa di soggiorno intelligente | ESSENZIALE | 0,7 | 0,05 | 41% |
 
 ## Coperture attivate
 
@@ -179,14 +179,14 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | RB02 | Bonus nuovi nati 1.000 € (360 mln/anno, ISEE ≤40.000 €) assorbito in una maggiorazione dell'Assegno unico nel primo anno di vita per ISEE ≤25.000 € | RIORDINO_BONUS | 0,08 | Famiglie con una nuova nascita e ISEE tra 25.000 e 40.000 € | 87% |
 | RB04 | Carta del docente: quota di circa 150 € vincolata alla formazione su AI e didattica, al posto di acquisti liberi (proposta area 05) | RIORDINO_BONUS | 0,08 | Docenti di ruolo e supplenti annuali (minor libertà d'uso) | 98% |
 | SAD22 | Compensazione dei costi indiretti ETS alle imprese energivore (EN.SD.02, Fondo per la transizione energetica nel settore industriale): tetto della quota dei proventi d'asta da 600 a 450 mln; intensità piena (75%) solo per chi reinveste almeno metà dell'aiuto in efficienza o in contratti di lungo periodo con rinnovabili, 50% per gli altri; risorse liberate vincolate per legge a treni pendolari ed efficienza energetica delle case di chi ha meno | SAD | 0,08 | Imprese energivore esposte al rischio di rilocalizzazione (siderurgia, carta, chimica, metalli non ferrosi) che non investono nella decarbonizzazione | 98% |
-| SF21 | Piani individuali di risparmio (PIR ordinari L. 232/2016 e PIR-PMI alternativi art. 136 DL 34/2020): nessuna nuova sottoscrizione agevolata dal 2028; i piani già aperti mantengono l'esenzione alle regole attuali; il sostegno alle PMI passa a strumenti diretti (fondo di fondi CDP, area 01) | SPESE_FISCALI | 0,08 | Persone con risparmio finanziario medio-alto che aprirebbero nuovi PIR dal 2028; chi ha già un piano non perde nulla | 99% |
+| SF21 | Piani individuali di risparmio (PIR ordinari L. 232/2016 e PIR-PMI alternativi art. 136 DL 34/2020): nessuna nuova sottoscrizione agevolata dal 2028; i piani già aperti mantengono l'esenzione alle regole attuali; il sostegno alle PMI passa a strumenti diretti (fondo di fondi CDP, area 01) | SPESE_FISCALI | 0,08 | Persone con risparmio finanziario medio-alto che aprirebbero nuovi PIR dal 2028; chi ha già un piano non perde nulla | 98% |
 | AS04 | Superalcolici: accisa sull'alcol etilico +20% (birra e vino esclusi); integra AS-SAN2 dell'area 06 | ACCISE_SALUTE | 0,07 | Chi consuma superalcolici; produttori | 100% |
 | RA01 | Acquisti centralizzati: obbligo Consip/soggetti aggregatori esteso a nuove categorie merceologiche per le amministrazioni centrali, con prezzi di riferimento vincolanti e taglio corrispondente degli stanziamenti | RIALLOCAZIONE | 0,07 | Fornitori della PA (prezzi più bassi), in parte PMI locali | 100% |
 | RB01 | Carta Valore per i neodiplomati (180 mln/anno, universale): limite ISEE 35.000 € come per la vecchia Carta cultura | RIORDINO_BONUS | 0,05 | Persone neodiplomate di famiglie con ISEE oltre 35.000 € | 99% |
 | SF04 | Cooperative: esclusione degli utili a riserva indivisibile ridotta dal 90% al 70% per le cooperative con ricavi oltre 50 mln €; invariata per le altre | SPESE_FISCALI | 0,05 | Grandi cooperative (consumo, servizi, agroalimentare) | 100% |
 | SF09 | Detrazioni edilizie: aliquota ridotta per le unità diverse dall'abitazione principale non locate a canone concordato (proposta area 04) | SPESE_FISCALI | 0,05 | Chi ristruttura una seconda casa di proprietà | 100% |
 | SF20 | Lavoratori impatriati, nuovo regime (art. 5 d.lgs. 209/2023, ora art. 225 del testo unico d.lgs. 117/2026): per chi arriva dal 2028 la quota di reddito esente scende dal 50% al 30% (dal 60% al 40% con figli minori) e il tetto di reddito agevolato da 600.000 a 300.000 €; nessun cambio per chi è già nel regime; invariato il regime per docenti e ricercatori | SPESE_FISCALI | 0,05 | Persone che trasferiscono la residenza in Italia dal 2028 con redditi di lavoro alti; nessun effetto su chi è già arrivato | 87% |
-| RP08 | Ricambio selettivo nei profili amministrativi generici degli enti del Servizio sanitario nazionale: per 4 anni (2028-2031) si sostituisce il 75-85% delle cessazioni invece del 100%, con riduzione per legge del finanziamento del SSN d'intesa con le Regioni e destinazione in legge di bilancio a personale infermieristico e Case della Comunità (06-C2, 06-C3). Esclusi profili tecnici, informatici e sportelli di prenotazione; clausola di salvaguardia sui tempi dei servizi. Completa RP01, che esclude la sanità (proposta 06-C10) | RIALLOCAZIONE | 0,05 | Giovani che si candidano ai concorsi amministrativi delle aziende sanitarie; uffici amministrativi che lavorano con meno persone | 88% |
+| RP08 | Ricambio selettivo nei profili amministrativi generici degli enti del Servizio sanitario nazionale: per 4 anni (2028-2031) si sostituisce il 75-85% delle cessazioni invece del 100%, con riduzione per legge del finanziamento del SSN d'intesa con le Regioni e destinazione in legge di bilancio a personale infermieristico e Case della Comunità (06-C2, 06-C3). Esclusi profili tecnici, informatici e sportelli di prenotazione; clausola di salvaguardia sui tempi dei servizi. Completa RP01, che esclude la sanità (proposta 06-C10) | RIALLOCAZIONE | 0,05 | Giovani che si candidano ai concorsi amministrativi delle aziende sanitarie; uffici amministrativi che lavorano con meno persone | 89% |
 | RA12 | Fondo Nuove Competenze e quota del contributo 0,30% non destinata ai fondi interprofessionali confluiscono nel Conto competenze (proposta area 05) | RIALLOCAZIONE | 0,05 | Imprese e personale che oggi usano il Fondo Nuove Competenze | 100% |
 | SF03 | Tonnage tax e credito d'imposta armatoriale: rimodulazione con coefficienti legati a emissioni e bandiera UE, tetto al beneficio | SPESE_FISCALI | 0,05 | Imprese armatoriali | 100% |
 | SF27 | Detrazione 19% per le spese di istruzione (art. 15 c.1 lett. e ed e-bis TUIR) decrescente tra 50.000 e 120.000 euro di reddito, con soglia aumentata di 5.000 euro per figlio a carico (nuovo c.3-ter) | SPESE_FISCALI | 0,04 | Contribuenti con reddito oltre 50.000 euro che detraggono spese di istruzione, in media poche decine di euro l'anno | 100% |
@@ -213,7 +213,7 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | FN14 | Dividendi operativi fermi nella holding personale, oltre FN13 (solo con 01-P19 PIENA): franchigia ridotta da 500.000 a 100.000 euro l'anno per gruppo familiare; holding estere controllate da residenti trattate come le italiane (stessa base, franchigia, reinvestimenti anche all'estero, tempi), con credito per le imposte estere sugli stessi utili; imposta pagata direttamente dal socio quando la holding è estera | SPESE_FISCALI | 0,02 | Soci di controllo di holding personali con 100.000-500.000 euro l'anno di dividendi operativi fermi; soci residenti di holding estere | 100% |
 | RA02 | Locazioni passive: piano di rientro negli immobili pubblici accelerato, obiettivo -20% dei canoni entro il 2030 | RIALLOCAZIONE | 0,02 | Soggetti privati che affittano immobili alla PA | 100% |
 | RA03 | Consulenze, studi, auto di servizio e rappresentanza: tetto del 20% sotto la spesa 2025 dei capitoli dedicati | RIALLOCAZIONE | 0,02 | Consulenze esterne, società di noleggio | 100% |
-| SAD10 | Gasolio e GPL da riscaldamento nelle zone svantaggiate (EN.SI.22a/b): agevolazione sostituita in 4 anni da un contributo per pompe di calore e biomassa efficiente, con salvaguardia per ISEE ≤15.000 € | SAD | 0,02 | Famiglie in zone montane, Sardegna e isole minori che si scaldano con gasolio o GPL | 57% |
+| SAD10 | Gasolio e GPL da riscaldamento nelle zone svantaggiate (EN.SI.22a/b): agevolazione sostituita in 4 anni da un contributo per pompe di calore e biomassa efficiente, con salvaguardia per ISEE ≤15.000 € | SAD | 0,02 | Famiglie in zone montane, Sardegna e isole minori che si scaldano con gasolio o GPL | 55% |
 | SAD09 | Contributi agli impianti di risalita (AL.SD.17): metà riconvertita in un fondo per l'adattamento del turismo montano, metà risparmiata | SAD | 0,02 | Gestori di impianti di risalita e comprensori sciistici | 100% |
 | FN09 | Polizze vita senza rischio e polizze dedicate (01-P21, ESSENZIALE o PIENA): per i premi versati dal 2028, anche nei contratti in corso, capitale nell'attivo ereditario con le franchigie ordinarie se il capitale caso morte non supera del 10% il valore di riscatto; polizze dedicate tassate ogni anno sui soli redditi realizzati; distribuzioni di trust esteri tassate per la parte di reddito, con credito per l'imposta estera, se il reddito ha scontato meno della metà dell'aliquota italiana | SPESE_FISCALI | 0,02 | Grandi patrimoni investiti in polizze di puro investimento o dedicate, anche estere; beneficiari di trust esteri poco tassati | 100% |
 | SF24 | Rimborsi spese a chi ha cariche elettive e alle funzioni degli artt. 105, 114 e 135 Cost. (art. 52 c. 1 lett. b TUIR): esclusi dal reddito solo i rimborsi di spese documentate; le somme forfetarie diventano reddito | SPESE_FISCALI | 0,02 | Persone elette in Parlamento, Regioni ed enti locali e componenti degli organi costituzionali che ricevono rimborsi forfetari | 100% |
@@ -228,7 +228,7 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | RA22 | Compensi ai gestori degli incentivi (Invitalia, Mediocredito Centrale e altri): tetto dal 2% all'1,5% delle risorse e all'1% per le misure automatiche sopra 500 mln, con una parte del compenso legata al rispetto dei tempi; la dotazione delle misure si riduce dello stesso importo | RIALLOCAZIONE | 0,01 | Società pubbliche che gestiscono gli incentivi (Invitalia, Mediocredito Centrale); in piccola parte le imprese beneficiarie, per la riduzione della dotazione | 100% |
 | SAD21 | Pacchetto di SAD energetici residui non ancora usati: accisa ridotta sui carburanti dei taxi (EN.SI.12) sostituita in 3 anni da un contributo per taxi elettrici; franchigia sulle royalties di gas e petrolio (EN.SI.26); canone per l'estrazione di sale (AL.SI.46); agevolazioni minori EN.SI.09, EN.SI.10, EN.SI.11, EN.SI.16, EN.SI.23 | SAD | 0,01 | Titolari di licenza taxi con veicoli a combustione; titolari di concessioni di idrocarburi e di sale; pochi impianti industriali | 100% |
 | RP05 | Sedi degli uffici civili dello Stato: standard di spazio per addetto con lavoro agile e postazioni condivise, sedi uniche territoriali (più uffici statali nello stesso immobile) e rilascio degli immobili in eccesso; taglio dei capitoli di utenze, pulizia, vigilanza e manutenzione ordinaria. Non tocca i canoni (già in RA02) né le sedi di scuole, università, musei, biblioteche, archivi, servizi sociali e sanitari | RIALLOCAZIONE | 0,01 | Fornitori di pulizia, vigilanza e manutenzione; personale che perde la postazione fissa | 100% |
-| RP07 | Società e organismi partecipati: attuazione obbligatoria del Testo unico (d.lgs. 175/2016), con commissario ad acta, per le società senza dipendenti o con più amministratori che dipendenti, con fatturato sotto 1 mln o in perdita 4 anni su 5; amministratore unico e tetti ai compensi. Una quota dei risparmi certificati degli enti territoriali va alla finanza pubblica con intesa in Conferenza unificata. Esclusi i servizi pubblici locali essenziali e gli organismi dei servizi sociali | RIALLOCAZIONE | 0,01 | Componenti dei consigli di amministrazione e degli organi delle società chiuse o fuse; enti territoriali che cedono una quota dei risparmi | 85% |
+| RP07 | Società e organismi partecipati: attuazione obbligatoria del Testo unico (d.lgs. 175/2016), con commissario ad acta, per le società senza dipendenti o con più amministratori che dipendenti, con fatturato sotto 1 mln o in perdita 4 anni su 5; amministratore unico e tetti ai compensi. Una quota dei risparmi certificati degli enti territoriali va alla finanza pubblica con intesa in Conferenza unificata. Esclusi i servizi pubblici locali essenziali e gli organismi dei servizi sociali | RIALLOCAZIONE | 0,01 | Componenti dei consigli di amministrazione e degli organi delle società chiuse o fuse; enti territoriali che cedono una quota dei risparmi | 86% |
 | RP04 | Accorpamento degli enti pubblici nazionali minori con funzioni sovrapposte e servizi comuni obbligatori (stipendi su NoiPA, contabilità, acquisti, gestione del personale) per gli enti sotto i 200 dipendenti; organi collegiali sostituiti da amministratore unico e revisore unico. Esclusi enti di ricerca, culturali, sanitari, socio-assistenziali e di soccorso | RIALLOCAZIONE | 0,00 | Componenti di consigli di amministrazione e collegi; personale di back-office che cambia sede o mansione (senza licenziamenti) | 100% |
 | PE03 | Chiusura definitiva delle 'quote' e di Opzione donna: nessun rinnovo, uscita anticipata solo con calcolo contributivo | PENSIONI | 0,00 | Persone vicine alla pensione che avrebbero usato le quote | 73% |
 | FN04 | Imposta sostitutiva sui premi di produttività: limite di reddito per beneficiarne ridotto da 80.000 a 50.000 euro dal 2028 | SPESE_FISCALI | 0,00 | Personale dipendente privato con reddito tra 50.000 e 80.000 euro che ricevono premi di risultato | 100% |
@@ -238,22 +238,22 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 
 Restano fuori perché, con le risorse disponibili, altre misure danno più valore per euro, oppure perché il loro effetto netto sui valori è negativo. *Rientrano se si trovano coperture aggiuntive.*
 
+- 01-P13 Un solo credito per la ricerca: stabile, piu' forte per le piccole imprese, certificato prima di spendere (scelta in 85% delle combinazioni di pesi)
 - 01-P14 Sfide Italia: la pubblica amministrazione compra innovazione in tre fasi (scelta in 15% delle combinazioni di pesi)
-- 02-C11 Nessun giovane perso: andare a cercare chi ha smesso, giovani madri, servizio civile (scelta in 6% delle combinazioni di pesi)
+- 02-C11 Nessun giovane perso: andare a cercare chi ha smesso, giovani madri, servizio civile (scelta in 5% delle combinazioni di pesi)
 - 02-C4 Reddito di inclusione universale (scelta in 0% delle combinazioni di pesi)
-- 02-C9 Politiche attive dopo il PNRR: nucleo minimo di GOL (scelta in 18% delle combinazioni di pesi)
+- 02-C9 Politiche attive dopo il PNRR: nucleo minimo di GOL (scelta in 16% delle combinazioni di pesi)
 - 03-P5 Contratto agro-climatico (scelta in 5% delle combinazioni di pesi)
 - 04-P1 Patto di continuita' post-PNRR (scelta in 0% delle combinazioni di pesi)
 - 04-P2 Casa a canone giusto (scelta in 0% delle combinazioni di pesi)
-- 04-P7 Dal porto al treno: piu' merci sul ferro (scelta in 21% delle combinazioni di pesi)
+- 04-P7 Dal porto al treno: piu' merci sul ferro (scelta in 19% delle combinazioni di pesi)
 - 05-C10 Rete nazionale per la ricerca applicata sul modello Fraunhofer (scelta in 0% delle combinazioni di pesi)
-- 05-C8 Biblioteche di comunita' (scelta in 53% delle combinazioni di pesi)
 - 06-C11 Sanità alla pari: dentista di base e ticket giusti per chi ha meno, e il servizio va a cercare chi non viene (scelta in 0% delle combinazioni di pesi)
 - 06-C2 Patto per il personale infermieristico e la medicina generale (scelta in 0% delle combinazioni di pesi)
 - 06-C4 Budget di cura per la non autosufficienza (scelta in 0% delle combinazioni di pesi)
 - 06-C5 Salute mentale al 5% (scelta in 0% delle combinazioni di pesi)
-- 06-C8 Squadre infermieristiche autonome di quartiere per l'ADI (scelta in 61% delle combinazioni di pesi)
-- 06-C9 Equipe di benessere scolastico in rete con la Casa della Comunita' (scelta in 28% delle combinazioni di pesi)
+- 06-C8 Squadre infermieristiche autonome di quartiere per l'ADI (scelta in 73% delle combinazioni di pesi)
+- 06-C9 Equipe di benessere scolastico in rete con la Casa della Comunita' (scelta in 24% delle combinazioni di pesi)
 - 07-C5 Difesa: percorso NATO 3,5% vincolato a efficienza europea (scelta in 0% delle combinazioni di pesi)
 - 08-P6 Export resiliente (scelta in 1% delle combinazioni di pesi)
 
@@ -262,13 +262,13 @@ Restano fuori perché, con le risorse disponibili, altre misure danno più valor
 | Fondo | Spesa | Gettito/capienza disponibile |
 |---|---|---|
 | ACCISE_SALUTE | 0,68 | 0,97 |
-| COESIONE_2127 | 2,00 | 2,00 |
+| COESIONE_2127 | 1,99 | 2,00 |
 | PENSIONI | 0,00 | 0,11 |
-| RIALLOCAZIONE | 4,99 | 3,42 |
+| RIALLOCAZIONE | 5,00 | 3,42 |
 | RIORDINO_BONUS | 1,09 | 0,31 |
 | SAD | 1,78 | 2,63 |
 | SPESE_FISCALI | 4,78 | 5,99 |
 | TARIFFE | 0,40 | — |
 | TASSA_SOGGIORNO | 0,00 | 0,11 |
 
-Risorse generali (fungibili): spesa 13,32 ≤ gettito 13,33.
+Risorse generali (fungibili): spesa 13,33 ≤ gettito 13,33.

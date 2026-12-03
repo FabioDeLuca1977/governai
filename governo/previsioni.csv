@@ -22,13 +22,13 @@ P0020,2026-11-08,ministro_06,pil_trimestrale,<,0.3,2026-Q4,0.8,,,,
 P0021,2026-11-08,ministro_06,fiducia_consumatori,<,-20.0,2026-11,0.8,,1,-24.9,0.04
 P0022,2026-11-08,ministro_07,inflazione,>,4.5,2026-11,0.85,,1,5.6,0.0225
 P0023,2026-11-08,ministro_07,spread,>,80.0,2026-10,0.75,,1,126.4,0.0625
-P0024,2026-11-08,ministro_07,disoccupazione,>,6.0,2026-10,0.8,,,,
+P0024,2026-11-08,ministro_07,disoccupazione,>,6.0,2026-10,0.8,,1,6.5,0.04
 P0025,2026-11-08,ministro_08,spread,>,80.0,2026-10,0.75,,1,126.4,0.0625
 P0026,2026-11-08,ministro_08,inflazione,>,4.5,2026-11,0.8,,1,5.6,0.04
 P0027,2026-11-08,ministro_08,pil_trimestrale,<,0.3,2026-Q4,0.75,,,,
 P0028,2026-11-08,ministro_09,inflazione,>,5.0,2026-11,0.75,,1,5.6,0.0625
 P0029,2026-11-08,ministro_09,spread,<,110.0,2026-10,0.85,,0,126.4,0.7225
-P0030,2026-11-08,ministro_09,disoccupazione,>,6.0,2026-10,0.8,,,,
+P0030,2026-11-08,ministro_09,disoccupazione,>,6.0,2026-10,0.8,,1,6.5,0.04
 P0031,2026-11-08,opposizione,rendimento_btp,>,4.0,2026-12,0.75,,,,
 P0032,2026-11-08,opposizione,debito_trimestrale,>,138.0,2026-Q3,0.8,,,,
 P0033,2026-11-08,opposizione,inflazione,>,4.0,2027-01,0.65,,,,
@@ -53,7 +53,7 @@ P0051,2026-11-08-1-conti-in-ordine,ministro_05,fecondita,<,1.17,2025,0.9,,,,
 P0052,2026-11-08-1-conti-in-ordine,ministro_05,neet,<,13.5,2026,0.7,,,,
 P0053,2026-11-08-1-conti-in-ordine,ministro_05,disoccupazione_giovani,>,18.0,2026-12,0.8,,,,
 P0054,2026-11-08-1-conti-in-ordine,ministro_06,inflazione,>,4.5,2026-11,0.75,,1,5.6,0.0625
-P0055,2026-11-08-1-conti-in-ordine,ministro_06,disoccupazione,>,6.0,2026-10,0.8,,,,
+P0055,2026-11-08-1-conti-in-ordine,ministro_06,disoccupazione,>,6.0,2026-10,0.8,,1,6.5,0.04
 P0056,2026-11-08-1-conti-in-ordine,ministro_06,debito_trimestrale,>,138.5,2026-Q3,0.8,,,,
 P0057,2026-11-08-1-conti-in-ordine,ministro_07,rendimento_btp,>,4.3,2026-10,0.8,,1,4.68,0.04
 P0058,2026-11-08-1-conti-in-ordine,ministro_07,inflazione,>,4.5,2026-11,0.75,,1,5.6,0.0625
