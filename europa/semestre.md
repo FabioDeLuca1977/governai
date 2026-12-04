@@ -1,6 +1,6 @@
 # Semestre europeo e regole di bilancio: l'Italia
 
-*Aggiornato al 30/11/2026. Fonti: CELLAR (atti e documenti UE), DG ECFIN della Commissione (cronologia della procedura per disavanzo eccessivo). Le frasi tra virgolette sono citazioni testuali degli atti. Generato da `europa/scarica_ue.py`: non modificare a mano.*
+*Aggiornato al 04/12/2026. Fonti: CELLAR (atti e documenti UE), DG ECFIN della Commissione (cronologia della procedura per disavanzo eccessivo). Le frasi tra virgolette sono citazioni testuali degli atti. Generato da `europa/scarica_ue.py`: non modificare a mano.*
 
 ## Novità degli ultimi 90 giorni
 
@@ -54,10 +54,10 @@ RACCOMANDA all'Italia di prendere provvedimenti nel 2026 e nel 2027 al fine di:
 
 Scadenze ricorrenti fissate dai regolamenti (verificare sempre il testo vigente su EUR-Lex):
 
-- **30/11/2026** — la Commissione adotta il parere sul documento programmatico di bilancio (entro il 30 novembre) (Reg. (UE) n. 473/2013, art. 7)
 - **31/12/2026** — la legge di bilancio è adottata e pubblicata (Reg. (UE) n. 473/2013, art. 4)
 - **30/04/2027** — l'Italia presenta la relazione annuale sui progressi (spesa netta, riforme e investimenti del piano) (Reg. (UE) 2024/1263, art. 21)
 - **15/10/2027** — l'Italia presenta alla Commissione e all'Eurogruppo il documento programmatico di bilancio per l'anno successivo (Reg. (UE) n. 473/2013, art. 6)
+- **30/11/2027** — la Commissione adotta il parere sul documento programmatico di bilancio (entro il 30 novembre) (Reg. (UE) n. 473/2013, art. 7)
 
 ## Documenti del Semestre sull'Italia
 

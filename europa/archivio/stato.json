@@ -1,8 +1,14 @@
 {
- "ultima_data_gu": "2026-11-30",
+ "ultima_data_gu": "2026-12-04",
  "inizio": "2026-09-09",
  "infrazioni_prima_esecuzione": "2026-11-08",
  "dpe_aggiornamenti": [
+  {
+   "titolo": "Infrazioni, aggiornamento del 19 novembre 2026",
+   "sintesi": "La Commissione europea ha deciso l'apertura di due nuove procedure, una lettera di messa in mora complementare e l'archiviazione di una infrazione. Le procedure di infrazione a carico del nostro Paese salgono a 85, di cui 64 per violazione del diritto dell'Unione e 21 per mancato recepimento di direttive.",
+   "data": "2026-11-19",
+   "url": "https://www.affarieuropei.gov.it/it/attivita/procedure-dinfrazione/stato-delle-infrazioni/infrazioni-nov-2026/"
+  },
   {
    "titolo": "Infrazioni, aggiornamento del 1 ottobre 2026",
    "sintesi": "La Commissione europea ha deciso l'apertura di due nuove procedure (che si aggiungono alle tre decise il 24 settembre 2026), tre aggravamenti con l'adozione del parere motivato e l'archiviazione di una infrazione. Le procedure di infrazione a carico del nostro Paese salgono a 84, di cui 63 per violazione del diritto dell'Unione e 21 per mancato recepimento di direttive.",
@@ -32,24 +38,18 @@
    "sintesi": "La Commissione europea ha deciso l'apertura di sei nuove procedure di infrazione, quattro per violazione del diritto UE e due per mancato recepimento di direttive UE i cui termini di recepimento erano previsti per novembre e dicembre 2025. Le infrazioni a carico del nostro Paese salgono a 75, di cui 59 per violazione del diritto dell'Unione e 16 per mancato recepimento di direttive.",
    "data": "2026-01-30",
    "url": "https://www.affarieuropei.gov.it/it/attivita/procedure-dinfrazione/stato-delle-infrazioni/infrazioni-30-gennaio-2026/"
-  },
-  {
-   "titolo": "Infrazioni, aggiornamento dell'11 dicembre 2025",
-   "sintesi": "La Commissione europea ha deciso l'archiviazione di due procedure di infrazione, l'apertura di due nuove procedure e l'aggravamento di cinque procedure con l'adozione del parere motivato. I casi a carico del nostro Paese si attestano a 69 di cui 55 per violazione del diritto dell'Unione e 14 per mancato recepimento di direttive.",
-   "data": "2025-12-11",
-   "url": "https://www.affarieuropei.gov.it/it/attivita/procedure-dinfrazione/stato-delle-infrazioni/infrazioni-11-dicembre-2025/"
   }
  ],
- "ultima_esecuzione": "2026-11-30T09:36:32",
+ "ultima_esecuzione": "2026-12-04T09:24:04",
  "fonti": {
-  "cellar_gu_l": "ok: 12 atti nuovi dal 2026-11-22",
-  "cellar_testi": "0/0 testi di direttive",
-  "cellar_direttive": "ok: 148 direttive con termine tra 2023-11-30 e 2028-11-30",
-  "cellar_proposte": "ok: 50 proposte dal 2026-10-01",
-  "cellar_semestre": "ok: 17 documenti",
+  "cellar_gu_l": "ok: 32 atti nuovi dal 2026-11-23",
+  "cellar_testi": "1/1 testi di direttive",
+  "cellar_direttive": "ok: 149 direttive con termine tra 2023-12-04 e 2028-12-04",
+  "cellar_proposte": "ok: 45 proposte dal 2026-10-05",
+  "cellar_semestre": "errore: ReadTimeout; uso l'archivio",
   "ecfin_edp": "ok: 9 passaggi",
   "eurinfra": "ok: 85 procedure (il sito dichiara 85)",
   "dpe_aggiornamenti": "ok: 10 aggiornamenti"
  },
- "richieste": 24
+ "richieste": 27
 }

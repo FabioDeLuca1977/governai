@@ -1,4 +1,4 @@
-# Lezioni apprese — aggiornate al 03/12/2026
+# Lezioni apprese — aggiornate al 04/12/2026
 
 *Parte generata da `apprendimento/valuta.py`. Il livello AI aggiunge sotto le sue interpretazioni.*
 
