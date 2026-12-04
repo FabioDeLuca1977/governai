@@ -1,70 +1,25 @@
 {
- "data": "2026-12-04T09:00:21",
+ "data": "2026-12-04T14:35:31",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [
-  "irt_lt_mcby_m",
   "namq_10_gdp",
   "sts_inpr_m"
  ],
  "file_aggiornati": [
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/00b33aed-007f-483f-a7c5-b94694f37ac5.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/01421b5d-cbdb-4064-868b-bcb50b9f60ce.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/10e9d980-6c9a-47ed-adf5-6580760a5beb.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/2fa547d2-055c-453a-8b1b-af45f539f913.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/3d71a658-a9a0-4b1c-a210-2c1b0a2a6878.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/3fcf7442-bbf3-4cbc-8a4b-f1b6dcbde95d.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/4b980bc6-e525-4ec7-ad3e-5865025bfd24.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/55effd41-5830-4438-941d-6aace701ea70.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/56e43168-0527-47be-aecb-769c721f7ed7.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/57ef91e8-960f-4937-8669-e30998e69bff.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/587d1a31-4ff0-457b-9b94-da58a658b063.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/658002af-c4ee-4731-8daf-8dfa4f64567f.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/6ec860e9-5583-478d-b203-a7ad87a463f8.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/6f21b600-3cf9-4b05-90d0-16ceda2974ec.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/726d9254-53cc-4c94-8ba3-c8a83cfa88f4.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/7f04151d-acc4-47e0-b5e9-09926348a262.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/940dd84e-6b32-4286-a3a3-2bbd74d96c4e.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/9af0d002-1e3c-4365-a6ac-5df71a46276f.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/a7625ae5-79f7-41c5-b7ca-2e45dc40ea21.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/aacd4118-9e09-4a2d-83e4-a1a21f2daaa0.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/aedc9cb7-e787-450c-8034-f2fb417d2367.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/b42fccf7-9a6c-480d-b73c-741a30ae9ae1.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/c72b5f41-8de9-45b4-b2b4-21fab3f4ba57.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/cc60a67e-51ff-4d65-b29a-3939e7f1f696.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/d2cc489f-b834-4d59-88b9-03d21789de3f.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/d73a538b-5652-463f-8c97-b09b3ec818cd.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/d9393c78-9cb2-4cb1-95e6-c1c33ffe93af.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/da7992b3-b1b8-4fe7-b2f8-bdbd7961906b.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/e008e761-e602-4277-b619-d3e3a45fe8e3.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/e41653d2-173b-4b28-8305-ba6047a1f107.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/e7a17214-3b88-451e-a411-26d1d6691efc.csv",
-  "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/f65dca45-815a-4e1c-899e-46ab75766047.csv",
   "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
-  "https://www.camera.it/temiap/2025/07/08/OCD177-8213.pdf",
-  "https://www.camera.it/temiap/2025/07/14/OCD177-8245.pdf",
   "https://www.camera.it/temiap/2026/06/30/OCD177-9089.pdf",
   "https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf",
-  "https://www.de.mef.gov.it/modules/documenti_it/attivo_patrimonio/partecipazioni_2023/dati_partecipazioni_anno_2023.csv",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
  "documenti_nuovi": [
   {
-   "pagina": "UPB - Ufficio parlamentare di bilancio",
+   "pagina": "ISTAT - Home e comunicati",
    "aree": [
-    "00",
-    "01",
     "02",
+    "05",
     "06"
    ],
-   "documento": "https://www.upbilancio.it/it/nota-di-lavoro-n-2-2026-le-previsioni-ufficiali-di-finanza-pubblica-in-italia-unanalisi-retrospettiva-degli-errori-di-previsione-2000-2025/"
-  },
-  {
-   "pagina": "Banca d'Italia - Finanza pubblica",
-   "aree": [
-    "00",
-    "01"
-   ],
-   "documento": "https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/index.html"
+   "documento": "https://www.istat.it/comunicato-stampa/commercio-al-dettaglio-ottobre-2026/"
   },
   {
    "pagina": "ISTAT - Home e comunicati",
@@ -73,16 +28,7 @@
     "05",
     "06"
    ],
-   "documento": "https://www.istat.it/documenti/infografiche/"
-  },
-  {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/evento/fifth-workshop-on-methodologies-for-official-statistics/"
+   "documento": "https://www.istat.it/comunicato-stampa/tv-radio-e-informazione-anni-2024-2025/"
   },
   {
    "pagina": "Corte dei conti",
@@ -90,7 +36,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=2e452966-f67a-4087-809a-486dd278fd55"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=6c6d5682-e66d-4bac-bce7-e62e9bc09fe3"
   },
   {
    "pagina": "Corte dei conti",
@@ -98,7 +44,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=dc3b1b59-f319-4285-88cb-07c892750403"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=a2a5bbbf-3897-4625-9558-0f7d7e38ad66"
   },
   {
    "pagina": "Gazzetta Ufficiale",
@@ -114,7 +60,7 @@
     "08",
     "09"
    ],
-   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/02/26G00236/sg"
+   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/03/26G00234/sg"
   },
   {
    "pagina": "Gazzetta Ufficiale",
@@ -130,60 +76,17 @@
     "08",
     "09"
    ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-03&numeroGazzetta=140"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-03&numeroGazzetta=282"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-03&numeroGazzetta=95"
+   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/03/26G00238/sg"
   }
  ],
  "errori": [],
  "script": {
-  "00b_bilancio.py": "ok",
   "00c_congiuntura.py": "ok",
   "03_ambiente.py": "ok",
-  "06c_sanita_accesso.py": "ok",
-  "07b_giustizia_territori.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "07c_giustizia_accesso.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "07d_giustizia_carcere.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "09_pa_digitale.py": "ok",
-  "09b_personale_rgs.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "09e_stanziamenti_non_spesi.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "09g_partecipate_tusp.py": "ok",
   "10c_fisco_aliquote.py": "ok"
  },
- "serie_cambiate": [
-  "06c_detrazione_sanitaria_fasce",
-  "07d_posizione_giuridica_dettaglio",
-  "07d_usciti_legge_199"
- ],
+ "serie_cambiate": [],
  "modalita": "mirato"
 }
