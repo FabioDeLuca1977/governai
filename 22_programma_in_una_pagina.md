@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Un Paese dove chi nasce, studia, lavora e invecchia trova servizi che funzionano, e dove le scelte di oggi non pesano sui conti delle generazioni future. | Ogni misura pagata senza deficit: tagli di spesa nei ministeri, meno sussidi dannosi (tra cui il gasolio agevolato per autotrasporto e agricoltura) e agevolazioni inefficaci, accise su tabacco, alcol e bevande zuccherate, forfettario più alto tra 50.000 e 85.000 euro di ricavi e rivalutazione ridotta delle pensioni più alte dal 2030. Le misure incerte partono come sperimentazioni. | Con indicatori pubblici, aggiornati ogni anno, con base e obiettivo a 5 anni: nidi, abbandono scolastico, persone laureate, ricerca, produttività, cure, acqua, giustizia. | Famiglie con bambine e bambini piccoli, studentesse e studenti delle scuole più fragili, giovani, imprese che innovano, chi vive in territori a rischio, chi paga le tasse e chi usa giustizia e servizi pubblici. |
 
-**I conti:** 11,32 mld l'anno di spesa nuova, 101 misure su 116, coperture per 9,27 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
+**I conti:** 11,34 mld l'anno di spesa nuova, 103 misure su 118, coperture per 9,27 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
 
 ## Ce l'avremo fatta se…
 
@@ -215,7 +215,7 @@
 
 ## Uno Stato che funziona, istituzioni aperte
 
-*25 misure su 27 · 1,25 mld l'anno*
+*27 misure su 29 · 1,27 mld l'anno*
 
 **Perché.** Uno Stato rapido, giusto e trasparente fa risparmiare tempo alle persone e alle imprese e rafforza la fiducia. L'AI aiuta, ma decidono le persone. *Valori: Fiducia e trasparenza, Sicurezza senza controllo assoluto, Cittadinanza responsabile.*
 
@@ -238,6 +238,8 @@
 - 07-C9 Carta dei tempi della giustizia: tempi garantiti per ogni tribunale, aiuto automatico a chi resta indietro, decisioni più prevedibili (piena, 0,01 mld)
 - 09-C9 Squadra per la produttività pubblica con l'AI: meno lavoro ripetitivo, più servizi alle persone (pilota, 0,01 mld)
 - 09-C10 Bandi pubblici con istruttoria assistita: domande compilate una volta, controlli in giorni invece che in mesi (pilota, 0,01 mld)
+- 09-C14 Lo Stato che arriva da solo: aiuti proposti in automatico, sportello per chi non va online, lettere chiare, invalidità in 90 giorni (solo regole, costo zero)
+- 09-C15 La PA alla pari, ovunque: chi firma e chi progetta in ogni comune, pagamenti in tempo, permessi di soggiorno online, donne ai vertici (solo regole, costo zero)
 - 08-P2 Patto per la buona legge (piena, 0,01 mld)
 - 08-P7 Appalti a vetro: cruscotto pubblico dei rischi e dati aperti completi (piena, 0,01 mld)
 - 09-C13 Comuni sopra lo standard: un piano per spendere meglio, con aiuto tecnico, e il risparmio resta al Comune (piena, 0,00 mld)

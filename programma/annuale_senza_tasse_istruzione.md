@@ -4,21 +4,21 @@
 
 | Anno | Spesa | di cui risorse generali | Gettito risorse generali | Saldo risorse generali (prudente) | Saldo (favorevole) | Coesione 2021-27 | Da rifinanziare dopo il 2029 |
 |---|---|---|---|---|---|---|---|
-| 2027 | 2,51 | 1,35 | 0,03 | **−1,32** | −0,15 | 1,09 | 0,00 |
-| 2028 | 4,67 | 2,52 | 1,20 | **−1,32** | −0,65 | 1,96 | 0,00 |
-| 2029 | 5,64 | 3,20 | 1,87 | **−1,33** | −0,37 | 2,20 | 0,00 |
-| 2030 | 3,53 | 3,28 | 2,83 | **−0,45** | −0,30 | 0,00 | 0,10 |
-| 2031 | 3,53 | 3,28 | 2,98 | **−0,30** | −0,15 | 0,00 | 0,10 |
-| 2032 | 3,53 | 3,28 | 3,13 | **−0,15** | −0,00 | 0,00 | 0,10 |
-| 2033 | 3,53 | 3,28 | 3,28 | **−0,00** | −0,00 | 0,00 | 0,10 |
-| 2034 | 3,53 | 3,28 | 3,28 | **−0,00** | −0,00 | 0,00 | 0,10 |
-| 2035 | 3,53 | 3,28 | 3,28 | **−0,00** | −0,00 | 0,00 | 0,10 |
+| 2027 | 2,42 | 1,34 | 0,03 | **−1,31** | −0,14 | 1,00 | 0,00 |
+| 2028 | 4,61 | 2,56 | 1,20 | **−1,37** | −0,69 | 1,86 | 0,00 |
+| 2029 | 5,49 | 3,20 | 1,87 | **−1,33** | −0,37 | 2,05 | 0,00 |
+| 2030 | 3,53 | 3,28 | 2,83 | **−0,45** | −0,30 | 0,00 | 0,12 |
+| 2031 | 3,53 | 3,28 | 2,98 | **−0,30** | −0,15 | 0,00 | 0,12 |
+| 2032 | 3,53 | 3,28 | 3,13 | **−0,15** | 0,00 | 0,00 | 0,12 |
+| 2033 | 3,53 | 3,28 | 3,28 | **0,00** | 0,00 | 0,00 | 0,12 |
+| 2034 | 3,53 | 3,28 | 3,28 | **0,00** | 0,00 | 0,00 | 0,12 |
+| 2035 | 3,53 | 3,28 | 3,28 | **0,00** | 0,00 | 0,00 | 0,12 |
 
 ## In breve
 
-- **Anni scoperti sulle risorse generali: 2027, 2028, 2029, 2030, 2031, 2032.** Lo scoperto massimo è di 1,33 mld (2029); in tutto 4,87 mld negli anni scoperti (ipotesi prudente).
-- Anche con l'ipotesi favorevole restano scoperti 2027, 2028, 2029, 2030, 2031: massimo 0,65 mld, in tutto 1,62 mld.
-- Dal 2030 vanno rifinanziati 0,10 mld l'anno di spesa oggi pagata con la coesione 2021-2027.
+- **Anni scoperti sulle risorse generali: 2027, 2028, 2029, 2030, 2031, 2032.** Lo scoperto massimo è di 1,37 mld (2028); in tutto 4,91 mld negli anni scoperti (ipotesi prudente).
+- Anche con l'ipotesi favorevole restano scoperti 2027, 2028, 2029, 2030, 2031: massimo 0,69 mld, in tutto 1,65 mld.
+- Dal 2030 vanno rifinanziati 0,12 mld l'anno di spesa oggi pagata con la coesione 2021-2027.
 - Alcuni fondi vincolati non bastano in qualche anno: colonna `scoperto_vincolati` nel calcolo.
 
 ## Calendario di avvio (scelte del 13 novembre 2026)
@@ -27,9 +27,9 @@ Ogni anno la spesa sulle risorse generali non supera il gettito dell'anno (ipote
 
 | Anno | Spesa prevista sulle risorse generali | Spesa avviata | Rinviata | di cui nucleo | Riforme a costo quasi zero | Nucleo e primo gruppo | Altre misure |
 |---|---|---|---|---|---|---|---|
-| 2027 | 1,35 | 0,03 | 1,32 | 1,27 | 67% | 0% | 0% |
-| 2028 | 2,52 | 1,16 | 1,36 | 1,28 | 100% | 45% | 0% |
-| 2029 | 3,20 | 1,83 | 1,37 | 1,29 | 100% | 57% | 0% |
+| 2027 | 1,34 | 0,03 | 1,31 | 1,21 | 29% | 0% | 0% |
+| 2028 | 2,56 | 1,16 | 1,40 | 1,32 | 100% | 42% | 0% |
+| 2029 | 3,20 | 1,83 | 1,37 | 1,29 | 100% | 56% | 0% |
 | 2030 | 3,28 | 2,77 | 0,51 | 0,43 | 100% | 86% | 0% |
 | 2031 | 3,28 | 2,92 | 0,36 | 0,28 | 100% | 91% | 0% |
 | 2032 | 3,28 | 3,07 | 0,21 | 0,13 | 100% | 96% | 0% |
@@ -37,4 +37,4 @@ Ogni anno la spesa sulle risorse generali non supera il gettito dell'anno (ipote
 | 2034 | 3,28 | 3,22 | 0,06 | 0,00 | 100% | 100% | 25% |
 | 2035 | 3,28 | 3,22 | 0,06 | 0,00 | 100% | 100% | 25% |
 
-In tutto slittano 5,31 mld di spesa negli anni di passaggio, di cui 4,68 del nucleo robusto; sulla coesione slittano 0,20 mld di spese una tantum oltre la capienza.
+In tutto slittano 5,34 mld di spesa negli anni di passaggio, di cui 4,66 del nucleo robusto; sulla coesione slittano 0,05 mld di spese una tantum oltre la capienza.

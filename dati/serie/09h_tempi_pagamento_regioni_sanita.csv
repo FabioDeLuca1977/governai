@@ -1,0 +1,80 @@
+anno,tipo,regione,enti,pagato_mld,tmp_ponderato_gg,tmr_ponderato_gg
+2023,Enti sanitari (ASL e ospedali),Abruzzo,8.0,1.36,60.5,0.1
+2023,Enti sanitari (ASL e ospedali),Basilicata,6.0,0.59,42.5,-15.2
+2023,Enti sanitari (ASL e ospedali),Bolzano,1.0,0.38,40.3,-4.8
+2023,Enti sanitari (ASL e ospedali),Calabria,12.0,1.58,56.1,-3.7
+2023,Enti sanitari (ASL e ospedali),Campania,21.0,5.06,38.3,-21.4
+2023,Enti sanitari (ASL e ospedali),Emilia-Romagna,21.0,5.93,48.9,-13.2
+2023,Enti sanitari (ASL e ospedali),Friuli-Venezia Giulia,6.0,1.78,49.2,-10.0
+2023,Enti sanitari (ASL e ospedali),Lazio,22.0,6.65,39.6,-19.9
+2023,Enti sanitari (ASL e ospedali),Liguria,7.0,0.65,46.0,-12.2
+2023,Enti sanitari (ASL e ospedali),Lombardia,51.0,19.08,20.4,-32.9
+2023,Enti sanitari (ASL e ospedali),Marche,13.0,1.48,38.0,-20.5
+2023,Enti sanitari (ASL e ospedali),Molise,3.0,0.22,130.0,62.1
+2023,Enti sanitari (ASL e ospedali),Piemonte,26.0,4.75,40.2,-19.4
+2023,Enti sanitari (ASL e ospedali),Puglia,16.0,4.55,41.8,-20.9
+2023,Enti sanitari (ASL e ospedali),Sicilia,24.0,4.6,43.9,-16.7
+2023,Enti sanitari (ASL e ospedali),Toscana,17.0,4.0,53.3,-7.6
+2023,Enti sanitari (ASL e ospedali),Umbria,6.0,1.02,33.2,-22.5
+2023,Enti sanitari (ASL e ospedali),Valle d'Aosta,1.0,0.12,34.5,-17.2
+2023,Enti sanitari (ASL e ospedali),Veneto,19.0,5.93,27.1,-31.2
+2023,Regione o Provincia autonoma,Abruzzo,3.0,0.21,41.9,2.3
+2023,Regione o Provincia autonoma,Basilicata,2.0,0.15,47.6,10.1
+2023,Regione o Provincia autonoma,Bolzano,2.0,0.65,19.9,-11.0
+2023,Regione o Provincia autonoma,Calabria,2.0,0.32,22.6,-9.8
+2023,Regione o Provincia autonoma,Campania,2.0,1.44,18.7,-20.1
+2023,Regione o Provincia autonoma,Emilia-Romagna,1.0,0.2,21.5,-14.8
+2023,Regione o Provincia autonoma,Friuli-Venezia Giulia,2.0,0.43,12.6,-23.6
+2023,Regione o Provincia autonoma,Lazio,1.0,0.92,14.4,-23.6
+2023,Regione o Provincia autonoma,Liguria,2.0,0.19,23.1,-25.8
+2023,Regione o Provincia autonoma,Lombardia,2.0,1.04,13.6,-17.5
+2023,Regione o Provincia autonoma,Marche,2.0,0.22,17.8,-19.6
+2023,Regione o Provincia autonoma,Molise,2.0,0.16,74.1,44.1
+2023,Regione o Provincia autonoma,Piemonte,2.0,0.31,27.6,-5.4
+2023,Regione o Provincia autonoma,Puglia,2.0,0.55,26.9,-18.7
+2023,Regione o Provincia autonoma,Sicilia,5.0,1.19,32.3,-17.5
+2023,Regione o Provincia autonoma,Toscana,1.0,0.73,16.0,-26.3
+2023,Regione o Provincia autonoma,Trento,5.0,1.28,38.1,-5.8
+2023,Regione o Provincia autonoma,Umbria,2.0,0.05,16.5,-19.7
+2023,Regione o Provincia autonoma,Valle d'Aosta,2.0,0.19,19.9,-8.2
+2023,Regione o Provincia autonoma,Veneto,2.0,0.3,17.6,-15.1
+2025,Enti sanitari (ASL e ospedali),Abruzzo,10.0,1.53,47.7,-10.1
+2025,Enti sanitari (ASL e ospedali),Basilicata,6.0,0.68,38.1,-18.7
+2025,Enti sanitari (ASL e ospedali),Bolzano,1.0,0.56,44.0,-7.0
+2025,Enti sanitari (ASL e ospedali),Calabria,13.0,1.8,61.4,2.7
+2025,Enti sanitari (ASL e ospedali),Campania,22.0,6.15,28.8,-30.1
+2025,Enti sanitari (ASL e ospedali),Emilia-Romagna,21.0,6.82,43.9,-15.1
+2025,Enti sanitari (ASL e ospedali),Friuli-Venezia Giulia,6.0,2.04,39.4,-20.5
+2025,Enti sanitari (ASL e ospedali),Lazio,23.0,7.38,37.7,-22.3
+2025,Enti sanitari (ASL e ospedali),Liguria,7.0,0.71,41.8,-14.3
+2025,Enti sanitari (ASL e ospedali),Lombardia,53.0,21.99,20.1,-34.6
+2025,Enti sanitari (ASL e ospedali),Marche,14.0,1.64,33.1,-24.9
+2025,Enti sanitari (ASL e ospedali),Molise,3.0,0.25,141.0,83.6
+2025,Enti sanitari (ASL e ospedali),Piemonte,28.0,5.2,40.0,-17.6
+2025,Enti sanitari (ASL e ospedali),Puglia,16.0,5.03,33.5,-28.4
+2025,Enti sanitari (ASL e ospedali),Sicilia,25.0,5.48,38.3,-21.1
+2025,Enti sanitari (ASL e ospedali),Toscana,19.0,6.26,43.6,-15.8
+2025,Enti sanitari (ASL e ospedali),Trento,1.0,0.8,32.8,-17.7
+2025,Enti sanitari (ASL e ospedali),Umbria,7.0,1.15,39.2,-16.7
+2025,Enti sanitari (ASL e ospedali),Valle d'Aosta,2.0,0.16,32.4,-20.1
+2025,Enti sanitari (ASL e ospedali),Veneto,21.0,6.85,24.1,-33.6
+2025,Regione o Provincia autonoma,Abruzzo,3.0,0.29,26.1,-14.0
+2025,Regione o Provincia autonoma,Basilicata,2.0,0.19,17.9,-18.4
+2025,Regione o Provincia autonoma,Bolzano,2.0,0.83,19.2,-11.0
+2025,Regione o Provincia autonoma,Calabria,2.0,0.41,17.3,-14.4
+2025,Regione o Provincia autonoma,Campania,2.0,1.79,12.0,-23.2
+2025,Regione o Provincia autonoma,Emilia-Romagna,1.0,0.22,22.9,-14.1
+2025,Regione o Provincia autonoma,Friuli-Venezia Giulia,2.0,0.52,13.8,-17.2
+2025,Regione o Provincia autonoma,Lazio,1.0,0.97,9.0,-24.4
+2025,Regione o Provincia autonoma,Liguria,2.0,0.22,19.7,-24.3
+2025,Regione o Provincia autonoma,Lombardia,2.0,1.19,15.6,-15.4
+2025,Regione o Provincia autonoma,Marche,2.0,0.28,16.6,-17.4
+2025,Regione o Provincia autonoma,Molise,2.0,0.19,39.6,9.6
+2025,Regione o Provincia autonoma,Piemonte,2.0,0.31,16.5,-13.8
+2025,Regione o Provincia autonoma,Puglia,2.0,0.56,15.2,-16.5
+2025,Regione o Provincia autonoma,Sicilia,5.0,1.56,20.5,-22.4
+2025,Regione o Provincia autonoma,Toscana,1.0,0.88,13.9,-27.4
+2025,Regione o Provincia autonoma,Trento,4.0,0.6,19.2,-11.6
+2025,Regione o Provincia autonoma,Umbria,2.0,0.06,17.8,-17.9
+2025,Regione o Provincia autonoma,Valle d'Aosta,2.0,0.27,13.4,-14.5
+2025,Regione o Provincia autonoma,Veneto,2.0,0.46,15.9,-14.4

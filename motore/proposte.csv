@@ -115,3 +115,5 @@ proposta_id,titolo,costo_min,costo_max,costo_opportunita
 03-P7,"Case che consumano meno, bollette giuste: lavori gratuiti per chi ha poco, case popolari efficienti, affitti efficienti, sconti all'industria solo a chi investe",0.005,0.50,0.0
 04-P12,"Trasporto che arriva: servizio minimo nei comuni lontani, treni nuovi dove sono più vecchi, Fondo TPL dove serve, sconto dove il servizio c'è",0.005,0.45,0.0
 04-P13,"Strade che non uccidono e mezzi per tutti: 30 all'ora dove si vive, multe giuste, anziani e persone con disabilità che escono, sera sicura",0.015,0.40,0.0
+09-C14,"Lo Stato che arriva da solo: aiuti proposti in automatico, sportello per chi non va online, lettere chiare, invalidità in 90 giorni",0.01,0.45,0.0
+09-C15,"La PA alla pari, ovunque: chi firma e chi progetta in ogni comune, pagamenti in tempo, permessi di soggiorno online, donne ai vertici",0.01,0.25,0.0

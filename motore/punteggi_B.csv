@@ -1159,3 +1159,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 04-P13,EQU,2,2,2,M,no,"Multe gravi proporzionate al reddito a gettito invariato, navette per i braccianti, mobilità per anziani e disabili con ISEE basso"
 04-P13,SIC,2,2,2,M,no,"30 all'ora riduce i morti (circa 150 l'anno stimati), rete notturna e fermate sicure, navette contro il trasporto dei caporali"
 04-P13,CIT,1,1,1,M,no,"Audit delle fermate con chi le usa, restituzione volontaria della patente premiata, multe che responsabilizzano anche chi ha di più"
+09-C14,RIS,2,2,2,M,no,"Aiuti proposti a chi ne ha diritto senza dover sapere e chiedere, sportello garantito per anziani e disabili, nessuna sanzione per errori in buona fede"
+09-C14,FID,2,2,2,M,no,"Mancato utilizzo degli aiuti misurato e pubblicato per ISEE e provincia, lettere riscritte e testate, avviso annuale dei diritti: Stato comprensibile"
+09-C14,INN,1,1,1,M,no,"ISEE precompilato da INPS ed Entrate e proposta automatica delle prestazioni: servizi pubblici proattivi con dati già posseduti"
+09-C14,BEN,1,2,2,M,no,"Più famiglie povere ricevono Assegno unico pieno, bonus nido e ADI; invalidità riconosciuta in 90 giorni ovunque"
+09-C14,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+09-C14,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+09-C14,FUT,0,0,0,M,no,"0,20-0,35 mld di spesa già prevista dalla legge che oggi non arriva, coperta in bilancio; nessun deficit"
+09-C14,EQU,2,2,2,M,no,"Colpisce il divario per cui gli aiuti complicati arrivano meno a chi ha poco, poca istruzione o è anziano; CAF pagati di più per ISEE bassi"
+09-C14,SIC,0,0,0,M,no,"Solo dati già posseduti per legge, parere del Garante, nessuna erogazione senza conferma: nessuna profilazione"
+09-C14,CIT,1,1,1,M,no,"Conferma attiva della famiglia e delega semplice: lo Stato dà strumenti senza tutela paternalistica"
+09-C15,RIS,1,2,2,M,no,"Residenza ai senza dimora, permessi di soggiorno in tempo, test di discriminazione agli sportelli; quota di genere tra persone qualificate"
+09-C15,FID,2,2,2,M,no,"Scheda pubblica per comune su pagamenti, vacanze e tempi, tempi delle Questure pubblicati ogni mese, dissesti chiusi in 5 anni"
+09-C15,INN,0,1,1,M,no,"Rinnovo online automatico con controlli mirati e convenzioni tra comuni per funzioni chiave migliorano l'organizzazione"
+09-C15,BEN,1,1,1,M,no,"Piccole imprese pagate in tempo con interessi automatici, servizi di base garantiti nei comuni in dissesto"
+09-C15,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+09-C15,BPA,0,1,1,B,no,"Piccoli comuni con segretario e tecnico in convenzione restano capaci di progettare e spendere; contrasto allo svuotamento amministrativo"
+09-C15,FUT,0,0,1,M,no,"Anticipazioni restituibili e fondo di rotazione temporaneo; coesione spesa meglio e meno debiti commerciali nel lungo"
+09-C15,EQU,2,2,2,M,no,"Punta sui divari del Mezzogiorno in pagamenti, dissesti e coesione, su donne nella dirigenza, stranieri e senza dimora"
+09-C15,SIC,0,0,0,B,no,"Rinnovo automatico con verifiche su lavoro, residenza e casellario e controlli a campione: effetto netto sulla sicurezza trascurabile"
+09-C15,CIT,1,1,1,M,no,"Residenza e permessi in regola permettono a stranieri e senza dimora di esercitare diritti e doveri; comune sceglie il partner della convenzione"

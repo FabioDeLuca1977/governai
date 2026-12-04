@@ -1,0 +1,10 @@
+stima,valore,unita,ipotesi
+copertura_adi_su_platea_bdi,50.7,%,"nuclei ADI pagati a dic. 2024 (608 mila, INPS via Baldini-Toso) / platea potenziale stimata da Banca d'Italia con il modello BIMic (1,2 mln, Occasional paper dic. 2023). Anni e definizioni diversi: ordine di grandezza."
+copertura_adi_su_poveri_assoluti,27.4,%,"608 mila nuclei ADI / 2,217 mln famiglie in povertà assoluta 2023 (ISTAT). Non è un take-up: molte famiglie povere non hanno diritto all'ADI (requisiti categoriali, patrimonio, residenza)."
+auu_perdita_senza_isee_scenario_5pct,0.21,mld euro/anno,se il 5% dei 1.204.461 richiedenti AUU senza ISEE (dic. 2024) avesse un ISEE sotto 17.090 euro. perderebbe 3.480 euro l'anno a nucleo (372 contro 82 euro al mese. medie di dicembre 2024). La quota vera non è nota: scenario illustrativo.
+auu_perdita_senza_isee_scenario_10pct,0.42,mld euro/anno,se il 10% dei 1.204.461 richiedenti AUU senza ISEE (dic. 2024) avesse un ISEE sotto 17.090 euro. perderebbe 3.480 euro l'anno a nucleo (372 contro 82 euro al mese. medie di dicembre 2024). La quota vera non è nota: scenario illustrativo.
+auu_perdita_senza_isee_scenario_20pct,0.84,mld euro/anno,se il 20% dei 1.204.461 richiedenti AUU senza ISEE (dic. 2024) avesse un ISEE sotto 17.090 euro. perderebbe 3.480 euro l'anno a nucleo (372 contro 82 euro al mese. medie di dicembre 2024). La quota vera non è nota: scenario illustrativo.
+bnn_nati_con_auu_senza_bnn_quota,22.0,% dei nati 2025 con AUU,INPS RA XXV: il 22% dei nati 2025 con almeno un pagamento AUU non ha avuto il BNN; parte ha ISEE oltre 40.000 o non lo ha presentato.
+spesa_pubblica_intermediazione_nota,0.68,mld euro/anno,"tetto compensi CAF e professionisti per il 730 (195,3 mln, decreto MEF 29/4/2026) + Fondo patronati (486,7 mln, anno 2022). Esclusi i compensi INPS ai CAF per le DSU ISEE (importo non trovato): la spesa totale è più alta."
+dsu_tramite_caf_2025,83.4,%,"(9.183.539 + 15.839) / 11.032.564, INPS RA XXV tab. b4.2.1"
+730_tramite_intermediari_2025,79.8,%,"19,7 mln di 730 inviati da CAF e professionisti su 24,7 mln (campagna 2025, informazionefiscale.it su dati AdE)"

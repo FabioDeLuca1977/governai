@@ -2315,6 +2315,46 @@ proposte:
       giudizio: neutra
       perche: La misura riguarda l'efficienza della spesa comunale e non ha effetti ambientali diretti.
     compromesso: Il risparmio resta al Comune e i servizi non possono scendere, quindi i residenti guadagnano servizi o tributi più bassi; perdono i fornitori cari, nessun costo per le persone fragili.
+  09-C14:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Gli aiuti che arrivano a chi ha meno vanno subito in spesa e sostengono i consumi delle famiglie più povere."
+    austriaca:
+      giudizio: con riserve
+      perche: "Ridurre oneri e intermediari è positivo, ma proporre gli aiuti in automatico allarga la spesa sociale e il ruolo dello Stato nelle scelte delle famiglie."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Una misura pubblica degli aiuti non ricevuti e procedure più semplici rendono la PA più prevedibile e verificabile."
+    comportamentale:
+      giudizio: favorevole
+      perche: "La proposta già pronta da confermare supera l'inerzia e la paura della burocrazia che oggi tengono lontano chi ha diritto."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "Usa meglio i dati che lo Stato ha già, ma non cambia molto l'innovazione nel resto dell'economia."
+    ecologica:
+      giudizio: neutra
+      perche: "La proposta non riguarda l'uso delle risorse naturali."
+    compromesso: "Nella versione piena lo Stato spende 0,45 miliardi l'anno, in gran parte aiuti già previsti dalla legge che oggi non arrivano; ne beneficiano le famiglie con meno, mentre CAF e patronati vengono pagati per le pratiche che servono di più."
+  09-C15:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Pagare in tempo i fornitori dà liquidità alle piccole imprese, soprattutto al Sud."
+    austriaca:
+      giudizio: con riserve
+      perche: "Pagamenti puntuali e regole chiare aiutano il mercato, ma la quota di genere e le convenzioni obbligatorie sono vincoli decisi dall'alto."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Funzioni essenziali coperte in ogni comune, dissesti chiusi e tempi pubblicati per Questura migliorano la capacità amministrativa dove è più debole."
+    comportamentale:
+      giudizio: neutra
+      perche: "I dati pubblici per comune possono spingere gli enti a migliorare, ma l'effetto dipende da chi li usa."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "Il rinnovo online e la scheda pubblica usano il digitale, ma la proposta riguarda soprattutto l'organizzazione."
+    ecologica:
+      giudizio: neutra
+      perche: "La proposta non riguarda l'uso delle risorse naturali."
+    compromesso: "Nella versione piena lo Stato spende 0,25 miliardi l'anno; ne beneficiano cittadini e imprese dei comuni più deboli, stranieri regolari e donne nella PA, mentre i comuni senza personale cedono un po' di autonomia organizzativa."
   01-P27:
     keynesiana:
       giudizio: favorevole

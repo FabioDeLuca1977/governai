@@ -753,3 +753,174 @@ Alcuni esempi, a perimetro confrontabile: Giustizia da 47.840 a 38.414 (-20%), C
 - **Dati di un solo anno**: la selezione usa due anni di fila; la stima del risparmio è indicativa.
 
 **Fonti principali.** Controllo giuridico preventivo del 29/11/2026: `giuridico/conformita_COMUNI.csv`. OpenCivitas (SOSE/Sogei, Commissione tecnica per i fabbisogni standard), open data Comuni 2023, «Indicatori e determinanti» per funzione, pubblicati il 1/10/2026; d.lgs. 26 novembre 2010, n. 216; d.lgs. 18 agosto 2000, n. 267, artt. 243-bis e 244. Calcolo GovernAI: `dati/script/09c_comuni_efficienza.py`, `dati/serie/09c_comuni_efficienza_*.csv`.
+
+---
+
+## 09-C14 — Lo Stato che arriva da solo: gli aiuti proposti in automatico, uno sportello per chi non va online, lettere che si capiscono, invalidità in 90 giorni
+
+*Aggiunta il 4 dicembre 2026 dopo la ricerca sull'equità della pubblica amministrazione (`benchmark/pa_equita.md`, con `benchmark/pa_redditi.md`, `pa_gruppi.md`, `pa_territori.md`; dati `dati/serie/09h_*`, `09i_*`, `09j_*`). Scelta politica di chi guida il progetto: gli aiuti si propongono in automatico e la famiglia conferma con un clic; nessun aiuto parte senza conferma. Completa 09-C2 «Chiedilo una volta sola» (non chiedere dati che lo Stato ha già) e 09-C10 (bandi con istruttoria assistita): qui l'obiettivo è che gli aiuti arrivino a chi ne ha diritto, soprattutto a chi ha meno.*
+
+**Problema in un dato.**
+- **Più un aiuto è complicato, meno arriva a chi ha poco.** L'Assegno unico, quasi automatico, raggiunge il 94,8% dei figli. Il bonus nido arriva al 31% delle famiglie con ISEE sotto 25.000 euro e al 55% di quelle tra 25.000 e 40.000. L'Assegno di inclusione raggiunge 608.000 famiglie, circa metà della platea potenziale stimata dalla Banca d'Italia (INPS, Banca d'Italia).
+- **Chi non fa l'ISEE prende il minimo.** 1,2 milioni di famiglie ricevono l'Assegno unico senza ISEE: in media 82 euro al mese, contro 372 per chi ha un ISEE sotto 17.090 euro. Una parte di loro avrebbe diritto a molto di più (INPS).
+- **Tutto passa da un intermediario.** Nel 2025 l'83,4% degli 11 milioni di ISEE è passato da un CAF e solo il 16% ha usato quello precompilato. Lo Stato paga almeno 0,68 miliardi l'anno a CAF e patronati (INPS, Ministero del lavoro).
+- **Il divario digitale è un divario di istruzione e di età.** Ha usato servizi pubblici online il 67,8% dei laureati e il 24,0% di chi ha al massimo la licenza media; tra i 75 e gli 89 anni il 13,2% (UE 23,9%). Il 35% degli adulti fatica a capire un testo scritto (Eurostat, OCSE PIAAC).
+- **Invalidità civile.** Dalla domanda alla visita passano in media 140 giorni: da 40 a 260 secondo la regione (INPS).
+
+**Soluzione.** Cinque interventi: gli aiuti proposti in automatico, un avviso ogni anno, uno sportello garantito per chi non va online, lettere che si capiscono e niente sanzioni per errori in buona fede, invalidità riconosciuta in 90 giorni ovunque.
+1. **Gli aiuti proposti in automatico.**
+   - Ogni anno l'INPS prepara per ogni famiglia una proposta di ISEE, insieme all'Agenzia delle entrate, usando solo i dati che servono e che le amministrazioni hanno già. La famiglia controlla e conferma con un clic, sull'app IO, allo sportello o da un CAF, oppure corregge. Chi non vuole riceverla può dirlo, e le proposte non confermate si cancellano entro un anno.
+   - Con l'ISEE confermato, l'INPS propone gli aiuti che spettano: Assegno unico, bonus nido, bonus sociali, Assegno di inclusione da verificare con i servizi sociali. Nessun aiuto parte senza conferma.
+   - Alla nascita, l'Assegno unico è proposto subito ai genitori, con l'importo calcolato.
+   - Se la famiglia lo sceglie, il bonus nido si paga direttamente al nido, senza anticipo.
+2. **Un avviso ogni anno.** Ogni famiglia riceve un avviso chiaro: «Ecco gli aiuti a cui potresti avere diritto e come chiederli». L'INPS misura e pubblica ogni anno quante persone non ricevono un aiuto che spetta loro, per fascia di ISEE e per territorio.
+3. **Uno sportello per chi non va online.**
+   - Chi è anziano, ha una disabilità o ha poca dimestichezza con il digitale ha sempre diritto a uno sportello fisico o assistito per le pratiche principali.
+   - I Punti Digitale Facile del PNRR diventano stabili nelle regioni dove meno di un terzo delle persone usa i servizi online, sul modello delle «France services».
+   - Delegare un familiare o un operatore diventa semplice e si fa una volta per tutte le pratiche.
+   - CAF e tutti gli intermediari abilitati, alle stesse condizioni, sono pagati di più per le famiglie con ISEE basso e per le prime domande, di meno per le pratiche ripetute; con lo stesso criterio si ripartisce il fondo dei patronati.
+4. **Lettere che si capiscono.**
+   - Le 100 lettere e i 100 moduli più spediti da INPS, Agenzia delle entrate e Comuni sono riscritti in italiano semplice e provati con le persone prima di usarli, anche in versione a lettura facile.
+   - Chi sbaglia in buona fede nella dichiarazione per l'ISEE o in una domanda restituisce quanto non spettava, anche a rate, senza sanzioni e senza perdere l'aiuto. È in buona fede chi fa un errore materiale o sbaglia su dati che l'amministrazione ha già, purché non abbia nascosto redditi o patrimoni. Chi dichiara il falso resta punito.
+5. **Invalidità in 90 giorni ovunque.** Circa 400 medici INPS in più, assunti con concorso, e la visita sugli atti quando la documentazione basta, così l'accertamento si chiude in 90 giorni in tutte le regioni.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi | 0,05 / 0,35 / 0,45 → 0,45 (2029) | 1 | RIALLOCAZIONE 0,45 |
+| ESSENZIALE | Proposta automatica solo per Assegno unico e bonus nido; sportello garantito e Punti Digitale Facile solo nelle 7 regioni sotto un terzo di uso online; il resto come la piena | 0,03 / 0,20 / 0,25 → 0,25 (2029) | 0,6 | RIALLOCAZIONE 0,25 |
+| **ZERO** | Solo regole: avviso annuale e misura pubblica degli aiuti non ricevuti, CAF e patronati pagati per chi raggiungono, delega semplice, lettere riscritte, niente sanzioni per errori in buona fede | 0,01 / 0,01 / 0,01 → 0,01 | 0,35 | RIALLOCAZIONE 0,01 |
+
+**Costi stimati da GovernAI:**
+- aiuti in più che arrivano a chi ne ha diritto: 0,20-0,35 miliardi l'anno nella piena, circa 0,15 nella essenziale. Non è uno spreco: è la spesa che la legge prevede già e che oggi non arriva;
+- sportelli e Punti Digitale Facile: 0,05-0,08 miliardi, in parte con il Fondo sociale europeo;
+- medici INPS per l'invalidità: 0,04-0,05 miliardi;
+- avviso annuale, lettere riscritte e misura del non utilizzo: 0,01-0,02 miliardi;
+- CAF e patronati pagati per chi raggiungono: a costo invariato.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, secondo comma, 31, 38 e 97 della Costituzione, la presente legge assicura che le prestazioni sociali raggiungano le persone che ne hanno diritto, riducendo gli oneri della domanda per chi ha meno strumenti.
+>
+> **Art. 2 (Proposta automatica dell'ISEE e delle prestazioni).** 1. All'articolo 10 del decreto legislativo 15 settembre 2017, n. 147, è previsto che l'INPS, d'intesa con l'Agenzia delle entrate, metta ogni anno a disposizione di ciascun nucleo familiare, anche senza richiesta, una proposta di dichiarazione sostitutiva unica precompilata con i soli dati già in possesso delle amministrazioni e necessari al calcolo dell'indicatore. Le proposte non confermate sono cancellate entro dodici mesi; il dichiarante può chiedere in ogni momento di non riceverle. Il dichiarante la conferma o la modifica attraverso i canali telematici, gli sportelli dell'Istituto o gli intermediari abilitati. 2. Sulla base della dichiarazione confermata, l'INPS propone al nucleo le prestazioni di cui risultano i requisiti [PIENA: assegno unico e universale, bonus asilo nido, bonus sociali per le forniture, assegno di inclusione previa verifica con i servizi sociali; ESSENZIALE: assegno unico e universale e bonus asilo nido]. Nessuna prestazione è erogata senza la conferma del richiedente. 3. Su scelta della famiglia, il bonus per la frequenza degli asili nido è versato direttamente alla struttura. 4. Il trattamento dei dati avviene ai sensi dell'articolo 2-ter del decreto legislativo 30 giugno 2003, n. 196, con le modalità stabilite con decreto del Ministro del lavoro e delle politiche sociali, sentito il Garante per la protezione dei dati personali e previa valutazione d'impatto; la proposta delle prestazioni non produce effetti senza la conferma del richiedente.
+>
+> **Art. 3 (Avviso annuale e misura del mancato utilizzo).** L'INPS invia ogni anno a ciascun nucleo un avviso sulle prestazioni a cui potrebbe avere diritto e pubblica ogni anno, per fascia di ISEE e per provincia, la stima della quota di aventi diritto che non ricevono le principali prestazioni.
+>
+> **Art. 4 (Canale assistito).** 1. Le amministrazioni garantiscono alle persone con più di 75 anni, alle persone con disabilità e a chi ne fa richiesta motivata un canale fisico o assistito per le principali procedure, anche presso i punti di facilitazione digitale, che sono resi stabili [ESSENZIALE: nelle Regioni in cui l'uso dei servizi pubblici online è inferiore a un terzo della popolazione]. 2. La delega a un familiare o a un intermediario abilitato è rilasciata una sola volta per tutte le procedure dell'ente, attraverso il sistema di gestione delle deleghe di cui all'articolo 64-ter del decreto legislativo 7 marzo 2005, n. 82. 3. I compensi per l'assistenza nelle dichiarazioni ai fini ISEE sono riconosciuti, alle stesse condizioni, a tutti gli intermediari abilitati e sono commisurati al costo del servizio, con maggiorazioni per i nuclei con ISEE basso e per le prime domande, nei limiti delle risorse esistenti. All'articolo 13 della legge 30 marzo 2001, n. 152, il riparto del fondo per gli istituti di patronato tiene conto dei nuclei raggiunti con le stesse maggiorazioni.
+>
+> **Art. 5 (Comunicazioni chiare e buona fede).** 1. L'INPS, l'Agenzia delle entrate e i Comuni riscrivono in linguaggio semplice, e provano con gli utenti, le comunicazioni e i moduli più utilizzati, anche in versione a lettura facile. 2. In deroga all'articolo 75 del decreto del Presidente della Repubblica 28 dicembre 2000, n. 445, e alle sanzioni amministrative previste dalle discipline delle singole prestazioni, in caso di errore commesso in buona fede nella dichiarazione sostitutiva unica o nella domanda di una prestazione si procede al solo recupero delle somme non dovute, anche a rate. Si considera in buona fede l'errore materiale o quello relativo a dati già in possesso dell'amministrazione, purché il dichiarante non abbia omesso redditi o patrimoni rilevanti. Resta fermo l'articolo 76 del medesimo decreto.
+>
+> **Art. 6 (Accertamento dell'invalidità).** L'accertamento sanitario dell'invalidità civile e la valutazione di base di cui al decreto legislativo 3 maggio 2024, n. 62, si concludono entro novanta giorni dalla domanda, anche sulla base degli atti quando la documentazione sanitaria è sufficiente. Per assicurare il rispetto del termine, l'INPS è autorizzato ad assumere, mediante concorso pubblico, fino a quattrocento medici, nei limiti delle risorse dell'articolo 7.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 0,05 miliardi per il 2027, 0,35 miliardi per il 2028 e 0,45 miliardi annui dal 2029] si provvede mediante riduzione delle autorizzazioni di spesa indicate, per capitolo e per anno, nell'allegato. I maggiori oneri per le prestazioni derivanti dagli articoli 2 e 3 sono valutati, sono ripartiti sui fondi delle singole prestazioni e sono soggetti al monitoraggio di cui all'articolo 17, commi 12 e seguenti, della legge 31 dicembre 2009, n. 196.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; protocollo INPS-Agenzia delle entrate sulla proposta di ISEE; parere del Garante; elenco delle 100 lettere da riscrivere | Ministero del lavoro, MEF, INPS, Agenzia delle entrate, Garante privacy |
+| 12 mesi | Prima proposta automatica di ISEE e di Assegno unico; avviso annuale; Punti Digitale Facile stabili nelle regioni con meno uso; nuove regole per CAF e patronati | INPS, Regioni, Comuni, CAF e patronati |
+| Fine legislatura | Valutazione: aiuti non ricevuti per fascia di ISEE, tempi dell'invalidità per regione, uso dei servizi per età e istruzione | INPS, ISTAT, UPB, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Famiglie con l'Assegno unico senza ISEE | 1,2 milioni (2025) | 0,8 milioni | 0,5 milioni |
+| Bonus nido alle famiglie con ISEE sotto 25.000 euro | 31% (2024) | 45% | 55% |
+| ISEE presentati con la proposta precompilata | 16% (2025) | 50% | 70% |
+| Giorni dalla domanda alla visita di invalidità | 140 in media, da 40 a 260 (2025) | 100 in ogni regione | 90 in ogni regione |
+
+**Rischi e mitigazione.**
+- **Dati sbagliati nella proposta:** la famiglia controlla e corregge prima di confermare; nessun aiuto parte senza conferma.
+- **Privacy:** si usano solo dati che le amministrazioni hanno già per legge, con il parere del Garante.
+- **CAF e patronati che perdono lavoro:** restano pagati, ma per le pratiche che servono di più: famiglie con ISEE basso e prime domande.
+- **Spesa in più per gli aiuti:** è la spesa che la legge già prevede; si stima ogni anno e si copre in bilancio.
+*Controllo giuridico del 4 dicembre 2026: compatibile con condizioni (Costituzione, fisco e diritto UE). L'ISEE precompilato esiste già su richiesta e diventa una proposta annuale, con i soli dati necessari, cancellazione delle proposte non confermate e possibilità di rifiutarla; servono la valutazione d'impatto e il parere del Garante. I compensi valgono alle stesse condizioni per tutti gli intermediari abilitati, come chiede la Corte di giustizia UE. La deroga alle sanzioni per gli errori in buona fede è scritta in modo espresso e oggettivo, e chi dichiara il falso resta punito. Il termine di 90 giorni per l'invalidità si coordina con la riforma del 2024. Le correzioni sono recepite.*
+
+---
+
+## 09-C15 — La PA alla pari, ovunque: chi firma e chi progetta in ogni comune, pagamenti in tempo anche al Sud, permessi di soggiorno online, donne ai vertici
+
+*Aggiunta il 4 dicembre 2026 dopo la ricerca sull'equità della pubblica amministrazione (`benchmark/pa_equita.md`, con `benchmark/pa_territori.md`, `pa_gruppi.md`, `pa_redditi.md`; dati `dati/serie/09h_*`, `09i_*`, `09j_*`). Scelte politiche di chi guida il progetto: se un posto chiave resta vuoto per 12 mesi, il comune entra per legge in una convenzione con i vicini; il rinnovo dei permessi di soggiorno si chiede online ed è automatico se i dati sono in regola, con controlli mirati; nelle prime nomine dirigenziali almeno il 40% per ciascun genere. Completa 09-C3 (squadre tecniche per i piccoli enti) e 09-C13 (Comuni sopra lo standard).*
+
+**Problema in un dato.**
+- **Pagamenti.** Nel 2025 i comuni del Nord hanno pagato i fornitori in 18,7 giorni in media, quelli del Mezzogiorno in 29,7. Paga oltre la scadenza il 6,2% dei comuni del Nord e il 48% di quelli del Sud; in Calabria il 76,5%. Anche a parità di dimensione il divario resta: nei comuni tra 5.000 e 20.000 abitanti è in ritardo il 2,3% al Nord e il 48,1% al Sud (RGS).
+- **Chi firma e chi progetta.** Mancano 2.263 segretari comunali; le sedi vacanti sono 2.495, di cui 1.561 nei comuni sotto i 3.000 abitanti. Il 45% dei dipendenti comunali ha almeno 55 anni (DPCM 8 gennaio 2026, IFEL).
+- **Dissesti.** A fine 2024 erano aperte 487 procedure di dissesto in 485 comuni, circa l'80% di quelle 2019-2023 in Calabria, Sicilia e Campania. In 123 comuni la liquidazione è aperta da oltre 5 anni (Ministero dell'interno).
+- **Qualità percepita.** Nell'indice europeo della qualità del governo (EQI 2024) la Sicilia è terzultima e il Molise quartultimo su 210 regioni. Con i fondi di coesione 2021-2027 l'Italia ha ottenuto rimborsi per il 15,3% della dotazione, contro il 23,1% della media UE (Commissione europea).
+- **Stranieri.** I permessi di soggiorno validi sono 4,03 milioni; le Questure trattano circa 1,9 milioni di pratiche l'anno. Nessuno pubblica i tempi reali di rinnovo né gli arretrati della cittadinanza (Ministero dell'interno, stima GovernAI).
+- **Donne ai vertici.** Le donne sono il 31,8% dei vertici dei ministeri, contro il 44,2% nella UE; è dirigente il 4,9% delle dipendenti contro il 7,4% dei dipendenti (EIGE, Conto annuale).
+- **Senza dimora.** Il 28,1% delle persone senza dimora non ha la residenza, e quindi fatica ad avere medico, documenti e aiuti (ISTAT).
+
+**Soluzione.** Cinque interventi: chi firma e chi progetta in ogni comune, pagamenti in tempo e dissesti chiusi, permessi di soggiorno in tempo, pari opportunità ai vertici e agli sportelli, dati pubblici sulla PA di ogni territorio.
+1. **Chi firma e chi progetta in ogni comune.**
+   - Se il posto di segretario comunale, di responsabile tecnico o dell'ufficio per i procedimenti disciplinari resta vuoto per 12 mesi, il comune entra per legge in una convenzione con i comuni vicini o con la Provincia. Sceglie lui con chi. Può evitarlo con una delibera motivata, se dimostra di coprire il posto entro sei mesi o che la convenzione non è possibile; la Regione interviene solo dopo una diffida.
+   - Si bandiscono concorsi per circa 1.000 segretari comunali in più.
+2. **Pagamenti in tempo e dissesti chiusi.**
+   - I comuni che pagano oltre i termini per due anni ricevono una diagnosi gratuita e possono avere un'anticipazione di liquidità restituibile, legata a un piano per pagare in 30 giorni. Serve solo a pagare debiti già in bilancio e non aumenta la spesa.
+   - Alle imprese sotto i 50 addetti gli interessi di ritardo si pagano in automatico, a carico dell'ente in ritardo.
+   - Le procedure di dissesto si chiudono in 5 anni, con anticipazioni da restituire, prese dal fondo di rotazione che già esiste, per pagare i creditori, e con la garanzia dei servizi di base ai cittadini durante la procedura.
+   - Per i programmi dei fondi di coesione più lenti, una squadra di supporto; se il ritardo continua, le misure passano a un'altra amministrazione d'intesa con la Regione e con l'approvazione della Commissione europea.
+3. **Permessi di soggiorno in tempo.**
+   - Il rinnovo si chiede online. Se i controlli automatici su lavoro, residenza, casellario, carichi pendenti, banca dati delle forze di polizia e sistema Schengen sono in regola, il permesso si rinnova entro 30 giorni, dopo la presa o la conferma delle impronte. Ogni esito dubbio passa a un funzionario. Le Questure controllano a fondo i casi segnalati e un campione estratto a sorte.
+   - Le Questure pubblicano ogni mese i tempi e gli arretrati; circa 1.000 amministrativi in più e una squadra per smaltire gli arretrati della cittadinanza.
+4. **Pari opportunità ai vertici e agli sportelli.**
+   - Nelle prime nomine dirigenziali delle amministrazioni dello Stato, almeno il 40% per ciascun genere, calcolato su tre anni. Ogni nomina resta per merito, senza preferenze automatiche. L'ente che non rispetta la quota paga un contributo per ogni nomina mancante, salvo che non ci fossero candidature idonee, come in Francia. Regioni ed enti locali adottano lo stesso principio.
+   - UNAR e ISTAT fanno test di discriminazione agli sportelli pubblici, con risultati pubblici e senza identificare i singoli dipendenti.
+   - L'accessibilità di siti e app pubbliche viene verificata a campione da AgID, con sanzioni per chi dichiara il falso.
+   - Ogni comune deve registrare in una via fittizia le persone senza dimora che vivono sul suo territorio, così hanno residenza, medico e documenti.
+5. **La PA di dove abiti, in chiaro.** Per ogni comune una scheda pubblica con tempi di pagamento, posti vacanti, servizi online, dissesto e tempi delle pratiche principali, costruita con i dati che le amministrazioni hanno già.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi | 0,10 / 0,30 / 0,30 → 0,25 (2030) | 1 | RIALLOCAZIONE 0,25 |
+| ESSENZIALE | Convenzione obbligatoria e concorsi per i segretari; diagnosi e anticipazioni per i pagamenti, interessi automatici; rinnovo online con 500 amministrativi in più; quota del 40%; via fittizia; scheda pubblica; senza fondo di rotazione per i dissesti e senza squadra per la coesione | 0,04 / 0,12 / 0,12 → 0,12 (2029) | 0,55 | RIALLOCAZIONE 0,12 |
+| **ZERO** | Solo regole: convenzione obbligatoria, interessi automatici, rinnovo online con tempi pubblicati, quota del 40%, test di discriminazione, via fittizia, scheda pubblica | 0,01 / 0,01 / 0,01 → 0,01 | 0,35 | RIALLOCAZIONE 0,01 |
+
+**Costi stimati da GovernAI:**
+- segretari e convenzioni: 0,01-0,03 miliardi netti l'anno;
+- diagnosi, anticipazioni e interessi: 0,01-0,03 miliardi di interessi; le anticipazioni (0,5-1 miliardi) si restituiscono;
+- fondo di rotazione per i dissesti: 0,05-0,10 miliardi l'anno per 5 anni;
+- squadra per la coesione: 0,02-0,05 miliardi, dall'assistenza tecnica dei programmi;
+- amministrativi nelle Questure e arretrati: 0,05-0,07 miliardi nella piena, la metà nella essenziale;
+- test, accessibilità, via fittizia e scheda pubblica: 0,01-0,02 miliardi.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, 51, 97, 114, 118 e 119 della Costituzione, la presente legge riduce le differenze di qualità dei servizi amministrativi tra territori e tra persone, nel rispetto dell'autonomia degli enti locali.
+>
+> **Art. 2 (Funzioni essenziali dei comuni).** 1. Quando nel comune il posto di segretario comunale, di responsabile dell'ufficio tecnico o dell'ufficio per i procedimenti disciplinari resta vacante per dodici mesi, il comune esercita la funzione in convenzione con uno o più comuni contermini o con la Provincia, scelti dal consiglio comunale entro novanta giorni, salvo che dimostri, con deliberazione motivata, di poter coprire il posto entro i successivi sei mesi o che la convenzione non è possibile per le caratteristiche del territorio. In mancanza, la Regione, previa diffida ad adempiere entro trenta giorni e sentito il comune, individua la convenzione. Resta fermo l'articolo 53, comma 23, della legge 23 dicembre 2000, n. 388. 2. Il Ministero dell'interno bandisce entro il 2028 procedure di reclutamento per 1.000 segretari comunali, nei limiti delle facoltà assunzionali esistenti e delle risorse dell'articolo 7.
+>
+> **Art. 3 (Tempestività dei pagamenti e dissesti).** 1. Ai comuni che per due esercizi consecutivi superano i termini di pagamento il Ministero dell'economia e delle finanze offre una diagnosi gratuita; la Cassa depositi e prestiti può concedere anticipazioni di liquidità restituibili, destinate esclusivamente al pagamento di debiti già iscritti in bilancio e condizionate a un piano per il rispetto dei termini; le anticipazioni non aumentano la capacità di spesa e sono neutralizzate nel bilancio dell'ente mediante il fondo anticipazione di liquidità. 2. Ai creditori con meno di cinquanta addetti gli interessi di mora previsti dal decreto legislativo 9 ottobre 2002, n. 231, sono corrisposti d'ufficio. 3. [PIENA] All'articolo 256 del decreto legislativo 18 agosto 2000, n. 267, è previsto che la procedura di liquidazione del dissesto si concluda entro cinque anni. È istituita una sezione del fondo di rotazione di cui all'articolo 243-ter del medesimo decreto per anticipazioni di liquidità all'organo straordinario di liquidazione, destinate al pagamento dei creditori ammessi, da restituire secondo un piano e neutralizzate nel bilancio dell'ente mediante il fondo anticipazione di liquidità; il comune assicura durante la procedura i servizi indispensabili. 4. [PIENA] Per i programmi della politica di coesione con avanzamento della spesa inferiore alla soglia stabilita, il Dipartimento per le politiche di coesione presta supporto tecnico; in caso di persistente ritardo, le misure possono essere attribuite ad altra amministrazione d'intesa con la Regione titolare del programma, previa modifica del programma approvata dalla Commissione europea, ovvero, in mancanza di intesa, con la procedura dell'articolo 41 della legge 24 dicembre 2012, n. 234.
+>
+> **Art. 4 (Permessi di soggiorno).** 1. La domanda di rinnovo del permesso di soggiorno si presenta in via telematica. Se le verifiche automatiche sulle banche dati relative a lavoro, residenza, casellario giudiziale e carichi pendenti, sulla banca dati delle forze di polizia e sul Sistema d'informazione Schengen danno esito regolare, il permesso è rinnovato entro trenta giorni, fermi la presa o la conferma dei dati biometrici previste dal regolamento (CE) n. 1030/2002; ogni esito non regolare è esaminato da un funzionario; la Questura procede a controllo completo nei casi segnalati dalle verifiche e su un campione estratto a sorte. 2. Le Questure pubblicano ogni mese i tempi medi di rilascio e rinnovo e il numero delle pratiche pendenti. 3. Il Ministero dell'interno è autorizzato ad assumere fino a [PIENA: 1.000; ESSENZIALE: 500] unità di personale amministrativo per gli uffici immigrazione e per le domande di cittadinanza pendenti.
+>
+> **Art. 5 (Pari opportunità e accesso).** 1. Nelle nomine dirigenziali conferite per la prima volta dalle amministrazioni statali e dagli enti pubblici nazionali, ciascun genere è rappresentato almeno per il 40 per cento, calcolato su periodi di tre anni. Ogni nomina è conferita in base al merito ai sensi dell'articolo 19 del decreto legislativo 30 marzo 2001, n. 165; la quota non comporta preferenze automatiche. L'amministrazione che non rispetta la quota versa al fondo per le pari opportunità un contributo per ogni nomina mancante, salvo che dimostri l'assenza di candidature idonee del genere sottorappresentato, secondo le modalità stabilite con decreto del Ministro per la pubblica amministrazione. Le Regioni e gli enti locali adeguano i propri ordinamenti al principio. 2. L'Ufficio nazionale antidiscriminazioni razziali e l'ISTAT svolgono ogni anno test di discriminazione negli uffici pubblici e ne pubblicano i risultati in forma aggregata, senza identificare né valutare i singoli dipendenti. 3. L'AgID verifica a campione le dichiarazioni di accessibilità e applica le sanzioni previste. 4. Ogni comune istituisce una via fittizia per l'iscrizione anagrafica delle persone senza dimora che hanno sul suo territorio il domicilio abituale, ai sensi dell'articolo 2 della legge 24 dicembre 1954, n. 1228, e del decreto del Presidente della Repubblica 30 maggio 1989, n. 223; l'iscrizione non è subordinata alla disponibilità di un alloggio e non è impedita dall'articolo 5 del decreto-legge 28 marzo 2014, n. 47.
+>
+> **Art. 6 (Scheda pubblica).** Il Dipartimento della funzione pubblica pubblica per ogni comune, con i dati già disponibili attraverso la piattaforma digitale nazionale dati, una scheda con tempi di pagamento, posti vacanti, servizi digitali, situazione finanziaria e tempi delle principali procedure.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 0,10 miliardi per il 2027 e 0,30 miliardi per ciascuno degli anni 2028 e 2029, 0,25 miliardi annui dal 2030] si provvede mediante riduzione delle autorizzazioni di spesa indicate, per capitolo e per anno, nell'allegato.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; elenco dei comuni con posti chiave vacanti da 12 mesi; scheda pubblica in prova; regole del rinnovo online | Ministero dell'interno, MEF, Funzione pubblica, ANCI |
+| 12 mesi | Prime convenzioni obbligatorie; concorsi per i segretari; rinnovo online attivo e tempi pubblicati per Questura; prime nomine con la quota | Comuni, Regioni, Questure, amministrazioni |
+| Fine legislatura | Valutazione: comuni in ritardo nei pagamenti, sedi vacanti, dissesti chiusi, tempi dei permessi, donne nei vertici | RGS, Ministero dell'interno, ISTAT, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Comuni del Mezzogiorno che pagano oltre i termini | 48% (2025) | 30% | 15% |
+| Sedi di segreteria comunale vacanti | 2.495 (2026) | 1.200 | 500 |
+| Procedure di dissesto aperte da oltre 5 anni | 123 (2024) | 60 | 0 |
+| Donne ai vertici dei ministeri | 31,8% (2025) | 38% | 40% |
+
+**Rischi e mitigazione.**
+- **Autonomia dei comuni:** la convenzione scatta solo dopo 12 mesi di vacanza, il comune sceglie con chi e può motivare perché non serve; la Regione interviene solo dopo una diffida.
+- **Rinnovi automatici e sicurezza:** il controllo completo resta per i casi segnalati e per un campione; le verifiche automatiche usano le banche dati di lavoro, residenza, casellario, forze di polizia e sistema Schengen, e ogni esito dubbio passa a un funzionario.
+- **Quota di genere e merito:** la quota si calcola su tre anni, ogni nomina resta per merito, e il contributo non si paga se mancano candidature idonee.
+- **Anticipazioni che diventano debito:** si restituiscono secondo un piano e si concedono solo a chi lo rispetta.
+*Controllo giuridico del 4 dicembre 2026: compatibile con condizioni. La convenzione obbligatoria si può evitare con una delibera motivata e la Regione interviene solo dopo una diffida, come chiede la Corte costituzionale (sentenze 33/2019 e 43/2004). Anticipazioni e fondo per i dissesti danno solo liquidità e non aumentano la spesa, nel rispetto dell'articolo 119 della Costituzione. Il passaggio delle misure di coesione richiede l'approvazione della Commissione europea. Il rinnovo automatico dei permessi usa anche le banche dati di polizia e Schengen, con impronte e un funzionario per ogni esito dubbio. La quota di genere vale per lo Stato, si calcola su tre anni e rispetta il merito, come chiede la Corte di giustizia UE. Le correzioni sono recepite.*
