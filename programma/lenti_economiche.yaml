@@ -1695,6 +1695,46 @@ proposte:
       giudizio: neutra
       perche: Foresterie e adattamenti hanno effetti ambientali piccoli; le case vuote delle aree interne riusate evitano nuovo consumo di suolo.
     compromesso: Lo Stato spende 0,25 miliardi l'anno più una spesa una tantum dalla coesione; ne beneficiano stranieri, donne che escono dalla violenza, braccianti, anziani e lavoratori dei servizi pubblici, mentre pagano chi ha redditi alti e fa lavori sulla casa e le imprese agricole.
+  04-P12:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Più servizio dove manca sostiene lavoro e consumi nelle aree deboli, e i treni nuovi sono investimento pubblico."
+    austriaca:
+      giudizio: con riserve
+      perche: "I costi standard nel riparto premiano l'efficienza, ma un livello essenziale nuovo e gli sconti allargano la spesa pubblica in un settore già sussidiato."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Un riparto con criteri pubblici, un livello essenziale con costo standard e dati comune per comune rendono il Fondo più trasparente e verificabile."
+    comportamentale:
+      giudizio: favorevole
+      perche: "Chi non usa il trasporto pubblico lo fa per orari e servizio, non per prezzo: mettere prima il servizio colpisce la vera barriera."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "Il servizio a chiamata nei comuni piccoli apre spazio a soluzioni nuove, ma la proposta riguarda soprattutto servizi esistenti."
+    ecologica:
+      giudizio: favorevole
+      perche: "Più trasporto pubblico e treni nuovi riducono l'uso obbligato dell'auto dove oggi non ci sono alternative."
+    compromesso: "Nella versione piena lo Stato spende 0,45 miliardi l'anno più i fondi europei per i treni; ne beneficiano chi vive lontano dai servizi e chi ha poco, mentre le regioni oggi favorite dal riparto perdono fino al 2% l'anno."
+  04-P13:
+    keynesiana:
+      giudizio: neutra
+      perche: "Meno morti e feriti riducono costi sociali per circa 18 miliardi l'anno, ma la proposta muove poca domanda."
+    austriaca:
+      giudizio: contraria
+      perche: "Il limite generale di 30 all'ora e le multe legate al reddito aumentano il peso delle regole pubbliche sulle scelte individuali."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Autovelox solo dove si muore, incassi separati e rendicontati e multe che pesano allo stesso modo su tutti rafforzano la fiducia nelle regole."
+    comportamentale:
+      giudizio: favorevole
+      perche: "Una multa che pesa davvero anche su chi guadagna molto e strade progettate per andare piano cambiano il comportamento più degli appelli."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "La proposta non riguarda l'innovazione, salvo il contrassegno digitale e il trasporto a chiamata."
+    ecologica:
+      giudizio: favorevole
+      perche: "Città più lente e sicure spingono a camminare e andare in bici."
+    compromesso: "Nella versione piena lo Stato spende 0,40 miliardi l'anno; ne beneficiano pedoni, anziani, persone con disabilità e donne di sera, mentre chi guida va più piano in città e chi ha redditi alti paga multe gravi più care."
   09-C9:
     keynesiana:
       giudizio: favorevole

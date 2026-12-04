@@ -1,0 +1,7 @@
+anno,quinto,spesa_carburanti_anno_eur,litri_anno_stimati,accisa_anno_eur,accisa_piu_iva_su_accisa_anno_eur,accisa_piu_iva_su_spesa_totale_pct,ets2_45eur_t_anno_eur,trasporti_su_spesa_totale_pct,ipotesi
+2025,totale,1500.0,857.0,577.0,704.0,2.11,94.0,10.57,accisa 0.6729 euro/l; prezzo medio 1.75 euro/l; ETS2 +0.11 euro/l a 45 euro/t (ECCO); voce 0722 trattata come solo benzina e gasolio (stima per eccesso)
+2025,1° (spesa più bassa),800.0,457.0,308.0,376.0,2.15,50.0,5.79,accisa 0.6729 euro/l; prezzo medio 1.75 euro/l; ETS2 +0.11 euro/l a 45 euro/t (ECCO); voce 0722 trattata come solo benzina e gasolio (stima per eccesso)
+2025,2°,1175.0,671.0,452.0,551.0,2.34,74.0,7.1,accisa 0.6729 euro/l; prezzo medio 1.75 euro/l; ETS2 +0.11 euro/l a 45 euro/t (ECCO); voce 0722 trattata come solo benzina e gasolio (stima per eccesso)
+2025,3°,1540.0,880.0,592.0,722.0,2.38,97.0,8.91,accisa 0.6729 euro/l; prezzo medio 1.75 euro/l; ETS2 +0.11 euro/l a 45 euro/t (ECCO); voce 0722 trattata come solo benzina e gasolio (stima per eccesso)
+2025,4°,1768.0,1010.0,680.0,830.0,2.2,111.0,10.91,accisa 0.6729 euro/l; prezzo medio 1.75 euro/l; ETS2 +0.11 euro/l a 45 euro/t (ECCO); voce 0722 trattata come solo benzina e gasolio (stima per eccesso)
+2025,5°,2216.0,1266.0,852.0,1039.0,1.8,139.0,14.08,accisa 0.6729 euro/l; prezzo medio 1.75 euro/l; ETS2 +0.11 euro/l a 45 euro/t (ECCO); voce 0722 trattata come solo benzina e gasolio (stima per eccesso)

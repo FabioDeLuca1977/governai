@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Un Paese dove chi nasce, studia, lavora e invecchia trova servizi che funzionano, e dove le scelte di oggi non pesano sui conti delle generazioni future. | Ogni misura pagata senza deficit: tagli di spesa nei ministeri, meno sussidi dannosi (tra cui il gasolio agevolato per autotrasporto e agricoltura) e agevolazioni inefficaci, accise su tabacco, alcol e bevande zuccherate, forfettario più alto tra 50.000 e 85.000 euro di ricavi e rivalutazione ridotta delle pensioni più alte dal 2030. Le misure incerte partono come sperimentazioni. | Con indicatori pubblici, aggiornati ogni anno, con base e obiettivo a 5 anni: nidi, abbandono scolastico, persone laureate, ricerca, produttività, cure, acqua, giustizia. | Famiglie con bambine e bambini piccoli, studentesse e studenti delle scuole più fragili, giovani, imprese che innovano, chi vive in territori a rischio, chi paga le tasse e chi usa giustizia e servizi pubblici. |
 
-**I conti:** 11,33 mld l'anno di spesa nuova, 99 misure su 114, coperture per 9,27 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
+**I conti:** 11,32 mld l'anno di spesa nuova, 101 misure su 116, coperture per 9,27 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
 
 ## Ce l'avremo fatta se…
 
@@ -98,7 +98,7 @@
 
 ## Lavoro, ricerca e imprese che crescono
 
-*11 misure su 14 · 0,51 mld l'anno*
+*11 misure su 14 · 0,48 mld l'anno*
 
 **Perché.** Produttività e salari sono fermi da anni. Più ricerca e innovazione nelle imprese, soprattutto piccole, servono a creare lavoro migliore e pagato meglio. *Valori: Innovazione, Responsabilità verso il futuro, Apprendimento e cultura.*
 
@@ -109,8 +109,8 @@
 - 02-C10 Gavetta garantita: apprendistato vero, primo lavoro con formazione, incentivi solo dove servono (pilota, 0,08 mld)
 - 05-C10 Rete nazionale per la ricerca applicata sul modello Fraunhofer (pilota, 0,05 mld)
 - 02-C13 Lavoro alla pari: madri che non devono lasciare, controlli dove serve, sicurezza che morde, stranieri al loro livello (piena, 0,05 mld)
-- 01-P26 AI nelle piccole imprese: una sola porta, soluzioni per settore, pagamento a risultato (essenziale, 0,04 mld)
 - 01-P14 Sfide Italia: la pubblica amministrazione compra innovazione in tre fasi (pilota, 0,03 mld)
+- 01-P26 AI nelle piccole imprese: una sola porta, soluzioni per settore, pagamento a risultato (pilota, 0,01 mld)
 - 01-P6 Turismo che ripaga i territori: tassa di soggiorno intelligente (solo regole, costo zero)
 - 01-P15 Dalla scoperta all'impresa: prove di fattibilità, regole per gli spin-off, fondo di fondi deep tech (solo regole, costo zero)
 - 02-C1 Salario minimo contrattuale garantito (solo regole, costo zero)
@@ -136,7 +136,7 @@
 
 ## Territori sicuri e transizione verde
 
-*12 misure su 17 · 3,38 mld l'anno*
+*14 misure su 19 · 3,40 mld l'anno*
 
 **Perché.** Frane, alluvioni, acqua sprecata e paesi che si svuotano costano vite e denaro. Prevenire costa meno che riparare, e la transizione verde deve essere giusta. *Valori: Responsabilità verso il futuro, Sicurezza senza controllo assoluto, Bellezza, patrimonio e accoglienza.*
 
@@ -149,7 +149,9 @@
 - 04-P11 Casa alla pari: test contro la discriminazione, dalla casa rifugio a una casa propria, fine dei ghetti, case accessibili, alloggi per chi lavora e studia in città (piena, 0,25 mld)
 - 03-P6 Energia che si può pagare: buono unico che segue il freddo e il caldo, aiuti mirati nelle crisi, niente buio d'inverno (essenziale, 0,17 mld)
 - 04-P8 Camion a zero emissioni: patto per la transizione dell'autotrasporto (essenziale, 0,08 mld)
+- 04-P13 Strade che non uccidono e mezzi per tutti: 30 all'ora dove si vive, multe giuste, anziani e persone con disabilità che escono, sera sicura (solo regole, costo zero)
 - 03-P7 Case che consumano meno, bollette giuste: lavori gratuiti per chi ha poco, case popolari efficienti, affitti efficienti, sconti all'industria solo a chi investe (solo regole, costo zero)
+- 04-P12 Trasporto che arriva: servizio minimo nei comuni lontani, treni nuovi dove sono più vecchi, Fondo TPL dove serve, sconto dove il servizio c'è (solo regole, costo zero)
 - 03-P1 Dividendo climatico: riforma SAD restituita alla cittadinanza (solo regole, costo zero)
 - 03-P2 Elettricità rinnovabile a prezzo rinnovabile (CfD) (solo regole, costo zero)
 - 04-P5 LEP prima: autonomia differenziata reversibile (solo regole, costo zero)

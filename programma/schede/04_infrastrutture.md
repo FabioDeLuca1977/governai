@@ -647,3 +647,178 @@ In più, una tantum dalla coesione per i ghetti e i campi: 0,15-0,25 miliardi in
 - **Contributo per gli ascensori che va ai condomini ricchi:** è legato all'ISEE di chi ci vive.
 - **Quote riservate che tolgono posti ad altri in graduatoria:** sono quote piccole e funzionano meglio se aumenta l'offerta con 04-P2.
 *Controllo giuridico del 30 novembre 2026: serve un passaggio prima (intesa con le Regioni per le quote nelle case popolari), fisco e diritto UE con condizioni. La prova della discriminazione segue il d.lgs. 150/2011; le piattaforme rimuovono gli annunci su segnalazione; dal 2027 per ghetti e campi ci sono solo i fondi di coesione, gli alloggi per i braccianti sono pubblici e aperti a tutti i lavoratori della zona, e prima di ogni sgombero si offre un'alternativa a chi è più fragile; il contributo per gli ascensori passa dal fondo della legge 13/1989. Le correzioni sono recepite.*
+
+---
+
+## 04-P12 — Trasporto che arriva: un servizio minimo in ogni comune lontano, treni nuovi dove sono più vecchi, il Fondo dove serve, lo sconto dove il servizio c'è
+
+*Aggiunta il 4 dicembre 2026 dopo la ricerca sull'equità dei trasporti (`benchmark/trasporti_equita.md`, con `benchmark/trasporti_territori.md`, `trasporti_redditi.md`, `trasporti_gruppi.md`; dati `dati/serie/04e_*`, `04f_*`, `04g_*`). Scelte politiche di chi guida il progetto: prima il servizio, poi lo sconto; il Fondo per il trasporto pubblico locale ripartito in parte con i costi standard e in parte secondo il bisogno, senza che una regione perda più del 2% l'anno. È una versione più mirata e meno costosa di 04-P3 «Prima il treno di chi viaggia ogni giorno», che resta fuori dal programma intermedio perché costa troppo. Completa la parte trasporti di 04-P6 (aree interne).*
+
+**Problema in un dato.**
+- **Il servizio non c'è.** Nei capoluoghi del Mezzogiorno l'offerta di trasporto pubblico è di 2.240 posti-km per abitante, al Nord di 5.979. In 19 capoluoghi, dove vivono 1,1 milioni di persone, è sotto 1.000. Nei 1.906 comuni periferici e ultraperiferici vivono 5,4 milioni di persone (ISTAT).
+- **Il motivo è il servizio, non il prezzo.** Chi non usa il trasporto pubblico indica il costo solo nell'1,6% dei casi (UE 3,4%); gli orari e la frequenza nel 14,6% (Eurostat). Il 65% dei giovani a rischio di povertà raggiunge scuola o lavoro in meno di un'ora senza auto, contro l'81% nella UE.
+- **Auto obbligata.** In Italia ci sono 701 auto ogni 1.000 abitanti (UE 578). Tra le famiglie più povere non ha l'auto il 39% al Nord e solo il 30% al Sud: dove il servizio manca, l'auto diventa obbligata anche per chi ha poco (Banca d'Italia). Per il quinto di famiglie che spende meno, il trasporto pubblico vale 5,7 euro al mese su 84 di spesa per i trasporti; il resto è carburante (ISTAT).
+- **Treni vecchi dove si viaggia peggio.** Le flotte più vecchie sono quelle delle ferrovie ex concesse: ARST in Sardegna 38 anni, Circumetnea 34, EAV in Campania 24. In Sardegna non c'è un chilometro di rete RFI elettrificato; in Sicilia il doppio binario è il 17% della rete (Italia 46%).
+- **Il Fondo.** Il Fondo per il trasporto pubblico locale vale 5,34 miliardi nel 2025 per le 15 Regioni ordinarie, circa il 35% in meno in termini reali rispetto al 2009. Il 91% si ripartisce ancora sulla spesa storica. Ripartirlo tutto con i costi standard toglierebbe circa 300 milioni l'anno al Mezzogiorno (decreto MIT-MEF 337/2025, Legambiente).
+
+**Soluzione.** Cinque interventi: un servizio minimo garantito nei comuni lontani, treni nuovi sulle linee peggiori, un Fondo ripartito anche secondo il bisogno, uno sconto per chi ha poco dove il servizio c'è, e la misura dei tempi per arrivare ai servizi.
+1. **Un servizio minimo in ogni comune lontano.**
+   - Nei 1.906 comuni periferici e ultraperiferici c'è almeno un collegamento al giorno feriale, andata e ritorno, verso il polo più vicino: ospedale, scuola superiore, stazione. Può essere una corsa di linea o un servizio a chiamata.
+   - Il servizio minimo diventa un livello essenziale della mobilità, con un costo standard. Lo paga lo Stato con un fondo ripartito d'intesa con le Regioni; se il fondo non basta, si parte dai comuni più isolati.
+   - Nelle 72 aree interne della strategia nazionale si coordina con i contratti di area di 04-P6.
+2. **Treni nuovi dove sono più vecchi.**
+   - Circa 150 treni nuovi sulle linee delle ferrovie ex concesse con i treni più vecchi, con i fondi europei di coesione 2021-2027 (spesa entro il 2029).
+   - Nel contratto di programma di RFI, priorità a elettrificazione e raddoppi in Sardegna, Sicilia, Calabria e Basilicata, con i fondi già previsti.
+3. **Il Fondo dove serve.**
+   - Il Fondo si ripartisce, d'intesa con le Regioni, per metà con i costi standard, che premiano chi spende bene, e per metà secondo il bisogno: comuni senza servizio, famiglie senza auto, reddito, territorio.
+   - Nessuna regione perde più del 2% l'anno rispetto all'anno prima.
+   - Ogni regione pubblica ogni anno quante corse e quanti posti offre per abitante, comune per comune.
+4. **Lo sconto dove il servizio c'è.**
+   - Chi ha un ISEE fino a 20.000 euro paga metà dell'abbonamento annuale, in automatico, nei comuni dove il servizio supera una soglia minima di frequenza. L'altra metà la paga lo Stato alle aziende di trasporto.
+   - Chi non paga abbastanza IRPEF per usare la detrazione per l'abbonamento riceve la differenza con la dichiarazione dei redditi o dall'INPS.
+   - Nei giorni di picco, tariffe massime sui voli da e per la Sicilia sulle rotte dove servono davvero, come già in Sardegna; in alternativa, un contributo sul biglietto per chi risiede in Sicilia, autorizzato dalla Commissione europea.
+5. **Tempi misurati.** ISTAT e MIT pubblicano ogni anno, comune per comune, quanto tempo serve con il trasporto pubblico per arrivare all'ospedale, alla scuola superiore e alla stazione.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi | 0,25 / 0,60 / 0,65 → 0,45 (2030) | 1 | RIALLOCAZIONE 0,45; coesione 2021-2027 per i treni nel 2027-2029 |
+| ESSENZIALE | Servizio minimo solo nei comuni ultraperiferici; sconto metà abbonamento fino a 12.000 euro di ISEE; senza tariffe massime per i voli; treni, Fondo e tempi come la piena | 0,22 / 0,32 / 0,38 → 0,18 (2030) | 0,55 | RIALLOCAZIONE 0,18; coesione 2021-2027 per i treni nel 2027-2029 |
+| **ZERO** | Solo regole: Fondo ripartito anche secondo il bisogno, priorità a elettrificazione e raddoppi nel contratto di programma RFI, dati pubblici sull'offerta e sui tempi | 0,005 / 0,005 / 0,005 → 0,005 | 0,3 | RIALLOCAZIONE 0,005 |
+
+**Costi stimati da GovernAI:**
+- servizio minimo: 0,10-0,15 miliardi l'anno nella piena (1.906 comuni per 50.000-80.000 euro di servizio a chiamata), circa 0,06 nella essenziale (solo i comuni ultraperiferici);
+- sconto sull'abbonamento: 0,15-0,25 miliardi nella piena, circa 0,10 nella essenziale; la parte del «conto mobilità» già prevista dal Piano sociale per il clima si usa per lo stesso fine e non si conta due volte;
+- rimborso della detrazione a chi non la può usare: 0,015-0,03 miliardi;
+- tariffe massime sui voli per la Sicilia: 0,05-0,10 miliardi, stima molto incerta;
+- treni nuovi: circa 0,20 miliardi l'anno nel 2027-2029 dalla coesione;
+- tempi misurati e dati sull'offerta: meno di 0,01 miliardi.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, secondo comma, 16, 117, secondo comma, lettera m), e 119, quinto e sesto comma, della Costituzione, la presente legge garantisce in ogni comune un servizio minimo di trasporto pubblico verso i servizi essenziali e orienta le risorse statali per il trasporto pubblico locale verso i territori e le persone che ne hanno più bisogno.
+>
+> **Art. 2 (Servizio minimo di mobilità).** 1. Nei comuni classificati come periferici e ultraperiferici [ESSENZIALE: ultraperiferici] dalla Strategia nazionale per le aree interne è assicurato almeno un collegamento nei giorni feriali, di andata e ritorno, verso il polo più vicino dotato di presidio ospedaliero, istituto di istruzione secondaria superiore e stazione ferroviaria, anche con servizi a chiamata. 2. Il servizio del comma 1 costituisce livello essenziale delle prestazioni ai sensi dell'articolo 117, secondo comma, lettera m), della Costituzione. Il costo standard è definito con decreto del Ministro delle infrastrutture e dei trasporti, di concerto con il Ministro dell'economia e delle finanze, previa intesa in Conferenza unificata. 3. Il servizio del comma 1 è finanziato con un fondo di [PIENA: 0,15; ESSENZIALE: 0,06] miliardi di euro annui dal 2028, ripartito tra le Regioni, previa intesa in Conferenza unificata, in base al costo standard del servizio nei comuni interessati. Se il costo standard complessivo supera la dotazione, il livello essenziale si applica progressivamente ai comuni con il tempo di accesso più lungo, fino a capienza del fondo.
+>
+> **Art. 3 (Rinnovo del materiale rotabile).** Una quota delle risorse dei programmi della politica di coesione 2021-2027, pari a 0,6 miliardi di euro nel triennio 2027-2029, è destinata al rinnovo del materiale rotabile delle ferrovie regionali in concessione con l'età media più alta, secondo un piano approvato d'intesa con le Regioni interessate. Il contratto di programma con il gestore della rete ferroviaria nazionale indica come prioritari gli interventi di elettrificazione e di raddoppio nelle Regioni con la quota più bassa di rete elettrificata e a doppio binario.
+>
+> **Art. 4 (Riparto del Fondo).** All'articolo 16-bis del decreto-legge 6 luglio 2012, n. 95, convertito, con modificazioni, dalla legge 7 agosto 2012, n. 135, e all'articolo 27, comma 2, del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96, sono apportate le modificazioni necessarie a prevedere che il riparto del Fondo nazionale per il concorso finanziario dello Stato agli oneri del trasporto pubblico locale, disposto con decreto previa intesa in Conferenza unificata, avvenga, a decorrere dal 2028, per il 50 per cento in base ai costi standard e per il 50 per cento in base a indicatori di fabbisogno definiti con il decreto di cui all'articolo 2, comma 2, tra cui i comuni senza servizio minimo, le famiglie senza autoveicolo, il reddito e le caratteristiche del territorio. Nessuna Regione riceve meno del 98 per cento della quota dell'anno precedente. Le Regioni pubblicano ogni anno i servizi offerti per comune.
+>
+> **Art. 5 (Abbonamento sociale).** 1. I residenti con ISEE non superiore a [PIENA: 20.000; ESSENZIALE: 12.000] euro hanno diritto a una riduzione del 50 per cento sull'abbonamento annuale ai servizi di trasporto pubblico locale e regionale nei comuni in cui l'offerta supera la soglia minima stabilita con il decreto di cui all'articolo 2, comma 2. La riduzione è riconosciuta in modo automatico attraverso la piattaforma dell'INPS ed è a carico del bilancio dello Stato, che la rimborsa agli operatori dei contratti di servizio; l'onere è valutato e soggetto al monitoraggio di cui all'articolo 17, commi 12 e seguenti, della legge 31 dicembre 2009, n. 196. 2. Per chi non può fruire per incapienza della detrazione di cui all'articolo 15, comma 1, lettera i-decies, del testo unico delle imposte sui redditi, l'importo non fruito è rimborsato con la dichiarazione dei redditi o, in mancanza, dall'INPS su domanda, entro l'anno successivo all'acquisto. 3. [PIENA] Per i collegamenti aerei tra la Sicilia e il resto del territorio nazionale per i quali la valutazione di necessità e proporzionalità lo giustifica, sono imposti oneri di servizio pubblico con tariffe massime nei periodi di maggiore domanda, ai sensi degli articoli 16 e 17 del regolamento (CE) n. 1008/2008 e dell'articolo 36 della legge 17 maggio 1999, n. 144, d'intesa con la Regione siciliana. In alternativa, ai passeggeri residenti in Sicilia può essere riconosciuto un contributo sul prezzo del biglietto, senza distinzione di nazionalità, notificato alla Commissione europea come aiuto a carattere sociale.
+>
+> **Art. 6 (Tempi di accesso).** L'ISTAT e il Ministero delle infrastrutture e dei trasporti pubblicano ogni anno, per comune, il tempo di accesso con il trasporto pubblico al presidio ospedaliero, alla scuola secondaria superiore e alla stazione più vicini.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 0,05 miliardi per il 2027, 0,40 miliardi per il 2028, 0,45 miliardi annui dal 2029] si provvede mediante riduzione delle autorizzazioni di spesa indicate, per capitolo e per anno, nell'allegato. Agli oneri dell'articolo 3 si provvede con le risorse dei programmi della politica di coesione 2021-2027.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; mappa dei comuni senza servizio minimo; piano dei treni da rinnovare con le Regioni | MIT, MEF, Regioni, ISTAT |
+| 12 mesi | Costo standard del servizio minimo e indicatori di fabbisogno; primo riparto nuovo del Fondo; sconto sull'abbonamento attivo sulla piattaforma INPS | MIT, Conferenza unificata, INPS |
+| Fine legislatura | Servizio minimo in tutti i comuni interessati; treni nuovi in esercizio; valutazione: uso del trasporto pubblico, famiglie senza auto raggiunte, tempi di accesso | Regioni, aziende di trasporto, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Comuni periferici e ultraperiferici con un collegamento al giorno verso il polo | da rilevare (2026) | 70% | 100% |
+| Capoluoghi con meno di 1.000 posti-km per abitante | 19 (2024) | 14 | 8 |
+| Giovani a rischio di povertà che arrivano a scuola o al lavoro in meno di un'ora senza auto | 65% (2024) | 70% | 75% |
+| Età media dei treni delle ferrovie ex concesse più vecchie | 24-38 anni (2025) | 20 anni | 15 anni |
+
+**Rischi e mitigazione.**
+- **Corse vuote nei comuni piccoli:** si usa il servizio a chiamata dove la domanda è bassa, e il costo standard premia chi organizza meglio.
+- **Il nuovo riparto toglie risorse a qualcuno:** la metà sui costi standard spinge l'efficienza, la metà sul bisogno protegge il Sud, e nessuna regione perde più del 2% l'anno.
+- **Sconto in comuni senza servizio, che non serve a nessuno:** lo sconto vale solo dove il servizio supera la soglia minima.
+- **Treni comprati ma non messi in esercizio:** il piano lega i fondi ai contratti di servizio e alla manutenzione.
+*Controllo giuridico del 4 dicembre 2026: compatibile con condizioni; servono l'intesa con le Regioni sul costo standard, sul riparto del Fondo e sui treni, e la modifica dei programmi di coesione. Il servizio minimo è un livello essenziale, quindi lo Stato lo finanzia per intero e, se il fondo non basta, parte dai comuni più isolati; il riparto modifica sia il decreto del 2012 sia quello del 2017. Lo sconto sull'abbonamento lo paga lo Stato alle aziende; chi non può usare la detrazione riceve un rimborso. Le tariffe massime sui voli valgono solo sulle rotte dove servono, con le regole europee, oppure si dà un contributo ai residenti autorizzato da Bruxelles. La copertura non usa le auto aziendali, già usate dalla copertura SAD05. Le correzioni sono recepite.*
+
+---
+
+## 04-P13 — Strade che non uccidono e mezzi per tutti: 30 all'ora dove si vive, multe giuste, uscire di casa a ogni età e con ogni disabilità, tornare a casa la sera
+
+*Aggiunta il 4 dicembre 2026 dopo la ricerca sull'equità dei trasporti (`benchmark/trasporti_equita.md`, con `benchmark/trasporti_gruppi.md`, `trasporti_territori.md`, `trasporti_redditi.md`; dati `dati/serie/04e_*`, `04f_*`, `04g_*`). Scelte politiche di chi guida il progetto: 30 all'ora come regola sulle strade locali dei centri abitati; multe legate al reddito solo per le infrazioni gravi, a parità di incassi totali. Le altre misure aiutano chi oggi resta in casa: anziani, persone con disabilità, donne di sera, braccianti, bambini davanti a scuola.*
+
+**Problema in un dato.**
+- **Strade.** Nel 2025 sulle strade sono morte 2.868 persone. L'Italia è ventesima su 27 nella UE: 48,7 morti per milione di abitanti, contro 43,4. Pedoni, ciclisti e chi va su due ruote sono il 53,3% dei morti; i ciclisti morti sono saliti a 228 (+23%). Rispetto al 2019 i morti sono scesi solo del 4%, contro l'obiettivo europeo di −50% al 2030 (ISTAT-ACI, Eurostat).
+- **Anziani a piedi.** Nel 2024 il 61% dei pedoni morti aveva più di 65 anni. Per milione di over 65 i pedoni morti sono 19,9 in Italia, 12,8 in Germania e 9,0 nei Paesi Bassi. Il 9,8% degli over 65 dice di non riuscire a uscire di casa, contro il 4,4% nella UE; tra le donne anziane il 13,2% (ISTAT, Eurostat).
+- **Disabilità.** L'80% delle persone con limitazioni non usa mai il trasporto pubblico (UE 57%). Le stazioni RFI accessibili sono 678, circa il 32%, e solo 457 si usano senza assistenza (RFI, Eurostat).
+- **Sera.** Il 19,5% delle donne non esce di sera per paura, contro il 5,3% degli uomini (ISTAT). Chi non usa il trasporto pubblico per paura è il doppio della media UE.
+- **Regole.** Nel 2025 le multe per comportamento sono calate del 13,3%. Le multe sono uguali per tutti, quindi pesano molto di più su chi guadagna poco. A Bologna, con il limite di 30 all'ora, i morti sono scesi da 39 a 22 in due anni (dato di stampa, da verificare sull'originale).
+
+**Soluzione.** Cinque interventi: 30 all'ora dove si vive, multe giuste e controlli dove si muore, viaggiare con una disabilità, uscire di casa da anziani, tornare a casa la sera e andare a scuola e al lavoro in sicurezza.
+1. **30 all'ora dove si vive.**
+   - Nei centri abitati il limite diventa 30 all'ora sulle strade locali e residenziali. Sulle strade di quartiere e di scorrimento resta 50 all'ora, che il Comune può ridurre.
+   - Ogni Comune sopra i 30.000 abitanti pubblica ogni anno dove muoiono pedoni e ciclisti e lì fa attraversamenti rialzati, marciapiedi e illuminazione, con la quota delle multe già vincolata per legge alla sicurezza stradale.
+   - Davanti alle scuole primarie e medie la strada si può chiudere al traffico all'entrata e all'uscita con una procedura semplice.
+2. **Multe giuste e controlli dove si muore.**
+   - Per le infrazioni gravi (velocità oltre 40 all'ora sopra il limite, guida con il telefono ripetuta, semaforo rosso) la multa si calcola in «quote giornaliere», con regole scritte nella legge: il numero di quote dipende dalla gravità, il valore della quota è un trecentosessantacinquesimo del reddito dichiarato, tra la multa minima di oggi e dieci volte tanto. Le infrazioni lievi restano a importo fisso.
+   - L'Agenzia delle entrate comunica solo la fascia di reddito, sentito il Garante della privacy. Chi non ha redditi dichiarati paga il minimo, e la fascia si può contestare nel ricorso.
+   - Chi ha redditi bassi paga come oggi, chi ha redditi alti paga di più. Ogni anno il Ministero verifica gli incassi totali: se crescono, le quote si riducono.
+   - Gli autovelox fissi si mettono solo dove i dati mostrano incidenti, con un elenco pubblico. Gli incassi vanno in un conto separato del Comune e si spendono per la sicurezza delle strade, con un rendiconto pubblico.
+3. **Viaggiare con una disabilità.**
+   - Assistenza in stazione con un preavviso massimo di 12 ore (oggi 24) e senza preavviso nelle stazioni più frequentate.
+   - Le stazioni usabili in autonomia salgono da 457 a 700, dentro il contratto di programma di RFI.
+   - Il contrassegno per la sosta vale in tutta Europa, come chiede la direttiva europea, e su richiesta si ha anche in versione digitale.
+   - Il trasporto scolastico degli alunni con disabilità entra tra i livelli essenziali, con un costo standard finanziato dallo Stato.
+4. **Uscire di casa da anziani.**
+   - Gli over 75 senza auto e le persone con disabilità grave con ISEE basso hanno un budget annuo per il trasporto a chiamata e il taxi sociale, per andare dal medico, a fare la spesa e ai servizi.
+   - Chi dopo i 75 anni restituisce la patente riceve tre anni di trasporto pubblico gratuito.
+5. **Tornare a casa la sera, arrivare al lavoro.**
+   - Sulle corse serali e notturne degli autobus chiunque può chiedere di scendere tra due fermate; l'autista lo consente dove non è pericoloso.
+   - Le fermate e le stazioni più usate di sera vengono controllate per luce, visibilità e presidio, insieme alle persone che le usano.
+   - Nelle città metropolitane c'è almeno una rete notturna verso ospedali, poli logistici e zone industriali, utile anche a chi lavora di notte.
+   - Nei 10 distretti agricoli con più lavoro stagionale c'è una navetta gratuita dai paesi ai campi, prenotata dalle imprese in regola, contro il trasporto dei caporali.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi | 0,05 / 0,30 / 0,40 → 0,40 (2029) | 1 | RIALLOCAZIONE 0,40 |
+| ESSENZIALE | Regole su velocità, multe e autovelox; disabilità; trasporto a chiamata solo per le persone con disabilità grave e gli over 80 con ISEE fino a 15.000 euro; strade scolastiche; senza rete notturna e navette | 0,03 / 0,14 / 0,17 → 0,17 (2029) | 0,6 | RIALLOCAZIONE 0,17 |
+| **ZERO** | Solo regole: 30 all'ora, multe giuste, autovelox dove si muore, preavviso di 12 ore in stazione, contrassegno digitale, discesa tra due fermate, chiusura delle strade scolastiche | 0,015 / 0,015 / 0,015 → 0,015 | 0,4 | RIALLOCAZIONE 0,015 |
+
+**Costi stimati da GovernAI:**
+- 30 all'ora: le opere si pagano con la quota delle multe già vincolata per legge (circa 1,8 miliardi l'anno di incassi dei Comuni); un fondo di avvio di 0,03 miliardi per i Comuni sotto i 30.000 abitanti. [Stima] Circa 150 morti in meno l'anno;
+- multe legate al reddito: 0,01-0,02 miliardi per il collegamento con l'Agenzia delle entrate; incassi totali invariati;
+- disabilità: 0,06-0,10 miliardi l'anno; gli investimenti nelle stazioni sono nel contratto di programma di RFI;
+- trasporto a chiamata e taxi sociale: 0,15-0,30 miliardi nella piena (200.000-300.000 persone per 700-1.000 euro l'anno), circa 0,08 nella essenziale;
+- sera sicura e reti notturne: 0,05-0,08 miliardi; navette per i braccianti: 0,02-0,04 miliardi, anche con i fondi europei per l'inclusione.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 2, 3, 16 e 32 della Costituzione e della Convenzione delle Nazioni Unite sui diritti delle persone con disabilità, la presente legge riduce i morti e i feriti sulle strade, in particolare tra pedoni, ciclisti e anziani, e garantisce la possibilità di muoversi alle persone che oggi ne sono escluse.
+>
+> **Art. 2 (Limiti di velocità nei centri abitati).** 1. All'articolo 142, comma 1, del decreto legislativo 30 aprile 1992, n. 285, è aggiunto, in fine, il seguente periodo: "Nei centri abitati, sulle strade urbane locali di cui all'articolo 2, comma 2, lettera F, il limite massimo di velocità è di 30 km/h; sulle strade urbane di quartiere e di scorrimento il limite resta di 50 km/h e può essere ridotto dall'ente proprietario con provvedimento motivato in base alla funzione della strada e ai dati sugli incidenti." La disposizione è coordinata con le modifiche introdotte dalla legge 25 novembre 2024, n. 177. 2. I Comuni con più di 30.000 abitanti pubblicano ogni anno la mappa degli incidenti con pedoni e ciclisti e il programma degli interventi, finanziato con la quota dei proventi di cui all'articolo 208 del decreto legislativo n. 285 del 1992. 3. È istituito un fondo di 30 milioni di euro annui per tre anni per gli interventi dei Comuni con meno di 30.000 abitanti. 4. All'articolo 7, comma 11-bis, del decreto legislativo n. 285 del 1992, è previsto che nelle zone scolastiche davanti alle scuole primarie e secondarie di primo grado il Comune possa vietare la circolazione dei veicoli a motore negli orari di ingresso e di uscita, salvi i veicoli autorizzati.
+>
+> **Art. 3 (Sanzioni proporzionate).** 1. Per le violazioni di cui agli articoli 142, comma 9, 146, comma 3, e 173, comma 3-bis, del decreto legislativo n. 285 del 1992, nei casi di reiterazione [verificare i riferimenti dopo la legge n. 177 del 2024], la sanzione amministrativa pecuniaria è determinata in quote giornaliere. Il numero di quote è stabilito dalla tabella allegata in base alla gravità; il valore della quota è pari a un trecentosessantacinquesimo del reddito complessivo dell'ultima dichiarazione, con un minimo pari alla sanzione minima prevista per la violazione e un massimo pari a dieci volte tale sanzione. 2. Il valore della quota è comunicato dall'Agenzia delle entrate all'organo accertatore come fascia di importo, senza altri dati, con le modalità stabilite con provvedimento del direttore dell'Agenzia, sentito il Garante per la protezione dei dati personali. In mancanza di dati si applica il minimo; il trasgressore può contestare la fascia nel ricorso. Il pagamento in misura ridotta di cui all'articolo 202 è pari al numero di quote moltiplicato per il valore della quota, ridotto del 30 per cento se il pagamento avviene entro cinque giorni. 3. Il Ministro delle infrastrutture e dei trasporti, sentito il Ministro dell'economia e delle finanze, verifica ogni anno che il gettito complessivo delle violazioni del comma 1 non aumenti e, se aumenta, propone la riduzione dei coefficienti della tabella. 3. Gli impianti fissi di controllo della velocità sono installati nei tratti individuati in base ai dati sugli incidenti e indicati in un elenco pubblico; i relativi proventi sono destinati ai sensi dell'articolo 142, commi 12-bis e 12-ter, del decreto legislativo n. 285 del 1992, sono iscritti in un capitolo separato del bilancio comunale e sono rendicontati pubblicamente ogni anno; restano ferme le disposizioni sulla collocazione dei dispositivi di controllo.
+>
+> **Art. 4 (Persone con disabilità).** 1. Fermo il regolamento (UE) 2021/782, il gestore delle stazioni ferroviarie presta l'assistenza alle persone con disabilità o a mobilità ridotta che l'hanno richiesta almeno 12 ore prima della partenza; nelle stazioni con frequentazione superiore alla soglia stabilita dall'Autorità di regolazione dei trasporti l'assistenza è prestata senza preavviso. 2. Il contratto di programma con il gestore della rete indica il numero di stazioni accessibili in autonomia da raggiungere entro il 2031. 3. Il contrassegno per la sosta delle persone con disabilità è rilasciato in formato fisico secondo la direttiva (UE) 2024/2841 e, su richiesta, anche in formato digitale. 4. Il trasporto scolastico degli alunni con disabilità costituisce livello essenziale delle prestazioni, con costo standard definito previa intesa in Conferenza unificata.
+>
+> **Art. 5 (Mobilità degli anziani e delle persone con disabilità grave).** 1. Alle persone con più di [PIENA: 75; ESSENZIALE: 80] anni senza autoveicolo e alle persone con disabilità grave, con ISEE non superiore a [PIENA: 25.000; ESSENZIALE: 15.000] euro, è riconosciuto un budget annuo per servizi di trasporto a chiamata e taxi sociale, gestito dagli ambiti territoriali sociali. 2. [PIENA] Chi, dopo il compimento dei 75 anni, rinuncia alla patente di guida ha diritto a tre anni di abbonamento gratuito ai servizi di trasporto pubblico locale.
+>
+> **Art. 6 (Sicurezza e lavoro).** [PIENA] 1. In deroga agli articoli 157 e 158 del decreto legislativo n. 285 del 1992, sulle corse serali e notturne del trasporto pubblico su gomma il conducente può consentire, su richiesta, la discesa tra due fermate nei punti in cui la fermata non crea pericolo, secondo le regole stabilite dall'ente affidante. 2. Le città metropolitane assicurano una rete notturna minima verso ospedali, poli logistici e aree industriali. 3. Nei distretti agricoli individuati dal piano triennale contro lo sfruttamento lavorativo le Regioni organizzano servizi di trasporto gratuito dei lavoratori stagionali, anche con le risorse dei fondi europei.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 50 milioni per il 2027, 0,30 miliardi per il 2028 e 0,40 miliardi annui dal 2029] si provvede mediante riduzione delle autorizzazioni di spesa indicate, per capitolo e per anno, nell'allegato.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; decreto sulle infrazioni gravi e sulle quote giornaliere; mappe degli incidenti nei Comuni sopra 30.000 abitanti | MIT, Ministero dell'interno, Agenzia delle entrate, ANCI |
+| 12 mesi | 30 all'ora in vigore con le delibere dei Comuni sulle strade di scorrimento; primi interventi sugli attraversamenti; budget di trasporto a chiamata negli ambiti sociali; preavviso di 12 ore in stazione | Comuni, RFI, ambiti sociali, Regioni |
+| Fine legislatura | Valutazione: morti e feriti per tipo di utente e per età, over 65 che non escono di casa, stazioni accessibili, multe per reddito | ISTAT, ACI, ART, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Morti sulle strade | 2.868 (2025) | 2.400 | 2.000 |
+| Pedoni over 65 morti per milione di over 65 | 19,9 (2024) | 16 | 13 |
+| Over 65 che non riescono a uscire di casa | 9,8% (2025) | 8,5% | 7% |
+| Stazioni usabili in autonomia | 457 (2026) | 580 | 700 |
+
+**Rischi e mitigazione.**
+- **Traffico più lento e proteste:** il Comune tiene 50 all'ora sulle strade di scorrimento; i 30 all'ora valgono sulle strade dove si vive, come in molte città europee.
+- **Multe legate al reddito difficili da calcolare o da aggirare:** si usa la fascia di reddito che l'Agenzia delle entrate conosce già, con un minimo e un massimo scritti nella legge; le infrazioni lievi restano fisse.
+- **Autovelox usati per fare cassa:** solo dove si muore, con elenco pubblico e incassi spesi per la sicurezza delle strade.
+- **Budget per il trasporto a chiamata usato male:** prenotazioni tracciate e controlli a campione da parte degli ambiti sociali.
+*Controllo giuridico del 4 dicembre 2026: compatibile con condizioni; serve l'intesa con le Regioni sui livelli essenziali del trasporto scolastico e del taxi sociale. Il limite di 30 all'ora è scritto nel Codice della strada per le strade urbane locali, coordinato con la riforma del 2024. Le multe legate al reddito hanno infrazioni, quote e limiti scritti nella legge, l'Agenzia delle entrate comunica solo la fascia, e chi non ha redditi paga il minimo. Il contrassegno digitale si aggiunge a quello fisico; la discesa tra due fermate è una deroga espressa al Codice, decisa dall'autista. Le correzioni sono recepite.*

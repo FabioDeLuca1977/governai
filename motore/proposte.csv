@@ -113,3 +113,5 @@ proposta_id,titolo,costo_min,costo_max,costo_opportunita
 02-C13,"Lavoro alla pari: madri che non devono lasciare, controlli dove serve, sicurezza che morde, stranieri al loro livello",0.003,0.05,0.0
 03-P6,"Energia che si può pagare: buono unico che segue il freddo e il caldo, aiuti mirati nelle crisi, niente buio d'inverno",0.045,0.33,0.0
 03-P7,"Case che consumano meno, bollette giuste: lavori gratuiti per chi ha poco, case popolari efficienti, affitti efficienti, sconti all'industria solo a chi investe",0.005,0.50,0.0
+04-P12,"Trasporto che arriva: servizio minimo nei comuni lontani, treni nuovi dove sono più vecchi, Fondo TPL dove serve, sconto dove il servizio c'è",0.005,0.45,0.0
+04-P13,"Strade che non uccidono e mezzi per tutti: 30 all'ora dove si vive, multe giuste, anziani e persone con disabilità che escono, sera sicura",0.015,0.40,0.0
