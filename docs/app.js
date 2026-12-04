@@ -439,6 +439,20 @@
         </div>
       </section>
 
+      <section class="sezione" aria-labelledby="t-percorso">
+        <div class="sezione-testa"><h2 id="t-percorso">Da dove partire: cinque passi</h2></div>
+        <p class="nota" style="margin-top:-8px">Se è la prima volta, leggi in quest'ordine. Ogni passo è breve e porta al successivo.</p>
+        <ol class="percorso-home">${[
+          ["#t-mappa", "Chi fa che cosa", "I nove ministeri, i loro temi e dove lavorano insieme. È qui sotto.", true],
+          ["#/programma/per-me", "Che cosa cambia per me", "Scegli la tua situazione e vedi le misure che ti riguardano."],
+          ["#/programma/una-pagina", "Il programma in una pagina", "Le scelte principali, quanto costano e come si pagano senza deficit."],
+          ["#/metodo", "Come decidiamo", "I valori della Carta, chi valuta le proposte e che cosa fa l'AI."],
+          ["#/osservatorio", "Il governo di oggi", "Che cosa sta facendo il governo in carica, confrontato con il programma."],
+        ].map(([h, t, d, anc], i) => `<li><a class="card" href="${h}"${anc ? " data-ancora" : ""}><span class="ph-n" aria-hidden="true">${i + 1}</span><span><strong>${t}</strong><span class="nota">${d}</span></span></a></li>`).join("")}</ol>
+      </section>
+
+      ${mappaMinisteri(perArea)}
+
       <section class="sezione" aria-label="Il giorno in quattro numeri" style="margin-top:32px">
         <div class="griglia g2 g4-d">
           <div class="card kpi"><p class="etichetta"><a href="#/programma/una-pagina">Programma di riferimento</a></p><p class="numero">${nf(rif.spesa, 1)}<small>mld/anno</small></p><p class="nota">${rif.deficit > 0 ? `deficit ${nf(rif.deficit, 1)} mld` : "senza deficit"} · le ${D.scenari.length} versioni vanno da ${nf(Math.min(...spese), 1)} a ${nf(Math.max(...spese), 1)} mld</p>${badge("stima", STIMA)}</div>

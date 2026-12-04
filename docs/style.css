@@ -993,3 +993,11 @@ a.codice:hover{ color:var(--c-accento); text-decoration:underline; }
 .metodo{ min-width:0; overflow-wrap:anywhere; scroll-margin-top:80px; }
 .metodo h3{ margin:0 0 4px; }
 .metodo p{ margin:6px 0; }
+/* Percorso di lettura in home */
+.percorso-home{ list-style:none; margin:0; padding:0; display:grid; gap:12px; grid-template-columns:1fr; }
+@media (min-width:700px){ .percorso-home{ grid-template-columns:repeat(2,1fr); } }
+@media (min-width:1100px){ .percorso-home{ grid-template-columns:repeat(5,1fr); } }
+.percorso-home a.card{ display:flex; gap:12px; align-items:flex-start; height:100%; }
+.percorso-home strong{ display:block; margin-bottom:4px; }
+.percorso-home .nota{ display:block; margin:0; }
+.ph-n{ flex:none; width:32px; height:32px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-weight:700; background:var(--c-accento); color:var(--c-su-accento); }
