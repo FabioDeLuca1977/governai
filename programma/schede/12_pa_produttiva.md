@@ -350,6 +350,7 @@ Uso: PIENA 0,06 su RIALLOCAZIONE (R12-2 0,03 + RA13 0,03 su capitoli individuati
 ## Fonti principali
 
 - Dipartimento della Funzione pubblica, *Procedimenti disciplinari 2024*, dati al 30.6.2025 — https://www.funzionepubblica.gov.it/media/tsnma1ts/procedimentidisciplinari2024.pdf (verificato sul testo).
+- Licenziamenti nel pubblico e nel privato, serie 2011-2024 e differenze nel giudizio: `benchmark/pa_licenziamenti.md` (4 dicembre 2026).
 - INPS, Osservatorio sui lavoratori pubblici, 11.11.2025 (via Sky TG24, ANSA, informazionefiscale.it; primario non consultato).
 - RGS, Conto annuale 2024 (età media, dipendenti; via stampa, primario non raggiungibile — vedi `dati/verifiche/09_pa_digitale.md`).
 - CGIA su dati INPS, giornate di malattia 2023 (via lentepubblica.it; secondaria).
