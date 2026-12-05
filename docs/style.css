@@ -1084,3 +1084,10 @@ a.codice:hover{ color:var(--c-accento); text-decoration:underline; }
 .tv-perche h3{ display:flex; gap:8px; align-items:center; margin-top:0; }
 .tv-perche h3 svg{ width:22px; height:22px; color:var(--c-accento); }
 .tv-perche h4{ margin:16px 0 4px; font-size:16px; }
+.tv-pesi{ margin:12px 0 16px; }
+.tv-pesi h3{ display:flex; gap:8px; align-items:center; margin-top:0; }
+.tv-pesi h3 svg{ width:22px; height:22px; color:var(--c-accento); }
+.tv-tuoi{ margin:12px 0; padding:10px 12px; border-radius:var(--r-m); background:var(--c-accento-tenue); }
+.tv-tuoi p{ margin:0 0 6px; } .tv-tuoi p:last-child{ margin:0; }
+.tv-previsione .tv-prev-testo{ font-family:var(--f-serif); font-size:var(--t-h3); font-weight:600; }
+.tv-previsione h4{ margin:16px 0 4px; font-size:16px; }

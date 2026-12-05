@@ -2319,6 +2319,50 @@
     const quanto = s.fattore > 1 ? `pesa ${nf(s.fattore, s.fattore % 1 ? 1 : 0)} volte ciascuno degli altri valori` : s.fattore === 0 ? "non conta per niente" : `pesa ${s.fattore === 0.5 ? "la metà" : "un quarto"} degli altri`;
     return `Se <strong>${nome}</strong> ${quanto}, il calcolo sceglie: ${cambi}.`;
   }
+  const TV_CHIAVE = "governai-tavolo-pesi";
+  function tvPesiSalvati() { try { const x = JSON.parse(localStorage.getItem(TV_CHIAVE) || "null"); return x && Array.isArray(x.su) ? x : { su: [], giu: [] }; } catch (e) { return { su: [], giu: [] }; } }
+  function tvSalvaPesi(x) { try { localStorage.setItem(TV_CHIAVE, JSON.stringify(x)); } catch (e) { /* memoria non disponibile: il tavolo funziona lo stesso */ } }
+  // stessa scala dei «tre passi» del simulatore: i valori scelti pesano 90, quello che conta meno 10, gli altri 40
+  const tvPesi = (x) => x.manuale ? D.valori.map((v) => +(x.manuale[v.id] ?? 50)) : D.valori.map((v) => !x.su.length && !x.giu.length ? 1 : x.su.includes(v.id) ? 90 : x.giu.includes(v.id) ? 10 : 40);
+  function tvOttimo(E, pesi) {
+    const props = Object.keys(E.valori.programma), V = E.valori, s = pesi.reduce((a, b) => a + b, 0) || 1;
+    const u = props.map((p) => E.opzioni[p].per_valore.reduce((a, x, k) => a + x * pesi[k] / s, 0));
+    let best = null;
+    const giro = (j, costo, val, prem, scelta) => {
+      if (costo > V.budget + 1e-6) return;
+      if (j === props.length) { const tot = val + prem; if (!best || tot > best.tot + 1e-12) best = { tot, val, costo, scelta: [...scelta] }; return; }
+      const o = E.opzioni[props[j]];
+      o.versioni.forEach((v) => { scelta.push(v.variante); giro(j + 1, costo + v.costo, val + v.intensita * u[j], prem + (o.classe === "robusta" && (v.variante === "PIENA" || v.variante === "ESSENZIALE") ? 10 : 0), scelta); scelta.pop(); });
+    };
+    giro(0, 0, 0, 0, []);
+    const prog = props.reduce((a, p, j) => a + (E.opzioni[p].versioni.find((v) => v.variante === V.programma[p]) || { intensita: 0 }).intensita * u[j], 0);
+    return { versioni: Object.fromEntries(props.map((p, j) => [p, best.scelta[j]])), beneficio: best.val, costo: best.costo, beneficio_programma: prog };
+  }
+  function tvAggiorna() {
+    const box = $("#tv-tuoi"); if (!box) return;
+    const id = box.dataset.problema, E = (((D.tavolo || {}).esito || {}).problemi || {})[id]; if (!E) return;
+    const x = tvPesiSalvati(), w = tvPesi(x);
+    D.valori.forEach((v, k) => { const c = $("#tvw-" + v.id); if (c) { c.value = x.manuale ? w[k] : !x.su.length && !x.giu.length ? 50 : w[k]; $("#tvwv-" + v.id).textContent = c.value; } });
+    $$(".tv-valore").forEach((b) => { const su = b.dataset.tvPasso === "su"; b.setAttribute("aria-pressed", String((su ? x.su : x.giu).includes(b.dataset.valore))); b.disabled = !su && x.su.includes(b.dataset.valore); });
+    const r = tvOttimo(E, tvPesi(x)), V = E.valori, props = Object.keys(V.programma);
+    props.forEach((p) => { const c = $(`[data-tv-tuoi="${p}"]`); if (c) { c.textContent = tvVar(r.versioni[p]); c.classList.toggle("tv-diverso", r.versioni[p] !== V.programma[p]); } });
+    const diff = props.filter((p) => r.versioni[p] !== V.programma[p]);
+    const nomi = (a) => a.map((v) => nomeValore(v)).join(", ");
+    const quali = x.manuale ? "Con i pesi che hai regolato" : x.su.length || x.giu.length ? `Con i tuoi pesi (conta di più: ${nomi(x.su) || "—"}${x.giu.length ? `; conta meno: ${nomi(x.giu)}` : ""})` : "Con pesi uguali";
+    box.innerHTML = `<p><strong>${quali}</strong>, a parità di spesa e con le regole della Carta, il calcolo sceglierebbe: ${props.filter((p) => r.versioni[p] !== "NULLA").map((p) => `${esc(p)} ${esc(tvVar(r.versioni[p]).toLowerCase())}`).join(", ")}.</p>
+      <p>${diff.length ? `Rispetto al programma cambia ${diff.map((p) => `<strong>${esc(p)}</strong> (${esc(tvVar(V.programma[p]).toLowerCase())} → ${esc(tvVar(r.versioni[p]).toLowerCase())})`).join(", ")}. Il programma tiene la sua scelta per le ragioni scritte al passo 5: è una deroga dichiarata, non un errore nascosto.` : "È la stessa scelta del programma."}${(x.su.length || x.giu.length || x.manuale) && props.every((p) => r.versioni[p] === E.valori.carta.migliore_pesi_uguali[p]) ? " Il calcolo sceglie come con pesi uguali: la scelta è solida. Per cambiarla un valore deve pesare molto più degli altri: prova i cursori." : ""} <span class="nota">Beneficio con i tuoi pesi: ${nf(r.beneficio, 2)} contro ${nf(r.beneficio_programma, 2)} del programma.</span></p>`;
+  }
+  function tvScarica(id, conPesi) {
+    const T = D.tavolo || {}, E = ((T.esito || {}).problemi || {})[id]; let testo = (T.schede || {})[id] || "";
+    if (conPesi && E) {
+      const x = tvPesiSalvati(), r = tvOttimo(E, tvPesi(x)), V = E.valori;
+      testo += `\n## Con i tuoi pesi\n\n*Calcolata nel tuo browser il ${dataBreve(new Date().toISOString())}. Non è la decisione del programma.*\n\n- Conta di più: ${x.su.map(nomeValore).join(", ") || "nessun valore in particolare"}${x.giu.length ? `\n- Conta meno: ${x.giu.map(nomeValore).join(", ")}` : ""}\n- Il calcolo sceglierebbe: ${Object.keys(r.versioni).filter((p) => r.versioni[p] !== "NULLA").map((p) => `${p} ${tvVar(r.versioni[p]).toLowerCase()}`).join(", ")}\n- Rispetto al programma cambia: ${Object.keys(r.versioni).filter((p) => r.versioni[p] !== V.programma[p]).join(", ") || "niente"}\n`;
+    }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([testo], { type: "text/markdown;charset=utf-8" }));
+    a.download = `scheda-decisione-${id}${conPesi ? "-tuoi-pesi" : ""}.md`;
+    document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
   function tavolo(id) {
     const T = D.tavolo || {}, C = T.catalogo || {}, P = C.problemi || [], ES = (T.esito || {}).problemi || {};
     if (!id) {
@@ -2327,7 +2371,7 @@
         <p class="etichetta sez-etichetta">Tavolo delle decisioni</p>
         <h1>Decidere su un problema</h1>
         <p class="risposta">${esc(C.introduzione || "")}</p>
-        <ol class="tv-passi">${[["Il problema", "Chi colpisce, dove, da quando"], ["I dati", "Con la fonte, tra territori, redditi e gruppi"], ["Le opzioni", "Le proposte e le loro versioni, compreso non fare nulla"], ["I criteri", "Nell'ordine della Carta: linee rosse, regole, conti, nucleo, valori"], ["Il confronto", "Una tabella con i controlli di coerenza"], ["La scheda di decisione", "In arrivo"], ["Il seguito", "In arrivo: una previsione da verificare"]].map(([t, d], i) => `<li${i > 4 ? ' class="tv-arrivo"' : ""}><span class="ph-n" aria-hidden="true">${i + 1}</span><span><strong>${t}</strong><span class="nota">${d}</span></span></li>`).join("")}</ol>
+        <ol class="tv-passi">${[["Il problema", "Chi colpisce, dove, da quando"], ["I dati", "Con la fonte, tra territori, redditi e gruppi"], ["Le opzioni", "Le proposte e le loro versioni, compreso non fare nulla"], ["I criteri", "Nell'ordine della Carta: linee rosse, regole, conti, nucleo, valori"], ["Il confronto", "Una tabella con i controlli di coerenza"], ["La scheda di decisione", "Gli otto punti della decisione, da scaricare"], ["Il seguito", "Una previsione scritta, controllata con i dati"]].map(([t, d], i) => `<li><span class="ph-n" aria-hidden="true">${i + 1}</span><span><strong>${t}</strong><span class="nota">${d}</span></span></li>`).join("")}</ol>
         <section class="sezione" aria-labelledby="tv-pronti"><h2 id="tv-pronti">Problemi sul tavolo</h2>
           <ul class="porte-grandi tv-pronti">${pronti.map((p) => `<li><a class="card porta" href="#/decidi/${esc(p.id)}">${icona("scale")}<span><strong>${esc(p.titolo)}</strong><span class="nota">${esc(p.domanda)}</span></span></a></li>`).join("")}</ul></section>
         <section class="sezione" aria-labelledby="tv-arrivo"><h2 id="tv-arrivo">In preparazione <small>${arrivo.length} problemi</small></h2>
@@ -2375,6 +2419,7 @@
         <td data-etichetta="Nel programma"><strong>${esc(tvVar(pv))}</strong></td>
         <td data-etichetta="Carta, pesi uguali"${kv !== pv ? ' class="tv-diverso"' : ""}>${esc(tvVar(kv))}</td>
         <td data-etichetta="Solo valori"${sv !== pv ? ' class="tv-diverso"' : ""}>${esc(tvVar(sv))}</td>
+        <td data-etichetta="Con i tuoi pesi" data-tv-tuoi="${esc(pid)}">${esc(tvVar(kv))}</td>
         <td class="num" data-etichetta="Beneficio per mld">${piena.per_mld != null ? nf(piena.per_mld, 2) : "—"}</td>
         <td data-etichetta="Valutatori A · B · C">${acc}</td>
         <td class="num" data-etichetta="Solidità">${nf((K.frequenze[pid][pv] || 0) * 100, 0)}%</td>
@@ -2415,8 +2460,20 @@
         </ol></section>
 
       <section class="sezione" aria-labelledby="tv-5"><h2 id="tv-5"><span class="passo">5</span>Il confronto</h2>
-        <div class="tabella-scorre"><table class="tabella a-card tv-tab"><thead><tr><th>Proposta</th><th>Nel programma</th><th>Carta, pesi uguali</th><th>Solo valori</th><th class="num">Beneficio per mld</th><th>Valutatori A · B · C</th><th class="num">Solidità</th><th>Regole</th><th>Scuole economiche</th></tr></thead><tbody>${righe}</tbody></table></div>
-        <p class="nota"><strong>Carta, pesi uguali</strong>: la combinazione con più beneficio a parità di spesa, dopo aver messo prima il nucleo robusto. <strong>Solo valori</strong>: la stessa cosa senza la regola del nucleo. <strong>Beneficio per mld</strong> e <strong>valutatori</strong>: per la versione piena; se i tre numeri sono vicini, i valutatori sono d'accordo. <strong>Solidità</strong>: in quante combinazioni di pesi resta migliore la versione del programma. In giallo dove il calcolo sceglie diversamente dal programma.</p>
+        <div class="card tv-pesi"><h3>${icona("sliders-horizontal")}Prova con i tuoi pesi</h3>
+          <p class="nota">I punteggi dei valutatori non cambiano: cambi solo quanto conta ogni valore. La scelta resta salvata solo in questo browser.</p>
+          <fieldset class="passi-valori"><legend><span class="passo">1</span>Quali valori contano di più per te? Scegline fino a tre.</legend>
+            <div class="scelte-valori">${D.valori.map((v) => `<button type="button" class="scelta-valore tv-valore" data-tv-passo="su" data-valore="${v.id}" aria-pressed="false">${esc(v.nome)}</button>`).join("")}</div></fieldset>
+          <fieldset class="passi-valori"><legend><span class="passo">2</span>Ce n'è uno che per te conta meno? Facoltativo.</legend>
+            <div class="scelte-valori">${D.valori.map((v) => `<button type="button" class="scelta-valore tv-valore" data-tv-passo="giu" data-valore="${v.id}" aria-pressed="false">${esc(v.nome)}</button>`).join("")}</div></fieldset>
+          <details class="richiudibile"><summary>Regola tu i pesi, uno per uno<span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo">
+            ${D.valori.map((v) => `<div class="cursore"><label for="tvw-${v.id}">${esc(v.nome)} <output id="tvwv-${v.id}" for="tvw-${v.id}"></output></label><input type="range" id="tvw-${v.id}" data-tv-peso="${v.id}" min="0" max="100" value="50"></div>`).join("")}
+          </div></details>
+          <div id="tv-tuoi" class="tv-tuoi" data-problema="${esc(id)}" aria-live="polite"></div>
+          <button type="button" class="btn terziario s" data-tv-azzera>Torna ai pesi uguali</button>
+        </div>
+        <div class="tabella-scorre"><table class="tabella a-card tv-tab"><thead><tr><th>Proposta</th><th>Nel programma</th><th>Carta, pesi uguali</th><th>Solo valori</th><th>Con i tuoi pesi</th><th class="num">Beneficio per mld</th><th>Valutatori A · B · C</th><th class="num">Solidità</th><th>Regole</th><th>Scuole economiche</th></tr></thead><tbody>${righe}</tbody></table></div>
+        <p class="nota"><strong>Carta, pesi uguali</strong>: la combinazione con più beneficio a parità di spesa, dopo aver messo prima il nucleo robusto. <strong>Solo valori</strong>: la stessa cosa senza la regola del nucleo. <strong>Con i tuoi pesi</strong>: come «Carta», ma con i pesi scelti sopra. <strong>Beneficio per mld</strong> e <strong>valutatori</strong>: per la versione piena; se i tre numeri sono vicini, i valutatori sono d'accordo. <strong>Solidità</strong>: in quante combinazioni di pesi resta migliore la versione del programma. In giallo dove il calcolo sceglie diversamente dal programma.</p>
         <div class="card tv-perche">
           <h3>${icona("scale")}Che cosa sceglie il programma, e perché</h3>
           <p><strong>Nel programma:</strong> ${elencoV(V.programma)}. Costo: ${nf(V.budget, 2)} mld l'anno.</p>
@@ -2432,7 +2489,17 @@
           <ul class="elenco-punti"><li><strong>La macchina</strong> ha controllato i numeri con le serie e calcolato confronto, solidità e sensibilità, senza l'AI.</li><li><strong>Tre valutatori AI</strong>, distinti dagli agenti che scrivono le proposte, hanno dato i punteggi sui valori; un agente AI ha fatto il controllo giuridico. Non sono persone, ed è un limite dichiarato.</li><li><strong>Una persona</strong>, chi guida il progetto, ha fatto le scelte politiche elencate sopra.</li></ul>
         </div></section>
 
-      <div class="avviso info"><div class="avviso-titolo">${icona("construction")}In arrivo</div><p>Nella prossima tappa potrai cambiare tu i pesi dei valori e vedere subito se la scelta cambia, scaricare la scheda di decisione e leggere la previsione da verificare negli anni. I tuoi pesi resteranno solo nel tuo browser.</p></div>
+      <section class="sezione" aria-labelledby="tv-6"><h2 id="tv-6"><span class="passo">6</span>La scheda di decisione</h2>
+        <p>Gli otto punti della decisione, scritti in automatico con i pesi del programma e registrati nella <a href="#/controlli/integrita">catena di integrità</a>.</p>
+        <div class="azioni"><button type="button" class="btn primario" data-tv-scarica="${esc(id)}">${icona("download")}Scarica la scheda</button><button type="button" class="btn" data-tv-scarica="${esc(id)}" data-tv-pesi>${icona("download")}Scarica con i tuoi pesi</button></div>
+        <details class="card richiudibile"><summary>Leggi la scheda qui<span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo md">${md((T.schede || {})[id] || "")}</div></details></section>
+      ${pb.previsione && E.previsione ? (() => { const pv = pb.previsione, ep = E.previsione, stato = { in_attesa: "In attesa del dato", rispettata: "Rispettata", mancata: "Mancata" }[ep.esito];
+        return `<section class="sezione" aria-labelledby="tv-7"><h2 id="tv-7"><span class="passo">7</span>Il seguito</h2>
+        <div class="card tv-previsione"><p class="etichetta">Previsione · ${esc(stato)}</p><p class="tv-prev-testo">${esc(pv.testo)}</p>
+          <dl class="tv-chi"><dt>Probabilità</dt><dd>${nf(pv.probabilita * 100, 0)}%</dd><dt>Condizionata a</dt><dd>${esc(pv.condizionata_a)}</dd><dt>Ultimo dato</dt><dd>${nf(ep.ultimo_valore, 0)} (${esc(ep.ultimo_periodo.replace("-", "/"))})${ep.base_coincide ? "" : " · la base non coincide con la serie"}</dd><dt>Primo controllo</dt><dd>${dataBreve(pv.primo_controllo)}; poi a ogni aggiornamento della serie</dd><dt>Chi l'ha scritta</dt><dd>${esc(pv.autore)}</dd></dl>
+          <h4>Perché questa soglia</h4><ul class="elenco-punti">${(pv.perche || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+          <p class="nota">Ipotesi da verificare: ${esc(pv.ipotesi_da_verificare || "")}</p>
+          <p class="nota">Come si controlla: lo script confronta la soglia con la serie <code>${esc(pv.serie.replace("dati/serie/", ""))}</code> appena esce il dato del ${esc(pv.periodo.replace("-", "/"))}. Se la previsione manca, il problema torna sul tavolo per un riesame. Il punteggio di Brier misura quanto era buona: 0 perfetta, 0,25 come tirare a caso.${ep.brier != null ? ` Punteggio: ${nf(ep.brier, 3)}.` : ""}</p></div></section>`; })() : ""}
       <p class="nota">Limite dichiarato: i punteggi dei valutatori riguardano la proposta intera, non solo la parte sulla casa. Per questo il confronto va letto insieme alla colonna «Sul problema» delle opzioni.</p>`;
   }
 
@@ -2556,6 +2623,13 @@
     main.innerHTML = html;
     if (["programma", "dati", "osservatorio", "governo", "controlli"].includes(a)) { segnaCodici(main); segnaTermini(main); }
     if (a === "impara" || a === "decidi") segnaTermini(main);
+    if (a === "decidi" && b) {
+      $$("[data-tv-peso]", main).forEach((el) => el.addEventListener("input", () => {
+        const x = tvPesiSalvati(); x.manuale = Object.fromEntries($$("[data-tv-peso]", main).map((c) => [c.dataset.tvPeso, +c.value])); x.su = []; x.giu = [];
+        tvSalvaPesi(x); tvAggiorna();
+      }));
+      tvAggiorna();
+    }
     if (C) C.monta(main);
     document.title = `${titolo} · GovernAI`;
     $$("[data-voce]").forEach((x) => { if (x.dataset.voce === voce) x.setAttribute("aria-current", "page"); else x.removeAttribute("aria-current"); });
@@ -2622,6 +2696,14 @@
       b.setAttribute("aria-expanded", "true"); icone(); return;
     }
     if (pop && !e.target.closest(".popover")) chiudiPop();
+    const tvv = e.target.closest(".tv-valore");
+    if (tvv) { const x = tvPesiSalvati(), k = tvv.dataset.tvPasso, id = tvv.dataset.valore; delete x.manuale;
+      if (k === "su") { x.su = x.su.includes(id) ? x.su.filter((v) => v !== id) : [...x.su, id].slice(-3); x.giu = x.giu.filter((v) => !x.su.includes(v)); }
+      else x.giu = x.giu.includes(id) ? [] : [id];
+      tvSalvaPesi(x); tvAggiorna(); return; }
+    if (e.target.closest("[data-tv-azzera]")) { tvSalvaPesi({ su: [], giu: [] }); tvAggiorna(); return; }
+    const tvs = e.target.closest("[data-tv-scarica]");
+    if (tvs) { tvScarica(tvs.dataset.tvScarica, tvs.hasAttribute("data-tv-pesi")); return; }
     const qz = e.target.closest(".quiz-opz");
     if (qz) { rispostaQuiz(qz); return; }
     const mi = e.target.closest("[data-ministero]");

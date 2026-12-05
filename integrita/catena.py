@@ -33,12 +33,12 @@ GENESI = "0" * 64
 # Cosa determina le scelte (regole e input) e cosa ne risulta (output)
 REGOLE = ["01_carta_valori.md", "00_metodo.md", "motore/rubrica.md", "sistema/config.yaml",
           "motore/decidi.py", "programma/ottimizza.py", "programma/documento.py", "registro/controlla.py", "sistema/revisione_ai.py",
-          "sistema/analizza_richiesta.py", "apprendimento/valuta.py",
+          "sistema/analizza_richiesta.py", "apprendimento/valuta.py", "sistema/tavolo.py",
           "governo/regolamento.md", "governo/consiglio.py", "governo/ruoli/*.md", "governo/esperti.yaml",
           "costituzione/parametri.yaml", "costituzione/controllo.py", "costituzione/istruzioni_costituzionalista.md",
           "europa/regole.yaml", "europa/pertinenza.py", "europa/uscite.py", "europa/scarica_ue.py"]
 INPUT = ["motore/punteggi_*.csv", "motore/proposte.csv", "registro/fondi.csv", "programma/varianti/*.csv",
-         "programma/coperture_menu.csv", "giuridico/conformita.csv", "apprendimento/obiettivi.yaml", "apprendimento/decisioni.csv",
+         "programma/coperture_menu.csv", "giuridico/conformita.csv", "tavolo/problemi.yaml", "apprendimento/obiettivi.yaml", "apprendimento/decisioni.csv",
          "dati/serie/*.csv",
          "costituzione/giurisprudenza_verificata.json", "costituzione/testi/*.txt",
          "europa/scadenze.csv", "europa/infrazioni.csv", "europa/stato.json",
@@ -46,7 +46,8 @@ INPUT = ["motore/punteggi_*.csv", "motore/proposte.csv", "registro/fondi.csv", "
 OUTPUT = ["programma/selezione_*.csv", "motore/esito_proposte.csv", "sistema/bollettini/ultimo.md",
           "apprendimento/esiti.csv", "apprendimento/calibrazione.csv", "analisi/*.json",
           "governo/verbali/*.json", "governo/previsioni.csv", "governo/mandati.csv",
-          "costituzione/esami/*.md", "20_programma_governai.md", "21_idee_in_sintesi.md"]
+          "costituzione/esami/*.md", "20_programma_governai.md", "21_idee_in_sintesi.md",
+          "tavolo/esito.json", "tavolo/schede/*.md"]
 
 
 def impronta_file(p: Path) -> str:

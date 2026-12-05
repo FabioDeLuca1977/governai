@@ -140,7 +140,19 @@
        "FIS": "condizionato",
        "UE": "condizionato"
       }
-     }
+     },
+     "per_valore": [
+      1.6667,
+      1.6667,
+      0.1111,
+      1.2222,
+      1.6667,
+      0.6667,
+      1.0,
+      1.7778,
+      1.6667,
+      0.6667
+     ]
     },
     "05-C13": {
      "versioni": [
@@ -220,7 +232,19 @@
        "FIS": "condizionato",
        "UE": "condizionato"
       }
-     }
+     },
+     "per_valore": [
+      0.7778,
+      1.0,
+      0.1111,
+      1.1111,
+      1.6667,
+      0.0,
+      0.6667,
+      1.6667,
+      0.0,
+      0.1111
+     ]
     },
     "05-C4": {
      "versioni": [
@@ -299,7 +323,19 @@
        "COS": "richiede_notifica",
        "UE": "compatibile"
       }
-     }
+     },
+     "per_valore": [
+      1.1111,
+      0.4444,
+      0.7778,
+      0.6667,
+      1.6667,
+      0.1111,
+      0.6667,
+      2.0,
+      0.0,
+      0.6667
+     ]
     },
     "04-P11": {
      "versioni": [
@@ -379,7 +415,19 @@
        "FIS": "condizionato",
        "UE": "condizionato"
       }
-     }
+     },
+     "per_valore": [
+      1.8889,
+      0.8889,
+      0.0,
+      1.3333,
+      0.6667,
+      0.6667,
+      0.3333,
+      1.8889,
+      1.0,
+      0.5556
+     ]
     },
     "04-P10": {
      "versioni": [
@@ -475,7 +523,19 @@
        "FIS": "condizionato",
        "UE": "condizionato"
       }
-     }
+     },
+     "per_valore": [
+      1.6667,
+      1.0,
+      0.0,
+      1.6667,
+      0.3333,
+      0.8889,
+      0.2222,
+      1.8889,
+      0.0,
+      0.6667
+     ]
     },
     "04-P2": {
      "versioni": [
@@ -555,7 +615,19 @@
        "FIS": "compatibile",
        "UE": "condizionato"
       }
-     }
+     },
+     "per_valore": [
+      1.5556,
+      0.4444,
+      0.0,
+      1.6667,
+      0.3333,
+      0.4444,
+      0.6667,
+      1.7778,
+      0.0,
+      0.2222
+     ]
     }
    },
    "valori": {
@@ -907,6 +979,14 @@
    "regole": {
     "linee_rosse": [],
     "non_verificate": []
+   },
+   "previsione": {
+    "esito": "in_attesa",
+    "valore": null,
+    "ultimo_periodo": "2024-2025",
+    "ultimo_valore": 38807.0,
+    "base_coincide": true,
+    "brier": null
    }
   }
  }

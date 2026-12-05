@@ -146,6 +146,24 @@ problemi:
         chi: "analisi"
         motivo: "Non proposta: andrebbe anche a chi non ne ha bisogno. Il contributo è per i borsisti senza posto letto, e la detrazione per i redditi alti scende (copertura SF32)."
     coperture_legate: ["SF32"]
+    previsione:
+      testo: "Gli alloggi assegnati dagli enti per il diritto allo studio saliranno ad almeno 42.000 nell'anno accademico 2029/30 (erano 38.807 nel 2024/25)."
+      serie: "dati/serie/05e_dsu_serie.csv"
+      colonna: "alloggi_assegnati"
+      periodo_colonna: "anno_accademico"
+      base: {periodo: "2024-2025", valore: 38807}
+      condizione: ">="
+      soglia: 42000
+      periodo: "2029-2030"
+      primo_controllo: "2027-06-30"
+      probabilita: 0.5
+      autore: "analisi (agente AI), da confermare da una persona"
+      condizionata_a: "05-C4 almeno in versione essenziale e 04-P11 in versione piena, come nel programma intermedio"
+      perche:
+        - "In dieci anni gli alloggi assegnati sono rimasti tra 32.000 e 39.000, mentre le domande sono salite da 66.000 a 105.000: senza un cambiamento la serie resta piatta."
+        - "Nel programma 05-C4 finanzia residenze su immobili pubblici dismessi (1 mld in 10 anni nella versione essenziale) e 04-P11 vincola per 15 anni i posti letto PNRR a canone ridotto."
+        - "Dei 63.200 posti del Piano housing PNRR solo 894 sono gestiti dagli enti per il diritto allo studio: l'effetto sugli alloggi assegnati è incerto, per questo la probabilità è del 50%."
+      ipotesi_da_verificare: "Il costo di un posto letto ricavato da un immobile pubblico non è ancora stimato con una fonte: se è più alto del previsto, la soglia va rivista."
     scelte_persona:
       - data: "2026-11-30"
         testo: "Nel giro sulla casa chi guida il progetto ha scelto un contributo nazionale all'affitto pagato dall'INPS a chi ha poco, che cresce con la copertura (prima per chi paga oltre il 50% del reddito, poi oltre il 40%), e per i giovani di puntare sull'affitto. Per questo 04-P10 è nel programma in versione essenziale."

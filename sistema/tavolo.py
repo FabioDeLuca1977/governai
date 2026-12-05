@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import itertools
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -108,6 +109,106 @@ def giuridico(conf: pd.DataFrame, pid: str) -> dict:
     return {"esito": peggiore, "ambiti": amb}
 
 
+def controlla_previsione(pv: dict) -> dict:
+    """Confronta la previsione con la serie: in attesa finché non c'è il dato del periodo, poi rispettata o mancata."""
+    t = pd.read_csv(RADICE / pv["serie"], dtype=str)
+    pc, col = pv["periodo_colonna"], pv["colonna"]
+    t = t.sort_values(pc)
+    ultimo_p, ultimo_v = str(t[pc].iloc[-1]), float(t[col].iloc[-1])
+    base = t[t[pc] == str(pv["base"]["periodo"])]
+    base_ok = not base.empty and abs(float(base[col].iloc[0]) - float(pv["base"]["valore"])) < 0.5
+    riga = t[t[pc] == str(pv["periodo"])]
+    op = {">=": lambda x, s: x >= s, "<=": lambda x, s: x <= s, ">": lambda x, s: x > s, "<": lambda x, s: x < s}[pv["condizione"]]
+    if riga.empty:
+        esito, valore = "in_attesa", None
+    else:
+        valore = float(riga[col].iloc[0])
+        esito = "rispettata" if op(valore, float(pv["soglia"])) else "mancata"
+    brier = None if esito == "in_attesa" else round((float(pv["probabilita"]) - (1.0 if esito == "rispettata" else 0.0)) ** 2, 3)
+    return {"esito": esito, "valore": valore, "ultimo_periodo": ultimo_p, "ultimo_valore": ultimo_v,
+            "base_coincide": base_ok, "brier": brier}
+
+
+
+def it(x: float, d: int = 0) -> str:
+    """Numero all'italiana: punto per le migliaia, virgola per i decimali."""
+    return f"{x:,.{d}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def accenti(s: str) -> str:
+    return re.sub(r"([aeiou])'(?=[\s,.;:)]|$)", lambda m: {"a": "à", "e": "è", "i": "ì", "o": "ò", "u": "ù"}[m.group(1)], s)
+
+
+def _versioni(m: dict) -> str:
+    return ", ".join(f"{p} {NOMI_VAR[v].lower()}" for p, v in m.items() if v != "NULLA") or "nessuna"
+
+
+NOMI_VAR = {"PIENA": "Piena", "ESSENZIALE": "Essenziale", "PILOTA": "Pilota", "ZERO": "Solo regole", "NULLA": "Non fare nulla"}
+ESITI_GIUR = {"compatibile": "compatibile", "condizionato": "compatibile con condizioni",
+              "richiede_notifica": "serve una notifica all'UE o un'intesa con le Regioni",
+              "incompatibile": "incompatibile", "non_verificato": "non ancora verificata"}
+
+
+def scrivi_scheda(pb: dict, r: dict, titoli: dict, var: pd.DataFrame, n: int) -> None:
+    """Scheda di decisione (design/06, § 3.4) con i pesi del programma: tavolo/schede/<id>.md."""
+    V, K = r["valori"], r["valori"]["carta"]
+    props = list(V["programma"])
+    d0 = pb["dati"]["principale"]
+    righe = [f"# Scheda di decisione: {pb['titolo']}", "",
+             f"*Scritta in automatico da `sistema/tavolo.py` con i pesi del programma (pesi uguali tra i valori e "
+             f"{it(n)} combinazioni di pesi diverse). Le scelte politiche sono di una persona e sono scritte come tali.*", "",
+             "## 1. Il problema", "", pb["frase"], "",
+             f"Dato principale: {d0['testo']}: **{it(d0['valore'])}** ({d0['periodo']}; {d0['fonte']}; `{d0['serie']}`).", "",
+             "## 2. Le opzioni considerate", ""]
+    for o in pb["opzioni"]:
+        p = o["proposta"]
+        vv = ", ".join(f"{NOMI_VAR[x['variante']].lower()} ({it(x['costo'], 2)} mld)" for x in r["opzioni"][p]["versioni"])
+        righe.append(f"- **{p}** {accenti(titoli.get(p, '').split(':')[0])}. Sul problema: {o['parte']} Versioni: {vv}.")
+    righe += ["", "Strade scartate:"] + [f"- {s['titolo']}: {s['motivo']} ({'scelta di una persona' if s.get('chi') == 'persona' else 'valutazione dell’analisi'})" for s in pb.get("scartate", [])]
+    righe += ["", "## 3. I criteri, nell'ordine in cui sono stati applicati", "",
+              f"1. Linee rosse: {'superate da ' + ', '.join(r['regole']['linee_rosse']) if r['regole']['linee_rosse'] else 'nessuna proposta le supera'}.",
+              "2. Costituzione e regole europee: " + "; ".join(f"{p} {ESITI_GIUR[r['opzioni'][p]['giuridico']['esito']]}" for p in props) + ".",
+              f"3. Conti senza deficit: si confrontano combinazioni che costano al massimo {it(V['budget'], 2)} mld l'anno, la spesa del programma.",
+              f"4. Prima il nucleo robusto: {', '.join(V['nucleo'])} almeno in versione essenziale, se i soldi bastano.",
+              "5. Valori: pesi uguali tra i 10 valori della Carta, con i punteggi di tre valutatori AI indipendenti.", "",
+              "## 4. Perché questa opzione", "",
+              f"**Decisione del programma:** {_versioni(V['programma'])}. Costo: {it(V['budget'], 2)} mld l'anno, senza deficit.", ""]
+    nuc = sum(1 for p in V["nucleo"] if V["programma"][p] in ("PIENA", "ESSENZIALE"))
+    righe += [f"- Proposte del nucleo robusto almeno in versione essenziale: {nuc} su {len(V['nucleo'])}.",
+              f"- Beneficio sui valori con pesi uguali: {it(V['beneficio_programma'], 2)}, contro {it(K['beneficio_migliore'], 2)} della combinazione migliore con la stessa spesa.",
+              f"- La combinazione del programma è la migliore nel {K['vince_programma']:.0%} delle combinazioni di pesi."]
+    if not K["coincide"]:
+        righe += ["", f"**Deroga dichiarata.** Con la stessa spesa il calcolo sceglierebbe: {_versioni(K['migliore_pesi_uguali'])}. "
+                  "La differenza viene dalle scelte di una persona:", ""]
+        righe += [f"- {s['data']}: {s['testo']}" for s in pb.get("scelte_persona", [])]
+    righe += ["", "## 5. A che cosa si rinuncia", ""]
+    fuori = [p for p in props if V["programma"][p] in ("ZERO", "NULLA")]
+    elenco_fuori = ", ".join(f"{p} ({NOMI_VAR[V['programma'][p]].lower()})" for p in fuori)
+    righe += [f"- Restano solo con le regole o fuori: {elenco_fuori}."]
+    for p in fuori:
+        o = next(x for x in pb["opzioni"] if x["proposta"] == p)
+        righe.append(f"  - {p}: {o['parte']}")
+    fondi = sorted({str(x.fondo_id) for x in var.itertuples()
+                    if x.proposta_id in props and x.variante == V["programma"].get(x.proposta_id) and str(x.fondo_id) != "nan"})
+    righe += [f"- Chi paga: le versioni scelte prelevano da {', '.join(fondi)} (spese fiscali ridotte e risorse riallocate, secondo il menu delle coperture)."]
+    righe += [f"- Con più soldi si aggiungerebbe: " + "; ".join(f"+{it(x['extra'], 2)} mld → {_versioni(x['versioni'])}" for x in K["piu_soldi"][:2]) + "."]
+    righe += ["", "## 6. Che cosa non sappiamo", ""] + [f"- {x}" for x in pb.get("non_sappiamo", [])]
+    righe += ["", "## 7. Chi ha fatto che cosa", "",
+              "- **La macchina** (`sistema/tavolo.py`): controllo dei numeri con le serie, confronto, solidità, sensibilità, questa scheda.",
+              "- **Agenti AI**: tre valutatori indipendenti per i punteggi sui valori; un agente per il controllo giuridico; l'analisi che ha scritto la previsione.",
+              "- **Una persona**, chi guida il progetto: le scelte politiche al punto 4."]
+    pv = pb.get("previsione")
+    if pv:
+        e = r["previsione"]
+        righe += ["", "## 8. La previsione", "", f"{pv['testo']} Probabilità: {pv['probabilita']:.0%}. Autore: {pv['autore']}.",
+                  f"Condizionata a: {pv['condizionata_a']}. Primo controllo: {pv['primo_controllo']}. "
+                  f"Stato: {e['esito'].replace('_', ' ')} (ultimo dato {it(e['ultimo_valore'])}, {e['ultimo_periodo']}).", ""]
+        righe += [f"- {x}" for x in pv.get("perche", [])] + [f"- Ipotesi da verificare: {pv['ipotesi_da_verificare']}"]
+    cartella = RADICE / "tavolo" / "schede"
+    cartella.mkdir(exist_ok=True)
+    (cartella / f"{pb['id']}.md").write_text("\n".join(righe) + "\n", encoding="utf-8")
+
+
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
@@ -125,6 +226,7 @@ def main() -> int:
     menu = pd.read_csv(RADICE / "programma" / "coperture_menu.csv").set_index("misura_id")
     conf = pd.read_csv(RADICE / "giuridico" / "conformita.csv", dtype=str).fillna("")
     esito = pd.read_csv(RADICE / "motore" / "esito_proposte.csv").set_index("proposta_id")
+    titoli = pd.read_csv(RADICE / "motore" / "proposte.csv").set_index("proposta_id").titolo.to_dict()
     obiettivi = {o["id"]: o for o in yaml.safe_load((RADICE / "apprendimento" / "obiettivi.yaml").read_text(encoding="utf-8"))["obiettivi"]}
 
     S, _, valutatori, ids = decidi.carica_panel()
@@ -180,6 +282,8 @@ def main() -> int:
         Umed = S[:, idx].mean(0)  # P×V×H, media dei valutatori
         per_valore = np.array([(Umed[j] @ H3) * fattori[idx][j] for j in range(len(props))])  # P×V
         u_ug = per_valore @ (np.ones(V) / V)
+        for j, p in enumerate(props):
+            r["opzioni"][p]["per_valore"] = [round(float(x), 4) for x in per_valore[j]]
         nomi = lambda m: {p: scelte_var[j][combo[m][j]]["variante"] for j, p in enumerate(props)}  # noqa: E731
 
         def analizza(premio: np.ndarray) -> dict:
@@ -252,7 +356,10 @@ def main() -> int:
                        "non_verificate": [p for p in props if r["opzioni"][p]["giuridico"]["esito"] == "non_verificato"]}
         avvisi += sum(1 for x in r["dati"].values() if x["esito"] != "ok")
         avvisi += sum(1 for x in r["obiettivi"] if x["esito"] not in ("ok",))
+        if pb.get("previsione"):
+            r["previsione"] = controlla_previsione(pb["previsione"])
         out["problemi"][pb["id"]] = r
+        scrivi_scheda(pb, r, titoli, var, a.n)
         for chiave in ("carta", "solo_valori"):
             v = r["valori"][chiave]
             print(f"{pb['id']} [{chiave}]: spesa {r['valori']['budget']} mld; il programma vince nel "
