@@ -5,8 +5,8 @@
 | Anno | Spesa | di cui risorse generali | Gettito risorse generali | Saldo risorse generali (prudente) | Saldo (favorevole) | Coesione 2021-27 | Da rifinanziare dopo il 2029 |
 |---|---|---|---|---|---|---|---|
 | 2027 | 1,94 | 1,17 | 0,03 | **−1,14** | 0,03 | 0,74 | 0,00 |
-| 2028 | 4,13 | 2,65 | 1,20 | **−1,46** | −0,78 | 1,40 | 0,00 |
-| 2029 | 4,84 | 3,24 | 1,87 | **−1,37** | −0,41 | 1,49 | 0,00 |
+| 2028 | 4,10 | 2,65 | 1,20 | **−1,46** | −0,78 | 1,37 | 0,00 |
+| 2029 | 4,81 | 3,24 | 1,87 | **−1,37** | −0,41 | 1,46 | 0,00 |
 | 2030 | 3,39 | 3,28 | 2,83 | **−0,45** | −0,30 | 0,00 | 0,08 |
 | 2031 | 3,39 | 3,28 | 2,98 | **−0,30** | −0,15 | 0,00 | 0,08 |
 | 2032 | 3,39 | 3,28 | 3,13 | **−0,15** | −0,00 | 0,00 | 0,08 |
@@ -26,7 +26,7 @@ Ogni anno la spesa sulle risorse generali non supera il gettito dell'anno (ipote
 
 | Anno | Spesa prevista sulle risorse generali | Spesa avviata | Rinviata | di cui nucleo | Riforme a costo quasi zero | Nucleo e primo gruppo | Altre misure |
 |---|---|---|---|---|---|---|---|
-| 2027 | 1,17 | 0,03 | 1,14 | 1,07 | 24% | 0% | 100% |
+| 2027 | 1,17 | 0,03 | 1,14 | 1,08 | 24% | 0% | 100% |
 | 2028 | 2,65 | 1,16 | 1,49 | 1,49 | 100% | 38% | 100% |
 | 2029 | 3,24 | 1,83 | 1,41 | 1,41 | 100% | 53% | 100% |
 | 2030 | 3,28 | 2,77 | 0,51 | 0,51 | 100% | 83% | 100% |
@@ -36,4 +36,4 @@ Ogni anno la spesa sulle risorse generali non supera il gettito dell'anno (ipote
 | 2034 | 3,28 | 3,22 | 0,06 | 0,06 | 100% | 98% | 100% |
 | 2035 | 3,28 | 3,22 | 0,06 | 0,06 | 100% | 98% | 100% |
 
-In tutto slittano 5,30 mld di spesa negli anni di passaggio, di cui 5,23 del nucleo robusto; sulla coesione slittano 0,00 mld di spese una tantum oltre la capienza.
+In tutto slittano 5,30 mld di spesa negli anni di passaggio, di cui 5,24 del nucleo robusto; sulla coesione slittano 0,00 mld di spese una tantum oltre la capienza.

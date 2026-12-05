@@ -1,0 +1,22 @@
+regione,nuts2,spesa_lorda_conv_mln,ticket_fisso_mln,differenza_generico_mln,popolazione_2025,ticket_fisso_pro_capite,differenza_generico_pro_capite,compartecipazione_pro_capite,differenza_generico_pc_spesa_lorda,applica_ticket_fisso,macroarea,costo_media_2024_2025
+Piemonte,ITC1,645.3,0.6,55.8,4251868,0.14,13.12,13.26,8.6,False,Nord,1.05
+Valle d'Aosta,ITC2,17.8,1.4,1.6,122532,11.43,13.06,24.490000000000002,9.0,True,Nord,1.4
+Lombardia,ITC4,1894.7,142.1,138.1,10033918,14.16,13.76,27.92,7.3,True,Nord,0.95
+Bolzano,ITH1,61.8,5.0,6.2,539679,9.26,11.49,20.75,10.0,True,Nord,0.15
+Trento,ITH2,80.1,0.2,6.9,546573,0.37,12.62,12.989999999999998,8.6,False,Nord,0.25
+Veneto,ITH3,676.7,61.2,66.9,4853472,12.61,13.78,26.39,9.9,True,Nord,0.8
+Friuli-Venezia Giulia,ITH4,189.9,0.0,17.4,1193284,0.0,14.58,14.58,9.2,False,Nord,1.05
+Liguria,ITC3,243.1,21.3,23.7,1510143,14.1,15.69,29.79,9.7,True,Nord,0.6
+Emilia-Romagna,ITH5,615.8,32.4,63.8,4461998,7.26,14.3,21.560000000000002,10.4,True,Nord,0.3
+Toscana,ITI1,530.6,0.4,49.0,3657716,0.11,13.4,13.51,9.2,False,Centro,1.7
+Umbria,ITI2,138.5,0.1,15.9,851473,0.12,18.67,18.790000000000003,11.5,False,Centro,1.7
+Marche,ITI3,265.6,0.2,29.0,1480545,0.14,19.59,19.73,10.9,False,Centro,0.45
+Lazio,ITI4,1018.6,17.0,136.7,5709178,2.98,23.94,26.92,13.4,True,Centro,1.3
+Abruzzo,ITF1,240.8,6.1,26.4,1269118,4.81,20.8,25.61,11.0,True,Sud e Isole,1.4
+Molise,ITF2,57.2,3.0,6.7,287814,10.42,23.28,33.7,11.7,True,Sud e Isole,0.65
+Campania,ITF3,1049.8,80.5,127.6,5582337,14.42,22.86,37.28,12.2,True,Sud e Isole,1.75
+Puglia,ITF4,732.8,44.8,82.2,3877395,11.55,21.2,32.75,11.2,True,Sud e Isole,2.9
+Basilicata,ITF5,108.2,0.1,13.0,530004,0.19,24.53,24.720000000000002,12.0,False,Sud e Isole,1.0
+Calabria,ITF6,368.0,14.1,43.3,1834646,7.69,23.6,31.290000000000003,11.8,True,Sud e Isole,1.4
+Sicilia,ITG1,832.9,50.2,105.6,4787390,10.49,22.06,32.55,12.7,True,Sud e Isole,1.95
+Sardegna,ITG2,295.7,0.2,27.8,1562381,0.13,17.79,17.919999999999998,9.4,False,Sud e Isole,2.65

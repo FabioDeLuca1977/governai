@@ -623,3 +623,175 @@ Costi stimati da GovernAI: squadre Agenas per i piani di recupero 0,01-0,02; rim
 | Saldo di mobilità del Mezzogiorno | −982 milioni (2025, Agenas da sintesi pubblicata) | −800 milioni | −700 milioni |
 
 **Rischi e mitigazione.** Distanze più lunghe per chi abita nelle aree interne: viaggio rimborsato, diagnosi e controlli restano vicino a casa, eccezioni per le urgenze, le isole minori e le aree lontane dai centri (articolo 3), 18 mesi di transizione. Tensione con le Regioni: potere sostitutivo solo sulla funzione e solo dopo un piano fallito; soglie fissate d'intesa. Le Regioni che oggi attraggono pazienti perdono entrate: rientro graduale in tre anni e gemellaggi pagati. Dati collegati a istruzione e ISEE: collegamento fatto solo dall'ISTAT con codici pseudonimi, pubblicazione aggregata, regolamento, valutazione d'impatto e parere del Garante. *Controllo giuridico del 29 novembre 2026: serve l'intesa con le Regioni per gli standard ospedalieri e i LEA (COS «richiede intesa»), FIS e UE condizionati (la versione essenziale, senza collegamento di dati, è compatibile con il diritto UE); le correzioni indispensabili sono recepite.*
+
+---
+
+## 06-C13 — Prevenzione che arriva a casa e farmaci che costano meno: screening e vaccini con chiamata attiva, colloquio di prevenzione, generico di base, ticket per reddito
+
+*Aggiunta il 5 dicembre 2026 dopo il secondo giro sull'equità della sanità (`benchmark/sanita2_equita.md`, con `benchmark/sanita2_spesa.md`, `sanita2_prevenzione.md`; dati `dati/serie/06e_*`, `06f_*`). Scelte politiche di chi guida il progetto: il generico diventa la scelta di base e il ticket fisso regionale sui farmaci si abolisce per chi ha un ISEE sotto 25.000 euro, dentro il tetto annuo di 06-C11; la detrazione sanitaria non vale più per i farmaci da banco e per il sovrapprezzo della marca (nuova copertura SF31). Completa 06-C6 «Dividendo della prevenzione», 06-C11 «Sanità alla pari» e 06-C12 «Carta della qualità».*
+
+**Problema in un dato.**
+- **Spesa di tasca propria.** Nel 2025 gli italiani hanno pagato di tasca propria 42,4 miliardi, il 22,3% della spesa sanitaria, contro il 15,1% nella UE e il 10,3% in Francia. I farmaci pagati dai cittadini valgono 10,7 miliardi, il 22% in più dal 2019 (ISTAT, Eurostat, AIFA).
+- **La marca costa.** Scegliere la marca invece del generico costa alle famiglie 1,04 miliardi l'anno: 22,35 euro a testa al Sud, 13,73 al Nord. Il Sud usa la metà dei generici del Nord. Con la marca, il ticket fisso regionale costa 37 euro l'anno a un abitante della Campania e 13 a uno di Trento (AIFA OsMed).
+- **Chi rinuncia.** Rinuncia ai farmaci per motivi economici il 9,5% del quinto più povero e il 3,6% del più ricco (Eurostat, 2019, ultimo dato).
+- **Screening.** In Calabria resta senza mammografia nei tempi il 52% delle donne, nelle regioni migliori il 10-14%. Senza test per il tumore del colon-retto resta l'86% delle persone in Calabria e il 77% in Puglia. Chi non riceve né la lettera né il consiglio del medico fa il test solo nel 5% dei casi (ISS PASSI, ONS).
+- **Vaccini.** L'antinfluenzale raggiunge il 52,5% degli over 65, contro un obiettivo del 75%. La vaccinazione HPV completa arriva al 51% delle ragazze e al 45% dei ragazzi (Ministero della salute, dati di stampa da verificare).
+- **Istruzione e salute.** Tra 30 e 69 anni chi ha al massimo la licenza media muore 1,83 volte più dei laureati, contro 1,61 nel 2019. È sedentario il 49,8% di chi ha poca istruzione e il 15% dei laureati (ISTAT, PASSI).
+
+**Soluzione.** Cinque interventi: screening che arriva a casa, vaccini con chiamata attiva, un colloquio di prevenzione nelle età chiave, farmaci che costano meno a chi ha poco, la spesa di tasca propria in chiaro.
+1. **Screening che arriva a casa.**
+   - Il test per il tumore del colon-retto arriva a casa o in farmacia, con l'invito della Regione e il richiamo del medico di base.
+   - Le fasce d'età seguono le raccomandazioni europee: mammografia da 45 a 74 anni, colon-retto da 50 a 74, test HPV per la cervice. Entrano nei livelli essenziali con un decreto d'intesa con le Regioni e con i fondi corrispondenti.
+   - I test fatti fuori dal programma pubblico, anche dai privati, entrano nel fascicolo sanitario, così chi è già controllato non riceve inviti inutili e chi non lo è viene cercato. Ognuno può oscurarli.
+2. **Vaccini con chiamata attiva.** Medici di base e farmacie chiamano gli over 65 per l'antinfluenzale; il vaccino HPV si offre a scuola a 12 anni.
+3. **Un colloquio di prevenzione a 45, 60 e 70 anni.**
+   - Nelle Case della Comunità, come in Francia: rischi, screening, vaccini, fumo, alcol, movimento.
+   - Chi vuole smettere di fumare riceve un percorso gratuito; l'attività fisica si può prescrivere.
+4. **Farmaci che costano meno a chi ha poco.**
+   - Il farmacista consegna il generico, salvo richiesta contraria del paziente o motivazione del medico, come la legge già prevede, e avvisa per iscritto di quanto costa in più la marca.
+   - Il ticket fisso regionale sui farmaci si abolisce per chi ha un ISEE sotto i 25.000 euro; lo Stato compensa le Regioni per il ticket che non incassano.
+   - I farmaci di fascia C essenziali per i malati cronici, scelti dall'AIFA con criteri pubblici, diventano gratuiti per chi ha un ISEE basso.
+5. **La spesa di tasca propria in chiaro.**
+   - Nel fascicolo sanitario ognuno vede quanto ha speso di tasca propria nell'anno; chi non vuole può opporsi.
+   - Ogni Regione pubblica la sua spesa per la prevenzione, che deve arrivare al 5% previsto dai livelli essenziali.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi | 0,05 / 0,45 / 0,60 → 0,60 (2029) | 1 | SPESE_FISCALI 0,28 (SF31); RIALLOCAZIONE 0,32 |
+| ESSENZIALE | Screening, vaccini, generico di base e spesa in chiaro come la piena; ticket fisso abolito solo per ISEE sotto 15.000 euro; senza colloquio di prevenzione e senza fascia C gratuita | 0,03 / 0,20 / 0,25 → 0,25 (2029) | 0,55 | SPESE_FISCALI 0,20 (SF31); RIALLOCAZIONE 0,05 |
+| **ZERO** | Solo regole: generico di base, fasce d'età europee e registro dei test fuori programma, spesa per prevenzione pubblicata e vincolata, spesa di tasca propria nel fascicolo | 0,01 / 0,01 / 0,01 → 0,01 | 0,3 | RIALLOCAZIONE 0,01 |
+
+**Costi stimati da GovernAI:**
+- screening che arriva a casa e fasce d'età europee: circa 0,12 miliardi l'anno, due terzi nel Mezzogiorno;
+- vaccini con chiamata attiva: 0,04-0,06 miliardi;
+- colloquio di prevenzione e percorsi per smettere di fumare: 0,10-0,15 miliardi;
+- ticket fisso abolito per ISEE sotto 25.000 euro: 0,12-0,19 miliardi (abolirlo per tutti costerebbe 0,48);
+- fascia C essenziale gratuita: 0,08-0,20 miliardi;
+- generico di base: nessun costo pubblico; le famiglie risparmiano 0,3-0,5 miliardi l'anno.
+
+Una parte degli interventi di prevenzione si coordina con il fondo di 06-C6, se adottato, senza contarla due volte.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, secondo comma, e 32 della Costituzione, la presente legge riduce le differenze territoriali e sociali nella prevenzione e la spesa sanitaria di tasca propria delle famiglie con meno risorse.
+>
+> **Art. 2 (Screening).** 1. Con decreto del Presidente del Consiglio dei ministri di aggiornamento dei livelli essenziali di assistenza, adottato ai sensi dell'articolo 1, comma 554, della legge 28 dicembre 2015, n. 208, previa intesa in Conferenza Stato-Regioni, i programmi di screening oncologico organizzato inclusi nei livelli essenziali di assistenza sono adeguati alle fasce di età raccomandate dal Consiglio dell'Unione europea; il livello del finanziamento del Servizio sanitario nazionale è incrementato dei relativi oneri. 2. Le Regioni assicurano l'invito attivo, la consegna del test per lo screening del colon-retto a domicilio o tramite le farmacie e il richiamo da parte del medico di medicina generale. 3. Le strutture sanitarie, anche private non accreditate, trasmettono al fascicolo sanitario elettronico di cui all'articolo 12 del decreto-legge 18 ottobre 2012, n. 179, gli esiti dei test di screening eseguiti al di fuori dei programmi organizzati, che sono utilizzati ai fini della chiamata; resta fermo il diritto dell'assistito all'oscuramento dei dati.
+>
+> **Art. 3 (Vaccinazioni e prevenzione).** 1. Le Regioni organizzano la chiamata attiva degli assistiti con più di 65 anni per la vaccinazione antinfluenzale, anche attraverso i medici di medicina generale e le farmacie, e l'offerta della vaccinazione contro l'HPV nelle scuole. 2. [PIENA] Nelle Case della Comunità è offerto un colloquio di prevenzione a 45, 60 e 70 anni, con l'accesso gratuito ai percorsi per smettere di fumare e la prescrizione dell'attività fisica.
+>
+> **Art. 4 (Farmaci).** 1. All'articolo 11, comma 12, del decreto-legge 24 gennaio 2012, n. 1, è aggiunto il seguente periodo: "Il farmacista, prima di dispensare un medicinale di prezzo superiore a quello dell'equivalente di prezzo più basso richiesto dall'assistito, lo informa per iscritto della differenza di prezzo a suo carico." 2. Per gli assistiti con ISEE non superiore a [PIENA: 25.000; ESSENZIALE: 15.000] euro non si applicano le quote fisse di compartecipazione sui medicinali disposte dalle Regioni ai sensi dell'articolo 4 del decreto-legge 18 settembre 2001, n. 347. Il minor gettito è compensato alle Regioni con una quota del finanziamento del Servizio sanitario nazionale ripartita d'intesa in Conferenza Stato-Regioni; per le Regioni in piano di rientro la compensazione sostituisce le misure corrispondenti del piano. 3. [PIENA] Sono a carico del Servizio sanitario nazionale, per gli assistiti con patologie croniche e ISEE basso, i medicinali di fascia C individuati come essenziali dall'AIFA.
+>
+> **Art. 5 (Trasparenza).** 1. Il fascicolo sanitario elettronico riporta ogni anno all'assistito, in forma aggregata per tipo di prestazione, la spesa sanitaria sostenuta di tasca propria risultante dal Sistema tessera sanitaria, salvo che l'assistito si sia opposto alla trasmissione dei dati di spesa; le modalità sono stabilite con decreto del Ministro dell'economia e delle finanze, di concerto con il Ministro della salute, sentito il Garante per la protezione dei dati personali. 2. Le Regioni pubblicano ogni anno la spesa per la prevenzione collettiva e la sua quota sul finanziamento, che non può essere inferiore a quella prevista dai livelli essenziali.
+>
+> **Art. 6 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 0,05 miliardi per il 2027, 0,45 miliardi per il 2028 e 0,60 miliardi annui dal 2029] si provvede per 0,28 miliardi annui con le maggiori entrate derivanti dalla modifica dell'articolo 15, comma 1, lettera c), del testo unico delle imposte sui redditi disposta dall'articolo 7 della presente legge (misura SF31) e per la quota restante mediante riduzione delle autorizzazioni di spesa indicate, per capitolo e per anno, nell'allegato.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; intesa sulle fasce d'età degli screening; piano di consegna dei test con le farmacie; regola del generico di base | Ministero della salute, AIFA, Regioni, farmacie |
+| 12 mesi | Inviti e test a domicilio nelle regioni con l'adesione più bassa; chiamata attiva per l'antinfluenzale; ticket fisso abolito per ISEE basso; spesa di tasca propria nel fascicolo | Regioni, ASL, medici di base, Sistema tessera sanitaria |
+| Fine legislatura | Valutazione: adesione agli screening per regione e istruzione, coperture vaccinali, spesa di tasca propria per farmaci, divario di mortalità per istruzione | ISS, ISTAT, AIFA, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Persone senza test per il colon-retto in Calabria | 86% (PASSI 2019-2023) | 70% | 55% |
+| Antinfluenzale negli over 65 | 52,5% (2024/25) | 62% | 75% |
+| Quota di generici sulla spesa farmaceutica al Sud | 23% (2025) | 32% | 40% |
+| Rinuncia ai farmaci per motivi economici nel quinto più povero | 9,5% (2019) | 7% | 5% |
+
+**Rischi e mitigazione.**
+- **Pazienti abituati alla marca:** possono chiederla e pagare la differenza, come oggi; il medico può motivare la marca per ragioni cliniche.
+- **Inviti a chi è già controllato:** i test fatti fuori programma entrano nel registro.
+- **Regioni che non spendono per la prevenzione:** la spesa si pubblica ed è vincolata alla quota dei livelli essenziali.
+- **Meno detrazioni:** si tolgono solo per i farmaci da banco e per il sovrapprezzo della marca; restano per tutte le altre spese sanitarie.
+*Controllo giuridico del 5 dicembre 2026: compatibile con condizioni; servono l'intesa con le Regioni e un decreto sui livelli essenziali finanziato per le nuove fasce degli screening. I test dei privati entrano nel fascicolo con il diritto di oscurarli. Il generico di base esiste già per legge: si aggiunge l'avviso scritto sul prezzo. Lo Stato compensa le Regioni per i ticket aboliti; la spesa di tasca propria nel fascicolo richiede una base di legge, il diritto di opporsi e il parere del Garante. La copertura SF31 conta 0,28 miliardi, perché le persone con disabilità e i malati cronici gravi conservano la detrazione. Le correzioni sono recepite.*
+
+---
+
+## 06-C14 — Mente, dipendenze e cura: la psicoterapia come diritto, una rete per i ragazzi in crisi, il gioco che paga le cure, sollievo per chi assiste
+
+*Aggiunta il 5 dicembre 2026 dopo il secondo giro sull'equità della sanità (`benchmark/sanita2_equita.md`, con `benchmark/sanita2_cura.md`; dati `dati/serie/06g_*`). Scelte politiche di chi guida il progetto: la psicoterapia breve entra nei livelli essenziali al posto del bonus psicologo; un contributo di scopo dell'1,5% sulle perdite al gioco (nuova copertura AS06) e limiti di perdita obbligatori online. Completa 06-C4 «Budget di cura per la non autosufficienza», 06-C5 «Salute mentale al 5%» e 06-C9 (equipe nelle scuole), senza ripeterle.*
+
+**Problema in un dato.**
+- **Ragazzi in crisi.** Gli accessi in pronto soccorso di minori per disturbi psichici sono passati da 62.174 nel 2022 a 74.806 nel 2024 (+20%); i giovani tra 18 e 24 anni sono altri 66.120. I posti di neuropsichiatria infantile sono 403 e non esiste un flusso nazionale di dati (Ministero della salute, SINPIA).
+- **Bonus psicologo.** Nel 2024 i fondi bastavano per meno del 4% delle 400.505 domande. Al Sud passava solo chi aveva un ISEE sotto i 2.000 euro, a Bolzano fino a 14.871. Dal 2028 il fondo è di 8 milioni l'anno (INPS).
+- **Dipendenze.** I servizi per le dipendenze seguono 131.000 persone per droghe e 65.000 per alcol, con 6.198 addetti; è in cura solo l'8% di chi beve in modo dannoso. I giocatori perdono 21,5 miliardi l'anno, lo Stato ne incassa 11,6 e per curare il gioco patologico vanno circa 32 milioni (Relazione al Parlamento, ADM, ISS).
+- **Non autosufficienza.** Tra gli anziani con limitazioni gravi non ha aiuto sufficiente il 51% del quinto più povero e il 38% del più ricco. I posti residenziali vanno da 42,5 ogni 1.000 over 65 a Bolzano a 1,2 in Sicilia. Circa 4 milioni di persone assistono un familiare per almeno 20 ore a settimana (ISTAT, Annuario SSN).
+- **Margini.** Un detenuto su tre è tossicodipendente e 872 persone aspettano un posto nelle residenze per le misure di sicurezza (dato di fonte secondaria); il 26% delle persone senza dimora non ha né tessera sanitaria né codice per gli stranieri irregolari (ISTAT).
+
+**Soluzione.** Cinque interventi: la psicoterapia come diritto, una rete per i ragazzi in crisi, il gioco che paga le cure, sollievo e visite a casa per gli anziani e chi li assiste, cura in carcere e in strada.
+1. **La psicoterapia come diritto.**
+   - La psicoterapia breve entra nei livelli essenziali: si prenota con la richiesta del medico di base o del pediatra, come una visita, con il ticket per reddito.
+   - Gli psicologi lavorano nelle Case della Comunità; il bonus psicologo in denaro viene assorbito.
+2. **Una rete per i ragazzi in crisi.**
+   - In ogni Regione un'équipe per le crisi dei minori, centri diurni e più posti di neuropsichiatria infantile, almeno 1 ogni 50.000 minori.
+   - Un flusso nazionale di dati sulla salute mentale dei minori.
+3. **Il gioco che paga le cure.**
+   - Un contributo di scopo dell'1,5% sulle perdite dei giocatori, pagato dai concessionari dall'anno successivo insieme alle altre imposte sul gioco, finanzia i servizi per le dipendenze.
+   - I conti di gioco online hanno un limite di perdita mensile obbligatorio, che il giocatore sceglie all'apertura e può abbassare in ogni momento. La regola si notifica prima alla Commissione europea.
+   - Più personale nei servizi per le dipendenze, anche per alcol e gioco.
+4. **Sollievo e visite a casa.**
+   - Una visita preventiva a casa per gli over 75 che vivono soli, fatta dalle squadre infermieristiche di quartiere (06-C8).
+   - Tre settimane di sollievo l'anno per chi assiste un familiare non autosufficiente, con un posto temporaneo in struttura o un aiuto a casa, come livello essenziale finanziato e deciso d'intesa con le Regioni.
+5. **Cura in carcere e in strada.**
+   - Cure per le dipendenze dentro il carcere e subito dopo l'uscita; un piano con il Ministero della giustizia e le Regioni per svuotare le liste di attesa delle residenze per le misure di sicurezza con servizi sul territorio, e una riforma per legge entro un anno, come chiede la Corte costituzionale.
+   - Medico e ambulatori di strada per le persone senza dimora, anche per gli stranieri senza permesso, come la legge già prevede.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi | 0,05 / 0,60 / 0,80 → 0,80 (2029) | 1 | ACCISE_SALUTE 0,25 (AS06); RIALLOCAZIONE 0,55 |
+| **ESSENZIALE** | Psicoterapia come diritto solo per chi ha meno di 25 anni e per ISEE basso; rete per i ragazzi in crisi; gioco e dipendenze come la piena; sollievo dentro i fondi già previsti per i caregiver; carcere e strada ridotti | 0,03 / 0,35 / 0,45 → 0,45 (2029) | 0,6 | ACCISE_SALUTE 0,25 (AS06); RIALLOCAZIONE 0,20 |
+| ZERO | Solo regole: limiti di perdita obbligatori sui conti di gioco online, flusso nazionale sulla salute mentale dei minori, sollievo per chi assiste dentro i fondi già previsti, misura di chi resta senza cure | 0,01 / 0,01 / 0,01 → 0,01 | 0,3 | RIALLOCAZIONE 0,01 |
+
+**Costi stimati da GovernAI:**
+- psicoterapia nei livelli essenziali: 0,15-0,30 miliardi l'anno nella piena, circa 0,10 nella essenziale;
+- rete per i ragazzi in crisi: 0,13-0,16 miliardi;
+- servizi per le dipendenze: 0,12-0,15 miliardi, pagati dal contributo sul gioco (0,25-0,32);
+- visite a casa per gli over 75 soli: 0,06-0,12 miliardi;
+- sollievo per chi assiste: 0,15-0,30 miliardi, in parte con i 207 milioni già previsti per i caregiver;
+- carcere e strada: 0,08-0,13 miliardi.
+
+Una parte degli interventi sulla salute mentale si finanzia dentro 06-C5, se adottata, senza contarla due volte.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, 32 e 38 della Costituzione, la presente legge garantisce l'accesso alle cure per la salute mentale e le dipendenze e il sostegno alle persone non autosufficienti e a chi le assiste, a partire da chi ha meno risorse.
+>
+> **Art. 2 (Psicoterapia).** Con decreto del Presidente del Consiglio dei ministri di aggiornamento dei livelli essenziali di assistenza, previa intesa in Conferenza Stato-Regioni, la psicoterapia breve [ESSENZIALE: per le persone con meno di venticinque anni e per gli assistiti con ISEE basso] è inclusa tra le prestazioni erogate su prescrizione del medico di medicina generale o del pediatra di libera scelta, con la compartecipazione prevista per le prestazioni specialistiche. Il contributo per le sessioni di psicoterapia di cui all'articolo 1-quater del decreto-legge 30 dicembre 2021, n. 228, è assorbito.
+>
+> **Art. 3 (Minori in crisi).** Le Regioni assicurano un'équipe per le urgenze psichiatriche dei minori, centri diurni e posti di neuropsichiatria infantile secondo lo standard stabilito con decreto del Ministro della salute, previa intesa in Conferenza Stato-Regioni. Il Ministero istituisce un flusso informativo nazionale sulla salute mentale dei minori, con regolamento adottato ai sensi dell'articolo 2-sexies del decreto legislativo 30 giugno 2003, n. 196, sentito il Garante per la protezione dei dati personali.
+>
+> **Art. 4 (Gioco e dipendenze).** 1. Dal primo anno successivo all'entrata in vigore della presente legge è istituito un contributo di scopo pari all'1,5 per cento della raccolta al netto delle vincite dei giochi pubblici, dovuto dai concessionari in aggiunta al prelievo erariale unico e all'imposta unica, versato e accertato con le stesse modalità, e destinato al finanziamento dei servizi per le dipendenze. 2. Al decreto legislativo 25 marzo 2024, n. 41, è previsto che per i conti di gioco a distanza sia obbligatorio un limite di perdita mensile scelto dal giocatore all'apertura, modificabile in diminuzione in ogni momento e in aumento con efficacia differita di sette giorni. La disposizione si applica dopo la procedura di informazione prevista dalla direttiva (UE) 2015/1535.
+>
+> **Art. 5 (Non autosufficienza e caregiver).** 1. Le squadre infermieristiche di comunità offrono una visita preventiva a domicilio alle persone con più di 75 anni che vivono sole. 2. Alle persone che assistono un familiare non autosufficiente spettano fino a tre settimane l'anno di sollievo, con ricovero temporaneo o assistenza domiciliare, come livello essenziale delle prestazioni definito con intesa in Conferenza unificata e finanziato con le risorse dell'articolo 7 e con quelle del fondo di cui all'articolo 1, comma 254, della legge 27 dicembre 2017, n. 205, in coordinamento con il decreto legislativo 15 marzo 2024, n. 29.
+>
+> **Art. 6 (Carcere e strada).** Le aziende sanitarie assicurano la presa in carico delle dipendenze negli istituti penitenziari e la continuità delle cure dopo la scarcerazione, e organizzano ambulatori di strada per le persone senza dimora, aperti anche agli stranieri di cui all'articolo 35 del decreto legislativo 25 luglio 1998, n. 286. Il Ministero della salute e il Ministero della giustizia, d'intesa con la Conferenza Stato-Regioni, adottano un piano per ridurre le liste di attesa nelle residenze per l'esecuzione delle misure di sicurezza con servizi territoriali, e il Governo presenta entro un anno un disegno di legge di riforma della disciplina delle residenze, secondo quanto indicato dalla Corte costituzionale nella sentenza n. 22 del 2022.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 0,05 miliardi per il 2027, 0,60 miliardi per il 2028 e 0,80 miliardi annui dal 2029] si provvede per 0,25 miliardi annui con il contributo dell'articolo 4 e per la quota restante mediante riduzione delle autorizzazioni di spesa indicate, per capitolo e per anno, nell'allegato. Il Ministero dell'economia e delle finanze monitora il gettito del contributo; se è inferiore alle previsioni, si applica l'articolo 17, comma 12, della legge 31 dicembre 2009, n. 196.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; aggiornamento dei livelli essenziali avviato; limiti di perdita online; standard per la neuropsichiatria infantile | Ministero della salute, ADM, Regioni |
+| 12 mesi | Prime prescrizioni di psicoterapia; équipe per i minori in crisi; contributo sul gioco attivo; visite a casa agli over 75 soli | Regioni, ASL, Case della Comunità, concessionari |
+| Fine legislatura | Valutazione: accessi in pronto soccorso dei minori, persone in cura per dipendenze, anziani senza aiuto per reddito, lista di attesa delle residenze per le misure di sicurezza | ISS, ISTAT, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Accessi in pronto soccorso di minori per disturbi psichici | 74.806 (2024) | 68.000 | 60.000 |
+| Persone che bevono in modo dannoso in cura | 8% (2024) | 12% | 16% |
+| Anziani con limitazioni gravi senza aiuto sufficiente nel quinto più povero | 51% (2019) | 42% | 35% |
+| Persone in attesa di un posto nelle residenze per le misure di sicurezza | 872 (fonte secondaria) | 400 | 100 |
+
+**Rischi e mitigazione.**
+- **Domanda di psicoterapia superiore all'offerta:** la prescrizione passa dal medico, con priorità ai giovani e ai casi più gravi; gli psicologi si assumono a tappe.
+- **Il contributo sul gioco ricade sui giocatori:** i concessionari possono ridurre le vincite; ma il contributo è piccolo rispetto alle perdite e finanzia proprio le cure.
+- **Limiti di perdita aggirati con più conti:** il limite è legato al codice fiscale su tutti i concessionari.
+- **Sollievo che non trova posti:** si usa anche l'assistenza a casa, non solo il ricovero temporaneo.
+*Controllo giuridico del 5 dicembre 2026: compatibile con condizioni; servono l'intesa con le Regioni per psicoterapia, neuropsichiatria e sollievo, e la notifica alla Commissione europea del limite di perdita online. Il contributo sul gioco è legittimo anche per le concessioni in corso e si riscuote con le altre imposte sul gioco. Per le residenze per le misure di sicurezza la Corte costituzionale chiede una riforma per legge con il Ministero della giustizia. Le correzioni sono recepite.*

@@ -1895,6 +1895,46 @@ proposte:
       giudizio: neutra
       perche: L'effetto ambientale è marginale, con qualche viaggio in più per gli interventi complessi, meno spostamenti per le cure semplici riportate a casa.
     compromesso: Lo Stato spende circa 50 milioni l'anno; ne beneficiano i pazienti oncologici e chi vive nelle Regioni più deboli, con il costo di distanze più lunghe per gli interventi complessi e di entrate più basse per le Regioni che oggi attraggono pazienti.
+  06-C13:
+    keynesiana:
+      giudizio: neutra
+      perche: "Spostare la spesa dalle famiglie al pubblico per i farmaci aiuta i redditi bassi, ma l'effetto sulla domanda è piccolo."
+    austriaca:
+      giudizio: con riserve
+      perche: "Il generico di base e la trasparenza dei prezzi favoriscono la concorrenza, ma più prestazioni pubbliche aumentano la spesa."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Inviti attivi, registro dei test e spesa per la prevenzione pubblicata rendono misurabile ciò che oggi varia molto tra Regioni."
+    comportamentale:
+      giudizio: favorevole
+      perche: "Il test che arriva a casa e il generico come scelta di base usano la forza delle impostazioni predefinite."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "La proposta riguarda l'accesso a cure già note più che l'innovazione."
+    ecologica:
+      giudizio: neutra
+      perche: "La proposta non riguarda l'uso delle risorse naturali."
+    compromesso: "Nella versione piena lo Stato spende 0,60 miliardi l'anno, in parte pagati da una detrazione più mirata; ne beneficiano chi vive dove la prevenzione è debole e chi ha poco, mentre chi compra farmaci da banco o di marca perde una parte della detrazione."
+  06-C14:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Più personale per salute mentale, dipendenze e cura a domicilio è spesa che crea lavoro nei servizi."
+    austriaca:
+      giudizio: con riserve
+      perche: "Un contributo nuovo sul gioco e un limite di perdita obbligatorio aumentano il ruolo pubblico, anche se il limite lo sceglie il giocatore."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Trasformare un bonus a sorteggio in un diritto con regole uguali ovunque rende l'accesso prevedibile."
+    comportamentale:
+      giudizio: favorevole
+      perche: "Il limite di perdita scelto prima di giocare protegge dalle decisioni prese nel momento della perdita."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "La proposta riguarda l'organizzazione delle cure più che l'innovazione."
+    ecologica:
+      giudizio: neutra
+      perche: "La proposta non riguarda l'uso delle risorse naturali."
+    compromesso: "Nella versione piena lo Stato spende 0,80 miliardi l'anno, di cui 0,25 dal contributo sul gioco; ne beneficiano ragazzi in crisi, persone con dipendenze e famiglie che assistono, mentre pagano i concessionari e, in parte, i giocatori."
   09-C10:
     keynesiana:
       giudizio: favorevole

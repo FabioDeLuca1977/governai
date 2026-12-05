@@ -22,7 +22,7 @@ Priorità al nucleo robusto (Carta, regola 7): **attiva**.
 | di cui su risorse generali | 3,28 |
 | Gettito minimo delle coperture attivate (risorse generali) | 3,28 |
 | Gettito minimo delle coperture attivate (totale) | 3,28 |
-| Proposte nel programma | 94 su 122 |
+| Proposte nel programma | 95 su 124 |
 
 La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i valori la stessa scelta rientra nel programma ottimo. Sopra l'80% la scelta non dipende dalla sensibilità politica.
 
@@ -68,8 +68,9 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | 09-C9 | Squadra per la produttività pubblica con l'AI: meno lavoro ripetitivo, più servizi alle persone | PILOTA | 0,1 | 0,01 | 100% |
 | 08-P7 | Appalti a vetro: cruscotto pubblico dei rischi e dati aperti completi | PIENA | 1,0 | 0,01 | 100% |
 | 01-P21 | Fine dei contenitori: polizze vita senza rischio assicurativo e trust esteri opachi tassati come investimenti | PIENA | 1,0 | 0,00 | 100% |
-| 08-P8 | Influenza alla luce del sole: registro obbligatorio delle lobby per tutti, parti sociali comprese, agenda pubblica e impronta legislativa | PIENA | 1,0 | 0,00 | 100% |
+| 08-P10 | Chi c'è dietro: titolare effettivo verificato per gare e fondi pubblici | PIENA | 1,0 | 0,00 | 100% |
 | 01-P28 | Fisco che risponde, uguale ovunque: tempi garantiti, liti alla pari, squadre di giudici dove l'arretrato è più vecchio, catasto corretto dove sbaglia di più | ZERO | 0,3 | 0,00 | 100% |
+| 09-C13 | Comuni sopra lo standard: un piano per spendere meglio, con aiuto tecnico, e il risparmio resta al Comune | PIENA | 1,0 | 0,00 | 100% |
 | 02-C12 | Contratti in tempo, appalti che pagano il contratto, tirocini che formano | ZERO | 0,4 | 0,00 | 100% |
 | 01-P6 | Turismo che ripaga i territori: tassa di soggiorno intelligente | ZERO | 0,4 | 0,00 | 100% |
 | 02-C1 | Salario minimo contrattuale garantito | ZERO | 0,3 | 0,00 | 100% |
@@ -87,43 +88,43 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | 09-C4 | Cloud pubblico sostenibile e Patto per la manutenzione digitale | ZERO | 0,1 | 0,00 | 100% |
 | 01-P27 | Fisco senza scalini: addizionali, coniuge a carico e Assegno di inclusione con uscita graduale, detrazioni sanitarie anche per chi non paga IRPEF, drenaggio fiscale in chiaro | ZERO | 0,2 | 0,00 | 100% |
 | 01-P11 | Lo scontrino che conviene: un incentivo mirato al posto di lotterie e cashback | ZERO | 0,1 | 0,00 | 100% |
-| 01-P25 | Imprese di persone come le SRL: 24% sugli utili lasciati in azienda da ditte, SNC e SAS in contabilità ordinaria, IRPEF solo su ciò che si preleva; pagata dalla patrimoniale minima | ZERO | 0,1 | 0,00 | 100% |
-| 08-P10 | Chi c'è dietro: titolare effettivo verificato per gare e fondi pubblici | PIENA | 1,0 | 0,00 | 100% |
+| 08-P8 | Influenza alla luce del sole: registro obbligatorio delle lobby per tutti, parti sociali comprese, agenda pubblica e impronta legislativa | PIENA | 1,0 | 0,00 | 100% |
 | 03-P2 | Elettricita' rinnovabile a prezzo rinnovabile (CfD) | ZERO | 0,5 | 0,00 | 100% |
-| 01-P9 | Una sola detrazione per il lavoro, senza scalini | ZERO | 0,2 | 0,00 | 100% |
-| 08-P11 | Verifiche a sorte: audit casuali sorteggiati sugli enti che spendono fondi pubblici | PIENA | 1,0 | 0,01 | 100% |
-| 09-C13 | Comuni sopra lo standard: un piano per spendere meglio, con aiuto tecnico, e il risparmio resta al Comune | PIENA | 1,0 | 0,00 | 100% |
-| 01-P15 | Dalla scoperta all'impresa: prove di fattibilita', regole per gli spin-off, fondo di fondi deep tech | ZERO | 0,2 | 0,00 | 100% |
+| 05-C3 | Carriere della ricerca | ZERO | 0,1 | 0,00 | 100% |
 | 08-P4 | Beni pubblici europei: capacita' fiscale UE | PIENA | 1,0 | 0,00 | 100% |
+| 01-P9 | Una sola detrazione per il lavoro, senza scalini | ZERO | 0,2 | 0,00 | 100% |
+| 01-P25 | Imprese di persone come le SRL: 24% sugli utili lasciati in azienda da ditte, SNC e SAS in contabilità ordinaria, IRPEF solo su ciò che si preleva; pagata dalla patrimoniale minima | ZERO | 0,1 | 0,00 | 100% |
+| 08-P11 | Verifiche a sorte: audit casuali sorteggiati sugli enti che spendono fondi pubblici | PIENA | 1,0 | 0,01 | 99% |
+| 04-P9 | Consegne pulite in citta': zone a emissioni zero per le merci | ZERO | 0,5 | 0,00 | 99% |
 | 01-P5 | Energia a prezzo stabile per le PMI (PPA rinnovabili) | ESSENZIALE | 0,6 | 0,15 | 99% |
-| 05-C3 | Carriere della ricerca | ZERO | 0,1 | 0,00 | 99% |
-| 01-P16 | Tetti di spesa triennali per ministero, con riserva e regola sulle entrate inattese | PIENA | 1,0 | 0,00 | 99% |
-| 01-P2 | Spese fiscali a scadenza (sunset 5 anni) | PIENA | 1,0 | 0,01 | 98% |
-| 04-P9 | Consegne pulite in citta': zone a emissioni zero per le merci | ZERO | 0,5 | 0,00 | 98% |
-| 01-P12 | Pagare è semplice, condonare no: semplificazione, riscossione efficace, sanzioni proporzionate | ESSENZIALE | 0,6 | 0,04 | 98% |
+| 01-P2 | Spese fiscali a scadenza (sunset 5 anni) | PIENA | 1,0 | 0,01 | 99% |
+| 01-P12 | Pagare è semplice, condonare no: semplificazione, riscossione efficace, sanzioni proporzionate | ESSENZIALE | 0,6 | 0,04 | 99% |
+| 01-P15 | Dalla scoperta all'impresa: prove di fattibilita', regole per gli spin-off, fondo di fondi deep tech | ZERO | 0,2 | 0,00 | 99% |
+| 09-C6 | Lavoro pubblico misurato e giusto: organizzazione, valutazione vera e responsabilità | ZERO | 0,3 | 0,00 | 99% |
 | 01-P17 | UPB più forte: revisioni della spesa indipendenti, rispetta o spiega, analisi volontaria dei programmi elettorali | PIENA | 1,0 | 0,01 | 98% |
-| 09-C6 | Lavoro pubblico misurato e giusto: organizzazione, valutazione vera e responsabilità | ZERO | 0,3 | 0,00 | 98% |
-| 01-P8 | Meno scontrini: riordino delle detrazioni del 19% | ZERO | 0,4 | 0,00 | 97% |
-| 01-P22 | Eredità: l'impresa che lavora resta esente, il patrimonio passivo no; gli eredi mantengono il costo fiscale oltre 1 mln | PIENA | 1,0 | 0,00 | 94% |
-| 01-P18 | Registro mensile dei redditi Entrate-INPS per conto fiscale e prestazioni | PIENA | 1,0 | 0,04 | 94% |
-| 04-P10 | Affitto che si può pagare: contributo INPS a chi è in affitto e ha poco, garanzia pubblica per chi non ha garanti, affitti brevi con un limite dove svuotano i quartieri | ZERO | 0,1 | 0,00 | 94% |
-| 02-C13 | Lavoro alla pari: madri che non devono lasciare, controlli dove serve, sicurezza che morde, stranieri al loro livello | ESSENZIALE | 0,7 | 0,03 | 94% |
+| 01-P8 | Meno scontrini: riordino delle detrazioni del 19% | ZERO | 0,4 | 0,00 | 98% |
+| 01-P16 | Tetti di spesa triennali per ministero, con riserva e regola sulle entrate inattese | PIENA | 1,0 | 0,00 | 98% |
+| 02-C13 | Lavoro alla pari: madri che non devono lasciare, controlli dove serve, sicurezza che morde, stranieri al loro livello | ESSENZIALE | 0,7 | 0,03 | 96% |
+| 04-P10 | Affitto che si può pagare: contributo INPS a chi è in affitto e ha poco, garanzia pubblica per chi non ha garanti, affitti brevi con un limite dove svuotano i quartieri | ZERO | 0,1 | 0,00 | 95% |
 | 02-C8 | Aggancio protetto e correttore automatico e temporaneo sulla spesa pensionistica | PIENA | 1,0 | 0,00 | 93% |
-| 09-C11 | Dividendo dell'automazione: meno posti nelle attività ripetitive, meno tasse, regole contro l'elusione | PIENA | 1,0 | 0,01 | 93% |
-| 01-P1 | Bilancio generazionale: ogni legge dichiara chi paga e quando | ZERO | 0,3 | 0,00 | 89% |
-| 01-P23 | Sapere chi paga quanto: statistica ufficiale delle aliquote effettive e unità per i grandi patrimoni con adempimento collaborativo | PIENA | 1,0 | 0,01 | 87% |
-| 03-P8 | Aria, rifiuti e terre pulite dove si vive: stufe sostituite, riciclo prima, depuratori finiti, bonifiche pagate da chi ha inquinato, salute prima negli impianti | ZERO | 0,3 | 0,04 | 86% |
-| 09-C14 | Lo Stato che arriva da solo: aiuti proposti in automatico, sportello per chi non va online, lettere chiare, invalidità in 90 giorni | ZERO | 0,3 | 0,01 | 85% |
-| 08-P2 | Patto per la buona legge | PIENA | 1,0 | 0,01 | 77% |
-| 09-C10 | Bandi pubblici con istruttoria assistita: domande compilate una volta, controlli in giorni invece che in mesi | ESSENZIALE | 0,5 | 0,02 | 77% |
-| 04-P4 | Nessuna grande opera senza prova dei numeri | ZERO | 0,3 | 0,00 | 76% |
+| 01-P18 | Registro mensile dei redditi Entrate-INPS per conto fiscale e prestazioni | PIENA | 1,0 | 0,04 | 93% |
+| 01-P22 | Eredità: l'impresa che lavora resta esente, il patrimonio passivo no; gli eredi mantengono il costo fiscale oltre 1 mln | PIENA | 1,0 | 0,00 | 92% |
+| 01-P1 | Bilancio generazionale: ogni legge dichiara chi paga e quando | ZERO | 0,3 | 0,00 | 92% |
+| 09-C10 | Bandi pubblici con istruttoria assistita: domande compilate una volta, controlli in giorni invece che in mesi | ESSENZIALE | 0,5 | 0,02 | 87% |
+| 01-P23 | Sapere chi paga quanto: statistica ufficiale delle aliquote effettive e unità per i grandi patrimoni con adempimento collaborativo | PIENA | 1,0 | 0,01 | 86% |
+| 09-C11 | Dividendo dell'automazione: meno posti nelle attività ripetitive, meno tasse, regole contro l'elusione | PIENA | 1,0 | 0,01 | 86% |
+| 03-P8 | Aria, rifiuti e terre pulite dove si vive: stufe sostituite, riciclo prima, depuratori finiti, bonifiche pagate da chi ha inquinato, salute prima negli impianti | ZERO | 0,3 | 0,04 | 83% |
+| 09-C14 | Lo Stato che arriva da solo: aiuti proposti in automatico, sportello per chi non va online, lettere chiare, invalidità in 90 giorni | ZERO | 0,3 | 0,01 | 82% |
+| 04-P4 | Nessuna grande opera senza prova dei numeri | ZERO | 0,3 | 0,00 | 80% |
+| 08-P2 | Patto per la buona legge | PIENA | 1,0 | 0,01 | 76% |
 | 08-P1 | Legge sulla consulenza algoritmica pubblica | ESSENZIALE | 0,6 | 0,01 | 75% |
-| 07-C7 | Direttiva anticorruzione recepita bene, con un reato stretto e tutele contro la paura della firma, e sostegno a chi segnala | PIENA | 1,0 | 0,01 | 74% |
-| 09-C12 | Riesame delle funzioni con l'AI: chiudere quello che una macchina fa bene, spostare le persone dove servono | PIENA | 1,0 | 0,02 | 69% |
-| 01-P19 | Holding personali: sugli utili parcheggiati la stessa imposta che possedendo direttamente, con le imprese operative e chi reinveste esclusi | PIENA | 1,0 | 0,02 | 62% |
-| 06-C12 | Carta della qualità della sanità: livelli essenziali garantiti in ogni Regione, tumori operati dove si fa bene, cure semplici vicino a casa | ESSENZIALE | 0,6 | 0,04 | 58% |
-| 08-P9 | Integrità di chi decide: dichiarazioni verificate, conflitti di interessi e porte girevoli | PIENA | 1,0 | 0,01 | 55% |
-| 03-P9 | Proteggere chi è più esposto: caldo al lavoro, bambini, stanze fresche, verde e ombra pagati dai lussi che inquinano | ESSENZIALE | 0,6 | 0,25 | 44% |
+| 07-C7 | Direttiva anticorruzione recepita bene, con un reato stretto e tutele contro la paura della firma, e sostegno a chi segnala | PIENA | 1,0 | 0,01 | 68% |
+| 06-C12 | Carta della qualità della sanità: livelli essenziali garantiti in ogni Regione, tumori operati dove si fa bene, cure semplici vicino a casa | ESSENZIALE | 0,6 | 0,04 | 67% |
+| 06-C14 | Mente, dipendenze e cura: psicoterapia come diritto, rete per i ragazzi in crisi, il gioco che paga le cure, sollievo per chi assiste | ZERO | 0,3 | 0,01 | 67% |
+| 01-P19 | Holding personali: sugli utili parcheggiati la stessa imposta che possedendo direttamente, con le imprese operative e chi reinveste esclusi | PIENA | 1,0 | 0,02 | 60% |
+| 06-C13 | Prevenzione che arriva a casa e farmaci che costano meno: screening e vaccini con chiamata attiva, colloquio di prevenzione, generico di base, ticket per reddito | ZERO | 0,3 | 0,01 | 56% |
+| 08-P9 | Integrità di chi decide: dichiarazioni verificate, conflitti di interessi e porte girevoli | PIENA | 1,0 | 0,01 | 52% |
+| 03-P9 | Proteggere chi è più esposto: caldo al lavoro, bambini, stanze fresche, verde e ombra pagati dai lussi che inquinano | ESSENZIALE | 0,6 | 0,25 | 45% |
 
 ## Coperture attivate
 
@@ -157,8 +158,8 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | RA10 | Contributo unificato maggiorato per i litiganti seriali (oltre 500 cause l'anno) (proposta area 07) | RIALLOCAZIONE | 0,01 | Grandi litiganti: banche, assicurazioni, società di recupero crediti, utilities | 100% |
 | RA08 | Assistenza tecnica e studi d'impatto esterni sostituiti dai pool tecnici e dall'infrastruttura pubblica, oltre RA03 (R09-2, area 09) | RIALLOCAZIONE | 0,01 | Società di consulenza e assistenza tecnica | 100% |
 | RA22 | Compensi ai gestori degli incentivi (Invitalia, Mediocredito Centrale e altri): tetto dal 2% all'1,5% delle risorse e all'1% per le misure automatiche sopra 500 mln, con una parte del compenso legata al rispetto dei tempi; la dotazione delle misure si riduce dello stesso importo | RIALLOCAZIONE | 0,01 | Società pubbliche che gestiscono gli incentivi (Invitalia, Mediocredito Centrale); in piccola parte le imprese beneficiarie, per la riduzione della dotazione | 100% |
-| RA52 | Compenso statale a CAF e professionisti per l'assistenza fiscale (art. 38 d.lgs. 241/1997, cap. 3845: 216,9 mln nel 2025) dimezzato dal 2029 per i 730 precompilati trasmessi senza nessuna modifica ai dati dell'Agenzia delle entrate; invariato per le dichiarazioni modificate o integrate; resta gratuito il canale assistito dell'Agenzia | RIALLOCAZIONE | 0,01 | CAF e professionisti abilitati (compenso più basso per le pratiche senza lavoro aggiuntivo); rischio che una parte del minor compenso sia chiesta ai contribuenti | 97% |
-| RA11 | Scuola: adeguamento dell'organico dei posti comuni al calo della popolazione scolastica solo tramite turnover, oltre i tagli già nel tendenziale (proposta area 05) | RIALLOCAZIONE | 0,00 | Aspiranti docenti (meno posti), scuole | 71% |
+| RA52 | Compenso statale a CAF e professionisti per l'assistenza fiscale (art. 38 d.lgs. 241/1997, cap. 3845: 216,9 mln nel 2025) dimezzato dal 2029 per i 730 precompilati trasmessi senza nessuna modifica ai dati dell'Agenzia delle entrate; invariato per le dichiarazioni modificate o integrate; resta gratuito il canale assistito dell'Agenzia | RIALLOCAZIONE | 0,01 | CAF e professionisti abilitati (compenso più basso per le pratiche senza lavoro aggiuntivo); rischio che una parte del minor compenso sia chiesta ai contribuenti | 96% |
+| RA11 | Scuola: adeguamento dell'organico dei posti comuni al calo della popolazione scolastica solo tramite turnover, oltre i tagli già nel tendenziale (proposta area 05) | RIALLOCAZIONE | 0,00 | Aspiranti docenti (meno posti), scuole | 72% |
 
 ## Proposte non incluse
 
@@ -166,13 +167,13 @@ Restano fuori perché, con le risorse disponibili, altre misure danno più valor
 
 - 01-P10 Controlli mirati con garanzie: usare meglio i dati che il fisco ha già, senza sorvegliare tutti (scelta in 0% delle combinazioni di pesi)
 - 01-P13 Un solo credito per la ricerca: stabile, piu' forte per le piccole imprese, certificato prima di spendere (scelta in 0% delle combinazioni di pesi)
-- 01-P24 Grandi patrimoni: un'imposta minima solo sopra 50 milioni, meno le imposte sul reddito già pagate, con exit tax e valutazione uguale per tutti i beni; prima si misura (scelta in 1% delle combinazioni di pesi)
+- 01-P24 Grandi patrimoni: un'imposta minima solo sopra 50 milioni, meno le imposte sul reddito già pagate, con exit tax e valutazione uguale per tutti i beni; prima si misura (scelta in 0% delle combinazioni di pesi)
 - 01-P4 Crescere conviene: eliminare i gradini dimensionali (scelta in 0% delle combinazioni di pesi)
 - 02-C10 Gavetta garantita: apprendistato vero, primo lavoro con formazione, incentivi solo dove servono (scelta in 0% delle combinazioni di pesi)
 - 02-C11 Nessun giovane perso: andare a cercare chi ha smesso, giovani madri, servizio civile (scelta in 0% delle combinazioni di pesi)
 - 02-C2 Nido esigibile + congedo paterno (scelta in 0% delle combinazioni di pesi)
 - 02-C4 Reddito di inclusione universale (scelta in 0% delle combinazioni di pesi)
-- 03-P3 Ogni goccia conta: reti idriche e riuso (scelta in 12% delle combinazioni di pesi)
+- 03-P3 Ogni goccia conta: reti idriche e riuso (scelta in 6% delle combinazioni di pesi)
 - 03-P4 Prevenire costa meno: fondo prevenzione e assicurazione catastrofale (scelta in 0% delle combinazioni di pesi)
 - 03-P5 Contratto agro-climatico (scelta in 0% delle combinazioni di pesi)
 - 04-P1 Patto di continuita' post-PNRR (scelta in 0% delle combinazioni di pesi)
@@ -186,12 +187,13 @@ Restano fuori perché, con le risorse disponibili, altre misure danno più valor
 - 06-C2 Patto per il personale infermieristico e la medicina generale (scelta in 0% delle combinazioni di pesi)
 - 06-C5 Salute mentale al 5% (scelta in 0% delle combinazioni di pesi)
 - 07-C1 Giustizia a regime: Ufficio per il processo e triage digitale (scelta in 0% delle combinazioni di pesi)
-- 07-C2 Pena utile: misure di comunita' contro il sovraffollamento (scelta in 38% delle combinazioni di pesi)
-- 07-C3 Governance dei flussi migratori fondata sui dati (scelta in 2% delle combinazioni di pesi)
-- 07-C5 Difesa: percorso NATO 3,5% vincolato a efficienza europea (scelta in 26% delle combinazioni di pesi)
+- 07-C2 Pena utile: misure di comunita' contro il sovraffollamento (scelta in 36% delle combinazioni di pesi)
+- 07-C3 Governance dei flussi migratori fondata sui dati (scelta in 1% delle combinazioni di pesi)
+- 07-C5 Difesa: percorso NATO 3,5% vincolato a efficienza europea (scelta in 28% delle combinazioni di pesi)
 - 07-C6 Scudo cyber territoriale (scelta in 0% delle combinazioni di pesi)
 - 08-P6 Export resiliente (scelta in 0% delle combinazioni di pesi)
-- 09-C1 Stato a vetro: infrastruttura aperta per l'analisi delle politiche (scelta in 0% delle combinazioni di pesi)
+- 09-C1 Stato a vetro: infrastruttura aperta per l'analisi delle politiche (scelta in 1% delle combinazioni di pesi)
+- 09-C12 Riesame delle funzioni con l'AI: chiudere quello che una macchina fa bene, spostare le persone dove servono (scelta in 61% delle combinazioni di pesi)
 
 ## Uso dei fondi
 

@@ -1,0 +1,64 @@
+esame,regione,ripartizione,popolazione_bersaglio,copertura_nsg_2024_pct,obiettivo_pct,test_in_piu_anno,costo_mln_euro_anno
+mammella,Piemonte,Nord,662988,53.4,60.0,21879,1.8
+mammella,Valle d'Aosta,Nord,19658,50.2,60.0,963,0.1
+mammella,Lombardia,Nord,1505607,60.0,60.0,0,0.0
+mammella,PA Bolzano,Nord,77449,58.1,60.0,736,0.1
+mammella,PA Trento,Nord,81242,74.0,60.0,0,0.0
+mammella,Veneto,Nord,756327,65.7,60.0,0,0.0
+mammella,Friuli-Venezia Giulia,Nord,188706,59.7,60.0,283,0.0
+mammella,Liguria,Nord,245868,47.8,60.0,14998,1.2
+mammella,Emilia-Romagna,Nord,683402,73.9,60.0,0,0.0
+mammella,Toscana,Centro,576331,64.9,60.0,0,0.0
+mammella,Umbria,Centro,133403,69.0,60.0,0,0.0
+mammella,Marche,Centro,229032,40.3,60.0,22560,1.8
+mammella,Lazio,Centro,913505,42.3,60.0,80845,6.5
+mammella,Abruzzo,Mezzogiorno,199587,48.4,60.0,11576,0.9
+mammella,Molise,Mezzogiorno,45318,42.7,60.0,3920,0.3
+mammella,Campania,Mezzogiorno,841299,29.6,60.0,127877,10.2
+mammella,Puglia,Mezzogiorno,598768,47.8,60.0,36525,2.9
+mammella,Basilicata,Mezzogiorno,83877,56.5,60.0,1468,0.1
+mammella,Calabria,Mezzogiorno,280438,15.2,60.0,62818,5.0
+mammella,Sicilia,Mezzogiorno,726830,28.9,60.0,113022,9.0
+mammella,Sardegna,Mezzogiorno,259662,33.0,60.0,35054,2.8
+colon-retto,Piemonte,Nord,1300277,35.7,50.0,92970,4.2
+colon-retto,Valle d'Aosta,Nord,38638,64.1,50.0,0,0.0
+colon-retto,Lombardia,Nord,2982186,47.3,50.0,40260,1.8
+colon-retto,PA Bolzano,Nord,154021,31.4,50.0,14324,0.6
+colon-retto,PA Trento,Nord,160806,56.2,50.0,0,0.0
+colon-retto,Veneto,Nord,1499590,58.8,50.0,0,0.0
+colon-retto,Friuli-Venezia Giulia,Nord,371240,53.2,50.0,0,0.0
+colon-retto,Liguria,Nord,478555,29.7,50.0,48573,2.2
+colon-retto,Emilia-Romagna,Nord,1340979,55.6,50.0,0,0.0
+colon-retto,Toscana,Centro,1121232,42.3,50.0,43167,1.9
+colon-retto,Umbria,Centro,257701,42.1,50.0,10179,0.5
+colon-retto,Marche,Centro,448021,29.2,50.0,46594,2.1
+colon-retto,Lazio,Centro,1754773,25.1,50.0,218469,9.8
+colon-retto,Abruzzo,Mezzogiorno,389041,26.7,50.0,45323,2.0
+colon-retto,Molise,Mezzogiorno,88951,23.4,50.0,11830,0.5
+colon-retto,Campania,Mezzogiorno,1620056,14.3,50.0,289180,13.0
+colon-retto,Puglia,Mezzogiorno,1155624,26.1,50.0,138097,6.2
+colon-retto,Basilicata,Mezzogiorno,163865,32.9,50.0,14010,0.6
+colon-retto,Calabria,Mezzogiorno,540827,4.5,50.0,123038,5.5
+colon-retto,Sicilia,Mezzogiorno,1400243,14.6,50.0,247843,11.2
+colon-retto,Sardegna,Mezzogiorno,510245,19.7,50.0,77302,3.5
+cervice,Piemonte,Nord,1108682,59.7,50.0,0,0.0
+cervice,Valle d'Aosta,Nord,32253,41.9,50.0,522,0.0
+cervice,Lombardia,Nord,2671771,58.1,50.0,0,0.0
+cervice,PA Bolzano,Nord,141763,31.1,50.0,5359,0.3
+cervice,PA Trento,Nord,142531,90.3,50.0,0,0.0
+cervice,Veneto,Nord,1282119,67.5,50.0,0,0.0
+cervice,Friuli-Venezia Giulia,Nord,308067,58.4,50.0,0,0.0
+cervice,Liguria,Nord,387715,35.1,50.0,11554,0.6
+cervice,Emilia-Romagna,Nord,1189286,74.7,50.0,0,0.0
+cervice,Toscana,Centro,967256,63.3,50.0,0,0.0
+cervice,Umbria,Centro,223197,64.1,50.0,0,0.0
+cervice,Marche,Centro,385587,69.7,50.0,0,0.0
+cervice,Lazio,Centro,1573451,37.9,50.0,38078,1.9
+cervice,Abruzzo,Mezzogiorno,335403,53.6,50.0,0,0.0
+cervice,Molise,Mezzogiorno,74580,37.9,50.0,1805,0.1
+cervice,Campania,Mezzogiorno,1527642,28.7,50.0,65078,3.3
+cervice,Puglia,Mezzogiorno,1036127,65.8,50.0,0,0.0
+cervice,Basilicata,Mezzogiorno,139264,52.2,50.0,0,0.0
+cervice,Calabria,Mezzogiorno,488814,12.2,50.0,36954,1.8
+cervice,Sicilia,Mezzogiorno,1278079,27.8,50.0,56747,2.8
+cervice,Sardegna,Mezzogiorno,417885,35.9,50.0,11784,0.6

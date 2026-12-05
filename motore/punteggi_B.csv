@@ -1219,3 +1219,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 03-P11,EQU,2,2,2,M,no,"Raggiunge le 2,1 milioni di famiglie in povertà assoluta, colpite da un'inflazione alimentare quasi doppia, e le regioni con più obesità infantile"
 03-P11,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
 03-P11,CIT,0,1,1,B,no,"Banchi alimentari e terzo settore coinvolti nel recupero delle eccedenze; nessuna partecipazione diretta"
+06-C13,RIS,1,1,1,M,no,"Screening e vaccini che arrivano a chi non va da solo; generico di base con libertà di chiedere la marca o di motivarla"
+06-C13,FID,1,1,1,M,no,"Spesa di tasca propria visibile nel fascicolo e spesa regionale per la prevenzione pubblicata e vincolata al 5%"
+06-C13,INN,0,0,0,M,no,"Test a domicilio e registro dei test fuori programma sono miglioramenti organizzativi; nessun effetto rilevante"
+06-C13,BEN,1,2,2,M,no,"Più diagnosi precoci di tumori e più vaccinati con prove solide; famiglie risparmiano 0,3-0,5 mld con il generico e meno ticket"
+06-C13,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+06-C13,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+06-C13,FUT,1,1,2,M,no,"Prevenzione e diagnosi precoce riducono i costi futuri delle malattie croniche e dei tumori; spesa coperta senza deficit"
+06-C13,EQU,2,2,2,M,no,"Screening concentrati al Sud, ticket abolito per ISEE sotto 25.000, fascia C gratuita per cronici poveri, colloquio per chi ha poca istruzione"
+06-C13,SIC,0,0,0,M,no,Nessun effetto rilevante sulla sicurezza
+06-C13,CIT,0,1,1,M,no,"Colloquio di prevenzione, percorsi per smettere di fumare e attività fisica prescritta rendono le persone protagoniste della propria salute"
+06-C14,RIS,2,2,2,M,no,"Psicoterapia come diritto e non a sorteggio di bonus, cure per dipendenze in carcere, ambulatori per i senza dimora, piano per le REMS"
+06-C14,FID,0,1,1,M,no,"Flusso nazionale sulla salute mentale dei minori e diritto esigibile al posto di bonus con fondi insufficienti"
+06-C14,INN,0,0,0,A,no,Nessun effetto rilevante su innovazione e produttività
+06-C14,BEN,2,2,2,M,no,"Psicoterapia accessibile, rete per i ragazzi in crisi, sollievo per 4 milioni di caregiver e visite a casa agli over 75 soli"
+06-C14,APC,0,0,1,B,no,"Ragazzi in crisi seguiti con centri diurni e équipe possono restare a scuola; effetto indiretto"
+06-C14,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+06-C14,FUT,0,1,1,M,no,"Cura precoce della salute mentale dei giovani riduce costi futuri; dipendenze pagate dal contributo sul gioco senza deficit"
+06-C14,EQU,2,2,2,M,no,"Supera il bonus psicologo che al Sud arrivava solo sotto 2.000 euro di ISEE; aiuta anziani poveri, detenuti e senza dimora"
+06-C14,SIC,0,1,1,M,no,"Cura delle dipendenze in carcere e dopo l'uscita riduce la recidiva; servizi territoriali per le persone in misura di sicurezza"
+06-C14,CIT,0,1,1,B,no,"Sostegno ai caregiver che assistono un familiare: lo Stato riconosce e alleggerisce una responsabilità civica"
