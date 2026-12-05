@@ -5,8 +5,8 @@
 # programma/varianti/*.csv, programma/schede/*.md, programma/coperture_menu.csv, programma/coesione_dopo_2029.csv,
 # 20_programma_governai.md, 22_programma_in_una_pagina.md, 23_equita_e_linguaggio.md. Stime GovernAI non certificate.
 # Calendario di avvio (annuale_intermedio.md): il "primo gruppo" (nucleo robusto, sperimentazioni, 04-P8, 06-C8) parte nel 2027
-# a 0% della spesa prevista (il 2027 è un anno di preparazione), 62% nel 2028, 82% nel 2029, 93% nel 2030, 98% nel 2031, 100% dal 2032; le riforme a costo
-# quasi zero partono subito; le altre misure (tra cui 01-P10, 01-P26, 01-P27, 09-C6 e 06-C11) partono nel 2032 (23%), 59% nel 2033, 81% nel 2034 e sono a pieno dal 2035. Aggiornato il 30/11/2026 sera (giovani e scuola come pilota nell'intermedio, copertura RA60 dal 2028; fisco senza scalini essenziale; casa: contributo all'affitto che cresce; lavoro: 02-C12 e 02-C13 pieni, dentista pilota con RB02 e RB03; energia: buono essenziale, case a costo zero, 01-P28 essenziale; trasporti e PA: solo le regole; ambiente: solo le regole, con SAD23 e SAD24 tornano 01-P26 essenziale, 01-P28 e 08-P9 pieni). Le misure pagate solo con fondi europei 2021-2027 partono nel 2027 e durano fino al 2029.
+# a 0% della spesa prevista (il 2027 è un anno di preparazione), 62% nel 2028, 82% nel 2029, 93% nel 2030, 99% nel 2031, 100% dal 2032; le riforme a costo
+# quasi zero partono subito; le altre misure (tra cui 01-P10, 01-P26, 01-P27, 09-C6 e 06-C11) partono nel 2032 (27%), 62% nel 2033, 83% nel 2034 e sono a pieno dal 2035. Aggiornato il 30/11/2026 sera (giovani e scuola come pilota nell'intermedio, copertura RA60 dal 2028; fisco senza scalini essenziale; casa: contributo all'affitto che cresce; lavoro: 02-C12 e 02-C13 pieni, dentista pilota con RB02 e RB03; energia: buono essenziale, case a costo zero, 01-P28 essenziale; trasporti e PA: solo le regole; ambiente: solo le regole, con SAD23 e SAD24 tornano 01-P26 essenziale e 08-P9 pieno; agricoltura: 03-P10 essenziale, 03-P11 solo regole, 01-P28 a costo zero). Le misure pagate solo con fondi europei 2021-2027 partono nel 2027 e durano fino al 2029.
 profili:
 - id: famiglia-figli-piccoli
   titolo: Famiglia con una bambina o un bambino sotto i 3 anni
@@ -431,7 +431,7 @@ profili:
   - La versione essenziale della detrazione unica, che riduceva il salto di imposta tra 32.000 e 44.000 euro, non è nello scenario. In ogni caso non avrebbe cambiato nulla sotto i 32.000 euro.
   - Il salario minimo con una soglia oraria e più ispettori del lavoro (versioni piena ed essenziale di 02-C1) non è nello scenario.
   - Il congedo retribuito di 40 ore l'anno per formarsi, per chi lavora senza diploma, è solo nella versione piena di 05-C2, che non è nello scenario. Una parte della dote è pagata con fondi europei che finiscono nel 2029.
-  - 'Calendario di avvio: congedo, dote e dichiarazione già fatta sono nel primo gruppo. Il 2027 è un anno di preparazione: nel 2028 parte il 62% della spesa prevista, l''82% nel 2029, tutta dal 2032. Le regole per il lavoro pubblico (09-C6) partono nel 2032 (23%) e sono a pieno nel 2035.'
+  - 'Calendario di avvio: congedo, dote e dichiarazione già fatta sono nel primo gruppo. Il 2027 è un anno di preparazione: nel 2028 parte il 62% della spesa prevista, l''82% nel 2029, tutta dal 2032. Le regole per il lavoro pubblico (09-C6) partono nel 2032 (27%) e sono a pieno nel 2035.'
   - Restano fuori dal programma la casa a canone giusto (04-P2) e i treni per chi viaggia ogni giorno (04-P3).
   - 'Le nuove misure fiscali del 16 novembre (01-P19, 01-P21, 01-P22) riguardano holding con milioni di euro di patrimonio passivo, polizze e trust usati come contenitori ed eredità sopra le franchigie (oggi 1 milione di euro per coniuge e per ogni figlia o figlio): per chi vive di stipendio, di solito non cambia nulla.'
 - id: pensione-bassa

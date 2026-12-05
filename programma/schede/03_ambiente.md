@@ -716,3 +716,189 @@ La parte nazionale si paga con risorse generali del bilancio diverse da quelle g
 - **Cassa per il caldo usata male:** vale solo sopra la soglia nazionale e nelle ore più calde, con controlli dell'Ispettorato.
 - **Fondo per i pesticidi e agricoltura:** il contributo è piccolo e proporzionato alle vendite; il riconoscimento della malattia segue le prove scientifiche.
 *Controllo giuridico del 5 dicembre 2026: compatibile con condizioni; la soglia sul caldo e le stanze fresche si decidono d'intesa con le Regioni, che possono fare di più. La cassa per il caldo vale anche per i fondi di solidarietà ed è un costo permanente stimato e monitorato. Il contributo sui pesticidi ha misura, chi paga e riscossione scritti nella legge. Il malus sul peso cresce senza salti e si riduce per le auto usate importate, come chiede il diritto europeo; il contributo sui voli privati lo paga chi opera il volo e non si somma a SAD11. Il gettito di SAD23 e SAD24 è incerto, quindi nel bilancio se ne contano solo 0,10 miliardi, con una clausola di salvaguardia. Le correzioni sono recepite.*
+
+---
+
+## 03-P10 — Terra giusta: aiuti europei a chi lavora davvero, lavoro pulito, un prezzo che copre i costi, terra ai giovani, assicurazioni anche al Sud
+
+*Aggiunta il 5 dicembre 2026 dopo la ricerca sull'equità in agricoltura (`benchmark/agricoltura_equita.md`, con `benchmark/agricoltura_territori.md`, `agricoltura_redditi.md`, `agricoltura_gruppi.md`; dati `dati/serie/03h_*`, `03i_*`, `03j_*`). Scelte politiche di chi guida il progetto:*
+- *nel piano nazionale della PAC, pagamento redistributivo più alto e tetto a 100.000 euro per azienda, da cui si sottrae il costo del lavoro regolare;*
+- *congruità della manodopera per tutte le aziende e aiuti solo a chi è in regola;*
+- *sconti fiscali agricoli mirati ai piccoli, con la nuova copertura SF30.*
+
+*Completa 03-P5 «Contratto agro-climatico» (pagamenti per risultati ambientali) e 02-C13 (intermediari del lavoro stagionale); non rifà il caldo e i pesticidi di 03-P9.*
+
+**Problema in un dato.**
+- **Aiuti europei concentrati.** Nel 2023 i pagamenti diretti della PAC sono stati 3,55 miliardi a circa 725.000 beneficiari. Il 10% che riceve di più prende il 62%, contro il 33% in Francia. Il 62% dei beneficiari riceve meno di 2.000 euro e prende insieme il 10,7% (Commissione europea).
+- **Il Sud lavora di più e riceve meno.** Il Mezzogiorno ha il 51% del lavoro agricolo e il 41% dei sussidi: 4.683 euro per lavoratore contro 7.005 al Centro-Nord. Il reddito per lavoratore a tempo pieno è di 14.452 euro in Calabria e 53.089 in Veneto (Eurostat, 2022-2024).
+- **Lavoro.**
+  - Gli operai agricoli sono 1,02 milioni, il 42% stranieri.
+  - In media hanno 22 settimane pagate l'anno, contro 42 degli altri dipendenti privati, per circa 9.800 euro l'anno.
+  - Il lavoro irregolare è al 20,8%, il doppio della media.
+  - Le ispezioni trovano irregolarità nel 74% dei casi.
+  - Le regole che tolgono gli aiuti PAC a chi sfrutta il lavoro hanno sanzionato 26 aziende nel 2023 (INPS, ISTAT, INL, AGEA).
+- **Prezzo.** Su 100 euro spesi in cibo trasformato all'agricoltore restano 1,5 euro di margine netto, al commercio e ai trasporti 13,1. La legge sulle pratiche sleali ha portato a una sola contestazione per prezzi sotto i costi nel 2024 (ISMEA, ICQRF).
+- **Giovani e rischi.**
+  - Ogni capo azienda sotto i 40 anni ha accanto 5,7 capi azienda over 65, contro 2,8 nella UE (Eurostat).
+  - Al Sud è assicurato circa il 6% della produzione agricola, al Nord circa il 41% (ISMEA).
+- **Sconti fiscali.** Le agevolazioni fiscali agricole valgono 2,35 miliardi l'anno; nessuno pubblica come si dividono tra aziende piccole e grandi (MEF).
+
+**Soluzione.** Cinque interventi: aiuti europei a chi lavora davvero, aiuti pubblici solo a chi rispetta il lavoro, un prezzo che copre i costi, terra ai giovani, assicurazioni e montagna.
+1. **Aiuti europei a chi lavora davvero.**
+   - Nel piano nazionale della PAC il pagamento redistributivo sui primi ettari sale dal 10% al 15-20%.
+   - I pagamenti diretti hanno un tetto di 100.000 euro per azienda, con una riduzione progressiva sopra 60.000 euro, come permettono le regole europee. Dal calcolo si sottrae il costo del lavoro regolare, così chi dà lavoro pulito non perde.
+   - Le piccolissime aziende ricevono un pagamento forfettario semplice.
+   - Le risorse liberate restano all'agricoltura. Le modifiche si fanno d'intesa con le Regioni e con l'approvazione della Commissione europea; per il periodo dopo il 2027 sono la linea dell'Italia nel negoziato.
+2. **Aiuti solo a chi rispetta il lavoro.**
+   - Ogni azienda deve dichiarare una quantità minima di lavoro per ettaro e per coltura, come già avviene in edilizia.
+   - Chi non la raggiunge riceve un controllo prioritario dell'Ispettorato, ma non perde nulla se dimostra di usare in regola macchine o contoterzisti. Aiuti nazionali e punteggi dello sviluppo rurale vanno solo a chi non ha violazioni gravi accertate in via definitiva.
+   - I dati dell'Ispettorato arrivano ad AGEA entro 30 giorni per sospendere i fondi europei a chi sfrutta il lavoro.
+   - Le aziende in regola entrano da sole nella Rete del lavoro agricolo di qualità.
+   - Si adotta il nuovo Piano triennale contro lo sfruttamento 2027-2029.
+3. **Un prezzo che copre i costi.**
+   - Nei contratti scritti di cessione dei prodotti agricoli i costi medi di produzione pubblicati da ISMEA diventano un riferimento non vincolante per valutare le pratiche sleali, come in Spagna. Non sono un prezzo minimo.
+   - Un registro digitale dei contratti, segnalazioni anonime e 80 ispettori in più nell'Ispettorato antifrodi.
+   - Un osservatorio pubblico dei margini lungo la filiera.
+4. **Terra ai giovani.**
+   - La banca delle terre che esiste già può comprare per prima, dopo gli agricoltori che hanno già questo diritto, i terreni non coltivati da oltre tre anni, e li affitta a lungo a chi ha meno di 41 anni.
+   - Il proprietario che affitta un terreno per almeno dieci anni a un giovane non paga le tasse sul reddito del terreno, e il contratto paga un'imposta di registro fissa.
+   - Garanzia ISMEA all'80% sui prestiti per l'avvio.
+   - Un piccolo aumento di pensione per gli agricoltori anziani che cedono l'azienda a un giovane.
+5. **Assicurazioni e montagna.**
+   - Polizze collettive e polizze legate agli indici meteo, con un contributo pubblico più alto al Sud, fino al 70% del premio come permettono le regole europee, per portare la produzione assicurata nel Mezzogiorno dal 6% al 15%.
+   - Un pagamento più forte per le aziende attive in montagna e nella collina interna.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi | 0,02 / 0,30 / 0,40 → 0,40 (2029) | 1 | SPESE_FISCALI 0,05 (SF30); RIALLOCAZIONE 0,35 |
+| **ESSENZIALE** | Senza pagamento più forte per la montagna; contributo alle assicurazioni e misure per i giovani ridotte; il resto come la piena | 0,01 / 0,10 / 0,12 → 0,12 (2029) | 0,6 | SPESE_FISCALI 0,05 (SF30); RIALLOCAZIONE 0,07 |
+| ZERO | Solo regole: redistribuzione e tetto nel piano della PAC, quantità minima di lavoro e aiuti solo a chi la rispetta, costi di produzione come riferimento nei contratti, registro dei contratti, Piano triennale | 0,01 / 0,01 / 0,01 → 0,01 | 0,4 | RIALLOCAZIONE 0,01 |
+
+**Costi stimati da GovernAI:**
+- PAC più giusta: nessun costo per il bilancio dello Stato; si spostano 0,2-0,4 miliardi l'anno di fondi europei dalle aziende più grandi ai piccoli e medi produttori;
+- lavoro pulito: 0,005-0,015 miliardi l'anno;
+- prezzo giusto: 0,02-0,04 miliardi l'anno;
+- terra ai giovani: 0,05-0,10 miliardi l'anno;
+- assicurazioni al Sud: 0,06-0,08 miliardi l'anno;
+- pagamento per la montagna: 0,15-0,25 miliardi l'anno, come cofinanziamento nazionale dello sviluppo rurale.
+
+La parte nazionale si paga in parte con la revisione dei rimborsi IVA troppo alti del regime agricolo (SF30) e per il resto con tagli di spesa. Gli sconti IRAP e IMU mirati ai piccoli restano a Regioni e Comuni.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, 36, 41, 44 e 47 della Costituzione, la presente legge orienta il sostegno pubblico all'agricoltura verso le aziende che producono e danno lavoro regolare, i piccoli produttori, i giovani e i territori più deboli.
+>
+> **Art. 2 (Piano strategico della PAC).** Il Ministro dell'agricoltura, previa intesa in Conferenza Stato-Regioni, propone alla Commissione europea la modifica del piano strategico nazionale della politica agricola comune ai sensi dell'articolo 119 del regolamento (UE) 2021/2115 e sostiene, nella definizione delle regole e del piano per il periodo successivo al 2027, contenuti volti a: a) portare il sostegno redistributivo al reddito al [PIENA: 20; ESSENZIALE: 15] per cento dei pagamenti diretti; b) applicare, ai sensi dell'articolo 17 del regolamento (UE) 2021/2115, una riduzione progressiva dei pagamenti diretti oltre 60.000 euro e un tetto di 100.000 euro per beneficiario, dedotti i costi del lavoro regolarmente dichiarato; c) prevedere un regime semplificato per i piccoli agricoltori. Le risorse liberate restano destinate al settore agricolo.
+>
+> **Art. 3 (Lavoro regolare).** 1. Con decreto del Ministro del lavoro, di concerto con il Ministro dell'agricoltura e sentite le parti sociali, sono stabiliti gli indici minimi di manodopera per ettaro e per coltura. 2. Gli aiuti nazionali e i criteri di priorità dei programmi di sviluppo rurale sono riservati alle aziende che non hanno violazioni gravi accertate in via definitiva in materia di lavoro. Il mancato raggiungimento degli indici determina un controllo prioritario dell'Ispettorato e non esclude l'azienda che dimostri il ricorso a mezzi meccanici, a servizi di contoterzisti o ad altre forme regolari di lavoro. 3. L'Ispettorato nazionale del lavoro trasmette all'AGEA, entro trenta giorni dall'accertamento definitivo, le violazioni rilevanti ai fini della condizionalità sociale. 4. Le aziende in regola sono iscritte d'ufficio alla Rete del lavoro agricolo di qualità. 5. Il Piano triennale contro lo sfruttamento lavorativo in agricoltura 2027-2029 è adottato entro sei mesi.
+>
+> **Art. 4 (Filiera).** All'articolo 3 del decreto legislativo 8 novembre 2021, n. 198, è aggiunto il seguente comma: "Nella valutazione delle pratiche commerciali sleali relative ai contratti di cessione dei prodotti agricoli, i costi medi di produzione pubblicati periodicamente dall'ISMEA costituiscono parametro di riferimento non vincolante; essi non costituiscono prezzo minimo." È istituito il registro digitale dei contratti di cessione; l'Ispettorato centrale della tutela della qualità e della repressione frodi è autorizzato ad assumere ottanta ispettori e riceve segnalazioni anche in forma anonima.
+>
+> **Art. 5 (Giovani).** 1. All'articolo 16 della legge 28 luglio 2016, n. 154, è attribuito all'ISMEA, per la Banca delle terre agricole, il diritto di prelazione nella vendita dei terreni non coltivati da oltre tre anni, come accertati dalla Regione secondo criteri stabiliti con decreto, dopo i titolari della prelazione agraria di cui all'articolo 8 della legge 26 maggio 1965, n. 590, e all'articolo 7 della legge 14 agosto 1971, n. 817; i terreni acquisiti sono concessi in affitto di lunga durata a chi ha meno di quarantuno anni. 2. Per i terreni concessi in affitto, con contratto di durata almeno decennale, a imprenditori agricoli con meno di quarantuno anni, il reddito dominicale non concorre alla formazione del reddito del proprietario per la durata del contratto e l'imposta di registro sul contratto è dovuta in misura fissa; l'agevolazione è concessa ai sensi del regolamento (UE) n. 1408/2013 o del regolamento (UE) 2022/2472. 3. La garanzia ISMEA sui finanziamenti per l'avvio è elevata all'80 per cento. 4. [PIENA] Agli imprenditori agricoli che cedono l'azienda a un imprenditore con meno di quarantuno anni spetta una maggiorazione della pensione, nei limiti delle risorse stanziate.
+>
+> **Art. 6 (Assicurazioni e montagna).** 1. Il contributo pubblico alle polizze agricole agevolate è maggiorato nelle Regioni del Mezzogiorno e per le polizze collettive e parametriche, entro il 70 per cento del premio ammissibile previsto dalla disciplina europea. 2. [PIENA] Nei programmi di sviluppo rurale il pagamento per le zone di montagna e di collina interna è incrementato con un finanziamento nazionale integrativo inserito nel piano strategico ai sensi dell'articolo 146 del regolamento (UE) 2021/2115.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 0,02 miliardi per il 2027, 0,30 miliardi per il 2028 e 0,40 miliardi annui dal 2029] si provvede con le maggiori entrate erariali derivanti dalla revisione delle percentuali di compensazione del regime speciale dell'imposta sul valore aggiunto per i produttori agricoli di cui alla misura SF30, nella misura accertata dalla Ragioneria generale dello Stato, e per la quota restante mediante riduzione delle autorizzazioni di spesa indicate, per capitolo e per anno, nell'allegato.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; proposta di modifica del piano PAC; decreto sugli indici di manodopera con le parti sociali; convenzione INL-AGEA rafforzata | MASAF, Ministero del lavoro, AGEA, INL |
+| 12 mesi | Primo anno di redistribuzione e tetto; registro dei contratti attivo; banca delle terre operativa; Piano triennale adottato | AGEA, ICQRF, ISMEA, Regioni |
+| Fine legislatura | Valutazione: concentrazione degli aiuti, lavoro irregolare, prezzi pagati agli agricoltori, giovani insediati, produzione assicurata al Sud | CREA, ISTAT, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Quota dei pagamenti diretti al 10% dei beneficiari più grandi | 62% (2023) | 52% | 45% |
+| Lavoro irregolare in agricoltura | 20,8% (2023) | 17% | 13% |
+| Capi azienda over 65 per ogni capo azienda sotto i 40 anni | 5,7 (2023) | 4,5 | 3,5 |
+| Produzione agricola assicurata nel Mezzogiorno | circa 6% (2022) | 10% | 15% |
+
+**Rischi e mitigazione.**
+- **La PAC si decide anche a Bruxelles:** le modifiche vanno proposte e approvate nel piano nazionale; per il periodo dopo il 2027 entrano nel negoziato.
+- **Grandi aziende che si dividono per evitare il tetto:** le norme europee vietano le divisioni create solo per avere più aiuti, e AGEA le controlla.
+- **Indici di manodopera troppo rigidi:** si fissano per coltura e zona con le parti sociali e si aggiornano ogni anno.
+- **Prezzo di riferimento e concorrenza:** i costi ISMEA servono a valutare le pratiche sleali, non sono un prezzo fisso.
+*Controllo giuridico del 5 dicembre 2026: compatibile con condizioni; servono l'intesa con le Regioni e l'approvazione della Commissione per cambiare il piano della PAC, e la notifica degli aiuti. La riduzione dei pagamenti parte da 60.000 euro, come permette il regolamento europeo; dopo il 2027 il testo indica la linea dell'Italia nel negoziato. Chi non raggiunge gli indici di manodopera riceve un controllo, non un'esclusione automatica. I costi ISMEA sono un riferimento non vincolante, mai un prezzo minimo. La banca delle terre esiste già e la sua prelazione viene dopo quella degli agricoltori; l'imposta sugli affitti diventa un'esenzione del reddito del terreno. Della copertura SF30 conta solo la revisione dei rimborsi IVA, perché IRAP e IMU sono di Regioni e Comuni. Le correzioni sono recepite.*
+
+---
+
+## 03-P11 — Cibo buono per chi ha poco: una carta ogni mese con più frutta e verdura, mense con i piccoli produttori, fame misurata, eccedenze recuperate
+
+*Aggiunta il 5 dicembre 2026 dopo la ricerca sull'equità in agricoltura e cibo (`benchmark/agricoltura_equita.md`, con `benchmark/agricoltura_redditi.md`, `agricoltura_gruppi.md`; dati `dati/serie/03i_*`, `03j_*`). Scelta politica di chi guida il progetto: la carta «Dedicata a te» diventa una ricarica mensile automatica, con un 30% in più per frutta, verdura e legumi, e le mense scolastiche si aprono ai piccoli produttori. Completa 09-C14 (aiuti proposti in automatico) e 05-C12 (scuola alla pari).*
+
+**Problema in un dato.**
+- **Chi non mangia abbastanza.** Il 9,3% degli italiani non può permettersi un pasto proteico ogni due giorni: il 18,4% dei poveri e il 27,9% delle famiglie povere con tre figli o più. Nel 2025 il 29,4% delle famiglie ha ridotto la spesa per il cibo (Eurostat, ISTAT).
+- **Prezzi.** Dal 2021 al 2024 i prezzi del cibo sono saliti del 23,5%. Nel 2022 l'inflazione è stata del 12,1% per le famiglie che spendono meno e del 7,2% per quelle che spendono di più, perché il cibo pesa per un terzo della loro spesa (ISTAT).
+- **La carta.** La carta «Dedicata a te» dà 500 euro una volta l'anno a 1,18 milioni di famiglie, per 591 milioni nel 2026. Nel 2025 sono rimasti inutilizzati 91 milioni. Le famiglie in povertà assoluta sono 2,1 milioni (INPS, ISTAT).
+- **Obesità infantile.** È al 9,8% in media, al 18,6% in Campania e al 3,3% a Bolzano. Riguarda il 15,8% dei figli di chi ha al massimo la licenza media e il 5,9% dei figli di laureati (ISS, OKkio alla salute).
+- **Misurare la fame.** L'Italia non ha una misura ufficiale annuale dell'insicurezza alimentare: la stima FAO (1,7%) è fragile.
+
+**Soluzione.** Cinque interventi: una carta mensile automatica, più frutta e verdura per chi ha poco, mense scolastiche con i piccoli produttori e a tariffa sostenibile, la fame misurata ogni anno, le eccedenze recuperate.
+1. **Una carta ogni mese.**
+   - La carta «Dedicata a te» diventa una ricarica mensile automatica sulla stessa carta, senza domanda, per le famiglie con ISEE basso individuate dall'INPS.
+   - Si estende a tutte le famiglie in povertà assoluta che non ricevono l'Assegno di inclusione, compresi gli stranieri regolari, e si usa in tutti i negozi che aderiscono alle stesse condizioni.
+   - Le somme non spese restano sulla carta per un anno.
+2. **Più frutta e verdura.** Per frutta, verdura fresca e legumi la carta vale il 30% in più, a partire dalle regioni con più obesità infantile (Campania, Molise, Calabria).
+3. **Mense scolastiche con i piccoli produttori.**
+   - Nelle gare delle mense almeno il 30% del cibo viene da piccoli produttori di qualsiasi Paese europeo, senza preferenze di territorio, con un prezzo che copre i costi.
+   - Una tariffa massima per le famiglie con ISEE basso, decisa d'intesa con i Comuni, che vengono compensati; resta la mensa gratuita se passa 05-C12.
+4. **La fame misurata.**
+   - L'ISTAT inserisce ogni anno le domande sull'insicurezza alimentare nelle sue indagini.
+   - Una sezione del sistema informativo dei servizi sociali raccoglie gli aiuti alimentari pubblici e del terzo settore, con i soli dati necessari, per evitare doppioni e buchi. Non è una condizione per ricevere aiuto dai volontari.
+5. **Eccedenze recuperate.** Un fondo nazionale aiuta banchi alimentari e Comuni a raccogliere e distribuire le eccedenze di supermercati e mense, soprattutto il fresco.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi, carta estesa a tutte le famiglie in povertà assoluta senza Assegno di inclusione | 0,05 / 0,45 / 0,55 → 0,55 (2029) | 1 | RIALLOCAZIONE 0,55 |
+| ESSENZIALE | Carta mensile con lo stesso numero di famiglie di oggi e il 30% in più su frutta e verdura; mense con i piccoli produttori solo come pilota; fame misurata; eccedenze | 0,02 / 0,12 / 0,15 → 0,15 (2029) | 0,5 | RIALLOCAZIONE 0,15 |
+| **ZERO** | Solo regole: carta mensile automatica con la stessa spesa di oggi, somme non spese che restano sulla carta, fame misurata, registro unico degli aiuti alimentari | 0,005 / 0,005 / 0,005 → 0,005 | 0,3 | RIALLOCAZIONE 0,005 |
+
+**Costi stimati da GovernAI:**
+- carta mensile con la spesa di oggi (591 milioni, circa 42 euro al mese): nessun costo in più;
+- estensione a tutte le famiglie in povertà assoluta senza Assegno di inclusione: circa 0,35-0,40 miliardi;
+- 30% in più su frutta, verdura e legumi: 0,06-0,08 miliardi;
+- mense con i piccoli produttori e tariffa massima: 0,03-0,08 miliardi;
+- eccedenze: 0,03-0,05 miliardi;
+- misura della fame e registro: circa 0,005 miliardi.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, secondo comma, 31, 32 e 38 della Costituzione, la presente legge assicura alle famiglie con meno risorse l'accesso continuo a un'alimentazione adeguata e sana.
+>
+> **Art. 2 (Carta alimentare mensile).** 1. Il contributo erogato con la carta di cui all'articolo 1, comma 450, della legge 29 dicembre 2022, n. 197, è corrisposto con ricariche mensili automatiche ai nuclei individuati dall'INPS in base all'ISEE, senza domanda. Le somme non utilizzate restano disponibili per dodici mesi. 2. [PIENA] Il beneficio è esteso ai nuclei in condizione di povertà assoluta che non percepiscono l'assegno di inclusione, individuati sulla base dell'ISEE e della composizione del nucleo. 3. [PIENA, ESSENZIALE] Per l'acquisto di frutta, verdura fresca e legumi il valore della carta è maggiorato del 30 per cento, con priorità alle Regioni con la più alta prevalenza di obesità infantile rilevata dal sistema di sorveglianza dell'Istituto superiore di sanità. 4. La carta spetta ai nuclei residenti, compresi gli stranieri regolarmente soggiornanti, ed è spendibile in tutti gli esercizi che aderiscono alle stesse condizioni.
+>
+> **Art. 3 (Mense scolastiche).** Nei criteri ambientali minimi per la ristorazione scolastica di cui all'articolo 57 del decreto legislativo 31 marzo 2023, n. 36, è prevista come condizione di esecuzione che almeno il 30 per cento del valore delle forniture alimentari provenga da piccoli produttori agricoli stabiliti in qualunque Stato membro dell'Unione europea, con un prezzo non inferiore ai costi medi di produzione pubblicati dall'ISMEA [ESSENZIALE: in via sperimentale nelle Regioni che vi aderiscono]. I Comuni applicano una tariffa massima per i nuclei con ISEE basso, stabilita con decreto adottato previa intesa in Conferenza unificata, che individua le risorse per compensare i Comuni; resta ferma la gratuità prevista dalla proposta 05-C12, se adottata.
+>
+> **Art. 4 (Misura dell'insicurezza alimentare e registro).** L'ISTAT rileva ogni anno l'insicurezza alimentare secondo la scala FIES. Nel Sistema informativo unitario dei servizi sociali di cui all'articolo 24 del decreto legislativo 15 settembre 2017, n. 147, è istituita una sezione sugli aiuti alimentari erogati da amministrazioni pubbliche ed enti del terzo settore che ricevono contributi pubblici, contenente i soli dati necessari a evitare duplicazioni e a misurare la copertura. I dati, i tempi di conservazione e le misure di sicurezza sono stabiliti con decreto del Ministro del lavoro e delle politiche sociali, sentito il Garante per la protezione dei dati personali e previa valutazione d'impatto. L'iscrizione non è condizione per ricevere aiuti dagli enti del terzo settore.
+>
+> **Art. 5 (Eccedenze).** Il fondo per la distribuzione delle derrate alimentari alle persone indigenti è integrato per finanziare il recupero e la distribuzione delle eccedenze alimentari fresche, ai sensi della legge 19 agosto 2016, n. 166.
+>
+> **Art. 6 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 0,05 miliardi per il 2027, 0,45 miliardi per il 2028 e 0,55 miliardi annui dal 2029] si provvede mediante riduzione delle autorizzazioni di spesa indicate, per capitolo e per anno, nell'allegato; negli anni 2027-2029 una quota degli interventi può essere finanziata con le risorse del Fondo sociale europeo Plus destinate alla deprivazione materiale, e le corrispondenti risorse nazionali non utilizzate concorrono al miglioramento dei saldi. L'onere dell'articolo 2 è valutato e soggetto al monitoraggio di cui all'articolo 17, commi 12 e seguenti, della legge 31 dicembre 2009, n. 196.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; ricariche mensili sulle carte esistenti; domande FIES inserite nell'indagine ISTAT | MASAF, Ministero del lavoro, INPS, ISTAT |
+| 12 mesi | Carta estesa alle famiglie in povertà assoluta; bonus frutta e verdura nelle prime regioni; nuove regole per le gare delle mense | INPS, Comuni, Regioni |
+| Fine legislatura | Valutazione: famiglie che non possono permettersi un pasto proteico, obesità infantile, somme non spese, acquisti di frutta e verdura | ISTAT, ISS, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Persone povere che non possono permettersi un pasto proteico ogni due giorni | 18,4% (2024) | 14% | 10% |
+| Obesità infantile in Campania | 18,6% (2023) | 16% | 13% |
+| Somme della carta non spese | 91 milioni (2025) | 30 milioni | 10 milioni |
+| Comuni con tariffa massima nelle mense per ISEE basso | da rilevare (2026) | 50% | 100% |
+
+**Rischi e mitigazione.**
+- **Carta usata per altro:** vale solo per alimenti, come oggi; il bonus vale solo per frutta, verdura e legumi.
+- **Doppioni con l'Assegno di inclusione:** l'estensione riguarda solo chi non lo riceve; il registro unico evita doppioni.
+- **Mense più care:** il prezzo minimo ai piccoli produttori si compensa con meno spreco e con la tariffa massima a carico dei Comuni nei limiti del fondo.
+- **Paternalismo sul cibo:** la carta resta libera per tutti gli alimenti; il 30% in più premia la scelta sana senza vietare il resto.
+*Controllo giuridico del 5 dicembre 2026: compatibile con condizioni. La carta vale anche per gli stranieri regolari e in tutti i negozi che aderiscono; la priorità alle regioni usa i dati di sorveglianza dell'Istituto superiore di sanità. Nelle mense la quota per i piccoli produttori è aperta a quelli di tutta l'Unione, senza preferenze di territorio; la tariffa massima si decide d'intesa con i Comuni, che vengono compensati. Il registro degli aiuti alimentari usa i soli dati necessari, con il parere del Garante. Il Fondo sociale europeo copre solo il 2027-2029; poi serve una copertura nazionale. Le correzioni sono recepite.*

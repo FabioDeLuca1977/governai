@@ -455,6 +455,46 @@ proposte:
       giudizio: favorevole
       perche: "Più verde, meno emissioni dai lussi e meno pesticidi nelle acque."
     compromesso: "Nella versione piena lo Stato spende 0,45 miliardi l'anno, in parte pagati da chi vola privato e compra auto molto inquinanti; ne beneficiano chi lavora all'aperto, i bambini, i malati e i quartieri poveri e caldi."
+  03-P10:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Spostare aiuti verso piccoli produttori, giovani e Sud sostiene redditi che vengono spesi nelle aree rurali."
+    austriaca:
+      giudizio: con riserve
+      perche: "Il tetto riduce aiuti distorsivi, ma indici di manodopera e prezzi di riferimento sono interventi pubblici nel mercato."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Dati INL ad AGEA in 30 giorni, registro dei contratti e aiuti legati al rispetto del lavoro rendono le regole applicabili."
+    comportamentale:
+      giudizio: neutra
+      perche: "Il controllo prioritario cambia il comportamento delle aziende a rischio, ma l'effetto dipende dalla frequenza dei controlli."
+    schumpeteriana:
+      giudizio: favorevole
+      perche: "Più giovani e più terra a chi la lavora favoriscono il ricambio e l'innovazione in agricoltura."
+    ecologica:
+      giudizio: neutra
+      perche: "La proposta riguarda soprattutto redditi e lavoro; l'ambiente è in 03-P5."
+    compromesso: "Nella versione piena lo Stato spende 0,40 miliardi l'anno e si spostano 0,2-0,4 miliardi di fondi europei; ne beneficiano piccoli produttori, braccianti e giovani, mentre le aziende più grandi ricevono meno aiuti."
+  03-P11:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Una ricarica mensile alle famiglie povere va subito in consumi alimentari."
+    austriaca:
+      giudizio: con riserve
+      perche: "Un trasferimento in denaro vincolato al cibo è meno distorsivo di altri aiuti, ma il bonus su frutta e verdura orienta le scelte."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Una misura ufficiale della fame e un registro degli aiuti rendono le politiche verificabili."
+    comportamentale:
+      giudizio: favorevole
+      perche: "Rendere più convenienti frutta e verdura cambia gli acquisti più di un'informazione."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "La proposta riguarda il sostegno alle famiglie, non l'innovazione."
+    ecologica:
+      giudizio: favorevole
+      perche: "Recuperare le eccedenze riduce lo spreco di cibo."
+    compromesso: "Nella versione piena lo Stato spende 0,55 miliardi l'anno; ne beneficiano le famiglie povere e i loro bambini, senza vincolare la scelta degli alimenti oltre il bonus su frutta e verdura."
   04-P1:
     keynesiana:
       giudizio: favorevole

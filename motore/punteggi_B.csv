@@ -1199,3 +1199,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 03-P9,EQU,2,2,2,M,no,"Pagano jet privati e auto nuove molto inquinanti, beneficiano quartieri a basso reddito, braccianti e chi lavora all'aperto"
 03-P9,SIC,1,1,1,M,no,"Stop nelle ore più calde riduce infortuni e morti sul lavoro, soprattutto in agricoltura ed edilizia"
 03-P9,CIT,0,1,1,M,no,"Dibattito pubblico sulle grandi opere e cortili scolastici aperti al quartiere favoriscono partecipazione"
+03-P10,RIS,1,1,1,M,no,"Aiuti solo a chi rispetta il lavoro e dati INL ad AGEA in 30 giorni tutelano un milione di operai agricoli, il 42% stranieri"
+03-P10,FID,1,1,1,M,no,"Registro digitale dei contratti, osservatorio dei margini lungo la filiera e Rete del lavoro di qualità d'ufficio rendono la filiera più trasparente"
+03-P10,INN,0,1,1,M,no,"Polizze parametriche e collettive, garanzia ISMEA e terra ai giovani favoriscono aziende più moderne; PAC post 2027 da negoziare"
+03-P10,BEN,1,1,1,M,no,"Più reddito a piccoli produttori e operai agricoli in regola; perdono le aziende sopra il tetto, che possono sottrarre il lavoro regolare"
+03-P10,APC,0,0,0,A,no,Nessun effetto rilevante su istruzione e cultura
+03-P10,BPA,1,1,2,M,no,"Pagamento più forte per montagna e collina interna e banca delle terre contro l'abbandono tengono vivi paesaggio e aree interne"
+03-P10,FUT,0,1,2,M,no,"Ricambio generazionale con terra ai giovani e assicurazioni contro il rischio climatico al Sud; nessun deficit, quota nazionale da SF30"
+03-P10,EQU,2,2,2,M,no,"Sposta 0,2-0,4 mld di fondi europei dal 10% che prende il 62% ai piccoli e medi, e verso il Sud che lavora di più e riceve meno"
+03-P10,SIC,0,1,1,B,no,"Indici di manodopera e controlli riducono caporalato e sfruttamento; assicurazioni aumentano la resilienza agli eventi estremi"
+03-P10,CIT,1,1,1,M,no,"Aiuti legati al rispetto delle regole sul lavoro e segnalazioni anonime: reciprocità tra sostegno pubblico e legalità"
+03-P11,RIS,1,2,2,M,no,"Ricarica automatica senza domanda e carta libera per tutti gli alimenti: aiuto senza umiliare né imporre scelte; estesa a chi è in povertà assoluta"
+03-P11,FID,1,1,1,M,no,"Insicurezza alimentare misurata ogni anno dall'ISTAT e registro unico degli aiuti contro doppioni e buchi"
+03-P11,INN,0,0,0,A,no,Nessun effetto rilevante su innovazione e produttività
+03-P11,BEN,2,2,2,M,no,"Più cibo e più frutta e verdura per famiglie povere con figli, meno obesità infantile; somme valide 12 mesi riducono i fondi inutilizzati"
+03-P11,APC,0,0,1,B,no,"Mense scolastiche migliori e tariffa massima per ISEE basso aiutano la frequenza del tempo pieno; effetto indiretto"
+03-P11,BPA,0,1,1,B,no,"Mense con piccoli produttori locali valorizzano il made in Italy agroalimentare; preferenza locale da verificare con le regole UE sugli appalti"
+03-P11,FUT,0,1,1,M,no,"Meno obesità infantile riduce costi sanitari futuri; spesa aggiuntiva di circa 0,5 mld coperta senza deficit"
+03-P11,EQU,2,2,2,M,no,"Raggiunge le 2,1 milioni di famiglie in povertà assoluta, colpite da un'inflazione alimentare quasi doppia, e le regioni con più obesità infantile"
+03-P11,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+03-P11,CIT,0,1,1,B,no,"Banchi alimentari e terzo settore coinvolti nel recupero delle eccedenze; nessuna partecipazione diretta"

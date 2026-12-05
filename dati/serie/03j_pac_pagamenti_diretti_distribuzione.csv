@@ -1,0 +1,12 @@
+pagamento_annuo_euro,beneficiari_cumulati_pct,importi_cumulati_pct,esercizio,geo
+"< 0,5 mila",17.39,1.32,2023,IT
+"< 1,25 mila",49.28,6.62,2023,IT
+< 2 mila,61.73,10.66,2023,IT
+< 5 mila,80.01,22.48,2023,IT
+< 10 mila,89.2,35.71,2023,IT
+< 20 mila,95.1,52.57,2023,IT
+< 50 mila,98.77,75.25,2023,IT
+< 100 mila,99.68,87.86,2023,IT
+< 150 mila,99.87,92.47,2023,IT
+< 300 mila,99.98,96.72,2023,IT
+< 500 mila,99.99,97.91,2023,IT
