@@ -159,6 +159,8 @@ Tutto resta un sito statico, senza costi e senza AI mentre si naviga. I calcoli 
 
 ## 5. Scelte che spettano a chi guida il progetto
 
+*Decise il 5 dicembre 2026: il tavolo mostra solo una proposta ragionata, senza voto; i pesi restano nel browser di chi li sceglie; le domande libere passano solo dalla coda del governo ombra, con una persona che approva; il primo problema è «affitti troppo alti per chi studia o insegna». La tappa 2 è fatta: catalogo in `tavolo/problemi.yaml` (1 problema pronto, 23 in preparazione), controlli in `sistema/tavolo.py` (scrive `tavolo/esito.json`), pagine `#/decidi`.*
+
 1. **Chi decide al tavolo.** Il tavolo mostra solo una proposta ragionata, oppure le persone della comunità possono anche esprimere una preferenza o un voto? Se votano: chi, con quali regole, e come si evita che pochi decidano per tutti.
 2. **I pesi delle persone.** Restano nel browser di chi li sceglie, oppure si raccolgono in forma anonima per mostrare «che cosa conta per chi usa il sito»? La seconda è utile, ma serve un'informativa privacy e la comunità.
 3. **Domande libere.** Solo tramite la coda del governo ombra, con una persona che approva, oppure con una prima risposta automatica marcata come non verificata?

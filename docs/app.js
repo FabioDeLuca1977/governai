@@ -430,7 +430,7 @@
           <nav class="porte-grandi" aria-label="Da dove vuoi partire">${[
             ["#/programma/per-me", "list-checks", "Capire che cosa proponiamo", "Che cosa cambia per te e le scelte principali del programma."],
             ["#/impara", "graduation-cap", "Imparare come funziona la politica", "Lezioni brevi con casi veri: chi decide, da dove vengono i soldi, valori e compromessi."],
-            ["#/programma/valori", "scale", "Prova a decidere tu", "Scegli i valori che contano per te e guarda come cambiano le priorità."],
+            ["#/decidi", "scale", "Decidere su un problema", "Parti da un problema vero: dati, opzioni, criteri in chiaro e il perché della scelta."],
           ].map(([h, ic, t, d], i) => `<a class="card porta${i === 0 ? " porta-prima" : ""}" href="${h}">${icona(ic)}<span><strong>${t}</strong><span class="nota">${d}</span></span></a>`).join("")}</nav>
           <p class="nota porte-nota"><a href="#/programma/una-pagina">Il programma in una pagina</a> · <a href="#/osservatorio">Il governo di oggi</a> · <a href="#/metodo">Come funziona GovernAI</a> · <a href="#/programma/sintesi">Le idee in 10 minuti</a></p>
         </div>
@@ -2282,7 +2282,7 @@
         const corpo = `<span class="ph-n" aria-hidden="true">${ok ? icona("check") : i + 1}</span><span><strong>${esc(l.titolo)}</strong><span class="nota">${esc(riempiLezione(l.idea))}</span><span class="nota impara-stato">${pronta ? `${esc(l.durata || "5 minuti")}${ok ? " · fatta" : ""}` : "In arrivo"}</span></span>`;
         return `<li>${pronta ? `<a class="card" href="#/impara/${esc(l.id)}">${corpo}</a>` : `<div class="card impara-arrivo">${corpo}</div>`}</li>`;
       }).join("")}</ol>
-      <div class="avviso info" style="margin-top:24px"><div class="avviso-titolo">${icona("compass")}Dopo le lezioni</div><p>Prova a decidere tu: <a href="#/programma/valori">scegli i valori che contano per te</a> e guarda come cambia la classifica, oppure <a href="#/programma/proponi">componi un programma</a> che stia nei conti senza deficit.</p></div>`;
+      <div class="avviso info" style="margin-top:24px"><div class="avviso-titolo">${icona("compass")}Dopo le lezioni</div><p>Prova a decidere tu: <a href="#/decidi">parti da un problema vero sul Tavolo delle decisioni</a>, <a href="#/programma/valori">scegli i valori che contano per te</a> e guarda come cambia la classifica, oppure <a href="#/programma/proponi">componi un programma</a> che stia nei conti senza deficit.</p></div>`;
   }
   function rispostaQuiz(b) {
     const li = b.closest(".quiz-domanda"); if (!li || li.dataset.fatta) return;
@@ -2299,6 +2299,141 @@
       $("#quiz-esito").innerHTML = `${icona("circle-check")}Lezione fatta: ${giuste} risposte giuste su ${tutte.length}.${giuste < tutte.length ? " Rileggi le spiegazioni delle altre." : ""}`;
     }
     icone();
+  }
+
+  // ---------- Tavolo delle decisioni (design/06_imparare_e_decidere.md, § 3) ----------
+  const TV_VAR = { PIENA: "Piena", ESSENZIALE: "Essenziale", PILOTA: "Pilota", ZERO: "Solo regole", NULLA: "Non fare nulla" };
+  const TV_GIUR = { compatibile: "compatibile", condizionato: "compatibile con condizioni", richiede_notifica: "serve una notifica all'UE o un'intesa con le Regioni", incompatibile: "incompatibile", non_verificato: "non ancora verificata" };
+  const TV_GRUPPI = [["territori", "map-pin", "Tra territori"], ["redditi", "wallet", "Tra redditi"], ["gruppi", "users", "Tra gruppi di persone"]];
+  const tvVar = (v) => TV_VAR[v] || v;
+  function tvNumero(d) {
+    const v = +d.valore;
+    if (d.unita === "quota") return `${nf(v * 100, 0)}%`;
+    if (d.unita === "%") return `${nf(v, 1)}%`;
+    if (d.unita === "euro") return `${nf(v, 0)} euro`;
+    return `${nf(v, Number.isInteger(v) ? 0 : 1)}${d.unita && d.unita !== "domande" && d.unita !== "studenti" ? " " + esc(d.unita) : ""}`;
+  }
+  const tvBollino = (stato, titolo, testo) => `<li class="bollino b-${stato}">${icona(stato === "ok" ? "circle-check" : stato === "avviso" ? "triangle-alert" : "info")}<span><strong>${titolo}</strong> ${testo}</span></li>`;
+  function tvSens(s) {
+    const nome = esc(nomeValore(s.valore)), cambi = Object.entries(s.diventa).map(([p, v]) => `${esc(p)} ${esc(tvVar(v).toLowerCase())}`).join(", ");
+    const quanto = s.fattore > 1 ? `pesa ${nf(s.fattore, s.fattore % 1 ? 1 : 0)} volte ciascuno degli altri valori` : s.fattore === 0 ? "non conta per niente" : `pesa ${s.fattore === 0.5 ? "la metà" : "un quarto"} degli altri`;
+    return `Se <strong>${nome}</strong> ${quanto}, il calcolo sceglie: ${cambi}.`;
+  }
+  function tavolo(id) {
+    const T = D.tavolo || {}, C = T.catalogo || {}, P = C.problemi || [], ES = (T.esito || {}).problemi || {};
+    if (!id) {
+      const pronti = P.filter((p) => p.stato === "pronto"), arrivo = P.filter((p) => p.stato !== "pronto");
+      return `
+        <p class="etichetta sez-etichetta">Tavolo delle decisioni</p>
+        <h1>Decidere su un problema</h1>
+        <p class="risposta">${esc(C.introduzione || "")}</p>
+        <ol class="tv-passi">${[["Il problema", "Chi colpisce, dove, da quando"], ["I dati", "Con la fonte, tra territori, redditi e gruppi"], ["Le opzioni", "Le proposte e le loro versioni, compreso non fare nulla"], ["I criteri", "Nell'ordine della Carta: linee rosse, regole, conti, nucleo, valori"], ["Il confronto", "Una tabella con i controlli di coerenza"], ["La scheda di decisione", "In arrivo"], ["Il seguito", "In arrivo: una previsione da verificare"]].map(([t, d], i) => `<li${i > 4 ? ' class="tv-arrivo"' : ""}><span class="ph-n" aria-hidden="true">${i + 1}</span><span><strong>${t}</strong><span class="nota">${d}</span></span></li>`).join("")}</ol>
+        <section class="sezione" aria-labelledby="tv-pronti"><h2 id="tv-pronti">Problemi sul tavolo</h2>
+          <ul class="porte-grandi tv-pronti">${pronti.map((p) => `<li><a class="card porta" href="#/decidi/${esc(p.id)}">${icona("scale")}<span><strong>${esc(p.titolo)}</strong><span class="nota">${esc(p.domanda)}</span></span></a></li>`).join("")}</ul></section>
+        <section class="sezione" aria-labelledby="tv-arrivo"><h2 id="tv-arrivo">In preparazione <small>${arrivo.length} problemi</small></h2>
+          <p class="nota">Entrano sul tavolo quando i loro dati, le opzioni e i controlli sono pronti. Intanto puoi leggere le proposte collegate.</p>
+          <ul class="tv-catalogo">${arrivo.map((p) => `<li class="card"><strong>${esc(p.titolo)}</strong><span class="nota">${esc(p.domanda)}</span><span class="nota">Proposte: ${(p.proposte || []).map((x) => `<a href="${linkP(x)}">${esc(x)}</a>`).join(", ")}</span></li>`).join("")}</ul></section>
+        <div class="avviso info"><div class="avviso-titolo">${icona("message-circle-question")}Il tuo problema non c'è?</div><p>Puoi proporlo: la domanda entra nella coda del governo ombra e, se una persona del progetto la approva, si studia con il metodo di sempre e il problema entra nel catalogo. Non diamo risposte automatiche non controllate. <a href="#/partecipa">Come proporre un problema</a></p></div>`;
+    }
+    const pb = P.find((p) => p.id === id), E = ES[id];
+    if (!pb || pb.stato !== "pronto" || !E) return nonTrovato("Questo problema non è ancora sul tavolo.");
+    const V = E.valori, K = V.carta, SV = V.solo_valori, props = pb.opzioni.map((o) => o.proposta);
+    const prop = (pid) => D.proposte.find((p) => p.id === pid) || { id: pid, titolo: pid };
+    const sc = scenario(RIF_ID) || {};
+    // bollini di coerenza
+    const dati = [["principale", pb.dati.principale], ...(pb.dati.altri || []).map((d, i) => [`altri.${i}`, d])];
+    const datiKo = dati.filter(([k]) => (E.dati[k] || {}).esito !== "ok");
+    const obKo = E.obiettivi.filter((o) => o.esito !== "ok");
+    const contiAvv = E.conti.coperture_legate.filter((c) => c.avviso);
+    const daNotif = props.filter((p) => ["richiede_notifica", "incompatibile"].includes(E.opzioni[p].giuridico.esito));
+    const sensMin = [...K.sensibilita].filter((s) => s.fattore > 1).sort((a, b) => a.fattore - b.fattore)[0];
+    const bollini = [
+      tvBollino(datiKo.length ? "avviso" : "ok", "Dati.", datiKo.length ? `${datiKo.length} numeri su ${dati.length} non coincidono con la serie: ${datiKo.map(([k]) => esc(E.dati[k].messaggio)).join(" ")}` : `Tutti i ${dati.length} numeri coincidono con la serie citata e sono gli ultimi disponibili.`),
+      tvBollino(!E.obiettivi.length ? "info" : obKo.length ? "avviso" : "ok", "Obiettivi.", !E.obiettivi.length ? "Nessun obiettivo collegato." : obKo.length ? obKo.map((o) => esc(o.messaggio)).join(" ") : `La base ${E.obiettivi.length === 1 ? "dell'obiettivo collegato coincide" : "degli obiettivi collegati coincide"} con il dato della serie.`),
+      tvBollino(K.coincide ? "ok" : "avviso", "Valori.", K.coincide ? "Con pesi uguali e le regole della Carta, la scelta del programma è anche quella che dà più beneficio con la stessa spesa." : "Deroga dichiarata: con la stessa spesa, pesi uguali e le regole della Carta, il calcolo sceglierebbe un'altra combinazione. Il perché è più sotto, al passo 5."),
+      tvBollino(contiAvv.length ? "avviso" : "ok", "Conti.", `Le versioni scelte costano ${nf(V.budget, 2)} mld l'anno e stanno nel programma intermedio, che si paga senza deficit.${contiAvv.length ? " " + contiAvv.map((c) => esc(c.avviso)).join(" ") : ""}`),
+      tvBollino(E.regole.linee_rosse.length || E.regole.non_verificate.length ? "avviso" : daNotif.length ? "info" : "ok", "Regole.", `${E.regole.linee_rosse.length ? `Linee rosse: ${E.regole.linee_rosse.map(esc).join(", ")}.` : "Nessuna linea rossa."} ${E.regole.non_verificate.length ? `Controllo giuridico mancante per ${E.regole.non_verificate.map(esc).join(", ")}.` : `Tutte le proposte hanno il controllo giuridico${daNotif.length ? `; ${daNotif.length} chiedono una notifica all'UE o un'intesa con le Regioni` : ""}.`}`),
+      tvBollino(K.vince_programma >= 0.5 ? "ok" : "avviso", "Solidità.", `La combinazione del programma è la migliore nel ${nf(K.vince_programma * 100, 0)}% di ${nf(T.esito.generato_con.n, 0)} combinazioni di pesi tra i valori.`),
+      tvBollino("info", "Sensibilità.", sensMin ? tvSens(sensMin) : "Nessun valore da solo, fino a 10 volte il peso degli altri, cambia la scelta."),
+    ];
+    // passo 2: dati
+    const cardDato = (k, d, grande) => { const e = E.dati[k] || {}; return `<div class="card tv-dato${grande ? " tv-dato-grande" : ""}"><p class="tv-num">${tvNumero(d)}</p><p>${esc(d.testo)}</p><p class="nota"><span class="etichetta-tipo t-${d.tipo === "Fatto" ? "fatto" : "stima"}">${esc(d.tipo)}</span> ${esc(d.periodo)} · ${esc(d.fonte)} · <code>${esc(d.serie.replace("dati/serie/", ""))}</code> ${e.esito === "ok" ? `<span class="tv-ok">${icona("circle-check")}coincide con la serie</span>` : `<span class="tv-ko">${icona("triangle-alert")}${esc(e.messaggio || "da controllare")}</span>`}</p></div>`; };
+    // passo 3: opzioni
+    const opzione = (o) => {
+      const p = prop(o.proposta), Eo = E.opzioni[o.proposta];
+      return `<details class="card richiudibile tv-opzione"><summary><span><span class="codice">${esc(p.id)}</span> <strong>${esc(tit(p.titolo).split(":")[0])}</strong> ${p.classe === "robusta" ? chipClasse("robusta") : ""}<span class="nota tv-parte">Sul problema: ${esc(o.parte)}</span></span><span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo">
+        <p class="nota">Contiene anche: ${esc(o.resto)}${o.serve_anche ? ` ${esc(o.serve_anche)}` : ""}</p>
+        <ul class="tv-versioni">${Eo.versioni.map((v) => { const pv = (p.varianti || []).find((x) => x.variante === v.variante); return `<li${v.variante === Eo.nel_programma ? ' class="tv-scelta"' : ""}><strong>${esc(tvVar(v.variante))}</strong> · ${v.variante === "NULLA" ? "0 mld" : `${nf(v.costo, 2)} mld l'anno`}${v.variante === Eo.nel_programma ? " · <em>nel programma</em>" : ""}<span class="nota">${v.variante === "NULLA" ? "Si lascia tutto com'è oggi." : esc(pv ? pv.descrizione : "")}</span></li>`; }).join("")}</ul>
+        <p><a href="${linkP(p.id)}">Scheda completa della proposta ${icona("arrow-right")}</a></p></div></details>`;
+    };
+    // passo 5: confronto
+    const lenti = (pid) => { const L = ((D.lenti || {}).proposte || {})[pid] || {}; const g = Object.values(L).map((x) => x && x.giudizio).filter(Boolean); const f = g.filter((x) => x === "favorevole").length, c = g.filter((x) => x === "contraria").length; return `${f} ${f === 1 ? "favorevole" : "favorevoli"}, ${c} ${c === 1 ? "contraria" : "contrarie"}`; };
+    const righe = props.map((pid) => {
+      const Eo = E.opzioni[pid], piena = Eo.versioni[0], pv = V.programma[pid], kv = K.migliore_pesi_uguali[pid], sv = SV.migliore_pesi_uguali[pid];
+      const acc = piena.beneficio_valutatori.map((x) => nf(x, 2)).join(" · ");
+      return `<tr><td data-etichetta="Proposta"><a href="${linkP(pid)}">${esc(pid)}</a> <span class="nota">${esc(tit(prop(pid).titolo).split(":")[0])}</span></td>
+        <td data-etichetta="Nel programma"><strong>${esc(tvVar(pv))}</strong></td>
+        <td data-etichetta="Carta, pesi uguali"${kv !== pv ? ' class="tv-diverso"' : ""}>${esc(tvVar(kv))}</td>
+        <td data-etichetta="Solo valori"${sv !== pv ? ' class="tv-diverso"' : ""}>${esc(tvVar(sv))}</td>
+        <td class="num" data-etichetta="Beneficio per mld">${piena.per_mld != null ? nf(piena.per_mld, 2) : "—"}</td>
+        <td data-etichetta="Valutatori A · B · C">${acc}</td>
+        <td class="num" data-etichetta="Solidità">${nf((K.frequenze[pid][pv] || 0) * 100, 0)}%</td>
+        <td data-etichetta="Regole">${esc(TV_GIUR[Eo.giuridico.esito] || Eo.giuridico.esito)}</td>
+        <td data-etichetta="Scuole economiche">${lenti(pid)}</td></tr>`;
+    }).join("");
+    const diff = props.filter((p) => K.migliore_pesi_uguali[p] !== V.programma[p]);
+    const elencoV = (m) => props.filter((p) => m[p] !== "NULLA").map((p) => `${esc(p)} ${esc(tvVar(m[p]).toLowerCase())}`).join(", ") || "nessuna";
+    return `
+      <nav class="briciole" aria-label="Briciole di pane"><a href="#/decidi">Tavolo delle decisioni</a><span aria-hidden="true">›</span><span aria-current="page">${esc(pb.titolo)}</span></nav>
+      <p class="etichetta sez-etichetta">Un problema sul tavolo</p>
+      <h1>${esc(pb.titolo)}</h1>
+      <p class="risposta">${esc(pb.frase)}</p>
+      <section class="card tv-bollini" aria-labelledby="tv-b"><h2 id="tv-b" class="tv-h">Controlli di coerenza</h2><p class="nota">Calcolati da uno script ripetibile (<code>sistema/tavolo.py</code>), senza l'AI.</p><ul class="bollini">${bollini.join("")}</ul></section>
+
+      <section class="sezione" aria-labelledby="tv-1"><h2 id="tv-1"><span class="passo">1</span>Il problema</h2>
+        <dl class="tv-chi"><dt>Chi colpisce</dt><dd>${esc(pb.chi)}</dd><dt>Dove</dt><dd>${esc(pb.dove)}</dd><dt>Da quando</dt><dd>${esc(pb.da_quando)}</dd></dl></section>
+
+      <section class="sezione" aria-labelledby="tv-2"><h2 id="tv-2"><span class="passo">2</span>I dati</h2>
+        ${cardDato("principale", pb.dati.principale, true)}
+        <div class="tv-gruppi">${TV_GRUPPI.map(([g, ic, t]) => { const xs = dati.filter(([k, d]) => d.gruppo === g); return xs.length ? `<div><h3>${icona(ic)}${t}</h3>${xs.map(([k, d]) => cardDato(k, d)).join("")}</div>` : ""; }).join("")}</div>
+        <div class="avviso"><div class="avviso-titolo">${icona("circle-help")}Che cosa non sappiamo</div><ul class="elenco-punti">${(pb.non_sappiamo || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+        ${E.obiettivi.length ? `<p class="nota">Obiettivo collegato: ${E.obiettivi.map((o) => `${esc(o.nome || o.id)} (base ${nf(o.base, 1)}, ${esc(o.periodo)}; obiettivo a 5 anni ${nf(o.obiettivo_5a, 1)})`).join("; ")}.</p>` : ""}</section>
+
+      <section class="sezione" aria-labelledby="tv-3"><h2 id="tv-3"><span class="passo">3</span>Le opzioni</h2>
+        <p>Sei proposte del programma rispondono al problema, ognuna con le sue versioni. Per ognuna c'è anche <strong>non fare nulla</strong>. In tutto le combinazioni possibili sono ${nf(V.combinazioni, 0)}.</p>
+        ${pb.opzioni.map(opzione).join("")}
+        <h3>Strade scartate</h3>
+        <ul class="elenco-punti">${(pb.scartate || []).map((s) => `<li><strong>${esc(s.titolo)}</strong>. ${esc(s.motivo)} <span class="nota">(${s.chi === "persona" ? "scelta di una persona" : "valutazione dell'analisi"})</span></li>`).join("")}</ul></section>
+
+      <section class="sezione" aria-labelledby="tv-4"><h2 id="tv-4"><span class="passo">4</span>I criteri, nell'ordine della Carta</h2>
+        <ol class="tv-criteri">
+          <li><strong>Linee rosse.</strong> ${E.regole.linee_rosse.length ? `Superate da ${E.regole.linee_rosse.map(esc).join(", ")}: escluse.` : "Nessuna proposta le supera."}</li>
+          <li><strong>Costituzione e regole europee.</strong> ${props.map((p) => `${esc(p)}: ${esc(TV_GIUR[E.opzioni[p].giuridico.esito] || "")}`).join("; ")}.</li>
+          <li><strong>Conti senza deficit.</strong> Si confrontano solo combinazioni che costano al massimo quanto quella del programma: ${nf(V.budget, 2)} mld l'anno. Il programma intermedio nel suo insieme spende ${nf(sc.spesa, 2)} mld e si paga senza deficit.${contiAvv.length ? ` <span class="tv-ko">${icona("triangle-alert")}${contiAvv.map((c) => esc(c.avviso)).join(" ")}</span>` : ""}</li>
+          <li><strong>Prima il nucleo robusto.</strong> Le proposte che convengono con quasi ogni peso tra i valori (${V.nucleo.map(esc).join(", ")}) vanno finanziate prima, almeno in versione essenziale, come fa il calcolo del programma.</li>
+          <li><strong>Poi i valori.</strong> Il beneficio di una versione è il punteggio della proposta sui 10 valori, dato da tre valutatori AI indipendenti, moltiplicato per la dose della versione. Si guarda con pesi uguali e con ${nf(T.esito.generato_con.n, 0)} combinazioni di pesi diverse.</li>
+        </ol></section>
+
+      <section class="sezione" aria-labelledby="tv-5"><h2 id="tv-5"><span class="passo">5</span>Il confronto</h2>
+        <div class="tabella-scorre"><table class="tabella a-card tv-tab"><thead><tr><th>Proposta</th><th>Nel programma</th><th>Carta, pesi uguali</th><th>Solo valori</th><th class="num">Beneficio per mld</th><th>Valutatori A · B · C</th><th class="num">Solidità</th><th>Regole</th><th>Scuole economiche</th></tr></thead><tbody>${righe}</tbody></table></div>
+        <p class="nota"><strong>Carta, pesi uguali</strong>: la combinazione con più beneficio a parità di spesa, dopo aver messo prima il nucleo robusto. <strong>Solo valori</strong>: la stessa cosa senza la regola del nucleo. <strong>Beneficio per mld</strong> e <strong>valutatori</strong>: per la versione piena; se i tre numeri sono vicini, i valutatori sono d'accordo. <strong>Solidità</strong>: in quante combinazioni di pesi resta migliore la versione del programma. In giallo dove il calcolo sceglie diversamente dal programma.</p>
+        <div class="card tv-perche">
+          <h3>${icona("scale")}Che cosa sceglie il programma, e perché</h3>
+          <p><strong>Nel programma:</strong> ${elencoV(V.programma)}. Costo: ${nf(V.budget, 2)} mld l'anno.</p>
+          <p><strong>Con la stessa spesa, il calcolo con le regole della Carta e pesi uguali sceglierebbe:</strong> ${elencoV(K.migliore_pesi_uguali)}. Costo: ${nf(K.costo_migliore, 2)} mld.</p>
+          ${diff.length ? `<p>La differenza riguarda ${diff.map(esc).join(", ")}. È una <strong>deroga dichiarata</strong>: il programma non è stato deciso problema per problema, ma sul bilancio intero e con scelte fatte da una persona, scritte qui sotto. Il calcolo serve a renderle visibili, non a nasconderle.</p>` : `<p>Il calcolo e il programma coincidono.</p>`}
+          <h4>Le scelte di una persona</h4>
+          <ul class="elenco-punti">${(pb.scelte_persona || []).map((s) => `<li><span class="nota">${dataBreve(s.data)}</span> ${esc(s.testo)}</li>`).join("")}</ul>
+          <h4>Che cosa cambierebbe la scelta</h4>
+          <ul class="elenco-punti">${K.sensibilita.length ? K.sensibilita.map((s) => `<li>${tvSens(s)}</li>`).join("") : "<li>Nessun valore da solo, fino a 10 volte il peso degli altri.</li>"}</ul>
+          <h4>Con più soldi</h4>
+          <ul class="elenco-punti">${K.piu_soldi.map((x) => `<li><strong>+${nf(x.extra, 2)} mld</strong>: ${elencoV(x.versioni)} <span class="nota">(proposte del nucleo almeno in versione essenziale: ${x.nucleo_almeno_essenziale} su ${V.nucleo.length})</span></li>`).join("")}</ul>
+          <h4>Chi ha fatto che cosa</h4>
+          <ul class="elenco-punti"><li><strong>La macchina</strong> ha controllato i numeri con le serie e calcolato confronto, solidità e sensibilità, senza l'AI.</li><li><strong>Tre valutatori AI</strong>, distinti dagli agenti che scrivono le proposte, hanno dato i punteggi sui valori; un agente AI ha fatto il controllo giuridico. Non sono persone, ed è un limite dichiarato.</li><li><strong>Una persona</strong>, chi guida il progetto, ha fatto le scelte politiche elencate sopra.</li></ul>
+        </div></section>
+
+      <div class="avviso info"><div class="avviso-titolo">${icona("construction")}In arrivo</div><p>Nella prossima tappa potrai cambiare tu i pesi dei valori e vedere subito se la scelta cambia, scaricare la scheda di decisione e leggere la previsione da verificare negli anni. I tuoi pesi resteranno solo nel tuo browser.</p></div>
+      <p class="nota">Limite dichiarato: i punteggi dei valutatori riguardano la proposta intera, non solo la parte sulla casa. Per questo il confronto va letto insieme alla colonna «Sul problema» delle opzioni.</p>`;
   }
 
   // ---------- Partecipa ----------
@@ -2410,7 +2545,8 @@
       else if (b === "documenti") { html = documenti(c); titolo = DOCUMENTI[c] || "Documenti"; }
       else if (b === "glossario") { html = glossario(); titolo = "Glossario"; }
       else { html = metodo(); titolo = "Metodo"; }
-    } else if (a === "impara") { html = impara(b); titolo = b ? tit(((((D.impara || {}).lezioni) || []).find((l) => l.id === b) || {}).titolo || "Lezione") : "Impara"; }
+    } else if (a === "decidi") { html = tavolo(b); titolo = b ? ((((D.tavolo || {}).catalogo || {}).problemi || []).find((p) => p.id === b) || {}).titolo || "Tavolo delle decisioni" : "Tavolo delle decisioni"; }
+    else if (a === "impara") { html = impara(b); titolo = b ? tit(((((D.impara || {}).lezioni) || []).find((l) => l.id === b) || {}).titolo || "Lezione") : "Impara"; }
     else if (a === "partecipa") { html = partecipa(b); titolo = "Partecipa"; }
     else if (a === "comunita" && C) { html = C.vista(b, c); titolo = { entra: "Entra", invito: "Iscrizione", richiedi: "Chiedi un invito", profilo: "Profilo", moderazione: "Moderazione", registro: "Registro della moderazione", regole: "Regole della comunità" }[b] || "Comunità"; }
     else if (a === "cerca") { html = cerca(params); titolo = "Cerca"; }
@@ -2419,7 +2555,7 @@
     html += scaricaDati(fileDiPagina(a, b, params));
     main.innerHTML = html;
     if (["programma", "dati", "osservatorio", "governo", "controlli"].includes(a)) { segnaCodici(main); segnaTermini(main); }
-    if (a === "impara") segnaTermini(main);
+    if (a === "impara" || a === "decidi") segnaTermini(main);
     if (C) C.monta(main);
     document.title = `${titolo} · GovernAI`;
     $$("[data-voce]").forEach((x) => { if (x.dataset.voce === voce) x.setAttribute("aria-current", "page"); else x.removeAttribute("aria-current"); });

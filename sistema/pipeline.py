@@ -366,7 +366,9 @@ def main() -> int:
     ok, msg = esegui(["catena.py", "--aggiungi", "aggiornamento", "--nota", f"allerte {len(allerte)}"], RADICE / "integrita")
     print(f"integrità: {msg}" if ok else f"ERRORE integrità: {msg}")
 
-    # 9. dati per l'interfaccia web (docs/)
+    # 9. controlli del Tavolo delle decisioni (dati citati contro le serie aggiornate), poi dati per l'interfaccia web
+    ok, msg = esegui(["tavolo.py"], QUI)
+    print(f"tavolo delle decisioni: {msg}" if ok else f"ERRORE tavolo delle decisioni: {msg}")
     ok, msg = esegui(["esporta_web.py"], QUI)
     print(f"interfaccia web: {msg}" if ok else f"ERRORE interfaccia web: {msg}")
 

@@ -655,6 +655,8 @@ def main() -> int:
         "ai": yaml.safe_load(leggi(RADICE / "programma" / "ai_pagina.yaml")) if (RADICE / "programma" / "ai_pagina.yaml").exists() else {},
         "busta": busta_paga(),
         "impara": yaml.safe_load(leggi(RADICE / "impara" / "lezioni.yaml")) if (RADICE / "impara" / "lezioni.yaml").exists() else {},
+        "tavolo": {"catalogo": yaml.safe_load(leggi(RADICE / "tavolo" / "problemi.yaml")),
+                   "esito": json.loads(leggi(RADICE / "tavolo" / "esito.json"))} if (RADICE / "tavolo" / "esito.json").exists() else {},
         "inefficienze": yaml.safe_load(leggi(RADICE / "programma" / "inefficienze.yaml")) if (RADICE / "programma" / "inefficienze.yaml").exists() else {},
         "lenti": yaml.safe_load(leggi(RADICE / "programma" / "lenti_economiche.yaml")) if (RADICE / "programma" / "lenti_economiche.yaml").exists() else {},
         "bilancio_breve": yaml.safe_load(leggi(RADICE / "programma" / "bilancio_breve.yaml")) if (RADICE / "programma" / "bilancio_breve.yaml").exists() else {},
