@@ -1,0 +1,21 @@
+regione,abitazioni_locate_2025,superficie_media_m2,canone_annuo_medio_eur_m2,affitto_mensile_60m2,netto_mensile_docente_ingresso,quota_netto_per_affitto,resta_dopo_affitto,area
+Abruzzo,4812,97.0,50.0,250.0,1835.495,0.136,1585.495,Mezzogiorno
+Basilicata,2386,96.9,47.1,235.5,1835.495,0.128,1599.995,Mezzogiorno
+Calabria,6442,100.9,37.3,186.5,1835.495,0.102,1648.995,Mezzogiorno
+Campania,31642,97.7,56.0,280.0,1835.495,0.153,1555.495,Mezzogiorno
+Emilia-Romagna,39758,80.9,92.1,460.5,1835.495,0.251,1374.995,Centro-Nord
+Friuli-Venezia Giulia,6008,104.6,67.1,335.5,1835.495,0.183,1499.995,Centro-Nord
+Lazio,23503,83.9,107.6,538.0,1835.495,0.293,1297.495,Centro-Nord
+Liguria,9271,79.7,81.4,407.0,1835.495,0.222,1428.495,Centro-Nord
+Lombardia,113506,76.7,111.1,555.5,1835.495,0.303,1279.995,Centro-Nord
+Marche,6505,91.0,58.4,292.0,1835.495,0.159,1543.495,Centro-Nord
+Molise,1163,101.2,39.7,198.5,1835.495,0.108,1636.995,Mezzogiorno
+Piemonte,49871,81.3,70.1,350.5,1835.495,0.191,1484.995,Centro-Nord
+Puglia,20658,91.1,54.0,270.0,1835.495,0.147,1565.495,Mezzogiorno
+Sardegna,6825,91.4,68.3,341.5,1835.495,0.186,1493.995,Mezzogiorno
+Sicilia,23945,98.1,49.3,246.5,1835.495,0.134,1588.995,Mezzogiorno
+Toscana,25488,86.6,93.1,465.5,1835.495,0.254,1369.995,Centro-Nord
+Umbria,3790,90.1,53.7,268.5,1835.495,0.146,1566.995,Centro-Nord
+Valle d'Aosta,1873,77.9,68.4,342.0,1835.495,0.186,1493.495,Centro-Nord
+Veneto,32540,90.7,75.2,376.0,1835.495,0.205,1459.495,Centro-Nord
+Italia,409986,85.3,81.5,407.5,1835.495,0.222,1427.995,

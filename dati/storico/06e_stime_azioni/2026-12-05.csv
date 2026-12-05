@@ -1,0 +1,10 @@
+azione,min,max,unita,ipotesi
+A1 generico di default: risparmio delle famiglie,0.31,0.52,mld/anno a favore delle famiglie,"la differenza di prezzo (1,04 mld) cala del 30-50% se il farmaco al prezzo di riferimento è la scelta predefinita (al Sud la quota dei generici è metà del Nord)"
+"A1 costo pubblico (campagne, software farmacie, rimborso non sostituibili)",0.01,0.03,mld/anno,"campagne e adeguamento software 5-10 mln; differenza pagata dal SSN quando il medico indica non sostituibilità per motivi clinici, 5-20 mln"
+A2 abolizione del ticket fisso regionale sui farmaci,0.48,0.48,mld/anno (costo),"480,8 mln pagati nel 2025 in 12-13 regioni; nessun effetto sui consumi contato"
+A2 versione solo ISEE sotto 25.000 euro,0.12,0.19,mld/anno (costo),"le famiglie con ISEE sotto 25.000 sono circa il 60% dei nuclei con ISEE, ma molte sono già esenti per età o patologia: quota del ticket fisso a carico 25-40%"
+A4 copertura: niente detrazione per automedicazione (SOP e OTC),0.25,0.4,mld/anno (gettito),"spesa 3,57 mld; quota portata in dichiarazione 45-60%; 19%; meno 10-15% per sovrapposizione con SF06"
+A4 copertura: niente detrazione sul sovrapprezzo del marchio,0.1,0.14,mld/anno (gettito),"il Sistema TS conosce il codice AIC e il prezzo di riferimento; quota detratta 50-70% di 1,04 mld; il gettito cala se A1 funziona"
+A5 copertura: contributo di solidarietà sui contributi ai fondi sanitari dal 10% al 15-20%,0.1,0.3,mld/anno (gettito),"contributi datoriali ai fondi sanitari 2,5-3,5 mld (le risorse erogate sono 3,2 mld); +5-10 punti; dato dei contributi non pubblicato"
+A3 fascia C essenziale per ISEE basso e cronici,0.08,0.2,mld/anno (costo),"lista AIFA ristretta di farmaci di fascia C a uso cronico; 5-10% della spesa C con ricetta (3,9 mld), metà dei pazienti con ISEE basso o patologia"
+A6 conto della spesa di tasca propria per fascia ISEE,0.003,0.008,mld/anno (costo),"elaborazioni Sistema TS, INPS (fascia ISEE) e ISTAT; nessun dato individuale esce dal Sistema TS"

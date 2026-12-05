@@ -1,0 +1,125 @@
+esame,regione,anno,organizzato,spontaneo,totale,senza_test,quota_spontaneo_sul_totale,ripartizione
+cervice,Abruzzo,2019,41.9,29.7,71.6,28.400000000000006,41.5,Mezzogiorno
+cervice,Abruzzo,2023,29.2,35.4,64.6,35.400000000000006,54.8,Mezzogiorno
+cervice,Basilicata,2019,63.5,11.8,75.3,24.700000000000003,15.7,Mezzogiorno
+cervice,Basilicata,2023,38.1,15.7,53.8,46.2,29.2,Mezzogiorno
+cervice,Calabria,2019,36.0,24.5,60.5,39.5,40.5,Mezzogiorno
+cervice,Calabria,2023,14.5,42.3,56.8,43.2,74.5,Mezzogiorno
+cervice,Campania,2019,27.0,39.1,66.1,33.900000000000006,59.2,Mezzogiorno
+cervice,Campania,2023,20.5,49.2,69.7,30.299999999999997,70.6,Mezzogiorno
+cervice,Emilia-Romagna,2019,73.0,17.0,90.0,10.0,18.9,Nord
+cervice,Emilia-Romagna,2023,63.4,18.3,81.7,18.299999999999997,22.4,Nord
+cervice,Friuli-Venezia Giulia,2019,69.4,23.4,92.80000000000001,7.199999999999989,25.2,Nord
+cervice,Friuli-Venezia Giulia,2023,70.8,19.4,90.19999999999999,9.800000000000011,21.5,Nord
+cervice,Italia,2019,52.3,28.3,80.6,19.400000000000006,35.1,Italia
+cervice,Italia,2023,45.9,31.2,77.1,22.900000000000006,40.5,Italia
+cervice,Lazio,2019,43.6,44.2,87.80000000000001,12.199999999999989,50.3,Centro
+cervice,Lazio,2023,33.9,49.2,83.1,16.900000000000006,59.2,Centro
+cervice,Liguria,2019,39.7,43.6,83.30000000000001,16.69999999999999,52.3,Nord
+cervice,Liguria,2023,43.3,42.8,86.1,13.900000000000006,49.7,Nord
+cervice,Marche,2019,50.5,32.8,83.3,16.700000000000003,39.4,Centro
+cervice,Marche,2023,41.9,39.1,81.0,19.0,48.3,Centro
+cervice,Molise,2019,26.3,30.8,57.1,42.9,53.9,Mezzogiorno
+cervice,Molise,2023,29.6,46.3,75.9,24.099999999999994,61.0,Mezzogiorno
+cervice,PA Bolzano,2019,64.7,25.2,89.9,10.099999999999994,28.0,Nord
+cervice,PA Bolzano,2023,55.9,28.0,83.9,16.099999999999994,33.4,Nord
+cervice,PA Trento,2019,62.7,19.3,82.0,18.0,23.5,Nord
+cervice,PA Trento,2023,64.2,15.8,80.0,20.0,19.8,Nord
+cervice,Piemonte,2019,66.5,19.3,85.8,14.200000000000003,22.5,Nord
+cervice,Piemonte,2023,60.1,19.0,79.1,20.900000000000006,24.0,Nord
+cervice,Puglia,2019,35.4,40.5,75.9,24.099999999999994,53.4,Mezzogiorno
+cervice,Puglia,2023,52.8,24.4,77.19999999999999,22.80000000000001,31.6,Mezzogiorno
+cervice,Sardegna,2019,60.3,15.7,76.0,24.0,20.7,Mezzogiorno
+cervice,Sardegna,2023,43.5,23.0,66.5,33.5,34.6,Mezzogiorno
+cervice,Sicilia,2019,51.3,18.3,69.6,30.400000000000006,26.3,Mezzogiorno
+cervice,Sicilia,2023,39.6,27.9,67.5,32.5,41.3,Mezzogiorno
+cervice,Toscana,2019,74.3,16.1,90.4,9.599999999999994,17.8,Centro
+cervice,Toscana,2023,67.0,16.5,83.5,16.5,19.8,Centro
+cervice,Umbria,2019,68.5,20.3,88.8,11.200000000000003,22.9,Centro
+cervice,Umbria,2023,73.3,13.5,86.8,13.200000000000003,15.6,Centro
+cervice,Valle d'Aosta,2019,84.2,1.4,85.60000000000001,14.399999999999991,1.6,Nord
+cervice,Valle d'Aosta,2023,36.0,49.8,85.8,14.200000000000003,58.0,Nord
+cervice,Veneto,2019,61.5,26.6,88.1,11.900000000000006,30.2,Nord
+cervice,Veneto,2023,53.5,29.0,82.5,17.5,35.2,Nord
+colon-retto,Abruzzo,2019,29.2,10.1,39.3,60.7,25.7,Mezzogiorno
+colon-retto,Abruzzo,2023,23.6,8.7,32.3,67.7,26.9,Mezzogiorno
+colon-retto,Basilicata,2019,58.2,2.3,60.5,39.5,3.8,Mezzogiorno
+colon-retto,Basilicata,2023,33.4,8.7,42.099999999999994,57.900000000000006,20.7,Mezzogiorno
+colon-retto,Calabria,2019,4.3,4.2,8.5,91.5,49.4,Mezzogiorno
+colon-retto,Calabria,2023,2.3,11.9,14.2,85.8,83.8,Mezzogiorno
+colon-retto,Campania,2019,24.0,9.5,33.5,66.5,28.4,Mezzogiorno
+colon-retto,Campania,2023,16.2,11.8,28.0,72.0,42.1,Mezzogiorno
+colon-retto,Emilia-Romagna,2019,61.8,4.6,66.39999999999999,33.60000000000001,6.9,Nord
+colon-retto,Emilia-Romagna,2023,59.6,7.6,67.2,32.8,11.3,Nord
+colon-retto,Friuli-Venezia Giulia,2019,67.4,6.0,73.4,26.599999999999994,8.2,Nord
+colon-retto,Friuli-Venezia Giulia,2023,67.1,5.3,72.39999999999999,27.60000000000001,7.3,Nord
+colon-retto,Italia,2019,42.2,7.0,49.2,50.8,14.2,Italia
+colon-retto,Italia,2023,38.7,7.9,46.6,53.4,17.0,Italia
+colon-retto,Lazio,2019,40.8,11.6,52.4,47.6,22.1,Centro
+colon-retto,Lazio,2023,35.8,12.5,48.3,51.7,25.9,Centro
+colon-retto,Liguria,2019,41.6,6.1,47.7,52.3,12.8,Nord
+colon-retto,Liguria,2023,46.6,5.4,52.0,48.0,10.4,Nord
+colon-retto,Marche,2019,54.4,7.1,61.5,38.5,11.5,Centro
+colon-retto,Marche,2023,43.8,12.7,56.5,43.5,22.5,Centro
+colon-retto,Molise,2019,17.7,7.2,24.9,75.1,28.9,Mezzogiorno
+colon-retto,Molise,2023,35.2,10.5,45.7,54.3,23.0,Mezzogiorno
+colon-retto,PA Bolzano,2019,54.3,12.9,67.2,32.8,19.2,Nord
+colon-retto,PA Bolzano,2023,49.7,9.9,59.6,40.4,16.6,Nord
+colon-retto,PA Trento,2019,62.2,4.3,66.5,33.5,6.5,Nord
+colon-retto,PA Trento,2023,52.2,4.8,57.0,43.0,8.4,Nord
+colon-retto,Puglia,2019,3.9,5.4,9.3,90.7,58.1,Mezzogiorno
+colon-retto,Puglia,2023,18.1,5.1,23.200000000000003,76.8,22.0,Mezzogiorno
+colon-retto,Sardegna,2019,35.7,8.1,43.800000000000004,56.199999999999996,18.5,Mezzogiorno
+colon-retto,Sardegna,2023,30.7,7.8,38.5,61.5,20.3,Mezzogiorno
+colon-retto,Sicilia,2019,33.7,4.8,38.5,61.5,12.5,Mezzogiorno
+colon-retto,Sicilia,2023,25.2,3.0,28.2,71.8,10.6,Mezzogiorno
+colon-retto,Toscana,2019,64.6,5.1,69.69999999999999,30.30000000000001,7.3,Centro
+colon-retto,Toscana,2023,54.1,6.2,60.300000000000004,39.699999999999996,10.3,Centro
+colon-retto,Umbria,2019,56.9,9.8,66.7,33.3,14.7,Centro
+colon-retto,Umbria,2023,52.8,5.0,57.8,42.2,8.7,Centro
+colon-retto,Valle d'Aosta,2019,69.5,0.0,69.5,30.5,0.0,Nord
+colon-retto,Valle d'Aosta,2023,63.4,6.4,69.8,30.200000000000003,9.2,Nord
+colon-retto,Veneto,2019,70.2,6.2,76.4,23.599999999999994,8.1,Nord
+colon-retto,Veneto,2023,68.0,5.6,73.6,26.400000000000006,7.6,Nord
+mammella,Abruzzo,2019,41.9,17.1,59.0,41.0,29.0,Mezzogiorno
+mammella,Abruzzo,2023,32.5,23.8,56.3,43.7,42.3,Mezzogiorno
+mammella,Basilicata,2019,75.4,4.2,79.60000000000001,20.39999999999999,5.3,Mezzogiorno
+mammella,Basilicata,2023,34.0,12.8,46.8,53.2,27.4,Mezzogiorno
+mammella,Calabria,2019,34.4,22.9,57.3,42.7,40.0,Mezzogiorno
+mammella,Calabria,2023,11.4,36.6,48.0,52.0,76.2,Mezzogiorno
+mammella,Campania,2019,30.6,25.0,55.6,44.4,45.0,Mezzogiorno
+mammella,Campania,2023,28.6,36.2,64.80000000000001,35.19999999999999,55.9,Mezzogiorno
+mammella,Emilia-Romagna,2019,77.3,7.8,85.1,14.900000000000006,9.2,Nord
+mammella,Emilia-Romagna,2023,76.0,10.5,86.5,13.5,12.1,Nord
+mammella,Friuli-Venezia Giulia,2019,71.5,19.4,90.9,9.099999999999994,21.3,Nord
+mammella,Friuli-Venezia Giulia,2023,69.5,20.4,89.9,10.099999999999994,22.7,Nord
+mammella,Italia,2019,56.7,17.9,74.6,25.400000000000006,24.0,Italia
+mammella,Italia,2023,52.9,20.9,73.8,26.200000000000003,28.3,Italia
+mammella,Lazio,2019,54.0,25.2,79.2,20.799999999999997,31.8,Centro
+mammella,Lazio,2023,46.6,31.1,77.7,22.299999999999997,40.0,Centro
+mammella,Liguria,2019,66.7,18.7,85.4,14.599999999999994,21.9,Nord
+mammella,Liguria,2023,63.2,21.3,84.5,15.5,25.2,Nord
+mammella,Marche,2019,51.7,40.4,92.1,7.900000000000006,43.9,Centro
+mammella,Marche,2023,49.3,31.3,80.6,19.400000000000006,38.8,Centro
+mammella,Molise,2019,29.7,26.4,56.099999999999994,43.900000000000006,47.1,Mezzogiorno
+mammella,Molise,2023,49.2,27.1,76.30000000000001,23.69999999999999,35.5,Mezzogiorno
+mammella,PA Bolzano,2019,68.8,10.9,79.7,20.299999999999997,13.7,Nord
+mammella,PA Bolzano,2023,59.4,15.6,75.0,25.0,20.8,Nord
+mammella,PA Trento,2019,78.4,4.1,82.5,17.5,5.0,Nord
+mammella,PA Trento,2023,77.1,3.8,80.89999999999999,19.10000000000001,4.7,Nord
+mammella,Piemonte,2019,65.0,12.5,77.5,22.5,16.1,Nord
+mammella,Piemonte,2023,63.8,13.4,77.2,22.799999999999997,17.4,Nord
+mammella,Puglia,2019,33.4,30.6,64.0,36.0,47.8,Mezzogiorno
+mammella,Puglia,2023,46.8,18.4,65.19999999999999,34.80000000000001,28.2,Mezzogiorno
+mammella,Sardegna,2019,52.5,14.9,67.4,32.599999999999994,22.1,Mezzogiorno
+mammella,Sardegna,2023,39.0,21.5,60.5,39.5,35.5,Mezzogiorno
+mammella,Sicilia,2019,50.7,9.4,60.1,39.9,15.6,Mezzogiorno
+mammella,Sicilia,2023,45.9,13.3,59.2,40.8,22.5,Mezzogiorno
+mammella,Toscana,2019,78.5,7.5,86.0,14.0,8.7,Centro
+mammella,Toscana,2023,70.7,9.6,80.3,19.700000000000003,12.0,Centro
+mammella,Umbria,2019,75.0,13.7,88.7,11.299999999999997,15.4,Centro
+mammella,Umbria,2023,76.6,9.4,86.0,14.0,10.9,Centro
+mammella,Valle d'Aosta,2019,83.3,2.8,86.1,13.900000000000006,3.3,Nord
+mammella,Valle d'Aosta,2023,53.3,16.9,70.19999999999999,29.80000000000001,24.1,Nord
+mammella,Veneto,2019,68.7,17.8,86.5,13.5,20.6,Nord
+mammella,Veneto,2023,67.5,21.0,88.5,11.5,23.7,Nord

@@ -1,0 +1,10 @@
+tipo,area,iscritti,tassa_media_tutti_iscritti,tassa_media_paganti
+non statale,Centro-Nord,111541.0,8125.0,
+non statale,Mezzogiorno,17288.0,3412.0,
+statale,Centro-Nord,1101409.0,1111.0,
+statale,Mezzogiorno,476587.0,651.0,
+telematico,Centro-Nord,176305.0,2324.0,
+telematico,Mezzogiorno,91306.0,2035.0,
+Totale Italia,Italia,,1574.52,2278.25
+Totale Atenei Statali,Italia,,972.01,1553.32
+Totale Atenei Non Statali,Italia,,3741.54,4039.99

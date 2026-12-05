@@ -1,0 +1,50 @@
+indicatore,valore,unita,periodo,fonte,url
+laureati_25_34_genitore_laureato,66.8,%,2025,"ISTAT, Livelli di istruzione 2025, figli 25-34enni che vivono in famiglia, almeno un genitore laureato",https://www.istat.it/wp-content/uploads/2026/11/Report_LivelliRitorniOccupazionali_Anno-2025.pdf
+laureati_25_34_genitore_diplomato,41.6,%,2025,"ISTAT, Livelli di istruzione 2025",https://www.istat.it/wp-content/uploads/2026/11/Report_LivelliRitorniOccupazionali_Anno-2025.pdf
+laureati_25_34_genitori_licenza_media,12.9,%,2025,"ISTAT, Livelli di istruzione 2025 (ragazze 17,5%, ragazzi meno del 10%)",https://www.istat.it/wp-content/uploads/2026/11/Report_LivelliRitorniOccupazionali_Anno-2025.pdf
+laureati_25_34_mezzogiorno,26.5,%,2025,"ISTAT, Livelli di istruzione 2025 (Centro 34,5, Nord 33,0)",https://www.istat.it/wp-content/uploads/2026/11/Report_LivelliRitorniOccupazionali_Anno-2025.pdf
+laureati_25_34_stranieri,12.5,%,2025,"ISTAT, Livelli di istruzione 2025 (italiani 34,0)",https://www.istat.it/wp-content/uploads/2026/11/Report_LivelliRitorniOccupazionali_Anno-2025.pdf
+terziario_ciclo_breve_quota_titoli_italia,1.0,% meno di,2025,"ISTAT, Livelli di istruzione 2025 (Spagna 29,2, Francia 22,5)",https://www.istat.it/wp-content/uploads/2026/11/Report_LivelliRitorniOccupazionali_Anno-2025.pdf
+laureati_almeno_un_genitore_laureato,34.7,%,2025,"AlmaLaurea, Percorsi di laurea 2026 (28,5% nel 2015; 35,6% esclusi i telematici)",https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+laureati_ciclo_unico_genitore_laureato,46.3,%,2025,"AlmaLaurea 2026 (primo livello 32,4)",https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+padri_dei_laureati_con_laurea,21.1,%,2025,"AlmaLaurea 2026 (uomini 45-64 anni nella popolazione 15,1)",https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+laureati_origine_sociale_elevata,22.4,%,2025,"AlmaLaurea 2026 (ciclo unico 32,3)",https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+laureati_origine_esecutiva,23.3,%,2025,"AlmaLaurea 2026 (ciclo unico 17,2)",https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+laureati_con_borsa_di_studio,28.8,%,2025,"AlmaLaurea 2026 (ciclo unico 22,6; primo livello 29,4)",https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+laureati_alloggio_dsu,4.2,%,2025,"AlmaLaurea 2026 (contributo affitto 10,3)",https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+laureati_lavoratori_studenti,11.3,%,2025,"AlmaLaurea 2026 (lavoro continuativo a tempo pieno; con qualsiasi lavoro 68,0)",https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+ritardo_in_piu_senza_borsa,10.8,% di tempo in più,2025,"AlmaLaurea 2026, modello sulla durata degli studi",https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+ritardo_in_piu_lavoratori_studenti,27.6,% di tempo in più,2025,AlmaLaurea 2026,https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+laureati_studio_vicino_casa,68.4,%,2025,"AlmaLaurea 2026 (al più provincia limitrofa al diploma; 73,7 nel 2015)",https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+tasso_passaggio_universita,52.4,%,2023,ISTAT citato da AlmaLaurea 2026,https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+iscritti_idonei_borsa_2023_24,16.8,% degli iscritti,2023/24,Osservatorio regionale per l'università del Piemonte citato da AlmaLaurea 2026,https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sui-percorsi-di-laurea
+abbandono_1_2_anno_statali,13.3,%,2024/25,"ANVUR, Rapporto 2026, triennali (sintesi Università.it)",https://www.universita.it/rapporto-anvur-2026-universita-italiana/
+abbandono_1_2_anno_non_statali,6.4,%,2024/25,"ANVUR, Rapporto 2026",https://www.universita.it/rapporto-anvur-2026-universita-italiana/
+abbandono_1_2_anno_telematiche,18.8,%,2024/25,"ANVUR, Rapporto 2026",https://www.universita.it/rapporto-anvur-2026-universita-italiana/
+coorte_2018_abbandoni_6_anni,26.4,%,2018/19,"ANVUR, Rapporto 2026 (laureati 62,7)",https://www.universita.it/rapporto-anvur-2026-universita-italiana/
+quota_iscritti_telematiche,15.0,%,2024/25,"ANVUR, Rapporto 2026 (6,8 nel 2018/19)",https://www.universita.it/rapporto-anvur-2026-universita-italiana/
+immatricolati_telematiche_residenti_sud,43.0,%,2024/25,"SVIMEZ, Un Paese, due emigrazioni (febbraio 2026), p. 13",https://www.svimez.it/wp-content/uploads/2026/02/report_emgrazioni_informazioni_web_.pdf
+diplomati_sud_iscritti_centronord,69995.0,iscritti,2024/25,"SVIMEZ, Un Paese, due emigrazioni, tab. 2 (13,4% di 521.048)",https://www.svimez.it/wp-content/uploads/2026/02/report_emgrazioni_informazioni_web_.pdf
+immatricolati_sud_centronord_2021,24000.0,immatricolati,2021/22,SVIMEZ 2026 (17.000 nel 2024/25),https://www.svimez.it/wp-content/uploads/2026/02/report_emgrazioni_informazioni_web_.pdf
+costo_emigrazione_laureati_sud,6.8,mld euro/anno,2026,"SVIMEZ 2026, valore del capitale umano dei laureati emigrati verso il Centro-Nord (estero 1,1)",https://www.svimez.it/wp-content/uploads/2026/02/report_emgrazioni_informazioni_web_.pdf
+soglia_isee_borsa_2025_26,27948.6,euro,2025/26,"MUR, DD 180/2025 (ISPE 60.757,87)",https://www.mur.gov.it/it/news/giovedi-20032025/universita-aumentano-gli-importi-delle-borse-di-studio-gli-studenti
+soglia_isee_borsa_2026_27,28339.88,euro,2026/27,"MUR, DD 176/2026 (ISPE 61.608,48)",https://www.pmi.it/?p=467391
+borsa_minima_fuori_sede_2025_26,7072.1,euro,2025/26,"MUR, DD 181/2025 (pendolari 4.132,85)",https://www.mur.gov.it/it/news/giovedi-20032025/universita-aumentano-gli-importi-delle-borse-di-studio-gli-studenti
+borsa_minima_fuori_sede_2026_27,7171.11,euro,2026/27,"MUR, DD 175/2026 (pendolari 4.190,71; in sede 2.890,16)",https://www.pmi.it/?p=467391
+fis_2026_27,845.8,mln euro,2026/27,"MUR, comunicato 12/11/2026 (+19,5%; 307,8 nel 2020)",https://www.mur.gov.it/it/news/giovedi-12112026/universita-borse-di-studio-dal-mur-8458-milioni-di-euro-lanno-accademico
+fis_2025_26,708.0,mln euro,2025/26,"stampa su riparto MUR, di cui 150 PNRR",https://www.orizzontescuola.it/universita-borse-di-studio-2025-26-in-arrivo-150-milioni-extra-dal-pnrr-il-fondo-complessivo-sale-a-708-milioni/
+fis_incremento_strutturale_dal_2026,250.0,mln euro/anno,2026,"L. di bilancio 2026, art. 1 c. 713, citata da Regione Lombardia DGR 6298",https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/03-istruzione-formazione-e-lavoro/06-universita-e-formazione-accademica/red-borse-di-studio-universitarie/allegati/DGR%206298%20Criteri%20e%20linee%20di%20finanziamento%20borse%20di%20studio%202026%202027.pdf
+borse_2024_25,299618.0,borse,2024/25,"MUR, comunicato 12/11/2026 (99,8% degli idonei; 244.171 nel 2020/21)",https://www.mur.gov.it/it/news/giovedi-12112026/universita-borse-di-studio-dal-mur-8458-milioni-di-euro-lanno-accademico
+cofinanziamento_regionale_minimo,40.0,% del FIS,2026,"MUR, comunicato 12/11/2026",https://www.mur.gov.it/it/news/giovedi-12112026/universita-borse-di-studio-dal-mur-8458-milioni-di-euro-lanno-accademico
+no_tax_area_isee,22000.0,euro,dal 2021/22,DM 1014/2021: esonero totale fino a 22.000; riduzioni 80-50-25-10% fino a 30.000,https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo
+detrazione_spese_istruzione_costo,737.2,mln euro,2025,"MEF, Rapporto spese fiscali 2025, n. 277 (scuola e università; 4.435.926 beneficiari)",https://www.mef.gov.it/export/sites/MEF/documenti-allegati/2025/RSF-2025-bis.pdf
+detrazione_canoni_fuori_sede_costo,103.2,mln euro,2025,"MEF, Rapporto spese fiscali 2025, n. 279 (278.429 beneficiari, 370,5 euro in media)",https://www.mef.gov.it/export/sites/MEF/documenti-allegati/2025/RSF-2025-bis.pdf
+posti_letto_pubblici_pre_pnrr,62000.0,posti,2019,"CDP, marzo 2022 (meno dell'8% di 830.000 fuori sede)",https://www.cdp.it/resources/cms/documents/CDP_Brief_Student_housing_quale_futuro_tra_pubblico_e_privato.pdf
+prestito_fondo_studio_massimo_italia,50000.0,euro,2026,"Fondo per lo studio (Consap), DI 17/11/2025: garanzia statale fino al 70%, 18-40 anni, requisito di voto, rimborso 3-15 anni",https://www.unimore.it/sites/default/files/2026-02/Fondo%20per%20lo%20Studio.pdf
+prestito_irfis_sicilia_massimo,10000.0,euro,2026,"Regione Siciliana-IRFIS, tasso zero, 458 domande in 5 giorni",https://regione.sicilia.it/index%2Ephp/la-regione-informa/prestito-d-onore-inviate-irfis-458-domande-5-giorni
+stanza_singola_media_italia,575.0,euro/mese,ago 2026,"Immobiliare.it Insights (stampa; -6,2% in un anno)",https://www.agi.it/economia/news/2026-08-12/affitto-stanze-studenti-38483571/
+stanza_singola_milano,704.0,euro/mese,ago 2026,Immobiliare.it Insights (stampa),https://www.agi.it/economia/news/2026-08-12/affitto-stanze-studenti-38483571/
+effetto_borsa_abbandono_primo_anno,33.0,% dei borsisti che avrebbe lasciato,2003-2013,"Modena, Rettore e Tanzi, IZA DP 12886 (2020), dati di tutti gli atenei",https://repec.iza.org/dp12886.pdf
+effetto_bourse_francia_iscrizione,5.0,punti % fino a,2008-2010,"Fack e Grenet, AEJ Applied 2015: 1.500 euro l'anno aumentano iscrizione, permanenza e laurea",https://halshs.archives-ouvertes.fr/halshs-01155638v1/file/Fack_Grenet_2014.pdf
+bafoeg_massimo_mensile,992.0,euro/mese,2025/26,"BAföG (Germania): metà prestito senza interessi, rimborso massimo 10.010 euro",https://www.verbraucherzentrale.de/node/44033
+andalucia_bonifica_crediti,99.0,% dei crediti superati,dal 2017/18,Junta de Andalucía: matrícula gratuita dal 2° anno per i crediti superati al primo tentativo,https://www.juntadeandalucia.es/organismos/universidadinvestigacioneinnovacion/areas/universidad/talento/paginas/guia-99.html

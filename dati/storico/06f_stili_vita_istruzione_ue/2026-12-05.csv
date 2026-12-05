@@ -1,0 +1,85 @@
+isced11,sex,age,geo,time,valore,flag,indicatore,dataset
+TOTAL,T,Y15-64,EU27_2020,2019,22.5,,fumatori quotidiani,hlth_ehis_sk1e
+TOTAL,T,Y15-64,DE,2019,27.1,,fumatori quotidiani,hlth_ehis_sk1e
+TOTAL,T,Y15-64,ES,2019,23.2,,fumatori quotidiani,hlth_ehis_sk1e
+TOTAL,T,Y15-64,FR,2019,22.4,,fumatori quotidiani,hlth_ehis_sk1e
+TOTAL,T,Y15-64,IT,2019,20.1,,fumatori quotidiani,hlth_ehis_sk1e
+TOTAL,T,Y15-64,NL,2019,16.9,,fumatori quotidiani,hlth_ehis_sk1e
+TOTAL,T,Y15-64,SE,2019,7.7,,fumatori quotidiani,hlth_ehis_sk1e
+ED0-2,T,Y15-64,EU27_2020,2019,26.1,,fumatori quotidiani,hlth_ehis_sk1e
+ED0-2,T,Y15-64,DE,2019,31.8,,fumatori quotidiani,hlth_ehis_sk1e
+ED0-2,T,Y15-64,ES,2019,28.3,,fumatori quotidiani,hlth_ehis_sk1e
+ED0-2,T,Y15-64,FR,2019,26.3,,fumatori quotidiani,hlth_ehis_sk1e
+ED0-2,T,Y15-64,IT,2019,22.8,,fumatori quotidiani,hlth_ehis_sk1e
+ED0-2,T,Y15-64,NL,2019,24.4,,fumatori quotidiani,hlth_ehis_sk1e
+ED0-2,T,Y15-64,SE,2019,13.2,,fumatori quotidiani,hlth_ehis_sk1e
+ED3_4,T,Y15-64,EU27_2020,2019,25.6,,fumatori quotidiani,hlth_ehis_sk1e
+ED3_4,T,Y15-64,DE,2019,30.5,,fumatori quotidiani,hlth_ehis_sk1e
+ED3_4,T,Y15-64,ES,2019,23.7,,fumatori quotidiani,hlth_ehis_sk1e
+ED3_4,T,Y15-64,FR,2019,22.4,,fumatori quotidiani,hlth_ehis_sk1e
+ED3_4,T,Y15-64,IT,2019,20.1,,fumatori quotidiani,hlth_ehis_sk1e
+ED3_4,T,Y15-64,NL,2019,19.7,,fumatori quotidiani,hlth_ehis_sk1e
+ED3_4,T,Y15-64,SE,2019,9.0,,fumatori quotidiani,hlth_ehis_sk1e
+ED5-8,T,Y15-64,EU27_2020,2019,14.3,,fumatori quotidiani,hlth_ehis_sk1e
+ED5-8,T,Y15-64,DE,2019,16.1,,fumatori quotidiani,hlth_ehis_sk1e
+ED5-8,T,Y15-64,ES,2019,16.6,,fumatori quotidiani,hlth_ehis_sk1e
+ED5-8,T,Y15-64,FR,2019,17.4,,fumatori quotidiani,hlth_ehis_sk1e
+ED5-8,T,Y15-64,IT,2019,14.1,,fumatori quotidiani,hlth_ehis_sk1e
+ED5-8,T,Y15-64,NL,2019,7.8,,fumatori quotidiani,hlth_ehis_sk1e
+ED5-8,T,Y15-64,SE,2019,3.6,,fumatori quotidiani,hlth_ehis_sk1e
+TOTAL,T,Y15-64,EU27_2020,2019,14.8,,obesi,hlth_ehis_bm1e
+TOTAL,T,Y15-64,DE,2019,17.6,,obesi,hlth_ehis_bm1e
+TOTAL,T,Y15-64,ES,2019,13.9,,obesi,hlth_ehis_bm1e
+TOTAL,T,Y15-64,FR,2019,13.6,,obesi,hlth_ehis_bm1e
+TOTAL,T,Y15-64,IT,2019,10.0,,obesi,hlth_ehis_bm1e
+TOTAL,T,Y15-64,NL,2019,13.3,,obesi,hlth_ehis_bm1e
+TOTAL,T,Y15-64,SE,2019,14.2,,obesi,hlth_ehis_bm1e
+ED0-2,T,Y15-64,EU27_2020,2019,16.8,,obesi,hlth_ehis_bm1e
+ED0-2,T,Y15-64,DE,2019,20.9,,obesi,hlth_ehis_bm1e
+ED0-2,T,Y15-64,ES,2019,18.2,,obesi,hlth_ehis_bm1e
+ED0-2,T,Y15-64,FR,2019,17.5,,obesi,hlth_ehis_bm1e
+ED0-2,T,Y15-64,IT,2019,12.3,,obesi,hlth_ehis_bm1e
+ED0-2,T,Y15-64,NL,2019,16.5,,obesi,hlth_ehis_bm1e
+ED0-2,T,Y15-64,SE,2019,14.7,,obesi,hlth_ehis_bm1e
+ED3_4,T,Y15-64,EU27_2020,2019,16.2,,obesi,hlth_ehis_bm1e
+ED3_4,T,Y15-64,DE,2019,18.9,,obesi,hlth_ehis_bm1e
+ED3_4,T,Y15-64,ES,2019,12.8,,obesi,hlth_ehis_bm1e
+ED3_4,T,Y15-64,FR,2019,11.6,,obesi,hlth_ehis_bm1e
+ED3_4,T,Y15-64,IT,2019,9.3,,obesi,hlth_ehis_bm1e
+ED3_4,T,Y15-64,NL,2019,14.6,,obesi,hlth_ehis_bm1e
+ED3_4,T,Y15-64,SE,2019,17.7,,obesi,hlth_ehis_bm1e
+ED5-8,T,Y15-64,EU27_2020,2019,10.9,,obesi,hlth_ehis_bm1e
+ED5-8,T,Y15-64,DE,2019,12.5,,obesi,hlth_ehis_bm1e
+ED5-8,T,Y15-64,ES,2019,9.9,,obesi,hlth_ehis_bm1e
+ED5-8,T,Y15-64,FR,2019,9.8,,obesi,hlth_ehis_bm1e
+ED5-8,T,Y15-64,IT,2019,6.8,,obesi,hlth_ehis_bm1e
+ED5-8,T,Y15-64,NL,2019,9.0,,obesi,hlth_ehis_bm1e
+ED5-8,T,Y15-64,SE,2019,11.3,,obesi,hlth_ehis_bm1e
+TOTAL,T,Y15-64,EU27_2020,2019,34.0,,attività aerobica raccomandata,hlth_ehis_pe9e
+TOTAL,T,Y15-64,DE,2019,52.2,,attività aerobica raccomandata,hlth_ehis_pe9e
+TOTAL,T,Y15-64,ES,2019,37.9,,attività aerobica raccomandata,hlth_ehis_pe9e
+TOTAL,T,Y15-64,FR,2019,29.7,,attività aerobica raccomandata,hlth_ehis_pe9e
+TOTAL,T,Y15-64,IT,2019,22.9,,attività aerobica raccomandata,hlth_ehis_pe9e
+TOTAL,T,Y15-64,NL,2019,63.4,,attività aerobica raccomandata,hlth_ehis_pe9e
+TOTAL,T,Y15-64,SE,2019,54.9,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED0-2,T,Y15-64,EU27_2020,2019,23.7,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED0-2,T,Y15-64,DE,2019,48.4,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED0-2,T,Y15-64,ES,2019,29.7,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED0-2,T,Y15-64,FR,2019,25.9,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED0-2,T,Y15-64,IT,2019,17.2,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED0-2,T,Y15-64,NL,2019,59.9,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED0-2,T,Y15-64,SE,2019,48.4,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED3_4,T,Y15-64,EU27_2020,2019,33.8,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED3_4,T,Y15-64,DE,2019,50.6,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED3_4,T,Y15-64,ES,2019,40.0,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED3_4,T,Y15-64,FR,2019,31.5,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED3_4,T,Y15-64,IT,2019,24.4,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED3_4,T,Y15-64,NL,2019,59.9,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED3_4,T,Y15-64,SE,2019,52.1,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED5-8,T,Y15-64,EU27_2020,2019,42.6,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED5-8,T,Y15-64,DE,2019,58.6,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED5-8,T,Y15-64,ES,2019,46.2,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED5-8,T,Y15-64,FR,2019,33.5,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED5-8,T,Y15-64,IT,2019,31.1,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED5-8,T,Y15-64,NL,2019,70.8,,attività aerobica raccomandata,hlth_ehis_pe9e
+ED5-8,T,Y15-64,SE,2019,60.5,,attività aerobica raccomandata,hlth_ehis_pe9e

@@ -1,0 +1,121 @@
+geo,coicop,unit,time,valore,flag,voce
+EU27_2020,CP00,RCH_A_AVG,2019,1.4,,indice generale
+EU27_2020,CP00,RCH_A_AVG,2020,0.7,,indice generale
+EU27_2020,CP00,RCH_A_AVG,2021,2.9,,indice generale
+EU27_2020,CP00,RCH_A_AVG,2022,9.2,,indice generale
+EU27_2020,CP00,RCH_A_AVG,2023,6.4,,indice generale
+EU27_2020,CP00,RCH_A_AVG,2024,2.6,,indice generale
+EU27_2020,CP00,RCH_A_AVG,2025,2.5,,indice generale
+DE,CP00,RCH_A_AVG,2019,1.4,,indice generale
+DE,CP00,RCH_A_AVG,2020,0.4,,indice generale
+DE,CP00,RCH_A_AVG,2021,3.2,,indice generale
+DE,CP00,RCH_A_AVG,2022,8.7,,indice generale
+DE,CP00,RCH_A_AVG,2023,6.0,,indice generale
+DE,CP00,RCH_A_AVG,2024,2.5,,indice generale
+DE,CP00,RCH_A_AVG,2025,2.3,,indice generale
+ES,CP00,RCH_A_AVG,2019,0.8,,indice generale
+ES,CP00,RCH_A_AVG,2020,-0.3,,indice generale
+ES,CP00,RCH_A_AVG,2021,3.0,,indice generale
+ES,CP00,RCH_A_AVG,2022,8.3,,indice generale
+ES,CP00,RCH_A_AVG,2023,3.4,,indice generale
+ES,CP00,RCH_A_AVG,2024,2.9,,indice generale
+ES,CP00,RCH_A_AVG,2025,2.7,,indice generale
+FR,CP00,RCH_A_AVG,2019,1.3,,indice generale
+FR,CP00,RCH_A_AVG,2020,0.5,,indice generale
+FR,CP00,RCH_A_AVG,2021,2.1,,indice generale
+FR,CP00,RCH_A_AVG,2022,5.9,,indice generale
+FR,CP00,RCH_A_AVG,2023,5.7,,indice generale
+FR,CP00,RCH_A_AVG,2024,2.3,,indice generale
+FR,CP00,RCH_A_AVG,2025,0.9,,indice generale
+IT,CP00,RCH_A_AVG,2019,0.6,,indice generale
+IT,CP00,RCH_A_AVG,2020,-0.1,,indice generale
+IT,CP00,RCH_A_AVG,2021,1.9,,indice generale
+IT,CP00,RCH_A_AVG,2022,8.7,,indice generale
+IT,CP00,RCH_A_AVG,2023,5.9,,indice generale
+IT,CP00,RCH_A_AVG,2024,1.1,,indice generale
+IT,CP00,RCH_A_AVG,2025,1.7,,indice generale
+EU27_2020,CP011,RCH_A_AVG,2019,2.2,,alimentari
+EU27_2020,CP011,RCH_A_AVG,2020,2.7,,alimentari
+EU27_2020,CP011,RCH_A_AVG,2021,1.5,,alimentari
+EU27_2020,CP011,RCH_A_AVG,2022,12.2,,alimentari
+EU27_2020,CP011,RCH_A_AVG,2023,12.7,,alimentari
+EU27_2020,CP011,RCH_A_AVG,2024,2.0,,alimentari
+EU27_2020,CP011,RCH_A_AVG,2025,2.8,,alimentari
+DE,CP011,RCH_A_AVG,2019,1.4,,alimentari
+DE,CP011,RCH_A_AVG,2020,2.4,,alimentari
+DE,CP011,RCH_A_AVG,2021,3.1,,alimentari
+DE,CP011,RCH_A_AVG,2022,13.3,,alimentari
+DE,CP011,RCH_A_AVG,2023,12.9,,alimentari
+DE,CP011,RCH_A_AVG,2024,1.8,,alimentari
+DE,CP011,RCH_A_AVG,2025,2.1,,alimentari
+ES,CP011,RCH_A_AVG,2019,1.0,,alimentari
+ES,CP011,RCH_A_AVG,2020,2.4,,alimentari
+ES,CP011,RCH_A_AVG,2021,1.6,,alimentari
+ES,CP011,RCH_A_AVG,2022,11.9,,alimentari
+ES,CP011,RCH_A_AVG,2023,11.6,,alimentari
+ES,CP011,RCH_A_AVG,2024,3.5,,alimentari
+ES,CP011,RCH_A_AVG,2025,2.1,,alimentari
+FR,CP011,RCH_A_AVG,2019,2.5,,alimentari
+FR,CP011,RCH_A_AVG,2020,2.2,,alimentari
+FR,CP011,RCH_A_AVG,2021,0.7,,alimentari
+FR,CP011,RCH_A_AVG,2022,7.4,,alimentari
+FR,CP011,RCH_A_AVG,2023,12.4,,alimentari
+FR,CP011,RCH_A_AVG,2024,1.3,,alimentari
+FR,CP011,RCH_A_AVG,2025,0.7,,alimentari
+IT,CP011,RCH_A_AVG,2019,0.8,,alimentari
+IT,CP011,RCH_A_AVG,2020,1.7,,alimentari
+IT,CP011,RCH_A_AVG,2021,0.5,,alimentari
+IT,CP011,RCH_A_AVG,2022,9.4,,alimentari
+IT,CP011,RCH_A_AVG,2023,10.2,,alimentari
+IT,CP011,RCH_A_AVG,2024,2.4,,alimentari
+IT,CP011,RCH_A_AVG,2025,2.5,,alimentari
+EU27_2020,CP045,RCH_A_AVG,2019,2.0,,"elettricità, gas e combustibili"
+EU27_2020,CP045,RCH_A_AVG,2020,-3.3,,"elettricità, gas e combustibili"
+EU27_2020,CP045,RCH_A_AVG,2021,9.8,,"elettricità, gas e combustibili"
+EU27_2020,CP045,RCH_A_AVG,2022,42.4,,"elettricità, gas e combustibili"
+EU27_2020,CP045,RCH_A_AVG,2023,1.4,,"elettricità, gas e combustibili"
+EU27_2020,CP045,RCH_A_AVG,2024,-0.8,,"elettricità, gas e combustibili"
+EU27_2020,CP045,RCH_A_AVG,2025,1.4,,"elettricità, gas e combustibili"
+DE,CP045,RCH_A_AVG,2019,2.9,,"elettricità, gas e combustibili"
+DE,CP045,RCH_A_AVG,2020,-1.7,,"elettricità, gas e combustibili"
+DE,CP045,RCH_A_AVG,2021,4.5,,"elettricità, gas e combustibili"
+DE,CP045,RCH_A_AVG,2022,38.6,,"elettricità, gas e combustibili"
+DE,CP045,RCH_A_AVG,2023,11.3,,"elettricità, gas e combustibili"
+DE,CP045,RCH_A_AVG,2024,-3.2,,"elettricità, gas e combustibili"
+DE,CP045,RCH_A_AVG,2025,-2.1,,"elettricità, gas e combustibili"
+ES,CP045,RCH_A_AVG,2019,-5.0,,"elettricità, gas e combustibili"
+ES,CP045,RCH_A_AVG,2020,-9.7,,"elettricità, gas e combustibili"
+ES,CP045,RCH_A_AVG,2021,26.3,,"elettricità, gas e combustibili"
+ES,CP045,RCH_A_AVG,2022,31.4,,"elettricità, gas e combustibili"
+ES,CP045,RCH_A_AVG,2023,-27.5,,"elettricità, gas e combustibili"
+ES,CP045,RCH_A_AVG,2024,4.6,,"elettricità, gas e combustibili"
+ES,CP045,RCH_A_AVG,2025,10.7,,"elettricità, gas e combustibili"
+FR,CP045,RCH_A_AVG,2019,3.1,,"elettricità, gas e combustibili"
+FR,CP045,RCH_A_AVG,2020,-2.0,,"elettricità, gas e combustibili"
+FR,CP045,RCH_A_AVG,2021,9.3,,"elettricità, gas e combustibili"
+FR,CP045,RCH_A_AVG,2022,24.1,,"elettricità, gas e combustibili"
+FR,CP045,RCH_A_AVG,2023,9.0,,"elettricità, gas e combustibili"
+FR,CP045,RCH_A_AVG,2024,7.7,,"elettricità, gas e combustibili"
+FR,CP045,RCH_A_AVG,2025,-6.0,,"elettricità, gas e combustibili"
+IT,CP045,RCH_A_AVG,2019,1.8,,"elettricità, gas e combustibili"
+IT,CP045,RCH_A_AVG,2020,-8.4,,"elettricità, gas e combustibili"
+IT,CP045,RCH_A_AVG,2021,16.1,,"elettricità, gas e combustibili"
+IT,CP045,RCH_A_AVG,2022,85.4,,"elettricità, gas e combustibili"
+IT,CP045,RCH_A_AVG,2023,-5.0,,"elettricità, gas e combustibili"
+IT,CP045,RCH_A_AVG,2024,-16.6,,"elettricità, gas e combustibili"
+IT,CP045,RCH_A_AVG,2025,-0.9,,"elettricità, gas e combustibili"
+DE,CP00,VAR_2021_2024_PCT,2021-2024,18.1,,indice generale
+DE,CP011,VAR_2021_2024_PCT,2021-2024,30.1,,alimentari
+DE,CP045,VAR_2021_2024_PCT,2021-2024,49.3,,"elettricità, gas e combustibili"
+ES,CP00,VAR_2021_2024_PCT,2021-2024,15.2,,indice generale
+ES,CP011,VAR_2021_2024_PCT,2021-2024,29.2,,alimentari
+ES,CP045,VAR_2021_2024_PCT,2021-2024,-0.3,,"elettricità, gas e combustibili"
+EU27_2020,CP00,VAR_2021_2024_PCT,2021-2024,19.2,,indice generale
+EU27_2020,CP011,VAR_2021_2024_PCT,2021-2024,29.0,,alimentari
+EU27_2020,CP045,VAR_2021_2024_PCT,2021-2024,43.2,,"elettricità, gas e combustibili"
+FR,CP00,VAR_2021_2024_PCT,2021-2024,14.5,,indice generale
+FR,CP011,VAR_2021_2024_PCT,2021-2024,22.3,,alimentari
+FR,CP045,VAR_2021_2024_PCT,2021-2024,45.7,,"elettricità, gas e combustibili"
+IT,CP00,VAR_2021_2024_PCT,2021-2024,16.5,,indice generale
+IT,CP011,VAR_2021_2024_PCT,2021-2024,23.5,,alimentari
+IT,CP045,VAR_2021_2024_PCT,2021-2024,46.9,,"elettricità, gas e combustibili"

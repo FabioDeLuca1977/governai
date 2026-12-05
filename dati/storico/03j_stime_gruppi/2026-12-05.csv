@@ -1,0 +1,39 @@
+stima,valore,unita,metodo
+giornate retribuite per posizione di operaio agricolo (2025),120.0,giornate,122 mln giornate / 1.018 mila posizioni
+giornate retribuite per posizione di dipendente privato extra agricolo (2025),246.0,giornate,4.474 mln / 18.186 mila
+imponibile annuo per posizione di operaio agricolo (2025),9827.0,euro,10.004 mln / 1.018 mila
+imponibile annuo per posizione di dipendente privato extra agricolo (2025),25351.0,euro,461.039 mln / 18.186 mila
+imponibile per giornata: operai agricoli (2025),82.0,euro,10.004 mln / 122 mln giornate
+imponibile per giornata: dipendenti privati extra agricoli (2025),103.0,euro,461.039 / 4.474
+ispezioni avviate in agricoltura ogni 100 aziende con operai (2025),6.1,per 100,10.044 / 164.551
+imprese nella Rete del lavoro agricolo di qualità ogni 100 aziende con operai,7.5,per 100,12.408 (luglio 2026) / 164.551 (2025)
+"condizionalità sociale: aziende sanzionate ogni 1.000 beneficiari PAC (campagna 2024, ordine di grandezza)",0.46,per 1.000,319 / circa 700.000 beneficiari dei pagamenti diretti (ipotesi GovernAI sull'ordine di grandezza)
+"capi azienda sotto i 40 anni, IT 2020 (TOTAL)",9.3,%,"ef_m_farmang, Y_LT25+Y25-34+Y35-39 / TOTAL"
+"capi azienda di 65 anni e più, IT 2020 (TOTAL)",42.6,%,ef_m_farmang
+"capi azienda donne, IT 2020 (TOTAL)",31.5,%,ef_m_farmang
+"capi azienda di 65 anni e più per ogni capo sotto i 40, IT 2020 (TOTAL)",4.6,rapporto,ef_m_farmang
+"capi azienda sotto i 40 anni, IT 2023 (ABVTH)",7.9,%,"ef_m_farmang, Y_LT25+Y25-34+Y35-39 / TOTAL"
+"capi azienda di 65 anni e più, IT 2023 (ABVTH)",45.1,%,ef_m_farmang
+"capi azienda donne, IT 2023 (ABVTH)",32.9,%,ef_m_farmang
+"capi azienda di 65 anni e più per ogni capo sotto i 40, IT 2023 (ABVTH)",5.7,rapporto,ef_m_farmang
+"capi azienda sotto i 40 anni, EU27_2020 2020 (TOTAL)",11.9,%,"ef_m_farmang, Y_LT25+Y25-34+Y35-39 / TOTAL"
+"capi azienda di 65 anni e più, EU27_2020 2020 (TOTAL)",33.2,%,ef_m_farmang
+"capi azienda donne, EU27_2020 2020 (TOTAL)",31.6,%,ef_m_farmang
+"capi azienda di 65 anni e più per ogni capo sotto i 40, EU27_2020 2020 (TOTAL)",2.8,rapporto,ef_m_farmang
+"capi azienda sotto i 40 anni, EU27_2020 2023 (ABVTH)",11.8,%,"ef_m_farmang, Y_LT25+Y25-34+Y35-39 / TOTAL"
+"capi azienda di 65 anni e più, EU27_2020 2023 (ABVTH)",32.4,%,ef_m_farmang
+"capi azienda donne, EU27_2020 2023 (ABVTH)",28.4,%,ef_m_farmang
+"capi azienda di 65 anni e più per ogni capo sotto i 40, EU27_2020 2023 (ABVTH)",2.8,rapporto,ef_m_farmang
+"aziende con produzione standard sotto 8.000 euro, Italia 2020",52.2,% delle aziende,ef_m_farmang KE_GE0_LT2+KE2-7
+"quota della produzione standard delle aziende sotto 8.000 euro, Italia 2020",3.2,% della produzione,ef_m_farmang
+"aziende con produzione standard di 100.000 euro e più, Italia 2020",9.0,% delle aziende,ef_m_farmang KE_GE100
+"quota della produzione standard delle aziende da 100.000 euro e più, Italia 2020",72.8,% della produzione,ef_m_farmang
+"quota della superficie delle aziende da 100.000 euro e più, Italia 2020",45.9,% della SAU,ef_m_farmang
+"quota della superficie agricola guidata da capi di 65 anni e più, Italia 2020",27.1,% della SAU,ef_m_farmang
+"quota della superficie nelle aziende guidate da donne, Italia 2020",22.8,%,ef_m_farmang sex=F / T
+"quota della produzione standard nelle aziende guidate da donne, Italia 2020",17.8,%,ef_m_farmang sex=F / T
+"produzione standard media per azienda, capi Y25-34, Italia 2020",80671.0,euro,ef_m_farmang EUR / HLD; media di tutte le aziende 50.079
+"produzione standard media per azienda, capi Y_GE65, Italia 2020",27068.0,euro,ef_m_farmang EUR / HLD; media di tutte le aziende 50.079
+"redditi da lavoro dipendente per ora lavorata, agricoltura, Italia 2025",13.1,euro/ora,nama_10_a10 D1 / nama_10_a10_e SAL_DC THS_HW; comprende i contributi del datore
+"redditi da lavoro dipendente per ora lavorata, totale economia, Italia 2025",26.6,euro/ora,nama_10_a10 D1 / nama_10_a10_e SAL_DC THS_HW; comprende i contributi del datore
+importo medio delle nuove pensioni CDCM rispetto alla media di tutte le gestioni,59.0,%,"724 euro (CDCM 2024, INPS flussi) / 1.218 euro (tutte le gestioni 2024, sintesi di stampa dei dati INPS)"
