@@ -1,0 +1,49 @@
+region_code,name,EQI,qualityp,impartialityp,corruptionp,rango_ue_dal_basso,rango_qualita_dal_basso,regioni_ue,EQI_2021
+ITC1,Piemonte,-0.28,0.151,-0.801,-0.151,84.0,103.0,210.0,-0.503
+ITC2,Valle d’Aosta,-0.127,0.75,-0.762,-0.351,99.0,157.0,210.0,-0.51
+ITC3,Liguria,0.081,0.041,0.014,0.178,116.0,94.0,210.0,-0.616
+ITC4,Lombardia,-0.225,0.411,-0.841,-0.214,89.0,132.0,210.0,-0.798
+ITF1,Abruzzo,-0.903,-0.446,-1.21,-0.925,53.0,71.0,210.0,-1.096
+ITF2,Molise,-1.938,-2.113,-2.152,-1.275,4.0,5.0,210.0,-1.205
+ITF3,Campania,-1.215,-1.191,-1.187,-1.097,21.0,29.0,210.0,-1.912
+ITF4,Puglia,-1.266,-1.492,-1.458,-0.67,16.0,15.0,210.0,-1.331
+ITF5,Basilicata,-1.079,-0.758,-1.345,-0.984,37.0,58.0,210.0,-1.421
+ITF6,Calabria,-1.278,-1.395,-1.389,-0.869,14.0,17.0,210.0,-2.069
+ITG1,Sicilia,-2.059,-2.116,-2.452,-1.32,3.0,4.0,210.0,-1.347
+ITG2,Sardegna,-0.225,-0.438,-0.127,-0.079,89.0,74.0,210.0,-1.252
+ITH1,Bolzano/Bozen,0.075,0.618,-0.452,0.048,115.0,150.0,210.0,-0.238
+ITH2,Trento,0.411,1.113,-0.131,0.194,130.0,181.0,210.0,0.021
+ITH3,Veneto,-0.403,-0.265,-0.914,0.027,81.0,79.0,210.0,-0.137
+ITH4,Friuli-Venezia Giulia,0.718,1.111,0.506,0.436,148.0,180.0,210.0,-0.048
+ITH5,Emilia-Romagna,-1.102,-0.083,-1.986,-1.082,33.0,87.0,210.0,-0.372
+ITI1,Toscana,-0.514,-0.085,-0.847,-0.538,77.0,86.0,210.0,-0.346
+ITI2,Umbria,-0.945,-0.601,-1.472,-0.628,48.0,65.0,210.0,-0.719
+ITI3,Marche,-0.152,0.419,-0.508,-0.347,96.0,134.0,210.0,-0.731
+ITI4,Lazio,-1.068,-1.014,-1.37,-0.67,39.0,44.0,210.0,-1.191
+media regioni Austria,Austria,0.923,0.979,1.21,0.451,,,,
+media regioni Belgium,Belgium,0.436,0.393,0.397,0.457,,,,
+media regioni Bulgaria,Bulgaria,-1.579,-2.011,-1.142,-1.36,,,,
+media regioni Croatia,Croatia,-0.986,-0.835,-0.924,-1.061,,,,
+media regioni Cyprus,Cyprus,-0.556,-0.415,-0.488,-0.686,,,,
+media regioni Czech Republic,Czech Republic,-0.188,0.151,-0.302,-0.385,,,,
+media regioni Denmark,Denmark,1.826,1.679,1.598,1.943,,,,
+media regioni Estonia,Estonia,0.736,0.605,0.736,0.762,,,,
+media regioni Finland,Finland,1.85,1.672,1.858,1.757,,,,
+media regioni France,France,0.241,0.118,0.321,0.251,,,,
+media regioni Germany,Germany,0.911,0.563,0.872,1.169,,,,
+media regioni Greece,Greece,-0.813,-0.412,-0.839,-1.073,,,,
+media regioni Hungary,Hungary,-1.171,-1.064,-0.943,-1.342,,,,
+media regioni Ireland,Ireland,1.035,1.091,0.863,1.005,,,,
+media regioni Italy,Italy,-0.643,-0.352,-0.994,-0.491,,,,
+media regioni Latvia,Latvia,-0.227,-0.205,-0.109,-0.335,,,,
+media regioni Lithuania,Lithuania,0.044,0.07,0.246,-0.192,,,,
+media regioni Luxembourg,Luxembourg,1.305,1.235,1.296,1.199,,,,
+media regioni Malta,Malta,-0.471,-0.094,-0.333,-0.922,,,,
+media regioni Netherlands,Netherlands,1.288,1.177,1.183,1.322,,,,
+media regioni Poland,Poland,-0.952,-1.189,-0.968,-0.563,,,,
+media regioni Portugal,Portugal,0.11,0.174,0.4,-0.261,,,,
+media regioni Romania,Romania,-1.268,-1.473,-0.976,-1.176,,,,
+media regioni Slovakia,Slovakia,-0.844,-0.762,-0.624,-1.025,,,,
+media regioni Slovenia,Slovenia,-0.058,0.078,-0.013,-0.232,,,,
+media regioni Spain,Spain,-0.146,0.113,-0.275,-0.256,,,,
+media regioni Sweden,Sweden,1.421,1.201,1.324,1.537,,,,

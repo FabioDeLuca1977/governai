@@ -1,6 +1,6 @@
 tipo_comune,comuni,aliquota_media_comunale_10000_pct,aliquota_media_comunale_15000_pct,aliquota_media_comunale_27243_pct,aliquota_media_comunale_50000_pct,aliquota_media_comunale_100000_pct
-aliquota unica,3851,0.744,0.744,0.744,0.744,0.744
-aliquota unica con soglia di esenzione,2000,0.153,0.594,0.785,0.786,0.786
+aliquota unica,3848,0.745,0.745,0.745,0.745,0.745
+aliquota unica con soglia di esenzione,2003,0.153,0.594,0.785,0.786,0.786
 non istituita,883,0.0,0.0,0.0,0.0,0.0
 scaglioni,323,0.619,0.619,0.635,0.689,0.754
 scaglioni con soglia di esenzione,840,0.07,0.43,0.646,0.707,0.78

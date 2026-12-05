@@ -1,0 +1,109 @@
+codice,comune,provincia,regione,ripartizione,bacino_padano,popolazione_2024,pm25_max_2019,pm25_max_2024,pm10_max_2019,pm10_max_2024,no2_max_2019,no2_max_2024,giorni_pm10_oltre_50_2024,giorni_pm10_oltre_50_2019,pm25_oltre_limite_attuale_2024,pm25_oltre_limite_2030_2024,pm25_volte_limite_2030,pm10_oltre_limite_attuale_2024,pm10_oltre_limite_2030_2024,pm10_volte_limite_2030,no2_oltre_limite_attuale_2024,no2_oltre_limite_2030_2024,no2_volte_limite_2030,pm10_giorni_oltre_35_2024,almeno_un_limite_2030_superato
+110001,Andria,Barletta-Andria-Trani,Puglia,Mezzogiorno,False,96607.0,23.0,36.0,23.0,26.0,23.0,26.0,13.0,7.0,True,True,3.6,False,True,1.3,False,True,1.3,False,True
+028060,Padova,Padova,Veneto,Centro-Nord,True,207694.0,26.0,24.0,37.0,34.0,38.0,28.0,65.0,71.0,False,True,2.4,False,True,1.7,False,True,1.4,True,True
+108033,Monza,Monza e della Brianza,Lombardia,Centro-Nord,True,123131.0,20.0,24.0,29.0,30.0,46.0,28.0,54.0,44.0,False,True,2.4,False,True,1.5,False,True,1.4,True,True
+019036,Cremona,Cremona,Lombardia,Centro-Nord,True,71062.0,26.0,23.0,35.0,33.0,33.0,24.0,57.0,64.0,False,True,2.3,False,True,1.65,False,True,1.2,True,True
+029041,Rovigo,Rovigo,Veneto,Centro-Nord,True,49976.0,24.0,23.0,34.0,32.0,31.0,24.0,57.0,69.0,False,True,2.3,False,True,1.6,False,True,1.2,True,True
+027042,Venezia,Venezia,Veneto,Centro-Nord,True,249466.0,25.0,22.0,34.0,31.0,51.0,35.0,61.0,68.0,False,True,2.2,False,True,1.55,False,True,1.75,True,True
+017029,Brescia,Brescia,Lombardia,Centro-Nord,True,199949.0,25.0,22.0,33.0,30.0,58.0,38.0,56.0,53.0,False,True,2.2,False,True,1.5,False,True,1.9,True,True
+024116,Vicenza,Vicenza,Veneto,Centro-Nord,True,110492.0,26.0,22.0,33.0,32.0,32.0,29.0,64.0,59.0,False,True,2.2,False,True,1.6,False,True,1.45,True,True
+098031,Lodi,Lodi,Lombardia,Centro-Nord,True,45349.0,23.0,21.0,29.0,30.0,33.0,22.0,49.0,55.0,False,True,2.1,False,True,1.5,False,True,1.1,True,True
+015146,Milano,Milano,Lombardia,Centro-Nord,True,1366155.0,21.0,21.0,35.0,33.0,57.0,39.0,68.0,72.0,False,True,2.1,False,True,1.65,False,True,1.95,True,True
+001272,Torino,Torino,Piemonte,Centro-Nord,True,856745.0,20.0,20.0,34.0,30.0,53.0,42.0,55.0,83.0,False,True,2.0,False,True,1.5,True,True,2.1,True,True
+023091,Verona,Verona,Veneto,Centro-Nord,True,255133.0,19.0,20.0,33.0,35.0,27.0,30.0,66.0,59.0,False,True,2.0,False,True,1.75,False,True,1.5,True,True
+018110,Pavia,Pavia,Lombardia,Centro-Nord,True,71556.0,23.0,19.0,36.0,30.0,35.0,26.0,47.0,65.0,False,True,1.9,False,True,1.5,False,True,1.3,True,True
+063049,Napoli,Napoli,Campania,Mezzogiorno,False,908082.0,18.0,19.0,32.0,39.0,57.0,53.0,57.0,36.0,False,True,1.9,False,True,1.95,True,True,2.65,True,True
+033032,Piacenza,Piacenza,Emilia-Romagna,Centro-Nord,True,103464.0,22.0,19.0,32.0,29.0,37.0,25.0,40.0,51.0,False,True,1.9,False,True,1.45,False,True,1.25,True,True
+036023,Modena,Modena,Emilia-Romagna,Centro-Nord,True,184739.0,19.0,19.0,33.0,30.0,41.0,25.0,52.0,58.0,False,True,1.9,False,True,1.5,False,True,1.25,True,True
+026086,Treviso,Treviso,Veneto,Centro-Nord,True,85770.0,20.0,19.0,32.0,29.0,29.0,28.0,53.0,62.0,False,True,1.9,False,True,1.45,False,True,1.4,True,True
+005005,Asti,Asti,Piemonte,Centro-Nord,True,73503.0,,19.0,30.0,26.0,34.0,24.0,38.0,58.0,False,True,1.9,False,True,1.3,False,True,1.2,True,True
+016024,Bergamo,Bergamo,Lombardia,Centro-Nord,True,120580.0,20.0,18.0,27.0,27.0,39.0,33.0,40.0,29.0,False,True,1.8,False,True,1.35,False,True,1.65,True,True
+092009,Cagliari,Cagliari,Sardegna,Mezzogiorno,False,146627.0,19.0,18.0,39.0,38.0,30.0,24.0,33.0,53.0,False,True,1.8,False,True,1.9,False,True,1.2,False,True
+038008,Ferrara,Ferrara,Emilia-Romagna,Centro-Nord,True,129384.0,22.0,18.0,32.0,28.0,36.0,19.0,39.0,60.0,False,True,1.8,False,True,1.4,False,False,0.95,True,True
+006003,Alessandria,Alessandria,Piemonte,Centro-Nord,True,92518.0,20.0,18.0,35.0,28.0,32.0,24.0,39.0,66.0,False,True,1.8,False,True,1.4,False,True,1.2,True,True
+020030,Mantova,Mantova,Lombardia,Centro-Nord,True,49673.0,21.0,17.0,31.0,31.0,32.0,24.0,50.0,57.0,False,True,1.7,False,True,1.55,False,True,1.2,True,True
+002158,Vercelli,Vercelli,Piemonte,Centro-Nord,True,45978.0,18.0,17.0,31.0,24.0,28.0,22.0,19.0,48.0,False,True,1.7,False,True,1.2,False,True,1.1,False,True
+034027,Parma,Parma,Emilia-Romagna,Centro-Nord,True,198986.0,17.0,17.0,30.0,28.0,34.0,26.0,31.0,42.0,False,True,1.7,False,True,1.4,False,True,1.3,False,True
+055032,Terni,Terni,Umbria,Centro-Nord,False,106411.0,19.0,17.0,30.0,32.0,30.0,24.0,41.0,32.0,False,True,1.7,False,True,1.6,False,True,1.2,True,True
+042002,Ancona,Ancona,Marche,Centro-Nord,False,99469.0,14.0,17.0,24.0,30.0,25.0,24.0,24.0,8.0,False,True,1.7,False,True,1.5,False,True,1.2,False,True
+062008,Benevento,Benevento,Campania,Mezzogiorno,False,55645.0,9.0,17.0,18.0,27.0,,20.0,19.0,16.0,False,True,1.7,False,True,1.35,False,False,1.0,False,True
+014061,Sondrio,Sondrio,Lombardia,Centro-Nord,True,21373.0,16.0,16.0,21.0,20.0,26.0,21.0,8.0,9.0,False,True,1.6,False,False,1.0,False,True,1.05,False,True
+035033,Reggio Nell'Emilia,Reggio nell'Emilia,Emilia-Romagna,Centro-Nord,True,172518.0,18.0,16.0,32.0,30.0,34.0,26.0,34.0,53.0,False,True,1.6,False,True,1.5,False,True,1.3,False,True
+099014,Rimini,Rimini,Emilia-Romagna,Centro-Nord,True,150630.0,16.0,16.0,30.0,29.0,42.0,31.0,40.0,43.0,False,True,1.6,False,True,1.45,False,True,1.55,True,True
+013075,Como,Como,Lombardia,Centro-Nord,True,83228.0,20.0,15.0,26.0,22.0,40.0,33.0,21.0,27.0,False,True,1.5,False,True,1.1,False,True,1.65,False,True
+064008,Avellino,Avellino,Campania,Mezzogiorno,False,51910.0,7.0,15.0,24.0,23.0,21.0,21.0,16.0,31.0,False,True,1.5,False,True,1.15,False,True,1.05,False,True
+100005,Prato,Prato,Toscana,Centro-Nord,False,198326.0,15.0,15.0,25.0,23.0,29.0,20.0,24.0,24.0,False,True,1.5,False,True,1.15,False,False,1.0,False,True
+003106,Novara,Novara,Piemonte,Centro-Nord,True,102573.0,17.0,15.0,27.0,24.0,35.0,30.0,25.0,25.0,False,True,1.5,False,True,1.2,False,True,1.5,False,True
+040012,Forli',Forli'-Cesena,Emilia-Romagna,Centro-Nord,True,117609.0,14.0,15.0,27.0,24.0,28.0,24.0,23.0,37.0,False,True,1.5,False,True,1.2,False,True,1.2,False,True
+050026,Pisa,Pisa,Toscana,Centro-Nord,False,89450.0,16.0,14.0,25.0,23.0,33.0,23.0,12.0,15.0,False,True,1.4,False,True,1.15,False,True,1.15,False,True
+037006,Bologna,Bologna,Emilia-Romagna,Centro-Nord,True,390734.0,16.0,14.0,26.0,25.0,46.0,28.0,26.0,32.0,False,True,1.4,False,True,1.25,False,True,1.4,False,True
+069022,Chieti,Chieti,Abruzzo,Mezzogiorno,False,48434.0,14.0,14.0,18.0,22.0,19.0,15.0,5.0,4.0,False,True,1.4,False,True,1.1,False,False,0.75,False,True
+039014,Ravenna,Ravenna,Emilia-Romagna,Centro-Nord,True,156444.0,19.0,14.0,30.0,28.0,28.0,21.0,37.0,51.0,False,True,1.4,False,True,1.4,False,True,1.05,True,True
+048017,Firenze,Firenze,Toscana,Centro-Nord,False,362353.0,15.0,14.0,27.0,29.0,56.0,37.0,27.0,13.0,False,True,1.4,False,True,1.45,False,True,1.85,False,True
+082053,Palermo,Palermo,Sicilia,Mezzogiorno,False,625956.0,,14.0,30.0,47.0,49.0,49.0,93.0,18.0,False,True,1.4,True,True,2.35,True,True,2.45,True,True
+093033,Pordenone,Pordenone,Friuli-Venezia Giulia,Centro-Nord,False,52371.0,18.0,14.0,25.0,22.0,26.0,27.0,18.0,24.0,False,True,1.4,False,True,1.1,False,True,1.35,False,True
+012133,Varese,Varese,Lombardia,Centro-Nord,True,79018.0,19.0,13.0,24.0,18.0,33.0,23.0,5.0,17.0,False,True,1.3,False,False,0.9,False,True,1.15,False,True
+068028,Pescara,Pescara,Abruzzo,Mezzogiorno,False,118419.0,14.0,13.0,24.0,24.0,27.0,25.0,16.0,12.0,False,True,1.3,False,True,1.2,False,True,1.25,False,True
+059011,Latina,Latina,Lazio,Centro-Nord,False,127732.0,12.0,13.0,23.0,25.0,28.0,28.0,16.0,12.0,False,True,1.3,False,True,1.25,False,True,1.4,False,True
+058091,Roma,Roma,Lazio,Centro-Nord,False,2746984.0,14.0,13.0,30.0,28.0,58.0,44.0,27.0,32.0,False,True,1.3,False,True,1.4,True,True,2.2,False,True
+051002,Arezzo,Arezzo,Toscana,Centro-Nord,False,96527.0,12.0,13.0,23.0,24.0,31.0,26.0,19.0,11.0,False,True,1.3,False,True,1.2,False,True,1.3,False,True
+041044,Pesaro,Pesaro e Urbino,Marche,Centro-Nord,False,95360.0,17.0,13.0,33.0,27.0,27.0,18.0,26.0,33.0,False,True,1.3,False,True,1.35,False,False,0.9,False,True
+089017,Siracusa,Siracusa,Sicilia,Mezzogiorno,False,115636.0,12.0,13.0,25.0,28.0,22.0,20.0,18.0,16.0,False,True,1.3,False,True,1.4,False,False,1.0,False,True
+054039,Perugia,Perugia,Umbria,Centro-Nord,False,162467.0,16.0,13.0,24.0,21.0,23.0,21.0,14.0,10.0,False,True,1.3,False,True,1.05,False,True,1.05,False,True
+022205,Trento,Trento,Trentino-Alto Adige,Centro-Nord,False,118911.0,13.0,13.0,22.0,21.0,43.0,32.0,9.0,3.0,False,True,1.3,False,True,1.05,False,True,1.6,False,True
+010025,Genova,Genova,Liguria,Centro-Nord,False,563947.0,12.0,13.0,24.0,20.0,57.0,48.0,4.0,3.0,False,True,1.3,False,False,1.0,True,True,2.4,False,True
+030129,Udine,Udine,Friuli-Venezia Giulia,Centro-Nord,False,98320.0,14.0,13.0,21.0,21.0,23.0,22.0,15.0,11.0,False,True,1.3,False,True,1.05,False,True,1.1,False,True
+060038,Frosinone,Frosinone,Lazio,Centro-Nord,False,43099.0,17.0,12.0,34.0,31.0,37.0,25.0,70.0,68.0,False,True,1.2,False,True,1.55,False,True,1.25,True,True
+088009,Ragusa,Ragusa,Sicilia,Mezzogiorno,False,73778.0,15.0,12.0,30.0,27.0,12.0,9.0,19.0,4.0,False,True,1.2,False,True,1.35,False,False,0.45,False,True
+072006,Bari,Bari,Puglia,Mezzogiorno,False,315473.0,14.0,12.0,26.0,24.0,39.0,39.0,7.0,13.0,False,True,1.2,False,True,1.2,False,True,1.95,False,True
+025006,Belluno,Belluno,Veneto,Centro-Nord,True,35497.0,13.0,12.0,22.0,21.0,28.0,20.0,8.0,8.0,False,True,1.2,False,True,1.05,False,False,1.0,False,True
+011015,La Spezia,La Spezia,Liguria,Centro-Nord,False,92711.0,12.0,12.0,21.0,20.0,40.0,27.0,5.0,1.0,False,True,1.2,False,False,1.0,False,True,1.35,False,True
+032006,Trieste,Trieste,Friuli-Venezia Giulia,Centro-Nord,False,198668.0,11.0,12.0,19.0,18.0,27.0,22.0,12.0,11.0,False,True,1.2,False,False,0.9,False,True,1.1,False,True
+031007,Gorizia,Gorizia,Friuli-Venezia Giulia,Centro-Nord,False,33666.0,12.0,12.0,18.0,18.0,22.0,17.0,8.0,5.0,False,True,1.2,False,False,0.9,False,False,0.85,False,True
+075035,Lecce,Lecce,Puglia,Mezzogiorno,False,94253.0,12.0,12.0,22.0,22.0,25.0,21.0,9.0,23.0,False,True,1.2,False,True,1.1,False,True,1.05,False,True
+065116,Salerno,Salerno,Campania,Mezzogiorno,False,125958.0,6.0,12.0,31.0,25.0,18.0,28.0,14.0,33.0,False,True,1.2,False,True,1.25,False,True,1.4,False,True
+087015,Catania,Catania,Sicilia,Mezzogiorno,False,297517.0,,12.0,,37.0,,42.0,46.0,,False,True,1.2,False,True,1.85,True,True,2.1,True,True
+009056,Savona,Savona,Liguria,Centro-Nord,False,58690.0,13.0,11.0,17.0,16.0,28.0,19.0,2.0,3.0,False,True,1.1,False,False,0.8,False,False,0.95,False,True
+070006,Campobasso,Campobasso,Molise,Mezzogiorno,False,47519.0,10.0,11.0,17.0,18.0,21.0,29.0,2.0,,False,True,1.1,False,False,0.9,False,True,1.45,False,True
+097042,Lecco,Lecco,Lombardia,Centro-Nord,True,47268.0,13.0,11.0,22.0,17.0,35.0,28.0,9.0,19.0,False,True,1.1,False,False,0.85,False,True,1.4,False,True
+021008,Bolzano,Bolzano,Trentino-Alto Adige,Centro-Nord,False,106463.0,12.0,11.0,18.0,18.0,39.0,30.0,8.0,1.0,False,True,1.1,False,False,0.9,False,True,1.5,False,True
+083048,Messina,Messina,Sicilia,Mezzogiorno,False,216918.0,,11.0,23.0,23.0,30.0,29.0,18.0,13.0,False,True,1.1,False,True,1.15,False,True,1.45,False,True
+071024,Foggia,Foggia,Puglia,Mezzogiorno,False,145447.0,10.0,11.0,18.0,22.0,20.0,4.0,6.0,4.0,False,True,1.1,False,True,1.1,False,False,0.2,False,True
+061022,Caserta,Caserta,Campania,Mezzogiorno,False,72632.0,11.0,11.0,20.0,32.0,20.0,22.0,31.0,5.0,False,True,1.1,False,True,1.6,False,True,1.1,False,True
+074001,Brindisi,Brindisi,Puglia,Mezzogiorno,False,81664.0,13.0,11.0,25.0,22.0,22.0,20.0,10.0,6.0,False,True,1.1,False,True,1.1,False,False,1.0,False,True
+073027,Taranto,Taranto,Puglia,Mezzogiorno,False,185909.0,15.0,11.0,27.0,25.0,24.0,21.0,10.0,8.0,False,True,1.1,False,True,1.25,False,True,1.05,False,True
+045010,Massa,Massa-Carrara,Toscana,Centro-Nord,False,65801.0,11.0,11.0,19.0,21.0,18.0,13.0,6.0,1.0,False,True,1.1,False,True,1.05,False,False,0.65,False,True
+004078,Cuneo,Cuneo,Piemonte,Centro-Nord,True,55804.0,13.0,10.0,17.0,20.0,23.0,19.0,4.0,3.0,False,False,1.0,False,False,1.0,False,False,0.95,False,False
+007003,Aosta,Aosta,Valle d'Aosta,Centro-Nord,False,33136.0,11.0,10.0,20.0,20.0,27.0,21.0,9.0,6.0,False,False,1.0,False,False,1.0,False,True,1.05,False,True
+096004,Biella,Biella,Piemonte,Centro-Nord,True,43209.0,10.0,10.0,25.0,19.0,30.0,21.0,6.0,19.0,False,False,1.0,False,False,0.95,False,True,1.05,False,True
+110002,Barletta,Barletta-Andria-Trani,Puglia,Mezzogiorno,False,92010.0,11.0,10.0,22.0,22.0,20.0,15.0,8.0,8.0,False,False,1.0,False,True,1.1,False,False,0.75,False,True
+103072,Verbania,Verbano-Cusio-Ossola,Piemonte,Centro-Nord,True,29932.0,14.0,10.0,14.0,14.0,20.0,14.0,0.0,1.0,False,False,1.0,False,False,0.7,False,False,0.7,False,False
+057059,Rieti,Rieti,Lazio,Centro-Nord,False,45169.0,20.0,10.0,18.0,18.0,20.0,16.0,8.0,2.0,False,False,1.0,False,False,0.9,False,False,0.8,False,False
+044007,Ascoli Piceno,Ascoli Piceno,Marche,Centro-Nord,False,45310.0,14.0,10.0,24.0,15.0,14.0,22.0,5.0,13.0,False,False,1.0,False,False,0.75,False,True,1.1,False,True
+053011,Grosseto,Grosseto,Toscana,Centro-Nord,False,81412.0,9.0,10.0,24.0,24.0,35.0,29.0,7.0,4.0,False,False,1.0,False,True,1.2,False,True,1.45,False,True
+049009,Livorno,Livorno,Toscana,Centro-Nord,False,152916.0,12.0,10.0,23.0,22.0,19.0,30.0,7.0,1.0,False,False,1.0,False,True,1.1,False,True,1.5,False,True
+067041,Teramo,Teramo,Abruzzo,Mezzogiorno,False,51539.0,13.0,10.0,24.0,21.0,26.0,26.0,8.0,5.0,False,False,1.0,False,True,1.05,False,True,1.3,False,True
+084001,Agrigento,Agrigento,Sicilia,Mezzogiorno,False,55227.0,,9.0,,21.0,,10.0,16.0,,False,False,0.9,False,True,1.05,False,False,0.5,False,True
+043023,Macerata,Macerata,Marche,Centro-Nord,False,40623.0,10.0,9.0,19.0,17.0,12.0,14.0,4.0,2.0,False,False,0.9,False,False,0.85,False,False,0.7,False,False
+056059,Viterbo,Viterbo,Lazio,Centro-Nord,False,66365.0,11.0,9.0,17.0,19.0,23.0,19.0,6.0,1.0,False,False,0.9,False,False,0.95,False,False,0.95,False,False
+066049,L'Aquila,L'Aquila,Abruzzo,Mezzogiorno,False,70421.0,10.0,9.0,16.0,17.0,19.0,14.0,8.0,2.0,False,False,0.9,False,False,0.85,False,False,0.7,False,False
+008031,Imperia,Imperia,Liguria,Centro-Nord,False,42494.0,,8.0,,16.0,,9.0,3.0,,False,False,0.8,False,False,0.8,False,False,0.45,False,False
+086009,Enna,Enna,Sicilia,Mezzogiorno,False,25079.0,8.0,8.0,17.0,16.0,6.0,4.0,9.0,11.0,False,False,0.8,False,False,0.8,False,False,0.2,False,False
+081021,Trapani,Trapani,Sicilia,Mezzogiorno,False,54887.0,,7.0,21.0,22.0,12.0,15.0,13.0,8.0,False,False,0.7,False,True,1.1,False,False,0.75,False,True
+090064,Sassari,Sassari,Sardegna,Mezzogiorno,False,120497.0,6.0,5.0,25.0,21.0,23.0,23.0,10.0,8.0,False,False,0.5,False,True,1.05,False,True,1.15,False,True
+040007,Cesena,Forli'-Cesena,Emilia-Romagna,Centro-Nord,True,95887.0,,,25.0,23.0,23.0,19.0,19.0,26.0,False,False,,False,True,1.15,False,False,0.95,False,True
+046017,Lucca,Lucca,Toscana,Centro-Nord,False,88614.0,,,26.0,27.0,27.0,19.0,28.0,21.0,False,False,,False,True,1.35,False,False,0.95,False,True
+047014,Pistoia,Pistoia,Toscana,Centro-Nord,False,88943.0,,,19.0,21.0,22.0,16.0,10.0,6.0,False,False,,False,True,1.05,False,False,0.8,False,True
+052032,Siena,Siena,Toscana,Centro-Nord,False,52991.0,,,18.0,19.0,34.0,26.0,6.0,1.0,False,False,,False,False,0.95,False,True,1.3,False,True
+076063,Potenza,Potenza,Basilicata,Mezzogiorno,False,63839.0,,,18.0,19.0,7.0,6.0,11.0,5.0,False,False,,False,False,0.95,False,False,0.3,False,False
+077014,Matera,Matera,Basilicata,Mezzogiorno,False,59586.0,,,,,8.0,8.0,,,False,False,,False,False,,False,False,0.4,False,False
+078045,Cosenza,Cosenza,Calabria,Mezzogiorno,False,63241.0,13.0,,22.0,,20.0,,,6.0,False,False,,False,False,,False,False,,False,False
+079023,Catanzaro,Catanzaro,Calabria,Mezzogiorno,False,83247.0,10.0,,25.0,,21.0,,,17.0,False,False,,False,False,,False,False,,False,False
+080063,Reggio Di Calabria,Reggio di Calabria,Calabria,Mezzogiorno,False,168572.0,11.0,,23.0,,19.0,,,13.0,False,False,,False,False,,False,False,,False,False
+085004,Caltanissetta,Caltanissetta,Sicilia,Mezzogiorno,False,58045.0,,,27.0,23.0,26.0,14.0,15.0,21.0,False,False,,False,True,1.15,False,False,0.7,False,True
+091051,Nuoro,Nuoro,Sardegna,Mezzogiorno,False,33106.0,,,20.0,,19.0,,,3.0,False,False,,False,False,,False,False,,False,False
+094023,Isernia,Isernia,Molise,Mezzogiorno,False,20616.0,,,,,,23.0,,,False,False,,False,False,,False,True,1.15,False,True
+095038,Oristano,Oristano,Sardegna,Mezzogiorno,False,30007.0,,,30.0,,15.0,,,9.0,False,False,,False,False,,False,False,,False,False
+101010,Crotone,Crotone,Calabria,Mezzogiorno,False,58181.0,12.0,,25.0,,36.0,,,19.0,False,False,,False,False,,False,False,,False,False
+102047,Vibo Valentia,Vibo Valentia,Calabria,Mezzogiorno,False,30913.0,12.0,,22.0,,22.0,,,11.0,False,False,,False,False,,False,False,,False,False
+111009,Carbonia,Sud Sardegna,Sardegna,Mezzogiorno,False,25588.0,,,9.0,13.0,6.0,3.0,8.0,2.0,False,False,,False,False,0.65,False,False,0.15,False,False

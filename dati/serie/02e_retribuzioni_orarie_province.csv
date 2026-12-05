@@ -1,0 +1,108 @@
+codice,provincia,euro_ora_2019,euro_ora_2023,var_nominale_pct,var_reale_pct,regione,rapporto_media_italia
+ITG18,Ragusa,10.82,11.63,7.5,-8.3,Sicilia,0.781
+ITF64,Vibo Valentia,11.21,11.68,4.2,-11.1,Calabria,0.784
+ITF61,Cosenza,11.39,11.81,3.7,-11.5,Calabria,0.793
+ITF45,Lecce,11.17,11.97,7.2,-8.5,Puglia,0.804
+ITF31,Caserta,11.61,11.99,3.3,-11.8,Campania,0.805
+ITF32,Benevento,11.6,12.0,3.4,-11.7,Campania,0.806
+ITG26,Nuoro,11.74,12.1,3.1,-12.0,Sardegna,0.812
+IT110,Barletta-Andria-Trani,11.73,12.17,3.8,-11.4,Puglia,0.817
+ITF41,Foggia,11.64,12.26,5.3,-10.1,Puglia,0.823
+ITF52,Matera,11.65,12.27,5.3,-10.1,Basilicata,0.824
+ITF63,Catanzaro,12.12,12.29,1.4,-13.4,Calabria,0.825
+ITF35,Salerno,11.31,12.29,8.7,-7.2,Campania,0.825
+ITF62,Crotone,11.92,12.3,3.2,-11.9,Calabria,0.826
+ITG16,Enna,11.68,12.36,5.8,-9.7,Sicilia,0.83
+ITG15,Caltanissetta,12.01,12.46,3.7,-11.4,Sicilia,0.837
+ITG11,Trapani,12.03,12.46,3.6,-11.6,Sicilia,0.837
+ITF21,Isernia,12.24,12.49,2.0,-12.9,Molise,0.839
+ITF65,Reggio Calabria,11.77,12.51,6.3,-9.3,Calabria,0.84
+ITG14,Agrigento,12.07,12.52,3.7,-11.5,Sicilia,0.841
+ITF12,Teramo,12.2,12.61,3.4,-11.8,Abruzzo,0.847
+ITG25,Sassari,12.2,12.69,4.0,-11.2,Sardegna,0.852
+ITG28,Oristano,12.02,12.69,5.6,-9.9,Sardegna,0.852
+ITC31,Imperia,12.64,12.77,1.0,-13.8,Liguria,0.857
+IT111,Sud Sardegna,12.06,12.78,6.0,-9.5,Sardegna,0.858
+IT109,Fermo,12.71,12.78,0.6,-14.2,Marche,0.858
+ITF34,Avellino,12.31,12.85,4.4,-10.9,Campania,0.863
+ITE41,Viterbo,12.32,12.86,4.4,-10.9,Lazio,0.863
+ITF42,Bari,12.05,12.95,7.5,-8.3,Puglia,0.869
+ITE1A,Grosseto,12.41,12.95,4.4,-10.9,Toscana,0.869
+ITG17,Catania,12.44,12.96,4.2,-11.1,Sicilia,0.87
+ITG13,Messina,12.18,12.97,6.5,-9.1,Sicilia,0.871
+ITD59,Rimini,12.48,12.99,4.1,-11.2,Emilia-Romagna,0.872
+ITF44,Brindisi,12.63,13.04,3.2,-11.9,Puglia,0.875
+ITE44,Latina,12.63,13.07,3.5,-11.7,Lazio,0.877
+ITE15,Prato,12.48,13.08,4.8,-10.5,Toscana,0.878
+ITF22,Campobasso,12.91,13.1,1.5,-13.4,Molise,0.879
+ITE42,Rieti,12.5,13.12,5.0,-10.4,Lazio,0.881
+ITF43,Taranto,14.18,13.16,-7.2,-20.8,Puglia,0.884
+ITE33,Macerata,12.54,13.26,5.7,-9.7,Marche,0.89
+ITG19,Siracusa,12.9,13.29,3.0,-12.1,Sicilia,0.892
+ITF11,L'Aquila,12.76,13.41,5.1,-10.3,Abruzzo,0.9
+ITF51,Potenza,12.96,13.42,3.5,-11.6,Basilicata,0.901
+ITF33,Napoli,12.85,13.49,5.0,-10.4,Campania,0.906
+ITF13,Pescara,12.96,13.5,4.2,-11.1,Abruzzo,0.906
+ITF14,Chieti,12.91,13.52,4.7,-10.6,Abruzzo,0.908
+ITE34,Ascoli Piceno,12.89,13.54,5.0,-10.3,Marche,0.909
+ITE13,Pistoia,12.87,13.55,5.3,-10.1,Toscana,0.91
+ITD37,Rovigo,12.89,13.59,5.4,-10.0,Veneto,0.912
+ITG27,Cagliari,13.07,13.59,4.0,-11.2,Sardegna,0.912
+ITC20,Valle d'Aosta,13.05,13.61,4.3,-11.0,Valle d'Aosta,0.914
+ITE21,Perugia,13.07,13.61,4.1,-11.1,Umbria,0.914
+ITE45,Frosinone,13.44,13.64,1.5,-13.4,Lazio,0.916
+ITE18,Arezzo,13.01,13.65,4.9,-10.4,Toscana,0.916
+ITC14,Verbano-Cusio-Ossola,13.14,13.65,3.9,-11.3,Piemonte,0.916
+ITE22,Terni,12.95,13.65,5.4,-10.0,Umbria,0.916
+ITG12,Palermo,13.32,13.77,3.4,-11.8,Sicilia,0.924
+ITE31,Pesaro e Urbino,13.2,13.8,4.5,-10.8,Marche,0.926
+ITD43,Gorizia,13.55,13.87,2.4,-12.6,Friuli-Venezia Giulia,0.931
+ITD58,Forlì-Cesena,13.26,13.94,5.1,-10.3,Emilia-Romagna,0.936
+ITD56,Ferrara,13.5,13.94,3.3,-11.9,Emilia-Romagna,0.936
+ITE11,Massa-Carrara,13.51,13.96,3.3,-11.8,Toscana,0.937
+ITE32,Ancona,13.56,13.96,2.9,-12.1,Marche,0.937
+ITC48,Pavia,13.75,14.13,2.8,-12.3,Lombardia,0.949
+ITC34,La Spezia,13.41,14.13,5.4,-10.1,Liguria,0.949
+ITC32,Savona,13.97,14.15,1.3,-13.5,Liguria,0.95
+ITC17,Asti,13.8,14.27,3.4,-11.7,Piemonte,0.958
+ITC44,Sondrio,13.67,14.29,4.5,-10.8,Lombardia,0.959
+ITE16,Livorno,13.93,14.3,2.7,-12.4,Toscana,0.96
+ITE12,Lucca,13.82,14.33,3.7,-11.5,Toscana,0.962
+ITD2,Trento,13.47,14.42,7.1,-8.6,Trento,0.968
+ITC4B,Mantova,13.8,14.43,4.6,-10.7,Lombardia,0.969
+ITD42,Udine,13.71,14.49,5.7,-9.8,Friuli-Venezia Giulia,0.973
+ITD57,Ravenna,13.75,14.53,5.7,-9.8,Emilia-Romagna,0.975
+ITC16,Cuneo,13.94,14.62,4.9,-10.5,Piemonte,0.982
+ITE17,Pisa,13.96,14.66,5.0,-10.4,Toscana,0.984
+ITE19,Siena,14.14,14.68,3.8,-11.4,Toscana,0.986
+ITD51,Piacenza,14.17,14.71,3.8,-11.4,Emilia-Romagna,0.988
+ITC47,Brescia,13.87,14.75,6.3,-9.2,Lombardia,0.99
+ITD33,Belluno,14.4,14.82,2.9,-12.2,Veneto,0.995
+ITC42,Como,14.08,14.83,5.3,-10.1,Lombardia,0.996
+ITD41,Pordenone,13.98,14.9,6.6,-9.0,Friuli-Venezia Giulia,1.0
+ITD35,Venezia,14.23,14.96,5.1,-10.3,Veneto,1.004
+ITC12,Vercelli,14.36,14.97,4.2,-11.0,Piemonte,1.005
+ITC4A,Cremona,14.28,14.98,4.9,-10.5,Lombardia,1.006
+ITC18,Alessandria,14.1,14.99,6.3,-9.3,Piemonte,1.006
+ITC15,Novara,14.51,15.07,3.9,-11.3,Piemonte,1.012
+ITD36,Padova,14.28,15.09,5.7,-9.8,Veneto,1.013
+ITC13,Biella,13.83,15.14,9.5,-6.6,Piemonte,1.016
+ITD31,Verona,14.27,15.18,6.4,-9.2,Veneto,1.019
+ITC49,Lodi,14.47,15.2,5.0,-10.3,Lombardia,1.02
+ITD32,Vicenza,14.46,15.21,5.2,-10.2,Veneto,1.021
+ITE14,Firenze,14.42,15.23,5.6,-9.8,Toscana,1.022
+ITD34,Treviso,14.3,15.25,6.6,-9.0,Veneto,1.024
+ITC46,Bergamo,14.44,15.45,7.0,-8.7,Lombardia,1.037
+ITC43,Lecco,14.76,15.58,5.6,-9.9,Lombardia,1.046
+ITC41,Varese,15.02,15.63,4.1,-11.2,Lombardia,1.049
+ITD54,Modena,14.92,15.88,6.4,-9.1,Emilia-Romagna,1.066
+ITC11,Torino,15.1,15.9,5.3,-10.1,Piemonte,1.067
+ITD53,Reggio Emilia,14.84,16.1,8.5,-7.4,Emilia-Romagna,1.081
+ITD52,Parma,14.94,16.18,8.3,-7.6,Emilia-Romagna,1.086
+ITD44,Trieste,15.77,16.3,3.4,-11.8,Friuli-Venezia Giulia,1.094
+ITC33,Genova,15.51,16.34,5.4,-10.1,Liguria,1.097
+ITD55,Bologna,15.41,16.37,6.2,-9.3,Emilia-Romagna,1.099
+IT108,Monza e Brianza,15.51,16.59,7.0,-8.7,Lombardia,1.114
+ITD1,Bolzano,15.47,16.86,9.0,-7.0,Bolzano,1.132
+ITE43,Roma,15.54,17.15,10.4,-5.8,Lazio,1.151
+ITC45,Milano,17.24,19.39,12.5,-4.0,Lombardia,1.302

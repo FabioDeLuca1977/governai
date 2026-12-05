@@ -1,0 +1,111 @@
+codice,comune,regione,ripartizione,popolazione_2024,verde_m2_ab_2024,verde_fruibile_m2_ab_2024
+110002,Barletta,Puglia,Mezzogiorno,92010.0,3.9,2.5
+101010,Crotone,Calabria,Mezzogiorno,58181.0,3.6,3.0
+083048,Messina,Sicilia,Mezzogiorno,216918.0,6.5,3.6
+094023,Isernia,Molise,Mezzogiorno,20616.0,1025.9,3.8
+081021,Trapani,Sicilia,Mezzogiorno,54887.0,7.3,3.9
+070006,Campobasso,Molise,Mezzogiorno,47519.0,12.1,4.6
+009056,Savona,Liguria,Centro-Nord,58690.0,5.9,4.7
+087015,Catania,Sicilia,Mezzogiorno,297517.0,26.9,4.9
+110009,Trani,Puglia,Mezzogiorno,54751.0,5.4,5.0
+056059,Viterbo,Lazio,Centro-Nord,66365.0,12.8,5.1
+008031,Imperia,Liguria,Centro-Nord,42494.0,6.4,5.3
+082053,Palermo,Sicilia,Mezzogiorno,625956.0,12.1,5.8
+089017,Siracusa,Sicilia,Mezzogiorno,115636.0,8.5,5.9
+075035,Lecce,Puglia,Mezzogiorno,94253.0,10.7,6.0
+071024,Foggia,Puglia,Mezzogiorno,145447.0,9.4,6.3
+110001,Andria,Puglia,Mezzogiorno,96607.0,7.2,6.5
+097042,Lecco,Lombardia,Centro-Nord,47268.0,15.8,7.0
+010025,Genova,Liguria,Centro-Nord,563947.0,24.4,7.1
+002158,Vercelli,Piemonte,Centro-Nord,45978.0,31.8,7.4
+072006,Bari,Puglia,Mezzogiorno,315473.0,9.8,7.6
+085004,Caltanissetta,Sicilia,Mezzogiorno,58045.0,10.7,7.7
+011015,La Spezia,Liguria,Centro-Nord,92711.0,13.5,7.7
+018110,Pavia,Lombardia,Centro-Nord,71556.0,24.6,8.0
+065116,Salerno,Campania,Mezzogiorno,125958.0,19.6,8.1
+063049,Napoli,Campania,Mezzogiorno,908082.0,14.2,8.2
+074001,Brindisi,Puglia,Mezzogiorno,81664.0,13.2,8.4
+069022,Chieti,Abruzzo,Mezzogiorno,48434.0,8.9,8.7
+090064,Sassari,Sardegna,Mezzogiorno,120497.0,18.9,8.9
+059011,Latina,Lazio,Centro-Nord,127732.0,16.7,9.0
+077014,Matera,Basilicata,Mezzogiorno,59586.0,17.6,9.4
+073027,Taranto,Puglia,Mezzogiorno,185909.0,19.9,9.8
+021008,Bolzano,Trentino-Alto Adige,Centro-Nord,106463.0,228.4,10.1
+003106,Novara,Piemonte,Centro-Nord,102573.0,16.9,10.1
+080063,Reggio Di Calabria,Calabria,Mezzogiorno,168572.0,37.7,10.8
+060038,Frosinone,Lazio,Centro-Nord,43099.0,32.5,11.2
+067041,Teramo,Abruzzo,Mezzogiorno,51539.0,19.1,11.5
+091051,Nuoro,Sardegna,Mezzogiorno,33106.0,35.2,11.6
+079023,Catanzaro,Calabria,Mezzogiorno,83247.0,61.1,12.1
+064008,Avellino,Campania,Mezzogiorno,51910.0,31.5,12.1
+102047,Vibo Valentia,Calabria,Mezzogiorno,30913.0,13.2,12.3
+043023,Macerata,Marche,Centro-Nord,40623.0,20.5,12.3
+044007,Ascoli Piceno,Marche,Centro-Nord,45310.0,13.3,12.4
+049009,Livorno,Toscana,Centro-Nord,152916.0,15.3,12.4
+013075,Como,Lombardia,Centro-Nord,83228.0,20.8,13.3
+046017,Lucca,Toscana,Centro-Nord,88614.0,18.0,13.3
+099014,Rimini,Emilia-Romagna,Centro-Nord,150630.0,22.1,13.4
+111009,Carbonia,Sardegna,Mezzogiorno,25588.0,92.7,13.5
+052032,Siena,Toscana,Centro-Nord,52991.0,34.4,13.6
+024116,Vicenza,Veneto,Centro-Nord,110492.0,28.0,13.8
+092009,Cagliari,Sardegna,Mezzogiorno,146627.0,55.4,14.6
+050026,Pisa,Toscana,Centro-Nord,89450.0,23.3,15.0
+058091,Roma,Lazio,Centro-Nord,2746984.0,17.2,15.1
+047014,Pistoia,Toscana,Centro-Nord,88943.0,21.5,15.2
+007003,Aosta,Valle d'Aosta,Centro-Nord,33136.0,19.5,15.3
+012133,Varese,Lombardia,Centro-Nord,79018.0,20.2,15.4
+006003,Alessandria,Piemonte,Centro-Nord,92518.0,27.8,15.6
+015146,Milano,Lombardia,Centro-Nord,1366155.0,18.9,15.6
+037006,Bologna,Emilia-Romagna,Centro-Nord,390734.0,22.1,15.8
+096004,Biella,Piemonte,Centro-Nord,43209.0,21.0,16.1
+022205,Trento,Trentino-Alto Adige,Centro-Nord,118911.0,400.3,16.3
+045010,Massa,Toscana,Centro-Nord,65801.0,17.8,16.4
+057059,Rieti,Lazio,Centro-Nord,45169.0,349.1,16.5
+026086,Treviso,Veneto,Centro-Nord,85770.0,21.8,17.0
+032006,Trieste,Friuli-Venezia Giulia,Centro-Nord,198668.0,62.8,17.2
+030129,Udine,Friuli-Venezia Giulia,Centro-Nord,98320.0,22.2,17.4
+040012,Forli',Emilia-Romagna,Centro-Nord,117609.0,25.7,17.6
+017029,Brescia,Lombardia,Centro-Nord,199949.0,25.8,17.7
+098031,Lodi,Lombardia,Centro-Nord,45349.0,56.5,18.0
+086009,Enna,Sicilia,Mezzogiorno,25079.0,18.4,18.1
+076063,Potenza,Basilicata,Mezzogiorno,63839.0,164.7,18.2
+061022,Caserta,Campania,Mezzogiorno,72632.0,18.3,18.3
+019036,Cremona,Lombardia,Centro-Nord,71062.0,33.3,19.2
+041044,Pesaro,Marche,Centro-Nord,95360.0,26.8,19.3
+088009,Ragusa,Sicilia,Mezzogiorno,73778.0,22.6,19.3
+100005,Prato,Toscana,Centro-Nord,198326.0,27.7,19.4
+005005,Asti,Piemonte,Centro-Nord,73503.0,28.3,19.6
+033032,Piacenza,Emilia-Romagna,Centro-Nord,103464.0,28.4,19.8
+020030,Mantova,Lombardia,Centro-Nord,49673.0,40.5,20.0
+001272,Torino,Piemonte,Centro-Nord,856745.0,27.8,20.1
+053011,Grosseto,Toscana,Centro-Nord,81412.0,53.7,20.2
+048017,Firenze,Toscana,Centro-Nord,362353.0,26.6,20.2
+068028,Pescara,Abruzzo,Mezzogiorno,118419.0,39.4,20.4
+062008,Benevento,Campania,Mezzogiorno,55645.0,25.6,20.7
+016024,Bergamo,Lombardia,Centro-Nord,120580.0,25.7,20.8
+109006,Fermo,Marche,Centro-Nord,35835.0,26.2,20.8
+029041,Rovigo,Veneto,Centro-Nord,49976.0,33.7,20.8
+025006,Belluno,Veneto,Centro-Nord,35497.0,26.0,21.3
+095038,Oristano,Sardegna,Mezzogiorno,30007.0,59.6,22.7
+042002,Ancona,Marche,Centro-Nord,99469.0,48.1,23.2
+023091,Verona,Veneto,Centro-Nord,255133.0,28.5,23.4
+055032,Terni,Umbria,Centro-Nord,106411.0,157.7,23.8
+084001,Agrigento,Sicilia,Mezzogiorno,55227.0,99.3,24.9
+078045,Cosenza,Calabria,Mezzogiorno,63241.0,38.9,26.0
+103072,Verbania,Piemonte,Centro-Nord,29932.0,113.7,26.6
+034027,Parma,Emilia-Romagna,Centro-Nord,198986.0,93.0,26.7
+051002,Arezzo,Toscana,Centro-Nord,96527.0,30.1,28.6
+028060,Padova,Veneto,Centro-Nord,207694.0,45.1,28.8
+036023,Modena,Emilia-Romagna,Centro-Nord,184739.0,75.7,29.6
+004078,Cuneo,Piemonte,Centro-Nord,55804.0,32.6,29.8
+093033,Pordenone,Friuli-Venezia Giulia,Centro-Nord,52371.0,43.8,29.8
+035033,Reggio Nell'Emilia,Emilia-Romagna,Centro-Nord,172518.0,57.5,30.4
+054039,Perugia,Umbria,Centro-Nord,162467.0,63.7,30.7
+066049,L'Aquila,Abruzzo,Mezzogiorno,70421.0,33.2,31.8
+039014,Ravenna,Emilia-Romagna,Centro-Nord,156444.0,49.4,33.4
+038008,Ferrara,Emilia-Romagna,Centro-Nord,129384.0,64.4,33.4
+027042,Venezia,Veneto,Centro-Nord,249466.0,48.6,33.8
+040007,Cesena,Emilia-Romagna,Centro-Nord,95887.0,42.1,34.4
+014061,Sondrio,Lombardia,Centro-Nord,21373.0,301.6,37.3
+108033,Monza,Lombardia,Centro-Nord,123131.0,74.2,68.1
+031007,Gorizia,Friuli-Venezia Giulia,Centro-Nord,33666.0,140.1,136.1

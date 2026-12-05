@@ -1,0 +1,181 @@
+mezzo,geo,time,valore,flag
+treno,EU27_2020,2013,7.6,be
+treno,EU27_2020,2014,7.6,e
+treno,EU27_2020,2015,7.6,e
+treno,EU27_2020,2016,7.6,be
+treno,EU27_2020,2017,7.6,e
+treno,EU27_2020,2018,7.7,e
+treno,EU27_2020,2019,7.9,e
+treno,EU27_2020,2020,5.5,e
+treno,EU27_2020,2021,5.7,e
+treno,EU27_2020,2022,8.0,e
+treno,EU27_2020,2023,8.5,e
+treno,EU27_2020,2024,8.9,be
+treno,DE,2013,8.3,
+treno,DE,2014,8.3,
+treno,DE,2015,8.2,
+treno,DE,2016,8.4,
+treno,DE,2017,8.7,
+treno,DE,2018,8.9,
+treno,DE,2019,9.3,
+treno,DE,2020,6.3,
+treno,DE,2021,6.3,
+treno,DE,2022,9.3,
+treno,DE,2023,9.9,
+treno,DE,2024,10.6,e
+treno,ES,2013,6.1,
+treno,ES,2014,6.7,
+treno,ES,2015,6.7,
+treno,ES,2016,6.6,be
+treno,ES,2017,7.0,e
+treno,ES,2018,7.1,e
+treno,ES,2019,7.1,e
+treno,ES,2020,4.1,e
+treno,ES,2021,4.6,e
+treno,ES,2022,6.7,e
+treno,ES,2023,8.2,e
+treno,ES,2024,8.8,e
+treno,FR,2013,10.1,b
+treno,FR,2014,9.9,
+treno,FR,2015,9.9,
+treno,FR,2016,9.8,
+treno,FR,2017,9.8,
+treno,FR,2018,9.5,
+treno,FR,2019,9.9,
+treno,FR,2020,7.3,
+treno,FR,2021,8.5,
+treno,FR,2022,10.4,
+treno,FR,2023,11.1,
+treno,FR,2024,11.6,
+treno,IT,2013,6.3,
+treno,IT,2014,6.3,
+treno,IT,2015,6.3,
+treno,IT,2016,6.1,
+treno,IT,2017,5.9,
+treno,IT,2018,6.3,
+treno,IT,2019,6.3,
+treno,IT,2020,4.1,
+treno,IT,2021,4.0,
+treno,IT,2022,6.3,
+treno,IT,2023,6.7,e
+treno,IT,2024,7.0,
+auto,EU27_2020,2013,82.1,be
+auto,EU27_2020,2014,82.5,e
+auto,EU27_2020,2015,82.6,e
+auto,EU27_2020,2016,82.7,be
+auto,EU27_2020,2017,83.0,e
+auto,EU27_2020,2018,82.9,e
+auto,EU27_2020,2019,82.7,e
+auto,EU27_2020,2020,87.2,e
+auto,EU27_2020,2021,86.7,e
+auto,EU27_2020,2022,83.5,e
+auto,EU27_2020,2023,82.7,e
+auto,EU27_2020,2024,82.5,be
+auto,DE,2013,84.5,
+auto,DE,2014,84.5,
+auto,DE,2015,84.4,
+auto,DE,2016,84.3,
+auto,DE,2017,84.0,
+auto,DE,2018,83.9,
+auto,DE,2019,83.3,
+auto,DE,2020,88.8,
+auto,DE,2021,88.8,
+auto,DE,2022,84.6,
+auto,DE,2023,83.5,
+auto,DE,2024,84.1,e
+auto,ES,2013,80.7,
+auto,ES,2014,82.7,
+auto,ES,2015,81.4,
+auto,ES,2016,81.6,be
+auto,ES,2017,85.2,e
+auto,ES,2018,84.9,e
+auto,ES,2019,84.6,e
+auto,ES,2020,89.5,e
+auto,ES,2021,87.4,e
+auto,ES,2022,84.0,e
+auto,ES,2023,81.9,e
+auto,ES,2024,80.8,e
+auto,FR,2013,84.4,b
+auto,FR,2014,84.6,
+auto,FR,2015,84.5,
+auto,FR,2016,84.6,
+auto,FR,2017,84.6,
+auto,FR,2018,84.8,
+auto,FR,2019,84.4,
+auto,FR,2020,87.9,
+auto,FR,2021,86.7,
+auto,FR,2022,84.6,
+auto,FR,2023,83.8,
+auto,FR,2024,82.6,
+auto,IT,2013,79.7,
+auto,IT,2014,80.8,
+auto,IT,2015,81.4,
+auto,IT,2016,82.0,
+auto,IT,2017,82.7,
+auto,IT,2018,82.0,
+auto,IT,2019,82.0,
+auto,IT,2020,85.0,
+auto,IT,2021,84.7,
+auto,IT,2022,81.7,
+auto,IT,2023,82.0,e
+auto,IT,2024,83.3,
+autobus e pullman,EU27_2020,2013,10.3,be
+autobus e pullman,EU27_2020,2014,9.9,e
+autobus e pullman,EU27_2020,2015,9.9,e
+autobus e pullman,EU27_2020,2016,9.8,be
+autobus e pullman,EU27_2020,2017,9.4,e
+autobus e pullman,EU27_2020,2018,9.3,e
+autobus e pullman,EU27_2020,2019,9.4,e
+autobus e pullman,EU27_2020,2020,7.4,e
+autobus e pullman,EU27_2020,2021,7.6,e
+autobus e pullman,EU27_2020,2022,8.5,e
+autobus e pullman,EU27_2020,2023,8.8,e
+autobus e pullman,EU27_2020,2024,8.6,be
+autobus e pullman,DE,2013,7.2,
+autobus e pullman,DE,2014,7.2,
+autobus e pullman,DE,2015,7.4,
+autobus e pullman,DE,2016,7.3,
+autobus e pullman,DE,2017,7.3,
+autobus e pullman,DE,2018,7.2,
+autobus e pullman,DE,2019,7.4,
+autobus e pullman,DE,2020,4.8,
+autobus e pullman,DE,2021,4.9,
+autobus e pullman,DE,2022,6.1,
+autobus e pullman,DE,2023,6.5,
+autobus e pullman,DE,2024,5.3,e
+autobus e pullman,ES,2013,13.2,
+autobus e pullman,ES,2014,10.6,
+autobus e pullman,ES,2015,11.9,
+autobus e pullman,ES,2016,11.8,be
+autobus e pullman,ES,2017,7.8,e
+autobus e pullman,ES,2018,8.0,e
+autobus e pullman,ES,2019,8.2,e
+autobus e pullman,ES,2020,6.4,e
+autobus e pullman,ES,2021,8.0,e
+autobus e pullman,ES,2022,9.3,e
+autobus e pullman,ES,2023,10.0,e
+autobus e pullman,ES,2024,10.4,e
+autobus e pullman,FR,2013,5.5,b
+autobus e pullman,FR,2014,5.6,
+autobus e pullman,FR,2015,5.6,
+autobus e pullman,FR,2016,5.6,
+autobus e pullman,FR,2017,5.6,
+autobus e pullman,FR,2018,5.7,
+autobus e pullman,FR,2019,5.7,
+autobus e pullman,FR,2020,4.9,
+autobus e pullman,FR,2021,4.8,
+autobus e pullman,FR,2022,4.9,
+autobus e pullman,FR,2023,5.1,
+autobus e pullman,FR,2024,5.9,
+autobus e pullman,IT,2013,14.1,
+autobus e pullman,IT,2014,12.9,
+autobus e pullman,IT,2015,12.3,
+autobus e pullman,IT,2016,11.9,
+autobus e pullman,IT,2017,11.4,
+autobus e pullman,IT,2018,11.7,
+autobus e pullman,IT,2019,11.7,
+autobus e pullman,IT,2020,10.9,
+autobus e pullman,IT,2021,11.3,
+autobus e pullman,IT,2022,12.0,
+autobus e pullman,IT,2023,11.4,e
+autobus e pullman,IT,2024,9.7,

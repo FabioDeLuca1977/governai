@@ -1,0 +1,22 @@
+misura,indicatore,valore,unita,data,url,nota
+Garanzia Giovani,Registrati netti 2014-2023,1746523.0,persone,2023-08-31,https://www.bollettinoadapt.it/wp-content/uploads/2023/10/S1_Nota-quadrimestrale-GG-dati-al-31agosto23.pdf,
+Garanzia Giovani,Presi in carico,1479508.0,persone,2023-08-31,https://www.bollettinoadapt.it/wp-content/uploads/2023/10/S1_Nota-quadrimestrale-GG-dati-al-31agosto23.pdf,85% circa dei registrati (calcolo GovernAI)
+Garanzia Giovani,Avviati a una misura / presi in carico,65.2,%,2023-08-31,https://www.bollettinoadapt.it/wp-content/uploads/2023/10/S1_Nota-quadrimestrale-GG-dati-al-31agosto23.pdf,"Nord-Ovest 83,0%, Sud e Isole 54,7%"
+Garanzia Giovani,"Avviati a una misura, profilo di svantaggio alto",56.5,%,2023-08-31,https://www.bollettinoadapt.it/wp-content/uploads/2023/10/S1_Nota-quadrimestrale-GG-dati-al-31agosto23.pdf,"profilo basso 66,4%"
+Garanzia Giovani,Tirocini sulle misure concluse,58.6,%,2023-08-31,https://www.bollettinoadapt.it/wp-content/uploads/2023/10/S1_Nota-quadrimestrale-GG-dati-al-31agosto23.pdf,calcolo GovernAI: 486.913 su 831.151
+Garanzia Giovani,Occupati a 6 mesi dalla fine della misura,56.0,%,2023-08-31,https://www.bollettinoadapt.it/wp-content/uploads/2023/10/S1_Nota-quadrimestrale-GG-dati-al-31agosto23.pdf,
+Garanzia Giovani,"Occupati a 6 mesi, profilo di svantaggio alto",43.0,%,2023-08-31,https://www.bollettinoadapt.it/wp-content/uploads/2023/10/S1_Nota-quadrimestrale-GG-dati-al-31agosto23.pdf,"profilo basso 75,2%"
+Garanzia Giovani,"Occupati a 6 mesi, Sud e Isole",40.0,%,2023-08-31,https://www.bollettinoadapt.it/wp-content/uploads/2023/10/S1_Nota-quadrimestrale-GG-dati-al-31agosto23.pdf,"Nord-Ovest 74,1%"
+Garanzia Giovani,NEET già noti ai servizi per l'impiego prima del programma,38.0,%,2017,https://www.eca.europa.eu/lists/ecadocuments/sr17_5/sr_youth_guarantee_en.pdf,"Corte dei conti europea, relazione 5/2017"
+GOL,Presi in carico 15-29 anni,1241950.0,persone,2025-09-30,https://oa.inapp.gov.it/server/api/core/bitstreams/6e2f24f5-24f8-4303-b840-e6e532ec6f42/content,"30,4% dei presi in carico"
+GOL,Quota 15-29 nel percorso 1 (reinserimento),28.8,%,2025-09-30,https://oa.inapp.gov.it/server/api/core/bitstreams/6e2f24f5-24f8-4303-b840-e6e532ec6f42/content,"percorso 4 (inclusione) 16,0%"
+GOL,"Occupati alla data, tutte le età",41.8,%,2025-09-30,https://oa.inapp.gov.it/server/api/core/bitstreams/6e2f24f5-24f8-4303-b840-e6e532ec6f42/content,esiti per età non pubblicati
+GOL,Beneficiari totali,3875199.0,persone,2026-08-31,https://www.lavoro.gov.it/strumenti-e-servizi/report-monitoraggio-programma-gol-ottobre-2026,"quota under 30 per regione tra 24,0% e 35,9%"
+Supporto formazione e lavoro,"Percettori, totale",84815.0,persone,2025-12,https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/osservatorio-adi-sfl/Report%20ADI_SFL_2026_01.pdf,tab. 2.4
+Supporto formazione e lavoro,Percettori 18-29,26344.0,persone,2025-12,https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/osservatorio-adi-sfl/Report%20ADI_SFL_2026_01.pdf,"31,1% (18-24: 18.897; 25-29: 7.447)"
+Assegno di inclusione,Componenti 18-29,,persone,2025-12,https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/osservatorio-adi-sfl/Report%20ADI_SFL_2026_01.pdf,non pubblicato: nessuna tavola per età
+Servizio civile universale,Operatori volontari avviati,51450.0,persone,2025,https://www.camera.it/temiap/2026/07/06/OCD177-9108.pdf,"64.451 posti, 147.592 domande"
+Servizio civile universale,Giovani con minori opportunità avviati,10264.0,persone,2025,https://www.camera.it/temiap/2026/07/06/OCD177-9108.pdf,20% circa degli avviati
+Servizio civile universale,"Domande per posto, bando 2026",2.39,rapporto,2026-04,https://www.politichegiovanili.gov.it/media/r1ub5niv/report-dol-bando-2026.pdf,"66.073 posti, 157.998 domande"
+Servizio civile universale,"Fondo nazionale, stanziamento definitivo",604.01,mln euro,2025,https://www.camera.it/temiap/2026/07/06/OCD177-9108.pdf,"2024: 378,47"
+"PN Giovani, donne e lavoro","Strategia di contatto dei NEET, dotazione iniziale",500.0,mln euro,2023,https://www.eca.europa.eu/ECAPublications/SR-2026-15/SR-2026-15_EN.pdf,"Corte dei conti europea 15/2026, riquadro 10: non avviata; ridotta a 150 mln nel 2025"

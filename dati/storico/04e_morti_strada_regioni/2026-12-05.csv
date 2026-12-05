@@ -1,0 +1,22 @@
+geo,regione,morti_per_milione_2019,morti_per_milione_2024,var_2019_pct,posizione_ue,mezzogiorno
+ITI2,Umbria,59.0,73.0,24.0,24,False
+ITG2,Sardegna,44.0,72.0,64.0,26,True
+ITH2,Trento,46.0,70.0,52.0,28,False
+ITF1,Abruzzo,60.0,68.0,13.0,33,True
+ITF4,Puglia,52.0,62.0,19.0,46,True
+ITH4,Friuli-Venezia Giulia,60.0,61.0,2.0,53,False
+ITH5,Emilia-Romagna,79.0,61.0,-23.0,51,False
+ITF5,Basilicata,52.0,60.0,15.0,58,True
+ITH1,Bolzano,86.0,59.0,-31.0,63,False
+ITC2,Valle d'Aosta,32.0,57.0,78.0,65,False
+ITI4,Lazio,51.0,56.0,10.0,68,False
+ITH3,Veneto,69.0,55.0,-20.0,70,False
+ITF6,Calabria,55.0,52.0,-5.0,82,True
+ITI1,Toscana,57.0,51.0,-11.0,86,False
+ITG1,Sicilia,43.0,50.0,16.0,90,True
+ITI3,Marche,65.0,49.0,-25.0,103,False
+ITF3,Campania,39.0,47.0,21.0,113,True
+ITF2,Molise,93.0,42.0,-55.0,126,True
+ITC3,Liguria,42.0,41.0,-2.0,138,False
+ITC1,Piemonte,54.0,40.0,-26.0,140,False
+ITC4,Lombardia,44.0,38.0,-14.0,154,False

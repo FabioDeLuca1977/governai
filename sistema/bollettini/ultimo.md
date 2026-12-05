@@ -1,21 +1,18 @@
-# Bollettino GovernAI — 2026-12-04
+# Bollettino GovernAI — 2026-12-05
 
-*Generato automaticamente da `sistema/pipeline.py` alle 14:52. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 10:10. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
-- Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: namq_10_gdp, sts_inpr_m
-- File ufficiali aggiornati: 4
-- Serie cambiate e archiviate in `dati/storico/`: nessuna
-- Documenti nuovi sulle pagine osservate: 6
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/commercio-al-dettaglio-ottobre-2026/
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/tv-radio-e-informazione-anni-2024-2025/
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=6c6d5682-e66d-4bac-bce7-e62e9bc09fe3
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=a2a5bbbf-3897-4625-9558-0f7d7e38ad66
-  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/03/26G00234/sg
-  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/03/26G00238/sg
-- Problemi: 07c_giustizia_accesso.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+- Modalità di aggiornamento: **completo**
+- Dataset Eurostat aggiornati: hbs_str_t223, hlth_dm110, ilc_atst01, ilc_atst02, ilc_atst03, ilc_atst04, ilc_atst06, ilc_enevt_01, ilc_enevt_02, ilc_mddu05a, ilc_mddu05b, lfsa_egan2, lfsa_ewpeve, lfsa_ewpnig, lfso_19plwk28, tran_hv_psmod, tran_sf_roadro, tran_sf_roadus, tran_sf_roadve
+- File ufficiali aggiornati: 7
+- Serie cambiate e archiviate in `dati/storico/`: 02b_contratti_termine, 02b_disoccupazione_lunga, 02b_disoccupazione_lunga_regioni, 02b_emigrazione_laureati, 02b_inattivi_motivo, 02b_neet_cittadinanza, 02b_neet_condizione, 02b_neet_profilo_istat, 02b_neet_regioni_cittadinanza, 02b_neet_regioni_sesso, 02b_neet_titolo, 02b_neet_urbanizzazione, 02b_occupazione_dopo_titolo, 02b_parttime_involontario, 02b_politiche_raggiungimento, 02b_termine_motivo, 02b_uscita_casa, 02c_apprendisti_per_mille, 02c_assunzioni_inps, 02c_cifre_puntuali, 02c_imprese_ivt, 02c_salari_giovani, 02c_stima_pa_ingressi, 02c_temporanei_giovani, 02d_giovani_valutazioni, 02e_retribuzioni_orarie_province, 03e_aria_capoluoghi, 03e_aria_soglie_2030, 03e_aria_tendenza, 03e_cifre_trascritte, 03e_depurazione_ue, 03e_fonti_pm25_nh3, 03e_morti_premature_pm25_ue, 03e_rifiuti_comuni_grandi, 03e_rifiuti_province, 03e_rifiuti_regioni, 03e_rifiuti_ue, 03e_rischio_idro_regioni, 03e_rumore_capoluoghi_aggregati, 03e_rumore_percepito_ue, 03e_suolo_comuni_soglie, 03e_suolo_comuni_top30, 03e_suolo_regioni, 03e_verde_capoluoghi, 03f_cifre_trascritte, 03f_emissioni_gruppi_reddito, 03f_imposte_ambientali_chi_paga, 03f_inquinamento_rumore_poverta, 03f_inquinamento_rumore_urbanizzazione, 03f_morti_pm25, 03f_respiratorie_quinti, 03f_rifiuti_urbani_pro_capite, 03f_stima_aviazione_privata, 03f_stima_bonus_rifiuti, 03f_stima_ur3_quinti, 03f_tari_acqua_quinti_istat, 03g_asma_istruzione, 03g_asma_reddito, 03g_cifre_trascritte, 03g_cosa_funziona, 03g_inquinamento_zona_famiglie, 03g_inquinamento_zona_urbanizzazione, 03g_morti_premature_pm25, 03g_norme_e_casi, 03g_partecipazione_reddito, 03g_rumore_famiglie, 03g_stime_gruppi, 03g_vendite_fitosanitari, 04c_tassi_mutui, 04e_auto_province, 04e_auto_regioni_ue, 04e_cifre_trascritte, 04e_citta_urban_audit_it, 04e_citta_urban_audit_mediane, 04e_eta_auto_ue, 04e_fondo_tpl_regioni, 04e_mortalita_incidenti_province, 04e_morti_strada_regioni, 04e_morti_strada_ue, 04e_rete_ferroviaria_regioni, 04e_rete_ferroviaria_ue, 04e_ripartizione_modale_ue, 04e_tpl_capoluoghi, 04e_tpl_capoluoghi_aggregati, 04e_tpl_capoluoghi_regioni, 04e_tpl_capoluoghi_soglie, 04e_treni_regionali_eta, 04f_accise_carburanti_quinti, 04f_cifre_trascritte, 04f_hbs_trasporti_quinti_reddito, 04f_ibf_auto_decili, 04f_non_puo_permettersi_auto, 04f_prezzi_trasporti_hicp, 04f_rc_auto_province, 04f_rc_auto_province_eta, 04f_ripartizione_modale, 04f_spesa_trasporti_quinti, 04f_stime_azioni, 04f_tempi_casa_lavoro, 04g_cifre_trascritte, 04g_cosa_funziona, 04g_lavoro_notturno, 04g_lavoro_scuola_entro_ora, 04g_lavoro_serale, 04g_mezzo_principale, 04g_morti_strada_tipo_strada, 04g_morti_strada_utente_eta, 04g_morti_strada_veicolo, 04g_no_auto_disabilita, 04g_no_auto_poverta_eta, 04g_stime_gruppi, 04g_tpl_motivi_disabilita, 04g_tpl_motivi_famiglia, 04g_tpl_motivi_poverta, 04g_tpl_uso_disabilita, 04g_tpl_uso_poverta, 09h_cifre_trascritte, 09h_coesione_2127_pagamenti, 09h_eqi_2024_regioni, 09h_pa_digitale_comuni, 09h_sintesi_regioni, 09h_sintesi_regioni_correlazioni, 09h_tempi_pagamento_comuni, 09h_tempi_pagamento_comuni_piu_lenti_2025, 09h_tempi_pagamento_regioni_sanita, 09h_uso_pa_online_regioni, 09i_auu_per_isee, 09i_cifre_trascritte, 09i_competenze_digitali_gruppo, 09i_dsu_canali, 09i_egov_per_gruppo, 09i_stime, 09i_take_up_prestazioni, 09j_cifre_trascritte, 09j_competenze_digitali_gruppi, 09j_cosa_funziona, 09j_donne_vertici_ministeri, 09j_egov_per_gruppo, 09j_pa_occupati_eta, 09j_pdf_scaricati, 09j_stime_gruppi, 10b_addizionale_comunale_progressivita, 10b_addizionali_comuni_2026, 10b_addizionali_distribuzione_27243, 10b_addizionali_sintesi
+- Documenti nuovi sulle pagine osservate: 3
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-04&numeroGazzetta=94
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-04&numeroGazzetta=139
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-04&numeroGazzetta=283
+- Problemi: 07b_giustizia_territori.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 07c_giustizia_accesso.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 07d_giustizia_carcere.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 09b_personale_rgs.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 09e_stanziamenti_non_spesi.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 
 ## 2. Cruscotto
 
@@ -61,29 +58,57 @@
 
 ## 4. Programma del momento
 
-Non ricalcolato: nessun dato nuovo e nessuna nuova allerta.
+Il programma di riferimento (tutte le coperture, nucleo robusto prima) costa **16,04 mld/anno**; il programma adattato al momento costa **16,06 mld/anno**. Entrambi sono finanziati senza deficit.
+
+**Differenze rispetto al riferimento** (effetto delle allerte):
+
+- 01-P14: PILOTA → esclusa
+- 01-P5: ESSENZIALE → PIENA
+- 01-P6: ESSENZIALE → ZERO
+- 02-C1: ZERO → ESSENZIALE
+- 02-C9: PILOTA → esclusa
+- 05-C10: esclusa → PILOTA
+- 05-C9: PIENA → PILOTA
+- 09-C2: ESSENZIALE → ZERO
+
+**Cambiamenti rispetto al bollettino precedente:**
+
+- 01-P13: esclusa → ZERO
+- 01-P6: ESSENZIALE → ZERO
+- 02-C1: PIENA → ESSENZIALE
+- 03-P8: esclusa → ESSENZIALE
+- 03-P9: esclusa → ESSENZIALE
+- 04-P12: esclusa → ESSENZIALE
+- 04-P13: esclusa → ESSENZIALE
+- 04-P3: ESSENZIALE → esclusa
+- 05-C10: esclusa → PILOTA
+- 05-C9: PIENA → PILOTA
+- 06-C8: esclusa → PILOTA
+- 06-C9: esclusa → PILOTA
+- 09-C14: esclusa → ESSENZIALE
+- 09-C15: esclusa → ESSENZIALE
+- 09-C5: ESSENZIALE → PIENA
+- 09-C7: ESSENZIALE → PIENA
+
+Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-**6 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/commercio-al-dettaglio-ottobre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/tv-radio-e-informazione-anni-2024-2025/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=6c6d5682-e66d-4bac-bce7-e62e9bc09fe3 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=a2a5bbbf-3897-4625-9558-0f7d7e38ad66 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/03/26G00234/sg → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/03/26G00238/sg → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+**3 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-04&numeroGazzetta=94 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-04&numeroGazzetta=139 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-04&numeroGazzetta=283 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 2, file 4, documenti nuovi 6, serie cambiate 0, errori 0
+- sentinella: sentinella: completo; Eurostat aggiornati 19, file 7, documenti nuovi 3, serie cambiate 145, errori 0
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1091 atti, 1091 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- ERRORE europa: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/governai/governai/europa/archivio/testi/2026/32026H03925.txt'
+- legislazione: archivio GU: 1123 atti, 1123 con testo; nuovi 32; testi scaricati 32; richieste 170; errori 0
+- europa: europa: 1105 atti GU L in archivio, 348 negli ultimi 30 giorni; 145 direttive con termine (24 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 24
 - costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
 - consiglio: 95 previsioni, 0 verificate oggi, 24 verificate in totale
 - verifica sedute: 2 attive, 0 confermate, 2 da riesaminare
-- modelli non ricalcolati: nessun dato nuovo e nessuna nuova allerta
-
-## 6. Nota del livello AI
-
-Livello AI non eseguito: credenziali dell'API di Claude assenti (impostare la variabile d'ambiente ANTHROPIC_API_KEY).
+- controlla.py: avvisi: 0  ->  bilancio.md
+- decidi.py: -> esito.md, esito_proposte.csv
+- ottimizza.py (riferimento): spesa 16.04  coperture 13.57  proposte 106/120  -> selezione_riferimento.md
+- ottimizza.py (momento): spesa 16.06  coperture 13.59  proposte 105/120  -> selezione_momento.md

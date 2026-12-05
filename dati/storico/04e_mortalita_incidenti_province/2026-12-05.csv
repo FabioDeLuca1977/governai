@@ -1,0 +1,108 @@
+codice,provincia,regione,morti_ogni_100_incidenti_2025,strade_urbane_2025,strade_extraurbane_2025,morti_ogni_100_incidenti_2019,ripartizione
+ITG26,Nuoro,Sardegna,5.28,4.62,,4.57,Mezzogiorno
+IT111,Sud Sardegna,Sardegna,5.17,2.74,,3.08,Mezzogiorno
+ITF32,Benevento,Campania,5.02,1.66,,3.78,Mezzogiorno
+ITF51,Potenza,Basilicata,4.6,1.75,5.13,3.1,Mezzogiorno
+ITF31,Caserta,Campania,4.07,1.97,2.04,4.43,Mezzogiorno
+ITE42,Rieti,Lazio,3.67,1.7,6.25,3.49,Centro-Nord
+ITF22,Campobasso,Molise,3.66,0.58,,5.56,Mezzogiorno
+ITF11,L'Aquila,Abruzzo,3.39,2.99,1.82,3.66,Mezzogiorno
+ITF63,Catanzaro,Calabria,3.35,2.39,,4.18,Mezzogiorno
+ITG19,Siracusa,Sicilia,3.3,1.19,2.56,2.23,Mezzogiorno
+ITE45,Frosinone,Lazio,3.26,2.33,3.62,3.2,Centro-Nord
+ITG28,Oristano,Sardegna,3.25,0.78,,1.73,Mezzogiorno
+ITF14,Chieti,Abruzzo,3.01,1.89,4.71,3.01,Mezzogiorno
+ITF52,Matera,Basilicata,3.0,1.12,,3.36,Mezzogiorno
+ITC16,Cuneo,Piemonte,2.97,0.93,1.69,3.18,Centro-Nord
+ITE41,Viterbo,Lazio,2.94,1.47,3.7,2.73,Centro-Nord
+ITF41,Foggia,Puglia,2.91,0.93,4.0,3.52,Mezzogiorno
+ITC17,Asti,Piemonte,2.91,1.1,9.52,3.16,Centro-Nord
+ITD37,Rovigo,Veneto,2.89,1.27,5.26,2.52,Centro-Nord
+ITD51,Piacenza,Emilia-Romagna,2.88,0.74,9.76,2.11,Centro-Nord
+ITG16,Enna,Sicilia,2.84,1.27,4.26,2.97,Mezzogiorno
+ITE33,Macerata,Marche,2.83,1.42,,2.52,Centro-Nord
+ITF61,Cosenza,Calabria,2.77,1.87,1.3,4.12,Mezzogiorno
+ITC20,Valle d'Aosta / Vallée d'Aoste,Valle d'Aosta,2.74,2.01,4.35,1.28,Centro-Nord
+ITG14,Agrigento,Sicilia,2.61,1.62,,3.51,Mezzogiorno
+ITD42,Udine,Friuli-Venezia Giulia,2.59,1.64,1.92,2.76,Centro-Nord
+ITF35,Salerno,Campania,2.44,1.31,4.63,2.04,Mezzogiorno
+ITF44,Brindisi,Puglia,2.43,1.0,,2.19,Mezzogiorno
+ITG13,Messina,Sicilia,2.4,1.61,3.97,1.71,Mezzogiorno
+ITD33,Belluno,Veneto,2.38,0.44,,2.3,Centro-Nord
+ITD41,Pordenone,Friuli-Venezia Giulia,2.3,1.24,3.12,1.62,Centro-Nord
+ITC4A,Cremona,Lombardia,2.27,1.11,5.56,2.01,Centro-Nord
+ITC48,Pavia,Lombardia,2.26,1.45,1.1,2.04,Centro-Nord
+ITD56,Ferrara,Emilia-Romagna,2.18,0.89,4.88,2.92,Centro-Nord
+ITD43,Gorizia,Friuli-Venezia Giulia,2.17,2.17,10.0,2.4,Centro-Nord
+ITE18,Arezzo,Toscana,2.15,1.17,6.98,1.83,Centro-Nord
+ITE44,Latina,Lazio,2.12,0.52,,2.65,Centro-Nord
+ITE22,Terni,Umbria,2.12,1.08,6.67,2.56,Centro-Nord
+ITC18,Alessandria,Piemonte,2.09,1.2,4.0,2.23,Centro-Nord
+ITC47,Brescia,Lombardia,2.09,1.12,1.9,2.41,Centro-Nord
+ITC14,Verbano-Cusio-Ossola,Piemonte,2.09,2.75,,2.13,Centro-Nord
+ITG12,Palermo,Sicilia,2.07,1.68,2.56,1.49,Mezzogiorno
+ITC15,Novara,Piemonte,2.03,0.85,5.33,1.78,Centro-Nord
+ITD35,Venezia,Veneto,2.03,1.53,2.33,2.72,Centro-Nord
+ITG27,Cagliari,Sardegna,2.0,1.22,,1.52,Mezzogiorno
+ITG15,Caltanissetta,Sicilia,1.98,0.68,,2.14,Mezzogiorno
+ITC4B,Mantova,Lombardia,1.97,1.08,6.25,3.03,Centro-Nord
+ITC34,La Spezia,Liguria,1.95,1.38,1.72,0.97,Centro-Nord
+ITF21,Isernia,Molise,1.88,,,3.77,Mezzogiorno
+ITE34,Ascoli Piceno,Marche,1.88,0.55,1.85,1.85,Centro-Nord
+ITC13,Biella,Piemonte,1.88,2.06,,2.45,Centro-Nord
+ITC46,Bergamo,Lombardia,1.85,1.02,3.0,1.43,Centro-Nord
+ITD36,Padova,Veneto,1.84,0.87,7.04,2.44,Centro-Nord
+ITG18,Ragusa,Sicilia,1.84,0.75,33.33,3.52,Mezzogiorno
+ITD34,Treviso,Veneto,1.82,1.42,3.51,2.59,Centro-Nord
+ITD32,Vicenza,Veneto,1.82,1.44,4.82,2.13,Centro-Nord
+ITD31,Verona,Veneto,1.81,0.75,3.37,2.28,Centro-Nord
+ITD10,Bolzano / Bozen,Bolzano,1.78,0.48,10.47,2.72,Centro-Nord
+ITC42,Como,Lombardia,1.75,1.14,2.22,1.36,Centro-Nord
+ITG17,Catania,Sicilia,1.73,1.41,2.78,1.53,Mezzogiorno
+ITE1A,Grosseto,Toscana,1.72,0.42,,1.68,Centro-Nord
+ITC44,Sondrio,Lombardia,1.72,1.76,,1.41,Centro-Nord
+IT110,Barletta-Andria-Trani,Puglia,1.72,0.26,11.11,1.23,Mezzogiorno
+ITF64,Vibo Valentia,Calabria,1.71,0.82,,4.62,Mezzogiorno
+ITD57,Ravenna,Emilia-Romagna,1.7,0.73,4.35,2.59,Centro-Nord
+ITC12,Vercelli,Piemonte,1.66,1.22,,4.3,Centro-Nord
+ITF43,Taranto,Puglia,1.65,0.73,,2.22,Mezzogiorno
+ITD20,Trento,Trento,1.64,1.07,5.08,1.82,Centro-Nord
+ITD54,Modena,Emilia-Romagna,1.61,1.11,4.44,2.17,Centro-Nord
+ITF34,Avellino,Campania,1.59,0.67,4.48,2.14,Mezzogiorno
+ITG25,Sassari,Sardegna,1.56,0.72,,1.22,Mezzogiorno
+ITE16,Livorno,Toscana,1.53,0.85,8.33,1.35,Centro-Nord
+ITF45,Lecce,Puglia,1.52,0.59,,2.34,Mezzogiorno
+ITG11,Trapani,Sicilia,1.5,1.23,9.38,2.3,Mezzogiorno
+ITD52,Parma,Emilia-Romagna,1.47,0.33,4.12,2.21,Centro-Nord
+ITF33,Napoli,Campania,1.46,1.04,4.42,1.64,Mezzogiorno
+ITF12,Teramo,Abruzzo,1.46,1.42,1.59,1.99,Mezzogiorno
+ITD58,Forlì-Cesena,Emilia-Romagna,1.45,1.27,3.7,2.66,Centro-Nord
+ITE32,Ancona,Marche,1.44,0.55,9.09,1.33,Centro-Nord
+ITD53,Reggio nell'Emilia,Emilia-Romagna,1.43,0.81,3.08,1.73,Centro-Nord
+ITE31,Pesaro e Urbino,Marche,1.42,0.62,7.69,1.87,Centro-Nord
+ITC11,Torino,Piemonte,1.41,0.98,2.61,1.76,Centro-Nord
+ITF62,Crotone,Calabria,1.41,0.88,,4.98,Mezzogiorno
+ITF65,Reggio di Calabria,Calabria,1.36,0.42,,2.66,Mezzogiorno
+ITF13,Pescara,Abruzzo,1.34,0.95,5.88,1.54,Mezzogiorno
+ITE17,Pisa,Toscana,1.33,1.33,,1.31,Centro-Nord
+ITC43,Lecco,Lombardia,1.32,0.37,,1.78,Centro-Nord
+ITC49,Lodi,Lombardia,1.31,,4.35,1.95,Centro-Nord
+ITE21,Perugia,Umbria,1.3,0.75,1.33,2.08,Centro-Nord
+ITE11,Massa-Carrara,Toscana,1.28,1.24,2.5,1.74,Centro-Nord
+ITE19,Siena,Toscana,1.25,0.63,2.63,2.38,Centro-Nord
+ITD55,Bologna,Emilia-Romagna,1.24,0.91,1.6,1.79,Centro-Nord
+ITC32,Savona,Liguria,1.21,1.22,2.5,0.94,Centro-Nord
+ITE12,Lucca,Toscana,1.17,0.9,4.84,1.66,Centro-Nord
+ITD44,Trieste,Friuli-Venezia Giulia,1.15,0.74,6.06,1.63,Centro-Nord
+ITF42,Bari,Puglia,1.14,0.64,,1.69,Mezzogiorno
+ITE43,Roma,Lazio,1.12,0.88,1.54,1.25,Centro-Nord
+ITE13,Pistoia,Toscana,1.05,1.35,,1.31,Centro-Nord
+ITE14,Firenze,Toscana,1.01,0.62,3.25,0.9,Centro-Nord
+ITC41,Varese,Lombardia,0.98,0.76,,1.5,Centro-Nord
+ITD59,Rimini,Emilia-Romagna,0.94,0.45,6.45,1.41,Centro-Nord
+ITC31,Imperia,Liguria,0.81,0.37,1.96,1.05,Centro-Nord
+ITC33,Genova,Liguria,0.7,0.61,1.18,0.67,Centro-Nord
+IT108,Monza e della Brianza,Lombardia,0.55,0.45,0.74,0.97,Centro-Nord
+ITC45,Milano,Lombardia,0.53,0.38,1.29,0.78,Centro-Nord
+IT109,Fermo,Marche,0.4,0.36,,1.9,Centro-Nord
+ITE15,Prato,Toscana,0.2,0.11,4.76,1.11,Centro-Nord

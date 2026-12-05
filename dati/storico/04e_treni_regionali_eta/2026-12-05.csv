@@ -1,0 +1,23 @@
+regione,eta_media_anni,treni,quota_oltre_15_anni_pct,solo_trenitalia,treni_ogni_100000_ab,mezzogiorno
+Umbria,20.8,57,91.2,False,6.7,False
+Molise,19.3,14,79.0,False,4.9,True
+Campania,19.0,226,75.2,False,4.0,True
+Abruzzo,17.7,64,56.2,False,5.0,True
+Calabria,17.7,90,62.2,False,4.9,True
+Friuli-Venezia Giulia,17.3,65,43.1,False,5.4,False
+Trento,16.8,53,71.7,False,9.7,False
+Italia,14.7,2605,39.4,False,4.4,False
+Emilia-Romagna,14.0,215,23.0,False,4.8,False
+Lazio,13.9,175,41.0,False,3.1,False
+Valle d'Aosta,13.5,12,58.0,False,9.8,False
+Bolzano,13.3,47,40.4,False,8.7,False
+Lombardia,13.0,467,24.0,False,4.7,False
+Toscana,12.3,220,32.3,False,6.0,False
+Veneto,11.7,153,19.6,False,3.2,False
+Sicilia,11.0,115,60.0,True,2.4,True
+Liguria,11.0,97,15.0,False,6.4,False
+Piemonte,10.3,226,41.1,False,5.3,False
+Basilicata,9.6,34,41.2,False,6.4,True
+Sardegna,9.0,85,44.7,True,5.4,True
+Puglia,8.4,148,16.2,False,3.8,True
+Marche,8.0,42,24.0,False,2.8,False

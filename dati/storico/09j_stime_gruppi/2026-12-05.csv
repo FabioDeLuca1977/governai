@@ -1,0 +1,15 @@
+stima,valore,unita,ipotesi
+"interazione online con la PA, 75-89 anni: distanza Italia - UE (2025)",-10.7,punti,differenza semplice tra due percentuali Eurostat
+"interazione online con la PA, 65-74 anni: distanza Italia - UE (2025)",-9.4,punti,differenza semplice tra due percentuali Eurostat
+"interazione online con la PA, al più licenza media: distanza Italia - UE (2025)",-12.2,punti,differenza semplice tra due percentuali Eurostat
+"interazione online con la PA, nati fuori dalla UE: distanza Italia - UE (2025)",-21.9,punti,differenza semplice tra due percentuali Eurostat
+"interazione online con la PA, 55-74 anni: istruzione alta meno istruzione bassa (2025)",43.3,punti,differenza semplice
+rinnovi annui di permessi di soggiorno a scadenza (circa),1430000.0,n.,"permessi validi non di lungo periodo (4,03 mln × 53,4%) divisi per una durata media di 1,5 anni (ipotesi GovernAI)"
+pratiche annue nelle Questure tra nuovi rilasci e rinnovi (circa),1860000.0,n.,"rinnovi stimati + 426.956 nuovi permessi ISTAT 2025; esclusi duplicati, aggiornamenti e conversioni"
+"occupati sotto i 25 anni nella PA in senso stretto, IT (2025)",2.2,%,"lfsa_egan2, NACE O"
+"occupati sotto i 40 anni nella PA in senso stretto, IT (2025)",19.8,%,"lfsa_egan2, NACE O"
+"occupati 55-64 anni nella PA in senso stretto, IT (2025)",32.8,%,"lfsa_egan2, NACE O"
+"occupati sotto i 25 anni nella PA in senso stretto, EU27_2020 (2025)",4.8,%,"lfsa_egan2, NACE O"
+"occupati sotto i 40 anni nella PA in senso stretto, EU27_2020 (2025)",32.9,%,"lfsa_egan2, NACE O"
+"occupati 55-64 anni nella PA in senso stretto, EU27_2020 (2025)",23.3,%,"lfsa_egan2, NACE O"
+divario di attesa per l'invalidità civile tra la regione più lenta e la più rapida (2025),220.0,giorni,estremi regionali del CIV INPS 2025
