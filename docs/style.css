@@ -1001,3 +1001,32 @@ a.codice:hover{ color:var(--c-accento); text-decoration:underline; }
 .percorso-home strong{ display:block; margin-bottom:4px; }
 .percorso-home .nota{ display:block; margin:0; }
 .ph-n{ flex:none; width:32px; height:32px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-weight:700; background:var(--c-accento); color:var(--c-su-accento); }
+
+/* home: tre porte d'ingresso */
+.porte-grandi{ display:grid; gap:12px; grid-template-columns:1fr; margin-top:20px; }
+@media (min-width:720px){ .porte-grandi{ grid-template-columns:repeat(3,1fr); } }
+.porte-grandi a.porta{ display:flex; gap:12px; align-items:flex-start; text-decoration:none; color:inherit; height:100%; }
+.porte-grandi a.porta:hover{ border-color:var(--c-accento); background:var(--c-accento-tenue); }
+.porte-grandi a.porta svg{ flex:none; width:24px; height:24px; color:var(--c-accento); margin-top:2px; }
+.porte-grandi a.porta strong{ display:block; margin-bottom:4px; color:var(--c-accento); }
+.porte-grandi a.porta .nota{ display:block; margin:0; }
+.porte-grandi a.porta-prima{ border-color:var(--c-accento); }
+
+/* Impara: lezioni e prove */
+.impara-lista{ grid-template-columns:1fr; }
+@media (min-width:720px){ .impara-lista{ grid-template-columns:repeat(2,1fr); } }
+.impara-lista .impara-stato{ margin-top:6px; font-weight:600; }
+.impara-arrivo{ display:flex; gap:12px; align-items:flex-start; opacity:.7; }
+.impara-arrivo .ph-n{ background:var(--c-neutro-tenue); color:var(--c-testo); }
+.lezione-caso p{ margin:0 0 10px; }
+.quiz{ list-style:none; margin:12px 0 0; padding:0; display:grid; gap:12px; }
+.quiz fieldset{ border:0; margin:0; padding:0; min-width:0; }
+.quiz legend{ font-weight:700; margin-bottom:10px; padding:0; }
+.quiz-opzioni{ display:flex; flex-wrap:wrap; gap:8px; }
+.quiz-opz{ text-align:left; height:auto; padding:8px 14px; font-weight:600; }
+.quiz-opz:disabled{ cursor:default; opacity:1; }
+.quiz-opz.giusta{ border-color:var(--c-favorevole); background:var(--c-favorevole-tenue); color:var(--c-testo); }
+.quiz-opz.sbagliata{ border-color:var(--c-critico); background:var(--c-critico-tenue); color:var(--c-testo); }
+.quiz-spiega{ margin:10px 0 0; }
+.lezione-nav{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; margin-top:32px; }
+#quiz-esito svg, .impara-lista .ph-n svg{ width:18px; height:18px; vertical-align:-3px; margin-right:4px; }

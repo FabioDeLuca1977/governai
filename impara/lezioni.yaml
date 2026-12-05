@@ -1,0 +1,225 @@
+# Percorso «Impara»: lezioni brevi per chi vuole capire come funziona la politica.
+# Ogni lezione: un'idea, un caso vero preso dal sito, una prova da fare. Testi semplici.
+# Segnaposto nel testo, sostituiti con i dati del giorno quando si apre la pagina:
+#   {debito_annuo} {deficit_annuo} {interessi} (indicatori), {spesa_intermedio}, {n_coperture},
+#   {n_proposte}, {n_valori}, {n_nucleo}.
+# Studio di riferimento: design/06_imparare_e_decidere.md. Aggiornato il 5 dicembre 2026.
+
+introduzione: >-
+  Otto lezioni brevi per capire come si decide in politica. Ognuna ha un'idea, un caso vero preso da
+  GovernAI e una prova da fare: cinque minuti a lezione, con un approfondimento per chi vuole.
+  Non servono conoscenze di partenza.
+
+lezioni:
+  - id: chi-decide
+    titolo: "Chi decide che cosa"
+    durata: "5 minuti"
+    idea: >-
+      In Italia le decisioni sono divise tra Parlamento, Governo, Regioni, Comuni e Unione europea:
+      per cambiare una cosa bisogna prima sapere chi ne ha il potere.
+    testo: |-
+      - Il **Parlamento** (Camera e Senato) fa le leggi e approva ogni anno la legge di bilancio, cioè quanto lo Stato incassa e spende. Il Governo resta in carica solo se ha la sua fiducia.
+      - Il **Governo** propone le leggi e le fa applicare. Nei casi urgenti approva un decreto-legge, che vale subito ma che il Parlamento deve trasformare in legge entro 60 giorni. Il Governo è diviso in ministeri: GovernAI ne usa nove.
+      - Le **Regioni** organizzano la sanità, i treni regionali e la formazione professionale, rispettando i livelli essenziali uguali per tutti che fissa lo Stato.
+      - I **Comuni** si occupano dei servizi più vicini: asili, assistenza sociale, rifiuti, strade comunali ed edifici delle scuole fino alla media. Gli edifici delle superiori sono delle Province.
+      - L'**Unione europea** fa le regole del mercato unico, della concorrenza e degli aiuti alle imprese, e chiede di tenere in ordine i conti pubblici. La Banca centrale europea decide i tassi d'interesse dell'euro.
+      - Sopra tutti c'è la **Costituzione**: la Corte costituzionale può cancellare una legge che la viola.
+    caso:
+      titolo: "Le scuole a rischio terremoto"
+      testo: >-
+        Gli edifici scolastici sono dei Comuni e delle Province, ma molti Comuni piccoli non hanno tecnici
+        per progettare i lavori. La proposta 05-C14 non toglie loro il compito: lo Stato fissa l'ordine dei
+        lavori con un indice di rischio pubblico, offre i tecnici e manda un commissario solo se l'ente non
+        agisce dopo una diffida. È un esempio di come si lavora quando un problema attraversa più livelli.
+      link: "#/programma/05-C14"
+      etichetta: "Leggi la proposta 05-C14"
+    attivita:
+      testo: "Apri la mappa dei ministeri e guarda quali ministeri lavorano insieme sulla scuola e dove si contendono le risorse."
+      link: "#/programma/mappa"
+      etichetta: "Apri la mappa"
+    domande:
+      - domanda: "Il soffitto di un'aula della scuola media è crepato. Chi deve ripararlo?"
+        opzioni: ["Il Ministero dell'istruzione", "Il Comune", "La Regione"]
+        giusta: 1
+        spiegazione: "Gli edifici delle scuole fino alla media sono dei Comuni, quelli delle superiori delle Province (legge 23 del 1996). Lo Stato può dare soldi e regole."
+      - domanda: "Chi decide i tassi d'interesse sui prestiti in euro?"
+        opzioni: ["Il Governo", "La Banca centrale europea", "Il Parlamento"]
+        giusta: 1
+        spiegazione: "La Banca centrale europea fissa i tassi di riferimento per tutti i paesi dell'euro. La Banca d'Italia partecipa alle sue decisioni."
+      - domanda: "Chi approva ogni anno quanto lo Stato incassa e spende?"
+        opzioni: ["Il Parlamento", "Il Ministero dell'economia", "La Ragioneria generale dello Stato"]
+        giusta: 0
+        spiegazione: "Il Governo prepara la legge di bilancio, ma la approva il Parlamento, di solito entro il 31 dicembre."
+      - domanda: "Chi organizza gli ospedali e le liste d'attesa?"
+        opzioni: ["I Comuni", "Il Ministero della salute", "Le Regioni"]
+        giusta: 2
+        spiegazione: "Le Regioni gestiscono il servizio sanitario con le aziende sanitarie. Lo Stato fissa i livelli essenziali uguali per tutti e finanzia il fondo sanitario."
+      - domanda: "Il Governo approva un decreto-legge. Che cosa succede dopo?"
+        opzioni: ["Diventa legge per sempre", "Il Parlamento deve trasformarlo in legge entro 60 giorni", "Lo deve approvare la Corte costituzionale"]
+        giusta: 1
+        spiegazione: "Se il Parlamento non lo trasforma in legge entro 60 giorni, il decreto perde effetto dall'inizio, come se non fosse mai esistito."
+    hai_imparato:
+      - Il potere è diviso tra più livelli, e ognuno ha i suoi compiti.
+      - Il Parlamento fa le leggi e approva il bilancio; il Governo propone e applica.
+      - Molti problemi richiedono che più livelli lavorino insieme.
+    approfondisci:
+      - ["#/controlli/costituzione", "Le proposte e la Costituzione"]
+      - ["#/controlli/europa", "Gli obblighi europei"]
+      - ["#/metodo/glossario", "Il glossario"]
+
+  - id: soldi
+    titolo: "Da dove vengono i soldi"
+    durata: "5 minuti"
+    idea: >-
+      Lo Stato incassa con tasse e contributi e spende per pensioni, sanità, scuola e interessi. Quando spende
+      più di quanto incassa fa deficit, e ogni deficit si aggiunge al debito.
+    testo: |-
+      - Ogni anno lo Stato e gli altri enti pubblici incassano soprattutto con le **tasse** (sui redditi, sui consumi, sulle imprese) e con i **contributi** per le pensioni.
+      - Spendono per pensioni, sanità, scuola, stipendi pubblici, investimenti e per gli **interessi** sul debito.
+      - Se le spese superano le entrate c'è un **deficit**. Nel 2025 il deficit dell'Italia è stato pari al {deficit_annuo}% del PIL, cioè di tutta la ricchezza prodotta in un anno.
+      - Ogni deficit si aggiunge al **debito pubblico**, che a fine 2025 era il {debito_annuo}% del PIL.
+      - Su quel debito si pagano interessi: il {interessi}% del PIL nel 2025. Sono soldi che non vanno né a scuole né a ospedali.
+      - Le regole europee chiedono di tenere sotto controllo la spesa e di far scendere il debito piano piano. Per questo una proposta nuova non può essere pagata semplicemente con altro debito.
+    caso:
+      titolo: "Cinquant'anni di scelte"
+      testo: >-
+        La pagina «50 anni di scelte» mostra come sono cambiati debito, deficit e crescita dal 1977 a oggi,
+        periodo per periodo, e quali decisioni li hanno mossi. Si vede, per esempio, che il debito può salire
+        anche quando le spese non aumentano, se crescono gli interessi o se l'economia si ferma.
+      link: "#/dati/storia"
+      etichetta: "Apri «50 anni di scelte»"
+    attivita:
+      testo: "In «50 anni di scelte» trova il periodo in cui il debito è salito di più. Poi leggi quali scelte lo spiegano."
+      link: "#/dati/storia"
+      etichetta: "Prova"
+    domande:
+      - domanda: "Lo Stato incassa 100 e spende 103. Che cosa succede?"
+        opzioni: ["Ha un deficit di 3, che si aggiunge al debito", "Ha un debito di 3 che sparisce l'anno dopo", "Non succede niente se l'economia cresce"]
+        giusta: 0
+        spiegazione: "I 3 mancanti vanno presi in prestito, cioè emettendo titoli di Stato. Il debito sale di 3 e su quei 3 si pagheranno interessi."
+      - domanda: "Perché gli interessi sul debito contano tanto?"
+        opzioni: ["Li paga l'Unione europea", "Sono soldi pubblici che non vanno a servizi", "Sono una tassa sulle banche"]
+        giusta: 1
+        spiegazione: "Ogni euro speso in interessi è un euro che non va a scuole, ospedali o tasse più basse. Per questo un debito alto toglie margini alle scelte future."
+      - domanda: "Il debito resta uguale in euro, ma la ricchezza prodotta (il PIL) cresce. Il rapporto tra debito e PIL…"
+        opzioni: ["sale", "resta uguale", "scende"]
+        giusta: 2
+        spiegazione: "Il rapporto è una divisione. Se il numeratore resta uguale e il denominatore cresce, il risultato scende. Per questo la crescita aiuta i conti pubblici."
+    hai_imparato:
+      - Deficit è quanto manca in un anno; debito è la somma di tutti i deficit passati.
+      - Il debito costa interessi, che riducono i soldi per tutto il resto.
+      - Si misurano in rapporto al PIL, perché conta quanto pesano sulla ricchezza del paese.
+    approfondisci:
+      - ["#/programma/chi-paga", "Chi paga davvero le tasse"]
+      - ["#/dati/governi", "Governi a confronto"]
+      - ["#/dati", "Gli indicatori di oggi"]
+
+  - id: prezzo
+    titolo: "Ogni proposta ha un prezzo"
+    durata: "5 minuti"
+    idea: >-
+      Una spesa nuova si paga solo in tre modi: con più entrate, con meno spesa da un'altra parte o con più
+      debito. GovernAI si è dato la regola di non fare debito.
+    testo: |-
+      - Quando qualcuno promette qualcosa, la domanda giusta è: **chi paga?** Ogni misura nuova si può pagare in tre modi: una tassa nuova o più alta, un taglio a un'altra spesa, oppure più deficit.
+      - Tra le spese da tagliare ci sono anche le **spese fiscali**: sconti sulle tasse per qualcuno, che lo Stato non incassa.
+      - Il modo scelto si chiama **copertura**. Lo chiede la Costituzione all'articolo 81: ogni legge che costa deve dire come si paga.
+      - In GovernAI ogni proposta ha più versioni: piena, essenziale, pilota e solo regole. Le coperture sono {n_coperture} misure concrete, ognuna con l'indicazione di chi paga.
+      - Il programma intermedio spende {spesa_intermedio} miliardi l'anno: è quanto le coperture riescono a pagare senza deficit, con le stime più prudenti. Per far entrare una proposta nuova bisogna ridurne un'altra o trovare una copertura nuova.
+    caso:
+      titolo: "Le scuole sicure e il bilancio pieno"
+      testo: >-
+        La proposta sulle scuole sicure (05-C14) costa 1,10 miliardi l'anno nella versione piena. Il bilancio
+        del programma intermedio era già pieno: per farla entrare anche solo nella versione essenziale bisognava
+        ridurre altre misure sulla scuola e sul lavoro. Chi guida il progetto ha scelto di tenere per ora solo
+        le regole, che costano quasi zero. È una scelta politica, scritta e motivata.
+      link: "#/programma/05-C14"
+      etichetta: "Leggi la proposta 05-C14"
+    attivita:
+      testo: "In «Proponi un programma» parti dal programma intermedio, aggiungi la versione essenziale di 05-C14 e prova a far tornare i conti. Quale misura riduci, o quale copertura aggiungi?"
+      link: "#/programma/proponi"
+      etichetta: "Componi il tuo programma"
+    domande:
+      - domanda: "Una misura costa 1 miliardo. Quale di questi modi di pagarla GovernAI non ammette?"
+        opzioni: ["Ridurre uno sconto fiscale che aiuta soprattutto i redditi alti", "Fare 1 miliardo di debito in più", "Tagliare una spesa che non funziona"]
+        giusta: 1
+        spiegazione: "La regola di GovernAI è finanziare tutto senza deficit, usando il gettito più prudente delle coperture."
+      - domanda: "Che cos'è una «spesa fiscale»?"
+        opzioni: ["Uno sconto sulle tasse per qualcuno, che lo Stato non incassa", "Una spesa del Ministero dell'economia", "Una multa dell'Agenzia delle entrate"]
+        giusta: 0
+        spiegazione: "Detrazioni, deduzioni e aliquote ridotte sono spese fiscali. Valgono decine di miliardi l'anno e spesso aiutano di più chi ha redditi alti."
+      - domanda: "Perché ogni copertura dice anche chi paga?"
+        opzioni: ["Perché lo chiede l'Unione europea", "Non serve dirlo", "Perché ogni entrata in più o spesa in meno pesa su qualcuno"]
+        giusta: 2
+        spiegazione: "Non esistono coperture senza costi per nessuno. Dire chi paga permette di giudicare se lo scambio è giusto."
+    hai_imparato:
+      - Ogni spesa nuova si paga con più entrate, meno spesa altrove o più debito.
+      - La copertura dice come si paga e chi paga.
+      - Con un bilancio pieno, scegliere una cosa vuol dire rinunciare a un'altra.
+    approfondisci:
+      - ["#/programma/coperture", "Come si paga il programma"]
+      - ["#/programma/risparmi", "Dove lo Stato può risparmiare"]
+      - ["#/programma/una-pagina", "Il programma in una pagina"]
+
+  - id: valori
+    titolo: "Valori e compromessi"
+    durata: "5 minuti"
+    idea: >-
+      Due persone oneste possono guardare gli stessi dati e scegliere diversamente, perché danno più peso a
+      valori diversi. Dichiarare i valori rende la scelta discutibile da tutti.
+    testo: |-
+      - La Carta di GovernAI ha {n_valori} valori, come equità, futuro, sicurezza, benessere e innovazione. Spesso tirano in direzioni diverse: dare di più oggi può costare a chi verrà dopo; aiutare chi ha meno chiede a qualcuno di pagare.
+      - Ogni proposta riceve un voto su ogni valore da tre valutatori indipendenti, che non l'hanno scritta. Il voto va da -2 a +2, a breve, medio e lungo termine.
+      - Poi un programma prova migliaia di combinazioni di pesi tra i valori. Le proposte che restano in alto quasi sempre formano il **nucleo robusto**: oggi sono {n_nucleo} su {n_proposte}. Sono le più condivisibili da sensibilità diverse.
+      - Le altre «dipendono dai valori»: chi mette prima l'equità le sceglie, chi mette prima altro no. Non è un difetto: è il punto in cui serve la politica.
+      - Prima dei valori vengono le **linee rosse** della Carta: cose che non si fanno, qualunque sia il beneficio.
+    caso:
+      titolo: "Gli insegnanti nelle scuole difficili"
+      testo: >-
+        La proposta sugli insegnanti (05-C13) ha voti alti su equità e apprendimento, ma non cambia nulla su
+        sicurezza o innovazione. Per questo «dipende dai valori»: chi pesa molto l'equità la mette tra le prime,
+        chi pesa di più altri valori no.
+      link: "#/programma/05-C13"
+      etichetta: "Leggi la proposta 05-C13"
+    attivita:
+      testo: "Nel simulatore scegli i tre valori che contano di più per te e guarda dove finisce 05-C13. Poi prova con altri tre."
+      link: "#/programma/valori"
+      etichetta: "Apri il simulatore"
+    domande:
+      - domanda: "Che cosa vuol dire che una proposta è nel «nucleo robusto»?"
+        opzioni: ["È la più costosa", "Resta tra le migliori con quasi ogni peso dato ai valori", "L'ha scelta il capo del governo"]
+        giusta: 1
+        spiegazione: "Una proposta robusta conviene a persone con sensibilità diverse. Per questo GovernAI la finanzia per prima."
+      - domanda: "Chi dà i voti alle proposte sui valori?"
+        opzioni: ["Tre valutatori indipendenti, che non le hanno scritte", "Chi ha scritto la proposta", "Un sondaggio online"]
+        giusta: 0
+        spiegazione: "Chi propone non valuta. Se i tre valutatori non sono d'accordo, il disaccordo si vede nella scheda."
+      - domanda: "Una proposta fa bene all'equità ma pesa sui conti futuri. Che cosa fa GovernAI?"
+        opzioni: ["La scarta sempre", "La sceglie sempre", "Controlla linee rosse e conti, poi lascia decidere i pesi dei valori"]
+        giusta: 2
+        spiegazione: "L'ordine è sempre lo stesso: prima le linee rosse, poi le regole e i conti senza deficit, poi i valori. La scelta finale dipende da quanto pesa ciascun valore."
+    hai_imparato:
+      - Le scelte politiche dipendono dai valori, non solo dai dati.
+      - Dichiarare i pesi rende la scelta trasparente e discutibile.
+      - Una proposta robusta è utile qualunque sia la sensibilità di chi giudica.
+    approfondisci:
+      - ["#/metodo/carta", "La Carta dei valori"]
+      - ["#/programma/scuole", "Che cosa ne direbbero sei scuole economiche"]
+      - ["#/metodo", "Come decidiamo"]
+
+  - id: dati
+    titolo: "Dati, stime e opinioni"
+    stato: in_arrivo
+    idea: "Un fatto ha una fonte, una stima ha delle ipotesi, un'opinione no. Imparare a distinguerli è il primo strumento contro la propaganda."
+  - id: regole
+    titolo: "Le regole che limitano"
+    stato: in_arrivo
+    idea: "Costituzione e regole europee dicono che cosa non si può fare, o come va fatto. Un buon programma le conosce prima, non dopo."
+  - id: legge
+    titolo: "Da un'idea a una legge"
+    stato: in_arrivo
+    idea: "Articoli, tempi, chi attua e come si misura. Una proposta seria si può scrivere come legge."
+  - id: giudicare
+    titolo: "Come si giudica un governo"
+    stato: in_arrivo
+    idea: "Promesse, previsioni scritte e risultati misurati. Un governo si giudica confrontando quello che aveva detto con quello che è successo."

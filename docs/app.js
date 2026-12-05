@@ -427,8 +427,12 @@
           <p class="etichetta sopratitolo">Un programma di governo aperto, basato su dati e valori dichiarati</p>
           <h1 id="titolo-home">Governare con i dati,<br>scegliere con i valori.</h1>
           <p class="risposta">${n.proposte} proposte valutate su ${n.valori} valori, finanziate senza deficit e controllate su Costituzione e regole europee. <span class="firma">L'AI propone e verifica. Le persone decidono.</span></p>
-          <div class="azioni porte"><a class="btn primario" href="#/programma/per-me">Che cosa cambia per me ${icona("arrow-right")}</a><a class="btn" href="#/programma/una-pagina">Il programma in una pagina</a><a class="btn" href="#/osservatorio">Il governo di oggi</a></div>
-          <p class="nota porte-nota"><a href="#/metodo">Come funziona GovernAI</a> · <a href="#/programma/sintesi">Le idee in 10 minuti</a></p>
+          <nav class="porte-grandi" aria-label="Da dove vuoi partire">${[
+            ["#/programma/per-me", "list-checks", "Capire che cosa proponiamo", "Che cosa cambia per te e le scelte principali del programma."],
+            ["#/impara", "graduation-cap", "Imparare come funziona la politica", "Lezioni brevi con casi veri: chi decide, da dove vengono i soldi, valori e compromessi."],
+            ["#/programma/valori", "scale", "Prova a decidere tu", "Scegli i valori che contano per te e guarda come cambiano le priorità."],
+          ].map(([h, ic, t, d], i) => `<a class="card porta${i === 0 ? " porta-prima" : ""}" href="${h}">${icona(ic)}<span><strong>${t}</strong><span class="nota">${d}</span></span></a>`).join("")}</nav>
+          <p class="nota porte-nota"><a href="#/programma/una-pagina">Il programma in una pagina</a> · <a href="#/osservatorio">Il governo di oggi</a> · <a href="#/metodo">Come funziona GovernAI</a> · <a href="#/programma/sintesi">Le idee in 10 minuti</a></p>
         </div>
         <div class="oggi-box" aria-label="Oggi in breve">
           <p class="etichetta">Oggi, ${dataLunga(D.generato)}</p>
@@ -2224,6 +2228,79 @@
     return `${schedeMetodo("glossario")}<div class="obiezione card"><dl>${voci.map(([t, d]) => `<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`).join("")}</dl></div>`;
   }
 
+  // ---------- Impara: lezioni brevi per chi vuole capire la politica ----------
+  const IMPARA_CHIAVE = "governai-impara";
+  const lezioniFatte = () => { try { return JSON.parse(localStorage.getItem(IMPARA_CHIAVE) || "[]"); } catch (err) { return []; } };
+  const segnaFatta = (id) => { try { const f = lezioniFatte(); if (!f.includes(id)) { f.push(id); localStorage.setItem(IMPARA_CHIAVE, JSON.stringify(f)); } } catch (err) { /* memoria non disponibile: il percorso funziona lo stesso */ } };
+  // segnaposto nei testi delle lezioni, riempiti con i dati del giorno
+  function riempiLezione(t) {
+    const ind = (id) => (D.indicatori.find((x) => x.id === id) || {}).valore;
+    const val = {
+      debito_annuo: nf(ind("debito_annuo"), 1), deficit_annuo: nf(Math.abs(ind("deficit_annuo")), 1), interessi: nf(ind("interessi"), 1),
+      spesa_intermedio: nf(rif.spesa, 1), n_coperture: D.coperture.length, n_proposte: D.proposte.length, n_valori: D.valori.length,
+      n_nucleo: D.proposte.filter((p) => p.classe === "robusta").length,
+    };
+    return String(t || "").replace(/\{(\w+)\}/g, (m, k) => (k in val ? val[k] : m));
+  }
+  function impara(id) {
+    const I = D.impara || {}, L = I.lezioni || [], pronte = L.filter((l) => l.stato !== "in_arrivo");
+    const fatte = lezioniFatte();
+    if (id) {
+      const i = L.findIndex((l) => l.id === id), l = L[i];
+      if (!l || l.stato === "in_arrivo") return nonTrovato("Questa lezione non c'è ancora.");
+      const prec = L[i - 1], succ = L[i + 1] && L[i + 1].stato !== "in_arrivo" ? L[i + 1] : null;
+      return `
+        <nav class="briciole" aria-label="Briciole di pane"><a href="#/impara">Impara</a><span aria-hidden="true">›</span><span aria-current="page">Lezione ${i + 1}</span></nav>
+        <p class="etichetta sez-etichetta">Lezione ${i + 1} di ${L.length} · ${esc(l.durata || "5 minuti")}</p>
+        <h1>${esc(l.titolo)}</h1>
+        <p class="risposta">${esc(riempiLezione(l.idea))}</p>
+        <section class="sezione lezione-testo" aria-labelledby="lz-idea"><h2 id="lz-idea">In breve</h2><div class="md">${md(riempiLezione(l.testo))}</div></section>
+        ${l.caso ? `<section class="sezione" aria-labelledby="lz-caso"><h2 id="lz-caso">Un caso vero</h2>
+          <div class="card lezione-caso"><p><strong>${esc(l.caso.titolo)}</strong></p><p>${esc(riempiLezione(l.caso.testo))}</p>${l.caso.link ? `<a class="btn s" href="${esc(l.caso.link)}">${esc(l.caso.etichetta || "Apri")} ${icona("arrow-right")}</a>` : ""}</div></section>` : ""}
+        <section class="sezione" aria-labelledby="lz-prova"><h2 id="lz-prova">Mettiti alla prova</h2>
+          ${l.attivita ? `<div class="avviso info"><div class="avviso-titolo">${icona("hand")}Da fare con le mani</div><p>${esc(l.attivita.testo)}</p><p><a href="${esc(l.attivita.link)}">${esc(l.attivita.etichetta || "Prova")}</a></p></div>` : ""}
+          <p class="nota">Non è un esame: dopo ogni risposta trovi la spiegazione.</p>
+          <ol class="quiz" data-lezione="${esc(l.id)}">${(l.domande || []).map((q, qi) => `<li class="card quiz-domanda" data-q="${qi}">
+            <fieldset><legend>${esc(q.domanda)}</legend>
+              <div class="quiz-opzioni">${q.opzioni.map((o, oi) => `<button type="button" class="btn quiz-opz" data-quiz="${qi}" data-opz="${oi}"${oi === q.giusta ? " data-giusta" : ""}>${esc(o)}</button>`).join("")}</div>
+              <p class="quiz-spiega" aria-live="polite" hidden data-spiega="${esc(q.spiegazione)}"></p>
+            </fieldset></li>`).join("")}</ol>
+          <p class="nota" id="quiz-esito" aria-live="polite">${fatte.includes(l.id) ? `${icona("circle-check")}Hai già fatto questa lezione.` : ""}</p>
+        </section>
+        ${(l.hai_imparato || []).length ? `<section class="sezione" aria-labelledby="lz-imparato"><h2 id="lz-imparato">Hai imparato</h2><ul class="elenco-punti">${l.hai_imparato.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>` : ""}
+        ${(l.approfondisci || []).length ? `<section class="sezione" aria-labelledby="lz-oltre"><h2 id="lz-oltre">Per approfondire</h2><ul class="elenco">${l.approfondisci.map(([h, t]) => `<li><a href="${esc(h)}">${esc(t)}</a></li>`).join("")}</ul></section>` : ""}
+        <nav class="lezione-nav" aria-label="Lezioni">${prec ? `<a class="btn" href="#/impara/${esc(prec.id)}">${icona("arrow-left")}${esc(prec.titolo)}</a>` : `<a class="btn" href="#/impara">${icona("arrow-left")}Tutte le lezioni</a>`}${succ ? `<a class="btn primario" href="#/impara/${esc(succ.id)}">Prossima: ${esc(succ.titolo)} ${icona("arrow-right")}</a>` : `<a class="btn primario" href="#/impara">Tutte le lezioni ${icona("arrow-right")}</a>`}</nav>`;
+    }
+    const n = pronte.filter((l) => fatte.includes(l.id)).length;
+    return `
+      <p class="etichetta sez-etichetta">Impara</p>
+      <h1>Come funziona la politica, in otto lezioni</h1>
+      <p class="risposta">${esc(I.introduzione || "")}</p>
+      <p class="nota">${n ? `Hai fatto ${n} lezion${n === 1 ? "e" : "i"} su ${pronte.length}. Il segno resta solo in questo browser.` : `Le lezioni pronte sono ${pronte.length}; le altre arrivano presto. Le lezioni fatte si segnano solo in questo browser.`}</p>
+      <ol class="percorso-home impara-lista">${L.map((l, i) => {
+        const pronta = l.stato !== "in_arrivo", ok = fatte.includes(l.id);
+        const corpo = `<span class="ph-n" aria-hidden="true">${ok ? icona("check") : i + 1}</span><span><strong>${esc(l.titolo)}</strong><span class="nota">${esc(riempiLezione(l.idea))}</span><span class="nota impara-stato">${pronta ? `${esc(l.durata || "5 minuti")}${ok ? " · fatta" : ""}` : "In arrivo"}</span></span>`;
+        return `<li>${pronta ? `<a class="card" href="#/impara/${esc(l.id)}">${corpo}</a>` : `<div class="card impara-arrivo">${corpo}</div>`}</li>`;
+      }).join("")}</ol>
+      <div class="avviso info" style="margin-top:24px"><div class="avviso-titolo">${icona("compass")}Dopo le lezioni</div><p>Prova a decidere tu: <a href="#/programma/valori">scegli i valori che contano per te</a> e guarda come cambia la classifica, oppure <a href="#/programma/proponi">componi un programma</a> che stia nei conti senza deficit.</p></div>`;
+  }
+  function rispostaQuiz(b) {
+    const li = b.closest(".quiz-domanda"); if (!li || li.dataset.fatta) return;
+    li.dataset.fatta = "1";
+    const giusta = b.hasAttribute("data-giusta");
+    li.querySelectorAll(".quiz-opz").forEach((x) => { x.disabled = true; if (x.hasAttribute("data-giusta")) x.classList.add("giusta"); });
+    if (!giusta) b.classList.add("sbagliata");
+    const sp = li.querySelector(".quiz-spiega"); sp.hidden = false;
+    sp.innerHTML = `<strong>${giusta ? "Giusto." : "Non proprio."}</strong> ${esc(sp.dataset.spiega)}`;
+    const ol = li.closest(".quiz"), tutte = ol.querySelectorAll(".quiz-domanda"), fatte = ol.querySelectorAll(".quiz-domanda[data-fatta]");
+    if (tutte.length === fatte.length) {
+      segnaFatta(ol.dataset.lezione);
+      const giuste = [...tutte].filter((x) => !x.querySelector(".sbagliata")).length;
+      $("#quiz-esito").innerHTML = `${icona("circle-check")}Lezione fatta: ${giuste} risposte giuste su ${tutte.length}.${giuste < tutte.length ? " Rileggi le spiegazioni delle altre." : ""}`;
+    }
+    icone();
+  }
+
   // ---------- Partecipa ----------
   function partecipa(id) {
     const A = D.analisi || [];
@@ -2333,7 +2410,8 @@
       else if (b === "documenti") { html = documenti(c); titolo = DOCUMENTI[c] || "Documenti"; }
       else if (b === "glossario") { html = glossario(); titolo = "Glossario"; }
       else { html = metodo(); titolo = "Metodo"; }
-    } else if (a === "partecipa") { html = partecipa(b); titolo = "Partecipa"; }
+    } else if (a === "impara") { html = impara(b); titolo = b ? tit(((((D.impara || {}).lezioni) || []).find((l) => l.id === b) || {}).titolo || "Lezione") : "Impara"; }
+    else if (a === "partecipa") { html = partecipa(b); titolo = "Partecipa"; }
     else if (a === "comunita" && C) { html = C.vista(b, c); titolo = { entra: "Entra", invito: "Iscrizione", richiedi: "Chiedi un invito", profilo: "Profilo", moderazione: "Moderazione", registro: "Registro della moderazione", regole: "Regole della comunità" }[b] || "Comunità"; }
     else if (a === "cerca") { html = cerca(params); titolo = "Cerca"; }
     else { html = nonTrovato("L'indirizzo non corrisponde a nessuna pagina."); titolo = "Pagina non trovata"; }
@@ -2341,6 +2419,7 @@
     html += scaricaDati(fileDiPagina(a, b, params));
     main.innerHTML = html;
     if (["programma", "dati", "osservatorio", "governo", "controlli"].includes(a)) { segnaCodici(main); segnaTermini(main); }
+    if (a === "impara") segnaTermini(main);
     if (C) C.monta(main);
     document.title = `${titolo} · GovernAI`;
     $$("[data-voce]").forEach((x) => { if (x.dataset.voce === voce) x.setAttribute("aria-current", "page"); else x.removeAttribute("aria-current"); });
@@ -2407,6 +2486,8 @@
       b.setAttribute("aria-expanded", "true"); icone(); return;
     }
     if (pop && !e.target.closest(".popover")) chiudiPop();
+    const qz = e.target.closest(".quiz-opz");
+    if (qz) { rispostaQuiz(qz); return; }
     const mi = e.target.closest("[data-ministero]");
     if (mi) { mappaSeleziona(mi.dataset.ministero, mi.classList.contains("mappa-vai")); return; }
     const f = e.target.closest("[data-filtro]");
