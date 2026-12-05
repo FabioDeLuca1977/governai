@@ -1,0 +1,13 @@
+stima,valore,unita,ipotesi
+"persone che dichiarano inquinamento nella zona, tutti (2023)",9.9,%,lettura diretta ilc_mddw02
+"persone che dichiarano inquinamento nella zona, poveri (2023)",10.2,%,lettura diretta ilc_mddw02
+"persone che dichiarano inquinamento nella zona, famiglie con figli (2023)",10.3,%,lettura diretta ilc_mddw02
+"persone che dichiarano inquinamento nella zona, famiglie con figli povere (2023)",10.3,%,lettura diretta ilc_mddw02
+"persone che dichiarano inquinamento nella zona, UE, tutti (2023)",12.2,%,lettura diretta ilc_mddw02
+"morti premature da PM2,5 in Italia (2023)",43083.0,n.,AEA via Eurostat
+"morti da PM2,5 per 100.000 abitanti: Italia su UE (2023)",1.78,rapporto,
+asma dichiarata (15+): quinto più povero su quinto più ricco (2019),1.18,rapporto,"non standardizzato per età: i poveri in Italia sono più giovani della media, quindi il divario è sottostimato più che gonfiato"
+cittadinanza attiva IT 2022: totale / quinto più povero / quinto più ricco,2.2 / 1.6 / 3.0,%,"ilc_scp20, AC43A"
+cittadinanza attiva EU27_2020 2022: totale / quinto più povero / quinto più ricco,7.2 / 5.2 / 10.3,%,"ilc_scp20, AC43A"
+costo di una CIG/CISOA per caldo permanente usata pienamente,0.37-0.62,mld €/anno,"1,2 mln di lavoratori esposti; 6-10 mezze giornate l'anno; 10 €/ora; +30% contributi figurativi. Oggi si stanziano 15 mln: l'uso effettivo è molto più basso del potenziale"
+decessi in eccesso l'anno nei comuni SENTIERI per 100.000 residenti,26.9,per 100.000,"1.668 decessi l'anno su 6,2 mln di residenti; l'eccesso non è tutto dovuto all'inquinamento (anche lavoro e povertà)"

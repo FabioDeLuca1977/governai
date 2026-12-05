@@ -4,15 +4,15 @@
 
 | Anno | Spesa | di cui risorse generali | Gettito risorse generali | Saldo risorse generali (prudente) | Saldo (favorevole) | Coesione 2021-27 | Da rifinanziare dopo il 2029 |
 |---|---|---|---|---|---|---|---|
-| 2027 | 2,42 | 1,34 | 0,03 | **−1,31** | −0,14 | 1,00 | 0,00 |
-| 2028 | 4,61 | 2,56 | 1,20 | **−1,37** | −0,69 | 1,86 | 0,00 |
-| 2029 | 5,49 | 3,20 | 1,87 | **−1,33** | −0,37 | 2,05 | 0,00 |
-| 2030 | 3,53 | 3,28 | 2,83 | **−0,45** | −0,30 | 0,00 | 0,12 |
-| 2031 | 3,53 | 3,28 | 2,98 | **−0,30** | −0,15 | 0,00 | 0,12 |
-| 2032 | 3,53 | 3,28 | 3,13 | **−0,15** | 0,00 | 0,00 | 0,12 |
-| 2033 | 3,53 | 3,28 | 3,28 | **0,00** | 0,00 | 0,00 | 0,12 |
-| 2034 | 3,53 | 3,28 | 3,28 | **0,00** | 0,00 | 0,00 | 0,12 |
-| 2035 | 3,53 | 3,28 | 3,28 | **0,00** | 0,00 | 0,00 | 0,12 |
+| 2027 | 2,45 | 1,34 | 0,03 | **−1,31** | −0,14 | 1,00 | 0,00 |
+| 2028 | 4,61 | 2,56 | 1,20 | **−1,37** | −0,69 | 1,83 | 0,00 |
+| 2029 | 5,49 | 3,20 | 1,87 | **−1,33** | −0,37 | 2,02 | 0,00 |
+| 2030 | 3,56 | 3,28 | 2,83 | **−0,45** | −0,30 | 0,00 | 0,12 |
+| 2031 | 3,56 | 3,28 | 2,98 | **−0,30** | −0,15 | 0,00 | 0,12 |
+| 2032 | 3,56 | 3,28 | 3,13 | **−0,15** | 0,00 | 0,00 | 0,12 |
+| 2033 | 3,56 | 3,28 | 3,28 | **0,00** | 0,00 | 0,00 | 0,12 |
+| 2034 | 3,56 | 3,28 | 3,28 | **0,00** | 0,00 | 0,00 | 0,12 |
+| 2035 | 3,56 | 3,28 | 3,28 | **0,00** | 0,00 | 0,00 | 0,12 |
 
 ## In breve
 
@@ -27,7 +27,7 @@ Ogni anno la spesa sulle risorse generali non supera il gettito dell'anno (ipote
 
 | Anno | Spesa prevista sulle risorse generali | Spesa avviata | Rinviata | di cui nucleo | Riforme a costo quasi zero | Nucleo e primo gruppo | Altre misure |
 |---|---|---|---|---|---|---|---|
-| 2027 | 1,34 | 0,03 | 1,31 | 1,21 | 29% | 0% | 0% |
+| 2027 | 1,34 | 0,03 | 1,31 | 1,23 | 29% | 0% | 0% |
 | 2028 | 2,56 | 1,16 | 1,40 | 1,32 | 100% | 42% | 0% |
 | 2029 | 3,20 | 1,83 | 1,37 | 1,29 | 100% | 56% | 0% |
 | 2030 | 3,28 | 2,77 | 0,51 | 0,43 | 100% | 86% | 0% |
@@ -37,4 +37,4 @@ Ogni anno la spesa sulle risorse generali non supera il gettito dell'anno (ipote
 | 2034 | 3,28 | 3,22 | 0,06 | 0,00 | 100% | 100% | 25% |
 | 2035 | 3,28 | 3,22 | 0,06 | 0,00 | 100% | 100% | 25% |
 
-In tutto slittano 5,34 mld di spesa negli anni di passaggio, di cui 4,66 del nucleo robusto; sulla coesione slittano 0,05 mld di spese una tantum oltre la capienza.
+In tutto slittano 5,34 mld di spesa negli anni di passaggio, di cui 4,68 del nucleo robusto; sulla coesione slittano 0,02 mld di spese una tantum oltre la capienza.

@@ -551,3 +551,168 @@ La parte nazionale si paga con risorse generali del bilancio diverse da quelle g
 - **Lavori gratuiti fatti male o pagati troppo:** gara dello sportello pubblico, verifica a lavori finiti e pagamento legato al risultato.
 - **Fondo sociale per il clima in ritardo:** se il prezzo europeo della CO₂ sul riscaldamento slitta, slitta anche la quota UE; il cofinanziamento nazionale parte comunque, con meno case l'anno.
 *Controllo giuridico del 1° dicembre 2026: compatibile con condizioni; servono l'intesa con le Regioni per le case popolari, l'approvazione europea della modifica del Piano sociale per il clima e la notifica delle nuove regole su energivori e comunità energetiche. Il divieto di affittare case G e F ha una sanzione senza nullità del contratto, esclude i rinnovi taciti e richiede un attestato valido; la ripartizione del costo della CO₂ è scritta in legge. Gli sconti agli energivori si riducono solo nella misura consentita dalle regole europee; all'ARERA, che è indipendente, si danno indirizzi e non obiettivi vincolanti; i posti nelle comunità energetiche sono offerti, non imposti. La copertura non usa SF28, già destinata all'affitto. Le correzioni sono recepite.*
+
+---
+
+## 03-P8 — Aria, rifiuti e terre pulite dove si vive: stufe sostituite, riciclo prima, depuratori finiti, bonifiche pagate da chi ha inquinato, salute prima negli impianti
+
+*Aggiunta il 5 dicembre 2026 dopo la ricerca sull'equità dell'ambiente (`benchmark/ambiente_equita.md`, con `benchmark/ambiente_territori.md`, `ambiente_redditi.md`, `ambiente_gruppi.md`; dati `dati/serie/03e_*`, `03f_*`, `03g_*`). Scelte politiche di chi guida il progetto: per i rifiuti, prima il riciclo e pochi termovalorizzatori, solo per il residuo che non si ricicla e per chiudere le discariche; per i grandi impianti nei siti inquinati, una valutazione sanitaria indipendente e vincolante, con riduzione della produzione se il rischio supera la soglia e tutela dei lavoratori. Non rifà le reti idriche (03-P3), la prevenzione del rischio idrogeologico (03-P4) né l'energia nelle case (03-P6, 03-P7).*
+
+**Problema in un dato.**
+- **Aria.** Nel 2023 il PM2,5 ha causato in Italia 43.083 morti premature: 73 ogni 100.000 abitanti, contro 41 nella UE. L'Italia ha il 13% della popolazione europea e il 24% di queste morti. Nel 2024, 90 capoluoghi su 101, dove vivono 16,5 milioni di persone, superano almeno uno dei limiti europei che varranno dal 2030 (EEA, Eurostat, ISTAT). Il 57% del PM2,5 emesso direttamente viene dal riscaldamento domestico, soprattutto stufe e camini a legna (ISPRA).
+- **Rifiuti.** Nel 2024 la raccolta differenziata è al 55,5% in Sicilia e al 78,9% in Emilia-Romagna. In 2.145 comuni, dove vivono 20,7 milioni di persone, è sotto il 65% fissato per legge dal 2012. Il servizio costa 238 euro per abitante in Sicilia e 157 in Lombardia (ISPRA). Per il quinto di famiglie che spende meno la tassa sui rifiuti pesa l'1,31% della spesa, per il quinto che spende di più lo 0,46% (ISTAT).
+- **Multe europee.** A fine 2024 l'Italia aveva pagato 806 milioni di multe UE per discariche, rifiuti in Campania e depuratori; costano ancora circa 0,1 miliardi l'anno (MEF-RGS).
+- **Siti inquinati.** Nei comuni dei siti inquinati di interesse nazionale studiati dall'Istituto superiore di sanità muoiono circa 1.668 persone in più dell'atteso ogni anno; nel primo anno di vita i bambini sono ricoverati l'8% in più. Le bonifiche sono concluse sul 17% dei suoli e sul 6% delle falde (ISS SENTIERI, ISPRA). La Corte europea dei diritti dell'uomo ha condannato l'Italia per la Terra dei fuochi.
+
+**Soluzione.** Cinque interventi: aria pulita entro il 2030, rifiuti con il riciclo prima, depuratori finiti, bonifiche pagate da chi ha inquinato con la salute prima negli impianti, una mappa delle disuguaglianze ambientali.
+1. **Aria pulita entro il 2030.**
+   - La direttiva europea sull'aria si recepisce con tappe intermedie per ogni zona e un piano nazionale per la Pianura Padana, le valli e le grandi città del Sud.
+   - Nelle zone dove l'aria è peggiore, chi ha una stufa o un camino vecchio riceve un contributo per sostituirlo con un apparecchio pulito o una pompa di calore; il contributo è più alto per chi ha un ISEE basso e non si somma al Conto termico o alle detrazioni per la stessa spesa.
+   - Chi subisce un danno alla salute per il mancato rispetto dei limiti può chiedere il risarcimento, come prevede la direttiva, con regole chiare su chi risponde, su come si prova il danno e sui tempi.
+2. **Rifiuti: riciclo prima.**
+   - La tariffa puntuale (si paga per quanto rifiuto indifferenziato si produce) diventa obbligatoria entro il 2032, salvo dove misurare è tecnicamente impossibile, con tutele per pannolini, incontinenza e famiglie numerose pagate dalle altre utenze.
+   - Un piano nazionale degli impianti per regione: prima riciclo e compostaggio. I termovalorizzatori sono pochi, per il solo residuo che non si ricicla, nel numero minimo che serve a chiudere le discariche.
+   - I limiti del tributo regionale sui rifiuti in discarica raddoppiano dal 2028 e triplicano dal 2030, per rendere conveniente il riciclo; le Regioni fissano l'importo.
+   - Il bonus sociale sui rifiuti scende senza scalini fino a 15.000 euro di ISEE, come il buono energia di 03-P6; la quota in bolletta che lo paga diventa una percentuale e non una cifra fissa uguale per tutti.
+3. **Depuratori finiti.** Gli agglomerati ancora fuori norma completano la depurazione entro cinque anni. Le multe europee si addebitano agli enti responsabili del ritardo e non finiscono in tariffa.
+4. **Bonifiche e salute prima negli impianti.**
+   - Un fondo rotativo anticipa le bonifiche nei siti inquinati, cominciando dalle aree dove si abita, e si rivale su chi ha inquinato, come il «Superfund» degli Stati Uniti. Il proprietario che non ha colpa paga al massimo il valore del terreno dopo la bonifica.
+   - Sorveglianza sanitaria stabile per chi vive nei siti inquinati.
+   - Ogni autorizzazione di un grande impianto in un sito inquinato richiede una valutazione del danno sanitario fatta dall'Istituto superiore di sanità, con criteri scritti nella legge. Se il rischio supera la soglia, la produzione si riduce in modo proporzionato e temporaneo finché non rientra, anche negli stabilimenti di interesse strategico come l'ex Ilva di Taranto, con cassa integrazione e un piano di riconversione per i lavoratori.
+5. **Una mappa delle disuguaglianze ambientali.** ISTAT, ISPRA e Istituto superiore di sanità pubblicano ogni anno, per comune e per sezione di censimento, aria, verde, rumore, siti inquinati e reddito; la mappa serve a ripartire i fondi.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi | 0,30 / 0,80 / 1,00 → 0,90 (2030) | 1 | RIALLOCAZIONE 0,50; TARIFFE 0,40; coesione 2021-2027 per gli impianti di riciclo e compostaggio nel 2027-2029 |
+| ESSENZIALE | Contributo per le stufe solo nelle zone più inquinate e per ISEE fino a 25.000 euro; fondo per le bonifiche ridotto; il resto come la piena | 0,20 / 0,50 / 0,65 → 0,55 (2030) | 0,6 | RIALLOCAZIONE 0,25; TARIFFE 0,30 |
+| **ZERO** | Solo regole: recepimento con tappe e diritto al risarcimento, tariffa puntuale obbligatoria, piano degli impianti, multe addebitate agli enti in ritardo, valutazione sanitaria vincolante, bonus rifiuti senza scalini, mappa | 0,04 / 0,04 / 0,04 → 0,04 | 0,35 | RIALLOCAZIONE 0,01; TARIFFE 0,03 |
+
+**Costi stimati da GovernAI:**
+- contributo per stufe e camini: 0,15-0,3 miliardi l'anno nella piena, circa 0,1 nella essenziale;
+- impianti di riciclo e compostaggio al Sud: 0,3-0,5 miliardi una tantum nel 2027-2029 dai fondi di coesione; poi pagati dalla tariffa;
+- depurazione: 0,4-0,6 miliardi l'anno, in gran parte dalla tariffa dell'acqua; le multe evitate valgono circa 0,1 miliardi l'anno;
+- fondo per le bonifiche e sorveglianza sanitaria: 0,3-0,5 miliardi l'anno, in parte recuperati da chi ha inquinato;
+- bonus rifiuti senza scalini: 0-0,07 miliardi in tariffa;
+- mappa: meno di 0,01 miliardi.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra e decreto legislativo di recepimento della direttiva (UE) 2024/2881)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 9, 32, 41 e 117, secondo comma, lettera s), della Costituzione, la presente legge riduce l'esposizione delle persone all'inquinamento dell'aria, dei suoli e delle acque, a partire dai territori e dalle persone più esposti.
+>
+> **Art. 2 (Qualità dell'aria).** 1. Il Governo è delegato ad adottare, entro sei mesi, il decreto legislativo di recepimento della direttiva (UE) 2024/2881, che stabilisce per ciascuna zona tappe intermedie di riduzione delle concentrazioni fino ai valori limite del 2030 e disciplina, ai sensi dell'articolo 28 della direttiva, il diritto al risarcimento del danno alla salute derivante dalla violazione delle norme sulla qualità dell'aria, individuando le amministrazioni responsabili, i criteri di prova del nesso causale e il termine per agire. 2. Nelle zone che superano i valori limite, è riconosciuto un contributo per la sostituzione di stufe e camini con apparecchi a basse emissioni o pompe di calore, maggiorato per i nuclei con ISEE non superiore a 25.000 euro [ESSENZIALE: e limitato alle zone con i superamenti più gravi], nel limite delle risorse stanziate e senza cumulo, per la stessa spesa, con gli incentivi del Conto termico e con le detrazioni fiscali.
+>
+> **Art. 3 (Rifiuti).** 1. I comuni applicano la tariffa puntuale di cui all'articolo 1, commi 667 e 668, della legge 27 dicembre 2013, n. 147, entro il 31 dicembre 2032, salvo deliberazione motivata sull'impossibilità tecnica della misurazione, comunicata all'ARERA, con riduzioni per i rifiuti sanitari, per i prodotti per l'infanzia e per le famiglie numerose, il cui costo è ripartito sulle altre utenze. 2. Il Ministero dell'ambiente adotta, d'intesa con le Regioni, il programma nazionale degli impianti per regione, che privilegia il riciclo e il compostaggio e prevede il recupero di energia per i soli rifiuti residui non riciclabili, nel fabbisogno minimo necessario a ridurre lo smaltimento in discarica entro gli obiettivi europei. 3. All'articolo 3, comma 29, della legge 28 dicembre 1995, n. 549, gli importi minimo e massimo del tributo speciale per il deposito in discarica dei rifiuti urbani sono raddoppiati dal 1° gennaio 2028 e triplicati dal 1° gennaio 2030 rispetto a quelli vigenti; le Regioni ne determinano l'importo con legge entro i nuovi limiti. 4. Il bonus sociale per il servizio rifiuti decresce in modo lineare fino ad annullarsi a 15.000 euro di ISEE; la componente tariffaria che lo finanzia è commisurata all'importo della tariffa.
+>
+> **Art. 4 (Depurazione).** Gli agglomerati non conformi alla disciplina europea sul trattamento delle acque reflue completano gli interventi entro cinque anni. Gli oneri delle sanzioni pecuniarie irrogate dalla Corte di giustizia dell'Unione europea sono addebitati alle amministrazioni responsabili ai sensi dell'articolo 43 della legge 24 dicembre 2012, n. 234.
+>
+> **Art. 5 (Bonifiche e salute).** 1. È istituito un fondo rotativo per anticipare gli interventi di bonifica nei siti di interesse nazionale, con priorità alle aree residenziali e scolastiche; lo Stato esercita l'azione di rivalsa nei confronti dei responsabili e, ai sensi dell'articolo 253 del decreto legislativo 3 aprile 2006, n. 152, nei confronti del proprietario non responsabile nei soli limiti del valore di mercato del sito dopo la bonifica. 2. L'Istituto superiore di sanità assicura la sorveglianza epidemiologica permanente delle popolazioni residenti nei siti. 3. Il rilascio e il riesame delle autorizzazioni degli impianti soggetti ad autorizzazione integrata ambientale situati nei siti di interesse nazionale sono subordinati a una valutazione del danno sanitario indipendente; la valutazione è svolta dall'Istituto superiore di sanità secondo le linee guida dell'Istituto, considerando il rischio cancerogeno aggiuntivo e il rischio per le patologie non cancerogene; se il rischio stimato supera la soglia stabilita con decreto del Ministro della salute, di concerto con il Ministro dell'ambiente, sulla base di questi criteri, l'autorità competente, sentito il gestore, prescrive una riduzione della produzione proporzionata e temporanea fino al rientro, con accesso dei lavoratori agli ammortizzatori sociali e un piano di riconversione. La disposizione si applica anche agli stabilimenti di interesse strategico nazionale, in deroga alle disposizioni speciali che li riguardano.
+>
+> **Art. 6 (Mappa delle disuguaglianze ambientali).** L'ISTAT, l'ISPRA e l'Istituto superiore di sanità pubblicano ogni anno, per comune e per sezione di censimento, gli indicatori di esposizione ambientale e di reddito, utilizzati per la ripartizione dei fondi statali per l'ambiente.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri a carico del bilancio dello Stato, pari a [PIENA: 0,50 miliardi annui a regime] si provvede mediante riduzione delle autorizzazioni di spesa indicate nell'allegato; agli interventi sugli impianti di riciclo e di compostaggio nel triennio 2027-2029 si provvede con le risorse dei programmi della politica di coesione 2021-2027, previa modifica dei programmi. Gli oneri dell'articolo 3, comma 4, e gli investimenti dell'articolo 4 sono a carico delle tariffe dei servizi; gli oneri delle sanzioni di cui all'articolo 4 restano a carico delle amministrazioni responsabili e non sono posti in tariffa.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Decreto di recepimento della direttiva aria; bando per stufe e camini nelle zone critiche; ricognizione dei depuratori fuori norma e degli impianti mancanti | MASE, Regioni, ISPRA |
+| 12 mesi | Programma nazionale degli impianti; fondo per le bonifiche operativo; prime valutazioni del danno sanitario nei siti; prima mappa delle disuguaglianze | MASE, Ministero della salute, ISS, ISTAT |
+| Fine legislatura | Valutazione: superamenti dei limiti, differenziata per regione, discarica, bonifiche concluse, salute nei siti | ISPRA, ISS, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Morti premature da PM2,5 ogni 100.000 abitanti | 73 (2023) | 60 | 50 |
+| Comuni con raccolta differenziata sotto il 65% | 2.145 (2024) | 1.400 | 700 |
+| Agglomerati non conformi sulla depurazione | circa 560 (stampa, da verificare) | 300 | 100 |
+| Suoli dei siti inquinati con bonifica conclusa | 17% (2025) | 25% | 35% |
+
+**Rischi e mitigazione.**
+- **Termovalorizzatori contestati:** sono pochi, solo per il residuo non riciclabile, decisi con un piano pubblico per regione e con la valutazione sanitaria.
+- **Tariffa puntuale e abbandono dei rifiuti:** controlli e sanzioni, e tutele per chi produce più rifiuti per motivi di salute o di famiglia.
+- **Impianti strategici e lavoro:** la produzione si riduce solo sopra la soglia di rischio, con cassa integrazione e riconversione già pronte.
+- **Chi ha inquinato non paga:** il fondo anticipa le bonifiche e lo Stato si rivale; i cittadini non aspettano la fine delle cause.
+*Controllo giuridico del 5 dicembre 2026: compatibile con condizioni; servono la delega per recepire la direttiva sull'aria entro i termini e l'intesa con le Regioni sul programma degli impianti. Il tributo sulla discarica è regionale: lo Stato ne alza i limiti per legge e le Regioni fissano l'importo. I fondi di coesione pagano solo impianti di riciclo e compostaggio. Le multe europee restano a carico degli enti responsabili e non vanno in tariffa. Il proprietario senza colpa paga la bonifica solo fino al valore del sito. La valutazione sanitaria ha criteri scritti nella legge, una riduzione proporzionata e temporanea e vale anche per gli stabilimenti strategici, come la Corte costituzionale ha chiesto nei casi Ilva. Le correzioni sono recepite.*
+
+---
+
+## 03-P9 — Proteggere chi è più esposto: caldo al lavoro, bambini, stanze fresche, verde e ombra pagati dai lussi che inquinano
+
+*Aggiunta il 5 dicembre 2026 dopo la ricerca sull'equità dell'ambiente (`benchmark/ambiente_equita.md`, con `benchmark/ambiente_gruppi.md`, `ambiente_redditi.md`, `ambiente_territori.md`; dati `dati/serie/03e_*`, `03f_*`, `03g_*`). Scelte politiche di chi guida il progetto: una cassa integrazione per il caldo permanente, pagata dallo Stato senza consumare quella ordinaria delle imprese; un contributo sui voli privati e un'ecotassa più forte sulle auto molto inquinanti e pesanti, con il gettito per verde e ombra nei quartieri poveri. Non rifà il piano caldo per gli anziani soli (03-P6) né le strade scolastiche (04-P13).*
+
+**Problema in un dato.**
+- **Caldo al lavoro.** Il caldo causa circa 4.272 infortuni e 15 morti sul lavoro ogni anno. Quando fa molto caldo il rischio di morire sul lavoro è 5,9 volte più alto in agricoltura e 2,2 volte per i lavoratori stranieri. Le regole cambiano da regione a regione e la cassa integrazione per il caldo è temporanea: vale da luglio a dicembre e si rinnova ogni anno, con 15 milioni nel 2026 (INAIL, studi italiani, decreto-legge 107/2026 da verificare sul testo).
+- **Bambini.** Davanti a circa 2.000 scuole il biossido di azoto medio era 44,4 µg/m³ a Milano e 38,7 a Roma, il doppio del limite europeo di 20 che varrà dal 2030 (studi su Milano e Roma). Tra gli over 65 ha l'asma il 7,3% del quinto più povero e il 4,3% del più ricco (ISTAT).
+- **Verde.** In 28 capoluoghi su 110, di cui 20 nel Mezzogiorno, il verde fruibile è sotto 9 m² per abitante (ISTAT).
+- **Pesticidi.** Le vendite sono calate del 43% dal 2011, ma nel 2017-2018 c'erano pesticidi nel 77% dei punti di controllo di fiumi e laghi. In Italia il Parkinson da pesticidi non è nelle tabelle delle malattie professionali; in Francia sì (ISPRA, da verificare sulle tabelle INAIL).
+- **Chi inquina di più.** Il 10% più ricco emette circa 4,6 volte quanto la metà più povera. Un volo in jet privato emette in media 4,8 tonnellate di CO₂, quanto un anno di una persona della metà più povera; nel 2022 i voli privati partiti dall'Italia sono stati 55.624 (World Inequality Lab, Transport & Environment: stime da usare con cautela).
+- **Partecipazione.** Nel 2022 ha fatto attività civiche il 2,2% degli italiani, contro il 7,2% nella UE. Il codice appalti del 2023 ha soppresso la Commissione per il dibattito pubblico (Eurostat).
+
+**Soluzione.** Cinque interventi: una regola nazionale e una cassa permanente per il caldo al lavoro, aria pulita nelle scuole, stanze fresche dove si cura e si abita con poco, verde e ombra nei quartieri poveri pagati dai lussi che inquinano, tutela da pesticidi e voce nelle decisioni.
+1. **Caldo al lavoro.**
+   - Una regola nazionale, decisa d'intesa con le Regioni, che possono fare di più: sopra una soglia di stress da calore, nelle ore più calde il lavoro all'aperto pesante si ferma o si sposta, in edilizia, agricoltura, logistica e consegne.
+   - Una cassa integrazione per il caldo permanente, a carico dell'INPS e del bilancio dello Stato, che non consuma le settimane della cassa ordinaria delle imprese; vale anche per gli operai agricoli e per chi è coperto dai fondi di solidarietà.
+2. **Aria pulita nelle scuole.** Una mappa delle scuole più esposte al traffico; ventilazione con filtri dove l'aria è peggiore; cortili scolastici verdi, senza asfalto, aperti al quartiere d'estate.
+3. **Stanze fresche.** In ospedali, residenze per anziani e case popolari almeno una stanza fresca per reparto o caseggiato, con priorità alle zone più calde e con standard concordati con le Regioni.
+4. **Verde e ombra pagati dai lussi che inquinano.**
+   - Un contributo per ogni passeggero dei voli privati e degli aerotaxi in partenza dall'Italia: circa 400 euro sotto i 2.000 km, 1.000 euro fino a 5.500 km, 2.000 euro oltre, come in Francia e nei Paesi Bassi. Sono esenti i voli sanitari, di Stato, di protezione civile e di continuità con le isole minori. Lo paga chi opera il volo e non si somma al contributo sui biglietti dei voli di linea.
+   - L'ecotassa sulle auto nuove parte da 140 grammi di CO₂ per km e cresce in modo continuo fino a 20.000 euro per le auto più inquinanti; per le auto a combustione o ibride c'è un malus di 10 euro per ogni chilo oltre i 1.800 kg, senza salti; per le auto usate importate il malus si riduce con l'età. Sono esenti le auto per persone con disabilità e i veicoli da lavoro.
+   - Il gettito aiuta a pagare, e nel bilancio se ne conta solo una parte per prudenza, verde e ombra nei quartieri con reddito basso, poco verde e molto caldo, verso almeno 9 m² di verde per abitante in ogni capoluogo, e a un'auto pulita a noleggio sociale per chi vive fuori città.
+5. **Pesticidi e voce nelle decisioni.**
+   - Il Parkinson e le altre malattie legate ai pesticidi entrano nelle tabelle delle malattie professionali; un fondo INAIL per le vittime è finanziato da un contributo dell'1% sul prezzo di vendita, pagato da chi mette in commercio i prodotti.
+   - Torna una Commissione indipendente per il dibattito pubblico sulle grandi opere e i grandi impianti.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi | 0,05 / 0,35 / 0,45 → 0,45 (2029) | 1 | RIALLOCAZIONE 0,35; SAD 0,10 (SAD23 e SAD24) |
+| ESSENZIALE | Caldo al lavoro come la piena; scuole solo nelle 20 città più esposte; stanze fresche solo in ospedali e residenze per anziani; verde solo nei 28 capoluoghi sotto soglia; pesticidi e dibattito pubblico come la piena | 0,03 / 0,20 / 0,25 → 0,25 (2029) | 0,6 | RIALLOCAZIONE 0,20; SAD 0,05 (SAD23 e SAD24) |
+| **ZERO** | Solo regole: regola nazionale sul caldo, pesticidi nelle tabelle delle malattie professionali con fondo pagato dalle vendite, mappa delle scuole esposte, Commissione per il dibattito pubblico | 0,01 / 0,01 / 0,01 → 0,01 | 0,3 | RIALLOCAZIONE 0,01 |
+
+**Costi stimati da GovernAI:**
+- cassa integrazione permanente per il caldo: 0,03-0,10 miliardi l'anno (fino a 0,6 se la usassero tutti gli esposti, cosa improbabile);
+- scuole: 0,05-0,10 miliardi;
+- stanze fresche: 0,10-0,20 miliardi;
+- verde e ombra: 0,10-0,20 miliardi, pagati in parte dal contributo sui voli privati (0,02-0,07) e dall'ecotassa più forte (0,08-0,20), di cui nel bilancio si contano solo 0,10 per prudenza;
+- fondo per le vittime dei pesticidi: 0,01-0,03 miliardi, pagati dal contributo sulle vendite;
+- dibattito pubblico: meno di 0,01 miliardi.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 9, 32, 35 e 41 della Costituzione, la presente legge protegge dagli effetti del caldo e dell'inquinamento le persone più esposte per lavoro, età e condizioni economiche.
+>
+> **Art. 2 (Caldo e lavoro).** 1. Con decreto del Ministro del lavoro e delle politiche sociali, di concerto con il Ministro della salute, sentite le parti sociali e previa intesa in Conferenza Stato-Regioni, è stabilita, ai fini della valutazione dei rischi di cui al decreto legislativo 9 aprile 2008, n. 81, e salve le misure regionali più protettive, una soglia nazionale di stress da calore oltre la quale, nelle ore più calde, le attività all'aperto fisicamente gravose nei settori dell'edilizia, dell'agricoltura, della logistica e delle consegne sono sospese o riorganizzate. 2. Per le sospensioni dovute a temperature eccessive è riconosciuto in via permanente un trattamento di integrazione salariale, anche per gli operai agricoli e per i lavoratori dei settori coperti dai fondi di solidarietà, a carico del bilancio dello Stato, non computato nei limiti di durata dei trattamenti ordinari. L'onere è valutato e soggetto al monitoraggio di cui all'articolo 17, commi 12 e seguenti, della legge 31 dicembre 2009, n. 196.
+>
+> **Art. 3 (Scuole e strutture fresche).** 1. Le Regioni individuano le scuole esposte a concentrazioni elevate di inquinanti; per esse sono finanziati sistemi di ventilazione con filtrazione e la trasformazione dei cortili in aree verdi. 2. [PIENA: Negli ospedali, nelle residenze per anziani e negli alloggi di edilizia residenziale pubblica; ESSENZIALE: Negli ospedali e nelle residenze per anziani] è assicurata almeno una stanza climatizzata per reparto o per edificio, con priorità alle zone più calde, secondo standard e riparto delle risorse definiti con intesa in Conferenza unificata.
+>
+> **Art. 4 (Verde e ombra).** Il piano nazionale di ripristino di cui al regolamento (UE) 2024/1991 dà priorità alle aree urbane con reddito basso, poca copertura arborea e temperature elevate, con l'obiettivo di almeno nove metri quadrati di verde fruibile per abitante in ogni capoluogo entro il 2035.
+>
+> **Art. 5 (Contributi sui consumi più inquinanti).** 1. All'articolo 16 del decreto-legge 6 dicembre 2011, n. 201, l'imposta sui voli di aerotaxi è sostituita da un contributo per passeggero sui voli di aviazione generale e d'affari in partenza dal territorio nazionale, pari a 400, 1.000 o 2.000 euro secondo la distanza; sono esenti i voli sanitari, di Stato, di protezione civile e di continuità territoriale. 2. All'articolo 1, comma 1042, della legge 30 dicembre 2018, n. 145, l'imposta sull'acquisto dei veicoli più inquinanti si applica da 140 grammi di CO₂ per chilometro, con importi crescenti in modo continuo fino a 20.000 euro e una maggiorazione per i veicoli a combustione o ibridi, pari a 10 euro per ogni chilogrammo di massa oltre 1.800 kg; per i veicoli usati immatricolati per la prima volta in Italia gli importi sono ridotti in proporzione all'età del veicolo; sono esenti i veicoli destinati a persone con disabilità e i veicoli strumentali. 3. Il contributo di cui al comma 1 è versato dall'esercente il volo all'Agenzia delle dogane e dei monopoli, con le modalità e i controlli stabiliti con provvedimento del direttore dell'Agenzia, e non si cumula con il contributo sui biglietti dei voli di linea. Il gettito dei commi 1 e 2 concorre alla copertura degli oneri della presente legge ai sensi dell'articolo 7.
+>
+> **Art. 6 (Pesticidi e partecipazione).** 1. Le tabelle delle malattie professionali sono aggiornate con le patologie per cui è dimostrato il nesso con l'esposizione ai prodotti fitosanitari; è istituito presso l'INAIL un fondo per le vittime, finanziato da un contributo pari all'1 per cento del prezzo di vendita dei prodotti fitosanitari al netto dell'imposta sul valore aggiunto, dovuto dai titolari dell'autorizzazione all'immissione in commercio e dagli importatori, versato annualmente secondo le modalità stabilite con decreto del Ministro dell'economia e delle finanze, in coordinamento con il contributo di cui all'articolo 59 della legge 23 dicembre 1999, n. 488. 2. È ricostituita, presso la Presidenza del Consiglio, una Commissione indipendente per il dibattito pubblico sulle grandi opere e sui grandi impianti.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 0,05 miliardi per il 2027, 0,35 miliardi per il 2028 e 0,45 miliardi annui dal 2029] si provvede per 0,10 miliardi annui con il gettito dell'articolo 5 e per la quota restante mediante riduzione delle autorizzazioni di spesa indicate, per capitolo e per anno, nell'allegato. Il Ministero dell'economia e delle finanze monitora il gettito dell'articolo 5 e, se inferiore alle previsioni, si applica l'articolo 17, comma 12, della legge 31 dicembre 2009, n. 196.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; decreto sulla soglia di caldo con le parti sociali; mappa delle scuole esposte; aggiornamento delle tabelle INAIL avviato | Ministero del lavoro, MASE, Ministero della salute, INAIL |
+| 12 mesi | Cassa integrazione per il caldo permanente; nuovi contributi su voli privati e auto inquinanti; primo bando per verde e ombra; Commissione per il dibattito pubblico | INPS, Agenzia delle entrate, Regioni, comuni |
+| Fine legislatura | Valutazione: infortuni da calore, aria nelle scuole, verde per abitante nei quartieri poveri, malattie da pesticidi riconosciute | INAIL, ISTAT, ISPRA, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Infortuni sul lavoro dovuti al caldo | circa 4.272 l'anno (stima) | 3.200 | 2.500 |
+| Capoluoghi con meno di 9 m² di verde fruibile per abitante | 28 su 110 (ISTAT) | 20 | 12 |
+| Scuole esposte con ventilazione filtrata | da rilevare (2026) | 50% | 100% |
+| Ospedali e residenze per anziani con stanze fresche | da rilevare (2026) | 70% | 100% |
+
+**Rischi e mitigazione.**
+- **Voli privati spostati all'estero:** il contributo si paga alla partenza dall'Italia e i gestori degli aeroporti comunicano i dati; parte del traffico può spostarsi a Lugano o Nizza, e il gettito è stimato con prudenza.
+- **Ecotassa e famiglie numerose:** il malus colpisce solo le auto nuove più inquinanti e pesanti; si possono esentare le famiglie con molti figli fino a un tetto.
+- **Cassa per il caldo usata male:** vale solo sopra la soglia nazionale e nelle ore più calde, con controlli dell'Ispettorato.
+- **Fondo per i pesticidi e agricoltura:** il contributo è piccolo e proporzionato alle vendite; il riconoscimento della malattia segue le prove scientifiche.
+*Controllo giuridico del 5 dicembre 2026: compatibile con condizioni; la soglia sul caldo e le stanze fresche si decidono d'intesa con le Regioni, che possono fare di più. La cassa per il caldo vale anche per i fondi di solidarietà ed è un costo permanente stimato e monitorato. Il contributo sui pesticidi ha misura, chi paga e riscossione scritti nella legge. Il malus sul peso cresce senza salti e si riduce per le auto usate importate, come chiede il diritto europeo; il contributo sui voli privati lo paga chi opera il volo e non si somma a SAD11. Il gettito di SAD23 e SAD24 è incerto, quindi nel bilancio se ne contano solo 0,10 miliardi, con una clausola di salvaguardia. Le correzioni sono recepite.*

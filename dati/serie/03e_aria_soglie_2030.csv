@@ -1,0 +1,9 @@
+soglia,capoluoghi_misurati,capoluoghi_sopra,di_cui_bacino_padano,di_cui_mezzogiorno,abitanti_capoluoghi_sopra_mln,abitanti_capoluoghi_misurati_mln
+"PM2,5 media annua > 25 (limite attuale)",92,1,0,1,0.1,16.5
+"PM2,5 media annua > 10 (limite 2030)",92,74,33,20,15.39,16.5
+PM10 media annua > 40 (limite attuale),99,1,0,1,0.63,16.97
+PM10 media annua > 20 (limite 2030),99,75,31,25,15.08,16.97
+PM10 oltre 50 µg/m³ per più di 35 giorni (limite attuale),99,27,22,3,6.73,16.97
+NO2 media annua > 40 (limite attuale),101,6,1,3,6.0,17.05
+NO2 media annua > 20 (limite 2030),101,70,32,17,14.85,17.05
+"Almeno un limite 2030 superato (PM2,5, PM10 o NO2)",101,90,35,27,16.53,17.05

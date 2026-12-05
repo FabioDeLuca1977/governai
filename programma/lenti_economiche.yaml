@@ -415,6 +415,46 @@ proposte:
       giudizio: favorevole
       perche: "Riduce i consumi delle case peggiori e porta le rinnovabili sui tetti delle case popolari."
     compromesso: "Nella versione piena lo Stato spende 0,35 miliardi l'anno più la quota UE del Piano sociale per il clima; pagano di più gli energivori che non investono e i grandi proprietari di case inefficienti, ne beneficiano inquilini, famiglie con ISEE basso e piccole imprese."
+  03-P8:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Impianti, depuratori e bonifiche sono investimenti che creano lavoro, soprattutto al Sud."
+    austriaca:
+      giudizio: con riserve
+      perche: "Far pagare chi inquina e chi produce rifiuti è corretto, ma piani nazionali degli impianti e riduzioni obbligatorie della produzione restano decisioni dall'alto."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Multe addebitate a chi è in ritardo, valutazioni sanitarie con criteri di legge e dati pubblici rendono chiare le responsabilità."
+    comportamentale:
+      giudizio: favorevole
+      perche: "Pagare in base a quanto si butta cambia le abitudini più di molte campagne."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "Spinge riciclo e tecnologie pulite, ma soprattutto completa infrastrutture già note."
+    ecologica:
+      giudizio: favorevole
+      perche: "Riduce inquinamento dell'aria, dei suoli e delle acque e i rifiuti in discarica."
+    compromesso: "Nella versione piena lo Stato spende 0,50 miliardi l'anno e le tariffe 0,40; ne beneficiano chi vive nelle zone più inquinate e nei siti contaminati, mentre pagano chi ha inquinato e chi produce più rifiuti indifferenziati."
+  03-P9:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Sostenere il reddito di chi si ferma per il caldo e investire nel verde urbano protegge la domanda e il lavoro."
+    austriaca:
+      giudizio: con riserve
+      perche: "La cassa permanente pagata dallo Stato e i nuovi contributi su voli e auto aumentano il peso pubblico su scelte private."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Una regola nazionale sul caldo e il dibattito pubblico rendono le decisioni più uniformi e trasparenti."
+    comportamentale:
+      giudizio: favorevole
+      perche: "Un prezzo visibile sui consumi più inquinanti e la cassa per il caldo riducono i comportamenti rischiosi."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "L'ecotassa spinge verso auto più pulite, ma il resto della proposta riguarda la protezione."
+    ecologica:
+      giudizio: favorevole
+      perche: "Più verde, meno emissioni dai lussi e meno pesticidi nelle acque."
+    compromesso: "Nella versione piena lo Stato spende 0,45 miliardi l'anno, in parte pagati da chi vola privato e compra auto molto inquinanti; ne beneficiano chi lavora all'aperto, i bambini, i malati e i quartieri poveri e caldi."
   04-P1:
     keynesiana:
       giudizio: favorevole
