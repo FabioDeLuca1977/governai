@@ -625,3 +625,183 @@ Costi stimati da GovernAI: tempo pieno 0,36-0,46 miliardi a regime per circa 187
 | Alunni in ritardo nella lingua alla fine della media, seconda generazione | circa un anno (INVALSI 2026) | 8 mesi | 6 mesi |
 
 **Rischi e mitigazione.** Mense che mancano al Sud: programma con i fondi europei prima dell'aumento del tempo pieno. Classi miste percepite come un limite all'autonomia delle scuole: criteri generali, scelta delle modalità alla scuola. Dati sugli insegnanti usati per giudicarli: dati riservati, solo al docente, mai pubblicati per persona. Copertura legata al calo degli alunni: la riduzione è scritta per legge anno per anno (articolo 8) e gli interventi si riducono in proporzione se rende meno; se una legge futura taglia quei posti prima, la copertura si riduce. *Controllo giuridico del 30 novembre 2026: serve l'intesa con Regioni e Comuni (Costituzione: «serve un passaggio prima»), fisco condizionato; il riuso dei posti va scritto per legge anno per anno e la Ragioneria deve verificare che quei posti non siano già contati nei conti tendenziali; le correzioni indispensabili sono recepite.*
+
+---
+
+## 05-C13 — Insegnanti dove servono: un'indennità nelle scuole difficili, aiuto per la casa a chi insegna lontano, posti vacanti coperti dal ruolo, un mentore per chi comincia
+
+*Aggiunta il 5 dicembre 2026 dopo il secondo giro sull'equità della scuola (`benchmark/scuola2_equita.md`, con `benchmark/scuola2_insegnanti.md`; dati `dati/serie/05f_*`). Scelta politica di chi guida il progetto: i soldi vanno dove servono, con un'indennità nelle scuole più svantaggiate anche per i supplenti e un aiuto per l'affitto a chi insegna lontano da casa, senza stipendi diversi per territorio e lasciando uguale per tutti la tabella nazionale. Nuova copertura RA61 (riorientamento della «formazione incentivata»). Completa 05-C7 «Quota svantaggio», 05-C11 «Sostegno che resta» e 05-C12 «Scuola alla pari», senza ripeterle: qui si parla di chi insegna e di chi tiene in piedi le segreterie.*
+
+**Problema in un dato.**
+- **Stipendi.** Un docente italiano guadagna 0,65 di un altro laureato alla primaria e 0,74 alle superiori; nella UE il rapporto è 0,86-0,94. All'ingresso lo stipendio è vicino alla media europea, dopo 15 anni è il 16% sotto (OCSE, dati 2022).
+- **Stesso stipendio, affitti diversi.** Un docente di primaria al primo gradino prenderà dal 2027 circa 1.835 euro netti al mese su 12 mesi (stima GovernAI). Un bilocale ai canoni dei nuovi contratti costa il 56% di quel netto a Milano, il 44% a Roma, il 19% a Palermo (Agenzia delle entrate, OMI 2025).
+- **Precari.** I supplenti sono passati da 125.000 (14,6%) nel 2016/17 a 237.000 (24,3%) nel 2024/25; in Lombardia sono il 29,3%. Nel 2025/26 sono state fatte 29.685 assunzioni in ruolo sulle 48.504 autorizzate (dati MIM riportati dalla stampa).
+- **Scuole difficili.** Un insegnante non di ruolo abbassa i risultati INVALSI dei suoi alunni di circa 0,21 deviazioni standard, e i trasferimenti in uscita si concentrano nelle scuole più difficili, che restano ai docenti meno esperti (studi italiani su dati INVALSI e MIM).
+- **Chi comincia e chi regge la scuola.** Ha un mentore il 16% dei nuovi docenti (OCSE 26%). Tra il personale ATA i supplenti sono il 24% e 663 posti di direttore amministrativo sono senza titolare; 439 scuole sono in reggenza (TALIS 2024; dati MIM riportati dalla stampa).
+
+**Soluzione.** Cinque interventi: un'indennità per le scuole difficili, aiuto per la casa a chi insegna lontano, posti vacanti coperti dal ruolo, un mentore per chi comincia, segreterie che reggono. Tutto con dati pubblici.
+1. **Un'indennità per le scuole difficili.**
+   - Nelle scuole più svantaggiate secondo un indice pubblico basato sui dati INVALSI sulle famiglie degli studenti e sugli abbandoni (il 20% nella versione piena, il 10% nella essenziale), docenti e personale ATA ricevono 2.500 euro lordi l'anno. L'indennità resta anche dopo i rinnovi del contratto, che possono cambiarne la misura.
+   - L'indennità spetta anche ai supplenti, in proporzione al servizio.
+   - Dal quarto anno nella stessa scuola sale a 3.500 euro; chi resta tre anni ha punti in più nella mobilità. Nessun vincolo nuovo a restare: conviene, non è un obbligo.
+   - Sono comprese le scuole delle periferie del Nord e quelle del Sud.
+2. **Aiuto per la casa a chi insegna lontano.**
+   - Docenti e ATA neoassunti o con supplenza annuale, con sede a più di 100 km dalla residenza, anche se vivono in un altro paese europeo, e in una provincia con affitti alti, ricevono 250 euro al mese per tre anni, senza tasse nei limiti già previsti per chi si trasferisce per un nuovo lavoro.
+   - Una quota degli alloggi pubblici e demaniali vuoti diventa residenza per il personale della scuola, d'intesa con Regioni e Comuni.
+3. **Posti vacanti coperti dal ruolo.**
+   - Ogni posto vacante e disponibile per due anni di fila va al ruolo. Concorsi ogni anno, con graduatorie che restano valide tre anni.
+   - Le assunzioni non fatte entro il 31 agosto si recuperano entro dicembre: nessun posto si perde per i tempi stretti.
+   - Per i supplenti con almeno tre anni di servizio c'è un percorso abilitante con una prova finale selettiva; per matematica e scienze, dove mancano più docenti, il percorso è gratuito e in orario. Per entrare in ruolo resta il concorso pubblico.
+4. **Un mentore per chi comincia.**
+   - Ogni docente nei primi due anni ha un mentore della stessa scuola, con 1.200 euro l'anno o due ore di lezione in meno. Si parte dalle scuole dell'intervento 1.
+   - Il fondo della «formazione incentivata» va a mentori e formazione in orario nelle scuole difficili; chi ha già iniziato il percorso conserva il premio.
+5. **Segreterie che reggono, dati in chiaro.**
+   - Concorsi regolari per dirigenti e direttori amministrativi, finché le reggenze non spariscono; in ogni provincia una segreteria di rete per stipendi, contratti e gare delle scuole piccole che aderiscono, senza togliere poteri ai loro dirigenti.
+   - Ogni anno il Ministero pubblica in dati aperti, per provincia e materia, posti vacanti, assunzioni, posti scoperti al 1° settembre, supplenze, domande di trasferimento e quanto cambiano i docenti in ogni scuola, sempre in forma aggregata.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e cinque gli interventi; indennità nel 20% delle scuole più svantaggiate | 0,10 / 0,60 / 1,00 → 1,20 (2030) | 1 | RIALLOCAZIONE 0,13 (RA61); SPESE_FISCALI 1,07 |
+| ESSENZIALE | Indennità nel 10% delle scuole più svantaggiate; casa, mentori e segreterie come la piena; posti vacanti al ruolo solo per le materie e le province con più posti scoperti | 0,08 / 0,40 / 0,60 → 0,70 (2030) | 0,6 | RIALLOCAZIONE 0,13 (RA61); SPESE_FISCALI 0,57 |
+| ZERO | Solo regole: posti vacanti da due anni al ruolo con recupero delle assunzioni entro dicembre, concorsi annuali, fondo della formazione incentivata spostato su mentori e scuole difficili, dati aperti sui docenti | 0,01 / 0,01 / 0,01 → 0,01 | 0,3 | RIALLOCAZIONE 0,01 |
+
+**Costi stimati da GovernAI** (lo Stato paga anche contributi e IRAP, circa un terzo in più del lordo):
+- indennità nelle scuole difficili: 0,32-0,38 miliardi nel 10% delle scuole, 0,65-0,75 nel 20%;
+- casa per chi insegna lontano: 0,09-0,15 miliardi, per 30.000-50.000 persone;
+- posti vacanti al ruolo: 0,10-0,25 miliardi in più, soprattutto per pagare l'estate a chi oggi è pagato fino al 30 giugno, meno i risarcimenti ai precari evitati;
+- mentori: circa 0,05 miliardi; percorsi abilitanti gratuiti in matematica e scienze: circa 0,02;
+- dirigenti, direttori amministrativi e segreterie di rete: circa 0,11 miliardi;
+- dati aperti: meno di 0,005 miliardi.
+
+Per confronto, un aumento dell'1% a tutti i docenti costa circa 0,4 miliardi l'anno: con la stessa cifra della versione piena si darebbe a tutti circa il 3%.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, 34 e 97 della Costituzione, la presente legge assicura personale stabile ed esperto nelle scuole dove le difficoltà sono maggiori e riduce il ricorso ai contratti a termine.
+>
+> **Art. 2 (Indennità per le scuole ad alta complessità).** 1. Al personale docente e ATA in servizio nelle istituzioni scolastiche individuate ogni tre anni con decreto del Ministro dell'istruzione e del merito come ad alta complessità, pari al [20] per cento [ESSENZIALE: 10 per cento] delle istituzioni, sulla base dell'indicatore dello status socio-economico e culturale degli studenti rilevato dall'INVALSI e del tasso di abbandono, è destinata un'indennità annua lorda di [2.500] euro, elevata a [3.500] euro dal quarto anno di servizio continuativo nella stessa istituzione. In deroga all'articolo 2, comma 3, del decreto legislativo 30 marzo 2001, n. 165, l'indennità resta dovuta anche dopo i rinnovi contrattuali, che possono rideterminarne la misura nei limiti delle risorse di cui all'articolo 7. 2. L'indennità spetta al personale a tempo determinato in proporzione al servizio prestato. 3. I criteri di attribuzione sono definiti dal contratto collettivo nazionale nei limiti delle risorse di cui all'articolo 7, che sono vincolate a tale finalità. 4. Il servizio di almeno tre anni nelle istituzioni di cui al comma 1 dà luogo a un punteggio aggiuntivo nella mobilità.
+>
+> **Art. 3 (Contributo per l'alloggio).** Al personale docente e ATA assunto a tempo indeterminato o con supplenza annuale in una provincia in cui il canone medio rilevato dall'Osservatorio del mercato immobiliare supera la soglia fissata con decreto, con sede di servizio distante più di [100] chilometri dalla residenza, anche se situata in un altro Stato membro dell'Unione europea, spetta per tre anni, in deroga all'articolo 2, comma 3, del decreto legislativo 30 marzo 2001, n. 165, un contributo di [250] euro mensili per il canone di un contratto di locazione registrato. Il contributo non concorre a formare il reddito di lavoro dipendente nei limiti e alle condizioni dell'articolo 1, commi 386 e seguenti, della legge 30 dicembre 2024, n. 207, esteso agli anni di erogazione del contributo. Il Ministero, d'intesa con le Regioni, i Comuni e l'Agenzia del demanio, individua immobili pubblici non utilizzati da destinare a residenze per il personale scolastico.
+>
+> **Art. 4 (Copertura dei posti vacanti).** 1. I posti vacanti e disponibili per due anni scolastici consecutivi sono destinati alle immissioni in ruolo. I concorsi sono banditi ogni anno su base regionale e le graduatorie restano valide per tre anni. 2. Le immissioni in ruolo autorizzate e non effettuate entro il 31 agosto sono effettuate entro il 31 dicembre dello stesso anno scolastico, con decorrenza giuridica dal 1° settembre. 3. All'articolo 2-ter del decreto legislativo 13 aprile 2017, n. 59, i percorsi abilitanti per i docenti con almeno tre anni di servizio si concludono con prova finale selettiva; per le classi di concorso con carenza di candidati sono gratuiti e compatibili con il servizio. Resta fermo l'accesso ai ruoli mediante concorso pubblico.
+>
+> **Art. 5 (Tutor dei docenti neoassunti).** Ogni docente nei primi due anni di servizio è affiancato da un docente tutor della stessa istituzione, al quale spetta un compenso di [1.200] euro annui o una riduzione dell'orario di insegnamento. Le risorse per la formazione in servizio incentivata di cui all'articolo 16-ter del decreto legislativo 13 aprile 2017, n. 59 [verificare la collocazione], al netto di quelle necessarie a riconoscere il premio ai docenti che alla data di entrata in vigore della presente legge hanno già iniziato il percorso triennale, sono destinate in via prioritaria ai tutor e alla formazione in orario nelle istituzioni di cui all'articolo 2.
+>
+> **Art. 6 (Dirigenza, segreterie e dati).** 1. I concorsi per dirigente scolastico e per direttore dei servizi generali e amministrativi sono banditi con cadenza regolare fino alla copertura dei posti vacanti. 2. In ogni provincia è istituita, nell'ambito delle reti di scuole di cui all'articolo 7 del decreto del Presidente della Repubblica 8 marzo 1999, n. 275, una segreteria di rete che fornisce servizi amministrativi alle istituzioni scolastiche di minori dimensioni che vi aderiscono, con personale assunto sui posti vacanti; restano ferme le competenze del dirigente scolastico e del direttore dei servizi generali e amministrativi di ciascuna istituzione. 3. Il Ministero pubblica ogni anno in formato aperto, per provincia e classe di concorso, i posti vacanti, le immissioni in ruolo, i posti non coperti, le supplenze, le domande di mobilità e la stabilità del personale per istituzione, in forma aggregata.
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 0,10 miliardi per il 2027, 0,60 per il 2028, 1,00 per il 2029 e 1,20 miliardi annui dal 2030], si provvede: a) quanto a 0,13 miliardi annui, nei soli anni per i quali sono stanziate, con le risorse di cui all'articolo 16-ter del decreto legislativo n. 59 del 2017 (misura RA61), al netto di quelle di cui all'articolo 5; negli anni successivi, con la riduzione dell'accantonamento di cui alla lettera b); b) per la quota restante, mediante riduzione dell'accantonamento relativo al Ministero dell'istruzione e del merito del fondo speciale di parte corrente, alimentato in legge di bilancio con il riordino delle spese fiscali.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; elenco delle scuole ad alta complessità; atto di indirizzo per il contratto; primo pacchetto di dati aperti sui posti scoperti | Ministero dell'istruzione e del merito, ARAN, INVALSI |
+| 12 mesi | Prima indennità nelle scuole difficili; contributo per la casa; recupero delle assunzioni entro dicembre; tutor per i neoassunti | Uffici scolastici regionali, scuole, sindacati |
+| Fine legislatura | Valutazione con un confronto tra scuole appena sopra e appena sotto la soglia dell'indice: stabilità dei docenti, risultati INVALSI, posti scoperti | INVALSI, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Supplenti sul totale dei docenti statali | 24,3% (2024/25, MIM) | 19% | 15% |
+| Assunzioni in ruolo fatte su quelle autorizzate | 61% (2025/26, dati MIM riportati dalla stampa) | 85% | 95% |
+| Nuovi docenti con un mentore | 16% (TALIS 2024) | 40% | 60% |
+| Scuole in reggenza | 439 (2025/26, stampa) | 200 | 50 |
+
+**Rischi e mitigazione.**
+- **L'indennità divide i colleghi tra scuole:** dipende dalla scuola e non dalla persona, con un indice pubblico rivisto ogni tre anni; chi entra in una scuola difficile la riceve subito.
+- **Effetto incerto in Italia:** non esistono valutazioni italiane di incentivi di sede; l'indice permette un confronto tra scuole appena sopra e appena sotto la soglia, e la misura si corregge dopo tre anni.
+- **Il contributo per la casa fa salire gli affitti:** è piccolo rispetto al mercato, vale solo con contratto registrato e si affianca agli alloggi pubblici.
+- **Mancano candidati per i posti di ruolo:** concorsi annuali, percorsi abilitanti in orario e graduatorie che restano valide tre anni.
+*Controllo giuridico del 5 dicembre 2026: compatibile con condizioni. Indennità e contributo per la casa derogano per legge alla regola per cui la paga dei dipendenti pubblici la fissa il contratto, che può comunque cambiarne la misura; l'indennità va anche ai supplenti, come chiede il diritto europeo sul lavoro a termine. Le scuole difficili si scelgono con un criterio scritto nella legge. Il percorso abilitante non sostituisce il concorso. Chi ha già iniziato la formazione incentivata conserva il premio; resta da verificare con la Ragioneria se quelle risorse durano oltre il 2029: se no, la copertura RA61 vale zero dal 2030 e la quota passa al fondo speciale. Le correzioni sono recepite.*
+
+---
+
+## 05-C14 — Studiare sicuri a ogni età: scuole a prova di terremoto, una casa per i borsisti fuori sede, una seconda occasione per gli adulti
+
+*Aggiunta il 5 dicembre 2026 dopo il secondo giro sull'equità della scuola (`benchmark/scuola2_equita.md`, con `benchmark/scuola2_edifici_adulti.md` e `benchmark/scuola2_universita.md`; dati `dati/serie/05e_*`, `05g_*`). Scelte politiche di chi guida il progetto: per gli edifici lo Stato fissa l'ordine dei lavori con un indice di rischio pubblico, dà tecnici ai Comuni piccoli e interviene solo se l'ente non agisce; per l'università la precedenza va alla casa dei borsisti fuori sede, non all'allargamento della soglia; per gli adulti un invito attivo, non un obbligo, e una quota dei Fondi interprofessionali per chi ha meno titolo di studio. Nuova copertura SF32 (detrazione per gli affitti dei fuori sede decrescente per i redditi alti). Completa 05-C2 «Conto personale di competenze», 05-C4 «Più persone con laurea» e 05-C5 «Scuole aperte», senza ripeterle.*
+
+**Problema in un dato.**
+- **Edifici a rischio.** In zona sismica 1 o 2 ci sono 17.408 edifici scolastici: solo il 23,7% è progettato o adeguato contro i terremoti e per il 39% lo stato è «non definito». In tutto 12.787 edifici in zona alta non risultano né progettati, né adeguati, né migliorati: 7.895 sono nel Mezzogiorno, 1.190 nella sola provincia di Napoli (MIM, Anagrafe dell'edilizia scolastica; stime GovernAI per i conteggi).
+- **Certificati.** Ha l'agibilità il 37% degli edifici e il certificato antincendio il 39%; a Roma l'agibilità c'è nell'11% (MIM). Il fondo ordinario per l'edilizia scolastica ha circa 2,3 miliardi non spesi, e i Comuni piccoli non hanno tecnici per progettare (Corte dei conti).
+- **Casa per chi studia.** Nel 2024/25 le domande di posto alloggio agli enti per il diritto allo studio sono 101.866, i posti assegnati 37.592. Le borse a studenti fuori sede sono 131.070, i posti degli enti 46.453, i contributi per l'affitto 8.418. A Milano un fuori sede spende circa 14.500 euro l'anno: anche con la borsa minima ne mancano circa 6.300 (MUR, stime GovernAI).
+- **Chi resta indietro.** Tra i 25-34enni è laureato il 66,8% dei figli di laureati e il 12,9% dei figli di chi ha la licenza media (ISTAT 2025). Le università telematiche hanno il 43% delle matricole dal Sud e un abbandono al primo anno del 18,8%, contro il 13,3% degli atenei statali (SVIMEZ, ANVUR 2026).
+- **Adulti.** Un terzo degli adulti tra 25 e 64 anni ha al massimo la licenza media (UE 18,8%), circa 10 milioni di persone; il 35% fatica a leggere un testo, il 49% al Sud (Eurostat 2025, OCSE PIAAC 2023). Si forma il 4,4% di chi ha la licenza media e il 20,2% dei laureati. I Fondi interprofessionali ricevono più di 1,2 miliardi l'anno, ma non dicono chi formano per titolo di studio (Eurostat, INAPP).
+
+**Soluzione.** Quattro interventi: ogni scuola in chiaro e in ordine di rischio, un piano per le scuole sicure, una casa per i borsisti fuori sede, una seconda occasione per gli adulti.
+1. **Ogni scuola in chiaro.**
+   - In tre anni ogni edificio in zona sismica 1 o 2 senza progetto o adeguamento antisismico ha una verifica con un indice di rischio.
+   - Ogni edificio ha un fascicolo pubblico in dati aperti: zona sismica, indice di rischio, agibilità, antincendio, amianto, mensa, palestra, barriere, data dell'ultimo controllo dei soffitti. Nasce un registro ufficiale dei crolli.
+   - Chi non carica i dati perde la priorità nei fondi; se l'ente non agisce entro novanta giorni da una diffida, lo Stato nomina un commissario.
+   - Una struttura tecnica nazionale, o regionale dove la Regione la vuole, progetta e segue i lavori per i Comuni sotto i 5.000 abitanti e per le Province che lo chiedono.
+2. **Un piano per le scuole sicure.**
+   - Un fondo pluriennale adegua o sostituisce gli edifici in zona 1 e 2 nell'ordine dell'indice di rischio, con un contributo statale più alto per i Comuni piccoli e del Sud.
+   - Ogni intervento unisce sicurezza sismica, antincendio, barriere ed efficienza energetica.
+   - Dove gli alunni calano si possono unire due edifici vecchi in uno nuovo, ma non si chiude l'unica scuola di un paese: se l'edificio non è sicuro, la scuola si sposta per un periodo in altri locali dello stesso Comune finché non è pronta la nuova sede.
+   - Agibilità e antincendio per ogni edificio entro il 2032, oppure un piano dei lavori pubblico con date certe. Finiscono le proroghe generali: le deroghe si danno edificio per edificio.
+3. **Una casa per i borsisti fuori sede.**
+   - Ogni borsista fuori sede senza posto in residenza riceve un contributo per l'affitto di 150 euro al mese per dieci mesi, 200 nelle città con affitti più alti, con contratto registrato. Diventa parte del livello essenziale della borsa, pagato dallo Stato con il fondo per le borse e ripartito d'intesa con le Regioni.
+   - La prima rata della borsa si paga entro il 31 ottobre, poi ogni mese.
+   - Per i borsisti al primo anno che non raggiungono i crediti la borsa non si restituisce per intero, si riduce, e c'è un tutor.
+   - Le università telematiche pubblicano abbandoni, tempi di laurea ed esiti come gli altri atenei, con lo stesso rapporto minimo tra docenti e studenti e gli esami in presenza, con fino a tre anni per adeguare i corsi già accreditati.
+   - Ogni anno il Ministero pubblica iscritti, borsisti, abbandoni e lauree per fascia ISEE e regione, e l'Italia torna nell'indagine europea sulle condizioni degli studenti.
+4. **Una seconda occasione per gli adulti.**
+   - Ogni adulto senza diploma può prendere la licenza o il diploma con percorsi brevi, a moduli, anche la sera e a distanza, con il riconoscimento di ciò che ha imparato lavorando.
+   - 1.500 posti in più nei centri per l'istruzione degli adulti, prima al Sud.
+   - Chi ha al massimo la licenza media e si rivolge a un Centro per l'impiego, all'INPS o a un patronato riceve una proposta concreta, con orario, sede e durata. È un invito, non un obbligo. Per i Centri per l'impiego serve un accordo con le Regioni.
+   - Nei Fondi interprofessionali almeno il 25% degli avvisi va a lavoratori senza diploma, operai e micro imprese; ogni Fondo pubblica ogni anno chi ha formato per qualifica, titolo di studio, età, sesso, territorio e dimensione d'impresa.
+
+| Variante | Contenuto | Costo 2027/28/29 → regime | Intensità | Coperture |
+|---|---|---|---|---|
+| PIENA | Tutti e quattro gli interventi; piano per le scuole sicure in zona 1 e 2 | 0,15 / 0,75 / 1,10 → 1,10 (2029) | 1 | SPESE_FISCALI 1,10 (di cui SF32 0,03) |
+| ESSENZIALE | Scuole in chiaro e tecnici come la piena; piano per le scuole sicure solo in zona 1 e nei Comuni sotto i 5.000 abitanti; casa per i borsisti e seconda occasione come la piena | 0,10 / 0,45 / 0,60 → 0,60 (2029) | 0,55 | SPESE_FISCALI 0,60 (di cui SF32 0,03) |
+| ZERO | Solo regole: fascicolo pubblico per edificio e registro dei crolli, fine delle proroghe generali, borsa pagata in tempo e ogni mese, regole uguali per le telematiche, dati sul diritto allo studio, invito attivo per gli adulti e quota del 25% nei Fondi interprofessionali | 0,01 / 0,01 / 0,01 → 0,01 | 0,3 | RIALLOCAZIONE 0,01 |
+
+**Costi stimati da GovernAI:**
+- verifiche sismiche: 0,19-0,38 miliardi in tutto, in tre anni; fascicolo, registro e struttura tecnica: 0,04-0,06 l'anno;
+- piano per le scuole sicure: 0,40-0,60 miliardi l'anno in più del fondo ordinario, per circa 6.000-8.000 edifici in 13 anni; agibilità e antincendio 0,15-0,30 l'anno per cinque anni (stima molto incerta, in parte con i fondi non spesi);
+- casa per i borsisti fuori sede: 0,13-0,18 miliardi per circa 85.000-90.000 studenti; borsa al primo anno e tutor: 0,05-0,08;
+- seconda occasione per gli adulti: 0,08-0,12 miliardi; quota nei Fondi e dati: costo pubblico quasi nullo.
+
+Le spese per gli edifici calano dopo il 2032, quando finiscono verifiche e certificati. Le mense nuove restano in 05-C12 e le palestre in 05-C5.
+
+**Articolato normativo essenziale** (disegno di legge collegato alla manovra)
+
+> **Art. 1 (Finalità).** In attuazione degli articoli 3, 32, 34 e 117 della Costituzione, la presente legge garantisce la sicurezza degli edifici scolastici, il diritto allo studio degli studenti universitari capaci e meritevoli privi di mezzi che studiano lontano da casa e l'istruzione degli adulti con basso titolo di studio.
+>
+> **Art. 2 (Fascicolo dell'edificio scolastico).** 1. Gli enti proprietari completano entro tre anni, per ogni edificio scolastico situato nelle zone sismiche 1 e 2 privo di progettazione o adeguamento antisismico, la verifica di vulnerabilità sismica con il relativo indice di rischio, con oneri a carico dello Stato. 2. L'Anagrafe nazionale dell'edilizia scolastica pubblica per ogni edificio, in formato aperto, la zona sismica, l'indice di rischio, le certificazioni di agibilità e prevenzione incendi e gli altri dati indicati con decreto. È istituito il registro dei crolli e dei distacchi negli edifici scolastici. 3. L'ente che non trasmette i dati non accede in via prioritaria ai finanziamenti statali; in caso di inerzia, il Governo esercita il potere sostitutivo ai sensi dell'articolo 120 della Costituzione, secondo la procedura dell'articolo 8 della legge 5 giugno 2003, n. 131, previa diffida con un termine di novanta giorni.
+>
+> **Art. 3 (Piano per le scuole sicure).** 1. È istituito il Piano nazionale per la sicurezza degli edifici scolastici 2028-2040, adottato d'intesa in Conferenza unificata, che finanzia l'adeguamento o la sostituzione degli edifici nelle zone sismiche 1 e 2 [ESSENZIALE: nella zona sismica 1 e nei Comuni con meno di 5.000 abitanti] secondo l'ordine dell'indice di rischio, con un contributo statale maggiorato per i Comuni con meno di 5.000 abitanti e per quelli delle regioni meno sviluppate. 2. Una struttura tecnica dello Stato, o della Regione che lo chiede, assiste nella progettazione e negli appalti i Comuni con meno di 5.000 abitanti e le Province che ne fanno richiesta. 3. Entro il 31 dicembre 2032 ogni edificio scolastico è dotato del certificato di agibilità e di quello di prevenzione incendi, oppure di un programma pubblico dei lavori con termini certi; le proroghe sono concesse per singolo edificio. 4. Nella programmazione della rete scolastica le Regioni assicurano che l'accorpamento di edifici non comporti la soppressione dell'unica sede scolastica di un Comune o di una frazione; se l'edificio non è sicuro e non può essere adeguato, l'attività è trasferita in via provvisoria in altri locali dello stesso Comune fino alla realizzazione della nuova sede.
+>
+> **Art. 4 (Diritto allo studio).** All'articolo 7 del decreto legislativo 29 marzo 2012, n. 68, sono apportate le seguenti modificazioni: a) agli studenti fuori sede beneficiari di borsa che non ottengono un posto alloggio spetta un contributo per il canone di locazione registrato di [150] euro mensili per dieci mesi, elevato a [200] euro nei Comuni ad alta tensione abitativa, che costituisce livello essenziale delle prestazioni ed è finanziato con un incremento del Fondo integrativo statale di cui all'articolo 18, ripartito d'intesa in Conferenza Stato-Regioni e trasferito alle Regioni entro il 30 settembre di ogni anno; b) la prima rata della borsa è erogata entro il 31 ottobre e le successive con cadenza mensile; c) per gli studenti al primo anno che non conseguono i crediti richiesti la borsa è ridotta e non revocata per intero. Il Ministero dell'università pubblica ogni anno i dati sul diritto allo studio per fascia ISEE e regione. Le università telematiche sono soggette agli stessi obblighi di trasparenza e requisiti di accreditamento delle altre università, con le modalità e il periodo transitorio, non superiore a tre anni accademici per i corsi già accreditati, stabiliti con decreto del Ministro dell'università e della ricerca, sentita l'ANVUR.
+>
+> **Art. 5 (Istruzione degli adulti).** 1. I centri provinciali per l'istruzione degli adulti organizzano percorsi brevi e modulari per il conseguimento dei titoli di studio, anche a distanza, con il riconoscimento delle competenze acquisite ai sensi del decreto legislativo 16 gennaio 2013, n. 13. L'organico è incrementato di [1.500] posti, con priorità alle regioni con la quota più alta di adulti senza diploma. 2. I Centri per l'impiego, sulla base di un accordo in Conferenza Stato-Regioni, l'INPS e i patronati offrono alle persone con al più la licenza media un percorso con sede, orario e durata. 3. I fondi paritetici interprofessionali di cui all'articolo 118 della legge 23 dicembre 2000, n. 388, destinano almeno il [25] per cento delle risorse degli avvisi a lavoratori senza diploma, operai e micro imprese e pubblicano ogni anno i dati aggregati sui lavoratori formati.
+>
+> **Art. 6 (Detrazione per i canoni degli studenti fuori sede).** All'articolo 15 del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, nel comma che in deroga al comma 3-bis gradua per reddito le detrazioni di cui al comma 1, lettere e) ed e-bis), introdotto dalla misura SF27, sono aggiunte le parole: "e i-sexies)". La disposizione si applica dal periodo d'imposta successivo all'entrata in vigore della presente legge (misura SF32).
+>
+> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 0,15 miliardi per il 2027, 0,75 per il 2028 e 1,10 miliardi annui dal 2029], si provvede: a) con le maggiori entrate dell'articolo 6, vincolate all'articolo 4; b) per la quota restante, mediante riduzione dell'accantonamento del fondo speciale di parte corrente, alimentato in legge di bilancio con il riordino delle spese fiscali, e, per gli investimenti, con i programmi della politica di coesione dove ammissibili.
+
+**Cronoprogramma**
+
+| Fase | Cosa | Chi |
+|---|---|---|
+| Primi 100 giorni | Ddl collegato; elenco degli edifici da verificare; decreto sul fascicolo dell'edificio; contributo per la casa nei bandi per le borse 2027/28 | Ministero dell'istruzione e del merito, Ministero dell'università, Regioni, enti per il diritto allo studio |
+| 12 mesi | Prime verifiche sismiche; struttura tecnica operativa; borse pagate ogni mese; percorsi brevi nei centri per gli adulti; quota nei Fondi interprofessionali | Comuni, Province, CPIA, Centri per l'impiego, Fondi interprofessionali |
+| Fine legislatura | Tutti gli edifici verificati; primi cantieri del piano in ordine di rischio; valutazione su abbandoni dei borsisti e titoli presi dagli adulti | MIM, MUR, INVALSI, ISTAT, valutatore indipendente |
+
+**Indicatori**
+
+| KPI | Base | Obiettivo 3 anni (2029) | Obiettivo 5 anni (2031) |
+|---|---|---|---|
+| Edifici in zona sismica 1-2 senza verifica o adeguamento | 12.787 (MIM, stima GovernAI) | 6.000 | 0 |
+| Edifici scolastici con agibilità | 37% (MIM) | 50% | 70% |
+| Borsisti fuori sede senza posto letto né contributo per l'affitto | circa 88.000 (2024/25, stima GovernAI su dati MUR) | 20.000 | 0 |
+| Adulti con al più la licenza media che si sono formati nelle ultime 4 settimane | 4,4% (2025, Eurostat) | 6% | 8% |
+
+**Rischi e mitigazione.**
+- **Più fondi diventano più residui:** prima la struttura tecnica e le verifiche, poi i soldi, a graduatoria sul rischio e non a sportello.
+- **Accorpamenti che svuotano i paesi:** la legge vieta di sopprimere l'unica scuola di un Comune o di una frazione.
+- **Il contributo per l'affitto fa salire i canoni:** vale solo con contratto registrato ed è piccolo rispetto al mercato; si affianca alle residenze di 05-C4.
+- **Gli adulti non rispondono all'invito:** percorsi brevi, la sera e a distanza, con il riconoscimento di ciò che sanno già; si misura chi risponde e si corregge.
+- **La quota nei Fondi riduce la libertà delle imprese:** riguarda solo gli avvisi e lascia ai Fondi la scelta dei corsi.
+*Controllo giuridico del 5 dicembre 2026: compatibile con condizioni; servono l'intesa con Regioni ed enti locali per il piano delle scuole sicure e per il contributo dei borsisti, che come livello essenziale è finanziato dallo Stato. Il commissario segue la procedura di legge, con una diffida di novanta giorni. Il divieto di chiudere l'unica scuola di un paese ha un'eccezione per la sicurezza, con trasferimento provvisorio nello stesso Comune. Le telematiche hanno fino a tre anni per adeguarsi. La quota del 25% nei Fondi interprofessionali è proporzionata perché gestiscono un contributo obbligatorio. La detrazione per gli affitti dei fuori sede segue le stesse regole di SF27, con 5.000 euro in più di soglia per figlio. Le correzioni sono recepite.*

@@ -1675,6 +1675,46 @@ proposte:
       giudizio: neutra
       perche: L'effetto ambientale è marginale, salvo le mense, che possono servire cibo locale e di stagione.
     compromesso: Lo Stato spende 0,85 miliardi l'anno riusando i posti che il calo degli alunni libera e riducendo una detrazione per i redditi alti; ne beneficiano i bambini del Sud, le famiglie con poco e le madri che lavorano, con il rischio di tempi lunghi per costruire le mense.
+  05-C13:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Più personale stabile e indennità a chi lavora nelle scuole difficili sostengono i redditi, soprattutto dove gli affitti pesano di più."
+    austriaca:
+      giudizio: con riserve
+      perche: "Pagare di più dove mancano insegnanti è un segnale di prezzo, ma resta dentro una tabella nazionale rigida e aumenta la spesa permanente."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Concorsi regolari, assunzioni in tempo e dati aperti sui posti scoperti rendono il reclutamento prevedibile e controllabile."
+    comportamentale:
+      giudizio: favorevole
+      perche: "Il premio che cresce dopo tre anni rende conveniente restare senza imporre vincoli, e il mentore riduce l'abbandono dei primi anni."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "La proposta riguarda la stabilità di chi insegna più che l'innovazione."
+    ecologica:
+      giudizio: neutra
+      perche: "La proposta non riguarda l'uso delle risorse naturali."
+    compromesso: "Nella versione piena lo Stato spende 1,2 miliardi l'anno: ne beneficiano gli alunni delle scuole difficili e chi ci insegna, mentre non ricevono nulla i docenti delle altre scuole, che con la stessa cifra avrebbero avuto un aumento di circa il 3%."
+  05-C14:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Lavori diffusi sulle scuole, soprattutto nei Comuni piccoli e al Sud, sono investimenti che creano lavoro locale."
+    austriaca:
+      giudizio: con riserve
+      perche: "Più spesa pubblica e poteri sostitutivi dello Stato sugli enti; il fascicolo pubblico e l'ordine di rischio limitano però gli sprechi."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Dati pubblici per edificio, un indice di rischio e tecnici per chi non li ha affrontano la causa dei fondi non spesi."
+    comportamentale:
+      giudizio: favorevole
+      perche: "La borsa pagata ogni mese e l'invito attivo agli adulti tolgono ostacoli pratici a chi ha meno margini."
+    schumpeteriana:
+      giudizio: neutra
+      perche: "La proposta riguarda sicurezza e accesso allo studio più che l'innovazione."
+    ecologica:
+      giudizio: favorevole
+      perche: "Ogni intervento sulle scuole unisce sicurezza ed efficienza energetica, e due edifici vecchi possono diventare uno nuovo."
+    compromesso: "Nella versione piena lo Stato spende 1,1 miliardi l'anno: ne beneficiano gli alunni delle scuole a rischio, i borsisti fuori sede e gli adulti senza diploma, mentre le famiglie con redditi alti perdono una parte della detrazione per l'affitto dei figli e i Fondi interprofessionali hanno meno libertà su un quarto degli avvisi."
   04-P7:
     keynesiana:
       giudizio: favorevole

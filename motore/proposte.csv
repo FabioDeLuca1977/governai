@@ -123,3 +123,5 @@ proposta_id,titolo,costo_min,costo_max,costo_opportunita
 03-P11,"Cibo buono per chi ha poco: carta mensile con più frutta e verdura, mense con i piccoli produttori, fame misurata, eccedenze recuperate",0.005,0.55,0.0
 06-C13,"Prevenzione che arriva a casa e farmaci che costano meno: screening e vaccini con chiamata attiva, colloquio di prevenzione, generico di base, ticket per reddito",0.01,0.60,0.0
 06-C14,"Mente, dipendenze e cura: psicoterapia come diritto, rete per i ragazzi in crisi, il gioco che paga le cure, sollievo per chi assiste",0.01,0.80,0.0
+05-C13,"Insegnanti dove servono: indennità nelle scuole difficili anche per i supplenti, casa per chi insegna lontano, posti vacanti al ruolo, un mentore per chi comincia",0.01,1.20,0.0
+05-C14,"Studiare sicuri a ogni età: scuole a prova di terremoto in ordine di rischio, casa per i borsisti fuori sede, seconda occasione per gli adulti",0.01,1.10,0.0

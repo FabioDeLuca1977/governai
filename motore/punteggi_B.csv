@@ -1239,3 +1239,23 @@ proposta_id,valore,breve,medio,lungo,confidenza,linea_rossa,motivazione
 06-C14,EQU,2,2,2,M,no,"Supera il bonus psicologo che al Sud arrivava solo sotto 2.000 euro di ISEE; aiuta anziani poveri, detenuti e senza dimora"
 06-C14,SIC,0,1,1,M,no,"Cura delle dipendenze in carcere e dopo l'uscita riduce la recidiva; servizi territoriali per le persone in misura di sicurezza"
 06-C14,CIT,0,1,1,B,no,"Sostegno ai caregiver che assistono un familiare: lo Stato riconosce e alleggerisce una responsabilità civica"
+05-C13,RIS,1,1,1,M,no,"Posti vacanti al ruolo e indennità anche ai supplenti riducono la precarietà di 237.000 persone; nessun vincolo nuovo a restare"
+05-C13,FID,1,1,1,M,no,"Dati aperti su posti, supplenze e trasferimenti per provincia e materia; concorsi annuali e assunzioni recuperate entro dicembre"
+05-C13,INN,0,0,1,B,no,"Mentori per i nuovi docenti e segreterie di rete per le scuole piccole migliorano l'organizzazione; effetto modesto"
+05-C13,BEN,1,1,1,M,no,"Aiuto per la casa a chi insegna lontano e indennità nelle scuole difficili migliorano le condizioni di docenti e ATA"
+05-C13,APC,1,2,2,M,no,"Docenti stabili ed esperti nelle scuole difficili migliorano gli apprendimenti; effetto degli incentivi di sede in Italia non ancora misurato"
+05-C13,BPA,0,0,0,A,no,Nessun effetto rilevante su patrimonio e accoglienza
+05-C13,FUT,0,1,1,M,no,"Spesa permanente di circa 1,2 mld coperta dal riordino delle spese fiscali, senza deficit; investimento nel capitale umano degli alunni"
+05-C13,EQU,1,2,2,M,no,"Risorse concentrate nel 20% delle scuole più svantaggiate, al Sud e nelle periferie del Nord, dove oggi restano i docenti meno esperti"
+05-C13,SIC,0,0,0,A,no,Nessun effetto rilevante sulla sicurezza
+05-C13,CIT,0,0,0,M,no,Nessun effetto rilevante su partecipazione o responsabilità civica
+05-C14,RIS,1,2,2,M,no,"Diritto a studiare in edifici sicuri, casa per i borsisti fuori sede, seconda occasione per gli adulti come invito e non obbligo"
+05-C14,FID,1,2,2,M,no,"Fascicolo pubblico per ogni edificio, registro dei crolli, fine delle proroghe generali, telematiche con gli stessi obblighi di trasparenza"
+05-C14,INN,0,0,0,M,no,"Struttura tecnica per i Comuni piccoli e moduli a distanza per gli adulti; nessun effetto rilevante su innovazione"
+05-C14,BEN,1,1,2,M,no,"Borsisti fuori sede con meno spese, adulti con un titolo e lavoro migliore, scuole agibili per famiglie e personale"
+05-C14,APC,1,2,2,M,no,"Contributo affitto e borsa non revocata al primo anno trattengono studenti poveri; 1.500 posti CPIA per 10 milioni di adulti senza diploma"
+05-C14,BPA,0,1,1,B,no,"Nessuna soppressione dell'unica scuola di un paese tiene vivi i piccoli Comuni; edifici pubblici recuperati"
+05-C14,FUT,0,1,2,M,no,"Investimento pluriennale sugli edifici a rischio sismico ripaga in vite e danni evitati; spesa coperta senza deficit"
+05-C14,EQU,2,2,2,M,no,"7.895 edifici a rischio nel Mezzogiorno, contributo maggiorato ai Comuni piccoli e del Sud, borsisti poveri e adulti con meno titolo"
+05-C14,SIC,1,2,2,M,no,"Verifica sismica in tre anni e lavori in ordine di rischio riducono il pericolo per alunni e personale in zona 1-2"
+05-C14,CIT,0,1,1,M,no,"Invito attivo agli adulti senza diploma e quota dei Fondi per chi ha meno titolo favoriscono la partecipazione"

@@ -1,0 +1,24 @@
+paese,livello,anno,rapporto_con_laureati
+DEU,primaria,2022,0.97
+DEU,secondaria I grado,2022,1.065
+DEU,secondaria II grado,2022,1.122
+EU25,infanzia,2022,0.788
+EU25,primaria,2022,0.865
+EU25,secondaria I grado,2022,0.895
+EU25,secondaria II grado,2022,0.944
+FRA,infanzia,2020,0.764
+FRA,primaria,2020,0.742
+FRA,secondaria I grado,2020,0.829
+FRA,secondaria II grado,2020,0.918
+ITA,infanzia,2022,0.65
+ITA,primaria,2022,0.65
+ITA,secondaria I grado,2022,0.691
+ITA,secondaria II grado,2022,0.737
+OECD,infanzia,2022,0.811
+OECD,primaria,2022,0.871
+OECD,secondaria I grado,2022,0.903
+OECD,secondaria II grado,2022,0.948
+PRT,infanzia,2022,1.474
+PRT,primaria,2022,1.352
+PRT,secondaria I grado,2022,1.321
+PRT,secondaria II grado,2022,1.421
