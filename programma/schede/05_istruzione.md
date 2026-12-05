@@ -781,7 +781,7 @@ Le spese per gli edifici calano dopo il 2032, quando finiscono verifiche e certi
 >
 > **Art. 6 (Detrazione per i canoni degli studenti fuori sede).** All'articolo 15 del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, nel comma che in deroga al comma 3-bis gradua per reddito le detrazioni di cui al comma 1, lettere e) ed e-bis), introdotto dalla misura SF27, sono aggiunte le parole: "e i-sexies)". La disposizione si applica dal periodo d'imposta successivo all'entrata in vigore della presente legge (misura SF32).
 >
-> **Art. 7 (Copertura finanziaria).** Agli oneri, pari a [PIENA: 0,15 miliardi per il 2027, 0,75 per il 2028 e 1,10 miliardi annui dal 2029], si provvede: a) con le maggiori entrate dell'articolo 6, vincolate all'articolo 4; b) per la quota restante, mediante riduzione dell'accantonamento del fondo speciale di parte corrente, alimentato in legge di bilancio con il riordino delle spese fiscali, e, per gli investimenti, con i programmi della politica di coesione dove ammissibili.
+> **Art. 7 (Copertura finanziaria).** 1. Agli oneri, pari a [PIENA: 0,15 miliardi per il 2027, 0,75 per il 2028 e 1,10 miliardi annui dal 2029], si provvede mediante riduzione dell'accantonamento del fondo speciale di parte corrente, alimentato in legge di bilancio con il riordino delle spese fiscali, e, per gli investimenti, con i programmi della politica di coesione dove ammissibili. 2. Le maggiori entrate derivanti dall'articolo 6 affluiscono al bilancio dello Stato senza vincolo di destinazione.
 
 **Cronoprogramma**
 
