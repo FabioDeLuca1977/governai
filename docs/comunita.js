@@ -95,10 +95,12 @@
     if (TEMI[t]) return TEMI[t];
     const p = t.match(/^proposta:(.+)$/); if (p) { const x = (ctx.D.proposte || []).find((q) => q.id === p[1]); return x ? `${p[1]} · ${x.titolo}` : p[1]; }
     const o = t.match(/^atto:(.+)$/); if (o) { const x = (((ctx.D.osservatorio || {}).atti) || []).find((q) => q.id === o[1]); return x ? `Osservatorio · ${x.titolo}` : t; }
+    const l = t.match(/^lezione:(.+)$/); if (l) { const x = (((ctx.D.impara || {}).lezioni) || []).find((q) => q.id === l[1]); return x ? `Lezione · ${x.titolo}` : t; }
+    const pb = t.match(/^problema:(.+)$/); if (pb) { const x = ((((ctx.D.tavolo || {}).catalogo || {}).problemi) || []).find((q) => q.id === pb[1]); return x ? `Tavolo · ${x.titolo}` : t; }
     const a = t.match(/^area:(\d{2})$/); if (a) { const x = ((ctx.D.mappa || {}).aree || {})[a[1]]; return x ? `Ministero: ${x.breve || a[1]}` : t; }
     return t;
   };
-  const linkTema = (t) => { const p = t.match(/^proposta:(.+)$/); if (p) return `#/programma/${encodeURIComponent(p[1])}`; const o = t.match(/^atto:(.+)$/); return o ? `#/osservatorio/${encodeURIComponent(o[1])}` : `#/comunita/tema/${encodeURIComponent(t)}`; };
+  const linkTema = (t) => { const p = t.match(/^proposta:(.+)$/); if (p) return `#/programma/${encodeURIComponent(p[1])}`; const o = t.match(/^atto:(.+)$/); if (o) return `#/osservatorio/${encodeURIComponent(o[1])}`; const l = t.match(/^lezione:(.+)$/); if (l) return `#/impara/${encodeURIComponent(l[1])}`; const pb = t.match(/^problema:(.+)$/); return pb ? `#/decidi/${encodeURIComponent(pb[1])}` : `#/comunita/tema/${encodeURIComponent(t)}`; };
 
   // ---------- viste (HTML subito, i dati arrivano dopo in monta) ----------
   function vista(b, c) {

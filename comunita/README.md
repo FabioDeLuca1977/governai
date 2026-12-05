@@ -82,6 +82,7 @@ Quando il sito aggiunge un nuovo tipo di discussione serve un piccolo aggiorname
 |---|---|---|
 | 14/11/2026 | `migrazioni/2026-11-14_atti_del_governo.sql` | Permette la discussione sotto ogni atto della pagina *Governo di oggi* |
 | 24/11/2026 | `migrazioni/2026-11-24_avviso_richieste.sql` | Manda un'email a chi modera quando arriva una richiesta di invito (prima salva i segreti: vedi sotto) |
+| 05/12/2026 | `migrazioni/2026-12-05_lezioni_e_tavolo.sql` | Permette il commento facoltativo in fondo a ogni lezione di *Impara* e a ogni problema del *Tavolo delle decisioni* |
 
 ## Avviso delle richieste di invito
 

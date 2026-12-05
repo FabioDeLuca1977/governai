@@ -2270,6 +2270,7 @@
         </section>
         ${(l.hai_imparato || []).length ? `<section class="sezione" aria-labelledby="lz-imparato"><h2 id="lz-imparato">Hai imparato</h2><ul class="elenco-punti">${l.hai_imparato.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>` : ""}
         ${(l.approfondisci || []).length ? `<section class="sezione" aria-labelledby="lz-oltre"><h2 id="lz-oltre">Per approfondire</h2><ul class="elenco">${l.approfondisci.map(([h, t]) => `<li><a href="${esc(h)}">${esc(t)}</a></li>`).join("")}</ul></section>` : ""}
+        ${C ? C.sezione("lezione:" + l.id, "Un commento su questa lezione? (facoltativo)") : ""}
         <nav class="lezione-nav" aria-label="Lezioni">${prec ? `<a class="btn" href="#/impara/${esc(prec.id)}">${icona("arrow-left")}${esc(prec.titolo)}</a>` : `<a class="btn" href="#/impara">${icona("arrow-left")}Tutte le lezioni</a>`}${succ ? `<a class="btn primario" href="#/impara/${esc(succ.id)}">Prossima: ${esc(succ.titolo)} ${icona("arrow-right")}</a>` : `<a class="btn primario" href="#/impara">Tutte le lezioni ${icona("arrow-right")}</a>`}</nav>`;
     }
     const n = pronte.filter((l) => fatte.includes(l.id)).length;
@@ -2502,7 +2503,8 @@
           <h4>Perché questa soglia</h4><ul class="elenco-punti">${(pv.perche || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
           <p class="nota">Ipotesi da verificare: ${esc(pv.ipotesi_da_verificare || "")}</p>
           <p class="nota">Come si controlla: lo script confronta la soglia con la serie <code>${esc(pv.serie.replace("dati/serie/", ""))}</code> appena esce il dato del ${esc(pv.periodo.replace("-", "/"))}. Se la previsione manca, il problema torna sul tavolo per un riesame. Il punteggio di Brier misura quanto era buona: 0 perfetta, 0,25 come tirare a caso.${ep.brier != null ? ` Punteggio: ${nf(ep.brier, 3)}.` : ""}</p></div></section>`; })() : ""}
-      <p class="nota">Limite dichiarato: i punteggi dei valutatori riguardano la proposta intera, non solo la parte sulla casa. Per questo il confronto va letto insieme alla colonna «Sul problema» delle opzioni.</p>`;
+      <p class="nota">Limite dichiarato: i punteggi dei valutatori riguardano la proposta intera, non solo la parte sulla casa. Per questo il confronto va letto insieme alla colonna «Sul problema» delle opzioni.</p>
+      ${window.Comunita ? window.Comunita.sezione("problema:" + pb.id, "Discussione della comunità su questo problema") : ""}`;
   }
 
   // ---------- Partecipa ----------
