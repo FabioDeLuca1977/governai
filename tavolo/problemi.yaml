@@ -153,6 +153,8 @@ problemi:
         testo: "Nel secondo giro sulla scuola chi guida il progetto ha scelto: casa ai borsisti fuori sede, soldi dove servono per gli insegnanti, senza stipendi diversi per territorio."
       - data: "2026-12-05"
         testo: "Nel compromesso sul bilancio ha scelto «solo le regole» per 05-C13 e 05-C14 nel programma intermedio, per non ridurre il nido, il conto competenze e altre misure già finanziate."
+      - data: "2026-12-05"
+        testo: "Dopo l'avviso di questo tavolo ha scelto di sciogliere il legame tra la copertura SF32 e il contributo per i borsisti: la detrazione per i redditi alti scende comunque e il gettito va alle risorse generali del programma."
 
   # Problemi in preparazione: entrano con dati, opzioni e controlli quando il loro giro è pronto per il tavolo.
   - {id: "liste-attesa", stato: "in_arrivo", titolo: "Liste d'attesa troppo lunghe in sanità", domanda: "Perché per una visita si aspettano mesi o si paga di tasca propria?", proposte: ["06-C1", "06-C12", "06-C11"]}

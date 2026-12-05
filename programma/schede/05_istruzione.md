@@ -757,6 +757,8 @@ Per confronto, un aumento dell'1% a tutti i docenti costa circa 0,4 miliardi l'a
 | ESSENZIALE | Scuole in chiaro e tecnici come la piena; piano per le scuole sicure solo in zona 1 e nei Comuni sotto i 5.000 abitanti; casa per i borsisti e seconda occasione come la piena | 0,10 / 0,45 / 0,60 → 0,60 (2029) | 0,55 | SPESE_FISCALI 0,60 (di cui SF32 0,03) |
 | ZERO | Solo regole: fascicolo pubblico per edificio e registro dei crolli, fine delle proroghe generali, borsa pagata in tempo e ogni mese, regole uguali per le telematiche, dati sul diritto allo studio, invito attivo per gli adulti e quota del 25% nei Fondi interprofessionali | 0,01 / 0,01 / 0,01 → 0,01 | 0,3 | RIALLOCAZIONE 0,01 |
 
+*Nota del 5 dicembre 2026: la copertura SF32 non è più vincolata al contributo affitto dei borsisti. Il suo gettito va alle risorse generali del programma, perché nel programma intermedio 05-C14 resta «solo regole». Se 05-C14 entra in versione piena o essenziale, il contributo si paga con le spese fiscali come le altre parti della misura. Scelta di chi guida il progetto dopo l'avviso del Tavolo delle decisioni.*
+
 **Costi stimati da GovernAI:**
 - verifiche sismiche: 0,19-0,38 miliardi in tutto, in tre anni; fascicolo, registro e struttura tecnica: 0,04-0,06 l'anno;
 - piano per le scuole sicure: 0,40-0,60 miliardi l'anno in più del fondo ordinario, per circa 6.000-8.000 edifici in 13 anni; agibilità e antincendio 0,15-0,30 l'anno per cinque anni (stima molto incerta, in parte con i fondi non spesi);

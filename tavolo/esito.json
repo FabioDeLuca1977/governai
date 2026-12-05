@@ -895,10 +895,8 @@
      {
       "id": "SF32",
       "attiva": true,
-      "legata_a": [
-       "05-C14"
-      ],
-      "avviso": "La copertura SF32 è nel programma, ma il suo gettito è legato a 05-C14, che nel programma resta solo con le regole: il legame va sciolto o la misura va finanziata.",
+      "legata_a": [],
+      "avviso": "",
       "gettito": [
        0.015,
        0.025
