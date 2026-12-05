@@ -1,0 +1,180 @@
+# Catalogo dei problemi del «Tavolo delle decisioni» (design/06_imparare_e_decidere.md, § 3).
+# Ogni problema parte dai dati e mette sul tavolo le proposte che rispondono, con le loro versioni e «non fare nulla».
+# I numeri citati hanno sempre serie, colonna e filtro: sistema/tavolo.py li confronta con la serie (bollino «dati»).
+# Scelte del 5 dicembre 2026 di chi guida il progetto: il tavolo mostra una proposta ragionata, senza voto;
+# i pesi scelti da chi legge restano nel suo browser; le domande libere passano solo dalla coda del governo ombra.
+
+introduzione: "Qui si parte da un problema, non da una proposta. Per ogni problema trovi i dati, le opzioni (compresa quella di non fare nulla), i criteri nell'ordine della Carta e un confronto. I controlli di coerenza sono calcolati da uno script ripetibile, senza l'AI. Il tavolo non vota e non cambia i punteggi dei valutatori: mostra perché il programma ha scelto così e che cosa cambierebbe la scelta."
+
+problemi:
+  - id: "affitti-studio-insegnamento"
+    stato: "pronto"
+    titolo: "Affitti troppo alti per chi studia o insegna lontano da casa"
+    domanda: "Perché chi va a studiare o a insegnare in una grande città spende quasi tutto in affitto?"
+    frase: "Nelle città universitarie e del Nord una stanza o un bilocale costano così tanto che molti studenti con la borsa restano senza posto letto, e un insegnante appena assunto spende in affitto più di metà dello stipendio."
+    chi: "Studenti fuori sede, soprattutto chi viene dal Sud e chi ha una borsa di studio; insegnanti neoassunti e supplenti mandati lontano da casa; il personale della scuola con stipendio d'ingresso."
+    dove: "Soprattutto Milano, Roma, Bologna e Firenze e le regioni del Centro-Nord. Nel Mezzogiorno l'affitto pesa molto meno, ma da lì parte chi va a studiare altrove."
+    da_quando: "Le domande di posto letto rimaste senza risposta sono raddoppiate in dieci anni. I canoni a Milano sono saliti del 48% dal 2016 al 2025, i redditi molto meno."
+    dati:
+      principale:
+        testo: "Domande di posto letto negli enti per il diritto allo studio rimaste senza risposta"
+        valore: 64274
+        unita: "domande"
+        periodo: "2024/25"
+        tipo: "Fatto"
+        fonte: "MUR-USTAT, diritto allo studio regionale (atenei non telematici)"
+        serie: "dati/serie/05e_dsu_regioni.csv"
+        filtro: {regione: "ITALIA"}
+        colonna: "domande_alloggio_non_soddisfatte"
+      altri:
+        - gruppo: "gruppi"
+          testo: "Quota dello stipendio netto d'ingresso di un docente che serve per un bilocale di 60 m² a Milano"
+          valore: 0.561
+          unita: "quota"
+          periodo: "2025-2027"
+          tipo: "Stima"
+          fonte: "Stima GovernAI su canoni OMI 2025 e stipendio del contratto 2027"
+          serie: "dati/serie/05f_affitti_stipendio_citta.csv"
+          filtro: {citta: "Milano"}
+          colonna: "quota_netto_per_affitto"
+        - gruppo: "gruppi"
+          testo: "Docenti statali che sono supplenti annuali o fino al termine"
+          valore: 0.243
+          unita: "quota"
+          periodo: "2024/25"
+          tipo: "Fatto"
+          fonte: "Ministero dell'istruzione, docenti statali"
+          serie: "dati/serie/05f_supplenti_trend_regioni.csv"
+          filtro: {regione: "Italia (statali)"}
+          colonna: "quota_supplenti_totale"
+          periodo_colonna: "anno"
+        - gruppo: "gruppi"
+          testo: "Studenti residenti nel Mezzogiorno iscritti in un ateneo del Centro-Nord"
+          valore: 117678
+          unita: "studenti"
+          periodo: "2025/26"
+          tipo: "Fatto"
+          fonte: "MUR-USTAT, iscritti per regione di residenza"
+          serie: "dati/serie/05e_mobilita_regioni.csv"
+          filtro: {regione_residenza: "Mezzogiorno"}
+          colonna: "residenti_sud_in_atenei_centronord"
+        - gruppo: "territori"
+          testo: "Posti letto assegnati ogni 100 domande in Lombardia"
+          valore: 45.9
+          unita: "per 100 domande"
+          periodo: "2024/25"
+          tipo: "Fatto"
+          fonte: "MUR-USTAT, diritto allo studio regionale"
+          serie: "dati/serie/05e_dsu_regioni.csv"
+          filtro: {regione: "Lombardia"}
+          colonna: "alloggi_assegnati_per_100_domande"
+        - gruppo: "territori"
+          testo: "Posti letto assegnati ogni 100 domande in Calabria"
+          valore: 65.1
+          unita: "per 100 domande"
+          periodo: "2024/25"
+          tipo: "Fatto"
+          fonte: "MUR-USTAT, diritto allo studio regionale"
+          serie: "dati/serie/05e_dsu_regioni.csv"
+          filtro: {regione: "Calabria"}
+          colonna: "alloggi_assegnati_per_100_domande"
+        - gruppo: "territori"
+          testo: "Quota dello stipendio netto d'ingresso di un docente per un bilocale in Lombardia, contro il 10% in Calabria"
+          valore: 0.303
+          unita: "quota"
+          periodo: "2025-2027"
+          tipo: "Stima"
+          fonte: "Stima GovernAI su canoni OMI 2025"
+          serie: "dati/serie/05f_affitti_stipendio_regioni.csv"
+          filtro: {regione: "Lombardia"}
+          colonna: "quota_netto_per_affitto"
+        - gruppo: "redditi"
+          testo: "Quanto manca in un anno a un borsista fuori sede a Milano, tra costi e borsa minima"
+          valore: 6282
+          unita: "euro"
+          periodo: "2025/26"
+          tipo: "Stima"
+          fonte: "Stima GovernAI su MUR-USTAT e annunci; vitto e viaggi sono ipotesi dichiarate"
+          serie: "dati/serie/05e_costo_fuori_sede.csv"
+          filtro: {citta: "Milano"}
+          colonna: "scoperto_per_un_borsista"
+        - gruppo: "redditi"
+          testo: "Persone in affitto a prezzo di mercato che spendono per la casa più del 40% del reddito"
+          valore: 22.3
+          unita: "%"
+          periodo: "2025"
+          tipo: "Fatto"
+          fonte: "Eurostat, ilc_lvho07c"
+          serie: "dati/serie/04_sovraccarico_costo_abitativo_per_titolo.csv"
+          filtro: {geo: "IT", tenure: "RENT_MKT"}
+          colonna: "valore"
+          periodo_colonna: "time"
+    non_sappiamo:
+      - "Quanti insegnanti rinunciano a una cattedra lontana per l'affitto: non esiste un dato pubblico sulle rinunce per motivo."
+      - "Quanto spendono davvero i fuori sede: il costo è una stima con ipotesi su vitto e viaggi."
+      - "Quanti studenti senza borsa vivono in affitto in nero: i contratti registrati non li contano."
+      - "Le proposte sul tavolo contengono anche altre misure. I punteggi dei valutatori sono dati alla proposta intera, non solo alla parte sulla casa."
+    obiettivi: ["04-P2-a"]
+    opzioni:
+      - proposta: "05-C14"
+        parte: "Contributo affitto di 150-200 euro al mese ai borsisti fuori sede senza posto letto, come livello essenziale."
+        resto: "Scuole a prova di terremoto e seconda occasione per gli adulti."
+      - proposta: "05-C13"
+        parte: "Contributo affitto di 250 euro al mese per tre anni a neoassunti e supplenti annuali a oltre 100 km da casa, nelle province con canoni alti; residenze negli immobili pubblici vuoti."
+        resto: "Indennità nelle scuole difficili, posti vacanti al ruolo, tutor per chi comincia."
+      - proposta: "05-C4"
+        parte: "Residenze pubbliche a canone ISEE su immobili pubblici dismessi; borsa garantita a tutti gli idonei."
+        resto: "ITS e lauree professionalizzanti."
+      - proposta: "04-P11"
+        parte: "Alloggi a canone pari al 25% dello stipendio per neoassunti di scuola, sanità e sicurezza nelle città care; posti letto PNRR vincolati per 15 anni."
+        resto: "Test contro la discriminazione, case per chi esce dalla violenza, fine dei ghetti, case accessibili."
+      - proposta: "04-P10"
+        parte: "Garanzia pubblica sull'affitto per studenti, under 35 e chi si è appena trasferito senza garante; contributo INPS per chi ha ISEE fino a 18.000 euro."
+        resto: "Fondo morosità, limiti agli affitti brevi, mappa canone/reddito."
+        serve_anche: "Il contributo INPS è per tutte le famiglie con poco reddito in affitto, non solo per chi studia o insegna."
+      - proposta: "04-P2"
+        parte: "Agenzie sociali per l'affitto con contratti garantiti nelle città ad alta tensione abitativa e universitarie."
+        resto: "Recupero degli alloggi popolari sfitti."
+    scartate:
+      - titolo: "Stipendi diversi per territorio («gabbie salariali» per gli insegnanti)"
+        chi: "persona"
+        motivo: "Scartata da chi guida il progetto il 5 dicembre 2026: si aiuta con la casa e con un'indennità nelle scuole difficili, lasciando uguale per tutti la tabella nazionale."
+      - titolo: "Tetto per legge agli affitti nelle città"
+        chi: "analisi"
+        motivo: "Non proposta: i tetti generali ai canoni riducono l'offerta in affitto secondo gran parte degli studi; il programma usa canone concordato, agenzie sociali e limiti agli affitti brevi solo dove svuotano i quartieri."
+      - titolo: "Bonus affitto a tutti gli studenti fuori sede"
+        chi: "analisi"
+        motivo: "Non proposta: andrebbe anche a chi non ne ha bisogno. Il contributo è per i borsisti senza posto letto, e la detrazione per i redditi alti scende (copertura SF32)."
+    coperture_legate: ["SF32"]
+    scelte_persona:
+      - data: "2026-11-30"
+        testo: "Nel giro sulla casa chi guida il progetto ha scelto un contributo nazionale all'affitto pagato dall'INPS a chi ha poco, che cresce con la copertura (prima per chi paga oltre il 50% del reddito, poi oltre il 40%), e per i giovani di puntare sull'affitto. Per questo 04-P10 è nel programma in versione essenziale."
+      - data: "2026-12-05"
+        testo: "Nel secondo giro sulla scuola chi guida il progetto ha scelto: casa ai borsisti fuori sede, soldi dove servono per gli insegnanti, senza stipendi diversi per territorio."
+      - data: "2026-12-05"
+        testo: "Nel compromesso sul bilancio ha scelto «solo le regole» per 05-C13 e 05-C14 nel programma intermedio, per non ridurre il nido, il conto competenze e altre misure già finanziate."
+
+  # Problemi in preparazione: entrano con dati, opzioni e controlli quando il loro giro è pronto per il tavolo.
+  - {id: "liste-attesa", stato: "in_arrivo", titolo: "Liste d'attesa troppo lunghe in sanità", domanda: "Perché per una visita si aspettano mesi o si paga di tasca propria?", proposte: ["06-C1", "06-C12", "06-C11"]}
+  - {id: "spesa-sanitaria-tasca", stato: "in_arrivo", titolo: "Cure pagate di tasca propria", domanda: "Perché tante famiglie pagano da sé farmaci, dentista e visite?", proposte: ["06-C11", "06-C13"]}
+  - {id: "salute-mentale", stato: "in_arrivo", titolo: "Salute mentale e dipendenze senza risposta", domanda: "Dove va un ragazzo in crisi o chi ha una dipendenza?", proposte: ["06-C14", "06-C5"]}
+  - {id: "non-autosufficienza", stato: "in_arrivo", titolo: "Anziani non autosufficienti lasciati alle famiglie", domanda: "Chi aiuta chi assiste un genitore che non è più autonomo?", proposte: ["06-C4", "06-C8"]}
+  - {id: "affitto-famiglie-povere", stato: "in_arrivo", titolo: "Famiglie povere che non riescono a pagare l'affitto", domanda: "Che cosa succede a chi spende per l'affitto metà di quello che guadagna?", proposte: ["04-P10", "04-P2", "02-C7"]}
+  - {id: "lavoro-povero", stato: "in_arrivo", titolo: "Lavoro povero e salari bassi", domanda: "Perché si può lavorare tutto il mese e restare poveri?", proposte: ["02-C1", "02-C12", "02-C13"]}
+  - {id: "giovani-neet", stato: "in_arrivo", titolo: "Giovani che non studiano e non lavorano", domanda: "Come si ritrova un ragazzo che ha smesso di studiare e non trova lavoro?", proposte: ["02-C11", "02-C10"]}
+  - {id: "nido-natalita", stato: "in_arrivo", titolo: "Pochi nidi e madri che lasciano il lavoro", domanda: "Perché tante madri smettono di lavorare dopo il primo figlio?", proposte: ["02-C2", "02-C13"]}
+  - {id: "dispersione-scolastica", stato: "in_arrivo", titolo: "Ragazzi che lasciano la scuola presto", domanda: "Perché al Sud e nelle periferie più ragazzi lasciano la scuola?", proposte: ["05-C1", "05-C12", "05-C7"]}
+  - {id: "scuole-sismiche", stato: "in_arrivo", titolo: "Scuole non sicure in caso di terremoto", domanda: "La scuola di mio figlio regge un terremoto?", proposte: ["05-C14"]}
+  - {id: "adulti-poca-istruzione", stato: "in_arrivo", titolo: "Adulti con poca istruzione e poca formazione", domanda: "Che cosa può fare chi ha solo la licenza media e vuole imparare un mestiere nuovo?", proposte: ["05-C14", "05-C2"]}
+  - {id: "bollette-case-fredde", stato: "in_arrivo", titolo: "Bollette alte e case fredde", domanda: "Perché alcune famiglie non riescono a scaldare la casa?", proposte: ["03-P6", "03-P7"]}
+  - {id: "caldo-esposti", stato: "in_arrivo", titolo: "Caldo estremo per chi lavora all'aperto e per i più fragili", domanda: "Chi protegge chi lavora sotto il sole o vive in una casa troppo calda?", proposte: ["03-P9"]}
+  - {id: "agricoltura-redditi", stato: "in_arrivo", titolo: "Chi coltiva guadagna poco e il lavoro nei campi è spesso nero", domanda: "Perché il prezzo del cibo non arriva a chi lo produce?", proposte: ["03-P10"]}
+  - {id: "cibo-poveri", stato: "in_arrivo", titolo: "Famiglie che non mangiano abbastanza bene", domanda: "Chi aiuta le famiglie che non possono comprare frutta e verdura?", proposte: ["03-P11"]}
+  - {id: "aree-interne", stato: "in_arrivo", titolo: "Paesi che si svuotano per mancanza di servizi", domanda: "Perché nei paesi chiudono scuole, ambulatori e autobus?", proposte: ["04-P6", "04-P12", "09-C15"]}
+  - {id: "trasporti-pendolari", stato: "in_arrivo", titolo: "Pendolari su treni vecchi e lenti", domanda: "Perché il treno per andare al lavoro è sempre in ritardo?", proposte: ["04-P3", "04-P12"]}
+  - {id: "giustizia-lenta", stato: "in_arrivo", titolo: "Processi troppo lunghi", domanda: "Perché una causa dura anni e dipende dal tribunale in cui capiti?", proposte: ["07-C9", "07-C1", "07-C8"]}
+  - {id: "evasione", stato: "in_arrivo", titolo: "Tasse evase e chi paga per tutti", domanda: "Perché chi paga le tasse sembra pagare anche per chi non le paga?", proposte: ["01-P10", "01-P3", "01-P12"]}
+  - {id: "fisco-complicato", stato: "in_arrivo", titolo: "Un fisco complicato che penalizza chi ha meno", domanda: "Perché per pagare le tasse serve un commercialista?", proposte: ["01-P7", "01-P27", "01-P9"]}
+  - {id: "debito-interessi", stato: "in_arrivo", titolo: "Un debito pubblico che costa sempre di più", domanda: "Quanto ci costano gli interessi sul debito e chi li pagherà?", proposte: ["01-P1", "01-P16", "02-C8"]}
+  - {id: "pa-lontana", stato: "in_arrivo", titolo: "Uffici pubblici lenti e diversi da un comune all'altro", domanda: "Perché per un certificato o un aiuto devo fare tre code?", proposte: ["09-C14", "09-C2", "09-C15"]}
+  - {id: "disabilita", stato: "in_arrivo", titolo: "Persone con disabilità senza un progetto di vita", domanda: "Che cosa succede a una persona con disabilità quando finisce la scuola?", proposte: ["02-C5", "05-C11"]}

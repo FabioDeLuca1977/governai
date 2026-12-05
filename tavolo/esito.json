@@ -1,0 +1,915 @@
+{
+ "generato_con": {
+  "n": 20000,
+  "seed": 42,
+  "valutatori": [
+   "A",
+   "B",
+   "C"
+  ]
+ },
+ "problemi": {
+  "affitti-studio-insegnamento": {
+   "dati": {
+    "principale": {
+     "esito": "ok",
+     "trovato": 64274.0
+    },
+    "altri.0": {
+     "esito": "ok",
+     "trovato": 0.561
+    },
+    "altri.1": {
+     "esito": "ok",
+     "trovato": 0.243,
+     "ultimo": "2024/25"
+    },
+    "altri.2": {
+     "esito": "ok",
+     "trovato": 117678.0
+    },
+    "altri.3": {
+     "esito": "ok",
+     "trovato": 45.9
+    },
+    "altri.4": {
+     "esito": "ok",
+     "trovato": 65.1
+    },
+    "altri.5": {
+     "esito": "ok",
+     "trovato": 0.303
+    },
+    "altri.6": {
+     "esito": "ok",
+     "trovato": 6282.0
+    },
+    "altri.7": {
+     "esito": "ok",
+     "trovato": 22.3,
+     "ultimo": "2025"
+    }
+   },
+   "obiettivi": [
+    {
+     "id": "04-P2-a",
+     "nome": "Persone in affitto a prezzo di mercato con costo abitativo oltre il 40% del reddito",
+     "base": 22.3,
+     "periodo": "2025",
+     "obiettivo_5a": 17.5,
+     "esito": "ok",
+     "messaggio": "La base dell'obiettivo coincide con la serie ed è l'ultimo dato."
+    }
+   ],
+   "opzioni": {
+    "05-C14": {
+     "versioni": [
+      {
+       "variante": "PIENA",
+       "intensita": 1.0,
+       "costo": 1.1,
+       "beneficio": 1.2111,
+       "beneficio_valutatori": [
+        1.2,
+        1.2333,
+        1.2
+       ],
+       "beneficio_p10_p90": [
+        1.1139,
+        1.6377
+       ],
+       "per_mld": 1.101
+      },
+      {
+       "variante": "ESSENZIALE",
+       "intensita": 0.55,
+       "costo": 0.6,
+       "beneficio": 0.6661,
+       "beneficio_valutatori": [
+        0.66,
+        0.6783,
+        0.66
+       ],
+       "beneficio_p10_p90": [
+        0.6126,
+        0.9007
+       ],
+       "per_mld": 1.11
+      },
+      {
+       "variante": "ZERO",
+       "intensita": 0.3,
+       "costo": 0.01,
+       "beneficio": 0.3633,
+       "beneficio_valutatori": [
+        0.36,
+        0.37,
+        0.36
+       ],
+       "beneficio_p10_p90": [
+        0.3342,
+        0.4913
+       ],
+       "per_mld": null
+      },
+      {
+       "variante": "NULLA",
+       "intensita": 0.0,
+       "costo": 0.0,
+       "beneficio": 0.0,
+       "beneficio_valutatori": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "beneficio_p10_p90": [
+        0.0,
+        0.0
+       ],
+       "per_mld": null
+      }
+     ],
+     "nel_programma": "ZERO",
+     "classe": "robusta",
+     "p_prima_meta": 1.0,
+     "linea_rossa": false,
+     "giuridico": {
+      "esito": "richiede_notifica",
+      "ambiti": {
+       "COS": "richiede_notifica",
+       "FIS": "condizionato",
+       "UE": "condizionato"
+      }
+     }
+    },
+    "05-C13": {
+     "versioni": [
+      {
+       "variante": "PIENA",
+       "intensita": 1.0,
+       "costo": 1.2,
+       "beneficio": 0.7111,
+       "beneficio_valutatori": [
+        0.7,
+        0.7333,
+        0.7
+       ],
+       "beneficio_p10_p90": [
+        0.5144,
+        1.0658
+       ],
+       "per_mld": 0.593
+      },
+      {
+       "variante": "ESSENZIALE",
+       "intensita": 0.6,
+       "costo": 0.7,
+       "beneficio": 0.4267,
+       "beneficio_valutatori": [
+        0.42,
+        0.44,
+        0.42
+       ],
+       "beneficio_p10_p90": [
+        0.3086,
+        0.6395
+       ],
+       "per_mld": 0.61
+      },
+      {
+       "variante": "ZERO",
+       "intensita": 0.3,
+       "costo": 0.01,
+       "beneficio": 0.2133,
+       "beneficio_valutatori": [
+        0.21,
+        0.22,
+        0.21
+       ],
+       "beneficio_p10_p90": [
+        0.1543,
+        0.3197
+       ],
+       "per_mld": null
+      },
+      {
+       "variante": "NULLA",
+       "intensita": 0.0,
+       "costo": 0.0,
+       "beneficio": 0.0,
+       "beneficio_valutatori": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "beneficio_p10_p90": [
+        0.0,
+        0.0
+       ],
+       "per_mld": null
+      }
+     ],
+     "nel_programma": "ZERO",
+     "classe": "dipendente dai valori",
+     "p_prima_meta": 0.635,
+     "linea_rossa": false,
+     "giuridico": {
+      "esito": "condizionato",
+      "ambiti": {
+       "COS": "condizionato",
+       "FIS": "condizionato",
+       "UE": "condizionato"
+      }
+     }
+    },
+    "05-C4": {
+     "versioni": [
+      {
+       "variante": "PIENA",
+       "intensita": 1.0,
+       "costo": 0.85,
+       "beneficio": 0.8111,
+       "beneficio_valutatori": [
+        0.7333,
+        0.8333,
+        0.8667
+       ],
+       "beneficio_p10_p90": [
+        0.6555,
+        1.2449
+       ],
+       "per_mld": 0.954
+      },
+      {
+       "variante": "ESSENZIALE",
+       "intensita": 0.55,
+       "costo": 0.45,
+       "beneficio": 0.4461,
+       "beneficio_valutatori": [
+        0.4033,
+        0.4583,
+        0.4767
+       ],
+       "beneficio_p10_p90": [
+        0.3605,
+        0.6847
+       ],
+       "per_mld": 0.991
+      },
+      {
+       "variante": "PILOTA",
+       "intensita": 0.25,
+       "costo": 0.2,
+       "beneficio": 0.2028,
+       "beneficio_valutatori": [
+        0.1833,
+        0.2083,
+        0.2167
+       ],
+       "beneficio_p10_p90": [
+        0.1639,
+        0.3112
+       ],
+       "per_mld": 1.014
+      },
+      {
+       "variante": "NULLA",
+       "intensita": 0.0,
+       "costo": 0.0,
+       "beneficio": 0.0,
+       "beneficio_valutatori": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "beneficio_p10_p90": [
+        0.0,
+        0.0
+       ],
+       "per_mld": null
+      }
+     ],
+     "nel_programma": "ESSENZIALE",
+     "classe": "robusta",
+     "p_prima_meta": 0.895,
+     "linea_rossa": false,
+     "giuridico": {
+      "esito": "richiede_notifica",
+      "ambiti": {
+       "COS": "richiede_notifica",
+       "UE": "compatibile"
+      }
+     }
+    },
+    "04-P11": {
+     "versioni": [
+      {
+       "variante": "PIENA",
+       "intensita": 1.0,
+       "costo": 0.25,
+       "beneficio": 0.9222,
+       "beneficio_valutatori": [
+        0.9667,
+        0.9667,
+        0.8333
+       ],
+       "beneficio_p10_p90": [
+        0.7787,
+        1.2718
+       ],
+       "per_mld": 3.689
+      },
+      {
+       "variante": "ESSENZIALE",
+       "intensita": 0.6,
+       "costo": 0.15,
+       "beneficio": 0.5533,
+       "beneficio_valutatori": [
+        0.58,
+        0.58,
+        0.5
+       ],
+       "beneficio_p10_p90": [
+        0.4672,
+        0.7631
+       ],
+       "per_mld": 3.689
+      },
+      {
+       "variante": "ZERO",
+       "intensita": 0.2,
+       "costo": 0.005,
+       "beneficio": 0.1844,
+       "beneficio_valutatori": [
+        0.1933,
+        0.1933,
+        0.1667
+       ],
+       "beneficio_p10_p90": [
+        0.1557,
+        0.2544
+       ],
+       "per_mld": null
+      },
+      {
+       "variante": "NULLA",
+       "intensita": 0.0,
+       "costo": 0.0,
+       "beneficio": 0.0,
+       "beneficio_valutatori": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "beneficio_p10_p90": [
+        0.0,
+        0.0
+       ],
+       "per_mld": null
+      }
+     ],
+     "nel_programma": "PIENA",
+     "classe": "robusta",
+     "p_prima_meta": 0.957,
+     "linea_rossa": false,
+     "giuridico": {
+      "esito": "richiede_notifica",
+      "ambiti": {
+       "COS": "richiede_notifica",
+       "FIS": "condizionato",
+       "UE": "condizionato"
+      }
+     }
+    },
+    "04-P10": {
+     "versioni": [
+      {
+       "variante": "PIENA",
+       "intensita": 1.0,
+       "costo": 1.45,
+       "beneficio": 0.8333,
+       "beneficio_valutatori": [
+        0.8667,
+        0.8667,
+        0.7667
+       ],
+       "beneficio_p10_p90": [
+        0.6301,
+        1.2301
+       ],
+       "per_mld": 0.575
+      },
+      {
+       "variante": "ESSENZIALE",
+       "intensita": 0.7,
+       "costo": 1.05,
+       "beneficio": 0.5833,
+       "beneficio_valutatori": [
+        0.6067,
+        0.6067,
+        0.5367
+       ],
+       "beneficio_p10_p90": [
+        0.4411,
+        0.8611
+       ],
+       "per_mld": 0.556
+      },
+      {
+       "variante": "PILOTA",
+       "intensita": 0.2,
+       "costo": 0.2,
+       "beneficio": 0.1667,
+       "beneficio_valutatori": [
+        0.1733,
+        0.1733,
+        0.1533
+       ],
+       "beneficio_p10_p90": [
+        0.126,
+        0.246
+       ],
+       "per_mld": 0.833
+      },
+      {
+       "variante": "ZERO",
+       "intensita": 0.15,
+       "costo": 0.003,
+       "beneficio": 0.125,
+       "beneficio_valutatori": [
+        0.13,
+        0.13,
+        0.115
+       ],
+       "beneficio_p10_p90": [
+        0.0945,
+        0.1845
+       ],
+       "per_mld": null
+      },
+      {
+       "variante": "NULLA",
+       "intensita": 0.0,
+       "costo": 0.0,
+       "beneficio": 0.0,
+       "beneficio_valutatori": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "beneficio_p10_p90": [
+        0.0,
+        0.0
+       ],
+       "per_mld": null
+      }
+     ],
+     "nel_programma": "ESSENZIALE",
+     "classe": "robusta",
+     "p_prima_meta": 0.863,
+     "linea_rossa": false,
+     "giuridico": {
+      "esito": "condizionato",
+      "ambiti": {
+       "COS": "condizionato",
+       "FIS": "condizionato",
+       "UE": "condizionato"
+      }
+     }
+    },
+    "04-P2": {
+     "versioni": [
+      {
+       "variante": "PIENA",
+       "intensita": 1.0,
+       "costo": 0.95,
+       "beneficio": 0.7111,
+       "beneficio_valutatori": [
+        0.6667,
+        0.7333,
+        0.7333
+       ],
+       "beneficio_p10_p90": [
+        0.5116,
+        1.1291
+       ],
+       "per_mld": 0.749
+      },
+      {
+       "variante": "ESSENZIALE",
+       "intensita": 0.6,
+       "costo": 0.48,
+       "beneficio": 0.4267,
+       "beneficio_valutatori": [
+        0.4,
+        0.44,
+        0.44
+       ],
+       "beneficio_p10_p90": [
+        0.307,
+        0.6775
+       ],
+       "per_mld": 0.889
+      },
+      {
+       "variante": "PILOTA",
+       "intensita": 0.15,
+       "costo": 0.14,
+       "beneficio": 0.1067,
+       "beneficio_valutatori": [
+        0.1,
+        0.11,
+        0.11
+       ],
+       "beneficio_p10_p90": [
+        0.0767,
+        0.1694
+       ],
+       "per_mld": 0.762
+      },
+      {
+       "variante": "NULLA",
+       "intensita": 0.0,
+       "costo": 0.0,
+       "beneficio": 0.0,
+       "beneficio_valutatori": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "beneficio_p10_p90": [
+        0.0,
+        0.0
+       ],
+       "per_mld": null
+      }
+     ],
+     "nel_programma": "NULLA",
+     "classe": "dipendente dai valori",
+     "p_prima_meta": 0.685,
+     "linea_rossa": false,
+     "giuridico": {
+      "esito": "richiede_notifica",
+      "ambiti": {
+       "COS": "richiede_notifica",
+       "FIS": "compatibile",
+       "UE": "condizionato"
+      }
+     }
+    }
+   },
+   "valori": {
+    "budget": 1.77,
+    "programma": {
+     "05-C14": "ZERO",
+     "05-C13": "ZERO",
+     "05-C4": "ESSENZIALE",
+     "04-P11": "PIENA",
+     "04-P10": "ESSENZIALE",
+     "04-P2": "NULLA"
+    },
+    "beneficio_programma": 2.5283,
+    "nucleo": [
+     "05-C14",
+     "05-C4",
+     "04-P11",
+     "04-P10"
+    ],
+    "carta": {
+     "migliore_pesi_uguali": {
+      "05-C14": "ESSENZIALE",
+      "05-C13": "ZERO",
+      "05-C4": "PIENA",
+      "04-P11": "PIENA",
+      "04-P10": "ZERO",
+      "04-P2": "NULLA"
+     },
+     "beneficio_migliore": 2.7378,
+     "costo_migliore": 1.713,
+     "coincide": false,
+     "vince_programma": 0.022,
+     "frequenze": {
+      "05-C14": {
+       "PIENA": 0.037,
+       "ESSENZIALE": 0.942,
+       "ZERO": 0.022,
+       "NULLA": 0.0
+      },
+      "05-C13": {
+       "PIENA": 0.0,
+       "ESSENZIALE": 0.0,
+       "ZERO": 1.0,
+       "NULLA": 0.0
+      },
+      "05-C4": {
+       "PIENA": 0.942,
+       "ESSENZIALE": 0.058,
+       "PILOTA": 0.0,
+       "NULLA": 0.0
+      },
+      "04-P11": {
+       "PIENA": 0.963,
+       "ESSENZIALE": 0.037,
+       "ZERO": 0.0,
+       "NULLA": 0.0
+      },
+      "04-P10": {
+       "PIENA": 0.0,
+       "ESSENZIALE": 0.022,
+       "PILOTA": 0.0,
+       "ZERO": 0.978,
+       "NULLA": 0.0
+      },
+      "04-P2": {
+       "PIENA": 0.0,
+       "ESSENZIALE": 0.0,
+       "PILOTA": 0.0,
+       "NULLA": 1.0
+      }
+     },
+     "sensibilita": [
+      {
+       "valore": "BEN",
+       "fattore": 10,
+       "diventa": {
+        "05-C14": "ZERO",
+        "05-C4": "ESSENZIALE",
+        "04-P10": "ESSENZIALE"
+       }
+      },
+      {
+       "valore": "BPA",
+       "fattore": 10,
+       "diventa": {
+        "05-C14": "ZERO",
+        "05-C4": "ESSENZIALE",
+        "04-P10": "ESSENZIALE"
+       }
+      },
+      {
+       "valore": "SIC",
+       "fattore": 7,
+       "diventa": {
+        "05-C14": "PIENA",
+        "05-C4": "ESSENZIALE",
+        "04-P11": "ESSENZIALE"
+       }
+      }
+     ],
+     "piu_soldi": [
+      {
+       "extra": 0.25,
+       "costo": 1.953,
+       "beneficio": 3.0244,
+       "versioni": {
+        "05-C14": "PIENA",
+        "05-C13": "ZERO",
+        "05-C4": "ESSENZIALE",
+        "04-P11": "PIENA",
+        "04-P10": "ZERO",
+        "04-P2": "PILOTA"
+       },
+       "nucleo_almeno_essenziale": 3
+      },
+      {
+       "extra": 0.5,
+       "costo": 2.26,
+       "beneficio": 2.4622,
+       "versioni": {
+        "05-C14": "ESSENZIALE",
+        "05-C13": "ZERO",
+        "05-C4": "ESSENZIALE",
+        "04-P11": "ESSENZIALE",
+        "04-P10": "ESSENZIALE",
+        "04-P2": "NULLA"
+       },
+       "nucleo_almeno_essenziale": 4
+      },
+      {
+       "extra": 1.0,
+       "costo": 2.76,
+       "beneficio": 3.1961,
+       "versioni": {
+        "05-C14": "ESSENZIALE",
+        "05-C13": "ZERO",
+        "05-C4": "PIENA",
+        "04-P11": "PIENA",
+        "04-P10": "ESSENZIALE",
+        "04-P2": "NULLA"
+       },
+       "nucleo_almeno_essenziale": 4
+      },
+      {
+       "extra": 2.0,
+       "costo": 3.74,
+       "beneficio": 4.1678,
+       "versioni": {
+        "05-C14": "PIENA",
+        "05-C13": "ZERO",
+        "05-C4": "PIENA",
+        "04-P11": "PIENA",
+        "04-P10": "ESSENZIALE",
+        "04-P2": "ESSENZIALE"
+       },
+       "nucleo_almeno_essenziale": 4
+      }
+     ]
+    },
+    "solo_valori": {
+     "migliore_pesi_uguali": {
+      "05-C14": "ZERO",
+      "05-C13": "ZERO",
+      "05-C4": "PIENA",
+      "04-P11": "PIENA",
+      "04-P10": "ZERO",
+      "04-P2": "ESSENZIALE"
+     },
+     "beneficio_migliore": 2.8617,
+     "costo_migliore": 1.603,
+     "coincide": false,
+     "vince_programma": 0.0,
+     "frequenze": {
+      "05-C14": {
+       "PIENA": 0.266,
+       "ESSENZIALE": 0.041,
+       "ZERO": 0.693,
+       "NULLA": 0.0
+      },
+      "05-C13": {
+       "PIENA": 0.0,
+       "ESSENZIALE": 0.0,
+       "ZERO": 1.0,
+       "NULLA": 0.0
+      },
+      "05-C4": {
+       "PIENA": 0.622,
+       "ESSENZIALE": 0.112,
+       "PILOTA": 0.266,
+       "NULLA": 0.0
+      },
+      "04-P11": {
+       "PIENA": 1.0,
+       "ESSENZIALE": 0.0,
+       "ZERO": 0.0,
+       "NULLA": 0.0
+      },
+      "04-P10": {
+       "PIENA": 0.0,
+       "ESSENZIALE": 0.0,
+       "PILOTA": 0.001,
+       "ZERO": 0.999,
+       "NULLA": 0.0
+      },
+      "04-P2": {
+       "PIENA": 0.112,
+       "ESSENZIALE": 0.581,
+       "PILOTA": 0.265,
+       "NULLA": 0.043
+      }
+     },
+     "sensibilita": [
+      {
+       "valore": "RIS",
+       "fattore": 10,
+       "diventa": {
+        "05-C4": "ESSENZIALE",
+        "04-P2": "PIENA"
+       }
+      },
+      {
+       "valore": "FID",
+       "fattore": 3,
+       "diventa": {
+        "05-C14": "PIENA",
+        "05-C4": "PILOTA",
+        "04-P2": "PILOTA"
+       }
+      },
+      {
+       "valore": "BEN",
+       "fattore": 4,
+       "diventa": {
+        "05-C4": "ESSENZIALE",
+        "04-P2": "PIENA"
+       }
+      },
+      {
+       "valore": "APC",
+       "fattore": 7,
+       "diventa": {
+        "05-C14": "ESSENZIALE",
+        "04-P2": "NULLA"
+       }
+      },
+      {
+       "valore": "BPA",
+       "fattore": 7,
+       "diventa": {
+        "05-C14": "PIENA",
+        "05-C4": "PILOTA",
+        "04-P2": "PILOTA"
+       }
+      },
+      {
+       "valore": "EQU",
+       "fattore": 0.0,
+       "diventa": {
+        "05-C14": "PIENA",
+        "05-C4": "PILOTA",
+        "04-P2": "PILOTA"
+       }
+      },
+      {
+       "valore": "SIC",
+       "fattore": 2,
+       "diventa": {
+        "05-C14": "PIENA",
+        "05-C4": "PILOTA",
+        "04-P2": "PILOTA"
+       }
+      }
+     ],
+     "piu_soldi": [
+      {
+       "extra": 0.25,
+       "costo": 1.953,
+       "beneficio": 3.0244,
+       "versioni": {
+        "05-C14": "PIENA",
+        "05-C13": "ZERO",
+        "05-C4": "ESSENZIALE",
+        "04-P11": "PIENA",
+        "04-P10": "ZERO",
+        "04-P2": "PILOTA"
+       },
+       "nucleo_almeno_essenziale": 3
+      },
+      {
+       "extra": 0.5,
+       "costo": 2.213,
+       "beneficio": 3.2828,
+       "versioni": {
+        "05-C14": "PIENA",
+        "05-C13": "ZERO",
+        "05-C4": "PIENA",
+        "04-P11": "PIENA",
+        "04-P10": "ZERO",
+        "04-P2": "NULLA"
+       },
+       "nucleo_almeno_essenziale": 3
+      },
+      {
+       "extra": 1.0,
+       "costo": 2.693,
+       "beneficio": 3.7094,
+       "versioni": {
+        "05-C14": "PIENA",
+        "05-C13": "ZERO",
+        "05-C4": "PIENA",
+        "04-P11": "PIENA",
+        "04-P10": "ZERO",
+        "04-P2": "ESSENZIALE"
+       },
+       "nucleo_almeno_essenziale": 3
+      },
+      {
+       "extra": 2.0,
+       "costo": 3.74,
+       "beneficio": 4.1678,
+       "versioni": {
+        "05-C14": "PIENA",
+        "05-C13": "ZERO",
+        "05-C4": "PIENA",
+        "04-P11": "PIENA",
+        "04-P10": "ESSENZIALE",
+        "04-P2": "ESSENZIALE"
+       },
+       "nucleo_almeno_essenziale": 4
+      }
+     ]
+    },
+    "combinazioni": 5120
+   },
+   "conti": {
+    "coperture_legate": [
+     {
+      "id": "SF32",
+      "attiva": true,
+      "legata_a": [
+       "05-C14"
+      ],
+      "avviso": "La copertura SF32 è nel programma, ma il suo gettito è legato a 05-C14, che nel programma resta solo con le regole: il legame va sciolto o la misura va finanziata.",
+      "gettito": [
+       0.015,
+       0.025
+      ]
+     }
+    ]
+   },
+   "regole": {
+    "linee_rosse": [],
+    "non_verificate": []
+   }
+  }
+ }
+}
