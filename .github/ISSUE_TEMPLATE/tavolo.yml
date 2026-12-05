@@ -1,0 +1,52 @@
+name: Un problema o una domanda per il Tavolo delle decisioni
+description: "Proponi un problema che non trovi nel catalogo del Tavolo, o una domanda che le lezioni di «Impara» non spiegano. Entra nella coda del governo ombra: lo studia solo se una persona del progetto lo approva."
+title: "[Consiglio] Tavolo: "
+labels: ["consiglio"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Come funziona.**
+        1. Una persona del progetto legge la richiesta.
+        2. Se la approva, le applica l'etichetta `analisi-approvata` e la richiesta entra nella coda del governo ombra.
+        3. Si studia con il metodo di sempre: dati da fonti ufficiali, opzioni con «non fare nulla», voti dei tre valutatori sui valori della Carta, controllo giuridico e conti senza deficit.
+        4. Se è un problema, entra nel catalogo del Tavolo delle decisioni con la sua scheda. Se è una domanda, la risposta compare nel sito e, se serve, diventa una lezione.
+
+        Non diamo risposte automatiche senza controlli: per questo serve qualche giorno. Scrivi in modo rispettoso: i contenuti offensivi o fuori tema verranno chiusi. Non scrivere dati personali tuoi o di altre persone.
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Che cosa proponi
+      options:
+        - Un problema da mettere sul Tavolo delle decisioni
+        - Una domanda su come funziona la politica
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Il problema o la domanda
+      description: Descrivilo con parole tue. Chi riguarda? Dove? Da quando?
+      placeholder: "Es. Nei paesi di montagna chiudono gli sportelli e gli anziani non riescono più a fare le pratiche."
+    validations:
+      required: true
+  - type: textarea
+    id: dati
+    attributes:
+      label: Un dato o una fonte che conosci
+      description: Facoltativo. Un numero, una pagina ufficiale, un articolo che aiuta a capire quanto è grande il problema.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Facoltativo. Se non sai, lascia vuoto.
+      options:
+        - 01 Economia e imprese
+        - 02 Lavoro, welfare e famiglia
+        - 03 Ambiente, energia e agricoltura
+        - 04 Infrastrutture e territori
+        - 05 Istruzione, ricerca e cultura
+        - 06 Salute
+        - 07 Giustizia, interno e difesa
+        - 08 Esteri, Europa e istituzioni
+        - 09 PA e digitale

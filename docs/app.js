@@ -1863,6 +1863,7 @@
   // ---------- Governo ----------
   const nomeRuolo = (a) => { const e = (D.governo.esperti || {}); return a === "capo" ? "Capo di governo" : a === "opposizione" ? "Opposizione leale" : a.startsWith("esperto_") ? (e[a.slice(8)] || a.slice(8)) : a.startsWith("ministro_") ? "Ministro · " + (D.aree[a.slice(9)] || a.slice(9)) : a; };
   const linkConsiglio = () => `${repo}/issues/new?template=consiglio.yml`;
+  const linkTavolo = () => `${repo}/issues/new?template=tavolo.yml`;
   const linkRiesame = (seduta, titolo) => `${repo}/new/main/governo/richieste?filename=${encodeURIComponent(OGGI + "-riesame-" + seduta + ".md")}&value=${encodeURIComponent(`# Riesame: ${titolo}\n\nRiesame della seduta: ${seduta}\n\nMotivi del riesame:\n- verifica dello stato dell'arte richiesta da un membro del progetto\n`)}`;
   const schedeGoverno = (k) => `${bannerSim("fisso")}${schede([["sedute", "Sedute", "#/governo", VERBALI.length], ["decisioni", "Esiti ancora validi", "#/governo/decisioni"], ["mandati", "Mandati", "#/governo/mandati", (D.governo.mandati || []).filter((m) => m.stato === "aperto").length], ["credibilita", "Credibilità", "#/governo/credibilita"], ["regolamento", "Chi siede e regole", "#/governo/regolamento"]], k, "Governo ombra")}`;
 
@@ -2261,7 +2262,7 @@
           ${l.attivita ? `<div class="avviso info"><div class="avviso-titolo">${icona("hand")}Da fare con le mani</div><p>${esc(l.attivita.testo)}</p><p><a href="${esc(l.attivita.link)}">${esc(l.attivita.etichetta || "Prova")}</a></p></div>` : ""}
           <p class="nota">Non è un esame: dopo ogni risposta trovi la spiegazione.</p>
           <ol class="quiz" data-lezione="${esc(l.id)}">${(l.domande || []).map((q, qi) => `<li class="card quiz-domanda" data-q="${qi}">
-            <fieldset><legend>${esc(q.domanda)}</legend>
+            <fieldset><legend>${esc(riempiLezione(q.domanda))}</legend>
               <div class="quiz-opzioni">${q.opzioni.map((o, oi) => `<button type="button" class="btn quiz-opz" data-quiz="${qi}" data-opz="${oi}"${oi === q.giusta ? " data-giusta" : ""}>${esc(o)}</button>`).join("")}</div>
               <p class="quiz-spiega" aria-live="polite" hidden data-spiega="${esc(q.spiegazione)}"></p>
             </fieldset></li>`).join("")}</ol>
@@ -2274,7 +2275,7 @@
     const n = pronte.filter((l) => fatte.includes(l.id)).length;
     return `
       <p class="etichetta sez-etichetta">Impara</p>
-      <h1>Come funziona la politica, in otto lezioni</h1>
+      <h1>Come funziona la politica, in ${L.length} lezioni</h1>
       <p class="risposta">${esc(I.introduzione || "")}</p>
       <p class="nota">${n ? `Hai fatto ${n} lezion${n === 1 ? "e" : "i"} su ${pronte.length}. Il segno resta solo in questo browser.` : `Le lezioni pronte sono ${pronte.length}; le altre arrivano presto. Le lezioni fatte si segnano solo in questo browser.`}</p>
       <ol class="percorso-home impara-lista">${L.map((l, i) => {
@@ -2282,7 +2283,8 @@
         const corpo = `<span class="ph-n" aria-hidden="true">${ok ? icona("check") : i + 1}</span><span><strong>${esc(l.titolo)}</strong><span class="nota">${esc(riempiLezione(l.idea))}</span><span class="nota impara-stato">${pronta ? `${esc(l.durata || "5 minuti")}${ok ? " · fatta" : ""}` : "In arrivo"}</span></span>`;
         return `<li>${pronta ? `<a class="card" href="#/impara/${esc(l.id)}">${corpo}</a>` : `<div class="card impara-arrivo">${corpo}</div>`}</li>`;
       }).join("")}</ol>
-      <div class="avviso info" style="margin-top:24px"><div class="avviso-titolo">${icona("compass")}Dopo le lezioni</div><p>Prova a decidere tu: <a href="#/decidi">parti da un problema vero sul Tavolo delle decisioni</a>, <a href="#/programma/valori">scegli i valori che contano per te</a> e guarda come cambia la classifica, oppure <a href="#/programma/proponi">componi un programma</a> che stia nei conti senza deficit.</p></div>`;
+      <div class="avviso info" style="margin-top:24px"><div class="avviso-titolo">${icona("compass")}Dopo le lezioni</div><p>Prova a decidere tu: <a href="#/decidi">parti da un problema vero sul Tavolo delle decisioni</a>, <a href="#/programma/valori">scegli i valori che contano per te</a> e guarda come cambia la classifica, oppure <a href="#/programma/proponi">componi un programma</a> che stia nei conti senza deficit.</p></div>
+      <div class="avviso sezione"><div class="avviso-titolo">${icona("message-circle-question")}Una domanda che le lezioni non spiegano?</div><p>Scrivila: entra nella coda del governo ombra e, se una persona del progetto la approva, si studia con il metodo di sempre. La risposta compare nel sito e, se serve, diventa una lezione. Non diamo risposte automatiche senza controlli, per questo serve qualche giorno.</p><p><a class="btn s" href="${esc(linkTavolo())}" target="_blank" rel="noopener">${icona("send")}Fai una domanda<span class="vh"> (si apre GitHub in una nuova scheda)</span></a></p></div>`;
   }
   function rispostaQuiz(b) {
     const li = b.closest(".quiz-domanda"); if (!li || li.dataset.fatta) return;
@@ -2296,7 +2298,7 @@
     if (tutte.length === fatte.length) {
       segnaFatta(ol.dataset.lezione);
       const giuste = [...tutte].filter((x) => !x.querySelector(".sbagliata")).length;
-      $("#quiz-esito").innerHTML = `${icona("circle-check")}Lezione fatta: ${giuste} risposte giuste su ${tutte.length}.${giuste < tutte.length ? " Rileggi le spiegazioni delle altre." : ""}`;
+      $("#quiz-esito").innerHTML = `${icona("circle-check")}Lezione fatta: ${giuste} rispost${giuste === 1 ? "a giusta" : "e giuste"} su ${tutte.length}.${giuste < tutte.length ? " Rileggi le spiegazioni delle altre." : ""}`;
     }
     icone();
   }
@@ -2377,7 +2379,7 @@
         <section class="sezione" aria-labelledby="tv-arrivo"><h2 id="tv-arrivo">In preparazione <small>${arrivo.length} problemi</small></h2>
           <p class="nota">Entrano sul tavolo quando i loro dati, le opzioni e i controlli sono pronti. Intanto puoi leggere le proposte collegate.</p>
           <ul class="tv-catalogo">${arrivo.map((p) => `<li class="card"><strong>${esc(p.titolo)}</strong><span class="nota">${esc(p.domanda)}</span><span class="nota">Proposte: ${(p.proposte || []).map((x) => `<a href="${linkP(x)}">${esc(x)}</a>`).join(", ")}</span></li>`).join("")}</ul></section>
-        <div class="avviso info"><div class="avviso-titolo">${icona("message-circle-question")}Il tuo problema non c'è?</div><p>Puoi proporlo: la domanda entra nella coda del governo ombra e, se una persona del progetto la approva, si studia con il metodo di sempre e il problema entra nel catalogo. Non diamo risposte automatiche non controllate. <a href="#/partecipa">Come proporre un problema</a></p></div>`;
+        <div class="avviso info"><div class="avviso-titolo">${icona("message-circle-question")}Il tuo problema non c'è?</div><p>Puoi proporlo: la domanda entra nella coda del governo ombra e, se una persona del progetto la approva, si studia con il metodo di sempre e il problema entra nel catalogo. Non diamo risposte automatiche non controllate.</p><p><a class="btn s" href="${esc(linkTavolo())}" target="_blank" rel="noopener">${icona("send")}Proponi un problema<span class="vh"> (si apre GitHub in una nuova scheda)</span></a> <a href="#/partecipa">Altri modi per partecipare</a></p></div>`;
     }
     const pb = P.find((p) => p.id === id), E = ES[id];
     if (!pb || pb.stato !== "pronto" || !E) return nonTrovato("Questo problema non è ancora sul tavolo.");

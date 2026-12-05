@@ -163,6 +163,8 @@ Tutto resta un sito statico, senza costi e senza AI mentre si naviga. I calcoli 
 
 *Tappa 3 fatta il 5 dicembre 2026: pesi regolabili nel tavolo (tre passi o cursori, salvati solo nel browser), scheda di decisione in 8 punti scritta da `sistema/tavolo.py` in `tavolo/schede/` e registrata nella catena di integrità, scaricabile anche con i propri pesi; previsione con soglia, data e controllo automatico sulla serie, con punteggio di Brier quando arriva il dato.*
 
+*Tappa 4 fatta il 5 dicembre 2026: in `impara/lezioni.yaml` le lezioni 5-8 (dati, stime e opinioni; le regole che limitano; da un'idea a una legge; come si giudica un governo) e la nona «Come è nata una proposta, da capo a fondo» sul giro della scuola; domande libere e problemi nuovi con il modulo `.github/ISSUE_TEMPLATE/tavolo.yml`, che li mette nella coda del governo ombra (titolo «[Consiglio]») solo dopo l'approvazione di una persona. Manca la tappa 5: la prova con cinque persone.*
+
 1. **Chi decide al tavolo.** Il tavolo mostra solo una proposta ragionata, oppure le persone della comunità possono anche esprimere una preferenza o un voto? Se votano: chi, con quali regole, e come si evita che pochi decidano per tutti.
 2. **I pesi delle persone.** Restano nel browser di chi li sceglie, oppure si raccolgono in forma anonima per mostrare «che cosa conta per chi usa il sito»? La seconda è utile, ma serve un'informativa privacy e la comunità.
 3. **Domande libere.** Solo tramite la coda del governo ombra, con una persona che approva, oppure con una prima risposta automatica marcata come non verificata?

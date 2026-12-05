@@ -6,9 +6,9 @@
 # Studio di riferimento: design/06_imparare_e_decidere.md. Aggiornato il 5 dicembre 2026.
 
 introduzione: >-
-  Otto lezioni brevi per capire come si decide in politica. Ognuna ha un'idea, un caso vero preso da
-  GovernAI e una prova da fare: cinque minuti a lezione, con un approfondimento per chi vuole.
-  Non servono conoscenze di partenza.
+  Otto lezioni brevi per capire come si decide in politica, più una nona che segue da capo a fondo come è
+  nata una proposta vera. Ognuna ha un'idea, un caso vero preso da GovernAI e una prova da fare: cinque
+  minuti a lezione, con un approfondimento per chi vuole. Non servono conoscenze di partenza.
 
 lezioni:
   - id: chi-decide
@@ -209,17 +209,243 @@ lezioni:
 
   - id: dati
     titolo: "Dati, stime e opinioni"
-    stato: in_arrivo
-    idea: "Un fatto ha una fonte, una stima ha delle ipotesi, un'opinione no. Imparare a distinguerli è il primo strumento contro la propaganda."
+    durata: "5 minuti"
+    idea: >-
+      Un fatto ha una fonte che chiunque può controllare, una stima ha delle ipotesi da dichiarare, un'opinione
+      no. Saperli distinguere è il primo strumento contro la propaganda.
+    testo: |-
+      - Un **fatto** è un numero pubblicato da una fonte ufficiale, come ISTAT, Eurostat, Banca d'Italia o un ministero. Si può controllare: basta sapere da dove viene e di quale anno è.
+      - Una **stima** è un numero calcolato partendo dai fatti, con delle ipotesi. Per esempio quanto costerà una misura o quante persone ne avranno diritto. Una stima onesta dice le sue ipotesi e quanto può sbagliare.
+      - Un'**opinione** è un giudizio: «è giusto», «è troppo», «funzionerà». Può essere ragionevole, ma non è un dato.
+      - Nelle schede di GovernAI i numeri hanno un'etichetta: **[Fatto]** con la fonte, oppure **[Stima]** con il metodo. I costi delle proposte sono stime GovernAI: nessuna è certificata dalla Ragioneria generale dello Stato.
+      - Anche un fatto vero si può usare male. Lo stesso dato cambia senso se lo leggi da solo o confrontato con altri paesi, se scegli certi anni invece di altri, se guardi il livello o la variazione.
+    caso:
+      titolo: "Il debito è a un record, o è sceso?"
+      testo: >-
+        La pagina «Verifica un confronto» prende un dato, per esempio il debito pubblico sotto un governo, e lo
+        legge in cinque modi: da solo o confrontato con Francia, Germania e Spagna, con gli anni del mandato o
+        spostati di uno, come livello o come variazione. A volte le letture vanno nella stessa direzione, a volte
+        si contraddicono. Chi dice «record» parla del livello; chi dice «è migliorato» parla della variazione.
+        Possono avere ragione tutti e due.
+      link: "#/dati/verifica"
+      etichetta: "Apri «Verifica un confronto»"
+    attivita:
+      testo: "Apri «Stato delle fonti» e cerca una serie che ti interessa. Guarda chi la pubblica, quando la fonte l'ha aggiornata e quando GovernAI l'ha scaricata. Poi apri il file CSV."
+      link: "#/dati/fonti"
+      etichetta: "Apri lo stato delle fonti"
+    domande:
+      - domanda: "«A fine 2025 il debito pubblico era il {debito_annuo}% del PIL, secondo i dati ufficiali.» Che cos'è?"
+        opzioni: ["Un'opinione", "Una stima", "Un fatto, con la sua fonte"]
+        giusta: 2
+        spiegazione: "È un numero pubblicato da una fonte ufficiale e controllabile. Resta da chiedersi come lo si usa: da solo, nel tempo o rispetto agli altri paesi."
+      - domanda: "«La misura costerà 1,1 miliardi l'anno.» Che cosa devi chiedere prima di fidarti?"
+        opzioni: ["Su quali ipotesi si basa la stima, e chi l'ha fatta", "Niente: è un numero preciso", "Se piace alla maggioranza"]
+        giusta: 0
+        spiegazione: "Un costo futuro è sempre una stima: dipende da quante persone ne avranno diritto, da quanto useranno la misura, dai prezzi. Le ipotesi devono essere scritte."
+      - domanda: "Due persone citano lo stesso dato sull'occupazione e arrivano a conclusioni opposte. Che cosa è più probabile?"
+        opzioni: ["Una delle due ha inventato il dato", "Leggono il dato in modo diverso: anni diversi, confronto diverso, livello o variazione", "Il dato è sbagliato"]
+        giusta: 1
+        spiegazione: "Succede spesso. Per questo conviene dire sempre quale lettura si usa, ed è quello che fa la pagina «Verifica un confronto»."
+    hai_imparato:
+      - Un fatto ha una fonte controllabile; una stima ha ipotesi da dichiarare; un'opinione è un giudizio.
+      - Lo stesso dato può raccontare storie diverse secondo gli anni e il confronto scelti.
+      - Prima di fidarti di un numero, chiedi da dove viene e come è stato calcolato.
+    approfondisci:
+      - ["#/dati/verifica", "Verifica un confronto"]
+      - ["#/dati/fonti", "Stato delle fonti"]
+      - ["#/dati/governi", "Governi a confronto"]
+
   - id: regole
     titolo: "Le regole che limitano"
-    stato: in_arrivo
-    idea: "Costituzione e regole europee dicono che cosa non si può fare, o come va fatto. Un buon programma le conosce prima, non dopo."
+    durata: "5 minuti"
+    idea: >-
+      La Costituzione e il diritto europeo dicono che cosa non si può fare, o come va fatto. Un buon programma
+      le controlla prima di promettere, non dopo.
+    testo: |-
+      - La **Costituzione** è la legge più alta. Protegge diritti come l'uguaglianza (articolo 3), la salute (32), lo studio (34), e dice chi fa che cosa tra Stato e Regioni (117). Una legge che la viola può essere cancellata dalla Corte costituzionale.
+      - Il **diritto europeo** vale anche in Italia e prevale sulle leggi nazionali che lo contraddicono. Riguarda, tra l'altro, gli aiuti alle imprese, la concorrenza, la libera circolazione delle persone e i diritti di chi lavora a tempo determinato.
+      - Ci sono poi regole su **come** si decide: per esempio, nel pubblico impiego gli stipendi si fissano soprattutto con i contratti collettivi, e una legge che li cambia deve dirlo in modo esplicito.
+      - Quando una materia è anche delle Regioni, lo Stato spesso deve trovare un'**intesa** con loro. Se un ente non fa quello che deve, lo Stato può sostituirsi, ma solo con una procedura precisa e dopo una diffida.
+      - GovernAI controlla ogni proposta su tre fronti: Costituzione, diritto europeo e conti pubblici. L'esito può essere «compatibile», «compatibile con condizioni», «serve un'intesa o una notifica» oppure «incompatibile». È un controllo preventivo fatto da agenti AI, con revisione umana: non sostituisce la Corte costituzionale.
+    caso:
+      titolo: "Perché l'indennità va anche ai supplenti"
+      testo: >-
+        La proposta 05-C13 dà un'indennità a chi insegna nelle scuole più difficili. Il controllo giuridico ha
+        trovato che le regole europee sul lavoro a tempo determinato (direttiva 1999/70/CE) vietano di trattare
+        peggio chi ha un contratto a termine, se fa lo stesso lavoro. La Corte di giustizia lo ha già detto per
+        la carta del docente. Per questo l'indennità va anche ai supplenti, in proporzione al servizio. Il
+        controllo ha chiesto anche di scrivere nella legge quali sono le scuole «difficili», invece di rinviare
+        a un'altra proposta.
+      link: "#/programma/05-C13"
+      etichetta: "Leggi la proposta 05-C13 e i suoi controlli"
+    attivita:
+      testo: "Apri la pagina sulla Costituzione e cerca una proposta «compatibile con condizioni». Leggi quali condizioni servono e prova a dire con parole tue perché."
+      link: "#/controlli/costituzione"
+      etichetta: "Apri i controlli sulla Costituzione"
+    domande:
+      - domanda: "Una legge dà un'indennità solo agli insegnanti di ruolo, non ai supplenti che fanno lo stesso lavoro. Che problema c'è?"
+        opzioni: ["Nessuno: i supplenti sono temporanei", "Viola le regole europee contro le disparità per i contratti a termine", "Serve solo il parere delle Regioni"]
+        giusta: 1
+        spiegazione: "La direttiva europea sul lavoro a tempo determinato vieta di trattare peggio chi ha un contratto a termine, a parità di lavoro, salvo ragioni oggettive."
+      - domanda: "Lo Stato vuole sostituirsi a un Comune che non mette in sicurezza una scuola. Che cosa deve fare?"
+        opzioni: ["Seguire una procedura precisa, con una diffida e un termine per agire", "Può farlo subito, senza avvisare", "Non può mai farlo"]
+        giusta: 0
+        spiegazione: "L'articolo 120 della Costituzione permette il potere sostitutivo, ma la legge 131 del 2003 chiede prima una diffida con un termine. Per questo 05-C14 prevede novanta giorni."
+      - domanda: "Il controllo giuridico di GovernAI dice «compatibile con condizioni». Che cosa vuol dire?"
+        opzioni: ["Che la proposta è vietata", "Che l'ha approvata la Corte costituzionale", "Che si può fare, ma va scritta o finanziata in un certo modo"]
+        giusta: 2
+        spiegazione: "Le condizioni sono correzioni concrete, per esempio un criterio scritto nella legge o una copertura indicata. Il controllo è preventivo: la parola finale resta ai giudici."
+    hai_imparato:
+      - Costituzione e diritto europeo vengono prima delle preferenze politiche.
+      - Spesso una regola non vieta una proposta, ma dice come va scritta.
+      - Controllare prima evita promesse che poi non si possono mantenere.
+    approfondisci:
+      - ["#/controlli/costituzione", "Le proposte e la Costituzione"]
+      - ["#/controlli/europa", "Gli obblighi europei"]
+      - ["#/metodo/carta", "Le linee rosse della Carta"]
+
   - id: legge
     titolo: "Da un'idea a una legge"
-    stato: in_arrivo
-    idea: "Articoli, tempi, chi attua e come si misura. Una proposta seria si può scrivere come legge."
+    durata: "5 minuti"
+    idea: >-
+      Un'idea diventa politica solo quando si scrive come legge: articoli, soldi, tempi, chi deve fare che cosa
+      e come si misura se ha funzionato.
+    testo: |-
+      - Un'idea come «scuole più sicure» non basta. Bisogna scrivere gli **articoli**: chi fa che cosa, con quali soldi, entro quando, che cosa succede se qualcuno non lo fa.
+      - Ogni legge che costa ha una **copertura** e una **relazione tecnica**, cioè la stima dei costi che la Ragioneria generale dello Stato deve verificare.
+      - Il percorso di solito è questo: il Governo approva un disegno di legge; Camera e Senato lo discutono e approvano lo stesso testo; il Presidente della Repubblica lo promulga; esce in Gazzetta Ufficiale e di solito entra in vigore dopo 15 giorni.
+      - Spesso non basta: servono **decreti attuativi** dei ministeri, intese con le Regioni, bandi. Molte leggi restano ferme per anni perché questi passi non arrivano.
+      - Per questo ogni proposta di GovernAI ha un **cronoprogramma** (che cosa si fa nei primi 100 giorni, in 12 mesi, entro la fine della legislatura) e degli **indicatori**, con il valore di partenza e il traguardo.
+    caso:
+      titolo: "Le scuole sicure, scritte come legge"
+      testo: >-
+        La scheda di 05-C14 ha sette articoli. Uno crea il fascicolo pubblico di ogni edificio scolastico; uno
+        crea il piano per le scuole sicure in ordine di rischio; uno cambia la legge sul diritto allo studio; uno
+        dice come si paga. Il cronoprogramma dice che nei primi 100 giorni si fa l'elenco degli edifici da
+        verificare e che entro fine legislatura tutti devono essere verificati. Un indicatore misura il risultato:
+        gli edifici in zona sismica alta senza verifica né adeguamento, oggi circa 12.787, devono scendere a
+        6.000 nel 2029 e a zero nel 2031.
+      link: "#/programma/05-C14"
+      etichetta: "Leggi articoli, tempi e indicatori di 05-C14"
+    attivita:
+      testo: "Nella scheda di 05-C14 apri «Testo completo» e trova l'articolo che dice che cosa succede se un ente non carica i dati. Poi guarda nel cronoprogramma chi deve agire nei primi 12 mesi."
+      link: "#/programma/05-C14"
+      etichetta: "Apri la scheda"
+    domande:
+      - domanda: "Qual è l'ordine giusto delle fasi di una legge?"
+        opzioni: ["Promulgazione, voto di Camera e Senato, disegno di legge, Gazzetta Ufficiale", "Disegno di legge, voto di Camera e Senato sullo stesso testo, promulgazione, Gazzetta Ufficiale", "Gazzetta Ufficiale, disegno di legge, promulgazione, voto delle Camere"]
+        giusta: 1
+        spiegazione: "Il testo deve essere approvato identico da tutte e due le Camere. Poi il Presidente della Repubblica lo promulga e la legge esce in Gazzetta Ufficiale."
+      - domanda: "Una legge è approvata, ma dopo due anni non è cambiato nulla. Qual è la causa più comune?"
+        opzioni: ["La Corte costituzionale l'ha cancellata", "Il Presidente della Repubblica non l'ha firmata", "Mancano i decreti attuativi o le intese che servono per applicarla"]
+        giusta: 2
+        spiegazione: "Molte leggi rinviano a decreti dei ministeri o ad accordi con le Regioni. Finché non arrivano, la legge resta sulla carta. Un buon cronoprogramma dice chi deve farli ed entro quando."
+      - domanda: "A che cosa serve un indicatore con un valore di partenza e un traguardo?"
+        opzioni: ["A controllare dopo se la misura ha funzionato", "A rendere la legge più lunga", "A calcolare le tasse"]
+        giusta: 0
+        spiegazione: "Senza un numero di partenza e un traguardo non si può dire se una politica ha funzionato. Con l'indicatore, chiunque può controllare."
+    hai_imparato:
+      - Una proposta seria si può scrivere come legge, con articoli, copertura e tempi.
+      - Dopo il voto servono spesso decreti attuativi e intese: lì molte leggi si fermano.
+      - Un indicatore con partenza e traguardo permette di controllare il risultato.
+    approfondisci:
+      - ["#/dati/obiettivi", "Obiettivi e risultati delle proposte"]
+      - ["#/programma/pronto", "Pronto domani: che cosa si fa nei primi giorni"]
+      - ["#/osservatorio", "Che cosa fanno oggi Governo e Parlamento"]
+
   - id: giudicare
     titolo: "Come si giudica un governo"
-    stato: in_arrivo
-    idea: "Promesse, previsioni scritte e risultati misurati. Un governo si giudica confrontando quello che aveva detto con quello che è successo."
+    durata: "5 minuti"
+    idea: >-
+      Un governo si giudica confrontando quello che aveva detto con quello che è successo: promesse con numeri,
+      previsioni scritte prima, risultati misurati dopo.
+    testo: |-
+      - Una **promessa** senza numeri non si può controllare. «Aiuteremo le famiglie» non dice nulla; «portiamo i posti al nido dal 30% al 45% entro il 2030» si può verificare.
+      - Una **previsione scritta** dice che cosa succederà, entro quando e con quale probabilità. Chi la scrive prima non può cambiare idea dopo.
+      - Il **punteggio di Brier** misura quanto erano buone le previsioni: 0 è perfetta, 0,25 è come tirare a caso, 1 è sempre sbagliata. Premia chi è prudente quando non è sicuro e punisce chi è troppo sicuro e sbaglia.
+      - Un risultato si legge con cautela: non tutto quello che succede durante un governo dipende da lui. Conta anche l'economia del mondo, e molte misure agiscono dopo anni.
+      - GovernAI usa lo stesso metro per sé: l'Osservatorio commenta gli atti del governo di oggi sui valori della Carta, e il governo ombra simulato scrive previsioni che vengono controllate alla scadenza.
+    caso:
+      titolo: "Una previsione troppo sicura"
+      testo: >-
+        Nella seduta dell'8 novembre 2026 del governo ombra, il ministro simulato per la PA e il digitale aveva
+        previsto, con l'85% di probabilità, che a ottobre lo spread con la Germania sarebbe rimasto sotto 110
+        punti. È arrivato a 126. Il suo punteggio di Brier su quella previsione è 0,72: molto alto, perché era
+        molto sicuro e ha sbagliato. Altri ruoli avevano previsto l'inflazione sopra il 5% con il 75% di
+        probabilità: è arrivata al 5,6% e il loro punteggio è 0,06. La pagina «Credibilità» tiene il conto di
+        tutti.
+      link: "#/governo/credibilita"
+      etichetta: "Apri la pagina «Credibilità»"
+    attivita:
+      testo: "In «Governi a confronto» scegli un indicatore che ti interessa e guarda come è andato sotto governi diversi. Poi apri «Verifica un confronto» e controlla se la lettura cambia con i vicini o spostando gli anni."
+      link: "#/dati/governi"
+      etichetta: "Apri «Governi a confronto»"
+    domande:
+      - domanda: "Quale di queste frasi si può controllare dopo?"
+        opzioni: ["«Faremo ripartire il Paese»", "«Ridurremo le liste d'attesa sotto i 60 giorni entro il 2028»", "«Metteremo al centro i giovani»"]
+        giusta: 1
+        spiegazione: "Ha un indicatore, una soglia e una data. Le altre due sono intenzioni: nessuno potrà dire se sono state mantenute."
+      - domanda: "Due persone prevedono lo stesso evento, che poi non succede. Una aveva detto 90%, l'altra 60%. Chi ha il punteggio di Brier peggiore?"
+        opzioni: ["Quella del 60%", "Hanno lo stesso punteggio", "Quella del 90%"]
+        giusta: 2
+        spiegazione: "Il punteggio è il quadrato dell'errore: (0,9)² = 0,81 contro (0,6)² = 0,36. Chi era più sicuro e ha sbagliato perde di più."
+      - domanda: "La disoccupazione scende durante un governo. Basta per dire che è merito suo?"
+        opzioni: ["No: bisogna guardare anche i paesi vicini, gli anni giusti e le misure prese", "Sì, sempre", "No, perché i governi non contano nulla"]
+        giusta: 0
+        spiegazione: "Se è scesa anche in Francia, Germania e Spagna, conta molto il ciclo economico. E una misura presa oggi spesso agisce dopo uno o due anni."
+    hai_imparato:
+      - Una promessa si può giudicare solo se ha un numero, una soglia e una data.
+      - Le previsioni scritte prima permettono di misurare chi legge meglio la realtà.
+      - I risultati vanno letti con il confronto giusto: vicini, anni, misure.
+    approfondisci:
+      - ["#/osservatorio", "Osservatorio sul governo di oggi"]
+      - ["#/governo/credibilita", "Credibilità del governo ombra"]
+      - ["#/dati/governi", "Governi a confronto"]
+
+  - id: da-capo-a-fondo
+    titolo: "Come è nata una proposta, da capo a fondo"
+    durata: "10 minuti"
+    idea: >-
+      Un giro vero, quello sulla scuola del 5 dicembre 2026: dai dati alle scelte politiche, dalle schede ai voti,
+      dai controlli giuridici al compromesso sul bilancio. È il modo più onesto di mostrare come si decide.
+    testo: |-
+      1. **I dati.** Prima si cercano i numeri, da fonti ufficiali: OCSE, Ministero dell'istruzione, Ministero dell'università, ISTAT, Eurostat e altre. Il giro sulla scuola ha trovato, per esempio, circa 12.787 edifici scolastici in zona sismica alta senza verifica né adeguamento e circa 88.000 borsisti fuori sede senza posto letto né contributo per l'affitto. Sono stime GovernAI su dati ufficiali.
+      2. **Le scelte politiche.** I dati non dicono da soli che cosa fare. Una persona, chi guida il progetto, ha scelto tre direzioni: casa ai borsisti fuori sede, soldi dove servono per gli insegnanti, niente stipendi diversi per territorio. Sono scritte come scelte di una persona.
+      3. **Le schede.** Sono nate due proposte: 05-C13 «Insegnanti dove servono» e 05-C14 «Studiare sicuri a ogni età». Ognuna ha quattro versioni (piena, essenziale, pilota o solo regole), con costi, articoli, tempi e indicatori.
+      4. **I voti.** Tre valutatori indipendenti, che non le hanno scritte, hanno dato un voto su ogni valore della Carta. 05-C14 è finita nel nucleo robusto: conviene con quasi ogni peso dei valori. 05-C13 «dipende dai valori»: è forte su equità e apprendimento.
+      5. **I controlli giuridici.** Il controllo ha chiesto correzioni: per 05-C13 l'indennità anche ai supplenti e il criterio delle scuole difficili scritto nella legge; per 05-C14 un'intesa con le Regioni e la procedura giusta per sostituire chi non agisce.
+      6. **Il compromesso sul bilancio.** Il programma intermedio era già pieno. Per far entrare le due proposte con soldi veri bisognava ridurre il nido, il conto per le competenze o altre misure già finanziate. Chi guida il progetto ha scelto di tenerle per ora «solo regole», che costano quasi zero. Le versioni con più soldi entrano quando il bilancio lo permette.
+      7. **La correzione.** Lo stesso giorno il Tavolo delle decisioni ha trovato un'incoerenza: una copertura nuova (SF32) era legata al contributo affitto dei borsisti, che però nel programma intermedio non c'era. Chi guida il progetto ha sciolto il legame. Il metodo serve anche a questo: trovare gli errori e scriverli.
+    caso:
+      titolo: "Rifare il giro con le tue mani"
+      testo: >-
+        Il Tavolo delle decisioni ripercorre lo stesso giro sul problema degli affitti per chi studia o insegna:
+        i dati, le opzioni con «non fare nulla», i criteri nell'ordine della Carta, la scelta che conviene con
+        pesi uguali e quella del programma. Puoi cambiare i pesi dei valori e scaricare la scheda di decisione.
+      link: "#/decidi/affitti-studio-insegnamento"
+      etichetta: "Apri il problema sul Tavolo"
+    attivita:
+      testo: "Apri la scheda di 05-C13 e trova le tre cose che hai letto qui: la scelta del programma (solo regole), il voto sui valori e una condizione del controllo giuridico."
+      link: "#/programma/05-C13"
+      etichetta: "Apri 05-C13"
+    domande:
+      - domanda: "Nel giro sulla scuola, chi ha fatto le scelte politiche?"
+        opzioni: ["I tre valutatori AI", "Una persona, chi guida il progetto, e sono scritte come sue", "Il programma che ottimizza il bilancio"]
+        giusta: 1
+        spiegazione: "La macchina calcola e gli agenti AI valutano, ma le scelte politiche sono sempre di una persona. Per questo sono scritte con data e motivo."
+      - domanda: "Perché 05-C13 e 05-C14 sono «solo regole» nel programma intermedio?"
+        opzioni: ["Perché il controllo giuridico le ha bocciate", "Perché i valutatori le hanno giudicate inutili", "Perché il bilancio era pieno e farle entrare voleva dire tagliare altre misure"]
+        giusta: 2
+        spiegazione: "È un compromesso dichiarato: le due proposte restano, con le regole che costano quasi zero, e le versioni con più soldi entrano quando ci sono le coperture."
+      - domanda: "Il Tavolo ha trovato una copertura legata a una misura che non c'era. Che cosa è successo?"
+        opzioni: ["Una persona ha deciso di sciogliere il legame, e la scelta è scritta", "L'errore è stato nascosto", "Il sito ha cambiato i conti da solo"]
+        giusta: 0
+        spiegazione: "I controlli automatici segnalano, ma non decidono. La correzione è una scelta di una persona, con data e motivo, e i conti restano senza deficit."
+    hai_imparato:
+      - Una proposta nasce dai dati, ma diventa politica con scelte dichiarate.
+      - Voti dei valori, controlli giuridici e bilancio cambiano la proposta prima che arrivi nel programma.
+      - Un metodo serio trova i propri errori e li scrive.
+    approfondisci:
+      - ["#/decidi", "Il Tavolo delle decisioni"]
+      - ["#/programma/05-C14", "La proposta 05-C14"]
+      - ["#/metodo", "Come decidiamo"]
