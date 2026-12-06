@@ -1,29 +1,19 @@
 {
- "data": "2026-12-06T09:00:08",
+ "data": "2026-12-06T15:27:47",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [],
  "file_aggiornati": [
-  "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
+  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
   "https://www.istat.it/wp-content/uploads/2026/05/Tavole-alunni-con-disabilita-as.-2024-25.xlsx",
+  "https://www.istat.it/wp-content/uploads/2026/10/SR-Spese-2025_Tavole-allegate.xlsx",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
- "documenti_nuovi": [
-  {
-   "pagina": "EUR-Lex - Gazzetta ufficiale UE",
-   "aree": [
-    "00",
-    "01",
-    "03",
-    "08",
-    "09"
-   ],
-   "documento": "https://eur-lex.europa.eu/statistics/statistics.html"
-  }
- ],
+ "documenti_nuovi": [],
  "errori": [],
  "script": {
+  "03f_ambiente_redditi.py": "ok",
   "05d_scuola_gruppi.py": "ok",
-  "09_pa_digitale.py": "ok",
+  "06e_sanita_spesa_privata.py": "ok",
   "10c_fisco_aliquote.py": "ok"
  },
  "serie_cambiate": [],
