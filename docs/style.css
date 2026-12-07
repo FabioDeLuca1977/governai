@@ -1,41 +1,41 @@
-/* GovernAI · design system "carta e inchiostro" (design/04_design_system.md, confronto in design/confronto/) */
+/* GovernAI · design system "carta e inchiostro", revisione 3.0 «Civic Intelligence» (7 dicembre 2026): inchiostro quasi nero e firma bronzo */
 :root {
-  --c-sfondo:#F7F6F2; --c-superficie:#FFFFFF; --c-superficie-2:#EFEDE7;
-  --c-bordo:#D9D5CB; --c-bordo-forte:#8A8F94;
-  --c-testo:#17202A; --c-testo-2:#4E5964;
-  --c-accento:#12506B; --c-accento-hover:#0C3D52; --c-accento-tenue:#E3EEF2; --c-su-accento:#FFFFFF;
-  --c-favorevole:#1F6B4F; --c-favorevole-tenue:#E2F0E8;
-  --c-attenzione:#865200; --c-attenzione-tenue:#FBEFD5;
-  --c-alto:#A3402A; --c-alto-tenue:#F8E5DF;
-  --c-critico:#7D1E3C; --c-critico-tenue:#F6E1E8;
-  --c-neutro:#55606B; --c-neutro-tenue:#ECEBE6;
-  --g-positivo:#2B6F8F; --g-negativo:#B4532F; --g-serie:#12506B; --g-traccia:#E6E3DA; --g-zero:#8A8F94;
-  --e-1:0 1px 3px rgba(23,32,42,.08);
-  --e-2:0 4px 12px rgba(23,32,42,.10);
-  --e-3:0 12px 32px rgba(23,32,42,.18);
+  --c-sfondo:#F8F7F4; --c-superficie:#FFFFFF; --c-superficie-2:#EEECE7;
+  --c-bordo:#D5D1C9; --c-bordo-forte:#77736C;
+  --c-testo:#242321; --c-testo-2:#55514C;
+  --c-accento:#403B36; --c-accento-hover:#292622; --c-accento-tenue:#EAE6DF; --c-su-accento:#FFFFFF;
+  --c-favorevole:#286044; --c-favorevole-tenue:#E5F0E8;
+  --c-attenzione:#795000; --c-attenzione-tenue:#F8EED8;
+  --c-alto:#963F28; --c-alto-tenue:#F8E7DF;
+  --c-critico:#802B49; --c-critico-tenue:#F5E3EA;
+  --c-neutro:#57534E; --c-neutro-tenue:#ECEAE5;
+  --g-positivo:#315C70; --g-negativo:#9A4829; --g-serie:#403B36; --g-traccia:#E6E2DA; --g-zero:#746F67;
+  --e-1:0 1px 2px rgba(0,0,0,.06);
+  --e-2:0 3px 10px rgba(0,0,0,.09);
+  --e-3:0 12px 30px rgba(0,0,0,.18);
   --f-serif:"Source Serif 4",Georgia,"Times New Roman",serif;
   --f-sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --f-mono:"Source Code Pro",ui-monospace,Consolas,monospace;
-  --r-s:4px; --r-m:8px; --r-l:12px; --r-xl:20px;
-  --t-display:32px; --t-h1:28px; --t-h2:22px; --t-h3:18px; --t-numero:30px; --t-corpo:16px; --t-corpo-l:18px;
+  --r-s:3px; --r-m:6px; --r-l:8px; --r-xl:12px;
+  --t-display:36px; --t-h1:28px; --t-h2:22px; --t-h3:18px; --t-numero:30px; --t-corpo:16px; --t-corpo-l:18px;
   --margine:16px;
   color-scheme:light;
 }
 @media (min-width:600px){ :root{ --margine:24px; } }
-@media (min-width:900px){ :root{ --t-display:48px; --t-h1:36px; --t-h2:26px; --t-h3:19px; --t-numero:36px; --t-corpo:17px; --t-corpo-l:20px; --margine:32px; } }
+@media (min-width:900px){ :root{ --t-display:52px; --t-h1:40px; --t-h2:26px; --t-h3:19px; --t-numero:40px; --t-corpo:17px; --t-corpo-l:20px; --margine:32px; } }
 @media (prefers-color-scheme:dark){ :root:not([data-tema="chiaro"]){
-  --c-sfondo:#12171C; --c-superficie:#1A2128; --c-superficie-2:#222A33; --c-bordo:#34404B; --c-bordo-forte:#7C8894;
-  --c-testo:#E8ECEF; --c-testo-2:#A9B4BE; --c-accento:#7DBAD6; --c-accento-hover:#A3D0E4; --c-accento-tenue:#173544; --c-su-accento:#12171C;
-  --c-favorevole:#6DC39D; --c-favorevole-tenue:#16332A; --c-attenzione:#E3B04B; --c-attenzione-tenue:#3A2D12;
-  --c-alto:#F08D72; --c-alto-tenue:#3D211B; --c-critico:#EE93B1; --c-critico-tenue:#3B1B27; --c-neutro:#A9B4BE; --c-neutro-tenue:#28313A;
-  --g-positivo:#6FB0CF; --g-negativo:#F09A73; --g-serie:#7DBAD6; --g-traccia:#2A333C; --g-zero:#7C8894;
+  --c-sfondo:#181817; --c-superficie:#222220; --c-superficie-2:#2D2C29; --c-bordo:#45433E; --c-bordo-forte:#969188;
+  --c-testo:#F2F0EB; --c-testo-2:#C2BDB4; --c-accento:#E0D5C5; --c-accento-hover:#F5EBDD; --c-accento-tenue:#39352F; --c-su-accento:#222220;
+  --c-favorevole:#8CD0A7; --c-favorevole-tenue:#233A2D; --c-attenzione:#F0C36C; --c-attenzione-tenue:#40351F;
+  --c-alto:#F5A58B; --c-alto-tenue:#442D26; --c-critico:#F1A5BF; --c-critico-tenue:#422B35; --c-neutro:#C2BDB4; --c-neutro-tenue:#35332F;
+  --g-positivo:#8FC5DC; --g-negativo:#F5A58B; --g-serie:#E0D5C5; --g-traccia:#393732; --g-zero:#A8A298;
   --e-1:0 1px 3px rgba(0,0,0,.4); --e-2:0 4px 12px rgba(0,0,0,.5); --e-3:0 12px 32px rgba(0,0,0,.6); color-scheme:dark; } }
 :root[data-tema="scuro"]{
-  --c-sfondo:#12171C; --c-superficie:#1A2128; --c-superficie-2:#222A33; --c-bordo:#34404B; --c-bordo-forte:#7C8894;
-  --c-testo:#E8ECEF; --c-testo-2:#A9B4BE; --c-accento:#7DBAD6; --c-accento-hover:#A3D0E4; --c-accento-tenue:#173544; --c-su-accento:#12171C;
-  --c-favorevole:#6DC39D; --c-favorevole-tenue:#16332A; --c-attenzione:#E3B04B; --c-attenzione-tenue:#3A2D12;
-  --c-alto:#F08D72; --c-alto-tenue:#3D211B; --c-critico:#EE93B1; --c-critico-tenue:#3B1B27; --c-neutro:#A9B4BE; --c-neutro-tenue:#28313A;
-  --g-positivo:#6FB0CF; --g-negativo:#F09A73; --g-serie:#7DBAD6; --g-traccia:#2A333C; --g-zero:#7C8894;
+  --c-sfondo:#181817; --c-superficie:#222220; --c-superficie-2:#2D2C29; --c-bordo:#45433E; --c-bordo-forte:#969188;
+  --c-testo:#F2F0EB; --c-testo-2:#C2BDB4; --c-accento:#E0D5C5; --c-accento-hover:#F5EBDD; --c-accento-tenue:#39352F; --c-su-accento:#222220;
+  --c-favorevole:#8CD0A7; --c-favorevole-tenue:#233A2D; --c-attenzione:#F0C36C; --c-attenzione-tenue:#40351F;
+  --c-alto:#F5A58B; --c-alto-tenue:#442D26; --c-critico:#F1A5BF; --c-critico-tenue:#422B35; --c-neutro:#C2BDB4; --c-neutro-tenue:#35332F;
+  --g-positivo:#8FC5DC; --g-negativo:#F5A58B; --g-serie:#E0D5C5; --g-traccia:#393732; --g-zero:#A8A298;
   --e-1:0 1px 3px rgba(0,0,0,.4); --e-2:0 4px 12px rgba(0,0,0,.5); --e-3:0 12px 32px rgba(0,0,0,.6); color-scheme:dark;
 }
 
@@ -137,12 +137,12 @@ main{ display:block; max-width:1264px; margin:0 auto; padding:24px var(--margine
 /* card */
 .card{ background:var(--c-superficie); border:1px solid var(--c-bordo); border-radius:var(--r-l); padding:16px; }
 @media (min-width:900px){ .card{ padding:24px; } }
-a.card{ display:block; color:inherit; text-decoration:none; transition:box-shadow .12s, border-color .12s; }
+a.card{ display:block; color:inherit; text-decoration:none; transition:box-shadow .18s, border-color .18s; }
 a.card:hover{ box-shadow:var(--e-2); border-color:var(--c-bordo-forte); color:inherit; }
 a.card:hover .titolo-card{ text-decoration:underline; text-underline-offset:3px; }
 
 /* pulsanti */
-.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:0 18px; border-radius:var(--r-m); font-weight:700; text-decoration:none; border:1px solid var(--c-bordo-forte); background:var(--c-superficie); color:var(--c-accento); cursor:pointer; transition:background .12s; }
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:0 18px; border-radius:var(--r-m); font-weight:700; text-decoration:none; border:1px solid var(--c-bordo-forte); background:var(--c-superficie); color:var(--c-accento); cursor:pointer; transition:background .18s; }
 .btn:hover{ background:var(--c-accento-tenue); color:var(--c-accento-hover); }
 .btn.primario{ background:var(--c-accento); border-color:var(--c-accento); color:var(--c-su-accento); }
 .btn.primario:hover{ background:var(--c-accento-hover); border-color:var(--c-accento-hover); color:var(--c-su-accento); }
@@ -1122,3 +1122,82 @@ a.codice:hover{ color:var(--c-accento); text-decoration:underline; }
 .tm-griglia .nota{ display:block; margin:0; }
 .tm-griglia .tm-conta{ margin-top:6px; }
 @media (min-width:1100px){ .percorso-home.tm-lista{ grid-template-columns:repeat(2,1fr); } }
+
+/* ---------- GovernAI · revisione editoriale ---------- */
+:root { --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px; --sp-7:48px; --sp-8:64px;  }
+body { line-height:1.6; }
+h1,h2 { text-wrap:balance; }
+.testata { border-bottom:2px solid var(--c-accento); }
+.marchio { font-size:24px; letter-spacing:-.035em; }
+.testata-in { gap:8px; }
+.nav-princ a[aria-current="page"] { box-shadow:inset 0 -3px var(--c-accento); }
+.nav-basso a { font-size:12px; min-width:0; text-align:center; line-height:1.15; }
+.nav-basso a:focus-visible { outline-offset:-4px; }
+html { scroll-padding-bottom:calc(80px + env(safe-area-inset-bottom)); }
+.hero { border-bottom:1px solid var(--c-bordo); padding-bottom:var(--sp-6); }
+.hero h1 { letter-spacing:-.035em; }
+.sezione-testa { flex-wrap:wrap; border-bottom:2px solid var(--c-accento); }
+.card { min-width:0; overflow-wrap:anywhere; }
+a.card { border-color:var(--c-bordo-forte); }
+a.card:hover { box-shadow:var(--e-1); }
+.porte-grandi { gap:var(--sp-3); }
+.porte-grandi a.porta { border-top:3px solid var(--c-accento); min-height:112px; }
+.porte-grandi a.porta strong { font:700 21px/1.2 var(--f-serif); color:var(--c-testo); }
+.porte-grandi a.porta svg { width:28px; height:28px; }
+.porte-grandi a.porta-prima { border-color:var(--c-bordo-forte); border-top-color:var(--c-accento); }
+.numero,.dato-grande,.tv-num,.variante .costo,.fase b { font-family:var(--f-sans); font-variant-numeric:lining-nums tabular-nums; letter-spacing:-.035em; }
+.kpi { border-top:2px solid var(--c-bordo-forte); }
+.indicatore { gap:10px; }
+.indicatore .fonte { border-top:1px solid var(--c-bordo); padding-top:8px; }
+.sparkline { height:60px; }
+.sparkline path { stroke-width:2.5; }
+.valori .traccia,.robustezza,.fase .traccia,.classifica .barra { outline:1px solid var(--g-zero); }
+.punti span,.sv i::after { color:var(--c-superficie); }
+.punti span:not(.p):not(.n) { color:var(--c-testo); }
+.chip { border-color:currentColor; border-radius:var(--r-s); padding:4px 8px; white-space:normal; }
+.badge { min-height:44px; padding:6px 9px; }
+.badge::before { inset:0; }
+.btn,.filtri button,.segmenti button { border-radius:var(--r-m); }
+.btn { padding-block:8px; }
+.btn:disabled { cursor:not-allowed; }
+.avviso { padding:16px; border-radius:0 var(--r-m) var(--r-m) 0; }
+.tabella th { background:var(--c-superficie-2); padding:12px 8px; }
+.tabella td { padding:12px 8px; }
+.tabella tbody tr:nth-child(even) { background:var(--c-superficie-2); }
+.tabella a.riga { text-decoration:underline; text-underline-offset:3px; }
+.tabella-box { max-width:100%; }
+.mini-codici a,.mappa-vai,.indice ol a,.interv-azioni .btn,.piatto details summary,.cursore input,.cifra,.mappa-centro { min-height:44px; }
+.mappa-vai,.nodo { border-color:var(--c-bordo-forte); }
+.nodo.lontano,.impara-arrivo,.tv-passi li.tv-arrivo { opacity:1; }
+.q-perche,.q-come,.q-cosa,.q-chi { --q:var(--c-accento); --q-tenue:var(--c-superficie); }
+.q-ind li { background:var(--c-superficie-2); }
+.q-ind.griglia li,.q-lista-chi li { border-left-color:var(--c-bordo-forte); }
+.piede { border-top:2px solid var(--c-accento); }
+:focus-visible,#contenuto:focus-visible,.mappa-scheda h3:focus-visible { outline:3px solid var(--c-accento); outline-offset:3px; }
+@media (min-width:1100px) { .porte-grandi { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+@media (min-width:900px) and (max-width:1100px) { .nav-princ a { padding-inline:6px; } .testata-in { gap:8px; } .servizi { gap:4px; } .cerca kbd { display:none; } }
+@media (max-width:599px) { .sezione { margin-top:32px; } .card { padding:16px; } .missione { padding:0; } .indicatore { gap:8px; } .nav-basso svg { width:21px; height:21px; } .cerca-campo input { min-width:0; } .lenti-griglia { grid-template-columns:minmax(0,1fr); } .popover { max-width:min(320px,calc(100vw - 32px)); } }
+@media (max-width:359px) { .g2 { grid-template-columns:minmax(0,1fr); } .nav-basso a { font-size:11px; } }
+@media (prefers-reduced-motion:reduce) { * { transition:none!important; animation:none!important; scroll-behavior:auto!important; } }
+
+/* GovernAI 3.0 — proposta CSS conservativa */
+:root { --c-sfondo:#F5F4F0; --c-superficie:#FFFFFF; --c-superficie-2:#E8E6E0; --c-testo:#20211F; --c-testo-2:#595D59; --c-accento:#20211F; --c-accento-hover:#393C38; --c-accento-tenue:#E8E6E0; --c-su-accento:#FFFFFF; --c-firma:#806443; --c-bordo:#CBC8C0; --c-bordo-forte:#73766F; --g-serie:#20211F; }
+@media (prefers-color-scheme:dark) { :root:not([data-tema="chiaro"]) { --c-sfondo:#141615; --c-superficie:#1E211F; --c-superficie-2:#292D2A; --c-testo:#F2F1ED; --c-testo-2:#B6BBB6; --c-accento:#F2F1ED; --c-accento-hover:#FFFFFF; --c-accento-tenue:#292D2A; --c-su-accento:#141615; --c-firma:#C9AD85; --c-bordo:#454B46; --c-bordo-forte:#929A93; --g-serie:#F2F1ED; } }
+:root[data-tema="scuro"] { --c-sfondo:#141615; --c-superficie:#1E211F; --c-superficie-2:#292D2A; --c-testo:#F2F1ED; --c-testo-2:#B6BBB6; --c-accento:#F2F1ED; --c-accento-hover:#FFFFFF; --c-accento-tenue:#292D2A; --c-su-accento:#141615; --c-firma:#C9AD85; --c-bordo:#454B46; --c-bordo-forte:#929A93; --g-serie:#F2F1ED; }
+.testata,.sezione-testa,.piede { border-bottom-color:var(--c-bordo); border-top-color:var(--c-bordo); }
+.marchio svg { color:var(--c-firma); }
+.nav-princ a[aria-current="page"] { box-shadow:inset 0 -3px var(--c-firma); }
+a.card { border-color:var(--c-bordo); }
+a.card:hover { border-color:var(--c-bordo-forte); }
+.porte-grandi a.porta { border-top:1px solid var(--c-bordo); }
+.porte-grandi a.porta strong { font-family:var(--f-sans); }
+.porte-grandi a.porta-prima { border:2px solid var(--c-firma); background:var(--c-accento-tenue); }
+.numero,.dato-grande,.tv-num,.variante .costo,.fase b { letter-spacing:normal; }
+.kpi { border-top:1px solid var(--c-bordo); }
+
+/* Correzioni dopo il collaudo (7 dicembre 2026) */
+/* Le quattro porte in 4 colonne solo su schermi larghi: tra 1100 e 1500 px il testo andava a capo a metà parola */
+@media (min-width:1100px) and (max-width:1499px) { .porte-grandi { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+/* Badge di nuovo compatti: l'area da toccare resta grande grazie al ::before invisibile, come prima */
+.badge { min-height:0; padding:3px 7px; }
+.badge::before { inset:-9px -2px; }
