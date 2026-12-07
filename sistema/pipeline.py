@@ -188,6 +188,10 @@ def main() -> int:
     (STATO / "allerte.json").write_text(json.dumps([r["id"] for r in allerte]), encoding="utf-8")
     nuove_allerte = [r for r in allerte if r["id"] not in prec_allerte]
 
+    # 3a. doppio controllo: stesso dato dalla fonte originale (Istat, BCE) e registro delle revisioni
+    ok, msg = esegui(["doppio_controllo.py"], QUI, timeout=900)
+    log.append(msg if ok else f"ATTENZIONE doppio controllo: {msg}")
+
     # 3b. apprendimento: obiettivi raggiunti o mancati, calibrazione delle previsioni
     if (RADICE / "apprendimento" / "obiettivi.yaml").exists():
         esegui(["aggiorna_obi.py"], RADICE / "apprendimento")  # serie degli obiettivi derivate dai dati del giorno

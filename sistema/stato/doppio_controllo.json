@@ -1,0 +1,780 @@
+{
+ "aggiornato": "2026-12-07",
+ "indicatori": {
+  "inflazione": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 3,
+    "revisioni": [],
+    "n": 0,
+    "al_rialzo": 0,
+    "al_ribasso": 0
+   },
+   "indipendente": {
+    "ente": "Banca d'Italia",
+    "nome": "Indagine sulle aspettative di inflazione e crescita delle imprese",
+    "link": "https://www.bancaditalia.it/pubblicazioni/indagine-inflazione/index.html",
+    "cosa": "Tutte le misure dei prezzi al consumo vengono dall'Istat: non esiste un secondo indice indipendente. Si controlla che l'inflazione che le imprese osservano e si aspettano vada nella stessa direzione."
+   },
+   "originale": {
+    "ente": "Istat",
+    "nome": "Indice armonizzato dei prezzi al consumo (IPCA), variazione annua",
+    "pagina": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0400PRI,1.0/PRI_CONSUMER/DCSP_IPCA1B2025",
+    "edizioni": {},
+    "esito": "confermato",
+    "periodo_fonte": "2026-11",
+    "valore_fonte": 5.6,
+    "differenza": 0.0,
+    "data": "2026-12-07"
+   }
+  },
+  "disoccupazione": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 2,
+    "revisioni": [
+     {
+      "periodo": "2026-09",
+      "da": 6.3,
+      "a": 6.4,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-08",
+      "da": 6.2,
+      "a": 6.3,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-06",
+      "da": 6.1,
+      "a": 6.2,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-05",
+      "da": 5.6,
+      "a": 5.7,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-03",
+      "da": 5.6,
+      "a": 5.7,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-02",
+      "da": 5.6,
+      "a": 5.7,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2025-10",
+      "da": 5.8,
+      "a": 5.7,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2022-08",
+      "da": 8.2,
+      "a": 8.1,
+      "versione": "2026-12-03"
+     }
+    ],
+    "n": 8,
+    "al_rialzo": 6,
+    "al_ribasso": 2
+   },
+   "indipendente": {
+    "ente": "INPS",
+    "nome": "Osservatorio sul mercato del lavoro (assunzioni, cessazioni e saldo dei rapporti di lavoro privati)",
+    "link": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/report-cartaceo.html",
+    "cosa": "I contratti registrati all'INPS sono dati amministrativi, non un'indagine: il saldo tra assunzioni e cessazioni deve andare nella stessa direzione dell'occupazione. Esce con circa tre mesi di ritardo."
+   },
+   "originale": {
+    "ente": "Istat",
+    "nome": "Tasso di disoccupazione 15-74 anni, dati mensili destagionalizzati",
+    "pagina": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0500LAB,1.0/LAB_OFFER/LAB_OFF_UNEMPLOY/DCCV_TAXDISOCCUMENS1",
+    "edizioni": {
+     "2026-02": {
+      "prima": 5.335,
+      "prima_edizione": "2026-04-01",
+      "oggi": 5.653,
+      "edizioni": 9
+     },
+     "2026-03": {
+      "prima": 5.209,
+      "prima_edizione": "2026-04-30",
+      "oggi": 5.652,
+      "edizioni": 8
+     },
+     "2026-04": {
+      "prima": 5.12,
+      "prima_edizione": "2026-05-29",
+      "oggi": 5.694,
+      "edizioni": 7
+     },
+     "2026-05": {
+      "prima": 5.002,
+      "prima_edizione": "2026-07-02",
+      "oggi": 5.656,
+      "edizioni": 6
+     },
+     "2026-06": {
+      "prima": 5.676,
+      "prima_edizione": "2026-07-30",
+      "oggi": 6.153,
+      "edizioni": 5
+     },
+     "2026-07": {
+      "prima": 5.778,
+      "prima_edizione": "2026-09-01",
+      "oggi": 6.148,
+      "edizioni": 4
+     },
+     "2026-08": {
+      "prima": 6.151,
+      "prima_edizione": "2026-10-01",
+      "oggi": 6.347,
+      "edizioni": 3
+     },
+     "2026-09": {
+      "prima": 6.261,
+      "prima_edizione": "2026-10-29",
+      "oggi": 6.383,
+      "edizioni": 2
+     }
+    },
+    "esito": "confermato",
+    "periodo_fonte": "2026-10",
+    "valore_fonte": 6.452,
+    "differenza": -0.048,
+    "data": "2026-12-07"
+   }
+  },
+  "disoccupazione_giovani": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 2,
+    "revisioni": [
+     {
+      "periodo": "2026-09",
+      "da": 19.9,
+      "a": 21.0,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-08",
+      "da": 20.3,
+      "a": 21.4,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-07",
+      "da": 19.8,
+      "a": 20.7,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-06",
+      "da": 19.6,
+      "a": 20.2,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-05",
+      "da": 17.9,
+      "a": 18.3,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-04",
+      "da": 18.2,
+      "a": 18.5,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-03",
+      "da": 19.0,
+      "a": 19.2,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2026-02",
+      "da": 18.1,
+      "a": 18.2,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2025-11",
+      "da": 19.0,
+      "a": 18.9,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2025-10",
+      "da": 19.8,
+      "a": 19.1,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2025-09",
+      "da": 20.5,
+      "a": 20.6,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2025-06",
+      "da": 20.1,
+      "a": 20.2,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2025-05",
+      "da": 21.6,
+      "a": 21.7,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2025-03",
+      "da": 20.8,
+      "a": 20.9,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2024-10",
+      "da": 18.8,
+      "a": 18.7,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2024-09",
+      "da": 18.6,
+      "a": 18.5,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2023-08",
+      "da": 23.4,
+      "a": 23.5,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2022-08",
+      "da": 22.6,
+      "a": 22.5,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2022-06",
+      "da": 23.3,
+      "a": 23.4,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2022-05",
+      "da": 22.2,
+      "a": 22.1,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2022-01",
+      "da": 25.5,
+      "a": 25.4,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2021-01",
+      "da": 32.3,
+      "a": 32.4,
+      "versione": "2026-12-03"
+     }
+    ],
+    "n": 22,
+    "al_rialzo": 15,
+    "al_ribasso": 7
+   },
+   "indipendente": {
+    "ente": "INPS",
+    "nome": "Osservatorio sul mercato del lavoro (assunzioni per età)",
+    "link": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/report-cartaceo.html",
+    "cosa": "Il dato mensile dei giovani viene da un campione piccolo e oscilla molto: si confronta la direzione su più mesi con le posizioni di lavoro dei giovani nei dati amministrativi."
+   },
+   "originale": {
+    "ente": "Istat",
+    "nome": "Tasso di disoccupazione 15-24 anni, dati mensili destagionalizzati",
+    "pagina": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0500LAB,1.0/LAB_OFFER/LAB_OFF_UNEMPLOY/DCCV_TAXDISOCCUMENS1",
+    "edizioni": {
+     "2026-02": {
+      "prima": 17.553,
+      "prima_edizione": "2026-04-01",
+      "oggi": 18.228,
+      "edizioni": 9
+     },
+     "2026-03": {
+      "prima": 18.142,
+      "prima_edizione": "2026-04-30",
+      "oggi": 19.238,
+      "edizioni": 8
+     },
+     "2026-04": {
+      "prima": 16.884,
+      "prima_edizione": "2026-05-29",
+      "oggi": 18.49,
+      "edizioni": 7
+     },
+     "2026-05": {
+      "prima": 15.133,
+      "prima_edizione": "2026-07-02",
+      "oggi": 18.251,
+      "edizioni": 6
+     },
+     "2026-06": {
+      "prima": 18.384,
+      "prima_edizione": "2026-07-30",
+      "oggi": 20.154,
+      "edizioni": 5
+     },
+     "2026-07": {
+      "prima": 18.865,
+      "prima_edizione": "2026-09-01",
+      "oggi": 20.651,
+      "edizioni": 4
+     },
+     "2026-08": {
+      "prima": 20.268,
+      "prima_edizione": "2026-10-01",
+      "oggi": 21.358,
+      "edizioni": 3
+     },
+     "2026-09": {
+      "prima": 19.948,
+      "prima_edizione": "2026-10-29",
+      "oggi": 20.971,
+      "edizioni": 2
+     }
+    },
+    "esito": "confermato",
+    "periodo_fonte": "2026-10",
+    "valore_fonte": 21.806,
+    "differenza": 0.006,
+    "data": "2026-12-07"
+   }
+  },
+  "rendimento_btp": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 2,
+    "revisioni": [],
+    "n": 0,
+    "al_rialzo": 0,
+    "al_ribasso": 0
+   },
+   "indipendente": {
+    "ente": "Ministero dell'Economia, Dipartimento del Tesoro",
+    "nome": "Risultati delle aste dei BTP decennali",
+    "link": "https://www.dt.mef.gov.it/it/debito_pubblico/emissioni_titoli_di_stato_interni/risultati_aste/",
+    "cosa": "Il rendimento pagato davvero all'asta deve andare nella stessa direzione del rendimento medio di mercato."
+   },
+   "originale": {
+    "ente": "Banca centrale europea",
+    "nome": "Rendimento dei titoli di Stato a lungo termine (criterio di convergenza), Italia",
+    "pagina": "https://data.ecb.europa.eu/data/datasets/IRS/IRS.M.IT.L.L40.CI.0000.EUR.N.Z",
+    "esito": "confermato",
+    "periodo_fonte": "2026-10",
+    "valore_fonte": 4.68,
+    "differenza": 0.0,
+    "data": "2026-12-07"
+   }
+  },
+  "spread": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 2,
+    "revisioni": [],
+    "n": 0,
+    "al_rialzo": 0,
+    "al_ribasso": 0
+   },
+   "indipendente": {
+    "ente": "Ministero dell'Economia, Dipartimento del Tesoro",
+    "nome": "Risultati delle aste dei BTP decennali",
+    "link": "https://www.dt.mef.gov.it/it/debito_pubblico/emissioni_titoli_di_stato_interni/risultati_aste/",
+    "cosa": "Se lo spread sale, il rendimento alle aste dei BTP deve salire anche lui."
+   },
+   "originale": {
+    "ente": "Banca centrale europea",
+    "nome": "Differenza tra i rendimenti a lungo termine di Italia e Germania",
+    "pagina": "https://data.ecb.europa.eu/data/datasets/IRS",
+    "esito": "confermato",
+    "periodo_fonte": "2026-10",
+    "valore_fonte": 126.4,
+    "differenza": -0.0,
+    "data": "2026-12-07"
+   }
+  },
+  "pil_trimestrale": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 2,
+    "revisioni": [
+     {
+      "periodo": "2026-Q3",
+      "da": 0.0,
+      "a": 0.1,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2025-Q3",
+      "da": 0.3,
+      "a": 0.2,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2024-Q1",
+      "da": 0.1,
+      "a": 0.2,
+      "versione": "2026-12-03"
+     },
+     {
+      "periodo": "2022-Q4",
+      "da": -0.2,
+      "a": -0.3,
+      "versione": "2026-12-03"
+     }
+    ],
+    "n": 4,
+    "al_rialzo": 2,
+    "al_ribasso": 2
+   },
+   "indipendente": {
+    "ente": "Banca d'Italia",
+    "nome": "Bollettino economico (valutazione della Banca d'Italia sul trimestre)",
+    "link": "https://www.bancaditalia.it/pubblicazioni/bollettino-economico/index.html",
+    "cosa": "La Banca d'Italia stima il PIL con modelli e indicatori propri: la sua lettura del trimestre deve andare nella stessa direzione."
+   },
+   "originale": {
+    "ente": "Istat",
+    "nome": "PIL in volume, variazione sul trimestre precedente, dati destagionalizzati",
+    "pagina": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0300NAT,1.0/NAT_QUARTERLY",
+    "edizioni": {
+     "2024-Q4": {
+      "prima": -0.015,
+      "prima_edizione": "2025-01",
+      "oggi": 0.088,
+      "edizioni": 18
+     },
+     "2025-Q1": {
+      "prima": 0.26,
+      "prima_edizione": "2025-04",
+      "oggi": 0.353,
+      "edizioni": 16
+     },
+     "2025-Q2": {
+      "prima": -0.067,
+      "prima_edizione": "2025-07",
+      "oggi": 0.009,
+      "edizioni": 14
+     },
+     "2025-Q3": {
+      "prima": -0.042,
+      "prima_edizione": "2025-10",
+      "oggi": 0.235,
+      "edizioni": 11
+     },
+     "2025-Q4": {
+      "prima": 0.326,
+      "prima_edizione": "2026-01",
+      "oggi": 0.345,
+      "edizioni": 9
+     },
+     "2026-Q1": {
+      "prima": 0.165,
+      "prima_edizione": "2026-04",
+      "oggi": 0.345,
+      "edizioni": 7
+     },
+     "2026-Q2": {
+      "prima": 0.192,
+      "prima_edizione": "2026-07",
+      "oggi": 0.185,
+      "edizioni": 5
+     },
+     "2026-Q3": {
+      "prima": 0.017,
+      "prima_edizione": "2026-10",
+      "oggi": 0.068,
+      "edizioni": 2
+     }
+    },
+    "esito": "confermato",
+    "periodo_fonte": "2026-Q3",
+    "valore_fonte": 0.068,
+    "differenza": -0.032,
+    "data": "2026-12-07"
+   }
+  },
+  "debito_trimestrale": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 1,
+    "revisioni": [],
+    "n": 0,
+    "al_rialzo": 0,
+    "al_ribasso": 0
+   },
+   "indipendente": {
+    "ente": "Banca d'Italia",
+    "nome": "Debito e fabbisogno delle Amministrazioni pubbliche (mensile)",
+    "link": "https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/index.html",
+    "cosa": "Il debito lo calcola la Banca d'Italia: il dato mensile in euro deve andare nella stessa direzione del rapporto trimestrale."
+   }
+  },
+  "produzione_industriale": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 2,
+    "revisioni": [
+     {
+      "periodo": "2026-08",
+      "da": 92.8,
+      "a": 93.0,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2026-07",
+      "da": 94.0,
+      "a": 94.1,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2026-05",
+      "da": 94.3,
+      "a": 94.4,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2025-09",
+      "da": 94.4,
+      "a": 94.2,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2025-07",
+      "da": 94.2,
+      "a": 94.3,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2025-06",
+      "da": 93.9,
+      "a": 94.0,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2025-05",
+      "da": 93.3,
+      "a": 93.4,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2025-04",
+      "da": 93.7,
+      "a": 93.8,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2024-09",
+      "da": 93.1,
+      "a": 93.0,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2024-07",
+      "da": 93.2,
+      "a": 93.3,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2024-03",
+      "da": 95.1,
+      "a": 95.2,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2022-09",
+      "da": 99.7,
+      "a": 99.6,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2022-06",
+      "da": 99.0,
+      "a": 99.1,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2021-10",
+      "da": 100.2,
+      "a": 100.1,
+      "versione": "2026-11-11"
+     },
+     {
+      "periodo": "2021-05",
+      "da": 98.1,
+      "a": 98.2,
+      "versione": "2026-11-11"
+     }
+    ],
+    "n": 15,
+    "al_rialzo": 11,
+    "al_ribasso": 4
+   },
+   "indipendente": {
+    "ente": "Terna",
+    "nome": "Rapporto mensile sul sistema elettrico: consumi elettrici industriali (IMCEI)",
+    "link": "https://www.terna.it/it/sistema-elettrico/dispacciamento/dati-esercizio/rapporto-mensile",
+    "cosa": "L'elettricità usata dalle imprese industriali è misurata dai contatori: deve andare nella stessa direzione della produzione."
+   },
+   "originale": {
+    "ente": "Istat",
+    "nome": "Indice della produzione industriale (base 2021), totale industria, destagionalizzato",
+    "pagina": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0600IND,1.0/IND_PRODUCTION",
+    "edizioni": {},
+    "esito": "confermato",
+    "periodo_fonte": "2026-09",
+    "valore_fonte": 94.1,
+    "differenza": 0.0,
+    "data": "2026-12-07"
+   }
+  },
+  "fiducia_consumatori": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 2,
+    "revisioni": [
+     {
+      "periodo": "2026-10",
+      "da": -23.3,
+      "a": -23.2,
+      "versione": "2026-11-28"
+     },
+     {
+      "periodo": "2024-05",
+      "da": -18.5,
+      "a": -18.4,
+      "versione": "2026-11-28"
+     },
+     {
+      "periodo": "2023-10",
+      "da": -19.8,
+      "a": -19.7,
+      "versione": "2026-11-28"
+     },
+     {
+      "periodo": "2022-08",
+      "da": -24.6,
+      "a": -24.5,
+      "versione": "2026-11-28"
+     },
+     {
+      "periodo": "2022-02",
+      "da": -11.0,
+      "a": -11.1,
+      "versione": "2026-11-28"
+     }
+    ],
+    "n": 5,
+    "al_rialzo": 4,
+    "al_ribasso": 1
+   },
+   "indipendente": {
+    "nome": "Nessuna fonte indipendente",
+    "cosa": "La fiducia dei consumatori è un'indagine unica, fatta dall'Istat per la Commissione europea: non esiste una seconda misura."
+   }
+  },
+  "debito_annuo": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 1,
+    "revisioni": [],
+    "n": 0,
+    "al_rialzo": 0,
+    "al_ribasso": 0
+   },
+   "indipendente": {
+    "ente": "Banca d'Italia",
+    "nome": "Debito e fabbisogno delle Amministrazioni pubbliche",
+    "link": "https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/index.html",
+    "cosa": "Il debito di fine anno in euro, calcolato dalla Banca d'Italia, deve corrispondere a quello notificato all'Europa."
+   }
+  },
+  "deficit_annuo": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 1,
+    "revisioni": [],
+    "n": 0,
+    "al_rialzo": 0,
+    "al_ribasso": 0
+   },
+   "indipendente": {
+    "ente": "Ministero dell'Economia e delle finanze",
+    "nome": "Fabbisogno del settore statale (comunicato mensile, conti di cassa)",
+    "link": "https://www.mef.gov.it/ufficio-stampa/comunicati/2026/Mef-a-novembre-fabbisogno-di-14-miliardi",
+    "cosa": "Il fabbisogno di cassa si misura in un altro modo rispetto al deficit di competenza: deve andare nella stessa direzione."
+   }
+  },
+  "interessi": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 1,
+    "revisioni": [],
+    "n": 0,
+    "al_rialzo": 0,
+    "al_ribasso": 0
+   },
+   "indipendente": {
+    "ente": "Ufficio parlamentare di bilancio",
+    "nome": "Rapporti sulla politica di bilancio",
+    "link": "https://www.upbilancio.it/",
+    "cosa": "L'UPB stima la spesa per interessi in modo indipendente dal Governo: la sua stima deve essere vicina."
+   }
+  },
+  "neet": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 1,
+    "revisioni": [],
+    "n": 0,
+    "al_rialzo": 0,
+    "al_ribasso": 0
+   },
+   "indipendente": {
+    "nome": "Nessuna fonte indipendente annuale",
+    "cosa": "La quota di giovani che non studiano e non lavorano viene solo dall'indagine sulle forze di lavoro."
+   }
+  },
+  "fecondita": {
+   "registro": {
+    "dal": "2026-11-07",
+    "versioni": 2,
+    "revisioni": [],
+    "n": 0,
+    "al_rialzo": 0,
+    "al_ribasso": 0
+   },
+   "indipendente": {
+    "ente": "Ministero della Salute",
+    "nome": "Certificato di assistenza al parto (CeDAP)",
+    "link": "https://www.salute.gov.it/new/it/news-e-media/notizie/salute-della-donna-salute-del-bambino/rapporto-sulle-nascite-italia-i-dati-del/",
+    "cosa": "Il numero di parti registrati negli ospedali deve andare nella stessa direzione delle nascite stimate dall'Istat."
+   }
+  }
+ },
+ "riepilogo": {
+  "confermato": 7
+ },
+ "revisioni_totali": 54
+}

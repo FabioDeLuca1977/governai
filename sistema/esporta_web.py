@@ -599,7 +599,11 @@ def main() -> int:
     ind = json.loads(leggi(QUI / "stato" / "indicatori.json") or "[]")
     cat_fonti = catalogo_fonti()
     registro = {x["nome"]: x for x in cat_fonti["serie"]}
+    dc = json.loads(leggi(QUI / "stato" / "doppio_controllo.json") or "{}")
     for i, cfg in zip(ind, conf.get("indicatori", [])):
+        c = (dc.get("indicatori") or {}).get(i.get("id"))
+        if c:
+            i["controllo"] = {**c, "aggiornato": dc.get("aggiornato")}
         r = registro.get(cfg.get("serie") or "00c_rendimenti_decennali", {})
         i["fonte"] = {k: r.get(k, "") for k in ("fonte", "url", "aggiornato", "scaricato", "file")}
         d = pipeline.serie_indicatore(cfg)

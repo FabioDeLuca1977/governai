@@ -1,0 +1,165 @@
+# Doppio controllo degli indicatori quotidiani (benchmark/fonti_dati_autorevoli.md)
+#
+# Ogni indicatore del cruscotto viene da Eurostat. Qui si dichiarano due controlli in più:
+#
+# 1. fonte_originale: lo stesso numero scaricato da chi lo produce (Istat, BCE).
+#    Controlla che il dato sia arrivato giusto: stesso periodo, stesso valore.
+#    Lo fa ogni giorno sistema/doppio_controllo.py, senza intervento umano.
+#    Non è un controllo indipendente: il metodo è lo stesso.
+#
+# 2. indipendente: una misura raccolta in un altro modo (dati amministrativi, di mercato,
+#    un'altra istituzione). Il livello si misura in modo diverso, quindi si confronta la DIREZIONE.
+#    Queste fonti non hanno un servizio di download stabile: il controllo lo fa il livello AI
+#    nella revisione del lunedì (sistema/istruzioni_claude.md) e lo scrive in «ultimo_controllo».
+#    Esiti ammessi: concorda, diverge (con spiegazione), non_disponibile.
+#
+# Tolleranza della fonte originale: differenza massima accettata, nell'unità dell'indicatore.
+
+indicatori:
+  inflazione:
+    fonte_originale:
+      ente: Istat
+      nome: "Indice armonizzato dei prezzi al consumo (IPCA), variazione annua"
+      tipo: istat
+      flusso: "168_761"
+      filtro: {DATA_TYPE: "87", MEASURE: "7", ECOICOP_2: "00"}
+      tolleranza: 0.05
+      pagina: https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0400PRI,1.0/PRI_CONSUMER/DCSP_IPCA1B2025
+    indipendente:
+      ente: Banca d'Italia
+      nome: "Indagine sulle aspettative di inflazione e crescita delle imprese"
+      link: https://www.bancaditalia.it/pubblicazioni/indagine-inflazione/index.html
+      cosa: "Tutte le misure dei prezzi al consumo vengono dall'Istat: non esiste un secondo indice indipendente. Si controlla che l'inflazione che le imprese osservano e si aspettano vada nella stessa direzione."
+
+  disoccupazione:
+    fonte_originale:
+      ente: Istat
+      nome: "Tasso di disoccupazione 15-74 anni, dati mensili destagionalizzati"
+      tipo: istat
+      flusso: "151_874"
+      filtro: {DATA_TYPE: UNEM_R, ADJUSTMENT: "Y", SEX: "9", AGE: Y15-74}
+      tolleranza: 0.05
+      pagina: https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0500LAB,1.0/LAB_OFFER/LAB_OFF_UNEMPLOY/DCCV_TAXDISOCCUMENS1
+    indipendente:
+      ente: INPS
+      nome: "Osservatorio sul mercato del lavoro (assunzioni, cessazioni e saldo dei rapporti di lavoro privati)"
+      link: https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/report-cartaceo.html
+      cosa: "I contratti registrati all'INPS sono dati amministrativi, non un'indagine: il saldo tra assunzioni e cessazioni deve andare nella stessa direzione dell'occupazione. Esce con circa tre mesi di ritardo."
+
+  disoccupazione_giovani:
+    fonte_originale:
+      ente: Istat
+      nome: "Tasso di disoccupazione 15-24 anni, dati mensili destagionalizzati"
+      tipo: istat
+      flusso: "151_874"
+      filtro: {DATA_TYPE: UNEM_R, ADJUSTMENT: "Y", SEX: "9", AGE: Y15-24}
+      tolleranza: 0.05
+      pagina: https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0500LAB,1.0/LAB_OFFER/LAB_OFF_UNEMPLOY/DCCV_TAXDISOCCUMENS1
+    indipendente:
+      ente: INPS
+      nome: "Osservatorio sul mercato del lavoro (assunzioni per età)"
+      link: https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/report-cartaceo.html
+      cosa: "Il dato mensile dei giovani viene da un campione piccolo e oscilla molto: si confronta la direzione su più mesi con le posizioni di lavoro dei giovani nei dati amministrativi."
+
+  rendimento_btp:
+    fonte_originale:
+      ente: Banca centrale europea
+      nome: "Rendimento dei titoli di Stato a lungo termine (criterio di convergenza), Italia"
+      tipo: bce
+      serie: IRS/M.IT.L.L40.CI.0000.EUR.N.Z
+      tolleranza: 0.0051
+      pagina: https://data.ecb.europa.eu/data/datasets/IRS/IRS.M.IT.L.L40.CI.0000.EUR.N.Z
+    indipendente:
+      ente: "Ministero dell'Economia, Dipartimento del Tesoro"
+      nome: "Risultati delle aste dei BTP decennali"
+      link: https://www.dt.mef.gov.it/it/debito_pubblico/emissioni_titoli_di_stato_interni/risultati_aste/
+      cosa: "Il rendimento pagato davvero all'asta deve andare nella stessa direzione del rendimento medio di mercato."
+
+  spread:
+    fonte_originale:
+      ente: Banca centrale europea
+      nome: "Differenza tra i rendimenti a lungo termine di Italia e Germania"
+      tipo: bce_spread
+      serie: [IRS/M.IT.L.L40.CI.0000.EUR.N.Z, IRS/M.DE.L.L40.CI.0000.EUR.N.Z]
+      tolleranza: 0.6
+      pagina: https://data.ecb.europa.eu/data/datasets/IRS
+    indipendente:
+      ente: "Ministero dell'Economia, Dipartimento del Tesoro"
+      nome: "Risultati delle aste dei BTP decennali"
+      link: https://www.dt.mef.gov.it/it/debito_pubblico/emissioni_titoli_di_stato_interni/risultati_aste/
+      cosa: "Se lo spread sale, il rendimento alle aste dei BTP deve salire anche lui."
+
+  pil_trimestrale:
+    fonte_originale:
+      ente: Istat
+      nome: "PIL in volume, variazione sul trimestre precedente, dati destagionalizzati"
+      tipo: istat
+      flusso: "163_156"
+      filtro: {DATA_TYPE_AGGR: B1GQ_B_W2_S1, VALUATION: G1, ADJUSTMENT: "Y"}
+      tolleranza: 0.05
+      pagina: https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0300NAT,1.0/NAT_QUARTERLY
+    indipendente:
+      ente: Banca d'Italia
+      nome: "Bollettino economico (valutazione della Banca d'Italia sul trimestre)"
+      link: https://www.bancaditalia.it/pubblicazioni/bollettino-economico/index.html
+      cosa: "La Banca d'Italia stima il PIL con modelli e indicatori propri: la sua lettura del trimestre deve andare nella stessa direzione."
+
+  debito_trimestrale:
+    indipendente:
+      ente: Banca d'Italia
+      nome: "Debito e fabbisogno delle Amministrazioni pubbliche (mensile)"
+      link: https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/index.html
+      cosa: "Il debito lo calcola la Banca d'Italia: il dato mensile in euro deve andare nella stessa direzione del rapporto trimestrale."
+
+  produzione_industriale:
+    fonte_originale:
+      ente: Istat
+      nome: "Indice della produzione industriale (base 2021), totale industria, destagionalizzato"
+      tipo: istat
+      flusso: "115_333_DF_DCSC_INDXPRODIND_1_6"
+      filtro: {DATA_TYPE: IND_PROD_21, ADJUSTMENT: "Y", ECON_ACTIVITY_NACE_2007: "0020"}
+      tolleranza: 0.05
+      pagina: https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0600IND,1.0/IND_PRODUCTION
+    indipendente:
+      ente: Terna
+      nome: "Rapporto mensile sul sistema elettrico: consumi elettrici industriali (IMCEI)"
+      link: https://www.terna.it/it/sistema-elettrico/dispacciamento/dati-esercizio/rapporto-mensile
+      cosa: "L'elettricità usata dalle imprese industriali è misurata dai contatori: deve andare nella stessa direzione della produzione."
+
+  fiducia_consumatori:
+    indipendente:
+      nome: "Nessuna fonte indipendente"
+      cosa: "La fiducia dei consumatori è un'indagine unica, fatta dall'Istat per la Commissione europea: non esiste una seconda misura."
+
+  debito_annuo:
+    indipendente:
+      ente: Banca d'Italia
+      nome: "Debito e fabbisogno delle Amministrazioni pubbliche"
+      link: https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/index.html
+      cosa: "Il debito di fine anno in euro, calcolato dalla Banca d'Italia, deve corrispondere a quello notificato all'Europa."
+
+  deficit_annuo:
+    indipendente:
+      ente: "Ministero dell'Economia e delle finanze"
+      nome: "Fabbisogno del settore statale (comunicato mensile, conti di cassa)"
+      link: https://www.mef.gov.it/ufficio-stampa/comunicati/2026/Mef-a-novembre-fabbisogno-di-14-miliardi
+      cosa: "Il fabbisogno di cassa si misura in un altro modo rispetto al deficit di competenza: deve andare nella stessa direzione."
+
+  interessi:
+    indipendente:
+      ente: Ufficio parlamentare di bilancio
+      nome: "Rapporti sulla politica di bilancio"
+      link: https://www.upbilancio.it/
+      cosa: "L'UPB stima la spesa per interessi in modo indipendente dal Governo: la sua stima deve essere vicina."
+
+  neet:
+    indipendente:
+      nome: "Nessuna fonte indipendente annuale"
+      cosa: "La quota di giovani che non studiano e non lavorano viene solo dall'indagine sulle forze di lavoro."
+
+  fecondita:
+    indipendente:
+      ente: Ministero della Salute
+      nome: "Certificato di assistenza al parto (CeDAP)"
+      link: https://www.salute.gov.it/new/it/news-e-media/notizie/salute-della-donna-salute-del-bambino/rapporto-sulle-nascite-italia-i-dati-del/
+      cosa: "Il numero di parti registrati negli ospedali deve andare nella stessa direzione delle nascite stimate dall'Istat."

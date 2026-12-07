@@ -121,6 +121,7 @@
       if (b === "storia") return ["storia/decisioni_1977_2026.csv", "storia/periodi.yaml"];
       if (b === "governi" || b === "verifica") return ["storia/governi_confronto.csv", "storia/legislature_confronto.csv", "storia/punti_di_vista.csv", "storia/punti_di_vista_ambiti.csv"];
       if (b === "fonti") return ["sistema/stato/fonti.json", "sistema/stato/ultima_sentinella.json"];
+      if (b === "controllo") return ["sistema/doppio_controllo.yaml", "sistema/stato/doppio_controllo.json"];
       return [];
     }
     if (a === "controlli" && b === "integrita") return ["integrita/catena.jsonl"];
@@ -254,6 +255,7 @@
       <div class="sinistra"><h3>${esc(nomeInd(i))}</h3><p class="nota" style="margin:0">${esc(periodoBreve(i.periodo))} · ${esc(unitaInd(i))}</p></div>
       <div class="destra"><div class="riga"><span class="numero">${valoreInd(i)}${i.unita.startsWith("%") ? "%" : ""}</span>${badgeInd(i)}</div>${trend(i)}</div>
       ${sparkline(i)}
+      ${rigaControllo(i)}
       <p class="fonte">Fonte: ${i.fonte && i.fonte.url ? ext(i.fonte.url, esc(i.fonte.fonte)) : esc((i.fonte || {}).fonte || "—")}${datiFonte(i.fonte)}${i.fonte && i.fonte.file ? ` · <a href="${esc(RAW + i.fonte.file)}" download>Scarica i dati</a>` : ""}</p>
     </article>`;
   }
@@ -2005,7 +2007,7 @@
 
   // ---------- Dati ----------
   const GRUPPI = [["Prezzi e conti pubblici", ["inflazione", "debito_trimestrale", "debito_annuo", "deficit_annuo", "interessi", "spread", "rendimento_btp"]], ["Lavoro e giovani", ["disoccupazione", "disoccupazione_giovani", "neet"]], ["Crescita", ["pil_trimestrale", "produzione_industriale", "fiducia_consumatori"]], ["Società", ["fecondita"]]];
-  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
+  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
   function datiVista() {
     const ok = (D.indicatori || []).filter((i) => i.stato === "ok");
     const salgono = ALLERTE.map((r) => nomeInd(r.ind).split(" (")[0].toLowerCase()).filter((x, i, a) => x && a.indexOf(x) === i);
@@ -2014,6 +2016,78 @@
       ${ALLERTE.length ? `<div class="griglia g2-d">${ALLERTE.slice(0, 2).map((r) => avvisoAllerta(r, true)).join("")}</div><p><a href="#/dati/allerte">Tutte le allerte ${icona("arrow-right")}</a></p>` : ""}
       ${GRUPPI.map(([nome, ids]) => { const l = ids.map((id) => ok.find((i) => i.id === id)).filter(Boolean); return l.length ? `<section class="sezione"><div class="sezione-testa"><h2>${esc(nome)}</h2></div><div class="indicatori">${l.map(cardIndicatore).join("")}</div></section>` : ""; }).join("")}
       <p class="nota sezione">HICP: indice armonizzato dei prezzi al consumo. PIL: prodotto interno lordo. NEET: giovani che non lavorano, non studiano e non seguono una formazione. Spread IT-DE: differenza di rendimento tra titoli decennali italiani e tedeschi.</p>`;
+  }
+  // ---------- Doppio controllo e registro delle revisioni (sistema/doppio_controllo.py) ----------
+  const presso = (e) => ({ Istat: "all'Istat", "Banca centrale europea": "alla BCE" })[e] || `presso ${e}`;
+  const cifreInd = (i) => (i.id === "fecondita" ? 2 : 1);
+  const dataEd = (e) => (/^\d{4}-\d{2}$/.test(String(e)) ? periodoBreve(e) : dataBreve(e));
+  // le prime stime dichiarate dalla fonte, confrontate con il valore di oggi
+  function primeStime(c) {
+    const ed = Object.entries(((c || {}).originale || {}).edizioni || {});
+    const su = ed.filter(([, x]) => x.oggi - x.prima > 0.0005).length, giu = ed.filter(([, x]) => x.prima - x.oggi > 0.0005).length;
+    const media = ed.length ? ed.reduce((t, [, x]) => t + (x.oggi - x.prima), 0) / ed.length : 0;
+    return { ed, su, giu, media };
+  }
+  function esitoOriginale(o, i) {
+    if (!o) return null;
+    const v = (x) => nf(x, cifreInd(i));
+    return {
+      confermato: ["favorevole", "circle-check", `Stesso valore ${presso(o.ente)}`],
+      diverso: ["critico", "circle-alert", `Valore diverso ${presso(o.ente)}: ${v(o.valore_fonte)} contro ${v(i.valore)}`],
+      in_attesa: ["neutro", "clock", `${o.ente} non ha ancora pubblicato ${periodoBreve(i.periodo)}`],
+      non_raggiungibile: ["attenzione", "wifi-off", `${o.ente} non raggiungibile all'ultimo controllo`],
+    }[o.esito] || ["neutro", "circle-help", o.esito];
+  }
+  function rigaControllo(i) {
+    const c = i.controllo; if (!c) return "";
+    const e = esitoOriginale(c.originale, i), r = c.registro || {};
+    const parti = [];
+    if (e) parti.push(`<span class="cc-${e[0]}">${icona(e[1])}${esc(e[2])}</span>`);
+    if (r.n) parti.push(`${icona("history")}Rivisto ${r.n} ${r.n === 1 ? "volta" : "volte"} dal ${esc(dataBreve(r.dal))}`);
+    if (!parti.length) return "";
+    return `<p class="controllo-riga">${parti.join(" · ")} · <a href="#/dati/controllo#c-${esc(i.id)}" data-ancora>dettagli</a></p>`;
+  }
+  function controlloVista() {
+    const L = (D.indicatori || []).filter((i) => i.stato === "ok" && i.controllo);
+    const conOrig = L.filter((i) => i.controllo.originale), ok = conOrig.filter((i) => i.controllo.originale.esito === "confermato");
+    const diversi = conOrig.filter((i) => i.controllo.originale.esito === "diverso");
+    const tot = L.reduce((t, i) => t + ((i.controllo.registro || {}).n || 0), 0);
+    const agg = (L[0] || {}).controllo ? L[0].controllo.aggiornato : null;
+    const lezioni = L.map((i) => [i, primeStime(i.controllo)]).filter(([, p]) => p.ed.length >= 4 && (p.su >= p.ed.length * 0.75 || p.giu >= p.ed.length * 0.75));
+    const indip = (x) => {
+      if (!x) return `<p class="nota">Nessuna fonte indipendente dichiarata.</p>`;
+      const u = x.ultimo_controllo;
+      return `<p><strong>${esc(x.nome)}</strong>${x.ente ? ` · ${esc(x.ente)}` : ""}${x.link ? ` · ${ext(x.link, "apri la fonte")}` : ""}</p><p class="nota">${esc(x.cosa || "")}</p>
+        ${x.link ? (u ? `<p>${chip(u.esito === "concorda" ? ["favorevole", "circle-check", "Concorda"] : u.esito === "diverge" ? ["attenzione", "triangle-alert", "Diverge"] : ["neutro", "circle-help", "Non disponibile"])} <span class="nota">controllato il ${esc(dataBreve(u.data))}${u.periodo ? `, periodo ${esc(periodoBreve(u.periodo))}` : ""}. ${esc(u.nota || "")}</span>${u.fonte ? ` ${ext(u.fonte, "documento")}` : ""}</p>` : `<p class="nota">${icona("calendar-clock")}Non ancora controllato: lo fa il livello AI nella revisione del lunedì, al massimo 4 indicatori per volta, e lo scrive qui.</p>`) : ""}`;
+    };
+    const scheda = (i) => {
+      const c = i.controllo, o = c.originale, r = c.registro || {}, e = esitoOriginale(o, i), p = primeStime(c), v = (x) => nf(x, cifreInd(i));
+      return `<section class="sezione card cc-scheda" id="c-${esc(i.id)}" aria-labelledby="ct-${esc(i.id)}">
+        <h2 id="ct-${esc(i.id)}">${esc(nomeInd(i))} <small>${v(i.valore)} · ${esc(periodoBreve(i.periodo))}</small></h2>
+        <h3>1. Lo stesso dato da chi lo produce</h3>
+        ${o ? `<p>${chip(e)}</p><p class="nota">${esc(o.nome || "")}${o.pagina ? ` · ${ext(o.pagina, esc(o.ente))}` : ""}${o.data ? ` · controllato il ${esc(dataBreve(o.data))}` : ""}. Controlla che il numero sia arrivato giusto; non è un controllo indipendente, perché il metodo è lo stesso.</p>` : `<p class="nota">Non disponibile in automatico per questo indicatore: il dato arriva solo tramite Eurostat.</p>`}
+        <h3>2. Una misura indipendente</h3>
+        ${indip(c.indipendente)}
+        <h3>3. Revisioni</h3>
+        ${p.ed.length ? `<p class="nota">Prima stima pubblicata ${presso(o.ente)} e valore di oggi, per gli ultimi periodi.</p>
+          <div class="tabella-box"><table class="tabella"><thead><tr><th scope="col">Periodo</th><th scope="col" class="num">Prima stima</th><th scope="col" class="num">Oggi</th><th scope="col" class="num">Differenza</th></tr></thead>
+          <tbody>${p.ed.slice().reverse().map(([per, x]) => { const d = x.oggi - x.prima; return `<tr><td>${esc(periodoBreve(per))}</td><td class="num">${nf(x.prima, 2)}<span class="nota cc-quando">${esc(dataEd(x.prima_edizione))}</span></td><td class="num">${nf(x.oggi, 2)}<span class="nota cc-quando">${x.edizioni} versioni</span></td><td class="num">${d > 0 ? "+" : d < 0 ? "−" : ""}${nf(Math.abs(d), 2)}</td></tr>`; }).join("")}</tbody></table></div>` : ""}
+        ${r.n ? `<p class="nota">Nel dato Eurostat usato dal sito, dal ${esc(dataBreve(r.dal))}: ${r.n} valori rivisti (${r.al_rialzo} al rialzo, ${r.al_ribasso} al ribasso). Gli ultimi:</p>
+          <ul class="elenco">${r.revisioni.slice(0, 5).map((x) => `<li>${esc(periodoBreve(x.periodo))}: da ${v(x.da)} a ${v(x.a)} <span class="nota">(versione del ${esc(dataBreve(x.versione))})</span></li>`).join("")}</ul>` : `<p class="nota">Nessuna revisione nel dato Eurostat dal ${esc(dataBreve(r.dal || ""))}.</p>`}
+      </section>`;
+    };
+    return `${schedeDati("controllo")}
+      <p class="risposta">Ogni indicatore viene da Eurostat. Lo controlliamo in tre modi: lo stesso numero da chi lo produce, una misura raccolta in modo diverso, e la storia delle sue revisioni.</p>
+      <div class="griglia g2 g4-d sezione">
+        <div class="card kpi"><p class="etichetta">Stesso valore alla fonte originale</p><p class="numero">${ok.length}<small>su ${conOrig.length}</small></p><p class="nota">${diversi.length ? `${diversi.length} da spiegare` : "nessuna differenza"}${agg ? ` · controllo del ${esc(dataBreve(agg))}` : ""}</p></div>
+        <div class="card kpi"><p class="etichetta">Senza fonte originale automatica</p><p class="numero">${L.length - conOrig.length}<small>su ${L.length}</small></p><p class="nota">arrivano solo tramite Eurostat</p></div>
+        <div class="card kpi"><p class="etichetta">Valori rivisti</p><p class="numero">${tot}</p><p class="nota">nel dato Eurostat, da quando li conserviamo</p></div>
+        <div class="card kpi"><p class="etichetta">Misure indipendenti controllate</p><p class="numero">${L.filter((i) => ((i.controllo.indipendente || {}).ultimo_controllo)).length}<small>su ${L.filter((i) => (i.controllo.indipendente || {}).link).length}</small></p><p class="nota">aggiornate il lunedì</p></div>
+      </div>
+      <div class="avviso info"><div class="avviso-titolo">${icona("info")}Revisione non vuol dire errore</div><p>Le prime stime escono presto, con informazioni incomplete, e poi vengono corrette quando arrivano i dati pieni. È normale e previsto dalle regole europee. Conta sapere quanto e in che direzione cambiano: per questo le mostriamo. <a href="#/notizie">Verifica le notizie</a> · ${ext(repo + "/blob/main/benchmark/fonti_dati_autorevoli.md", "la nota sulle fonti")}</p></div>
+      ${lezioni.length ? `<section class="sezione" aria-labelledby="cc-lezioni"><h2 id="cc-lezioni">Che cosa dicono le revisioni</h2><p class="nota" style="margin-top:-8px">Per questi dati la prima stima tende a cambiare sempre nella stessa direzione: chi la legge deve saperlo.</p><ul class="elenco-punti">${lezioni.map(([i, p]) => `<li><a href="#c-${esc(i.id)}" data-ancora>${esc(nomeInd(i))}</a>: negli ultimi ${p.ed.length} periodi la prima stima è stata rivista ${p.su >= p.giu ? `al rialzo ${p.su}` : `al ribasso ${p.giu}`} volte su ${p.ed.length}, in media di ${p.media > 0 ? "+" : "−"}${nf(Math.abs(p.media), 2)} ${i.unita === "pb" ? "punti base" : i.unita === "indice" ? "punti di indice" : "punti"}.</li>`).join("")}</ul></section>` : ""}
+      ${L.map(scheda).join("")}
+      <p class="nota sezione">Il controllo sulla fonte originale e il registro delle revisioni si aggiornano ogni giorno con i dati. Le misure indipendenti non hanno un servizio di download stabile: le controlla il livello AI ogni lunedì e una persona del progetto approva la pubblicazione. Configurazione: ${ext(repo + "/blob/main/sistema/doppio_controllo.yaml", "sistema/doppio_controllo.yaml")}.</p>`;
   }
   function fontiVista(params) {
     const F = D.fonti || { serie: [], controllo: {} }, K = F.controllo || {};
@@ -2706,6 +2780,7 @@
       else if (b === "governi") { html = governiVista(params); titolo = "Governi a confronto"; }
       else if (b === "verifica") { html = verificaVista(params); titolo = "Verifica un confronto"; }
       else if (b === "fonti") { html = fontiVista(params); titolo = "Stato delle fonti"; }
+      else if (b === "controllo") { html = controlloVista(); titolo = "Doppio controllo dei dati"; }
       else { html = datiVista(); titolo = "Dati"; }
     } else if (a === "controlli") {
       if (b === "europa") { html = europaVista(c, params); titolo = "Europa"; }

@@ -161,6 +161,17 @@ Le variazioni oltre il 25% vanno registrate con stato "in attesa" e non applicat
 
 Un esito "incompatibile" esclude in automatico la misura dal programma.
 
+**Doppio controllo indipendente dei dati.** Leggi `sistema/stato/doppio_controllo.json`.
+- Se un controllo sulla fonte originale è «diverso», o è «non_raggiungibile» da più di 7 giorni, scrivilo nella nota del giorno con i due valori.
+- Per ogni indicatore che in `sistema/doppio_controllo.yaml` ha una fonte `indipendente` con `link`, apri la pubblicazione più recente di quella fonte. Confronta la **direzione** (sale, scende, stabile) con quella dell'indicatore nello stesso periodo. Fanne al massimo 4 per lunedì, partendo da quelli controllati da più tempo.
+- Scrivi l'esito nel campo `ultimo_controllo` di quell'indicatore, sotto `indipendente`, con questi campi:
+  - `data`;
+  - `esito`: `concorda`, `diverge` oppure `non_disponibile`;
+  - `periodo`: il periodo confrontato;
+  - `nota`: massimo 2 righe, con i numeri della fonte;
+  - `fonte`: il link esatto del documento letto.
+- Se l'esito è «diverge», spiega nella nota del giorno se dipende da definizioni diverse o da qualcosa da chiarire. Non cambiare mai i valori degli indicatori.
+
 **Nota del giorno.** Aggiungi in fondo al bollettino del giorno, `sistema/bollettini/<data>.md` e `ultimo.md`, una sezione `## 6. Nota del livello AI` di massimo 400 parole, con tre parti:
 - **Cosa è successo**;
 - **Opzioni sostenibili per il momento**: da 3 a 5, coerenti con la Carta e senza deficit;
@@ -175,7 +186,7 @@ Esegui questo passo solo se hai prodotto o modificato qualcosa.
 ```bash
 python -I integrita/catena.py --aggiungi revisione-ai --nota "<breve descrizione>"
 python -I sistema/esporta_web.py
-git add -A analisi apprendimento sistema/bollettini sistema/stato registro programma integrita docs governo europa costituzione notizie
+git add -A analisi apprendimento sistema/bollettini sistema/stato sistema/doppio_controllo.yaml registro programma integrita docs governo europa costituzione notizie
 git commit -m "Livello AI: <breve descrizione>"
 git pull --rebase origin main
 git push

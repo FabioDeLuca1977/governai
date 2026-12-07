@@ -1201,3 +1201,13 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 /* Badge di nuovo compatti: l'area da toccare resta grande grazie al ::before invisibile, come prima */
 .badge { min-height:0; padding:3px 7px; }
 .badge::before { inset:-9px -2px; }
+
+/* Doppio controllo dei dati */
+.controllo-riga{ font-size:13px; color:var(--c-testo-2); margin:6px 0 0; display:flex; flex-wrap:wrap; gap:4px 6px; align-items:center; }
+.controllo-riga svg{ width:14px; height:14px; margin-right:3px; vertical-align:-2px; }
+.controllo-riga .cc-favorevole{ color:var(--c-favorevole); font-weight:600; }
+.controllo-riga .cc-critico{ color:var(--c-critico); font-weight:600; }
+.controllo-riga .cc-attenzione{ color:var(--c-attenzione); font-weight:600; }
+.cc-scheda h2 small{ font:400 15px var(--f-sans); color:var(--c-testo-2); margin-left:6px; }
+.cc-scheda h3{ margin-top:18px; font-size:16px; }
+.cc-quando{ display:block; font-size:12px; margin:0; }
