@@ -1,19 +1,27 @@
 {
- "data": "2026-12-06T15:27:47",
+ "data": "2026-12-07T09:00:05",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [],
  "file_aggiornati": [
-  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
+  "https://www.camera.it/temiap/2025/07/08/OCD177-8213.pdf",
+  "https://www.camera.it/temiap/2025/07/14/OCD177-8245.pdf",
+  "https://www.camera.it/temiap/2025/11/18/OCD177-8602.pdf",
+  "https://www.camera.it/temiap/2026/06/30/OCD177-9089.pdf",
+  "https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf",
   "https://www.istat.it/wp-content/uploads/2026/05/Tavole-alunni-con-disabilita-as.-2024-25.xlsx",
-  "https://www.istat.it/wp-content/uploads/2026/10/SR-Spese-2025_Tavole-allegate.xlsx",
+  "https://www.istat.it/wp-content/uploads/2026/10/Serie-storiche-SETTEMBRE-retribuzioni-2026.xlsx",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
  "documenti_nuovi": [],
  "errori": [],
  "script": {
-  "03f_ambiente_redditi.py": "ok",
+  "02_lavoro.py": "ok",
+  "02f_lavoro_salari.py": "ok",
+  "03_ambiente.py": "ok",
+  "03e_ambiente_territori.py": "ok",
   "05d_scuola_gruppi.py": "ok",
-  "06e_sanita_spesa_privata.py": "ok",
+  "06c_sanita_accesso.py": "ok",
+  "07c_giustizia_accesso.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "10c_fisco_aliquote.py": "ok"
  },
  "serie_cambiate": [],
