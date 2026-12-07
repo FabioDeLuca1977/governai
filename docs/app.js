@@ -2295,7 +2295,8 @@
   const chipGiudizio = (g) => chip(GIUDIZI[g] || ["", "circle-dashed", g]);
   const linkNotizia = () => `${repo}/issues/new?template=notizia.yml`;
   function notizie(id) {
-    const N = D.notizie || {}, L = N.notizie || [], M = N.metodo || {};
+    const N = D.notizie || {}, L = N.notizie || [], M = N.metodo || {}, K = N.controllo || {}, KS = K.schede || {};
+    const statoChip = (nid) => { const k = KS[nid] || {}; return k.stato === "da_riverificare" ? chip(["attenzione", "refresh-cw", "Da riverificare"]) : k.stato === "fonte_cambiata" ? chip(["attenzione", "file-diff", "Una fonte è cambiata"]) : ""; };
     const nomeV = (c) => ((D.valori || []).find((v) => v.id === c) || {}).nome || c;
     const fatto = (f) => `<li>${esc(f.testo)} ${f.tipo === "stima" ? badge("stima", f.fonte || "", f.link || "") : f.tipo === "verificare" || !f.fonte ? badge("verificare", f.fonte || "Da verificare su una fonte primaria", f.link || "") : badge("verificato", f.fonte || "", f.link || "")}</li>`;
     if (id) {
@@ -2306,7 +2307,9 @@
         <nav class="briciole" aria-label="Briciole di pane"><a href="#/notizie">Verifica le notizie</a><span aria-hidden="true">›</span><span aria-current="page">${sp ? "Spiegazione troppo semplice" : "Notizia"}</span></nav>
         <p class="etichetta sez-etichetta">${sp ? "Si sente dire" : "Circola sui social"} · verificata il ${esc(dataBreve(n.data))}</p>
         <h1 class="nt-titolo">«${esc(n.titolo)}»</h1>
-        <div class="chips">${chipGiudizio(n.giudizio)}${n.tema ? `<span class="chip">${icona("tag")}${esc(n.tema)}</span>` : ""}</div>
+        <div class="chips">${chipGiudizio(n.giudizio)}${statoChip(n.id)}${n.tema ? `<span class="chip">${icona("tag")}${esc(n.tema)}</span>` : ""}</div>
+        ${(KS[n.id] || {}).stato === "da_riverificare" ? `<div class="avviso">${icona("refresh-cw")}<p>Questa verifica ha più di tre mesi: la stiamo ricontrollando. Fino ad allora vale con i dati di quella data.</p></div>` : ""}
+        ${(KS[n.id] || {}).stato === "fonte_cambiata" ? `<div class="avviso">${icona("file-diff")}<p>Una delle fonti ufficiali citate è cambiata dopo questa verifica: la stiamo ricontrollando. Fonte cambiata: ${(KS[n.id].fonti_cambiate || []).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.split("/")[2])}</a>`).join(", ")}.</p></div>` : ""}
         <p class="risposta">${esc(n.in_breve)}</p>
         ${(n.di_vero || []).length ? `<section class="sezione" aria-labelledby="nt-vero"><h2 id="nt-vero">${sp ? "Che cosa c'è di vero" : "Che cosa è vero"}</h2><ul class="elenco-punti">${n.di_vero.map(fatto).join("")}</ul></section>` : ""}
         ${(n.fatti || []).length ? `<section class="sezione" aria-labelledby="nt-fatti"><h2 id="nt-fatti">${sp ? "Che cosa dicono i dati" : "I fatti, in ordine"}</h2><ul class="elenco-punti">${n.fatti.map(fatto).join("")}</ul></section>` : ""}
@@ -2322,10 +2325,11 @@
         ${(n.fonti || []).length ? `<section class="sezione" aria-labelledby="nt-fonti"><h2 id="nt-fonti">Fonti</h2><ul class="elenco">${n.fonti.map(([h, t]) => `<li><a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)}<span class="vh"> (si apre in una nuova scheda)</span></a></li>`).join("")}</ul></section>` : ""}
         <div class="avviso info sezione"><div class="avviso-titolo">${icona("pencil")}Hai trovato un errore?</div><p>Se un dato è sbagliato o superato, segnalalo con una fonte: correggiamo e scriviamo la data della correzione in questa pagina.</p><p><a class="btn s" href="${esc(linkNotizia())}" target="_blank" rel="noopener">${icona("send")}Segnala<span class="vh"> (si apre GitHub in una nuova scheda)</span></a></p></div>
         ${(n.correzioni || []).length ? `<p class="nota">Correzioni: ${n.correzioni.map((c) => esc(c)).join(" · ")}</p>` : ""}
+        ${KS[n.id] ? `<p class="nota">${icona("calendar-clock")}Controllata ogni giorno: se una fonte ufficiale citata cambia, la scheda torna «in verifica». Prossima riverifica completa entro il ${esc(dataBreve(KS[n.id].riverifica))}.</p>` : ""}
         <nav class="lezione-nav" aria-label="Notizie"><a class="btn" href="#/notizie">${icona("arrow-left")}Tutte le notizie</a></nav>`;
     }
     const gruppo = (tipo, tit, idh, ic) => { const x = L.filter((n) => (n.tipo || "notizia") === tipo); return x.length ? `<section class="sezione" aria-labelledby="${idh}"><h2 id="${idh}">${tit} <small>${x.length}</small></h2>
-      <ul class="nt-lista">${x.map((n) => `<li><a class="card" href="#/notizie/${esc(n.id)}"><span class="nt-ic">${icona(ic)}</span><span><strong>«${esc(n.titolo)}»</strong><span class="chips">${chipGiudizio(n.giudizio)}</span><span class="nota">${esc(n.in_breve)}</span></span></a></li>`).join("")}</ul></section>` : ""; };
+      <ul class="nt-lista">${x.map((n) => `<li><a class="card" href="#/notizie/${esc(n.id)}"><span class="nt-ic">${icona(ic)}</span><span><strong>«${esc(n.titolo)}»</strong><span class="chips">${chipGiudizio(n.giudizio)}${statoChip(n.id)}</span><span class="nota">${esc(n.in_breve)}</span></span></a></li>`).join("")}</ul></section>` : ""; };
     return `
       <p class="etichetta sez-etichetta">Verifica le notizie</p>
       <h1>Vero, falso o troppo semplice?</h1>
@@ -2333,7 +2337,12 @@
       ${(M.domande || []).length ? `<section class="sezione" aria-labelledby="nt-check"><h2 id="nt-check">Prima di condividere: ${M.domande.length} domande</h2><ol class="tv-passi">${M.domande.map(([t, d], i) => `<li><span class="ph-n" aria-hidden="true">${i + 1}</span><span><strong>${esc(t)}</strong><span class="nota">${esc(d)}</span></span></li>`).join("")}</ol></section>` : ""}
       ${gruppo("notizia", "Notizie verificate", "nt-notizie", "newspaper")}
       ${gruppo("spiegazione", "Spiegazioni troppo semplici", "nt-spieg", "split")}
+      ${(K.bozze || []).length ? `<section class="sezione" aria-labelledby="nt-inverifica"><h2 id="nt-inverifica">In verifica <small>${K.bozze.length}</small></h2><p class="nota">L'AI ha preparato la verifica con le fonti e un secondo controllo indipendente. Il giudizio esce quando una persona del progetto la approva.</p><ul class="elenco-punti">${K.bozze.map((b) => `<li><strong>«${esc(b.titolo)}»</strong> <span class="nota">${b.aggiorna ? "riverifica" : "nuova"} · dal ${esc(dataBreve(b.data))}</span></li>`).join("")}</ul></section>` : ""}
+      ${(N.altrove || []).some((v) => v.tipo === "verifica") || (N.collegamenti || []).length ? `<section class="sezione" aria-labelledby="nt-altrove"><h2 id="nt-altrove">Verificate di recente da altri</h2><p class="nota">Le ultime verifiche di siti che aderiscono al codice internazionale dei fact-checker, aggiornate ogni mattina. Riportiamo solo il titolo e il link: il giudizio è loro.</p>
+        <ul class="elenco">${(N.altrove || []).filter((v) => v.tipo === "verifica").slice(0, 8).map((v) => `<li><a href="${esc(v.link)}" target="_blank" rel="noopener">${esc(v.titolo)}<span class="vh"> (si apre in una nuova scheda)</span></a> <span class="nota">${esc(v.fonte)} · ${esc(dataBreve(v.data))}</span></li>`).join("")}</ul>
+        ${(N.collegamenti || []).length ? `<p class="nota">Altri siti di verifica: ${N.collegamenti.map(([h, t]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(" · ")}.</p>` : ""}</section>` : ""}
       ${(M.scala || []).length ? `<section class="sezione" aria-labelledby="nt-scala"><h2 id="nt-scala">Come giudichiamo</h2><ul class="elenco-punti nt-scala">${M.scala.map((s) => `<li>${chipGiudizio(s.id)} ${esc(s.spiega)}</li>`).join("")}</ul>
+        <h3>Come resta aggiornata</h3><ul class="elenco-punti"><li>Ogni mattina un controllo automatico guarda se le fonti ufficiali citate sono cambiate e raccoglie le verifiche recenti di altri siti.</li><li>Ogni scheda si ricontrolla almeno ogni tre mesi; se una fonte cambia, torna subito «da riverificare».</li><li>Ogni giorno l'AI prepara al massimo due verifiche, nuove o riverificate, con un secondo controllo indipendente. Le richieste delle persone hanno la precedenza.</li><li>Nessun giudizio esce senza l'approvazione di una persona del progetto.</li></ul>
         ${(M.regole || []).length ? `<h3>Le nostre regole</h3><ul class="elenco-punti">${M.regole.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}</section>` : ""}
       <div class="avviso sezione"><div class="avviso-titolo">${icona("message-circle-question")}Hai visto una notizia che vuoi far verificare?</div><p>Mandacela con il link o il testo del post. Entra nella coda del governo ombra: se una persona del progetto la approva, la verifichiamo con fonti ufficiali e la pubblichiamo qui. Serve qualche giorno: non diamo verdetti automatici.</p><p><a class="btn s" href="${esc(linkNotizia())}" target="_blank" rel="noopener">${icona("send")}Proponi una notizia<span class="vh"> (si apre GitHub in una nuova scheda)</span></a></p></div>`;
   }

@@ -1,0 +1,33 @@
+# Coda della verifica delle notizie, 2026-12-07
+
+Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
+una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
+
+## Richieste delle persone (0)
+
+- nessuna
+
+## Schede da riverificare (0)
+
+- nessuna
+
+## Bozze in attesa di approvazione (0)
+
+- nessuna
+
+## Verificate di recente da altri (possibili candidate, da scegliere per diffusione e rilevanza pubblica)
+
+- 2026-12-04 · Open Fact-checking · La foto della cantante iraniana Parastoo Ahmadi con la schiena frustata è modificata con l’IA — https://www.open.online/2026/12/04/parastoo-ahmadi-foto-schiena-modificata-ia-fact-check/
+- 2026-12-04 · Open Fact-checking · La foto delle donne incatenate è alterata e non riguarda l’Afghanistan — https://www.open.online/2026/12/04/donne-incatenate-afghanistan-foto-iraq-ia-fact-check/
+- 2026-12-04 · Open Fact-checking · Il video del sisma in Kamchatka è generato con l’IA — https://www.open.online/2026/12/04/terremoto-kamchatka-video-ia-fact-check/
+- 2026-12-04 · IDMO, Osservatorio italiano sui media digitali · IDMO e Luiss DataLab: la Lectio Magistralis dell’Ammiraglio Cavo Dragone sulle nuove frontiere della sicurezza — https://www.idmo.it/2026/12/04/idmo-e-luiss-datalab-la-lectio-magistralis-dellammiraglio-cavo-dragone-sulle-nuove-frontiere-della-sicurezza/
+- 2026-11-30 · Open Fact-checking · Il video dei coloni israeliani che rubano banane a Nablus è generato con l’IA — https://www.open.online/2026/11/30/video-coloni-banane-nablus-ia-fact-check/
+- 2026-11-30 · Open Fact-checking · Le foto di Trump, Xi e Putin come a Yalta è generata con l’IA — https://www.open.online/2026/11/30/foto-trump-xi-putin-yalta-ia-fact-check/
+- 2026-11-30 · Open Fact-checking · Il video del crollo del Burj Khalifa a Dubai è generato con l’IA — https://www.open.online/2026/11/30/burj-khalifa-crollo-dubai-video-fact-check/
+- 2026-11-30 · Open Fact-checking · La falsa narrazione sulla famiglia Rockefeller contro l’argento colloidale — https://www.open.online/2026/11/30/argento-colloidale-bando-rockefeller-fact-check/
+- 2026-11-30 · Open Fact-checking · Un brevetto sull’optogenetica non dimostra il controllo del cervello a distanza — https://www.open.online/2026/11/30/brevetto-optogenetica-controllo-cervello-distanza-fact-check/
+- 2026-11-30 · Open Fact-checking · No, Hulk Hogan non stava per smascherare una «industria dell’adrenocromo» a Hollywood prima di morire — https://www.open.online/2026/11/30/hulk-hogan-industria-adrenocromo-hollywood-fact-check/
+- 2026-11-30 · Open Fact-checking · Questo studio non dimostra la presenza di nanobot auto-assemblanti nei vaccini Covid — https://www.open.online/2026/11/30/studio-nanobot-vaccini-mrna-ijvtpr-fact-check/
+- 2026-11-30 · Open Fact-checking · Il dialogo virale tra Conte e Lisei in Commissione Covid è falso — https://www.open.online/2026/11/30/dialogo-conte-lisei-commissione-covid-satira-fact-check/
+- 2026-11-28 · Open Fact-checking · Le foto falsa dei leader mondiali con il nastro adesivo sui loro telefoni — https://www.open.online/2026/11/28/leader-nastro-fotocamere-smartphone-collage-ia-fact-check/
+- 2026-11-24 · IDMO, Osservatorio italiano sui media digitali · Chi racconta l’intelligenza artificiale? Robot, potere e un dibattito guidato dall’industria — https://www.idmo.it/2026/11/24/chi-racconta-lintelligenza-artificiale-robot-potere-e-un-dibattito-guidato-dallindustria/

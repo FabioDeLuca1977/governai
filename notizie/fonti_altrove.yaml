@@ -1,0 +1,17 @@
+# Elenchi pubblici (RSS) di siti di verifica delle notizie letti ogni giorno da notizie/aggiorna.py.
+# Si salvano solo titolo, link, data e nome della fonte: nessun testo copiato.
+# Criterio: siti italiani firmatari del codice internazionale IFCN o della rete europea EFCSN,
+# o osservatori pubblici sulla disinformazione. Aggiungere qui altre fonti con lo stesso criterio.
+massimo: 30
+feed:
+  - nome: Open Fact-checking
+    url: https://www.open.online/c/fact-checking/feed/
+    tipo: verifica
+  - nome: IDMO, Osservatorio italiano sui media digitali
+    url: https://www.idmo.it/feed/
+    tipo: osservatorio
+# Siti senza elenco RSS pubblico: il sito mostra solo il link alla pagina.
+collegamenti:
+  - [https://pagellapolitica.it/fact-checking, "Pagella Politica, verifiche delle dichiarazioni"]
+  - [https://facta.news/, "Facta, verifiche dei contenuti virali"]
+  - [https://edmo.eu/, "EDMO, Osservatorio europeo sui media digitali"]

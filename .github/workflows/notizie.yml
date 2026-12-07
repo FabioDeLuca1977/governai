@@ -1,0 +1,112 @@
+# Verifica delle notizie: approvazione umana delle bozze preparate dall'AI.
+# 1. Quando arrivano bozze nuove in notizie/bozze/, apre una issue per ognuna (una sola volta).
+# 2. Quando il proprietario del progetto applica l'etichetta `notizia-approvata` a quella issue,
+#    la bozza entra nelle schede pubblicate; con `notizia-respinta` viene archiviata.
+# Nessuna chiave API: qui non lavora l'AI, si spostano solo file già scritti e controllati.
+name: Verifica delle notizie
+
+on:
+  push:
+    branches: [main]
+    paths: ["notizie/bozze/*.yaml"]
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: aggiornamento
+  cancel-in-progress: false
+
+jobs:
+  apri-issue:
+    if: github.event_name != 'issues'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Una issue per ogni bozza nuova
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create bozza-notizia --color c5def5 --description "Verifica preparata dall'AI, in attesa di una persona" --force
+          gh label create notizia-approvata --color 0e8a16 --description "Approvata: la verifica viene pubblicata" --force
+          gh label create notizia-respinta --color b60205 --description "Respinta: la bozza viene archiviata" --force
+          for f in notizie/bozze/*.yaml; do
+            [ -e "$f" ] || continue
+            id=$(basename "$f" .yaml)
+            if gh issue list --label bozza-notizia --state all --search "bozza:$id in:body" --json number --jq '.[0].number' | grep -q .; then continue; fi
+            titolo=$(python3 -c "import sys,yaml;print(yaml.safe_load(open(sys.argv[1],encoding='utf-8')).get('titolo',''))" "$f")
+            giudizio=$(python3 -c "import sys,yaml;print(yaml.safe_load(open(sys.argv[1],encoding='utf-8')).get('giudizio',''))" "$f")
+            corpo="Bozza di verifica preparata dall'attività quotidiana di Claude.
+
+          **Notizia:** «${titolo}»
+          **Giudizio proposto:** ${giudizio}
+
+          Leggi la bozza: https://github.com/${GITHUB_REPOSITORY}/blob/main/${f}
+
+          - Per pubblicarla applica l'etichetta \`notizia-approvata\`.
+          - Per scartarla applica l'etichetta \`notizia-respinta\`.
+          - Per correggerla modifica il file e poi approva.
+
+          Finché non approvi, nel sito la notizia compare solo come «in verifica», senza giudizio.
+
+          <!-- bozza:${id} -->"
+            gh issue create --title "[Bozza notizia] ${titolo}" --label bozza-notizia --body "$corpo"
+          done
+
+  decidi:
+    if: >-
+      github.event_name == 'issues' &&
+      (github.event.label.name == 'notizia-approvata' || github.event.label.name == 'notizia-respinta') &&
+      github.event.sender.login == github.repository_owner &&
+      contains(github.event.issue.body, '<!-- bozza:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Dipendenze
+        run: pip install -r requirements.txt
+      - name: Approva o respingi
+        id: esito
+        env:
+          CORPO: ${{ github.event.issue.body }}
+          ETICHETTA: ${{ github.event.label.name }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          id=$(printf '%s' "$CORPO" | grep -oE '<!-- bozza:[a-z0-9-]+ -->' | head -1 | sed -E 's/<!-- bozza:([a-z0-9-]+) -->/\1/')
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+          if [ "$ETICHETTA" = "notizia-respinta" ]; then
+            python notizie/approva.py "$id" --respingi
+          elif ! python notizie/approva.py "$id" 2> problemi.txt; then
+            echo "La bozza non passa i controlli automatici, quindi non è stata pubblicata: $(cat problemi.txt). Correggi il file e applica di nuovo l'etichetta. Se il secondo controllo non concorda ma tu sei d'accordo con la bozza, scrivi nel campo controllo esito: concorda_con_correzioni e spiega il perché nelle note." > commento.txt
+            gh issue comment ${{ github.event.issue.number }} --body-file commento.txt
+            gh issue edit ${{ github.event.issue.number }} --remove-label notizia-approvata
+            exit 1
+          fi
+          python notizie/aggiorna.py --senza-rete
+          python sistema/esporta_web.py
+          python integrita/catena.py --aggiungi notizia --nota "$ETICHETTA: $id (issue #${{ github.event.issue.number }})"
+      - name: Salva
+        run: |
+          git config user.name "governai-bot"
+          git config user.email "governai-bot@users.noreply.github.com"
+          git add -A notizie docs integrita
+          git diff --cached --quiet && exit 0
+          git commit -m "Verifica delle notizie: ${{ github.event.label.name }} ${{ steps.esito.outputs.id }}"
+          git pull --rebase origin main
+          git push
+      - name: Chiudi la issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ github.event.label.name }}" = "notizia-approvata" ]; then
+            gh issue close ${{ github.event.issue.number }} --comment "Pubblicata: https://fabiodeluca1977.github.io/governai/#/notizie/${{ steps.esito.outputs.id }} (il sito si aggiorna in pochi minuti)."
+          else
+            gh issue close ${{ github.event.issue.number }} --comment "Respinta: la bozza è archiviata in notizie/bozze/respinte/."
+          fi

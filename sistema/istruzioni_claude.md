@@ -107,6 +107,37 @@ Il comando applica linee rosse, Ragioneria e regolamento, scrive il verbale in `
 
 Non scrivere tu pareri, posizioni o decisioni, e non correggerli. Se un JSON non è valido, rilancia lo stesso ruolo indicandogli l'errore.
 
+## 2e. Verifica delle notizie
+
+Metodo e regole sono in `notizie/notizie.yaml` (sezione `metodo`), il formato delle bozze in `notizie/bozze/README.md`. Il lavoro del giorno è in `notizie/stato/coda.md`, scritto ogni mattina da `notizie/aggiorna.py`. Se la coda è di ieri, rilancialo: `python -I notizie/aggiorna.py`.
+
+**Al massimo due verifiche al giorno**, in quest'ordine di priorità:
+1. le richieste delle persone in `notizie/richieste/*.md` (escluso `README.md`), la più vecchia per prima;
+2. le schede «da riverificare» o con una «fonte cambiata»: la riverifica usa lo stesso `id`;
+3. se resta posto, una notizia nuova tra quelle «verificate di recente da altri» nella coda. Va scelta solo se riguarda decisioni pubbliche, conti, leggi o dati ufficiali, e se non è già coperta da una scheda. Non sono candidate le immagini false, la cronaca o le persone private. Alterna le parti politiche: scegli per diffusione, non per chi colpisce.
+
+Non rifare una notizia che ha già una bozza in `notizie/bozze/` in attesa.
+
+Per ogni verifica:
+1. **Ricerca.** Lancia un subagente con lo strumento Agent. Deve cercare fonti primarie e scrivere solo `notizie/bozze/<id>.yaml` nel formato del README. Sono vincolanti le regole del metodo:
+   - giudizio sulla scala;
+   - chi ha deciso davvero;
+   - stesse regole per tutte le parti;
+   - nomi solo se sono nella notizia o se il ruolo è certo da fonte primaria;
+   - almeno due punti di vista seri;
+   - «da verificare» per ogni dato senza fonte primaria;
+   - nessuna frase copiata oltre 15 parole.
+2. **Secondo controllo.** Lancia un altro subagente, che non ha scritto la bozza. Deve:
+   - aprire ogni link;
+   - controllare che ogni numero e ogni data corrispondano alla fonte;
+   - controllare che il giudizio segua dai fatti;
+   - scrivere solo il campo `controllo` (`esito`, `note`) e correggere gli errori evidenti, elencandoli nelle note.
+   Se `esito` è `non_concorda`, la bozza resta com'è: deciderà la persona che approva.
+3. `python -I notizie/approva.py --controlla` deve dire «pronta», oppure i problemi restano scritti nelle note del controllo.
+4. Se la verifica nasce da una richiesta, sposta il file in `notizie/richieste/fatte/`.
+
+**Non scrivere mai in `notizie/notizie.yaml` e non approvare bozze**: lo fa una persona, con l'etichetta `notizia-approvata` sulla issue che GitHub apre da solo per ogni bozza.
+
 ## 3. Il lunedì: revisione del momento
 
 Leggi:
@@ -144,7 +175,7 @@ Esegui questo passo solo se hai prodotto o modificato qualcosa.
 ```bash
 python -I integrita/catena.py --aggiungi revisione-ai --nota "<breve descrizione>"
 python -I sistema/esporta_web.py
-git add -A analisi apprendimento sistema/bollettini sistema/stato registro programma integrita docs governo europa costituzione
+git add -A analisi apprendimento sistema/bollettini sistema/stato registro programma integrita docs governo europa costituzione notizie
 git commit -m "Livello AI: <breve descrizione>"
 git pull --rebase origin main
 git push
@@ -163,6 +194,7 @@ Se la catena di integrità risulta non integra, **non procedere**: segnalalo nel
 
 Massimo 150 parole, con:
 - richieste analizzate;
+- bozze di verifica delle notizie preparate (titolo e giudizio proposto);
 - modifiche fatte;
 - allerte attive;
 - opzioni del momento, solo il lunedì;

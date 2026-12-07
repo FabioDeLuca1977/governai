@@ -253,7 +253,8 @@ def importa_issue_approvate() -> list[str]:
         # le domande al Consiglio dei ministri (etichetta "consiglio" o titolo "[Consiglio]") vanno in governo/richieste/
         consiglio = (any(l.get("name") == "consiglio" for l in iss.get("labels", []))
                      or iss["title"].startswith("[Consiglio]"))
-        cartella = RADICE / "governo" / "richieste" if consiglio else OUT / "richieste"
+        notizia = iss["title"].startswith("[Consiglio] Notizia:")
+        cartella = RADICE / "notizie" / "richieste" if notizia else RADICE / "governo" / "richieste" if consiglio else OUT / "richieste"
         gia = list(OUT.glob(f"*-{nome}.json")) + [cartella / f"{nome}.md", cartella / "fatte" / f"{nome}.md"]
         if any(p.exists() for p in gia):
             continue
@@ -262,7 +263,7 @@ def importa_issue_approvate() -> list[str]:
         testo = (f"# {titolo}\n\n{iss.get('body') or ''}\n\n"
                  f"*Suggerimento pubblico: issue #{iss['number']} di @{iss['user']['login']}.*\n")
         (cartella / f"{nome}.md").write_text(testo, encoding="utf-8")
-        nuove.append(("consiglio/" if consiglio else "") + nome)
+        nuove.append(("notizie/" if notizia else "consiglio/" if consiglio else "") + nome)
     return nuove
 
 
