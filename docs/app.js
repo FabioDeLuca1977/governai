@@ -438,6 +438,8 @@
           ].map(([h, ic, t, d], i) => `<a class="card porta${i === 0 ? " porta-prima" : ""}" href="${h}">${icona(ic)}<span><strong>${t}</strong><span class="nota">${d}</span></span></a>`).join("")}</nav>
           <p class="nota porte-nota"><a href="#/programma/una-pagina">Il programma in una pagina</a> · <a href="#/osservatorio">Il governo di oggi</a> · <a href="#/metodo">Come funziona GovernAI</a> · <a href="#/programma/sintesi">Le idee in 10 minuti</a></p>
         </div>
+        <div class="hero-lato">
+        <a class="cta-programma" href="#/programma/una-pagina"><span class="etichetta">Il programma per l'Italia</span><strong>Le proposte, il loro impatto, i costi e le coperture</strong><span class="cta-vai">Leggilo in una pagina ${icona("arrow-right")}</span></a>
         <div class="oggi-box" aria-label="Oggi in breve">
           <p class="etichetta">Oggi, ${dataLunga(D.generato)}</p>
           <ul>
@@ -445,7 +447,14 @@
             ${ult ? `<li>${icona("users-round")}<span>Ultima seduta del governo ombra: <a href="${linkSeduta(ult.id)}">${ult.data === OGGI ? "oggi" : dataBreve(ult.data)}</a></span></li>` : ""}
           </ul>
         </div>
+        </div>
       </section>
+      <ul class="numeri-chiave" aria-label="GovernAI in numeri">
+        <li><b>${n.proposte}</b><span>proposte valutate</span></li>
+        <li><b>${n.valori}</b><span>valori dichiarati</span></li>
+        <li><b>${n.cifre_verificate}</b><span>cifre verificate</span></li>
+        <li><b>${n.serie}</b><span>serie di dati, ogni giorno</span></li>
+      </ul>
 
       <section class="sezione" aria-labelledby="t-percorso">
         <div class="sezione-testa"><h2 id="t-percorso">Da dove partire: cinque passi</h2></div>
@@ -717,8 +726,9 @@
           <header class="intestazione">
             <p class="etichetta">${esc(D.aree[p.area])} · ${esc(p.id)}</p>
             <h1>${esc(tit(p.titolo))}</h1>
+            <div class="verdetto"><p class="etichetta">Il giudizio in breve</p>
             <div class="chips">${chip([...CLASSE[p.classe] || ["", "circle-dot", p.classe]].map((x, i) => i === 2 ? CLASSE_SEMPLICE[p.classe] || x : x))}${p.linea_rossa ? chip(["critico", "octagon-x", "Una versione è esclusa"]) : ""}${peggiore ? chip([...ESITO_GIUR[peggiore]].map((x, i) => i === 2 ? GIUR_SEMPLICE[peggiore] || x : x)) : ""}</div>
-            <div class="stato">Nel programma di riferimento: ${misuratore(m && m.variante)}${m ? `<span>· ${euro(m.costo)} l'anno · ${m.imposta ? "inserita per scelta politica" : solidita(m.robustezza)}</span>` : `<span>· non inclusa</span>`}</div>
+            <div class="stato">Nel programma di riferimento: ${misuratore(m && m.variante)}${m ? `<span>· ${euro(m.costo)} l'anno · ${m.imposta ? "inserita per scelta politica" : solidita(m.robustezza)}</span>` : `<span>· non inclusa</span>`}</div></div>
             ${indiceMobile(voci)}
           </header>
           ${p.linea_rossa ? `<div class="avviso critico" role="alert"><div class="avviso-titolo">${icona("octagon-x")}Linea rossa in alcune versioni</div><p>Almeno una versione di questa proposta supera una linea rossa della Carta dei valori ed è esclusa in automatico. Le altre versioni restano possibili: vedi le varianti e il programma.</p></div>` : ""}
@@ -2422,10 +2432,11 @@
         <nav class="briciole" aria-label="Briciole di pane"><a href="#/notizie">Verifica le notizie</a><span aria-hidden="true">›</span><span aria-current="page">${sp ? "Spiegazione troppo semplice" : "Notizia"}</span></nav>
         <p class="etichetta sez-etichetta">${sp ? "Si sente dire" : "Circola sui social"} · verificata il ${esc(dataBreve(n.data))}</p>
         <h1 class="nt-titolo">«${esc(n.titolo)}»</h1>
+        <div class="verdetto"><p class="etichetta">Il nostro verdetto</p>
         <div class="chips">${chipGiudizio(n.giudizio)}${statoChip(n.id)}${n.tema ? `<span class="chip">${icona("tag")}${esc(n.tema)}</span>` : ""}</div>
         ${(KS[n.id] || {}).stato === "da_riverificare" ? `<div class="avviso">${icona("refresh-cw")}<p>Questa verifica ha più di tre mesi: la stiamo ricontrollando. Fino ad allora vale con i dati di quella data.</p></div>` : ""}
         ${(KS[n.id] || {}).stato === "fonte_cambiata" ? `<div class="avviso">${icona("file-diff")}<p>Una delle fonti ufficiali citate è cambiata dopo questa verifica: la stiamo ricontrollando. Fonte cambiata: ${(KS[n.id].fonti_cambiate || []).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.split("/")[2])}</a>`).join(", ")}.</p></div>` : ""}
-        <p class="risposta">${esc(n.in_breve)}</p>
+        <p class="risposta">${esc(n.in_breve)}</p></div>
         ${(n.di_vero || []).length ? `<section class="sezione" aria-labelledby="nt-vero"><h2 id="nt-vero">${sp ? "Che cosa c'è di vero" : "Che cosa è vero"}</h2><ul class="elenco-punti">${n.di_vero.map(fatto).join("")}</ul></section>` : ""}
         ${(n.fatti || []).length ? `<section class="sezione" aria-labelledby="nt-fatti"><h2 id="nt-fatti">${sp ? "Che cosa dicono i dati" : "I fatti, in ordine"}</h2><ul class="elenco-punti">${n.fatti.map(fatto).join("")}</ul></section>` : ""}
         ${(n.tabella || []).length ? `<section class="sezione" aria-labelledby="nt-tab"><h2 id="nt-tab">${esc(n.tabella_titolo || "I numeri")}</h2><div class="tabella-box"><table class="tabella"><thead><tr>${n.tabella[0].map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${n.tabella.slice(1).map((r) => `<tr>${r.map((c, j) => j ? `<td class="num">${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>${n.tabella_fonte ? `<p class="nota">Fonte: ${esc(n.tabella_fonte)}</p>` : ""}</section>` : ""}

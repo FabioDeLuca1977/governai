@@ -1211,3 +1211,45 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .cc-scheda h2 small{ font:400 15px var(--f-sans); color:var(--c-testo-2); margin-left:6px; }
 .cc-scheda h3{ margin-top:18px; font-size:16px; }
 .cc-quando{ display:block; font-size:12px; margin:0; }
+
+/* Revisione 3.1: più vicina alla tavola di ChatGPT (7 dicembre 2026) */
+/* Testata: marchio solo testo, «AI» in bronzo; menu su una riga, senza icone sul computer */
+.marchio { font:700 25px/1 var(--f-serif); letter-spacing:-.02em; gap:0; }
+.marchio .marchio-ai { color:var(--c-firma); }
+@media (min-width:900px) {
+  .nav-princ { gap:0; }
+  .nav-princ a { white-space:nowrap; padding:0 10px; border-radius:0; font-weight:600; font-size:15px; }
+  .nav-princ a svg { display:none; }
+  .nav-princ a[aria-current="page"] { background:none; color:var(--c-testo); }
+  .link-servizio { white-space:nowrap; }
+}
+@media (min-width:900px) and (max-width:1180px) { .nav-princ a { padding:0 6px; font-size:14px; } .link-servizio { display:none; } }
+/* Bronzo come firma: sopratitoli, icone, numeri dei passi */
+.sopratitolo, .sez-etichetta { color:var(--c-firma); }
+.porte-grandi a.porta svg, .nt-lista .nt-ic svg, .tm-titolo svg, .oggi-box li>svg, .tm-griglia svg { color:var(--c-firma); }
+.ph-n { background:var(--c-firma); color:#fff; }
+:root[data-tema="scuro"] .ph-n { color:#141615; }
+@media (prefers-color-scheme:dark) { :root:not([data-tema="chiaro"]) .ph-n { color:#141615; } }
+/* Home: riquadro scuro del programma accanto al titolo */
+.hero-lato { display:grid; gap:16px; align-content:end; }
+.cta-programma { display:grid; gap:8px; padding:22px 22px 20px; border-radius:var(--r-l); background:#20211F; color:#F2F1ED; text-decoration:none; border-top:3px solid #C9AD85; }
+.cta-programma:hover { background:#393C38; color:#fff; }
+.cta-programma .etichetta { color:#C9AD85; margin:0; }
+.cta-programma strong { font:700 23px/1.2 var(--f-serif); }
+.cta-vai { display:inline-flex; align-items:center; gap:6px; font-weight:600; color:#F2F1ED; }
+.cta-vai svg { width:18px; height:18px; color:#C9AD85; }
+:root[data-tema="scuro"] .cta-programma { background:#292D2A; border:1px solid #454B46; border-top:3px solid #C9AD85; }
+@media (prefers-color-scheme:dark) { :root:not([data-tema="chiaro"]) .cta-programma { background:#292D2A; border:1px solid #454B46; border-top:3px solid #C9AD85; } }
+/* Home: striscia dei numeri chiave */
+.numeri-chiave { list-style:none; margin:0 0 8px; padding:16px 0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; border-bottom:1px solid var(--c-bordo); }
+@media (min-width:720px) { .numeri-chiave { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+.numeri-chiave li { display:grid; gap:2px; padding-left:14px; border-left:3px solid var(--c-firma); }
+.numeri-chiave b { font:700 32px/1.1 var(--f-serif); color:var(--c-testo); }
+.numeri-chiave span { font-size:14px; color:var(--c-testo-2); }
+.hero { border-bottom:none; }
+/* Riquadro del giudizio in testa a proposte e notizie */
+.verdetto { margin:16px 0 8px; padding:16px 20px; background:var(--c-superficie); border:1px solid var(--c-bordo); border-left:4px solid var(--c-firma); border-radius:var(--r-m); }
+.verdetto > .etichetta { color:var(--c-firma); margin:0 0 8px; }
+.verdetto .stato { margin-top:10px; }
+.verdetto .risposta { margin:12px 0 0; }
+.nt-titolo + .verdetto .chips { margin:0; }
