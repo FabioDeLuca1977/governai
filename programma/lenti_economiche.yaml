@@ -1855,6 +1855,26 @@ proposte:
       giudizio: favorevole
       perche: "Città più lente e sicure spingono a camminare e andare in bici."
     compromesso: "Nella versione piena lo Stato spende 0,40 miliardi l'anno; ne beneficiano pedoni, anziani, persone con disabilità e donne di sera, mentre chi guida va più piano in città e chi ha redditi alti paga multe gravi più care."
+  04-P14:
+    keynesiana:
+      giudizio: favorevole
+      perche: "Un programma stabile di cantieri per 10.000 alloggi l'anno sostiene l'edilizia e il lavoro, con poca spesa pubblica per ogni euro investito, perché il grosso sono prestiti."
+    austriaca:
+      giudizio: contraria
+      perche: "Tasso agevolato, terreni gratis e una quota obbligatoria del 20% sui cantieri privati spostano capitale con decisioni politiche e possono ridurre l'offerta privata; meglio togliere vincoli all'edilizia."
+    istituzionale:
+      giudizio: favorevole
+      perche: "Soggetti a profitto limitato con albo pubblico, vincolo di 50 anni e divieto di vendita creano un patrimonio che resta, come in Austria e Danimarca; il rischio è la debolezza degli enti al Sud."
+    comportamentale:
+      giudizio: con riserve
+      perche: "Case miste evitano i quartieri solo poveri e l'affitto stabile dà sicurezza; ma i tempi lunghi e le graduatorie complicate possono scoraggiare chi ne ha più bisogno."
+    schumpeteriana:
+      giudizio: con riserve
+      perche: "Case a costo nelle città care aiutano giovani e lavoratori qualificati a trasferirsi dove c'è lavoro; la proposta non punta però su modi nuovi e meno costosi di costruire."
+    ecologica:
+      giudizio: con riserve
+      perche: "Premia il recupero di edifici vuoti e l'efficienza energetica, ma 10.000 alloggi nuovi l'anno consumano suolo se non si costruisce soprattutto su aree già usate."
+    compromesso: "Nella versione piena lo Stato spende 0,30 miliardi l'anno nel 2033 per abbassare gli interessi e aiutare le case per chi è in graduatoria, e la Cassa depositi e prestiti presta circa 0,8 miliardi l'anno; ne beneficiano la fascia media delle città care e le famiglie in graduatoria, mentre pagano chi perde spese fiscali, i Comuni che rinunciano a vendere terreni e i costruttori dei grandi cantieri."
   09-C9:
     keynesiana:
       giudizio: favorevole

@@ -157,7 +157,7 @@ problemi:
       periodo: "2029-2030"
       primo_controllo: "2027-06-30"
       probabilita: 0.5
-      autore: "analisi (agente AI), da confermare da una persona"
+      autore: "analisi (agente AI), confermata da chi guida il progetto il 6 dicembre 2026"
       condizionata_a: "05-C4 almeno in versione essenziale e 04-P11 in versione piena, come nel programma intermedio"
       perche:
         - "In dieci anni gli alloggi assegnati sono rimasti tra 32.000 e 39.000, mentre le domande sono salite da 66.000 a 105.000: senza un cambiamento la serie resta piatta."
@@ -179,6 +179,7 @@ problemi:
   - {id: "spesa-sanitaria-tasca", stato: "in_arrivo", titolo: "Cure pagate di tasca propria", domanda: "Perché tante famiglie pagano da sé farmaci, dentista e visite?", proposte: ["06-C11", "06-C13"]}
   - {id: "salute-mentale", stato: "in_arrivo", titolo: "Salute mentale e dipendenze senza risposta", domanda: "Dove va un ragazzo in crisi o chi ha una dipendenza?", proposte: ["06-C14", "06-C5"]}
   - {id: "non-autosufficienza", stato: "in_arrivo", titolo: "Anziani non autosufficienti lasciati alle famiglie", domanda: "Chi aiuta chi assiste un genitore che non è più autonomo?", proposte: ["06-C4", "06-C8"]}
+  - {id: "case-popolari-attesa", stato: "in_arrivo", titolo: "Anni di attesa per una casa popolare", domanda: "Perché oltre 650.000 famiglie aspettano una casa popolare e non se ne costruiscono di nuove?", proposte: ["04-P14", "04-P2", "04-P11"]}
   - {id: "affitto-famiglie-povere", stato: "in_arrivo", titolo: "Famiglie povere che non riescono a pagare l'affitto", domanda: "Che cosa succede a chi spende per l'affitto metà di quello che guadagna?", proposte: ["04-P10", "04-P2", "02-C7"]}
   - {id: "lavoro-povero", stato: "in_arrivo", titolo: "Lavoro povero e salari bassi", domanda: "Perché si può lavorare tutto il mese e restare poveri?", proposte: ["02-C1", "02-C12", "02-C13"]}
   - {id: "giovani-neet", stato: "in_arrivo", titolo: "Giovani che non studiano e non lavorano", domanda: "Come si ritrova un ragazzo che ha smesso di studiare e non trova lavoro?", proposte: ["02-C11", "02-C10"]}

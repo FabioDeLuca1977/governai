@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Un Paese dove chi nasce, studia, lavora e invecchia trova servizi che funzionano, e dove le scelte di oggi non pesano sui conti delle generazioni future. | Ogni misura pagata senza deficit: tagli di spesa nei ministeri, meno sussidi dannosi (tra cui il gasolio agevolato per autotrasporto e agricoltura) e agevolazioni inefficaci, accise su tabacco, alcol e bevande zuccherate, forfettario più alto tra 50.000 e 85.000 euro di ricavi e rivalutazione ridotta delle pensioni più alte dal 2030. Le misure incerte partono come sperimentazioni. | Con indicatori pubblici, aggiornati ogni anno, con base e obiettivo a 5 anni: nidi, abbandono scolastico, persone laureate, ricerca, produttività, cure, acqua, giustizia. | Famiglie con bambine e bambini piccoli, studentesse e studenti delle scuole più fragili, giovani, imprese che innovano, chi vive in territori a rischio, chi paga le tasse e chi usa giustizia e servizi pubblici. |
 
-**I conti:** 12,00 mld l'anno di spesa nuova, 111 misure su 126, coperture per 9,93 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
+**I conti:** 12,00 mld l'anno di spesa nuova, 112 misure su 127, coperture per 9,93 mld al minimo più i fondi vincolati. Nuovo deficit: zero.
 
 ## Ce l'avremo fatta se…
 
@@ -140,7 +140,7 @@
 
 ## Territori sicuri e transizione verde
 
-*18 misure su 23 · 3,57 mld l'anno*
+*19 misure su 24 · 3,57 mld l'anno*
 
 **Perché.** Frane, alluvioni, acqua sprecata e paesi che si svuotano costano vite e denaro. Prevenire costa meno che riparare, e la transizione verde deve essere giusta. *Valori: Responsabilità verso il futuro, Sicurezza senza controllo assoluto, Bellezza, patrimonio e accoglienza.*
 
@@ -160,6 +160,7 @@
 - 03-P7 Case che consumano meno, bollette giuste: lavori gratuiti per chi ha poco, case popolari efficienti, affitti efficienti, sconti all'industria solo a chi investe (solo regole, costo zero)
 - 03-P11 Cibo buono per chi ha poco: carta mensile con più frutta e verdura, mense con i piccoli produttori, fame misurata, eccedenze recuperate (solo regole, costo zero)
 - 04-P12 Trasporto che arriva: servizio minimo nei comuni lontani, treni nuovi dove sono più vecchi, Fondo TPL dove serve, sconto dove il servizio c'è (solo regole, costo zero)
+- 04-P14 Case che restano: un fondo che presta per costruire affitti a costo, il 30% alle famiglie in graduatoria, terreni pubblici gratis e una quota del 20% nei grandi cantieri (solo regole, costo zero)
 - 03-P1 Dividendo climatico: riforma SAD restituita alla cittadinanza (solo regole, costo zero)
 - 03-P2 Elettricità rinnovabile a prezzo rinnovabile (CfD) (solo regole, costo zero)
 - 04-P5 LEP prima: autonomia differenziata reversibile (solo regole, costo zero)

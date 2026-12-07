@@ -69,7 +69,7 @@ Strade scartate:
 
 ## 8. La previsione
 
-Gli alloggi assegnati dagli enti per il diritto allo studio saliranno ad almeno 42.000 nell'anno accademico 2029/30 (erano 38.807 nel 2024/25). Probabilità: 50%. Autore: analisi (agente AI), da confermare da una persona.
+Gli alloggi assegnati dagli enti per il diritto allo studio saliranno ad almeno 42.000 nell'anno accademico 2029/30 (erano 38.807 nel 2024/25). Probabilità: 50%. Autore: analisi (agente AI), confermata da chi guida il progetto il 6 dicembre 2026.
 Condizionata a: 05-C4 almeno in versione essenziale e 04-P11 in versione piena, come nel programma intermedio. Primo controllo: 2027-06-30. Stato: in attesa (ultimo dato 38.807, 2024-2025).
 
 - In dieci anni gli alloggi assegnati sono rimasti tra 32.000 e 39.000, mentre le domande sono salite da 66.000 a 105.000: senza un cambiamento la serie resta piatta.

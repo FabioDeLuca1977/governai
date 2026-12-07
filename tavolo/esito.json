@@ -131,7 +131,7 @@
      ],
      "nel_programma": "ZERO",
      "classe": "robusta",
-     "p_prima_meta": 1.0,
+     "p_prima_meta": 0.999,
      "linea_rossa": false,
      "giuridico": {
       "esito": "richiede_notifica",
@@ -223,7 +223,7 @@
      ],
      "nel_programma": "ZERO",
      "classe": "dipendente dai valori",
-     "p_prima_meta": 0.635,
+     "p_prima_meta": 0.62,
      "linea_rossa": false,
      "giuridico": {
       "esito": "condizionato",
@@ -315,7 +315,7 @@
      ],
      "nel_programma": "ESSENZIALE",
      "classe": "robusta",
-     "p_prima_meta": 0.895,
+     "p_prima_meta": 0.889,
      "linea_rossa": false,
      "giuridico": {
       "esito": "richiede_notifica",
@@ -406,7 +406,7 @@
      ],
      "nel_programma": "PIENA",
      "classe": "robusta",
-     "p_prima_meta": 0.957,
+     "p_prima_meta": 0.956,
      "linea_rossa": false,
      "giuridico": {
       "esito": "richiede_notifica",
@@ -514,7 +514,7 @@
      ],
      "nel_programma": "ESSENZIALE",
      "classe": "robusta",
-     "p_prima_meta": 0.863,
+     "p_prima_meta": 0.86,
      "linea_rossa": false,
      "giuridico": {
       "esito": "condizionato",
@@ -606,7 +606,7 @@
      ],
      "nel_programma": "NULLA",
      "classe": "dipendente dai valori",
-     "p_prima_meta": 0.685,
+     "p_prima_meta": 0.683,
      "linea_rossa": false,
      "giuridico": {
       "esito": "richiede_notifica",
