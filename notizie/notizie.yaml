@@ -1,7 +1,7 @@
 # Verifica le notizie: schede della pagina #/notizie
 # Ogni scheda nasce da una ricerca in benchmark/notizie_*.md, con fonti primarie dove possibile.
 # Regole: si giudica il fatto, non la persona; stesse regole per tutte le parti politiche;
-# il nome di un politico compare solo se è già nella notizia come circola.
+# i nomi compaiono se sono nella notizia o se il ruolo nella decisione è certo (fonte primaria).
 # tipo: notizia (giudizio sulla scala) | spiegazione (giudizio troppo_semplice)
 # fatti, di_vero, cause: tipo fatto (fonte ufficiale), stima, verificare (fonte secondaria da controllare)
 
@@ -30,7 +30,7 @@ metodo:
   regole:
     - "Prima le fonti primarie: atti ufficiali, Gazzetta Ufficiale, sentenze, bilanci, ISTAT, Eurostat. Ogni fatto ha la sua fonte; un dato senza fonte primaria è segnato «da verificare» e da solo non regge il giudizio."
     - "Diciamo sempre chi ha deciso: governo, Parlamento, organi interni delle Camere, Regioni, giudici, Unione europea. Molti errori nascono dal dare la decisione alla persona sbagliata."
-    - "Stesse domande, stesse fonti e stessa scala per ogni parte politica. Scegliamo le notizie per quanto circolano, non per chi colpiscono. Il nome di un politico compare solo se è già nella notizia."
+    - "Stesse domande, stesse fonti e stessa scala per ogni parte politica. Scegliamo le notizie per quanto circolano, non per chi colpiscono. I nomi delle persone compaiono solo se sono già nella notizia o se il loro ruolo nella decisione è certo e documentato da una fonte primaria; i voti riportati solo dalla stampa non si attribuiscono per nome."
     - "Giudichiamo i fatti, non le persone e non le idee. Le idee le mostriamo da più punti di vista, senza dire quale è giusta."
     - "Gli errori si correggono in modo visibile, con la data e che cosa è cambiato. Chiunque può segnalarli."
     - "Le verifiche le prepara l'AI con le fonti; una persona del progetto le approva prima della pubblicazione."
@@ -51,7 +51,7 @@ notizie:
       - testo: "1° gennaio 2012: i vitalizi finiscono per i nuovi eletti, che passano a una pensione calcolata sui contributi. Lo decidono gli organi di presidenza delle Camere."
         fonte: "Camera dei deputati, Il trattamento previdenziale dei parlamentari"
         link: https://temi.camera.it/leg19DIL/temi/19_trattamento-previdenziale-parlamento-regioni.html
-      - testo: "12 luglio 2018: la Camera ricalcola con il metodo contributivo i vitalizi maturati fino al 2011 (delibera n. 14/2018). Il 16 ottobre 2018 il Senato fa lo stesso (delibera n. 6/2018)."
+      - testo: "12 luglio 2018: l'Ufficio di Presidenza della Camera, guidato dal Presidente Roberto Fico, ricalcola con il metodo contributivo i vitalizi maturati fino al 2011 (delibera n. 14/2018). Il 16 ottobre 2018 il Consiglio di Presidenza del Senato, guidato dalla Presidente Maria Elisabetta Alberti Casellati, fa lo stesso (delibera n. 6/2018)."
         fonte: "Camera dei deputati; Corte costituzionale, sentenza 237/2022"
         link: https://temi.camera.it/leg19DIL/temi/19_trattamento-previdenziale-parlamento-regioni.html
       - testo: "2020: il giudice interno di primo grado del Senato annulla in parte il ricalcolo."
@@ -68,7 +68,7 @@ notizie:
         tipo: verificare
         fonte: "Open, 24 luglio 2024 e 16 luglio 2025; nota ufficiale della Camera da verificare"
         link: https://www.open.online/2025/07/16/resta-taglio-vitalizi-respinto-ricorso-800-ex-deputati/
-      - testo: "8 ottobre 2026: l'Ufficio di Presidenza della Camera abolisce la rivalutazione automatica dei vitalizi all'inflazione dal 2027."
+      - testo: "8 ottobre 2026: l'Ufficio di Presidenza della Camera, guidato dal Presidente Lorenzo Fontana, abolisce la rivalutazione automatica dei vitalizi all'inflazione dal 2027."
         tipo: verificare
         fonte: "ANSA, 8 ottobre 2026; delibera da verificare"
         link: https://www.ladige.it/attualita/m5s-camera-dopo-taglio-vitalizi-oggi-abolisce-adeguamento-istat-o4qdosfm
