@@ -351,9 +351,18 @@ def semestre(rete: Rete, esiti: dict, scarica_testi: bool) -> dict:
             esiti["cellar_testo_csr"] = "ok"
         except requests.RequestException as e:
             esiti["cellar_testo_csr"] = f"errore: {e.__class__.__name__}"
-    if out["csr"].get("testo"):
+    # i testi sono una cache locale non salvata nel repository: su un'altra macchina (GitHub) possono mancare
+    if out["csr"].get("testo") and not (ARCHIVIO / out["csr"]["testo"]).exists() and scarica_testi:
+        try:
+            out["csr"]["testo"], _ = scarica_testo(rete, out["csr"]["celex"], out["csr"]["data"][:4])
+            esiti["cellar_testo_csr"] = "ok (riscaricato)"
+        except requests.RequestException as e:
+            esiti["cellar_testo_csr"] = f"errore: {e.__class__.__name__}; uso i dati già estratti"
+    if out["csr"].get("testo") and (ARCHIVIO / out["csr"]["testo"]).exists():
         testo = (ARCHIVIO / out["csr"]["testo"]).read_text(encoding="utf-8")
         out["csr"].update(estrai_csr(testo))
+    elif out["csr"].get("testo"):
+        esiti.setdefault("cellar_testo_csr", "testo non disponibile; uso i dati già estratti")
 
     # cronologia della procedura per disavanzo eccessivo (DG ECFIN)
     try:
