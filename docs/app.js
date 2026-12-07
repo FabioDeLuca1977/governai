@@ -432,7 +432,7 @@
             ["#/impara", "graduation-cap", "Imparare come funziona la politica", "Lezioni brevi con casi veri: chi decide, da dove vengono i soldi, valori e compromessi."],
             ["#/decidi", "scale", "Decidere su un problema", "Parti da un problema vero: dati, opzioni, criteri in chiaro e il perché della scelta."],
           ].map(([h, ic, t, d], i) => `<a class="card porta${i === 0 ? " porta-prima" : ""}" href="${h}">${icona(ic)}<span><strong>${t}</strong><span class="nota">${d}</span></span></a>`).join("")}</nav>
-          <p class="nota porte-nota"><a href="#/programma/una-pagina">Il programma in una pagina</a> · <a href="#/osservatorio">Il governo di oggi</a> · <a href="#/metodo">Come funziona GovernAI</a> · <a href="#/programma/sintesi">Le idee in 10 minuti</a></p>
+          <p class="nota porte-nota"><a href="#/programma/una-pagina">Il programma in una pagina</a> · <a href="#/osservatorio">Il governo di oggi</a> · <a href="#/metodo">Come funziona GovernAI</a> · <a href="#/programma/sintesi">Le idee in 10 minuti</a> · <a href="#/notizie">Verifica una notizia</a></p>
         </div>
         <div class="oggi-box" aria-label="Oggi in breve">
           <p class="etichetta">Oggi, ${dataLunga(D.generato)}</p>
@@ -2287,6 +2287,56 @@
       <div class="avviso info" style="margin-top:24px"><div class="avviso-titolo">${icona("compass")}Dopo le lezioni</div><p>Prova a decidere tu: <a href="#/decidi">parti da un problema vero sul Tavolo delle decisioni</a>, <a href="#/programma/valori">scegli i valori che contano per te</a> e guarda come cambia la classifica, oppure <a href="#/programma/proponi">componi un programma</a> che stia nei conti senza deficit.</p></div>
       <div class="avviso sezione"><div class="avviso-titolo">${icona("message-circle-question")}Una domanda che le lezioni non spiegano?</div><p>Scrivila: entra nella coda del governo ombra e, se una persona del progetto la approva, si studia con il metodo di sempre. La risposta compare nel sito e, se serve, diventa una lezione. Non diamo risposte automatiche senza controlli, per questo serve qualche giorno.</p><p><a class="btn s" href="${esc(linkTavolo())}" target="_blank" rel="noopener">${icona("send")}Fai una domanda<span class="vh"> (si apre GitHub in una nuova scheda)</span></a></p></div>`;
   }
+  // ---------- Verifica le notizie ----------
+  const GIUDIZI = {
+    vero: ["favorevole", "circle-check", "Vero"], in_parte: ["attenzione", "contrast", "Vero in parte"], fuorviante: ["alto", "triangle-alert", "Fuorviante"],
+    falso: ["critico", "circle-x", "Falso"], non_verificabile: ["neutro", "circle-help", "Non verificabile"], troppo_semplice: ["info", "split", "Troppo semplice"],
+  };
+  const chipGiudizio = (g) => chip(GIUDIZI[g] || ["", "circle-dashed", g]);
+  const linkNotizia = () => `${repo}/issues/new?template=notizia.yml`;
+  function notizie(id) {
+    const N = D.notizie || {}, L = N.notizie || [], M = N.metodo || {};
+    const nomeV = (c) => ((D.valori || []).find((v) => v.id === c) || {}).nome || c;
+    const fatto = (f) => `<li>${esc(f.testo)} ${f.tipo === "stima" ? badge("stima", f.fonte || "", f.link || "") : f.tipo === "verificare" || !f.fonte ? badge("verificare", f.fonte || "Da verificare su una fonte primaria", f.link || "") : badge("verificato", f.fonte || "", f.link || "")}</li>`;
+    if (id) {
+      const n = L.find((x) => x.id === id);
+      if (!n) return nonTrovato("Questa notizia non è nel nostro elenco.");
+      const sp = n.tipo === "spiegazione";
+      return `
+        <nav class="briciole" aria-label="Briciole di pane"><a href="#/notizie">Verifica le notizie</a><span aria-hidden="true">›</span><span aria-current="page">${sp ? "Spiegazione troppo semplice" : "Notizia"}</span></nav>
+        <p class="etichetta sez-etichetta">${sp ? "Si sente dire" : "Circola sui social"} · verificata il ${esc(dataBreve(n.data))}</p>
+        <h1 class="nt-titolo">«${esc(n.titolo)}»</h1>
+        <div class="chips">${chipGiudizio(n.giudizio)}${n.tema ? `<span class="chip">${icona("tag")}${esc(n.tema)}</span>` : ""}</div>
+        <p class="risposta">${esc(n.in_breve)}</p>
+        ${(n.di_vero || []).length ? `<section class="sezione" aria-labelledby="nt-vero"><h2 id="nt-vero">${sp ? "Che cosa c'è di vero" : "Che cosa è vero"}</h2><ul class="elenco-punti">${n.di_vero.map(fatto).join("")}</ul></section>` : ""}
+        ${(n.fatti || []).length ? `<section class="sezione" aria-labelledby="nt-fatti"><h2 id="nt-fatti">${sp ? "Che cosa dicono i dati" : "I fatti, in ordine"}</h2><ul class="elenco-punti">${n.fatti.map(fatto).join("")}</ul></section>` : ""}
+        ${(n.tabella || []).length ? `<section class="sezione" aria-labelledby="nt-tab"><h2 id="nt-tab">${esc(n.tabella_titolo || "I numeri")}</h2><div class="tabella-box"><table class="tabella"><thead><tr>${n.tabella[0].map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${n.tabella.slice(1).map((r) => `<tr>${r.map((c, j) => j ? `<td class="num">${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>${n.tabella_fonte ? `<p class="nota">Fonte: ${esc(n.tabella_fonte)}</p>` : ""}</section>` : ""}
+        ${(n.cause || []).length ? `<section class="sezione" aria-labelledby="nt-cause"><h2 id="nt-cause">Le cause che gli studi indicano</h2><ul class="elenco-punti">${n.cause.map(fatto).join("")}</ul></section>` : ""}
+        ${(n.manca || []).length ? `<section class="sezione" aria-labelledby="nt-manca"><h2 id="nt-manca">Che cosa manca per capire</h2><ul class="elenco-punti">${n.manca.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>` : ""}
+        ${(n.punti_di_vista || []).length ? `<section class="sezione" aria-labelledby="nt-pdv"><h2 id="nt-pdv">Da vari punti di vista</h2><p class="nota">Letture serie e diverse degli stessi fatti. Non diciamo quale è giusta: dipende dai valori che contano per te.</p><div class="nt-pdv">${n.punti_di_vista.map((p) => `<div class="card"><p class="etichetta">${esc(p.chi)}</p><p>${esc(p.testo)}</p></div>`).join("")}</div></section>` : ""}
+        ${(n.valori || []).length || (n.proposte || []).length ? `<section class="sezione" aria-labelledby="nt-noi"><h2 id="nt-noi">I valori in gioco e che cosa propone GovernAI</h2>
+          ${(n.valori || []).length ? `<p>Valori della Carta che la questione tocca: ${n.valori.map((v) => `<a href="#/metodo/carta">${esc(nomeV(v))}</a>`).join(", ")}.</p>` : ""}
+          ${(n.proposte || []).length ? `<ul class="elenco">${n.proposte.map((pid) => { const p = proposta(pid); return p ? `<li><a href="#/programma/${esc(pid)}">${esc(pid)} · ${esc(p.titolo)}</a></li>` : ""; }).join("")}</ul>` : ""}</section>` : ""}
+        ${(n.domande || []).length ? `<section class="sezione" aria-labelledby="nt-dom"><h2 id="nt-dom">Domande per pensarci da solo</h2><ul class="elenco-punti">${n.domande.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>` : ""}
+        ${(n.da_verificare || []).length ? `<div class="avviso sezione"><div class="avviso-titolo">${icona("circle-help")}Ancora da verificare</div><ul class="elenco">${n.da_verificare.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
+        ${(n.fonti || []).length ? `<section class="sezione" aria-labelledby="nt-fonti"><h2 id="nt-fonti">Fonti</h2><ul class="elenco">${n.fonti.map(([h, t]) => `<li><a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)}<span class="vh"> (si apre in una nuova scheda)</span></a></li>`).join("")}</ul></section>` : ""}
+        <div class="avviso info sezione"><div class="avviso-titolo">${icona("pencil")}Hai trovato un errore?</div><p>Se un dato è sbagliato o superato, segnalalo con una fonte: correggiamo e scriviamo la data della correzione in questa pagina.</p><p><a class="btn s" href="${esc(linkNotizia())}" target="_blank" rel="noopener">${icona("send")}Segnala<span class="vh"> (si apre GitHub in una nuova scheda)</span></a></p></div>
+        ${(n.correzioni || []).length ? `<p class="nota">Correzioni: ${n.correzioni.map((c) => esc(c)).join(" · ")}</p>` : ""}
+        <nav class="lezione-nav" aria-label="Notizie"><a class="btn" href="#/notizie">${icona("arrow-left")}Tutte le notizie</a></nav>`;
+    }
+    const gruppo = (tipo, tit, idh, ic) => { const x = L.filter((n) => (n.tipo || "notizia") === tipo); return x.length ? `<section class="sezione" aria-labelledby="${idh}"><h2 id="${idh}">${tit} <small>${x.length}</small></h2>
+      <ul class="nt-lista">${x.map((n) => `<li><a class="card" href="#/notizie/${esc(n.id)}"><span class="nt-ic">${icona(ic)}</span><span><strong>«${esc(n.titolo)}»</strong><span class="chips">${chipGiudizio(n.giudizio)}</span><span class="nota">${esc(n.in_breve)}</span></span></a></li>`).join("")}</ul></section>` : ""; };
+    return `
+      <p class="etichetta sez-etichetta">Verifica le notizie</p>
+      <h1>Vero, falso o troppo semplice?</h1>
+      <p class="risposta">${esc(N.introduzione || "")}</p>
+      ${(M.domande || []).length ? `<section class="sezione" aria-labelledby="nt-check"><h2 id="nt-check">Prima di condividere: ${M.domande.length} domande</h2><ol class="tv-passi">${M.domande.map(([t, d], i) => `<li><span class="ph-n" aria-hidden="true">${i + 1}</span><span><strong>${esc(t)}</strong><span class="nota">${esc(d)}</span></span></li>`).join("")}</ol></section>` : ""}
+      ${gruppo("notizia", "Notizie verificate", "nt-notizie", "newspaper")}
+      ${gruppo("spiegazione", "Spiegazioni troppo semplici", "nt-spieg", "split")}
+      ${(M.scala || []).length ? `<section class="sezione" aria-labelledby="nt-scala"><h2 id="nt-scala">Come giudichiamo</h2><ul class="elenco-punti nt-scala">${M.scala.map((s) => `<li>${chipGiudizio(s.id)} ${esc(s.spiega)}</li>`).join("")}</ul>
+        ${(M.regole || []).length ? `<h3>Le nostre regole</h3><ul class="elenco-punti">${M.regole.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}</section>` : ""}
+      <div class="avviso sezione"><div class="avviso-titolo">${icona("message-circle-question")}Hai visto una notizia che vuoi far verificare?</div><p>Mandacela con il link o il testo del post. Entra nella coda del governo ombra: se una persona del progetto la approva, la verifichiamo con fonti ufficiali e la pubblichiamo qui. Serve qualche giorno: non diamo verdetti automatici.</p><p><a class="btn s" href="${esc(linkNotizia())}" target="_blank" rel="noopener">${icona("send")}Proponi una notizia<span class="vh"> (si apre GitHub in una nuova scheda)</span></a></p></div>`;
+  }
   function rispostaQuiz(b) {
     const li = b.closest(".quiz-domanda"); if (!li || li.dataset.fatta) return;
     li.dataset.fatta = "1";
@@ -2618,6 +2668,7 @@
       else { html = metodo(); titolo = "Metodo"; }
     } else if (a === "decidi") { html = tavolo(b); titolo = b ? ((((D.tavolo || {}).catalogo || {}).problemi || []).find((p) => p.id === b) || {}).titolo || "Tavolo delle decisioni" : "Tavolo delle decisioni"; }
     else if (a === "impara") { html = impara(b); titolo = b ? tit(((((D.impara || {}).lezioni) || []).find((l) => l.id === b) || {}).titolo || "Lezione") : "Impara"; }
+    else if (a === "notizie") { html = notizie(b); titolo = b ? tit("«" + ((((D.notizie || {}).notizie) || []).find((n) => n.id === b) || {}).titolo + "»") : "Verifica le notizie"; }
     else if (a === "partecipa") { html = partecipa(b); titolo = "Partecipa"; }
     else if (a === "comunita" && C) { html = C.vista(b, c); titolo = { entra: "Entra", invito: "Iscrizione", richiedi: "Chiedi un invito", profilo: "Profilo", moderazione: "Moderazione", registro: "Registro della moderazione", regole: "Regole della comunità" }[b] || "Comunità"; }
     else if (a === "cerca") { html = cerca(params); titolo = "Cerca"; }
@@ -2626,7 +2677,7 @@
     html += scaricaDati(fileDiPagina(a, b, params));
     main.innerHTML = html;
     if (["programma", "dati", "osservatorio", "governo", "controlli"].includes(a)) { segnaCodici(main); segnaTermini(main); }
-    if (a === "impara" || a === "decidi") segnaTermini(main);
+    if (a === "impara" || a === "decidi" || a === "notizie") segnaTermini(main);
     if (a === "decidi" && b) {
       $$("[data-tv-peso]", main).forEach((el) => el.addEventListener("input", () => {
         const x = tvPesiSalvati(); x.manuale = Object.fromEntries($$("[data-tv-peso]", main).map((c) => [c.dataset.tvPeso, +c.value])); x.su = []; x.giu = [];

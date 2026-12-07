@@ -1,0 +1,43 @@
+name: Una notizia da verificare
+description: "Proponi una notizia vista sui social, o una spiegazione che ti sembra troppo semplice, oppure segnala un errore in una verifica. Entra nella coda del governo ombra: la verifichiamo solo se una persona del progetto la approva."
+title: "[Consiglio] Notizia: "
+labels: ["consiglio"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Come funziona.**
+        1. Una persona del progetto legge la richiesta.
+        2. Se la approva, le applica l'etichetta `analisi-approvata` e la richiesta entra nella coda del governo ombra.
+        3. Si verifica con fonti ufficiali (leggi, atti delle Camere, ISTAT, Eurostat, Banca d'Italia, Corte dei conti…). Il giudizio va su una scala: vero, vero in parte, fuorviante, falso, non verificabile, troppo semplice.
+        4. Le stesse regole valgono per tutte le parti politiche. Si giudica il fatto, non la persona.
+
+        Non diamo verdetti automatici: per questo serve qualche giorno. Scrivi in modo rispettoso: i contenuti offensivi o fuori tema verranno chiusi. Non scrivere dati personali tuoi o di altre persone, e non incollare nomi o foto di privati cittadini.
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Che cosa proponi
+      options:
+        - Una notizia vista sui social o in rete
+        - Una spiegazione che mi sembra troppo semplice
+        - Un errore in una verifica già pubblicata
+    validations:
+      required: true
+  - type: textarea
+    id: notizia
+    attributes:
+      label: La notizia, con parole tue o come l'hai vista
+      description: Riporta la frase principale. Se è un'immagine, descrivila.
+      placeholder: "Es. «Il governo ha aumentato i vitalizi dei parlamentari»."
+    validations:
+      required: true
+  - type: input
+    id: dove
+    attributes:
+      label: Dove l'hai vista
+      description: Facoltativo. Link al post pubblico o nome del sito. Non mettere link a chat o gruppi privati.
+  - type: textarea
+    id: dati
+    attributes:
+      label: Un dato o una fonte che conosci
+      description: Facoltativo. Utile soprattutto se segnali un errore.

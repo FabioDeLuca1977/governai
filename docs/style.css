@@ -1091,3 +1091,19 @@ a.codice:hover{ color:var(--c-accento); text-decoration:underline; }
 .tv-tuoi p{ margin:0 0 6px; } .tv-tuoi p:last-child{ margin:0; }
 .tv-previsione .tv-prev-testo{ font-family:var(--f-serif); font-size:var(--t-h3); font-weight:600; }
 .tv-previsione h4{ margin:16px 0 4px; font-size:16px; }
+
+/* Verifica le notizie */
+.nt-titolo{ font-style:italic; }
+.nt-titolo + .chips{ margin:8px 0 16px; }
+.nt-lista{ list-style:none; padding:0; margin:12px 0 0; display:grid; gap:12px; grid-template-columns:1fr; }
+@media (min-width:720px){ .nt-lista{ grid-template-columns:repeat(2,1fr); } }
+.nt-lista a.card{ display:flex; gap:12px; align-items:flex-start; text-decoration:none; color:inherit; height:100%; }
+.nt-lista a.card:hover{ border-color:var(--c-accento); background:var(--c-accento-tenue); }
+.nt-lista .nt-ic svg{ width:22px; height:22px; color:var(--c-accento); }
+.nt-lista strong{ display:block; margin-bottom:6px; }
+.nt-lista .chips{ margin-bottom:6px; }
+.nt-lista .nota{ display:block; margin:0; }
+.nt-pdv{ display:grid; gap:12px; grid-template-columns:1fr; }
+@media (min-width:720px){ .nt-pdv{ grid-template-columns:repeat(2,1fr); } }
+.nt-pdv .card p{ margin:0 0 6px; }
+.nt-scala li .chip{ margin-right:6px; }
