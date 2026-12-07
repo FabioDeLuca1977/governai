@@ -1,0 +1,155 @@
+# Temi: una porta d'ingresso per chi arriva da una notizia o da un argomento.
+# Ogni tema raccoglie in una pagina cose che esistono già nel sito:
+# notizie verificate (notizie/notizie.yaml), lezioni (impara/lezioni.yaml),
+# problemi del Tavolo (tavolo/problemi.yaml), indicatori del giorno e proposte.
+# Qui non ci sono numeri né giudizi: solo collegamenti. sistema/esporta_web.py
+# controlla che ogni codice esista e si ferma se uno è sbagliato.
+
+introduzione: >-
+  Hai letto una notizia o vuoi capire un argomento? Scegli il tema: trovi in una
+  pagina le notizie verificate, i dati di oggi, le lezioni che servono per
+  capire, i problemi aperti e che cosa propone il programma.
+
+temi:
+  - id: sanita
+    titolo: Salute e sanità
+    icona: heart-pulse
+    domanda: Perché si aspetta tanto per una visita e chi paga le cure?
+    area: "06"
+    notizie: [sanita-tagliata]
+    lezioni: [soldi, prezzo]
+    problemi: [liste-attesa, spesa-sanitaria-tasca, salute-mentale, non-autosufficienza]
+    indicatori: []
+    proposte: [06-C1, 06-C12, 06-C2, 06-C3, 06-C14, 06-C4]
+
+  - id: lavoro
+    titolo: Lavoro e salari
+    icona: briefcase
+    domanda: Perché in Italia si lavora ma si guadagna poco?
+    area: "02"
+    notizie: [reddito-poverta, euro-prezzi-raddoppiati]
+    lezioni: [dati, valori]
+    problemi: [lavoro-povero, caldo-esposti, agricoltura-redditi]
+    indicatori: [disoccupazione, inflazione]
+    proposte: [02-C1, 02-C12, 02-C13, 01-P9, 02-C9]
+
+  - id: giovani
+    titolo: Giovani, scuola e futuro
+    icona: graduation-cap
+    domanda: È colpa dei giovani o delle condizioni che trovano?
+    area: "05"
+    notizie: [giovani-svogliati]
+    lezioni: [dati, valori]
+    problemi: [giovani-neet, dispersione-scolastica, adulti-poca-istruzione, affitti-studio-insegnamento]
+    indicatori: [disoccupazione_giovani, neet]
+    proposte: [02-C10, 02-C11, 05-C1, 05-C12, 05-C4, 05-C2]
+
+  - id: famiglie
+    titolo: Famiglie, nascite e povertà
+    icona: baby
+    domanda: Perché nascono pochi bambini e chi aiuta le famiglie che hanno meno?
+    area: "02"
+    notizie: [reddito-poverta]
+    lezioni: [valori, prezzo]
+    problemi: [nido-natalita, cibo-poveri, affitto-famiglie-povere]
+    indicatori: [fecondita]
+    proposte: [02-C2, 02-C4, 03-P11, 02-C13, 02-C5]
+
+  - id: casa
+    titolo: Casa e affitti
+    icona: house
+    domanda: Perché trovare una casa a un prezzo giusto è così difficile?
+    area: "04"
+    notizie: [superbonus]
+    lezioni: [prezzo, soldi]
+    problemi: [case-popolari-attesa, affitto-famiglie-povere, affitti-studio-insegnamento]
+    indicatori: []
+    proposte: [04-P10, 04-P14, 04-P2, 04-P11, 02-C7, 03-P7]
+
+  - id: tasse
+    titolo: Tasse ed evasione
+    icona: receipt
+    domanda: Chi paga le tasse in Italia, e quanto si perde con l'evasione?
+    area: "01"
+    notizie: [tasse-piu-alte, evasione-100-miliardi]
+    lezioni: [soldi, regole]
+    problemi: [evasione, fisco-complicato]
+    indicatori: []
+    proposte: [01-P7, 01-P3, 01-P12, 01-P10, 01-P27, 01-P9]
+
+  - id: conti
+    titolo: Debito e conti pubblici
+    icona: landmark
+    domanda: Quanto ci costa il debito e chi decide quanto lo Stato può spendere?
+    area: "01"
+    notizie: [superbonus, immigrati-costano]
+    lezioni: [soldi, regole, prezzo]
+    problemi: [debito-interessi]
+    indicatori: [debito_annuo, deficit_annuo, interessi, spread]
+    proposte: [01-P16, 01-P17, 01-P2, 01-P1, 04-P4]
+
+  - id: prezzi
+    titolo: Prezzi, bollette ed energia
+    icona: zap
+    domanda: Perché i prezzi e le bollette salgono, e che cosa si può fare?
+    area: "03"
+    notizie: [euro-prezzi-raddoppiati]
+    lezioni: [dati, prezzo]
+    problemi: [bollette-case-fredde, caldo-esposti]
+    indicatori: [inflazione, fiducia_consumatori]
+    proposte: [03-P6, 03-P7, 03-P2, 01-P5, 03-P9]
+
+  - id: istituzioni
+    titolo: Politica e istituzioni
+    icona: building-2
+    domanda: Chi decide davvero, quanto costa la politica e come si controlla?
+    area: "08"
+    notizie: [vitalizi-meloni, parlamentari-piu-pagati]
+    lezioni: [chi-decide, legge, regole, giudicare]
+    problemi: []
+    indicatori: []
+    proposte: [08-P9, 08-P8, 08-P2, 08-P3, 08-P7]
+
+  - id: immigrazione
+    titolo: Immigrazione
+    icona: globe
+    domanda: Gli immigrati costano o contribuiscono? Che cosa dicono i dati?
+    area: "07"
+    notizie: [immigrati-costano]
+    lezioni: [dati, valori]
+    problemi: []
+    indicatori: []
+    proposte: [07-C3, 04-P11]
+
+  - id: giustizia-pa
+    titolo: Giustizia e uffici pubblici
+    icona: scale
+    domanda: Perché i processi e le pratiche durano così tanto?
+    area: "09"
+    notizie: []
+    lezioni: [chi-decide, legge]
+    problemi: [giustizia-lenta, pa-lontana]
+    indicatori: []
+    proposte: [07-C1, 07-C9, 09-C2, 09-C14, 09-C15, 09-C3]
+
+  - id: territori
+    titolo: Territori, trasporti e ambiente
+    icona: train-front
+    domanda: Perché alcuni paesi si svuotano e i treni dei pendolari sono vecchi?
+    area: "04"
+    notizie: []
+    lezioni: [chi-decide, prezzo]
+    problemi: [aree-interne, trasporti-pendolari, scuole-sismiche]
+    indicatori: []
+    proposte: [04-P6, 04-P12, 04-P3, 04-P5, 03-P4, 05-C14]
+
+  - id: crescita
+    titolo: Crescita e imprese
+    icona: trending-up
+    domanda: Perché l'Italia cresce poco da trent'anni?
+    area: "01"
+    notizie: [giovani-svogliati, superbonus]
+    lezioni: [dati, giudicare]
+    problemi: []
+    indicatori: [pil_trimestrale, produzione_industriale]
+    proposte: [01-P4, 01-P13, 01-P15, 01-P26, 05-C10]

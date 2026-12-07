@@ -1004,7 +1004,8 @@ a.codice:hover{ color:var(--c-accento); text-decoration:underline; }
 
 /* home: tre porte d'ingresso */
 .porte-grandi{ display:grid; gap:12px; grid-template-columns:1fr; margin-top:20px; }
-@media (min-width:720px){ .porte-grandi{ grid-template-columns:repeat(3,1fr); } }
+@media (min-width:720px){ .porte-grandi{ grid-template-columns:repeat(2,1fr); } }
+@media (min-width:1500px){ .porte-grandi{ grid-template-columns:repeat(4,1fr); } }
 .porte-grandi a.porta{ display:flex; gap:12px; align-items:flex-start; text-decoration:none; color:inherit; height:100%; }
 .porte-grandi a.porta:hover{ border-color:var(--c-accento); background:var(--c-accento-tenue); }
 .porte-grandi a.porta svg{ flex:none; width:24px; height:24px; color:var(--c-accento); margin-top:2px; }
@@ -1107,3 +1108,17 @@ a.codice:hover{ color:var(--c-accento); text-decoration:underline; }
 @media (min-width:720px){ .nt-pdv{ grid-template-columns:repeat(2,1fr); } }
 .nt-pdv .card p{ margin:0 0 6px; }
 .nt-scala li .chip{ margin-right:6px; }
+
+/* Temi */
+.tm-titolo{ display:flex; gap:12px; align-items:center; }
+.tm-titolo svg{ width:32px; height:32px; color:var(--c-accento); flex:none; }
+.tm-griglia{ list-style:none; padding:0; margin:12px 0 0; display:grid; gap:12px; grid-template-columns:1fr; }
+@media (min-width:720px){ .tm-griglia{ grid-template-columns:repeat(2,1fr); } }
+@media (min-width:1100px){ .tm-griglia{ grid-template-columns:repeat(3,1fr); } }
+.tm-griglia a.card{ display:flex; gap:12px; align-items:flex-start; text-decoration:none; color:inherit; height:100%; }
+.tm-griglia a.card:hover{ border-color:var(--c-accento); background:var(--c-accento-tenue); }
+.tm-griglia a.card svg{ flex:none; width:24px; height:24px; color:var(--c-accento); margin-top:2px; }
+.tm-griglia strong{ display:block; margin-bottom:4px; color:var(--c-accento); }
+.tm-griglia .nota{ display:block; margin:0; }
+.tm-griglia .tm-conta{ margin-top:6px; }
+@media (min-width:1100px){ .percorso-home.tm-lista{ grid-template-columns:repeat(2,1fr); } }

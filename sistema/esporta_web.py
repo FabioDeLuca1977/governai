@@ -685,6 +685,7 @@ def main() -> int:
                       "trasparenza": leggi(RADICE / "trasparenza" / "rapporto.md"),
                       "legislazione": leggi(RADICE / "legislazione" / "README.md")},
     }
+    dati["temi"] = temi_web(dati)
     dest = RADICE / "docs" / "data.js"
     dest.parent.mkdir(exist_ok=True)
     dest.write_text("window.GOVERNAI = " + json.dumps(dati, ensure_ascii=False, separators=(",", ":")) + ";\n",
@@ -692,6 +693,27 @@ def main() -> int:
     print(f"docs/data.js: {dest.stat().st_size / 1024:.0f} KB, {len(proposte)} proposte, {len(scen)} scenari, "
           f"{len(ind)} indicatori, {len(boll)} bollettini")
     return 0
+
+
+def temi_web(dati: dict) -> dict:
+    """Temi (temi/temi.yaml): solo collegamenti a contenuti che esistono già. Un codice sbagliato ferma l'esportazione."""
+    f = RADICE / "temi" / "temi.yaml"
+    if not f.exists():
+        return {}
+    T = yaml.safe_load(leggi(f)) or {}
+    esistono = {
+        "notizie": {n["id"] for n in (dati.get("notizie") or {}).get("notizie", [])},
+        "lezioni": {l["id"] for l in (dati.get("impara") or {}).get("lezioni", [])},
+        "problemi": {p["id"] for p in ((dati.get("tavolo") or {}).get("catalogo") or {}).get("problemi", [])},
+        "indicatori": {i["id"] for i in dati.get("indicatori", [])},
+        "proposte": {p["id"] for p in dati.get("proposte", [])},
+    }
+    errori = [f"tema {t.get('id')}: {k} '{x}' non esiste"
+              for t in T.get("temi", []) for k, ids in esistono.items() for x in (t.get(k) or []) if x not in ids]
+    errori += [f"tema {t.get('id')}: area '{t.get('area')}' non esiste" for t in T.get("temi", []) if t.get("area") not in dati.get("aree", {})]
+    if errori:
+        raise SystemExit("temi/temi.yaml: " + "; ".join(errori))
+    return T
 
 
 if __name__ == "__main__":

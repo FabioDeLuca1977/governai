@@ -124,6 +124,7 @@
       return [];
     }
     if (a === "controlli" && b === "integrita") return ["integrita/catena.jsonl"];
+    if (a === "temi") return ["temi/temi.yaml"];
     return [];
   }
   // Comunità su invito (comunita.js): il programma resta pubblico, la discussione è per le persone iscritte
@@ -431,8 +432,9 @@
             ["#/programma/per-me", "list-checks", "Capire che cosa proponiamo", "Che cosa cambia per te e le scelte principali del programma."],
             ["#/impara", "graduation-cap", "Imparare come funziona la politica", "Lezioni brevi con casi veri: chi decide, da dove vengono i soldi, valori e compromessi."],
             ["#/decidi", "scale", "Decidere su un problema", "Parti da un problema vero: dati, opzioni, criteri in chiaro e il perché della scelta."],
+            ["#/temi", "newspaper", "Capire una notizia o un tema", "Sanità, lavoro, tasse, casa…: notizie verificate, dati di oggi e punti di vista diversi."],
           ].map(([h, ic, t, d], i) => `<a class="card porta${i === 0 ? " porta-prima" : ""}" href="${h}">${icona(ic)}<span><strong>${t}</strong><span class="nota">${d}</span></span></a>`).join("")}</nav>
-          <p class="nota porte-nota"><a href="#/programma/una-pagina">Il programma in una pagina</a> · <a href="#/osservatorio">Il governo di oggi</a> · <a href="#/metodo">Come funziona GovernAI</a> · <a href="#/programma/sintesi">Le idee in 10 minuti</a> · <a href="#/notizie">Verifica una notizia</a></p>
+          <p class="nota porte-nota"><a href="#/programma/una-pagina">Il programma in una pagina</a> · <a href="#/osservatorio">Il governo di oggi</a> · <a href="#/metodo">Come funziona GovernAI</a> · <a href="#/programma/sintesi">Le idee in 10 minuti</a></p>
         </div>
         <div class="oggi-box" aria-label="Oggi in breve">
           <p class="etichetta">Oggi, ${dataLunga(D.generato)}</p>
@@ -2287,6 +2289,45 @@
       <div class="avviso info" style="margin-top:24px"><div class="avviso-titolo">${icona("compass")}Dopo le lezioni</div><p>Prova a decidere tu: <a href="#/decidi">parti da un problema vero sul Tavolo delle decisioni</a>, <a href="#/programma/valori">scegli i valori che contano per te</a> e guarda come cambia la classifica, oppure <a href="#/programma/proponi">componi un programma</a> che stia nei conti senza deficit.</p></div>
       <div class="avviso sezione"><div class="avviso-titolo">${icona("message-circle-question")}Una domanda che le lezioni non spiegano?</div><p>Scrivila: entra nella coda del governo ombra e, se una persona del progetto la approva, si studia con il metodo di sempre. La risposta compare nel sito e, se serve, diventa una lezione. Non diamo risposte automatiche senza controlli, per questo serve qualche giorno.</p><p><a class="btn s" href="${esc(linkTavolo())}" target="_blank" rel="noopener">${icona("send")}Fai una domanda<span class="vh"> (si apre GitHub in una nuova scheda)</span></a></p></div>`;
   }
+  // ---------- Temi: una porta per chi arriva da una notizia o da un argomento ----------
+  function temi(id) {
+    const T = D.temi || {}, L = T.temi || [];
+    const NN = ((D.notizie || {}).notizie) || [], LZ = ((D.impara || {}).lezioni) || [], PR = (((D.tavolo || {}).catalogo || {}).problemi) || [];
+    const notiziaCard = (n) => `<li><a class="card" href="#/notizie/${esc(n.id)}"><span class="nt-ic">${icona(n.tipo === "spiegazione" ? "split" : "newspaper")}</span><span><strong>«${esc(n.titolo)}»</strong><span class="chips">${chipGiudizio(n.giudizio)}</span></span></a></li>`;
+    if (id) {
+      const t = L.find((x) => x.id === id);
+      if (!t) return nonTrovato("Questo tema non c'è.");
+      const nn = (t.notizie || []).map((x) => NN.find((n) => n.id === x)).filter(Boolean);
+      const lz = (t.lezioni || []).map((x) => [LZ.findIndex((l) => l.id === x), LZ.find((l) => l.id === x)]).filter(([, l]) => l);
+      const pr = (t.problemi || []).map((x) => PR.find((p) => p.id === x)).filter(Boolean);
+      const ind = (t.indicatori || []).map((x) => D.indicatori.find((i) => i.id === x)).filter(Boolean);
+      const pp = (t.proposte || []).map(proposta).filter(Boolean);
+      const voci = [nn.length && ["tm-notizie", "Notizie verificate"], ind.length && ["tm-dati", "I dati di oggi"], lz.length && ["tm-lezioni", "Per capire"], pr.length && ["tm-problemi", "Problemi aperti"], pp.length && ["tm-proposte", "Che cosa propone GovernAI"]].filter(Boolean);
+      return `
+        <nav class="briciole" aria-label="Briciole di pane"><a href="#/temi">Temi</a><span aria-hidden="true">›</span><span aria-current="page">${esc(t.titolo)}</span></nav>
+        <p class="etichetta sez-etichetta">Capire un tema</p>
+        <h1 class="tm-titolo">${icona(t.icona || "tag")}${esc(t.titolo)}</h1>
+        <p class="risposta">${esc(t.domanda)}</p>
+        <p class="nota">In questa pagina: ${voci.map(([h, x]) => `<a href="#${h}" data-ancora>${esc(x)}</a>`).join(" · ")}</p>
+        ${nn.length ? `<section class="sezione" aria-labelledby="tm-notizie"><h2 id="tm-notizie">Notizie verificate</h2><p class="nota" style="margin-top:-8px">Frasi che circolano su questo tema, controllate sulle fonti ufficiali e lette da vari punti di vista.</p><ul class="nt-lista">${nn.map(notiziaCard).join("")}</ul></section>` : ""}
+        ${ind.length ? `<section class="sezione" aria-labelledby="tm-dati"><h2 id="tm-dati">I dati di oggi</h2><div class="indicatori">${ind.map(cardIndicatore).join("")}</div><p class="nota"><a href="#/dati">Tutti i dati</a></p></section>` : ""}
+        ${lz.length ? `<section class="sezione" aria-labelledby="tm-lezioni"><h2 id="tm-lezioni">Per capire</h2><p class="nota" style="margin-top:-8px">Lezioni brevi su come funzionano lo Stato e le scelte pubbliche, utili per questo tema.</p><ol class="percorso-home tm-lista">${lz.map(([i, l]) => `<li><a class="card" href="#/impara/${esc(l.id)}"><span class="ph-n" aria-hidden="true">${i + 1}</span><span><strong>${esc(l.titolo)}</strong><span class="nota">${esc(riempiLezione(l.idea))}</span></span></a></li>`).join("")}</ol></section>` : ""}
+        ${pr.length ? `<section class="sezione" aria-labelledby="tm-problemi"><h2 id="tm-problemi">Problemi aperti</h2><p class="nota" style="margin-top:-8px">Sul Tavolo delle decisioni ogni problema ha dati, opzioni e criteri in chiaro. Quelli «in arrivo» sono ancora in preparazione.</p><ul class="elenco">${pr.map((p) => `<li>${p.stato === "in_arrivo" ? `${esc(p.titolo)} <span class="nota">· in arrivo</span>` : `<a href="#/decidi/${esc(p.id)}">${esc(p.titolo)}</a>`}</li>`).join("")}</ul></section>` : ""}
+        ${pp.length ? `<section class="sezione" aria-labelledby="tm-proposte"><div class="sezione-testa"><h2 id="tm-proposte">Che cosa propone GovernAI</h2><a href="#/programma?tema=${esc(t.area)}">Tutte le proposte su ${esc(D.aree[t.area] || "questo tema")}</a></div><p class="nota" style="margin-top:-8px">Proposte del programma che toccano questo tema, con costi, valori e controlli.</p><div class="proposte-lista">${pp.map((p) => cardProposta(p)).join("")}</div></section>` : ""}
+        <div class="avviso info sezione"><div class="avviso-titolo">${icona("message-circle-question")}Hai letto qualcosa che qui non c'è?</div><p>Segnalala: una persona del progetto la guarda e, se serve, diventa una nuova scheda verificata. <a href="${esc(linkNotizia())}" target="_blank" rel="noopener">Segnala una notizia<span class="vh"> (si apre in una nuova scheda)</span></a></p></div>
+        <nav class="lezione-nav" aria-label="Temi"><a class="btn" href="#/temi">${icona("arrow-left")}Tutti i temi</a></nav>`;
+    }
+    const recenti = [...NN].sort((a, b) => String(b.data).localeCompare(String(a.data))).slice(0, 4);
+    return `
+      <p class="etichetta sez-etichetta">Notizie e temi</p>
+      <h1>Capire una notizia o un tema</h1>
+      <p class="risposta">${esc(T.introduzione || "")}</p>
+      <section class="sezione" aria-labelledby="tm-temi"><h2 id="tm-temi">Scegli un tema</h2>
+        <ul class="tm-griglia">${L.map((t) => { const k = (t.notizie || []).length; return `<li><a class="card" href="#/temi/${esc(t.id)}">${icona(t.icona || "tag")}<span><strong>${esc(t.titolo)}</strong><span class="nota">${esc(t.domanda)}</span>${k ? `<span class="nota tm-conta">${k} ${k === 1 ? "notizia verificata" : "notizie verificate"}</span>` : ""}</span></a></li>`; }).join("")}</ul>
+      </section>
+      ${recenti.length ? `<section class="sezione" aria-labelledby="tm-recenti"><div class="sezione-testa"><h2 id="tm-recenti">Notizie verificate di recente</h2><a href="#/notizie">Tutte le ${NN.length} e il metodo</a></div><ul class="nt-lista">${recenti.map(notiziaCard).join("")}</ul></section>` : ""}
+      <div class="avviso info sezione"><div class="avviso-titolo">${icona("message-circle-question")}Hai letto una notizia che qui non c'è?</div><p>Segnalala: una persona del progetto la guarda e, se serve, diventa una nuova scheda verificata, con le fonti e i vari punti di vista. <a href="${esc(linkNotizia())}" target="_blank" rel="noopener">Segnala una notizia<span class="vh"> (si apre in una nuova scheda)</span></a></p></div>`;
+  }
   // ---------- Verifica le notizie ----------
   const GIUDIZI = {
     vero: ["favorevole", "circle-check", "Vero"], in_parte: ["attenzione", "contrast", "Vero in parte"], fuorviante: ["alto", "triangle-alert", "Fuorviante"],
@@ -2326,7 +2367,7 @@
         <div class="avviso info sezione"><div class="avviso-titolo">${icona("pencil")}Hai trovato un errore?</div><p>Se un dato è sbagliato o superato, segnalalo con una fonte: correggiamo e scriviamo la data della correzione in questa pagina.</p><p><a class="btn s" href="${esc(linkNotizia())}" target="_blank" rel="noopener">${icona("send")}Segnala<span class="vh"> (si apre GitHub in una nuova scheda)</span></a></p></div>
         ${(n.correzioni || []).length ? `<p class="nota">Correzioni: ${n.correzioni.map((c) => esc(c)).join(" · ")}</p>` : ""}
         ${KS[n.id] ? `<p class="nota">${icona("calendar-clock")}Controllata ogni giorno: se una fonte ufficiale citata cambia, la scheda torna «in verifica». Prossima riverifica completa entro il ${esc(dataBreve(KS[n.id].riverifica))}.</p>` : ""}
-        <nav class="lezione-nav" aria-label="Notizie"><a class="btn" href="#/notizie">${icona("arrow-left")}Tutte le notizie</a></nav>`;
+        <nav class="lezione-nav" aria-label="Notizie"><a class="btn" href="#/notizie">${icona("arrow-left")}Tutte le notizie</a>${(((D.temi || {}).temi) || []).filter((t) => (t.notizie || []).includes(n.id)).map((t) => `<a class="btn" href="#/temi/${esc(t.id)}">${icona(t.icona || "tag")}Il tema: ${esc(t.titolo)}</a>`).join("")}</nav>`;
     }
     const gruppo = (tipo, tit, idh, ic) => { const x = L.filter((n) => (n.tipo || "notizia") === tipo); return x.length ? `<section class="sezione" aria-labelledby="${idh}"><h2 id="${idh}">${tit} <small>${x.length}</small></h2>
       <ul class="nt-lista">${x.map((n) => `<li><a class="card" href="#/notizie/${esc(n.id)}"><span class="nt-ic">${icona(ic)}</span><span><strong>«${esc(n.titolo)}»</strong><span class="chips">${chipGiudizio(n.giudizio)}${statoChip(n.id)}</span><span class="nota">${esc(n.in_breve)}</span></span></a></li>`).join("")}</ul></section>` : ""; };
@@ -2677,6 +2718,7 @@
       else { html = metodo(); titolo = "Metodo"; }
     } else if (a === "decidi") { html = tavolo(b); titolo = b ? ((((D.tavolo || {}).catalogo || {}).problemi || []).find((p) => p.id === b) || {}).titolo || "Tavolo delle decisioni" : "Tavolo delle decisioni"; }
     else if (a === "impara") { html = impara(b); titolo = b ? tit(((((D.impara || {}).lezioni) || []).find((l) => l.id === b) || {}).titolo || "Lezione") : "Impara"; }
+    else if (a === "temi") { html = temi(b); titolo = b ? ((((D.temi || {}).temi) || []).find((t) => t.id === b) || {}).titolo || "Tema" : "Notizie e temi"; }
     else if (a === "notizie") { html = notizie(b); titolo = b ? tit("«" + ((((D.notizie || {}).notizie) || []).find((n) => n.id === b) || {}).titolo + "»") : "Verifica le notizie"; }
     else if (a === "partecipa") { html = partecipa(b); titolo = "Partecipa"; }
     else if (a === "comunita" && C) { html = C.vista(b, c); titolo = { entra: "Entra", invito: "Iscrizione", richiedi: "Chiedi un invito", profilo: "Profilo", moderazione: "Moderazione", registro: "Registro della moderazione", regole: "Regole della comunità" }[b] || "Comunità"; }
@@ -2686,7 +2728,7 @@
     html += scaricaDati(fileDiPagina(a, b, params));
     main.innerHTML = html;
     if (["programma", "dati", "osservatorio", "governo", "controlli"].includes(a)) { segnaCodici(main); segnaTermini(main); }
-    if (a === "impara" || a === "decidi" || a === "notizie") segnaTermini(main);
+    if (a === "impara" || a === "decidi" || a === "notizie" || a === "temi") segnaTermini(main);
     if (a === "decidi" && b) {
       $$("[data-tv-peso]", main).forEach((el) => el.addEventListener("input", () => {
         const x = tvPesiSalvati(); x.manuale = Object.fromEntries($$("[data-tv-peso]", main).map((c) => [c.dataset.tvPeso, +c.value])); x.su = []; x.giu = [];
