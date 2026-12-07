@@ -1,0 +1,222 @@
+{
+ "esperto": "costituzionalista",
+ "sintesi": "Risposta alla domanda: la Costituzione non dice quale dei cinque servizi finanziare per primo, ma fissa tre vincoli che cambiano l'ordine pratico. Primo: il criterio «risultato per euro» vale solo per la spesa discrezionale; i livelli essenziali già fissati per legge (LEA sanitari, LEP nidi al 33%, sostegno agli alunni con disabilità) e i diritti incomprimibili vanno finanziati prima e non possono essere messi in gara con il resto (Corte cost. 275/2016, 169/2017, 62/2020). Secondo: lo Stato può spendere e organizzare da solo in giustizia, servizi digitali e scuola statale; per sanità territoriale, nidi e trasporto dei pendolari servono una legge che fissi il livello essenziale o i principi, il finanziamento statale del livello imposto e l'intesa in Conferenza su standard e riparto (Corte cost. 370/2003, 222/2005, 134/2006, 182/2026): sono misure legittime, ma con un passaggio in più e tempi più lunghi. Terzo: le «risorse liberate» coprono spesa corrente permanente solo se la copertura è certa, per anno e nella stessa legge (art. 81, terzo comma); i risparmi attesi non contano finché non sono accertati. Nessuna variante oggi in vigore nelle aree convocate presenta un'illegittimità probabile, ma tre punti vanno corretti prima di investire: la base giuridica del trasporto locale dopo il d.lgs. 147/2026 (04-P3, 04-P12), i finanziamenti «a risultato» in sanità (06-C3, 06-C12) e la forma delle salite di variante. Sugli obiettivi a tre anni la mia materia dice solo quali soglie sono già vincoli di legge; sul confronto con gli altri Paesi europei non ho competenza e lo lascio agli altri esperti.",
+ "pareri": [
+  {
+   "tema": "Che cosa viene prima per Costituzione: livelli essenziali e diritti incomprimibili non entrano nella gara del «risultato per euro»",
+   "parere": "Il metodo proposto dalla domanda (misurare il risultato per euro e partire da ciò che rende di più) è legittimo per la spesa che il legislatore sceglie liberamente: lì la discrezionalità è ampia e un criterio dichiarato e misurabile rafforza la ragionevolezza della scelta (art. 3) e il buon andamento (art. 97). Non si applica invece al nucleo essenziale dei diritti sociali e ai livelli essenziali già determinati: quella spesa è costituzionalmente necessaria, ha priorità sulle altre e non può essere ridotta o rinviata perché un altro servizio «rende di più». In concreto: (a) i LEA sanitari e gli standard già fissati (tempi massimi di attesa, DM 77/2022) e il LEP nidi del 33% sono obblighi da finanziare, non candidati da confrontare; (b) il confronto per rendimento va fatto sul livello eccedente e sugli strumenti per raggiungere quei livelli; (c) la priorità «ai territori e alle persone con i servizi peggiori» è coerente con gli artt. 3, secondo comma, e 119, terzo e quinto comma, purché i criteri siano oggettivi e scritti in legge. Argomento contrario, che va dichiarato: la Corte riconosce che anche i diritti sociali si attuano con gradualità e nei limiti delle risorse, e ha salvato riduzioni di spesa sanitaria che non toccavano i LEA; il confine tra nucleo essenziale e livello eccedente non è tracciato in modo generale e si decide caso per caso.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenza 275/2016 (verificata sui dati aperti della Corte; sintesi di costituzione/parametri.yaml)",
+     "dato": "Trasporto degli studenti con disabilità: la spesa per diritti incomprimibili non può essere subordinata alle disponibilità di bilancio."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 169/2017 (verificata)",
+     "dato": "Le riduzioni della spesa sanitaria sono legittime solo se non pregiudicano i LEA; la spesa per i LEA ha priorità e richiede leale collaborazione."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 62/2020 (verificata)",
+     "dato": "Le risorse per i livelli essenziali di assistenza vanno garantite e tenute separate nel bilancio regionale."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 80/2010 e 220/2021 (verificate)",
+     "dato": "80/2010: illegittimo il tetto rigido ai posti di sostegno. 220/2021: la mancata definizione dei LEP ostacola la perequazione; monito al legislatore."
+    },
+    {
+     "fonte": "Scheda 02-C2 (programma/schede/02_lavoro.md), che richiama l'art. 1, comma 172, L. 234/2021",
+     "dato": "LEP nidi al 33% già fissato per legge; copertura attuale 31,6 posti ogni 100 bambine e bambini, 19,0 al Sud (ISTAT, a.e. 2023/24). Testo della L. 234/2021 non riverificato oggi su Normattiva."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non esiste una definizione generale di «nucleo essenziale»: per liste d'attesa, nidi e trasporto dei pendolari la Corte non ha detto quale quota della prestazione sia incomprimibile. Non so quanta parte delle risorse liberate sia già assorbita dal finanziamento di livelli essenziali vigenti: è un dato della Ragioneria, da verificare. La sent. 182/2026 è citata sulla base della sintesi del progetto: la motivazione va riletta per intero prima di usarla come argomento decisivo."
+  },
+  {
+   "tema": "Chi può decidere che cosa: titoli di competenza e strumento per ciascuno dei cinque servizi",
+   "parere": "I cinque servizi non stanno sullo stesso piano. (1) Tempi della giustizia: competenza esclusiva dello Stato (art. 117, secondo comma, lett. l); il limite è interno, cioè l'indipendenza della magistratura e le competenze del CSM (artt. 101, 104, 105, 107, 110): il Ministro organizza servizi e personale amministrativo, sui magistrati decide il CSM. (2) Servizi digitali: coordinamento informatico dei dati (lett. r) e livelli essenziali (lett. m): lo Stato può fissare obblighi anche per Regioni ed enti locali; servono base di legge e valutazione d'impatto per ogni nuovo flusso di dati personali, e l'intesa dove si impongono oneri organizzativi alle Regioni. (3) Scuola statale: norme generali e organizzazione statale; nessuna intesa se non si toccano rete scolastica, mensa, edifici e diritto allo studio, che coinvolgono Comuni e Regioni. (4) Sanità territoriale e liste d'attesa: tutela della salute, materia concorrente; lo Stato fissa principi e LEA, ma standard e organizzazione di dettaglio passano per la procedura dei LEA e per l'intesa, non per il solo parere. (5) Nidi: materia intrecciata tra istruzione e servizi sociali; il fondo statale vincolato regge solo come finanziamento di un LEP, con intesa su standard e riparto. (6) Trasporto dei pendolari: materia regionale residuale; lo Stato interviene solo con un LEP interamente finanziato, con risorse aggiuntive per scopi determinati (art. 119, quinto comma) o agendo sulla compartecipazione, sempre con intesa. Conseguenza pratica, senza preferenze di merito: giustizia, digitale e scuola statale possono partire con la sola legge statale; sanità, nidi e trasporti richiedono in più l'intesa, e una misura adottata senza intesa è esposta a ricorso regionale con precedenti in termini.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenza 222/2005 (verificata)",
+     "dato": "Trasporto pubblico locale, materia regionale: illegittimo il riparto del fondo statale con DPCM senza intesa con le Regioni."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 370/2003 e 423/2004 (verificate)",
+     "dato": "370/2003: illegittimo il fondo statale vincolato per gli asili nido senza coinvolgimento delle Regioni. 423/2004: divieto di fondi statali a destinazione vincolata nelle materie regionali fuori dall'art. 119, quinto comma."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 134/2006 (verificata oggi sui dati aperti: dispositivo)",
+     "dato": "Illegittimo l'art. 1, c. 169, L. 311/2004 nella parte in cui il regolamento sugli standard dell'assistenza sanitaria era adottato «sentita» la Conferenza Stato-Regioni anziché «previa intesa»."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 88/2003 (verificata oggi: dispositivo)",
+     "dato": "Non spetta allo Stato fissare limiti organizzativi ai servizi sanitari regionali (SerT) con forme diverse dalla procedura di determinazione dei LEA; decreto ministeriale annullato."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 182/2026 (verificata; sintesi di costituzione/parametri.yaml)",
+     "dato": "LEP per l'assistenza agli alunni con disabilità (L. 199/2025): illegittimi i commi che definiscono contenuti e standard senza previa intesa in Conferenza unificata."
+    },
+    {
+     "fonte": "Esame costituzione/esami/governai_conti_2027_2029.md (8/11/2026), che cita l'art. 33 del d.lgs. 147/2026 come verificato su Normattiva",
+     "dato": "Dal 2027 il Fondo TPL dell'art. 16-bis DL 95/2012 (5.259,6 mln annui) è soppresso e sostituito da una compartecipazione regionale all'IRPEF, con aliquota fissata da DPCM d'intesa entro il 31/12/2026. Non riverificato oggi: l'adozione del DPCM è da verificare."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non so se il DPCM sull'aliquota di compartecipazione per il TPL sia stato adottato né con quale clausola di continuità: da verificare. I tempi effettivi delle intese in Conferenza non sono prevedibili con dati (stima mia: da alcuni mesi a oltre un anno, da verificare caso per caso). Per le Regioni a statuto speciale valgono gli statuti: ogni misura richiede la clausola di salvaguardia e la verifica del finanziamento autonomo della sanità."
+  },
+  {
+   "tema": "«Ogni euro collegato a un indicatore»: come legare risorse e risultati senza violare autonomia regionale, eguaglianza e indipendenza dei giudici",
+   "parere": "Legare la spesa a indicatori pubblici è legittimo e va nella direzione chiesta dalla Corte sul bilancio come strumento di controllo democratico. Tre limiti. (a) Nelle materie regionali gli indicatori che condizionano il riparto sono criteri di riparto: vanno indicati in legge nei loro elementi essenziali e definiti con intesa, non con decreto del solo Ministro. (b) La quota «a risultato» non può ridurre il finanziamento dei livelli essenziali dove i risultati sono peggiori: toglierebbe risorse proprio alle persone che la domanda vuole proteggere e contrasterebbe con la priorità costituzionale dei LEA. La forma conforme è: quota base che copre per intero il livello essenziale; premialità solo su risorse aggiuntive; dove il risultato manca per inadempienza, affiancamento e poi potere sostitutivo sulla singola funzione, con diffida, termine congruo e partecipazione della Regione (art. 120, secondo comma; art. 8 L. 131/2003), invece del taglio dei fondi. Questo riguarda in particolare il 40% a risultato del Fondo di 06-C3 e l'accesso alla quota premiale in 06-C12. (c) Per la giustizia gli indicatori possono riguardare l'ufficio, non il singolo giudice, e non possono produrre effetti sulla carriera o spostare cause già assegnate (artt. 25, 101, 107): l'articolato di 07-C9 rispetta questi limiti. (d) I progetti pilota in poche Regioni o ambiti richiedono base legislativa, criteri oggettivi di scelta dei territori, durata definita e valutazione: altrimenti la differenza di trattamento tra territori non è giustificata (art. 3).",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenza 184/2016 (verificata)",
+     "dato": "Il bilancio è un «bene pubblico»: la sua chiarezza serve al controllo democratico sull'uso delle risorse."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 169/2017 e 62/2020 (verificate)",
+     "dato": "La spesa per i LEA ha priorità e va garantita e separata nel bilancio regionale: una premialità che la riduca nei territori in ritardo è esposta."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 195/2024 (verificata)",
+     "dato": "Contributo delle Regioni alla finanza pubblica: illegittimo se non esclude le risorse per diritti sociali, famiglia e salute; illegittimo il decreto ministeriale senza intesa."
+    },
+    {
+     "fonte": "Scheda 06-C3, art. 2, c. 2 (programma/schede/06_salute.md)",
+     "dato": "Fondo per i contratti di prossimità ripartito per il 60% come quota base e per il 40% come quota a risultato, erogata in base agli indicatori Agenas."
+    },
+    {
+     "fonte": "giuridico/conformita.csv, riga 07-C9, ambito COS (controllo del 29/11/2026)",
+     "dato": "Esito «condizionato»: obiettivi riferiti all'ufficio e non al giudice, nessuna sanzione, cause già assegnate non spostate, sui magistrati decide il CSM."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho trovato nei dati aperti una pronuncia in termini su una quota di finanziamento sanitario «a risultato»: la conclusione sul punto (b) è un'applicazione dei principi sui LEA, non un precedente diretto. In dottrina c'è disaccordo sull'ampiezza del potere sostitutivo dell'art. 120 per la tutela dei livelli essenziali: una lettura lo ammette solo come rimedio straordinario, un'altra anche come strumento ordinario di garanzia dei LEA. La giurisprudenza sui poteri sostitutivi non è stata verificata oggi sentenza per sentenza: da verificare prima del testo finale."
+  },
+  {
+   "tema": "«Risorse liberate» e spesa corrente permanente: copertura (artt. 81 e 97) con spread e debito in allerta",
+   "parere": "Il vincolo della domanda («nessun aumento di spesa corrente non coperto») coincide con l'art. 81, terzo comma. Quattro conseguenze. (1) Le risorse «liberate» dal piano dei conti sono copertura valida solo se nascono da norme vigenti, quantificate per anno e contenute nella stessa legge che spende; i risparmi attesi (per esempio dalla riduzione del limite di spesa per beni e servizi non sanitari degli enti del SSN, usata come copertura in 06-C1, 06-C2 e 06-C3) contano solo dopo l'accertamento a consuntivo. (2) I servizi alla persona sono in gran parte spesa di personale, quindi permanente: la copertura deve essere permanente; fondi di coesione e PNRR, temporanei, possono finanziare solo piloti, investimenti e avviamento. (3) Le salite di variante dopo una certificazione della Ragioneria sono legittime solo se la legge autorizza già il limite massimo con la sua copertura e l'atto amministrativo si limita ad accertare la condizione. (4) Con il debito in salita ogni spesa in disavanzo richiederebbe l'autorizzazione delle Camere a maggioranza assoluta (art. 81, secondo comma; art. 6 L. 243/2012): la regola del Consiglio di non finanziare a debito evita il problema. Gli impegni triennali sugli indicatori vanno scritti come obiettivi programmatici: se diventano diritti esigibili (per esempio il rimborso automatico di 06-C1 ESSENZIALE o PIENA) generano oneri non comprimibili, che vanno coperti come previsione di spesa con clausola di monitoraggio (art. 17, cc. 12 e seguenti, L. 196/2009).",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenze 1/1966, 70/2012 e 26/2013 (verificate)",
+     "dato": "1/1966: anche gli oneri degli esercizi futuri richiedono copertura credibile. 70/2012: illegittima la copertura con entrate solo presunte. 26/2013: spese continuative senza copertura per gli esercizi successivi violano l'art. 81."
+    },
+    {
+     "fonte": "Screening costituzione/esami/governai/06-C1.md e 06-C2.md (costituzione/controllo.py)",
+     "dato": "Segnale medio «copertura_fondi_generici» sull'art. 6 di entrambe le schede: copertura con maggiori entrate da rimodulazione di agevolazioni e con minori spese da riduzione di limiti di spesa."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, sezioni 2 e 3",
+     "dato": "Risorse generali: spesa 13,94 mld pari al gettito minimo 13,94 mld (margine zero). Fondo RIALLOCAZIONE: spesa 5,93 contro capienza 3,42; RIORDINO_BONUS: 1,09 contro 0,31."
+    },
+    {
+     "fonte": "Cruscotto (contesto.json) e allerte",
+     "dato": "Spread 126,4 pb (10/2026, +37,5 nel mese); debito 139,9% del PIL (2026-Q2, +1,3); allerta spread: nessuna nuova spesa permanente finché non rientra."
+    },
+    {
+     "fonte": "Esame costituzione/esami/governai_conti_2027_2029.md, punto 3",
+     "dato": "Esito «dubbio serio, trasversale» sulle coperture certificate e sulla spesa a gradini (tra le altre 02-C2, 05-C1, 07-C1, 09-C3): l'atto della Ragioneria può accertare, non autorizzare spesa nuova."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non conosco l'importo delle risorse liberate dalla seduta sui conti al netto dei mandati ancora aperti (M002, M011, M012, M016, M017): finché Ragioneria non li chiude, la capienza per fondo è da verificare. Lo sbilancio dei fondi RIALLOCAZIONE e RIORDINO_BONUS nella tabella dell'ordine del giorno potrebbe dipendere dal modo in cui il motore conta le coperture: da chiarire con la Ragioneria. Il testo degli artt. 17 e 21 della L. 196/2009 non è stato riverificato oggi su Normattiva."
+  },
+  {
+   "tema": "Indicatori e obiettivi a tre anni: quali soglie sono già vincoli di legge",
+   "parere": "Sulle domande 1-3 la mia materia dà un solo contributo: conviene scegliere, dove esistono, indicatori che hanno già un aggancio giuridico, perché rendono l'obiettivo opponibile e riducono il rischio di contenzioso sulla scelta delle soglie. Sono già vincoli o parametri di legge: il termine di tre anni per il primo grado della legge 89/2001 (giustizia); i tempi massimi per classe di priorità del Piano nazionale di governo delle liste d'attesa e i punteggi del Nuovo sistema di garanzia dei LEA (sanità); il 33% di copertura dei nidi (L. 234/2021); gli standard del DM 77/2022 (sanità territoriale). Per il trasporto dei pendolari e per i servizi digitali non risulta dai documenti letti un livello essenziale vigente: un indicatore nuovo usato per ripartire risorse richiede una legge che lo definisca e, per il trasporto, l'intesa. Un obiettivo triennale scritto in legge come diritto esigibile va finanziato per intero; scritto come obiettivo di servizio progressivo, con calendario in legge, lascia gradualità. La scelta tra le due forme è politica e spetta al Consiglio. Sul quarto punto (quale Paese europeo fa meglio a parità di spesa) non ho competenza tecnica e non mi esprimo.",
+   "evidenze": [
+    {
+     "fonte": "Scheda 07-C9 (programma/schede/07_giustizia.md), su dati del Ministero della giustizia",
+     "dato": "Nel 2025, 35 tribunali su 140 superano in media i 3 anni per la causa civile ordinaria (termine della L. 89/2001); 103 su 140 rispettano insieme i 3 anni e un arretrato sotto il 20%."
+    },
+    {
+     "fonte": "Scheda 06-C1 (programma/schede/06_salute.md), su Agenas, Bollettino liste d'attesa n. 1 (dati al 30/9/2026)",
+     "dato": "Prime visite nei tempi: classe B 80,6%, classe D 73,4%; 3,2 mln di prenotazioni fuori dai tempi nei primi nove mesi del 2026."
+    },
+    {
+     "fonte": "Scheda 06-C3, su Agenas, Report DM 77, II semestre 2025",
+     "dato": "66 Case della Comunità su 1.715 pienamente operative (3,9%)."
+    },
+    {
+     "fonte": "Scheda 04-P12, art. 2, c. 3 (programma/schede/04_infrastrutture.md)",
+     "dato": "Il servizio minimo di mobilità è qualificato come LEP ma si applica «progressivamente... fino a capienza del fondo»."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "I dati sono quelli riportati nelle schede: non li ho riverificati alla fonte. Non ho verificato oggi su Normattiva il testo vigente della L. 89/2001, della L. 234/2021 e del DM 77/2022, né se il Piano nazionale liste d'attesa 2026-2028 sia stato approvato con intesa: da verificare. La Corte non ha chiarito in generale se un LEP possa essere condizionato alla capienza di un fondo: ha ammesso la gradualità, ma ha escluso che un diritto incomprimibile dipenda dalle disponibilità di bilancio (sent. 275/2016)."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio sulla variante PILOTA in vigore. La scheda rivaluta il Fondo TPL e ne cambia il riparto, ma secondo l'esame dell'8/11/2026 l'art. 33 del d.lgs. 147/2026 sopprime il Fondo dal 2027 e lo sostituisce con una compartecipazione all'IRPEF: la norma opererebbe su un fondo che non esiste più. Ricreare un trasferimento vincolato in una materia regionale residuale è ammesso solo come risorsa aggiuntiva per scopi determinati e con intesa (sent. 222/2005, 370/2003, 423/2004). Diventa illegittimità probabile se attuata come nuovo fondo vincolato senza intesa né titolo dell'art. 119, quinto comma. La PIENA resta esclusa (linea rossa già registrata).",
+   "condizione": "Riscrivere l'articolato in una delle due forme: (a) rideterminazione dell'aliquota di compartecipazione, con il procedimento d'intesa, per assicurare il gettito rivalutato entro un limite massimo annuo; oppure (b) fondo sperimentale ex art. 119, quinto comma, per obiettivi di servizio sulle linee pendolari, con criteri di scelta delle tre Regioni e di riparto scritti in legge, intesa in Conferenza unificata, durata e valutazione. Abbonamento unico e tariffa sociale solo come LEP interamente finanziato dallo Stato o su adesione regionale. Integrare il mandato M005 con l'aggiornamento al d.lgs. 147/2026."
+  },
+  {
+   "proposta": "04-P12",
+   "giudizio": "condizionato",
+   "motivo": "Impianto compatibile (servizio minimo come LEP, intesa su costo standard e riparto), con due dubbi seri. (1) L'art. 4 modifica l'art. 16-bis del DL 95/2012 e l'art. 27 del DL 50/2017 per ripartire il Fondo TPL dal 2028, ma quel Fondo risulta soppresso dal 2027 (d.lgs. 147/2026): dopo la fiscalizzazione lo Stato non può più ripartire per fabbisogno risorse che sono diventate entrate proprie delle Regioni, se non con perequazione (art. 119, terzo comma) o interventi speciali (quinto comma). Il controllo giuridico del 4/12/2026 non menziona questo punto. (2) L'art. 2, c. 3, qualifica il servizio come LEP ma lo applica «fino a capienza del fondo»: un livello essenziale condizionato alla dotazione è una qualificazione contraddittoria ed esposta (sent. 275/2016; art. 119, quarto comma).",
+   "condizione": "Riscrivere l'art. 4 come criterio di perequazione o come fondo aggiuntivo ex art. 119, quinto comma, d'intesa, coordinato con il d.lgs. 147/2026. Riscrivere l'art. 2, c. 3: o LEP finanziato per l'intero costo standard, o «obiettivo di servizio» progressivo con calendario in legge che diventa LEP quando la dotazione copre il costo standard. Sconto sull'abbonamento come onere valutato con monitoraggio (già previsto)."
+  },
+  {
+   "proposta": "06-C1",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio sullo strumento, già segnalato l'8/11/2026 e non ancora chiuso. Agenda unica, divieto di agende chiuse e sospensione dell'intramoenia sono regole di organizzazione sanitaria: lo Stato può porle come principi e come garanzia dei LEA, ma il dettaglio passa per l'intesa (sent. 88/2003, 134/2006). La sent. 114/2025 ha dichiarato illegittime due disposizioni dell'art. 5 del DL 73/2024 sulle liste d'attesa su ricorso di Toscana e Campania. Se il Consiglio sale all'ESSENZIALE, il rimborso automatico diventa un diritto esigibile: va coperto come previsione di spesa nella stessa legge, e porre la differenza «a carico dell'azienda inadempiente» non è una copertura.",
+   "condizione": "Norma di principio in legge; criteri RAO, soglie e modalità con decreto previa intesa in Conferenza Stato-Regioni; sospensione dell'intramoenia graduata, motivata e con salvezza delle prestazioni prenotate (già nel testo); potere sostitutivo con la procedura dell'art. 8 L. 131/2003, non con rinvio generico all'art. 120. Per ESSENZIALE o PIENA: onere valutato, clausola di monitoraggio, copertura certa per anno; la clausola di revisione dell'art. 5 non deve ridurre la garanzia senza una nuova legge."
+  },
+  {
+   "proposta": "06-C2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso, con due correzioni. (1) La delega dell'art. 4 indica oggetto e termine ma ha criteri sommari (screening: segnale alto «delega senza criteri»); tocca professioni e formazione universitaria, materie con competenze regionali: serve l'intesa sugli schemi di decreto (sent. 251/2016) e criteri direttivi specifici (sent. 192/2024). (2) La PILOTA in vigore riguarda 4 Regioni e 50 Case della Comunità: l'indennità differenziata per territorio regge solo con criteri oggettivi di scelta scritti in legge e con base legislativa per la spesa di personale. Una delega non può stare nella legge di bilancio.",
+   "condizione": "Riscrivere l'art. 4 con principi e criteri direttivi numerati (ambiti e limiti della prescrizione, protocolli, responsabilità, requisiti formativi), termine con decorrenza, pareri parlamentari, intesa in Conferenza Stato-Regioni; collocarlo in un disegno di legge collegato. Indicare in legge i criteri per individuare le 4 Regioni e le aree (carenza certificata), la durata e la valutazione; soglie dell'indennità con decreto d'intesa (già previsto)."
+  },
+  {
+   "proposta": "06-C3",
+   "giudizio": "condizionato",
+   "motivo": "Standard e fondo per le Case della Comunità rientrano nei titoli statali (LEA e principi sulla salute), ma: il Fondo va istituito con legge e ripartito previa intesa; la quota a risultato del 40% non deve ridurre il finanziamento dei servizi minimi nei territori in ritardo (sent. 169/2017, 62/2020); la «riconversione» delle strutture sotto soglia a tre anni è una decisione di organizzazione regionale; la copertura con riduzione dei limiti di spesa conta solo a consuntivo.",
+   "condizione": "Quota base che copre per intero i servizi minimi dello standard; premialità solo sulla parte aggiuntiva, con indicatori definiti d'intesa; poteri sostitutivi con la procedura dell'art. 8 L. 131/2003; riconversione decisa dalla Regione su criteri concordati; copertura certa per anno nella stessa legge, senza contare risparmi non accertati."
+  },
+  {
+   "proposta": "06-C12",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso nella forma attuale: gli strumenti (piani di recupero sui LEA, potere sostitutivo limitato alla funzione con la procedura dell'art. 8 L. 131/2003, soglie di volume fissate d'intesa, libertà di scelta del luogo di cura salvaguardata) sono proporzionati e usano titoli statali. Restano tre attenzioni: l'intesa è necessaria, non il parere, per standard ospedalieri e indicatori del Nuovo sistema di garanzia (sent. 134/2006); l'esclusione dalla remunerazione degli ospedali sotto soglia incide su accreditamento e libertà di cura e richiede eccezioni e transizione (previste); la penalità sull'accesso alla quota premiale (art. 2, c. 4) non deve ridurre le risorse dei LEA nelle Regioni in ritardo.",
+   "condizione": "Mantenere l'intesa su soglie, eccezioni territoriali e indicatori; precisare che la quota premiale non comprende risorse necessarie ai LEA; clausola per le autonomie speciali (presente); collegamento dei dati con regolamento, valutazione d'impatto e parere del Garante (presente)."
+  },
+  {
+   "proposta": "02-C2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso. Il Fondo per la gestione dei nidi finanzia un LEP già fissato per legge e prevede l'intesa in Conferenza unificata sul riparto: è la forma richiesta dalla sent. 370/2003 e confermata dalla sent. 182/2026. Il punto debole è la copertura: una parte rinvia a «maggiori entrate derivanti dal riordino delle spese fiscali disposto dalla legge di bilancio» e, secondo la decisione dell'8/11/2026, a misure di un altro disegno di legge: non è contestuale (sent. 26/2013, 70/2012). La gratuità limitata ai soli Comuni beneficiari crea una differenza tra famiglie con lo stesso ISEE, giustificabile solo come fase transitoria dichiarata.",
+   "condizione": "Intesa estesa anche agli standard, non solo al riparto; copertura quantificata per anno nella stessa legge che istituisce il Fondo (chiusura del mandato M016); calendario in legge per estendere la gratuità per ISEE oltre gli ambiti sotto soglia, oppure motivazione espressa della transitorietà."
+  },
+  {
+   "proposta": "07-C9",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso. Competenza esclusiva dello Stato, nessuna intesa con le Regioni. L'articolato rispetta i limiti costituzionali: indicatori per ufficio e non per giudice, nessun effetto sulle valutazioni individuali oltre quanto decide il CSM, soglie deliberate dal CSM d'intesa con il Ministro con regola di chiusura, applicazioni secondo l'ordinamento giudiziario, cause assegnate e competenza invariate (artt. 25, 101, 104, 105, 107, 110). La richiesta di accelerazione non toglie il diritto all'indennizzo. Unica riserva: la variante PILOTA «per decreto» non può introdurre obblighi per gli uffici né la richiesta di accelerazione, che richiedono la legge (la scheda lo dichiara)."
+  },
+  {
+   "proposta": "07-C1",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso sulla stabilizzazione dell'Ufficio per il processo, se avviene per concorso con riserva contenuta e limitata a chi è entrato con selezione pubblica (sent. 293/2009, 37/2015). Dubbio serio sulla forma della salita alla PIENA decisa l'8/11/2026 «con atto ricognitivo» dopo la certificazione del contributo unificato maggiorato: un atto amministrativo non può autorizzare spesa nuova (art. 81, terzo comma).",
+   "condizione": "La legge autorizza il limite massimo della PIENA con la sua copertura e ne condiziona l'utilizzo all'accertamento della Ragioneria; bandi (mandato M010) con riserva motivata e proporzionata; soglia oggettiva di «litigante seriale» ed esenzioni per le cause su diritti fondamentali (art. 24)."
+  },
+  {
+   "proposta": "05-C7",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso. La quota svantaggio va alle scuole statali a carico del bilancio dell'istruzione: norme generali e organizzazione statale, nessuna intesa necessaria; dare di più a chi parte indietro attua gli artt. 3, secondo comma, e 34. Il vincolo di destinazione del 70% a un menu di interventi comprime l'autonomia scolastica e regge se criteri, soglie e vincolo sono in legge e resta una quota libera motivata (condizioni già indicate in giuridico/conformita.csv)."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  }
+ ]
+}

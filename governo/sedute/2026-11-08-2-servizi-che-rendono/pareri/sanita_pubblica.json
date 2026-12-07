@@ -1,0 +1,105 @@
+{
+ "esperto": "sanita_pubblica",
+ "sintesi": "Risposta alla domanda, per sanità territoriale e liste d'attesa. (1) Indicatore: non la sola quota di prenotazioni nei tempi, che misura il rispetto della classe assegnata e non l'accesso reale, ma una terna: rinuncia a visite ed esami per regione (ISTAT BES), bisogni di cura non soddisfatti per attesa (Eurostat hlth_silc_08) e quota di prime visite B e D nei tempi con controllo della quota di classe P; per il territorio: Case della Comunità pienamente operative (Agenas) e ore di ADI per residente over 65. (2) Livello attuale: bisogni non soddisfatti 2,5% nel 2025 (0,9% per sola attesa), rinuncia BES 9,6% con regioni dal 5,3% al 19,5%, prime visite nei tempi B 80,6% e D 73,4%, 66 Case della Comunità pienamente operative su 1.715, 14 ore di ADI l'anno per caso. (3) Obiettivo a tre anni realistico: bisogni non soddisfatti per attesa ≤ 0,6%, nessuna regione oltre il 12% di rinuncia, D nei tempi ≥ 85%, metà delle 1.038 hub pienamente operative; quest'ultimo è raggiungibile solo se c'è il personale, che oggi è il vincolo vero. (4) Nessun Paese con spesa simile fa nettamente meglio sui tempi di attesa (la Spagna ha attese lunghe; Danimarca e Svezia fanno meglio ma spendono di più); sull'assistenza primaria fanno meglio Spagna e Portogallo, con medici e infermieri che lavorano in équipe in centri di salute pubblici e, in Portogallo, con una quota di compenso legata ai risultati (livelli di spesa pro capite da verificare su OCSE). Per il criterio «risultato per euro», l'ordine che le evidenze sostengono è: prima le regole a costo quasi nullo (agenda unica, richiamo attivo, soglie di volume, generico di base), poi la prevenzione con chiamata attiva nei territori peggiori, poi il personale infermieristico, e solo dove il personale c'è la gestione delle Case della Comunità.",
+ "pareri": [
+  {
+   "tema": "Liste d'attesa: quale indicatore e quale leva",
+   "parere": "L'indicatore ufficiale (quota di prenotazioni entro il tempo della classe di priorità) non basta per collegare la spesa al risultato: una Regione che prescrive molto in classe P risulta puntuale senza curare prima. Va affiancato dalla rinuncia alle cure per regione e dal tempo dalla prescrizione. Sulle leve: i fondi per prestazioni aggiuntive riducono le attese per poco tempo e poi la domanda risale; le garanzie di tempo massimo funzionano quando sono abbinate a più offerta, a responsabilità di chi eroga e al governo dell'appropriatezza. Le regole a costo quasi nullo della variante ZERO di 06-C1 (agenda unica con il privato accreditato, richiamo attivo, criteri RAO, pubblicazione del rapporto intramoenia/attività pubblica) sono il primo passo con il miglior rapporto tra risultato e spesa. L'obiettivo a tre anni della scheda («80% nei tempi») è già raggiunto per la classe B (80,6%): va riscritto per classe e per regione, altrimenti non misura nulla.",
+   "evidenze": [
+    {"fonte": "Agenas, Bollettino liste d'attesa n. 1, dati al 30/9/2026 (come riportato nella scheda 06-C1; non riscontrato da me sul documento originale)", "dato": "3,2 milioni di prenotazioni fuori dai tempi nei primi nove mesi del 2026; prime visite nei tempi: classe B 80,6%, classe D 73,4%; prescrizioni in classe P 34,9%, fino all'85,4% in Basilicata"},
+    {"fonte": "Eurostat, EU-SILC hlth_silc_08, 2025", "dato": "bisogni di cure mediche non soddisfatti per costo, distanza o attesa: 2,5% (1,9% nel 2024; UE 2,4%); per sola attesa 0,9%"},
+    {"fonte": "GovernAI, benchmark/sanita_accesso.md, su dati Agenas e ISTAT (elaborazione interna)", "dato": "tra le Regioni la quota di prenotazioni nei tempi non è legata alla rinuncia alle cure: correlazione di rango +0,21"},
+    {"fonte": "OCSE, Waiting Times for Health Services: Next in Line, 2020", "dato": "le garanzie di tempo massimo riducono le attese quando sono fatte rispettare e accompagnate da offerta aggiuntiva e scelta dell'erogatore (Danimarca, Inghilterra negli anni 2000, Finlandia, Portogallo); i finanziamenti temporanei da soli hanno effetti di breve durata"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste una stima ufficiale del costo della garanzia automatica (06-C1 ESSENZIALE o PIENA): 0,5-1 mld è una stima GovernAI. Non sappiamo quanta domanda aggiuntiva emergerebbe una volta che il diritto diventa esigibile, né quanta parte delle prenotazioni fuori soglia sia inappropriata. La Piattaforma Agenas copre ancora solo le prestazioni del Piano 2019-2021 e i dati del bollettino li ho letti dalle schede, non dall'originale. La correlazione +0,21 è su 21 osservazioni regionali: indica assenza di legame, non una prova causale."
+  },
+  {
+   "tema": "Il vincolo è il personale infermieristico, non gli edifici",
+   "parere": "Ogni euro speso per la gestione delle strutture territoriali rende solo se ci sono infermiere e infermieri e ore di medicina generale da metterci dentro. L'Italia ha molti medici e pochi infermieri: il divario è di mix professionale e di distribuzione. Le misure sul personale hanno effetti lenti (tre-cinque anni per le prime lauree), quindi nel triennio della domanda il risultato misurabile viene dalla permanenza in servizio e dalla redistribuzione verso le aree carenti, non da nuovi laureati. L'indennità mirata e legata alla permanenza è la componente con l'effetto più rapido; le borse hanno effetto solo se i posti nei corsi di laurea vengono coperti. Il pilota 06-C2 in vigore è il modo corretto di misurare l'effetto prima di estendere la spesa.",
+   "evidenze": [
+    {"fonte": "OCSE, Health at a Glance 2025; Eurostat hlth_rs_prs2, 2024", "dato": "6,9 infermiere e infermieri in attività ogni 1.000 abitanti contro 9,2 della media OCSE; medici 5,4 ogni 1.000 (OCSE, 2023) contro 3,9; rapporto infermieri/medici circa 1,2-1,3"},
+    {"fonte": "Gimbe, VIII Rapporto sul SSN, ottobre 2025 (fonte indipendente, da verificare su dati SISAC/Ministero)", "dato": "oltre 5.500 medici di medicina generale mancanti"},
+    {"fonte": "OCSE, Nurses in Advanced Roles, 2010 e aggiornamenti", "dato": "per la cronicità stabile gli infermieri di pratica avanzata ottengono esiti clinici comparabili a quelli dei medici, con soddisfazione dei pazienti uguale o maggiore; l'effetto sui costi è incerto"}
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Il rapporto tra domande e posti nei corsi di infermieristica negli ultimi anni accademici è da verificare: se le domande sono vicine ai posti, le borse da sole non aumentano i laureati. Non c'è una valutazione italiana dell'effetto di un'indennità di area disagiata sulla permanenza. Il numero di personale effettivamente in servizio nelle Case della Comunità non è noto: è l'oggetto del mandato M006, ancora aperto. La certezza alta riguarda la diagnosi (carenza e mix), non l'efficacia delle singole leve."
+  },
+  {
+   "tema": "Case della Comunità e assistenza domiciliare: cosa rende e cosa no",
+   "parere": "Finanziare la gestione delle Case della Comunità è ragionevole per non lasciare inutilizzato un investimento già fatto, ma le evidenze dicono che l'assistenza primaria in équipe migliora accesso, continuità e presa in carico dei cronici; non dicono in modo solido che riduca la spesa complessiva. I risparmi da ricoveri e accessi impropri al pronto soccorso non vanno contati come copertura (le schede non lo fanno, ed è corretto). Il pagamento per quota a risultato previsto da 06-C3 è la parte più utile: lega i fondi alle ore effettive di apertura e alle prese in carico. Per l'ADI l'indicatore «10% degli over 65» conta i casi, non l'intensità: con 14 ore l'anno per caso non è una presa in carico. Va misurata anche l'intensità (ore per residente over 65).",
+   "evidenze": [
+    {"fonte": "Agenas, Report nazionale DM 77, II semestre 2025", "dato": "66 Case della Comunità pienamente operative su 1.715 programmate (3,9%); 781 con almeno un servizio; Ospedali di Comunità con almeno un servizio 163 su 594"},
+    {"fonte": "CERGAS Bocconi, Rapporto OASI 2025", "dato": "ADI: in media 14 ore l'anno per caso trattato nel 2023, contro 16 nel 2021"},
+    {"fonte": "Ministero della Salute, Annuario statistico del SSN 2023 (elaborazione GovernAI in benchmark/sanita2_cura.md; stima)", "dato": "circa 1,2 ore di ADI l'anno per residente over 65; 0,3 in Piemonte, 3,0 in Abruzzo"},
+    {"fonte": "KPMG-Plexus 2015 sul modello Buurtzorg (Paesi Bassi), citato nella scheda 06-C8", "dato": "costo totale per paziente nella media nazionale; il vantaggio è su qualità percepita e condizioni di lavoro, non sul costo"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Gli studi sulle Case della Salute di Emilia-Romagna e Toscana (meno accessi impropri al pronto soccorso) sono regionali, osservazionali e da verificare nel dettaglio; non sappiamo se l'effetto si ripete nelle Regioni con meno personale e meno capacità amministrativa. La letteratura internazionale è divisa sull'effetto dell'assistenza primaria rafforzata sui ricoveri evitabili e sulla spesa totale. Il livello effettivo di copertura ADI degli over 65 è da verificare (il 10,9% attribuito ad Agenas per il 2024 ha un perimetro diverso dall'Annuario). Il dato sulle 66 strutture è di fine 2025: quello successivo alla chiusura del target PNRR (30/6/2026) non l'ho verificato."
+  },
+  {
+   "tema": "Dove il risultato per euro è più alto: prevenzione con chiamata attiva e soglie di volume",
+   "parere": "Tra le misure dell'area, quelle con il rapporto più favorevole tra risultato atteso e spesa sono due, entrambe a costo basso e con effetto concentrato nei territori con i servizi peggiori, come chiede il vincolo di equità della domanda. Primo: screening oncologici e vaccini con invito attivo, test del colon-retto a domicilio o in farmacia e richiamo del medico (06-C13): l'efficacia degli screening organizzati è consolidata e il divario tra Regioni è molto ampio. Secondo: concentrare la chirurgia oncologica complessa nei centri sopra soglia di volume (06-C12): il legame tra volumi ed esiti è tra i più documentati in sanità. In entrambi i casi l'indicatore è pubblico, annuale e già rilevato.",
+   "evidenze": [
+    {"fonte": "Ministero della Salute, Nuovo sistema di garanzia 2024 (come riportato nella scheda 06-C12)", "dato": "mammografia nel programma pubblico: 15,2% in Calabria, 73,9% in Emilia-Romagna; nessuna Regione del Mezzogiorno al 60%"},
+    {"fonte": "ISS, sorveglianza PASSI 2019-2023 (come riportato nella scheda 06-C13)", "dato": "chi non riceve né lettera né consiglio del medico fa il test di screening solo nel 5% dei casi; senza test del colon-retto l'86% in Calabria"},
+    {"fonte": "Agenas, Programma nazionale esiti 2025 (come riportato nella scheda 06-C12; il totale è una stima)", "dato": "circa 30.000 pazienti l'anno operati di tumore in ospedali sotto le soglie di volume; 109 reparti con 5 o meno interventi al seno l'anno"},
+    {"fonte": "Eurostat, vaccinazione antinfluenzale over 65, ultimo anno (in benchmark/sanita2_prevenzione.md)", "dato": "Italia 52,5% (2025), Danimarca 75,6% (2024), Irlanda 74,7% (2025), Portogallo 67,5% (2024), Spagna 59,7% (2025)"}
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Le stime di costo (screening a domicilio circa 0,12 mld, chiamata attiva vaccini 0,04-0,06 mld, rimborso viaggi 0,01-0,03 mld) sono di GovernAI, non ufficiali. Non sappiamo quanto l'adesione salga al Sud con il solo invito attivo se mancano i centri di secondo livello per gli approfondimenti. Per le soglie di volume, la concentrazione allunga le distanze: l'effetto sull'accesso delle persone anziane e delle aree interne non è misurato in Italia. Il beneficio della mammografia nella fascia 45-49 anni è più discusso in letteratura rispetto alla fascia 50-69."
+  },
+  {
+   "tema": "Inflazione e Fondo sanitario: il potere d'acquisto dei servizi scende",
+   "parere": "Con l'inflazione al 5,6% l'aumento nominale del FSN per il 2027 non copre l'aumento dei prezzi: a parità di regole il volume reale di servizi finanziabile diminuisce, e i costi delle misure dell'area espressi in euro nominali sono sottostimati. Questo rafforza la preferenza, nel breve periodo, per le misure regolatorie e per quelle a costo basso, e consiglia di indicizzare le stime di costo delle varianti che comportano personale (06-C2, 06-C3). Se questa perdita reale vada compensata è una scelta di bilancio e di valori che spetta al Consiglio; il dato tecnico è che senza compensazione gli obiettivi a tre anni sulle attese diventano meno probabili.",
+   "evidenze": [
+    {"fonte": "DDL bilancio 2027, A.C. 3174, art. 69; Camera dei deputati su dati Corte dei conti (dal dossier 06)", "dato": "FSN a circa 146,3 mld nel 2027, +3,4 mld sul 2026: circa +2,4% nominale (calcolo mio sui dati del dossier)"},
+    {"fonte": "Cruscotto GovernAI, contesto.json, HICP novembre 2026 (provvisorio)", "dato": "inflazione al 5,6% annuo, +4,5 punti in dodici mesi"},
+    {"fonte": "ISTAT, conti SHA via Eurostat hlth_sha11_hf, 2025", "dato": "spesa sanitaria pagata direttamente dalle famiglie 42,4 mld, 22,3% della spesa sanitaria corrente (UE 15,1% nel 2024)"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non conosco il deflatore specifico della spesa sanitaria per il 2026-2027: i prezzi sanitari (personale con contratti pluriennali, farmaci con prezzi negoziati) non seguono l'HICP mese per mese, quindi la perdita reale può essere minore nel breve e arrivare con i rinnovi contrattuali. Non sappiamo quanto durerà l'inflazione a questo livello. L'effetto sulla spesa privata e sulla rinuncia alle cure nel 2026 non è ancora misurato."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "06-C1",
+   "giudizio": "condizionato",
+   "motivo": "La variante ZERO in vigore è coerente con le evidenze e con il criterio del risultato per euro: agenda unica, richiamo attivo e criteri RAO sono le leve a costo nullo più documentate. Salire a ESSENZIALE (0,5 mld, stima non ufficiale) prima di avere almeno un anno di dati della Piattaforma con le nuove regole rischia di pagare prestazioni che l'offerta non è in grado di erogare e di indurre domanda inappropriata.",
+   "condizione": "Mantenere la ZERO; riscrivere gli obiettivi per classe di priorità e per regione (l'80% a tre anni è già raggiunto per la classe B) e aggiungere come indicatori di risultato la rinuncia alle cure per regione e la quota di classe P; valutare la ESSENZIALE solo dopo dodici mesi di dati Agenas e partendo dalle Regioni con più prenotazioni fuori soglia."
+  },
+  {
+   "proposta": "06-C2",
+   "giudizio": "condizionato",
+   "motivo": "È la misura che agisce sul vincolo reale del sistema e senza di essa 06-C3 perde efficacia. Gli effetti sulla dotazione però arrivano in tre-cinque anni e l'efficacia dell'indennità sulla permanenza non è mai stata misurata in Italia: il pilota in vigore è la scelta tecnicamente corretta.",
+   "condizione": "Il pilota deve misurare, con gruppo di confronto, permanenza in servizio e posti coperti nelle aree carenti, e verificare prima il rapporto tra domande e posti nei corsi di laurea in infermieristica; l'estensione a ESSENZIALE va decisa sui risultati del pilota e sui dati del mandato M006, con i costi di personale indicizzati all'inflazione."
+  },
+  {
+   "proposta": "06-C3",
+   "giudizio": "condizionato",
+   "motivo": "Evita che le strutture costruite con il PNRR restino senza servizi e la quota a risultato lega i fondi alle ore effettive; ma senza personale la quota base finanzia costi fissi di edifici poco utilizzati, e i risparmi attesi su ricoveri e pronto soccorso non sono dimostrati in modo solido.",
+   "condizione": "Erogare i fondi per hub solo dove il contratto di prossimità documenta il personale effettivamente in servizio (dati M006); alzare la quota a risultato rispetto al 40% previsto oppure condizionare la quota base a un minimo di ore di apertura; misurare l'ADI anche per intensità (ore per residente over 65) e non solo per numero di casi; partire dalle Regioni con meno strutture operative."
+  },
+  {
+   "proposta": "06-C8",
+   "giudizio": "favorevole",
+   "motivo": "La variante PILOTA (0,02 mld su fondi di coesione, con distretti di controllo) costa poco, è disegnata per essere valutata e affronta un difetto documentato dell'ADI italiana, pagata ad accesso e con poche ore per caso. Correttamente non promette risparmi: l'esperienza olandese mostra qualità e benessere del personale migliori a costo nella media."
+  },
+  {
+   "proposta": "06-C12",
+   "giudizio": "favorevole",
+   "motivo": "Il legame tra volume di interventi ed esiti nella chirurgia oncologica è tra le evidenze più solide in sanità, il costo è molto basso (0,015-0,05 mld, stima GovernAI) e la pubblicazione degli esiti per ospedale collega la spesa a un indicatore pubblico. Avvertenza tecnica: la concentrazione allunga le distanze; le eccezioni per aree lontane e il rimborso del viaggio previsti dalla scheda sono necessari, e l'accesso delle persone anziane va monitorato dal primo anno."
+  },
+  {
+   "proposta": "06-C13",
+   "giudizio": "condizionato",
+   "motivo": "Screening organizzati con invito attivo e vaccinazione antinfluenzale degli over 65 con chiamata sono interventi di efficacia consolidata e con il divario territoriale più ampio: è la spesa dell'area con il miglior rapporto atteso tra risultato ed euro, concentrata dove i servizi sono peggiori. Il colloquio di prevenzione a 45, 60 e 70 anni ha invece evidenze deboli: gli studi sui controlli generali di salute negli adulti non mostrano riduzioni di mortalità.",
+   "condizione": "Dare priorità alle componenti screening, vaccini e generico di base (varianti ZERO o ESSENZIALE), partendo dalle Regioni con adesione più bassa e verificando che esistano i centri per gli approfondimenti di secondo livello; il colloquio di prevenzione della PIENA va introdotto solo come sperimentazione valutata."
+  }
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "inflazione", "condizione": ">", "soglia": 5.0, "periodo": "2026-12", "probabilita": 0.8},
+  {"indicatore": "disoccupazione", "condizione": ">", "soglia": 6.3, "periodo": "2026-11", "probabilita": 0.75},
+  {"indicatore": "fiducia_consumatori", "condizione": "<", "soglia": -22.0, "periodo": "2026-12", "probabilita": 0.75}
+ ]
+}

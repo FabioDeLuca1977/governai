@@ -35,3 +35,11 @@
 - **Le serie archiviate non sono un segnale.** 48 serie cambiate in un giorno vengono dagli script di ricerca nuovi (giustizia, Comuni, appalti, opere), non dalle fonti. Come per i cambi di variante notati il 16/11, il bollettino dovrebbe separare ciò che cambia alla fonte da ciò che cambia perché il progetto ha aggiunto dati.
 - **Errori che si ripetono.** L'errore del modulo europa è alla seconda settimana e si aggiunge lo script 07c fermo per un modulo mancante (`pymupdf`) nell'ambiente automatico. Un errore che dura più di tre giorni andrebbe portato in cima al bollettino, non lasciato nel registro tecnico.
 - **Coda del Consiglio: quarta settimana.** Le stesse quattro domande e un riesame, con due sedute che la verifica indica da riesaminare. Le previsioni registrate (95, di cui 10 verificate) invecchiano senza sedute nuove.
+
+### 2026-12-07
+
+- **Un'allerta nuova in un mese fermo.** La disoccupazione giovanile sopra il 20% è il primo ingresso dal 9/11: conferma che il bollettino dovrebbe mettere in evidenza ingressi e uscite, e mostrare le altre allerte come stato con la loro durata.
+- **Quando l'errore cambia causa.** Lo script 07c è ancora fermo, ma non più per il modulo mancante: ora la fonte restituisce una risposta che non è JSON. Un errore che cambia messaggio sembra nuovo ogni volta; contare i giorni di fermo per script, non per messaggio, lo renderebbe visibile.
+- **Scadenze UE appena passate.** La direttiva 2024/1260 (confisca) è scaduta il 23/11 senza misure notificate, ed è collegata a proposte del programma (07-C2, 07-C4). Il momento utile per segnalarla al Consiglio è prima del termine: servirebbe un avviso a 90 giorni per le direttive collegate a proposte.
+- **La coda del Consiglio si muove.** La prima seduta a richiesta tenuta dall'attività quotidiana riduce la coda da quattro a tre voci (due domande e un riesame). A una al giorno si esaurisce in settimana, salvo riesami nuovi: le due sedute «da riesaminare» ne produrranno.
+- **Verifica delle notizie senza candidate.** Le verifiche recenti degli altri riguardano quasi solo immagini e video generati: nessuna tocca decisioni pubbliche, conti o leggi. La coda delle fonti esterne andrebbe filtrata per tema, per non rileggere ogni giorno voci non candidabili.

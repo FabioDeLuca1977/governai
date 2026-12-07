@@ -72,3 +72,17 @@ Nessuna revisione necessaria.
 - consiglio: 95 previsioni, 0 verificate oggi, 24 verificate in totale
 - verifica sedute: 2 attive, 0 confermate, 2 da riesaminare
 - modelli non ricalcolati: nessun dato nuovo e nessuna nuova allerta
+## 6. Nota del livello AI
+
+**Cosa è successo.** Nessun documento ufficiale nuovo e nessun dato Eurostat aggiornato: non c'è alcuna modifica a fondi, coperture o conformità. Rispetto a lunedì scorso le allerte sono sei, non più cinque: si è aggiunta la disoccupazione giovanile sopra il 20% (21,8% a ottobre, +0,8 sul mese). Restano inflazione al 5,6%, spread in salita (126,4 punti base), debito al 139,9% del PIL e fiducia dei consumatori in calo; il PIL del terzo trimestre è a +0,1%. Sul fronte europeo, la direttiva (UE) 2024/1260 su recupero e confisca dei beni ha il termine scaduto il 23/11/2026 senza misure italiane notificate; la 2024/869 (piombo e diisocianati) resta in messa in mora con zero misure. Oggi il Consiglio ha tenuto la seduta a richiesta «Servizi che rendono»; in coda restano due domande e un riesame.
+
+**Opzioni sostenibili per il momento.**
+1. Giovani: dare priorità, dentro le coperture già individuate, alle varianti piene su ITS, competenze e dispersione (05-C4, 05-C2, 05-C1), come indica l'allerta nuova.
+2. Redditi reali: preferire le misure regolatorie a costo zero (02-C1 e 03-P2 nella variante ZERO), che non consumano coperture con inflazione alta.
+3. Conti: nessuna nuova spesa permanente finché lo spread non rientra; 07-C5 resta sospesa per la regola sul debito.
+4. Obblighi UE: collegare il recepimento della direttiva 2024/1260 alle proposte 07-C2 e 07-C4 e dare una misura alla 2024/869: costo basso, sanzioni evitate.
+
+**Decisioni che spettano alle persone.**
+- Se trattare le allerte che durano da un mese come uno stato stabile, da rivedere nel riesame della seduta sui conti.
+- Se dedicare una sessione alla coda del Consiglio, che l'attività quotidiana smaltisce una domanda al giorno.
+- Se correggere lo script `07c_giustizia_accesso.py`, in errore da più di una settimana (oggi la fonte risponde con dati non leggibili).

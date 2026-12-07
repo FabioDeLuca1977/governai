@@ -1,0 +1,114 @@
+{
+ "esperto": "europa_esteri",
+ "sintesi": "Risposta alla domanda, per la parte europea: tra i cinque servizi, quelli che rendono di più per euro nazionale sono quelli in cui l'investimento è già stato pagato dal PNRR e manca solo la gestione (Case della Comunità, nidi, Ufficio per il processo), perché l'euro aggiuntivo attiva capitale già speso e risponde alle raccomandazioni 2, 4 e 6 del Semestre 2026; vengono poi gli investimenti finanziabili con la coesione 2021-2027, che non pesano sul tetto di spesa netta ma non possono pagare la gestione ordinaria; per ultimi i piloti. Le «risorse liberate» valgono per le regole UE solo se sono entrate decise per legge o tagli effettivi: il tetto di crescita della spesa netta è 1,9% nel 2027, 1,7% nel 2028 e 1,5% nel 2029, in termini nominali, con inflazione al 5,6%. La clausola di salvaguardia nazionale adottata dal Consiglio il 9/11/2026 non crea spazio per i servizi (secondo il quadro del progetto copre difesa e una quota energia; il testo dell'atto adottato è da verificare). Per indicatori e confronti consiglio le misure europee già armonizzate (EU-SILC, obiettivi di Barcellona, Quadro di valutazione UE della giustizia, Decennio digitale); il confronto «chi fa meglio con la stessa spesa» non è verificato sulle fonti per nessuno dei cinque servizi e va affidato con un mandato. Nelle aree convocate ci sono 35 procedure d'infrazione e 8 obblighi critici di recepimento scaduti: costano poco e, per la regola 12, vanno affrontati in questa seduta.",
+ "pareri": [
+  {
+   "tema": "Quanto spazio creano davvero le «risorse liberate» secondo le regole UE",
+   "parere": "Il vincolo operativo è uno solo: la crescita della spesa netta. Una spesa nuova per i servizi è compatibile solo se compensata, nello stesso atto, da entrate discrezionali decise per legge o da tagli effettivi; gettito da lotta all'evasione, residui e risparmi stimati ex ante non creano spazio. Con inflazione al 5,6% i tetti nominali (1,9% nel 2027) comportano una riduzione reale della spesa: l'adeguamento dei costi dei servizi ai prezzi consuma spazio prima di ogni misura nuova. La procedura per disavanzo eccessivo è sospesa, non chiusa, e il Consiglio ha già registrato una deviazione nel 2025: una nuova deviazione la riattiverebbe. La clausola nazionale non è utilizzabile per sanità, scuola, giustizia e digitale.",
+   "evidenze": [
+    {"fonte": "Consiglio UE, raccomandazione del 10/07/2026 sull'Italia (CELEX 32026H03925), come riportata in europa/semestre.md", "dato": "Tassi massimi di crescita della spesa netta: 1,3% nel 2025, 1,6% nel 2026, 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029; «la procedura per i disavanzi eccessivi per l'Italia è sospesa»"},
+    {"fonte": "Consiglio UE, raccomandazione del 10/07/2026, considerando 16 e raccomandazione 1", "dato": "Secondo la Commissione la spesa netta è cresciuta dell'1,5% nel 2025 (tetto 1,3%); la raccomandazione 1 parla di «significativa deviazione registrata nel 2025» e chiede di «migliorare l'efficienza e l'efficacia della spesa pubblica»"},
+    {"fonte": "Consiglio UE, raccomandazione del 9/11/2026 (CELEX 32026H06151), elencata in europa/semestre.md", "dato": "Il Consiglio consente all'Italia di deviare dai tassi massimi di spesa netta con la clausola di salvaguardia nazionale; ambito secondo giuridico/quadro_UE.md: difesa fino al 2028, tetto 1,5% del PIL annuo, con quota energia 0,3% annuo"},
+    {"fonte": "Reg. (UE) 2024/1263, come sintetizzato in giuridico/quadro_UE.md", "dato": "Spesa finanziata dall'UE e cofinanziamento nazionale dei programmi UE sono esclusi dalla spesa netta"},
+    {"fonte": "Cruscotto GovernAI (contesto.json), dati 2026-10 e 2026-11", "dato": "Inflazione HICP 5,6% (provvisorio); spread 126,4 pb (+37,5 nel mese); debito trimestrale 139,9% del PIL (2026-Q2, provvisorio)"}
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho letto il testo integrale della raccomandazione del 9/11/2026: importi, anni e voci coperte dalla clausola sono da verificare. Non è noto l'esito della valutazione della Commissione sulla spesa netta 2026. Il gettito effettivo delle coperture del piano dei conti è oggetto dei mandati M002, M011 e M012, ancora aperti: finché non sono chiusi, l'ammontare delle risorse liberate è una stima."
+  },
+  {
+   "tema": "Continuità dopo il PNRR: dove un euro di gestione attiva più capitale già pagato",
+   "parere": "Sanità territoriale, nidi e giustizia hanno in comune che il PNRR ha finanziato edifici, piattaforme e personale a termine, non la gestione a regime. Dal punto di vista europeo sono la priorità più solida: la raccomandazione 2 del 2026 chiede di «garantire la continuità delle riforme e degli investimenti» del dispositivo, e la regola del dispositivo presuppone che traguardi e obiettivi già conseguiti non siano annullati. Il vincolo è il personale, non il fondo: senza infermieri, educatori e addetti stabilizzati la spesa nazionale finanzia edifici vuoti. La gestione corrente va coperta con risorse nazionali dentro il tetto di spesa netta.",
+   "evidenze": [
+    {"fonte": "Agenas, Report nazionale DM 77, II semestre 2025 (citato in ministeri/06_salute.md)", "dato": "Al 31/12/2025, 66 Case della Comunità pienamente operative su 1.715 programmate (3,9%); 781 (45%) con almeno un servizio attivo"},
+    {"fonte": "Corte dei conti, Relazione sullo stato di attuazione del PNRR, Doc. XIII-bis n. 7, maggio 2026 (citata in ministeri/04_infrastrutture_territori.md)", "dato": "Le amministrazioni stimano 24,2 mld di spesa PNRR da sostenere oltre il 2026 su circa 66 misure; una sezione è dedicata alla sostenibilità della spesa corrente dopo la chiusura del Piano"},
+    {"fonte": "Ministero della Giustizia, Relazione sull'attuazione degli interventi PNRR, agosto 2026 (citata in ministeri/07_giustizia_interno_difesa.md)", "dato": "Disposition time civile nel I semestre 2026: 1.251 giorni (−50,2% sul 2019, obiettivo PNRR −40%); circa 10.000 unità di personale PNRR finanziate a termine fino al 30/6/2026"},
+    {"fonte": "ISTAT, Offerta di nidi, febbraio 2026 (citato in ministeri/02_lavoro_welfare_famiglia.md)", "dato": "31,6 posti ogni 100 bambine e bambini 0-2 anni nel 2023/24; Sud 19,0%, Isole 19,5%, Centro 40,4%"},
+    {"fonte": "Reg. (UE) 2021/241, art. 24 par. 3", "dato": "Il conseguimento soddisfacente di traguardi e obiettivi presuppone che le misure relative a quelli già conseguiti non siano state annullate"},
+    {"fonte": "Consiglio UE, raccomandazione del 10/07/2026, raccomandazioni 2, 4 e 6", "dato": "Continuità di riforme e investimenti PNRR; «ridurre ulteriormente l'arretrato e i tempi di esaurimento nel sistema giudiziario»; «accesso più tempestivo a un'assistenza sanitaria a prezzi accessibili, anche rimediando alle carenze di personale»; accesso a servizi di assistenza di qualità tenendo conto delle disparità territoriali"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "L'esito della valutazione della Commissione sull'ultima rata (28,4 mld, 156 obiettivi, richiesta il 29/9/2026) è da verificare. Dopo l'ultimo pagamento (31/12/2026) la leva dell'art. 24 si riduce: quali obblighi di durata restino negli accordi di finanziamento e con quali conseguenze è da verificare. Il dato semestrale sulla giustizia è più favorevole di quello annuale (1.789 giorni nel 2025): la tenuta del risultato senza personale PNRR non è misurata. Non esiste un censimento delle opere PNRR con costi di gestione ricorrenti (previsto da 04-P1)."
+  },
+  {
+   "tema": "Fondi di coesione e Fondo sociale per il clima: cosa possono pagare e cosa no",
+   "parere": "La coesione 2021-2027 è la sola leva che finanzia servizi senza pesare sul tetto di spesa netta, e la spesa è in forte ritardo: c'è margine di riprogrammazione, che la raccomandazione 2 incoraggia con le flessibilità del riesame intermedio. Ma la coesione paga investimenti e costi ammissibili fino al 31/12/2029, non la spesa ordinaria di funzionamento degli enti; il FSE+ può sostenere servizi alle persone entro le regole di ammissibilità. Tre conseguenze per la seduta: il fondo COESIONE_2127 del programma è già a capienza (2,00 su 2,00) e non può assorbire nuove varianti; le quote di gestione imputate alla coesione (04-P1, parte di 04-P3 e 09-C2) vanno spostate su risorse nazionali; ogni servizio avviato con fondi UE deve avere una copertura nazionale dal 2030, altrimenti si ripete il precipizio del dopo-PNRR. Le misure imputate al Fondo sociale per il clima (04-P2, 04-P3) non sono finanziabili finché il Piano sociale per il clima italiano non è approvato.",
+   "evidenze": [
+    {"fonte": "Commissione europea, Cohesion Open Data, ciclo di agosto 2026 (citato in ministeri/04_infrastrutture_territori.md)", "dato": "Spesa ammissibile dichiarata dai programmi italiani FESR, FSE+ e JTF 2021-2027: 13,9 mld, pari al 19,1% della dotazione"},
+    {"fonte": "Presidenza del Consiglio, nota del 22/1/2026 (citata nello stesso dossier)", "dato": "Spesa certificata al 31/12/2025: 8,9 mld su 72,9 mld (12,2%)"},
+    {"fonte": "Reg. (UE) 2021/1060, artt. 63-64, come valutato in giuridico/conformita_UE.csv (04-P1) e giuridico/note_UE.md", "dato": "I fondi di coesione non coprono i costi ordinari di funzionamento degli enti; ammissibilità della spesa fino al 31/12/2029"},
+    {"fonte": "Ordine del giorno della seduta, sezione 3 «Fondi contesi»", "dato": "COESIONE_2127: spesa 2,00 mld, capienza 2,00 mld"},
+    {"fonte": "giuridico/quadro_UE.md, sezione 5 (aggiornato all'8/11/2026)", "dato": "Fondo sociale per il clima: il Piano italiano non è ancora approvato; ETS2 al via nel 2028"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non conosco la quota dei programmi italiani ancora non impegnata e quindi davvero riprogrammabile, né il rischio di disimpegno automatico (regola n+3) programma per programma: da verificare su OpenCoesione e Cohesion Open Data. Le condizioni esatte delle flessibilità del riesame intermedio (priorità ammesse, tassi di cofinanziamento) sono da verificare sul regolamento di modifica. Lo stato del Piano sociale per il clima va riverificato alla data della seduta. Il quadro 2028-2034 è ancora in negoziato: nessuna copertura certa dopo il 2029."
+  },
+  {
+   "tema": "Indicatori di risultato e confronti europei: usare le misure già armonizzate",
+   "parere": "Per legare ogni euro a un indicatore pubblico conviene scegliere, dove esiste, la misura europea armonizzata: è confrontabile tra Paesi, è già usata nel Semestre e non è costruita da chi spende. Sanità: bisogni di cure mediche non soddisfatti per costi, distanza o attese (EU-SILC), accanto ai tempi per classe di priorità. Nidi: obiettivo di Barcellona, con il divario territoriale accanto al dato nazionale. Giustizia: disposition time per grado, come nel Quadro di valutazione UE della giustizia e nei dati CEPEJ, misurato sull'anno intero. Digitale: indicatori del Decennio digitale. Trasporto dei pendolari: non ho trovato un indicatore UE armonizzato di qualità del servizio; restano passeggeri al giorno ed età della flotta, da fonti nazionali. Sul quarto quesito (quale Paese fa meglio con la stessa spesa) non ho dati verificati per nessun servizio: la risposta richiede di incrociare esiti e spesa per funzione (Eurostat COFOG) e non va improvvisata.",
+   "evidenze": [
+    {"fonte": "Eurostat, EU-SILC, hlth_silc_08 (citato in ministeri/06_salute.md)", "dato": "Bisogni di cure mediche non soddisfatti in Italia: 2,5% nel 2025 (1,9% nel 2024); media UE 2,4%"},
+    {"fonte": "Consiglio UE, raccomandazione dell'8/12/2022 sugli obiettivi di Barcellona (citata in giuridico/conformita_UE.csv e ministeri/02)", "dato": "Obiettivo UE 2030: 45% dei bambini sotto i 3 anni in servizi educativi; in Italia 31,6 posti ogni 100 bambini (ISTAT, 2023/24); LEP nazionale del 33% entro il 2027 (L. 234/2021)"},
+    {"fonte": "Ministero della Giustizia, DG Statistica, Continuous Monitoring PNRR 2025 (citato in ministeri/07)", "dato": "Disposition time civile nei tre gradi nel 2025: 1.789 giorni (−28,8% sul 2019); tribunale 435 giorni"},
+    {"fonte": "Decisione (UE) 2022/2481, programma Decennio digitale 2030 (obiettivi citati in ministeri/09_pa_digitale.md)", "dato": "Obiettivi 2030: 100% dei servizi pubblici chiave online, 80% degli adulti con competenze digitali di base"},
+    {"fonte": "Bundesrat, Drucksache 402/25 (citato in ministeri/04_infrastrutture_territori.md)", "dato": "Il Deutschlandticket costa 3 mld l'anno, 1,5 dallo Stato federale e 1,5 dai Länder; le valutazioni citate nel dossier indicano effetti maggiori dove l'offerta è già buona"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "I valori italiani e degli altri Paesi nel Quadro di valutazione UE della giustizia 2026 e nella relazione 2026 sul Decennio digitale sono da verificare: non li ho consultati. L'obiettivo di Barcellona misura la frequenza (EU-SILC), non i posti offerti: i due dati non sono direttamente confrontabili, e l'obiettivo specifico ridotto per i Paesi che partono da livelli bassi è da verificare per l'Italia. I confronti di efficienza tra Paesi sono controversi in letteratura: dipendono da prezzi relativi, struttura per età e riparto delle competenze, e una spesa uguale non significa mezzi uguali. Per i pendolari la fonte principale è di settore (Legambiente, Pendolaria), non una serie ufficiale."
+  },
+  {
+   "tema": "Infrazioni e recepimenti scaduti nelle aree convocate: obblighi a basso costo da chiudere ora",
+   "parere": "Gli obblighi UE non competono con i servizi per le risorse: si rispettano, e chiuderli costa poco rispetto alle sanzioni. Per il mancato recepimento di direttive legislative la Commissione può chiedere alla Corte sanzioni pecuniarie già con il primo ricorso (art. 260, par. 3, TFUE). Due obblighi critici sono collegati a proposte all'ordine del giorno e si possono recepire nello stesso atto: la direttiva 2024/1069 sulle azioni legali strategiche (07-C1) e la direttiva 2023/2864 sul punto di accesso unico europeo (09-C1). Tre non hanno alcuna proposta collegata e richiedono un mandato: direttiva 2023/2661 sui sistemi di trasporto intelligenti (aree 04 e 09), direttiva 2024/869 su piombo e diisocianati (area 02), direttiva 2019/1937 sul whistleblowing (area 07). La direttiva 2023/2661 è anche utile al tema della seduta: riguarda i dati di viaggio e traffico, cioè la base di un indicatore pubblico sul trasporto.",
+   "evidenze": [
+    {"fonte": "Osservatorio UE di GovernAI, europa/ (aggiornato al 7/12/2026), come riportato in contesto.json", "dato": "35 procedure d'infrazione nelle aree convocate; 81 obblighi di recepimento, di cui 8 critici con termine scaduto e procedura aperta"},
+    {"fonte": "Commissione europea, procedura 2026_0410", "dato": "Mancato recepimento della direttiva (UE) 2024/1069; termine 7/5/2026; fase: messa in mora ex art. 258 TFUE"},
+    {"fonte": "Commissione europea, procedure 2026_0084, 2026_0247 e 2026_0182", "dato": "Mancato recepimento delle direttive (UE) 2023/2661 (termine 21/3/2025), 2024/869 (termine 9/4/2026) e 2023/2864 (termine 10/7/2025)"},
+    {"fonte": "Commissione europea, procedura 2026_0085", "dato": "Mancato recepimento della direttiva (UE) 2024/2839 (include i diritti dei pazienti, direttiva 2011/24/UE); fase: parere motivato, la più avanzata tra quelle elencate per le aree convocate"},
+    {"fonte": "TFUE, art. 260, par. 3", "dato": "In caso di mancata comunicazione delle misure di recepimento di una direttiva legislativa, la Commissione può chiedere alla Corte una somma forfettaria o una penalità già nel ricorso per inadempimento"}
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho verificato se nel frattempo siano stati adottati o notificati decreti di recepimento (per esempio con la legge di delegazione europea): lo stato va controllato sulla banca dati delle infrazioni del Dipartimento Politiche europee. L'importo delle eventuali sanzioni non è stimabile prima di un ricorso. L'abbinamento tra direttive e proposte è prodotto in automatico dall'Osservatorio e va controllato caso per caso; la procedura 2025_0276 è associata a due direttive diverse, da verificare."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "02-C2",
+   "giudizio": "favorevole",
+   "motivo": "La variante ESSENZIALE in vigore è coerente con la raccomandazione 6 del Semestre 2026 (servizi di assistenza accessibili, attenzione alle disparità territoriali) e con l'obiettivo di Barcellona del 45% al 2030; supera i minimi della direttiva (UE) 2019/1158 e non pone profili di aiuto di Stato. Attiva i nidi costruiti con il PNRR. Il FSE+ può sostenere solo costi ammissibili fino al 2029: la gestione a regime resta su risorse nazionali."
+  },
+  {
+   "proposta": "04-P1",
+   "giudizio": "condizionato",
+   "motivo": "È la proposta più aderente alla raccomandazione 2 (continuità del PNRR) e al tema della seduta, ma oggi è fuori dal programma e imputa alla coesione costi di gestione che la coesione non può pagare.",
+   "condizione": "Coprire i costi di gestione con risorse nazionali dentro il tetto di spesa netta; usare COESIONE_2127 solo per riconversioni e investimenti ammissibili entro il 31/12/2029, e solo se il fondo ha capienza (oggi 2,00 su 2,00); partire dal censimento delle opere PNRR con costi ricorrenti; inquadrare le opere gestite come attività economica negli artt. 53 e 55 del regolamento di esenzione vigente dal 2027 (nuovo regolamento da verificare)."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Il PILOTA in vigore è compatibile con il diritto UE se la compensazione tariffaria segue il Reg. (CE) 1370/2007. La copertura dal Fondo sociale per il clima non è disponibile finché il Piano italiano non è approvato. L'esperienza tedesca documentata nel dossier mostra un costo di 3 mld l'anno e risultati migliori dove l'offerta c'è già: nelle Regioni con poche corse lo sconto senza servizio rende poco.",
+   "condizione": "Compensazione calcolata secondo l'allegato del Reg. 1370/2007, con parametri fissati in anticipo e senza sovracompensazione; servizi aggiuntivi con gara o alle condizioni dell'art. 5, par. 4-bis; nessuna imputazione a ETS2_FSC prima dell'approvazione del Piano sociale per il clima; nessuna tariffa agevolata legata alla residenza regionale (CGUE C-388/01); materiale rotabile su FESR solo come investimento."
+  },
+  {
+   "proposta": "07-C1",
+   "giudizio": "condizionato",
+   "motivo": "La stabilizzazione dell'Ufficio per il processo risponde alla raccomandazione 4 del 2026 (arretrato e tempi) e protegge obiettivi PNRR già conseguiti. Il triage digitale ricade nell'alto rischio dell'AI Act se assiste il giudice nella ricerca o interpretazione di fatti e norme. Alla proposta è collegata la procedura 2026_0410 per la direttiva (UE) 2024/1069.",
+   "condizione": "Limitare il triage a smistamento e calendario, con sorveglianza umana documentata e obblighi dell'alto rischio dal 2/12/2027 se il perimetro si allarga; inserire nello stesso atto, o in un mandato con scadenza, il recepimento della direttiva 2024/1069; misurare il risultato sul disposition time annuale per tribunale, non sul dato semestrale."
+  },
+  {
+   "proposta": "09-C2",
+   "giudizio": "condizionato",
+   "motivo": "L'once-only è un obiettivo dell'Unione e sostiene gli indicatori del Decennio digitale; la variante ESSENZIALE è in vigore. Una parte della copertura è imputata alla coesione, che non paga la gestione ordinaria.",
+   "condizione": "Catalogo delle basi giuridiche per ogni flusso di dati (GDPR, art. 6, par. 1, lett. e); uso del sistema tecnico OOTS per i procedimenti transfrontalieri (Reg. (UE) 2018/1724, art. 14); valutazione d'interoperabilità ex Reg. (UE) 2024/903; coesione solo per la quota di investimento."
+  },
+  {
+   "proposta": "09-C4",
+   "giudizio": "condizionato",
+   "motivo": "Mantiene in esercizio il cloud pagato dal PNRR (continuità, raccomandazione 2). Dal 12/1/2027 il Data Act abolisce gli oneri di cambio fornitore: è l'occasione per rinegoziare i canoni invece di sussidiarli.",
+   "condizione": "Canoni a prezzi da gara o accordo quadro; nessuna integrazione diretta al concessionario del Polo Strategico Nazionale fuori dal contratto (art. 107 TFUE); clausole di uscita e portabilità conformi agli artt. 23-35 del Reg. (UE) 2023/2854; chiusura del mandato M009 prima di ogni aumento di variante."
+  }
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "inflazione", "condizione": ">", "soglia": 4.0, "periodo": "2027-02", "probabilita": 0.8},
+  {"indicatore": "spread", "condizione": ">", "soglia": 110.0, "periodo": "2027-01", "probabilita": 0.7},
+  {"indicatore": "debito_annuo", "condizione": ">", "soglia": 137.0, "periodo": "2026", "probabilita": 0.8}
+ ]
+}
