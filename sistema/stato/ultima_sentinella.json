@@ -1,29 +1,109 @@
 {
- "data": "2026-12-07T09:00:05",
+ "data": "2026-12-07T18:54:09",
  "prima_esecuzione": false,
- "eurostat_aggiornati": [],
+ "eurostat_aggiornati": [
+  "nama_10_a10",
+  "nama_10_a10_e",
+  "nama_10_fcs",
+  "nama_10_gdp",
+  "nama_10_lp_ulc",
+  "namq_10_gdp"
+ ],
  "file_aggiornati": [
-  "https://www.camera.it/temiap/2025/07/08/OCD177-8213.pdf",
-  "https://www.camera.it/temiap/2025/07/14/OCD177-8245.pdf",
-  "https://www.camera.it/temiap/2025/11/18/OCD177-8602.pdf",
-  "https://www.camera.it/temiap/2026/06/30/OCD177-9089.pdf",
-  "https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf",
+  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
   "https://www.istat.it/wp-content/uploads/2026/05/Tavole-alunni-con-disabilita-as.-2024-25.xlsx",
+  "https://www.istat.it/wp-content/uploads/2026/10/SR-Spese-2025_Tavole-allegate.xlsx",
   "https://www.istat.it/wp-content/uploads/2026/10/Serie-storiche-SETTEMBRE-retribuzioni-2026.xlsx",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
- "documenti_nuovi": [],
+ "documenti_nuovi": [
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "http://www.gazzettaufficiale.it/eli/gu/2026/12/04/283/sg/html"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=140"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=285"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=96"
+  }
+ ],
  "errori": [],
  "script": {
+  "00_macro.py": "ok",
+  "00c_congiuntura.py": "ok",
+  "01_economia.py": "ok",
   "02_lavoro.py": "ok",
   "02f_lavoro_salari.py": "ok",
-  "03_ambiente.py": "ok",
-  "03e_ambiente_territori.py": "ok",
+  "03f_ambiente_redditi.py": "ok",
+  "03j_agricoltura_gruppi.py": "ok",
   "05d_scuola_gruppi.py": "ok",
-  "06c_sanita_accesso.py": "ok",
-  "07c_giustizia_accesso.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "10c_fisco_aliquote.py": "ok"
+  "06e_sanita_spesa_privata.py": "ok",
+  "10c_fisco_aliquote.py": "ok",
+  "bm_benchmark.py": "ok"
  },
- "serie_cambiate": [],
+ "serie_cambiate": [
+  "00c_pil_trimestrale",
+  "01_produttivita_ora_i15",
+  "03j_dipendenti_ore",
+  "03j_redditi_lavoro_dipendente",
+  "06e_oop_consumi",
+  "bm_01_produttivita_ora",
+  "pil_mld_eur"
+ ],
  "modalita": "mirato"
 }

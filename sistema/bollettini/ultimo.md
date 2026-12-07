@@ -1,15 +1,18 @@
 # Bollettino GovernAI — 2026-12-07
 
-*Generato automaticamente da `sistema/pipeline.py` alle 09:06. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 19:15. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: nessuno
-- File ufficiali aggiornati: 8
-- Serie cambiate e archiviate in `dati/storico/`: nessuna
-- Documenti nuovi sulle pagine osservate: 0
-- Problemi: 07c_giustizia_accesso.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+- Dataset Eurostat aggiornati: nama_10_a10, nama_10_a10_e, nama_10_fcs, nama_10_gdp, nama_10_lp_ulc, namq_10_gdp
+- File ufficiali aggiornati: 5
+- Serie cambiate e archiviate in `dati/storico/`: 00c_pil_trimestrale, 01_produttivita_ora_i15, 03j_dipendenti_ore, 03j_redditi_lavoro_dipendente, 06e_oop_consumi, bm_01_produttivita_ora, pil_mld_eur
+- Documenti nuovi sulle pagine osservate: 4
+  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/gu/2026/12/04/283/sg/html
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=140
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=285
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=96
 
 ## 2. Cruscotto
 
@@ -55,34 +58,51 @@
 
 ## 4. Programma del momento
 
-Non ricalcolato: nessun dato nuovo e nessuna nuova allerta.
+Il programma di riferimento (tutte le coperture, nucleo robusto prima) costa **16,34 mld/anno**; il programma adattato al momento costa **16,63 mld/anno**. Entrambi sono finanziati senza deficit.
+
+**Differenze rispetto al riferimento** (effetto delle allerte):
+
+- 01-P14: PILOTA → esclusa
+- 01-P28: PIENA → ZERO
+- 01-P5: ESSENZIALE → PIENA
+- 03-P2: ESSENZIALE → PIENA
+- 03-P3: esclusa → ESSENZIALE
+- 06-C4: PILOTA → esclusa
+- 09-C2: PIENA → ZERO
+
+**Cambiamenti rispetto al bollettino precedente:**
+
+- 01-P28: PIENA → ZERO
+- 01-P3: ESSENZIALE → PIENA
+- 04-P14: esclusa → ZERO
+- 07-C6: esclusa → PILOTA
+
+Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-Nessuna revisione necessaria.
+**4 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/gu/2026/12/04/283/sg/html → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=140 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=285 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=96 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 8, documenti nuovi 0, serie cambiate 0, errori 0
+- sentinella: sentinella: mirato; Eurostat aggiornati 6, file 5, documenti nuovi 4, serie cambiate 7, errori 0
+- doppio controllo: {'confermato': 7}; revisioni registrate: 54
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1139 atti, 1139 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- europa: europa: 1105 atti GU L in archivio, 332 negli ultimi 30 giorni; 145 direttive con termine (24 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 24
+- legislazione: archivio GU: 1166 atti, 1166 con testo; nuovi 27; testi scaricati 27; richieste 114; errori 0
+- europa: europa: 1114 atti GU L in archivio, 341 negli ultimi 30 giorni; 146 direttive con termine (24 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 26
 - giurisprudenza: pronunce citate: 81; verificate: 81; da controllare: []
-- costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 95 previsioni, 0 verificate oggi, 24 verificate in totale
-- verifica sedute: 2 attive, 0 confermate, 2 da riesaminare
-- modelli non ricalcolati: nessun dato nuovo e nessuna nuova allerta
+- costituzione: 1 atti con forza di legge esaminati; con segnali alti 0
+- consiglio: 139 previsioni, 0 verificate oggi, 24 verificate in totale
+- verifica sedute: 3 attive, 1 confermate, 2 da riesaminare
+- controlla.py: avvisi: 0  ->  bilancio.md
+- decidi.py: -> esito.md, esito_proposte.csv
+- ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
+- ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
+
 ## 6. Nota del livello AI
 
-**Cosa è successo.** Nessun documento ufficiale nuovo e nessun dato Eurostat aggiornato: non c'è alcuna modifica a fondi, coperture o conformità. Rispetto a lunedì scorso le allerte sono sei, non più cinque: si è aggiunta la disoccupazione giovanile sopra il 20% (21,8% a ottobre, +0,8 sul mese). Restano inflazione al 5,6%, spread in salita (126,4 punti base), debito al 139,9% del PIL e fiducia dei consumatori in calo; il PIL del terzo trimestre è a +0,1%. Sul fronte europeo, la direttiva (UE) 2024/1260 su recupero e confisca dei beni ha il termine scaduto il 23/11/2026 senza misure italiane notificate; la 2024/869 (piombo e diisocianati) resta in messa in mora con zero misure. Oggi il Consiglio ha tenuto la seduta a richiesta «Servizi che rendono»; in coda restano due domande e un riesame.
-
-**Opzioni sostenibili per il momento.**
-1. Giovani: dare priorità, dentro le coperture già individuate, alle varianti piene su ITS, competenze e dispersione (05-C4, 05-C2, 05-C1), come indica l'allerta nuova.
-2. Redditi reali: preferire le misure regolatorie a costo zero (02-C1 e 03-P2 nella variante ZERO), che non consumano coperture con inflazione alta.
-3. Conti: nessuna nuova spesa permanente finché lo spread non rientra; 07-C5 resta sospesa per la regola sul debito.
-4. Obblighi UE: collegare il recepimento della direttiva 2024/1260 alle proposte 07-C2 e 07-C4 e dare una misura alla 2024/869: costo basso, sanzioni evitate.
-
-**Decisioni che spettano alle persone.**
-- Se trattare le allerte che durano da un mese come uno stato stabile, da rivedere nel riesame della seduta sui conti.
-- Se dedicare una sessione alla coda del Consiglio, che l'attività quotidiana smaltisce una domanda al giorno.
-- Se correggere lo script `07c_giustizia_accesso.py`, in errore da più di una settimana (oggi la fonte risponde con dati non leggibili).
+Livello AI non eseguito: credenziali dell'API di Claude assenti (impostare la variabile d'ambiente ANTHROPIC_API_KEY).
