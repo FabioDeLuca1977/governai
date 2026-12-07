@@ -60,25 +60,25 @@ notizie:
       - testo: "28 novembre 2022: la Corte costituzionale dice che la delibera del Senato è una regola interna e deve giudicarla il giudice interno del Senato."
         fonte: "Corte costituzionale, sentenza 237/2022"
         link: https://www.cortecostituzionale.it/scheda-pronuncia/2022/237
-      - testo: "Luglio 2023: il giudice interno di secondo grado del Senato toglie il taglio dal 13 ottobre 2022. Il collegio era ancora quello della legislatura precedente e i suoi membri hanno votato in modo diverso, senza seguire maggioranza e opposizione. Il governo non è intervenuto."
-        tipo: verificare
-        fonte: "Il Post e Open, luglio 2023; testo della decisione su senato.it da verificare"
-        link: https://www.ilpost.it/2023/07/08/ripristinati-vitalizi-ex-senatori/
-      - testo: "24 luglio 2024 e 16 luglio 2025: alla Camera i giudici interni respingono i ricorsi di circa 800 ex deputati. Il taglio del 2018 resta."
-        tipo: verificare
-        fonte: "Open, 24 luglio 2024 e 16 luglio 2025; nota ufficiale della Camera da verificare"
-        link: https://www.open.online/2025/07/16/resta-taglio-vitalizi-respinto-ricorso-800-ex-deputati/
+      - testo: "Luglio 2023: il giudice interno di secondo grado del Senato, il Consiglio di garanzia, toglie il taglio. La decisione è citata nei resoconti ufficiali del Senato; secondo la stampa vale dal 13 ottobre 2022 e riguarda 851 ex senatori e 444 familiari. Il collegio era ancora quello della legislatura precedente e i suoi membri hanno votato in modo diverso, senza seguire maggioranza e opposizione. Il governo non è intervenuto."
+        fonte: "Senato, resoconto dell'Assemblea, seduta n. 118 del 26 ottobre 2023 (ordine del giorno G1); per decorrenza e numeri Il Post e Open, luglio 2023"
+        link: https://senato.it/show-doc?id=1391924&leg=19&part=doc_dc&tipodoc=Resaula
+      - testo: "2024 e 16 luglio 2025: alla Camera il Consiglio di giurisdizione (sentenza n. 5/2024) e poi il Collegio d'appello (sentenza n. 3/2025) respingono i ricorsi di circa 800 ex deputati. Il taglio del 2018 resta, salvo due aspetti tecnici; l'Ufficio di Presidenza applica la sentenza il 17 dicembre 2025."
+        fonte: "Camera dei deputati, Bollettino degli organi collegiali n. 27; numero dei ricorrenti da Open"
+        link: https://documenti.camera.it/leg19/boc/pdf/0027/leg.19.boc.0027.pdf
       - testo: "8 ottobre 2026: l'Ufficio di Presidenza della Camera, guidato dal Presidente Lorenzo Fontana, abolisce la rivalutazione automatica dei vitalizi all'inflazione dal 2027."
+        fonte: "Camera dei deputati, Bollettino degli organi collegiali n. 33: l'Ufficio di Presidenza abroga l'articolo 3 della delibera n. 14/2018 dal 1° gennaio 2027"
+        link: https://documenti.camera.it/leg19/boc/pdf/0033/leg.19.boc.0033.pdf
+      - testo: "Novembre-dicembre 2026: la Camera paga gli arretrati della rivalutazione maturati fino all'abolizione. Lo ha comunicato il Segretario generale all'Ufficio di Presidenza dell'8 ottobre 2026, dopo una decisione dei Questori del 7 ottobre, «nei limiti delle somme già inscritte in bilancio»."
+        fonte: "Camera dei deputati, Bollettino degli organi collegiali n. 33"
+        link: https://documenti.camera.it/leg19/boc/pdf/0033/leg.19.boc.0033.pdf
+      - testo: "L'importo degli arretrati, circa 42,5 milioni, lo indica solo l'associazione degli ex parlamentari: nessun atto pubblico della Camera riporta la cifra."
         tipo: verificare
-        fonte: "ANSA, 8 ottobre 2026; delibera da verificare"
-        link: https://www.ladige.it/attualita/m5s-camera-dopo-taglio-vitalizi-oggi-abolisce-adeguamento-istat-o4qdosfm
-      - testo: "Novembre-dicembre 2026: la Camera paga gli arretrati della rivalutazione 2022-2026, circa 42,5 milioni secondo l'associazione degli ex parlamentari."
-        tipo: verificare
-        fonte: "Domani, 16 novembre 2026; organo, data e importo da verificare"
+        fonte: "Domani, 16 novembre 2026; La Capitale News, 29 novembre 2026"
         link: https://www.editorialedomani.it/politica/italia/la-camera-si-arrende-sui-vitalizi-ok-arretrati-per-la-rivalutazione-kf4lhsl2
-      - testo: "Non risultano decreti del governo né norme delle leggi di bilancio sui vitalizi dal 2022."
-        tipo: verificare
-        fonte: "Ricerca GovernAI su stampa e atti citati, non su tutte le banche dati"
+      - testo: "Non risultano decreti del governo né norme delle leggi di bilancio sui vitalizi dei parlamentari dal 2022: la materia è regolata da atti interni delle Camere. Le leggi statali sul tema riguardano solo i consiglieri regionali."
+        fonte: "Camera dei deputati, trattamento previdenziale dei parlamentari; Corte costituzionale, sentenza 237/2022. Ricerca GovernAI, non estesa a tutta la banca dati Normattiva"
+        link: https://temi.camera.it/leg19DIL/temi/19_trattamento-previdenziale-parlamento-regioni.html
     tabella_titolo: "Spesa della Camera per i vitalizi"
     tabella:
       - ["Voce", "2025", "2026 (previsione)"]
@@ -103,17 +103,17 @@ notizie:
       - "Chi ha davvero il potere di decidere sui vitalizi? Il nome nel titolo è quello giusto?"
       - "La notizia racconta anche le decisioni che vanno nel verso opposto?"
     da_verificare:
-      - "Testo e data della decisione del Senato del luglio 2023 e numero degli interessati (851 ex senatori e 444 familiari, secondo la stampa)."
-      - "Costo annuo del ripristino al Senato: la stampa dice 40-60 milioni, l'associazione degli ex parlamentari meno di 6. Serve il bilancio interno del Senato."
-      - "Organo, data e importo degli arretrati pagati dalla Camera nel 2026."
-      - "Delibera dell'8 ottobre 2026 sulla rivalutazione."
+      - "Data esatta della decisione del Senato del luglio 2023: la stampa dice 5 luglio, il resoconto del Senato 12 luglio. Il numero della decisione non è pubblicato."
+      - "Costo annuo del ripristino al Senato: la stampa dice 40-60 milioni, l'associazione degli ex parlamentari meno di 6. Il bilancio interno del Senato unisce ex senatori ed ex dipendenti (248 milioni nel 2023) e i suoi documenti non sono leggibili in automatico: va aperto a mano."
+      - "Importo degli arretrati pagati dalla Camera nel 2026."
     fonti:
       - [https://www.cortecostituzionale.it/scheda-pronuncia/2022/237, "Corte costituzionale, sentenza 237/2022"]
       - [https://temi.camera.it/leg19DIL/temi/19_trattamento-previdenziale-parlamento-regioni.html, "Camera dei deputati, trattamento previdenziale dei parlamentari"]
       - [https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/IndiceETesti/008/008/INTERO.pdf, "Camera dei deputati, bilancio interno 2026"]
       - [https://www.open.online/2024/04/28/vitalizio-condannati-governo-meloni-fc/, "Open Fact-checking, 2024, su un caso collegato"]
       - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_vitalizi_e_metodo.md, "La nostra ricerca completa"]
-
+    correzioni:
+      - "7 dic 2026: verificati sugli atti della Camera (Bollettini degli organi collegiali n. 27 e 33) l'abolizione della rivalutazione e la decisione sugli arretrati; aggiunte le sentenze interne della Camera; restano da fonte secondaria l'importo degli arretrati e i numeri del Senato."
   - id: giovani-svogliati
     tipo: spiegazione
     titolo: "Le nuove generazioni sono svogliate, ed è per questo che l'Italia va così"
@@ -135,35 +135,33 @@ notizie:
         fonte: "OCSE, citato dal Governatore della Banca d'Italia, lezione del 15 gennaio 2026"
         link: https://www.bancaditalia.it/pubblicazioni/interventi-governatore/integov2026/20260115-panetta/index.html
     fatti:
-      - testo: "Fino al 2000 il PIL per abitante cresceva del 2,0% l'anno, come in Germania (1,9%) e Francia (1,8%). Poi 0,4% nel 2000-2008 e 0,0% nel 2008-2023."
-        tipo: verificare
-        fonte: "Osservatorio sui conti pubblici italiani (Università Cattolica), 2026, su dati ufficiali"
-        link: https://osservatoriocpi.unicatt.it/content/dam/siti-web/ricerca/OSSERVATORIO%20CPI/pubblicazioni/2026/ocpi-La%20crescita%20dell%20Italia%20ancora%20anemica.pdf.coredownload.pdf
-      - testo: "La produttività del lavoro cresce dello 0,3% l'anno dal 1995 al 2024."
-        fonte: "ISTAT, Misure di produttività, anni 1995-2024"
+      - testo: "Il PIL reale per abitante cresceva del 3,0% l'anno negli anni '70 e dell'1,9% nel 1980-2000, come in Germania e Francia. Poi 0,4% l'anno nel 2000-2008 e 0,2% nel 2008-2023."
+        fonte: "Commissione europea, banca dati AMECO (serie RVGDP) per 1970-2000; Eurostat, nama_10_pc, per 2000-2023"
+        link: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ
+      - testo: "La produttività del lavoro (PIL per ora lavorata) cresceva del 3,7% l'anno negli anni '70 e dell'1,6% negli anni '80 e '90; poi 0,0% nel 2000-2010 e circa 0,5% nel 2010-2020. In Germania nello stesso periodo: 3,8%, 2,3%, 2,2%, 0,9%, 1,0%."
+        fonte: "Commissione europea, AMECO (PIL reale diviso ore lavorate); controllo con Eurostat nama_10_lp_ulc; ISTAT, Misure di produttività 1995-2024"
         link: https://www.istat.it/comunicato-stampa/misure-di-produttivita-anni-1995-2024/
       - testo: "Il debito pubblico passa dal 37% del PIL nel 1970 al 92% nel 1989 e al 120% nel 1994. Il salto avviene negli anni '70 e '80."
         fonte: "Banca d'Italia, Il debito pubblico italiano dall'Unità a oggi (2008), e Osservatorio CPI (2025)"
         link: https://osservatoriocpi.unicatt.it/pubblicazioni/2025/le-cause-dell-aumento-del-debito-pubblico-dal-1970-a-oggi.html
-      - testo: "Nel 2025 gli interessi sul debito sono costati circa 87 miliardi, il 3,8% del PIL: quasi quanto tutta la spesa per scuola e università."
-        tipo: verificare
-        fonte: "Osservatorio CPI 2026 su dati ISTAT; Eurostat, spesa per funzione (COFOG)"
-        link: https://osservatoriocpi.unicatt.it/pubblicazioni/2026/debito-pubblico-italiano-stabile-ma-ancora-molto-costoso.html
+      - testo: "Nel 2025 gli interessi sul debito sono costati 87,2 miliardi, il 3,8% del PIL, il valore più alto dell'area euro: quasi quanto tutta la spesa per scuola e università (4,0% del PIL nel 2024)."
+        fonte: "Eurostat, gov_10a_main (interessi) e gov_10a_exp, funzione istruzione (COFOG)"
+        link: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=IT&geo=EA20&sector=S13&na_item=D41PAY&unit=PC_GDP&unit=MIO_EUR
       - testo: "I NEET sono scesi dal 25,7% del 2015 al 13,3% del 2025: il calo più forte di tutta l'Unione europea."
         fonte: "Eurostat, notizia del 28 maggio 2026"
         link: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2
-      - testo: "La paga netta reale degli under 30 è scesa del 17,5% rispetto agli anni '80; per chi ha 51-65 anni il calo è del 7%."
-        tipo: verificare
-        fonte: "Osservatorio CPI 2026, su Indagine sui bilanci delle famiglie della Banca d'Italia"
-        link: https://osservatoriocpi.unicatt.it/pubblicazioni/2026/il-reddito-dei-giovani-e-diminuito-del-17-per-cento-rispetto-agli-anni-80.html
-      - testo: "Tra i dipendenti di 15-24 anni, quelli a termine erano il 12% nel 1983 e sono il 50% nel 2025."
-        tipo: verificare
-        fonte: "Osservatorio CPI 2026, su dati ISTAT"
-        link: https://osservatoriocpi.unicatt.it/pubblicazioni/2026/il-reddito-dei-giovani-e-diminuito-del-17-per-cento-rispetto-agli-anni-80.html
-      - testo: "Tra il 2013 e il 2022 l'Italia ha perso, al netto dei rientri, 87.000 laureati di 25-34 anni andati a lavorare all'estero."
-        tipo: verificare
-        fonte: "ISTAT, ripreso dalla stampa"
-        link: https://www.istat.it/comunicato-stampa/migrazioni-interne-e-internazionali-della-popolazione-residente-anni-2024-2025/
+      - testo: "La paga netta reale degli under 30 è scesa del 17,5% rispetto alla media degli anni '80 (da 1.435 a 1.184 euro al mese, in euro del 2022); per chi ha 51-65 anni il calo è del 6,8%."
+        fonte: "Banca d'Italia, Indagine sui bilanci delle famiglie, tavole storiche (S23 rivalutata con S0); calcolo ricontrollato da GovernAI"
+        link: https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html
+      - testo: "Tra i dipendenti di 15-24 anni, quelli a termine erano l'11,8% nel 1983 e sono il 49,9% nel 2025 (il massimo è stato il 61,7% nel 2021)."
+        fonte: "Eurostat, indagine sulle forze di lavoro (lfsa_etgaed e lfsi_pt_a); serie con una rottura nel 1992-1993"
+        link: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_pt_a?geo=IT&age=Y15-24&sex=T
+      - testo: "Tra il 2013 e il 2022 l'Italia ha perso, al netto dei rientri, oltre 87.000 laureati di 25-34 anni: 132.000 espatri e 45.000 rientri."
+        fonte: "ISTAT, Migrazioni interne e internazionali della popolazione residente, anni 2022-2023 (28 maggio 2024)"
+        link: https://www.istat.it/it/files/2024/05/Migrazioni-interne-e-internazionali-della-popolazione-residente.pdf
+      - testo: "Ricchezza netta media reale delle famiglie: con capofamiglia fino a 30 anni era 162.000 euro nel 1991 e 111.000 nel 2022 (-32%); con capofamiglia oltre i 65 anni da 149.000 a 304.000 (+104%). I campioni dei più giovani sono piccoli."
+        fonte: "Banca d'Italia, Indagine sui bilanci delle famiglie, tavole storiche (S40), euro del 2022"
+        link: https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html
       - testo: "I giovani lasciano la casa dei genitori a 30,2 anni, contro 26,3 nella media UE (2025)."
         fonte: "Eurostat"
         link: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1
@@ -175,10 +173,10 @@ notizie:
       - ["Indicatore", "Prima", "Oggi", "Media UE oggi"]
       - ["Laureati 25-34 anni", "10% (2000)", "31,1% (2025)", "44,8%"]
       - ["NEET 15-29 anni", "25,7% (2015)", "13,3% (2025)", "11,0%"]
-      - ["Dipendenti 15-24 anni a termine", "12% (1983)", "50% (2025)", "—"]
+      - ["Dipendenti 15-24 anni a termine", "11,8% (1983)", "49,9% (2025)", "—"]
       - ["Paga netta reale under 30 (euro 2022)", "1.435 (anni '80)", "1.184 (2022)", "—"]
       - ["Età di uscita dalla famiglia", "—", "30,2 anni (2025)", "26,3 anni"]
-    tabella_fonte: "ISTAT, Eurostat, OCSE; per contratti e paghe Osservatorio CPI su dati ISTAT e Banca d'Italia (fonte secondaria, da verificare)."
+    tabella_fonte: "ISTAT, Eurostat, OCSE; paghe dalle tavole storiche dell'indagine della Banca d'Italia."
     cause:
       - testo: "Produttività ferma: imprese che hanno adottato poco e tardi le tecnologie digitali."
         fonte: "Bugamelli e altri, Banca d'Italia QEF n. 422 (2018); Schivardi e Schmitz, JEEA (2020)"
@@ -198,10 +196,9 @@ notizie:
       - testo: "Demografia: circa 370.000 nascite nel 2024 e 1,18 figli per donna; milioni di persone in età da lavoro in meno entro il 2050."
         fonte: "ISTAT; Banca d'Italia, lezione del Governatore del 15 gennaio 2026"
         link: https://www.bancaditalia.it/pubblicazioni/interventi-governatore/integov2026/20260115-panetta/index.html
-      - testo: "Poca spesa per l'istruzione: circa il 4% del PIL contro il 4,7% della media UE, mentre le pensioni valgono il 15,4%."
-        tipo: verificare
-        fonte: "Eurostat COFOG 2023; Ragioneria generale dello Stato, Rapporto n. 26"
-        link: https://ec.europa.eu/eurostat/statistics-explained/index.php/Government_expenditure_by_function_%E2%80%93_COFOG
+      - testo: "Poca spesa per l'istruzione: il 4,0% del PIL nel 2024 contro il 4,7% della media UE, e l'8,0% della spesa pubblica, la quota più bassa dell'UE; le pensioni valgono il 15,2% del PIL nel 2025."
+        fonte: "Eurostat, gov_10a_exp (COFOG, istruzione), 2024; Ragioneria generale dello Stato, Rapporto n. 27 (2026)"
+        link: https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Attivit--i/Spesa-soci/Attivita_di_previsione_RGS/2026/Rapporto-2026-n.27_Sintesi.pdf
       - testo: "Infine un pregiudizio antico: gli adulti tendono a giudicare carenti i giovani perché ricordano male com'erano loro alla stessa età."
         fonte: "Protzko e Schooler, Kids these days, Science Advances (2019)"
         link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6795513
@@ -228,19 +225,18 @@ notizie:
       - "Che cosa faresti tu, a 25 anni, con un contratto di sei mesi e un affitto che vale metà dello stipendio?"
       - "Che cosa c'è di vero nella preoccupazione dei padri, e che cosa si potrebbe fare insieme?"
     da_verificare:
-      - "Crescita del PIL e della produttività per singolo decennio dagli anni '70 (serie OCSE o AMECO)."
-      - "Contratti a termine dei giovani nel 1983 e paghe reali per età: dati Osservatorio CPI da ricontrollare sulle fonti ISTAT e Banca d'Italia."
-      - "Ricchezza delle famiglie per età del capofamiglia dagli anni '90 (tavole storiche Banca d'Italia)."
       - "Ore lavorate per età e generazione: non c'è un buon dato pubblico."
     fonti:
       - [https://www.istat.it/comunicato-stampa/misure-di-produttivita-anni-1995-2024/, "ISTAT, Misure di produttività 1995-2024"]
+      - [https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html, "Banca d'Italia, Indagine sui bilanci delle famiglie, tavole storiche"]
       - [https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2, "Eurostat, giovani NEET nel 2025"]
       - [https://www.istat.it/wp-content/uploads/2026/11/Report_LivelliRitorniOccupazionali_Anno-2025.pdf, "ISTAT, Livelli di istruzione 2025"]
       - [https://www.bancaditalia.it/pubblicazioni/interventi-governatore/integov2026/20260115-panetta/index.html, "Banca d'Italia, lezione del Governatore, 15 gennaio 2026"]
       - [https://osservatoriocpi.unicatt.it/pubblicazioni/2025/le-cause-dell-aumento-del-debito-pubblico-dal-1970-a-oggi.html, "Osservatorio CPI, le cause del debito dal 1970"]
       - [https://pmc.ncbi.nlm.nih.gov/articles/PMC6795513, "Protzko e Schooler, Kids these days (2019)"]
       - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_generazioni.md, "La nostra ricerca completa, con tutte le tabelle"]
-
+    correzioni:
+      - "7 dic 2026: dati ricontrollati sulle fonti primarie. Crescita del PIL per abitante corretta (1,9% nel 1980-2000 invece di 2,0%; 0,2% nel 2008-2023 invece di 0,0%); pensioni al 15,2% del PIL invece di 15,4%; aggiunti produttività per decennio e ricchezza per età."
   - id: parlamentari-piu-pagati
     tipo: notizia
     titolo: "I parlamentari italiani sono i più pagati d'Europa"
@@ -252,20 +248,18 @@ notizie:
       indennità lorda, un deputato tedesco prende più di un italiano, perché in Italia l'importo è fermo dal 2006.
       Rispetto allo stipendio medio del paese, però, il distacco italiano resta forte.
     fatti:
-      - testo: "Indennità lorda di un deputato italiano: circa 10.435 euro al mese, ferma dal 2006."
-        tipo: verificare
-        fonte: "Camera dei deputati, trattamento economico, ripreso da Pagella Politica (2023); da ricontrollare per il 2026"
-        link: https://pagellapolitica.it/articoli/stipendi-parlamentari-italia-europa
+      - testo: "Indennità lorda di un deputato italiano: 10.435 euro al mese, ferma dal 2006."
+        fonte: "Camera dei deputati, trattamento economico (riduzioni in vigore fino al 31 dicembre 2026)"
+        link: https://www.camera.it/deputati/trattamento-economico
       - testo: "Indennità lorda di un deputato tedesco: 11.833 euro al mese dal 1° luglio 2025, più un rimborso forfettario di circa 5.467 euro non tassato."
         fonte: "Bundestag, Remuneration"
         link: https://www.bundestag.de/en/members/remuneration
-      - testo: "In Italia si aggiungono la diaria (circa 3.500 euro) e il rimborso per le spese del mandato (circa 3.700 euro al mese), con cui si pagano anche i collaboratori."
-        tipo: verificare
-        fonte: "Camera dei deputati, ripreso da Pagella Politica (2023)"
-        link: https://pagellapolitica.it/articoli/stipendi-parlamentari-italia-europa
-      - testo: "La cifra più condivisa, oltre 140.000 euro l'anno, viene da una tabella con dati del 2009."
-        tipo: verificare
-        fonte: "Studio per il Parlamento europeo, circolato nel 2020; documento originale da ritrovare"
+      - testo: "In Italia si aggiungono la diaria (3.503 euro) e il rimborso per le spese del mandato (3.690 euro al mese), con cui si pagano anche i collaboratori. In Francia un deputato ha 7.637 euro lordi più 7.238 per il funzionamento; in Spagna 3.367 euro lordi più 2.163 per le spese (1.032 per chi è eletto a Madrid)."
+        fonte: "Camera dei deputati; Assemblée nationale, situation matérielle du député; Congreso de los Diputados, régimen económico (2026)"
+        link: https://www.camera.it/deputati/trattamento-economico
+      - testo: "La cifra più condivisa, circa 144.000 euro l'anno, viene da uno studio per il Parlamento europeo del 2020 con dati del 2009: 12.017 euro al mese per l'Italia contro 7.668 per la Germania. Lo studio non chiarisce che cosa comprenda la cifra."
+        fonte: "Parlamento europeo, Policy Department per la commissione CONT, «MEPs' Pension Rights before and after the Members' Statute in 2009», novembre 2020, p. 46"
+        link: https://st.ilfattoquotidiano.it/wp-content/uploads/2020/11/10/Study-MEP-pensions_EN.pdf
       - testo: "Dal 2022 i parlamentari sono 600 invece di 945."
         fonte: "Legge costituzionale 1/2020, confermata dal referendum del 2020"
         link: https://www.gazzettaufficiale.it/eli/id/2020/10/21/20A05727/sg
@@ -285,13 +279,13 @@ notizie:
       - "Conta di più il compenso in euro o il rapporto con lo stipendio medio di chi vota?"
       - "Chi dovrebbe decidere quanto guadagna un parlamentare?"
     da_verificare:
-      - "Indennità, diaria e rimborsi italiani aggiornati al 2026 su camera.it e senato.it."
-      - "Compensi aggiornati di Francia e Spagna; studio originale con i dati del 2009."
+      - "Pagina del Senato sul trattamento economico, non leggibile in automatico; studio del 2020 letto da una copia integrale, non dal sito del Parlamento europeo."
     fonti:
       - [https://www.bundestag.de/en/members/remuneration, "Bundestag, compensi dei deputati"]
       - [https://pagellapolitica.it/articoli/stipendi-parlamentari-italia-europa, "Pagella Politica, stipendi dei parlamentari in Europa (2023)"]
       - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo1.md, "La nostra ricerca completa"]
-
+    correzioni:
+      - "7 dic 2026: compensi verificati sui siti di Camera, Assemblée nationale e Congreso (Spagna: 3.367 euro, non 3.100); trovato lo studio del 2020 da cui viene la cifra di 144.000 euro."
   - id: immigrati-costano
     tipo: notizia
     titolo: "Gli immigrati costano allo Stato più di quanto versano, e ci rubano il lavoro"
@@ -304,21 +298,23 @@ notizie:
       media di posti per gli italiani, ma trovano salari più bassi in alcuni lavori poco qualificati.
     fatti:
       - testo: "Entrate fiscali e contributive attribuite agli stranieri: circa 45 miliardi; spesa pubblica attribuita: circa 44 miliardi; saldo circa +1 miliardo."
-        tipo: verificare
-        fonte: "Fondazione Leone Moressa, Rapporto sull'economia dell'immigrazione 2026, letto da sintesi di stampa"
-        link: https://www.italiaoggi.it/economia-e-politica/immigrazione-197-miliardi-di-valore-aggiunto-senza-stranieri-litalia-sarebbe-piu-povera-p6p80ccg
-      - testo: "Il metodo conta: si attribuisce agli stranieri il costo medio dei servizi e si escludono spese generali come difesa e interessi. Con altri metodi il saldo può cambiare segno."
         tipo: stima
-        fonte: "Fondazione Moressa; OCSE, International Migration Outlook 2021, capitolo sull'impatto fiscale"
+        fonte: "Fondazione Leone Moressa, Rapporto sull'economia dell'immigrazione 2026, sintesi ufficiale; anno d'imposta 2024"
+        link: https://www.fondazioneleonemoressa.org/new/wp-content/uploads/2026/10/Executive-Summary-2026-FLM_ita.pdf
+      - testo: "Il metodo conta: si attribuisce agli stranieri il costo medio dei servizi e si escludono spese generali come difesa e interessi. L'OCSE, con metodi diversi, trova per l'Italia un saldo positivo tra lo 0,6% e l'1,9% del PIL (media 2006-2018), sopra la media dei paesi OCSE."
+        fonte: "OCSE, International Migration Outlook 2021, capitolo 4, tabella 4.1"
+        link: https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/10/international-migration-outlook-2021_ea4f9277/29f23e9d-en.pdf
       - testo: "Gli studi non trovano effetti negativi medi dell'immigrazione su occupazione e salari dei nativi; trovano complementarità con italiani più istruiti e con le donne."
         fonte: "Banca d'Italia, Temi di discussione n. 886 (2012)"
         link: https://www.bancaditalia.it/pubblicazioni/temi-discussione/2012/2012-0886/index.html
       - testo: "Gli immigrati lavorano più spesso in imprese a basso valore aggiunto e guadagnano meno dei nativi anche a parità di caratteristiche."
         fonte: "Banca d'Italia, Questioni di economia e finanza n. 923 (2025)"
-      - testo: "Gli stranieri sono in media giovani: oggi versano contributi e ricevono poche pensioni, ma una parte diventerà pensione in futuro."
+      - testo: "Gli stranieri sono in media giovani: negli archivi INPS del 2024 l'86% sono lavoratori attivi e l'8% pensionati. Oggi versano contributi e ricevono poche pensioni, ma una parte diventerà pensione in futuro."
+        fonte: "INPS, Osservatorio sugli stranieri, dati del 2024"
+        link: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.osservatorio-sugli-stranieri-i-dati-del-2024.html
     manca:
       - "Chi sono «gli immigrati»: lavoratori residenti da anni, richiedenti asilo e irregolari hanno conti molto diversi."
-      - "Il costo dell'accoglienza, la voce più citata, è solo una parte del bilancio complessivo."
+      - "Il costo dell'accoglienza, la voce più citata, è solo una parte del bilancio complessivo: circa 2,25 miliardi stanziati nel 2023 per il programma del Ministero dell'Interno sull'immigrazione (Camera, su dati della Corte dei conti)."
       - "Il saldo dipende più dal reddito che dalla cittadinanza: un italiano con lo stesso reddito ha un saldo simile."
       - "La demografia: con poche nascite, senza lavoratori stranieri mancherebbero persone in agricoltura, edilizia e assistenza agli anziani."
     punti_di_vista:
@@ -333,14 +329,14 @@ notizie:
       - "Quando leggi un costo, è il costo totale o una sola voce? E le entrate sono contate?"
       - "Il problema è l'immigrazione in sé, o il lavoro nero e i salari bassi?"
     da_verificare:
-      - "Cifre del rapporto Moressa 2026 sul documento originale, con l'anno fiscale di riferimento."
-      - "Saldo fiscale dell'Italia nello studio OCSE 2021."
-      - "Costo annuo dell'accoglienza (Ministero dell'Interno, Corte dei conti)."
+      - "Spesa effettivamente pagata per l'accoglienza nel 2024 e 2025: oggi ci sono solo gli stanziamenti del 2023 e la stima Moressa per il 2024 (2,5 miliardi)."
     fonti:
       - [https://www.bancaditalia.it/pubblicazioni/temi-discussione/2012/2012-0886/index.html, "Banca d'Italia, immigrazione e mercato del lavoro (2012)"]
-      - [https://www.italiaoggi.it/economia-e-politica/immigrazione-197-miliardi-di-valore-aggiunto-senza-stranieri-litalia-sarebbe-piu-povera-p6p80ccg, "Sintesi del Rapporto Moressa 2026"]
+      - [https://www.fondazioneleonemoressa.org/new/wp-content/uploads/2026/10/Executive-Summary-2026-FLM_ita.pdf, "Fondazione Leone Moressa, sintesi del Rapporto 2026"]
+      - [https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/10/international-migration-outlook-2021_ea4f9277/29f23e9d-en.pdf, "OCSE, International Migration Outlook 2021"]
       - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo1.md, "La nostra ricerca completa"]
-
+    correzioni:
+      - "7 dic 2026: cifre Moressa verificate sulla sintesi ufficiale (anno d'imposta 2024); corretto il dato OCSE, che per l'Italia è positivo (+0,6/+1,9% del PIL), non vicino allo zero; aggiunti dati INPS e accoglienza."
   - id: reddito-poverta
     tipo: notizia
     titolo: "Il reddito di cittadinanza ha abolito la povertà"
@@ -354,12 +350,13 @@ notizie:
     tabella_titolo: "Persone in povertà assoluta"
     tabella:
       - ["Anno", "% dei residenti", "Nota"]
-      - ["2018", "8,4%", "Prima della misura"]
-      - ["2019", "7,7%", "Primo anno (da aprile)"]
+      - ["2018", "8,4% (5,0 milioni)", "Prima della misura"]
+      - ["2019", "7,7% (4,6 milioni)", "Primo anno (da aprile)"]
       - ["2020", "9,4%", "Pandemia"]
+      - ["2023", "9,7% (5,7 milioni)", "Ultimo anno della misura"]
       - ["2024", "9,8%", "Assegno di inclusione"]
       - ["2025", "9,3%", "Stabile"]
-    tabella_fonte: "ISTAT, La povertà in Italia, edizioni 2019-2025. Dal 2022 il metodo di calcolo è stato rivisto: anni prima e dopo non del tutto confrontabili."
+    tabella_fonte: "ISTAT, La povertà in Italia, edizioni 2019-2025. Il metodo è stato rivisto nell'ottobre 2023 (stime dal 2022, serie ricostruita dal 2014): il 2018 e il 2019 usano il vecchio metodo e non si confrontano direttamente con gli anni dopo."
     fatti:
       - testo: "Nel 2025 le persone in povertà assoluta sono oltre 5,4 milioni, il 9,3% dei residenti."
         fonte: "ISTAT, La povertà in Italia, anno 2025 (15 ottobre 2026)"
@@ -368,10 +365,12 @@ notizie:
         tipo: stima
         fonte: "ISTAT, stima con un modello, ripresa da Pagella Politica"
         link: https://pagellapolitica.it/fact-checking/istat-reddito-cittadinanza
-      - testo: "La misura raggiungeva circa il 44% dei poveri assoluti; una parte dei beneficiari non era in povertà assoluta."
-        tipo: verificare
-        fonte: "Caritas, monitoraggio del reddito di cittadinanza"
+      - testo: "La misura raggiungeva il 44% delle famiglie in povertà assoluta, e il 36% delle famiglie che la ricevevano non era in povertà assoluta."
+        fonte: "Caritas, monitoraggio del reddito di cittadinanza (2021)"
         link: https://www.caritas.it/wp-content/uploads/sites/2/2023/01/executive_summary_monitoraggio_RDC_caritas2021.pdf
+      - testo: "Spesa del reddito di cittadinanza: 3,9 miliardi nel 2019 (da aprile), 7,1 nel 2020, 8,8 nel 2021, 8,0 nel 2022, 6,7 nel 2023."
+        fonte: "INPS, report sul reddito di cittadinanza aprile 2019 - dicembre 2023 (somma degli importi mensili)"
+        link: https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/Report_trimestrale_RdC_Aprile_2019-Dicembre_2023.pdf
       - testo: "Dal 2024 c'è l'Assegno di inclusione: fino a dicembre 2025 l'hanno ricevuto almeno una volta 936.000 famiglie."
         fonte: "INPS, Osservatorio ADI e SFL al 31 dicembre 2025"
         link: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.osservatorio-adi-e-sfl-i-dati-aggiornati-al-31-dicembre-2025.html
@@ -391,13 +390,13 @@ notizie:
     domande:
       - "Per giudicare una misura contro la povertà, conta il numero di poveri o quanti poveri ci sarebbero stati senza?"
     da_verificare:
-      - "Numero di persone povere nel 2018, 2019 e 2023 e anno esatto della revisione del metodo ISTAT."
-      - "Spesa annua del reddito di cittadinanza sul report INPS."
+      - "Valori del 2018 e del 2019 ricalcolati con il nuovo metodo ISTAT, se esistono."
     fonti:
       - [https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/, "ISTAT, La povertà in Italia 2025"]
       - [https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2024/, "ISTAT, La povertà in Italia 2024"]
       - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo1.md, "La nostra ricerca completa"]
-
+    correzioni:
+      - "7 dic 2026: verificati su ISTAT e INPS i poveri del 2018, 2019 e 2023 e la spesa della misura; precisato quando è cambiato il metodo ISTAT; corretta la quota di beneficiari non poveri (36%, Caritas)."
   - id: sanita-tagliata
     tipo: notizia
     titolo: "Il governo ha tagliato la sanità"
@@ -405,32 +404,35 @@ notizie:
     data: "2026-12-07"
     giudizio: fuorviante
     in_breve: >-
-      In euro la spesa sanitaria pubblica non è stata tagliata: da circa 116 miliardi nel 2019 a 141,5 nel 2025.
+      In euro la spesa sanitaria pubblica non è stata tagliata: da 114,9 miliardi nel 2019 a 141,5 nel 2025.
       Ma in rapporto al PIL è tornata al livello del 2019 (6,3-6,4%), sotto la media europea, e al netto
-      dell'inflazione è quasi ferma. Chi dice «taglio» guarda il PIL o il picco della pandemia; chi dice «record» guarda solo gli euro.
+      dell'inflazione è cresciuta poco: tra il 2% e il 6% in sei anni, secondo l'indice dei prezzi usato. Chi dice «taglio» guarda il PIL o il picco della pandemia; chi dice «record» guarda solo gli euro.
     tabella_titolo: "Spesa sanitaria pubblica"
     tabella:
       - ["Anno", "Miliardi di euro", "% del PIL"]
-      - ["2019", "circa 116", "6,4%"]
-      - ["2020", "circa 123", "7,4%"]
-      - ["2024", "138,3", "6,3%"]
+      - ["2019", "114,9", "6,4%"]
+      - ["2020", "122,5", "7,3%"]
+      - ["2021", "128,4", "7,0%"]
+      - ["2022", "131,3", "6,6%"]
+      - ["2023", "131,9", "6,2%"]
+      - ["2024", "138,1", "6,3%"]
       - ["2025", "141,5", "6,3%"]
       - ["2026 (previsione)", "148,5", "6,4%"]
-    tabella_fonte: "Documento di finanza pubblica 2026; Corte dei conti; Ragioneria generale dello Stato. Le cifre 2019-2020 in euro sono da verificare."
+    tabella_fonte: "Ragioneria generale dello Stato, Il monitoraggio della spesa sanitaria, rapporto n. 13 (2026), tabella 1.1; per il 2025-2026 Documento di finanza pubblica 2026."
     fatti:
       - testo: "Spesa sanitaria pubblica 2025: 141,5 miliardi, il 6,3% del PIL (era prevista a circa 144)."
         fonte: "Documento di finanza pubblica 2026 e Corte dei conti, relazione sul rendiconto 2025"
         link: https://www.quotidianosanita.it/studi-e-analisi/dfp-gimbe-rapporto-spesa-sanitaria-pil-congelato-al-64-fino-al-2029-a-rischio-bilanci-regionali-e-erogazioni-prestazioni/
-      - testo: "Al netto dell'inflazione la spesa 2025 è circa l'1,5% sopra quella del 2019."
+      - testo: "Dal 2019 al 2025 la spesa è salita del 23,2% in euro; al netto dei prezzi al consumo l'aumento è del 2,2%, al netto dei prezzi dei servizi pubblici del 5,6%."
         tipo: stima
-        fonte: "Calcolo GovernAI: spesa in euro divisa per l'indice dei prezzi al consumo ISTAT/Eurostat; da verificare"
+        fonte: "Calcolo GovernAI su Ragioneria generale dello Stato e Eurostat (prezzi al consumo armonizzati; deflatore dei consumi individuali delle amministrazioni pubbliche)"
+        link: https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Attivit--i/Spesa-soci/Attivit-monitoraggio-RGS/2026/IMDSS-RS2026.pdf
       - testo: "L'Italia spende il 6,2% del PIL per la sanità pubblica contro il 7,1% della media OCSE e UE: ultima nel G7."
-        tipo: verificare
-        fonte: "Elaborazione GIMBE su dati OCSE, settembre 2026"
-        link: https://www.agi.it/cronaca/news/2026-09-02/spesa-sanita-italia-38830954/
-      - testo: "Le famiglie pagano di tasca propria circa 46-49 miliardi l'anno, una spesa che cresce più di quella pubblica."
-        tipo: verificare
-        fonte: "Ragioneria generale dello Stato, monitoraggio della spesa sanitaria, ripreso dalla stampa"
+        fonte: "OCSE, Health Statistics 2026 (System of Health Accounts), dato 2025 provvisorio; media dei paesi calcolata da GovernAI"
+        link: https://data-explorer.oecd.org/
+      - testo: "Le famiglie pagano di tasca propria circa 42 miliardi l'anno (ISTAT); con le assicurazioni la spesa privata arriva a 49 miliardi. Le spese registrate dal Sistema tessera sanitaria sono 46,4 miliardi nel 2024 e 49,2 nel 2025."
+        fonte: "ISTAT, audizione del 7 luglio 2026; Ragioneria generale dello Stato, monitoraggio n. 13"
+        link: https://www.istat.it/wp-content/uploads/2026/07/Istat-Audizione-Commissione-Affari-Sociali_07-luglio-2026.pdf
       - testo: "Le risorse sono aumentate, ma non la capacità di trasformarle in servizi: personale, case di comunità, prevenzione."
         fonte: "Corte dei conti, 2026"
         link: https://www.quotidianosanita.it/studi-e-analisi/corte-dei-conti-aumentano-le-risorse-in-sanit-ma-non-la-capacit-di-trasformarle-in-servizi-restano-i-nodi-su-territorio-prevenzione-e-personale/
@@ -451,13 +453,13 @@ notizie:
     domande:
       - "Quando senti «record» o «taglio», chiediti: in euro, al netto dei prezzi o in rapporto al PIL? E rispetto a quale anno?"
     da_verificare:
-      - "Spesa in euro 2019-2023 sulle tabelle della Ragioneria; calcolo al netto dell'inflazione con un indice dei prezzi sanitari."
-      - "Dato OCSE 2025 su OECD Health Statistics."
+      - "Il dato OCSE del 2025 è provvisorio."
     fonti:
       - [https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf, "Ufficio parlamentare di bilancio, Focus sulla sanità 3/2026"]
       - [https://www.quotidianosanita.it/studi-e-analisi/dfp-gimbe-rapporto-spesa-sanitaria-pil-congelato-al-64-fino-al-2029-a-rischio-bilanci-regionali-e-erogazioni-prestazioni/, "Spesa sanitaria nel DFP 2026"]
       - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo1.md, "La nostra ricerca completa"]
-
+    correzioni:
+      - "7 dic 2026: spesa 2019-2023 verificata sulla Ragioneria (2019: 114,9 miliardi, non circa 116); corretto l'aumento al netto dell'inflazione (+2,2% o +5,6%, non +1,5%); confermati i dati OCSE e precisata la spesa privata."
   - id: tasse-piu-alte
     tipo: notizia
     titolo: "In Italia le tasse sono le più alte d'Europa"
@@ -475,6 +477,9 @@ notizie:
       - testo: "Nel 2025 la pressione fiscale è salita al 43,1% dal 42,4% del 2024 (definizione nazionale)."
         fonte: "ISTAT, PIL e indebitamento delle Amministrazioni pubbliche, anni 2023-2025"
         link: https://www.istat.it/comunicato-stampa/pil-e-indebitamento-delle-ap-anni-2023-2025/
+      - testo: "Aliquota implicita sul lavoro 2024: 43,9% in Italia, seconda nell'UE dopo la Grecia (44,8%); media UE 37,1%."
+        fonte: "Commissione europea, Data on Taxation Trends 2026, tabella 82"
+        link: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en
       - testo: "Cuneo fiscale sul lavoro per un single con salario medio: 45,8%, quinto tra i 38 paesi OCSE (media 35,1%). Più alto in Belgio, Germania, Francia, Austria."
         fonte: "OCSE, Taxing Wages 2026"
         link: https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en.html
@@ -483,6 +488,7 @@ notizie:
       - "Chi paga davvero: il PIL include il sommerso, che non paga; per chi paga tutto il peso è più alto."
       - "Che cosa si riceve in cambio: in Italia una parte grande delle entrate va a pensioni e interessi sul debito."
       - "Per le famiglie con figli il cuneo è più vicino alla media, grazie all'assegno unico."
+      - "Nel 2025 una parte del taglio del cuneo è diventata un bonus (4,4 miliardi l'anno secondo l'UPB), che si conta come spesa e non come minore tassa: vale circa 0,2 punti di pressione fiscale (calcolo GovernAI)."
     punti_di_vista:
       - chi: Meno tasse, meno spesa
         testo: "Il peso sul lavoro frena occupazione e salari: tagliare il cuneo in modo stabile, pagando con revisione della spesa e meno agevolazioni fiscali."
@@ -495,13 +501,13 @@ notizie:
     domande:
       - "«Le più alte» rispetto a che cosa: tutte le tasse, quelle sul lavoro, o quelle che pago io?"
     da_verificare:
-      - "Aliquota implicita sul lavoro del 43,9% nel 2024, seconda nell'UE: letta solo sulla stampa."
-      - "Quanto pesa sulla pressione del 2025 il passaggio di una parte del taglio del cuneo da minore tassa a bonus."
+      - "Effetto del bonus sul cuneo in punti di pressione fiscale: nessuna stima ufficiale, solo il nostro calcolo."
     fonti:
       - [https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table, "Eurostat, entrate fiscali in % del PIL"]
       - [https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en.html, "OCSE, Taxing Wages 2026"]
       - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo2.md, "La nostra ricerca completa"]
-
+    correzioni:
+      - "7 dic 2026: confermata sulla fonte della Commissione europea l'aliquota implicita sul lavoro (43,9%, seconda nell'UE)."
   - id: superbonus
     tipo: notizia
     titolo: "Il Superbonus ha fatto crescere l'Italia» / «Il Superbonus ha rovinato i conti pubblici"
@@ -513,9 +519,9 @@ notizie:
       ma ogni euro pubblico ha prodotto meno di un euro di crescita e la sua fine ha tolto circa un punto nel 2024. Il costo,
       circa 132 miliardi, pesa sul debito fino a fine decennio; ma il debito era già oltre il 130% del PIL prima.
     fatti:
-      - testo: "Costo per lo Stato del Superbonus per lavori conclusi: circa 132 miliardi, circa il 6% del PIL di un anno."
-        fonte: "ENEA, report al 30 aprile 2026"
-        link: https://www.efficienzaenergetica.enea.it/images/Report_30_04_2026.pdf
+      - testo: "Costo per lo Stato del Superbonus: 131,6 miliardi, circa il 6% del PIL di un anno, per 502.427 edifici; il 98,2% dei lavori è concluso."
+        fonte: "ENEA, report al 31 ottobre 2026"
+        link: https://www.efficienzaenergetica.enea.it/images/Report_31_10_2026.pdf
       - testo: "Gli incentivi edilizi hanno aggiunto quasi 4 punti di PIL nel 2020-2023 (circa 1,5 nel 2021); la fine del Superbonus ne ha tolto circa 1 nel 2024."
         fonte: "Ufficio parlamentare di bilancio, Rapporto sulla politica di bilancio 2025"
         link: https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf
@@ -525,6 +531,12 @@ notizie:
       - testo: "Il Superbonus spiega circa metà dell'aumento dei costi di costruzione delle case tra settembre 2021 e dicembre 2023."
         fonte: "Banca d'Italia, Questioni di economia e finanza n. 903 (2024)"
         link: https://www.bancaditalia.it/pubblicazioni/qef/2024-0903/
+      - testo: "Il risparmio di energia ottenuto è di 16,2 TWh l'anno: circa 7,8 euro di spesa pubblica per ogni kWh risparmiato ogni anno."
+        fonte: "ENEA, rapporto annuale sulle detrazioni fiscali 2026; costo per kWh calcolato da GovernAI"
+        link: https://ance.it/wp-content/uploads/allegati/report-enea-detrazioni-fiscali-2026.pdf
+      - testo: "Crediti inesistenti sequestrati dalla Guardia di finanza nel 2021-2025: oltre 9,4 miliardi, su tutti i bonus edilizi. A maggio 2023 l'Agenzia delle entrate contava 11,8 miliardi di crediti irregolari: solo il 5% dal Superbonus, il 58% dal bonus facciate."
+        fonte: "Corte dei conti, relazione sul rendiconto 2025; Agenzia delle entrate, audizione alla Camera del 15 febbraio 2024"
+        link: https://www.corteconti.it/Download?id=081b4029-ada4-401b-9464-50718af50cdf
       - testo: "Il deficit è stato registrato negli anni dei lavori (2020-2023); il debito sale dopo, quando i crediti si usano per pagare meno tasse, e pesa fino al 2029."
         fonte: "ISTAT e Eurostat; Ufficio parlamentare di bilancio, audizione sul DFP, aprile 2026"
         link: https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf
@@ -544,13 +556,14 @@ notizie:
     domande:
       - "Una misura che fa crescere il PIL per due anni e costa il 6% del PIL è stata un buon affare? Da che cosa dipende la tua risposta?"
     da_verificare:
-      - "Dati ENEA successivi ad aprile 2026; cifre sulle frodi; effetto sul deficit 2020-2023 di oltre 150 miliardi; risparmio energetico ottenuto."
+      - "Effetto sul deficit 2020-2023: oltre 150 miliardi per il solo Superbonus e oltre 175 con il bonus facciate, secondo il dossier della Camera sulla nota ISTAT dell'aprile 2024; nota originale da ritrovare."
     fonti:
       - [https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, "UPB, Rapporto sulla politica di bilancio 2025"]
       - [https://www.bancaditalia.it/pubblicazioni/qef/2024-0860/, "Banca d'Italia, QEF n. 860"]
       - [https://www.istat.it/comunicato-stampa/superbonus-il-parere-eurostat-dopo-lo-scambio-di-informazioni-con-istat/, "ISTAT, come si registra il Superbonus nei conti"]
       - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo2.md, "La nostra ricerca completa"]
-
+    correzioni:
+      - "7 dic 2026: aggiornati i dati ENEA al 31 ottobre 2026 (131,6 miliardi); aggiunti risparmio energetico e frodi da fonti ufficiali."
   - id: evasione-100-miliardi
     tipo: notizia
     titolo: "L'evasione fiscale vale più di 100 miliardi l'anno"
@@ -563,15 +576,14 @@ notizie:
       realistico: nessuna stima seria prevede di incassarli tutti in un anno.
     fatti:
       - testo: "Evasione 2023: tra 107,9 e 112,8 miliardi tra imposte e contributi; solo imposte tra 98,7 e 100,1 miliardi."
-        tipo: verificare
-        fonte: "MEF, Relazione sull'economia non osservata e sull'evasione 2026, letta dalla stampa e dall'Osservatorio CPI"
-        link: https://osservatoriocpi.unicatt.it/editoriali/2026/evasione-fiscale-cosa-dicono-i-dati-della-nuova-relazione.html
-      - testo: "La quota evasa sulle imposte è circa il 17,2% nel 2023, contro quasi il 20% nel 2018."
-        tipo: verificare
-        fonte: "MEF, Relazione 2026"
-      - testo: "Sull'IRPEF di lavoratori autonomi e imprese non si versano circa 60 euro su 100; per i dipendenti, che hanno la ritenuta in busta paga, la quota è intorno al 2%."
-        tipo: verificare
-        fonte: "MEF, Relazione 2026"
+        fonte: "MEF, Relazione sull'economia non osservata e sull'evasione fiscale e contributiva 2026 (30 settembre 2026)"
+        link: https://www.mef.gov.it/export/sites/MEF/ministero/commissioni/rel_ev/documenti/1_Relazione-evasione-fiscale-e-contributiva-2026_09_30.pdf
+      - testo: "La quota evasa sulle imposte è tra il 17,1% e il 17,3% nel 2023, contro il 19,5-19,7% del 2019."
+        fonte: "MEF, Relazione sull'evasione 2026"
+        link: https://www.mef.gov.it/export/sites/MEF/ministero/commissioni/rel_ev/documenti/1_Relazione-evasione-fiscale-e-contributiva-2026_09_30.pdf
+      - testo: "Sull'IRPEF di lavoratori autonomi e imprese non si versano circa 60 euro su 100; per i dipendenti, che hanno la ritenuta in busta paga, la quota è tra l'1,6% e il 2,3%."
+        fonte: "MEF, Relazione sull'evasione 2026"
+        link: https://www.mef.gov.it/export/sites/MEF/ministero/commissioni/rel_ev/documenti/1_Relazione-evasione-fiscale-e-contributiva-2026_09_30.pdf
     manca:
       - "È una stima, non un conteggio: per questo c'è un intervallo."
       - "In euro la cifra può salire anche se si evade meno, perché crescono prezzi e PIL. Per la tendenza conta la percentuale."
@@ -588,13 +600,12 @@ notizie:
     proposte: [01-P10]
     domande:
       - "Se domani l'evasione si dimezzasse, che cosa faresti con i soldi in più: meno tasse, più servizi o meno debito?"
-    da_verificare:
-      - "Tutte le cifre della Relazione 2026 sul documento del MEF allegato al Documento programmatico di finanza pubblica."
     fonti:
-      - [https://www.mef.gov.it/documenti-pubblicazioni/doc-finanza-pubblica/, "MEF, documenti di finanza pubblica"]
+      - [https://www.mef.gov.it/export/sites/MEF/ministero/commissioni/rel_ev/documenti/1_Relazione-evasione-fiscale-e-contributiva-2026_09_30.pdf, "MEF, Relazione sull'evasione fiscale e contributiva 2026"]
       - [https://osservatoriocpi.unicatt.it/editoriali/2026/evasione-fiscale-cosa-dicono-i-dati-della-nuova-relazione.html, "Osservatorio CPI sulla Relazione 2026"]
       - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo2.md, "La nostra ricerca completa"]
-
+    correzioni:
+      - "7 dic 2026: cifre verificate sulla Relazione del MEF; corretto l'anno di confronto (19,5-19,7% nel 2019, non quasi 20% nel 2018)."
   - id: euro-prezzi-raddoppiati
     tipo: notizia
     titolo: "Con l'euro i prezzi sono raddoppiati"
@@ -624,7 +635,7 @@ notizie:
         link: https://www.bancaditalia.it/pubblicazioni/temi-discussione/2004/2004-0532/index.html
     manca:
       - "Singoli prodotti e media: il paniere comprende anche bollette, vestiti, tecnologia e auto, saliti meno o scesi."
-      - "Il problema vero è il potere d'acquisto: stipendi cresciuti poco e case care."
+      - "Il problema vero è il potere d'acquisto: dal 2000 al 2025 i salari reali per dipendente sono scesi del 5,2% in Italia, mentre sono saliti del 14,5% in Germania e del 20,1% in Francia (Eurostat). E nel 2000-2008 le case, che non sono nel paniere dei prezzi, sono salite del 43% oltre l'inflazione (OCSE); dal 2008 i loro prezzi reali sono scesi."
       - "Il cambio giusto è 1.936,27 lire per euro, non 2.000; e spesso si ricordano i prezzi in lire più bassi di com'erano."
       - "Il salto più forte dell'era euro non è il 2002 ma il 2021-2023, per la crisi dell'energia."
     punti_di_vista:
@@ -639,8 +650,10 @@ notizie:
     domande:
       - "Quali prezzi ricordi meglio: quelli che paghi ogni giorno o quelli che paghi una volta l'anno? Che effetto ha sulla tua impressione?"
     da_verificare:
-      - "Quanto pesano salari fermi e prezzi delle case nel divario tra inflazione percepita e misurata, con dati aggiornati."
+      - "Nessuno studio recente misura quanta parte del divario tra inflazione percepita e misurata dipenda da salari e case: gli studi della Banca d'Italia sono solo qualitativi."
     fonti:
       - [https://www.istat.it/wp-content/uploads/2026/01/coefficienti_annuali_1861_2025.pdf, "ISTAT, coefficienti di rivalutazione 1861-2025"]
       - [https://www.bancaditalia.it/pubblicazioni/temi-discussione/2004/2004-0532/index.html, "Banca d'Italia, inflazione percepita e misurata"]
       - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo2.md, "La nostra ricerca completa"]
+    correzioni:
+      - "7 dic 2026: aggiunti salari reali (Eurostat) e prezzi delle case (OCSE) per spiegare il divario tra inflazione percepita e misurata."
