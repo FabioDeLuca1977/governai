@@ -1,0 +1,26 @@
+caso,paese,anno,fonte,lordo_moneta_nazionale,netto_moneta_nazionale,resta_su_100_lordi,aliquota_netta_personale_pct,cuneo_fiscale_pct
+"Persona sola, salario medio",Italia,2025,"OCSE, Taxing Wages",36594.0,26118.0,71.37,28.63,45.76
+"Persona sola, salario medio",Francia,2025,"OCSE, Taxing Wages",45964.0,33104.0,72.02,27.98,47.18
+"Persona sola, salario medio",Germania,2025,"OCSE, Taxing Wages",66700.0,40902.0,61.32,38.68,49.26
+"Persona sola, salario medio",Spagna,2025,"OCSE, Taxing Wages",32678.0,24985.0,76.46,23.54,41.44
+"Persona sola, salario medio","Italia (calcolo GovernAI, regole 2026)",2026,analisi/chi_paga/osservatorio.py,36594.0,26591.0,72.66,27.34,
+"Genitore solo, 2 figli, 67% del salario medio",Italia,2025,"OCSE, Taxing Wages",24518.0,24654.0,100.55,-0.55,23.58
+"Genitore solo, 2 figli, 67% del salario medio",Francia,2025,"OCSE, Taxing Wages",30796.0,32930.0,106.93,-6.93,17.56
+"Genitore solo, 2 figli, 67% del salario medio",Germania,2025,"OCSE, Taxing Wages",44689.0,37139.0,83.11,16.89,31.29
+"Genitore solo, 2 figli, 67% del salario medio",Spagna,2025,"OCSE, Taxing Wages",21895.0,20429.0,93.31,6.69,28.54
+"Genitore solo, 2 figli, 67% del salario medio","Italia (calcolo GovernAI, regole 2026)",2026,analisi/chi_paga/osservatorio.py,24518.0,24907.0,101.59,-1.59,
+"Coppia, 2 figli, un solo reddito (salario medio)",Italia,2025,"OCSE, Taxing Wages",36594.0,31652.0,86.49,13.51,34.26
+"Coppia, 2 figli, un solo reddito (salario medio)",Francia,2025,"OCSE, Taxing Wages",45964.0,38190.0,83.09,16.91,39.06
+"Coppia, 2 figli, un solo reddito (salario medio)",Germania,2025,"OCSE, Taxing Wages",66700.0,52479.0,78.68,21.32,34.9
+"Coppia, 2 figli, un solo reddito (salario medio)",Spagna,2025,"OCSE, Taxing Wages",32678.0,26946.0,82.46,17.54,36.85
+"Coppia, 2 figli, un solo reddito (salario medio)","Italia (calcolo GovernAI, regole 2026)",2026,analisi/chi_paga/osservatorio.py,36594.0,32192.0,87.97,12.03,
+"Coppia, 2 figli, due redditi (100% e 67% del salario medio)",Italia,2025,"OCSE, Taxing Wages",61112.0,51404.0,84.11,15.89,36.07
+"Coppia, 2 figli, due redditi (100% e 67% del salario medio)",Francia,2025,"OCSE, Taxing Wages",76761.0,60560.0,78.89,21.11,40.98
+"Coppia, 2 figli, due redditi (100% e 67% del salario medio)",Germania,2025,"OCSE, Taxing Wages",111389.0,77361.0,69.45,30.55,42.55
+"Coppia, 2 figli, due redditi (100% e 67% del salario medio)",Spagna,2025,"OCSE, Taxing Wages",54573.0,43702.0,80.08,19.92,38.67
+"Coppia, 2 figli, due redditi (100% e 67% del salario medio)","Italia (calcolo GovernAI, regole 2026)",2026,analisi/chi_paga/osservatorio.py,61112.0,52268.0,85.53,14.47,
+"Coppia senza figli, due redditi (100% e 67%)",Italia,2025,"OCSE, Taxing Wages",61112.0,45948.0,75.19,24.81,42.86
+"Coppia senza figli, due redditi (100% e 67%)",Francia,2025,"OCSE, Taxing Wages",76761.0,57084.0,74.37,25.63,44.37
+"Coppia senza figli, due redditi (100% e 67%)",Germania,2025,"OCSE, Taxing Wages",111389.0,70611.0,63.39,36.61,47.57
+"Coppia senza figli, due redditi (100% e 67%)",Spagna,2025,"OCSE, Taxing Wages",54573.0,42750.0,78.34,21.66,40.0
+"Coppia senza figli, due redditi (100% e 67%)","Italia (calcolo GovernAI, regole 2026)",2026,analisi/chi_paga/osservatorio.py,61112.0,46607.0,76.26,23.74,

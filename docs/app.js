@@ -620,7 +620,7 @@
   const GRUPPI_PROG = [
     ["Per te", [["per-me", "Che cosa cambia per me", "#/programma/per-me"], ["busta-paga", "La tua busta paga", "#/programma/busta-paga"], ["valori", "I tuoi valori", "#/programma/valori"]]],
     ["Il programma", [["una-pagina", "In una pagina", "#/programma/una-pagina"], ["sintesi", "In sintesi", "#/programma/sintesi"], ["proposte", "Tutte le proposte", "#/programma", () => D.proposte.length], ["mappa", "La mappa dei ministeri", "#/programma/mappa"], ["pronto", "Pronto domani", "#/programma/pronto"]]],
-    ["I conti", [["coperture", "Come si paga", "#/programma/coperture"], ["chi-paga", "Chi paga davvero", "#/programma/chi-paga"], ["risparmi", "Dove si può risparmiare", "#/programma/risparmi"]]],
+    ["I conti", [["coperture", "Come si paga", "#/programma/coperture"], ["chi-paga", "Chi paga davvero", "#/programma/chi-paga"], ["tasse", "Quanto resta in tasca", "#/programma/tasse"], ["risparmi", "Dove si può risparmiare", "#/programma/risparmi"]]],
     ["Approfondimenti", [["ai", "AI e Stato", "#/programma/ai"], ["scuole", "Le scuole economiche", "#/programma/scuole"], ["equita", "Equità", "#/programma/equita"], ["strategia", "Strategia", "#/programma/strategia"], ["confronti", "Confronti", "#/programma/confronti"], ["proponi", "Proponi un programma", "#/programma/proponi"]]],
   ];
   const schedeProgramma = (k) => {
@@ -1334,6 +1334,105 @@
         <p class="nota">Medie su tutte le persone del gruppo, comprese quelle con imposta zero. Per dividendi, rendite e holding non esistono dati ufficiali per persona: per questo quei gruppi non sono in tabella. Dettagli e fonti: ${ext(repo + "/blob/main/analisi/chi_paga/popolazione.md", "popolazione.md")}.</p></section>` : ""}
       ${primaDopo()}
       ${(CP.proposte || []).length ? `<section class="blocco"><h2>Che cosa fa il programma</h2><ul class="elenco">${CP.proposte.filter((x) => proposta(x)).map((x) => `<li><a href="${linkP(x)}">${esc(tit(proposta(x).titolo))}</a> <span class="nota">${esc(x)}${rif.misure[x] ? " · nel programma intermedio" : ""}</span></li>`).join("")}</ul></section>` : ""}`;
+  }
+
+  // ---------- Quanto resta in tasca: osservatorio della tassazione (analisi/chi_paga/osservatorio.py, serie 10e) ----------
+  const TX = D.tassazione || {};
+  const TX_MEDIA = "ITALIA (addizionali medie)";
+  const txRighe = (t) => ((t || {}).righe || []).map((r) => Object.fromEntries(t.col.map((c, i) => [c, r[i]])));
+  let TXL = null, TXF = null;
+  const txCitta = (c) => c === TX_MEDIA ? "Italia, addizionali medie" : String(c).toLowerCase().replace(/(^|[\s'])\S/g, (m) => m.toUpperCase());
+  const txEur = (v) => `${nf(Math.round(+v || 0), 0)} €`;
+  const TX_VISTE = [["lavoro", "Lavoro"], ["famiglie", "Famiglie"], ["europa", "Con l'Europa"], ["proposte", "Proposte non ancora legge"], ["fonti", "Fonti e chi decide"]];
+  const TX_LIVELLI = [20000, 30000, 50000, 75000, 100000, 150000, 300000];
+  const TX_GRUPPI = [["sola", "Persona sola", (f) => f.startsWith("Persona sola")], ["genitore", "Genitore solo", (f) => f.startsWith("Genitore solo")], ["uno", "Coppia, un reddito", (f) => f.startsWith("Coppia, un solo")], ["due", "Coppia, due redditi", (f) => f.startsWith("Coppia, due")]];
+  const txLink = (q) => { const p = new URLSearchParams(location.hash.split("?")[1] || ""); Object.entries(q).forEach(([k, v]) => p.set(k, v)); return "#/programma/tasse?" + p.toString(); };
+  const txProposta = (r) => String(r.regola || "").startsWith("proposta") ? ` <span class="tx-proposta">proposta, non legge</span>` : "";
+  function txSceltaCitta(c, conMedia) {
+    const citta = [...new Set((TXL || []).map((r) => r.citta))].filter((x) => conMedia || x !== TX_MEDIA);
+    return `<label class="campo">Città<select id="tx-citta">${citta.map((x) => `<option value="${esc(x)}" ${x === c ? "selected" : ""}>${esc(txCitta(x))}</option>`).join("")}</select></label>`;
+  }
+  function txBarra(parti, tot) {
+    return `<span class="tx-asse" aria-hidden="true">${parti.filter(([, v]) => v > 0).map(([k, v]) => `<span class="${k}" style="width:${(100 * v / tot).toFixed(2)}%"></span>`).join("")}</span>`;
+  }
+  const TX_LEG = `<p class="tx-leg"><span class="tx-netto">Netto, resta a te</span><span class="tx-contr">Contributi (pensione)</span><span class="tx-stato">Imposte allo Stato</span><span class="tx-locali">Imposte a Regione e Comune</span></p>`;
+  function txLavoro(params) {
+    const c = (TXL.some((r) => r.citta === params.get("c")) ? params.get("c") : "ROMA");
+    const liv = TX_LIVELLI.includes(+params.get("r")) ? +params.get("r") : 50000;
+    const sel = TXL.filter((r) => r.citta === c && +r.lordo === liv);
+    const dip = TXL.filter((r) => r.forma === "Dipendente" && +r.lordo === liv).sort((a, b) => b.netto - a.netto);
+    const top = dip[0] ? dip[0].netto : 0;
+    return `<section class="card blocco"><h2>Su ${txEur(liv)} lordi, quanto resta? <small>${esc(txCitta(c))}, regole 2026</small></h2>
+      <p>${esc((TX.testo_lavoro || {}).intro || "")}</p>
+      <div class="tx-filtri">${txSceltaCitta(c, true)}</div>
+      <div class="segmenti" role="group" aria-label="Reddito lordo">${TX_LIVELLI.map((l) => `<a class="btn s ${l === liv ? "primario" : ""}" href="${txLink({ v: "lavoro", r: l })}" ${l === liv ? 'aria-current="true"' : ""}>${nf(l, 0)} €</a>`).join("")}</div>
+      ${TX_LEG}
+      <ul class="tx-barre">${sel.map((r) => { const loc = r.addizionale_regionale + r.addizionale_comunale + r.irap; return `<li><span class="tx-nome">${esc(r.forma)}<small>${esc(r.variante)}</small>${txProposta(r)}</span>
+        ${txBarra([["tx-netto", r.netto], ["tx-contr", r.contributi], ["tx-stato", r.imposte_stato], ["tx-locali", loc]], r.lordo)}
+        <span class="num"><strong>${txEur(r.netto)}</strong> <small>${nf(100 * r.netto / r.lordo, 1)}%</small></span></li>`; }).join("")}</ul>
+      ${sel.some((r) => String(r.regola).startsWith("proposta")) ? `<p class="nota">Il forfettario sopra 85.000 € di ricavi è una <strong>proposta</strong> della manovra 2027 (art. 9), non ancora legge. Oggi chi supera 85.000 € passa al regime ordinario.</p>` : ""}
+      <details class="tx-dettaglio"><summary>Tutte le voci, in euro</summary><div class="tabella-scorre"><table class="tabella"><thead><tr><th>Forma di lavoro</th><th class="num">Imposte allo Stato</th><th class="num">IRAP</th><th class="num">Addizionale regionale</th><th class="num">Addizionale comunale</th><th class="num">Contributi</th><th class="num">Netto</th></tr></thead>
+      <tbody>${sel.map((r) => `<tr><td class="principale">${esc(r.forma)} <span class="nota">${esc(r.variante)}</span>${txProposta(r)}${r.nota ? `<br><span class="nota">${esc(r.nota)}</span>` : ""}</td><td class="num" data-etichetta="Imposte allo Stato">${txEur(r.imposte_stato)}</td><td class="num" data-etichetta="IRAP">${txEur(r.irap)}</td><td class="num" data-etichetta="Addizionale regionale">${txEur(r.addizionale_regionale)}</td><td class="num" data-etichetta="Addizionale comunale">${txEur(r.addizionale_comunale)}</td><td class="num" data-etichetta="Contributi">${txEur(r.contributi)}${r.contributi_datore ? `<br><span class="nota">+ ${txEur(r.contributi_datore)} del datore</span>` : ""}</td><td class="num" data-etichetta="Netto"><strong>${txEur(r.netto)}</strong></td></tr>`).join("")}</tbody></table></div></details>
+      <p class="nota">${esc((TX.testo_lavoro || {}).ipotesi || "")}</p></section>
+      <section class="blocco"><h2>Dove vivi conta <small>dipendente con ${txEur(liv)} lordi</small></h2>
+      <p>${esc((TX.testo_lavoro || {}).dove_vivi || "")}</p>
+      <div class="tabella-scorre"><table class="tabella"><thead><tr><th>Città</th><th class="num">Addizionale regionale</th><th class="num">Addizionale comunale</th><th class="num">Netto</th><th class="num">Meno della città migliore</th></tr></thead>
+      <tbody>${dip.map((r) => `<tr${r.citta === c ? ' class="tx-scelta"' : ""}><td class="principale">${esc(txCitta(r.citta))}</td><td class="num" data-etichetta="Regionale">${txEur(r.addizionale_regionale)}</td><td class="num" data-etichetta="Comunale">${txEur(r.addizionale_comunale)}</td><td class="num" data-etichetta="Netto"><strong>${txEur(r.netto)}</strong></td><td class="num" data-etichetta="Differenza">${r.netto === top ? "—" : "−" + txEur(top - r.netto)}</td></tr>`).join("")}</tbody></table></div></section>`;
+  }
+  function txFamiglie(params) {
+    const citta = [...new Set(TXF.map((r) => r.citta))];
+    const c = citta.includes(params.get("c")) ? params.get("c") : "ROMA";
+    const g = TX_GRUPPI.find((x) => x[0] === params.get("f")) || TX_GRUPPI[3];
+    const sel = TXF.filter((r) => r.citta === c && g[2](r.famiglia));
+    const tipo = TXF.filter((r) => r.famiglia === "Coppia, due redditi, 2 figli" && r.redditi === "35.000 + 25.000").sort((a, b) => b.resta_alla_famiglia - a.resta_alla_famiglia);
+    const F = TX.testo_famiglie || {};
+    return `<section class="card blocco"><h2>Quanto resta alla famiglia <small>${esc(txCitta(c))}, regole 2026</small></h2>
+      <p>${esc(F.intro || "")}</p>
+      <div class="tx-filtri">${txSceltaCitta(c, false)}</div>
+      <div class="segmenti" role="group" aria-label="Tipo di famiglia">${TX_GRUPPI.map((x) => `<a class="btn s ${x === g ? "primario" : ""}" href="${txLink({ v: "famiglie", f: x[0] })}" ${x === g ? 'aria-current="true"' : ""}>${esc(x[1])}</a>`).join("")}</div>
+      <div class="tabella-scorre"><table class="tabella"><thead><tr><th>Famiglia</th><th class="num">Lordo</th><th class="num">Imposte e contributi</th><th class="num">Assegno unico</th><th class="num">Casa e auto</th><th class="num">Resta</th></tr></thead>
+      <tbody>${sel.map((r) => { const ic = r.contributi + r.irpef + r.addizionale_regionale + r.addizionale_comunale - r.bonus_lavoro, loc = r.tari_stimata + r.imposta_rc_auto; return `<tr><td class="principale">${esc(r.famiglia.replace(/^(Persona sola|Genitore solo|Coppia, un solo reddito|Coppia, due redditi),?\s*/, "") || "senza figli")}<br><span class="nota">redditi ${esc(r.redditi)} €</span></td>
+        <td class="num" data-etichetta="Lordo">${txEur(r.lordo)}</td><td class="num" data-etichetta="Imposte e contributi">−${txEur(ic)}</td><td class="num" data-etichetta="Assegno unico">${r.assegno_unico ? "+" + txEur(r.assegno_unico) : "—"}<br><span class="nota">ISEE ${nf(r.isee_stimato, 0)}</span></td><td class="num" data-etichetta="Casa e auto">−${txEur(loc)}<br><span class="nota">TARI ${txEur(r.tari_stimata)}${r.imposta_rc_auto ? ", RC auto " + txEur(r.imposta_rc_auto) : ""}</span></td>
+        <td class="num" data-etichetta="Resta"><strong>${txEur(r.resta_alla_famiglia)}</strong><br><span class="nota">${nf(r.resta_pct, 1)}% del lordo</span></td></tr>`; }).join("")}</tbody></table></div>
+      <p class="nota">${esc(F.ipotesi || "")} Se «resta» supera il 100% del lordo, l'Assegno unico vale più di imposte e contributi.</p>
+      <div class="avviso"><div class="avviso-titolo">${icona("info")}Figli e imposte dopo la riforma del 2022</div><p>${esc(F.riforma_2022 || "")}</p></div></section>
+      <section class="blocco"><h2>Dove vivi conta <small>coppia con 2 figli, redditi 35.000 + 25.000 €</small></h2>
+      <div class="tabella-scorre"><table class="tabella"><thead><tr><th>Città</th><th class="num">Addizionali</th><th class="num">TARI stimata</th><th class="num">Imposta RC auto</th><th class="num">Resta</th></tr></thead>
+      <tbody>${tipo.map((r) => `<tr${r.citta === c ? ' class="tx-scelta"' : ""}><td class="principale">${esc(txCitta(r.citta))}</td><td class="num" data-etichetta="Addizionali">${txEur(r.addizionale_regionale + r.addizionale_comunale)}</td><td class="num" data-etichetta="TARI">${txEur(r.tari_stimata)}</td><td class="num" data-etichetta="RC auto">${r.imposta_rc_auto ? txEur(r.imposta_rc_auto) : "n.d."}</td><td class="num" data-etichetta="Resta"><strong>${txEur(r.resta_alla_famiglia)}</strong></td></tr>`).join("")}</tbody></table></div>
+      <p class="nota">RC auto «n.d.»: Trento, Bolzano e il Friuli-Venezia Giulia hanno regole proprie, non pubblicate nell'elenco del Ministero.</p></section>`;
+  }
+  function txEuropa() {
+    const O = TX.ocse || [], casi = [...new Set(O.map((x) => x.caso))], E = TX.testo_europa || {};
+    return `<section class="card blocco"><h2>Su 100 euro lordi, quanti restano <small>OCSE, anno ${esc(String((O.find((x) => x.fonte.startsWith("OCSE")) || {}).anno || ""))}</small></h2><p>${esc(E.intro || "")}</p>
+      ${casi.map((k) => { const r = O.filter((x) => x.caso === k); return `<h3 class="tx-caso">${esc(k)}</h3><ul class="tx-barre tx-ue">${r.map((x) => `<li${x.fonte.startsWith("OCSE") ? "" : ' class="tx-controllo"'}><span class="tx-nome">${esc(x.paese)}</span>${txBarra([["tx-netto", Math.min(+x.resta_su_100_lordi, 130)]], 130)}<span class="num"><strong>${nf(x.resta_su_100_lordi, 1)} €</strong></span></li>`).join("")}</ul>`; }).join("")}
+      <p class="nota">${esc(E.nota || "")} Fonte: ${ext("https://data-explorer.oecd.org/", "OCSE, Taxing Wages")}.</p></section>`;
+  }
+  function txProposte() {
+    const R = TX.proposte || [];
+    return `<div class="avviso attenzione"><div class="avviso-titolo">${icona("triangle-alert")}Proposte, non legge</div><p>${esc(TX.testo_proposte || "")} ${TX.atto_proposte ? ext(TX.atto_proposte, "Scheda della Camera") : ""}</p></div>
+      <div class="tabella-scorre"><table class="tabella"><thead><tr><th>Proposta e caso</th><th class="num">Netto con la legge di oggi</th><th class="num">Netto con la proposta</th><th class="num">Differenza</th></tr></thead>
+      <tbody>${R.map((x) => `<tr><td class="principale">${esc(x.proposta)} <span class="tx-proposta">proposta, non legge</span><br><span class="nota">${esc(x.caso)}${x.nota ? " · " + esc(x.nota) : ""}</span></td><td class="num" data-etichetta="Oggi">${txEur(x.netto_legge_2026)}</td><td class="num" data-etichetta="Con la proposta">${txEur(x.netto_proposta)}</td><td class="num" data-etichetta="Differenza"><strong>${+x.differenza > 0 ? "+" : ""}${txEur(x.differenza)}</strong></td></tr>`).join("")}</tbody></table></div>
+      <p class="nota">Calcolo con le addizionali medie. Testo della manovra presentato il 30/10/2026: le modifiche votate in Commissione non sono ancora verificate.</p>`;
+  }
+  function txFonti() {
+    const CHI = [["IRPEF e imposta sostitutiva del forfettario", "Stato (Parlamento)"], ["Addizionale regionale all'IRPEF", "Regione, entro i limiti di legge"], ["Addizionale comunale all'IRPEF", "Consiglio comunale, fino allo 0,8%"], ["IRAP (società)", "Stato, con aumento o riduzione della Regione fino a 0,92 punti"], ["IMU", "Consiglio comunale; prima casa non di lusso esente per legge"], ["TARI", "Consiglio comunale, che deve coprire tutto il costo dei rifiuti"], ["Imposta sull'RC auto", "Provincia o Città metropolitana (12,5% ± 3,5 punti)"], ["Contributi", "Stato; li incassa l'INPS e diventano pensione"], ["Assegno unico", "Stato; lo paga l'INPS in base all'ISEE"]];
+    const L = (TX.luoghi || []).filter((x) => x.nota_locale);
+    return `<section class="card blocco"><h2>Chi decide ogni imposta</h2><div class="tabella-scorre"><table class="tabella"><thead><tr><th>Imposta o prestazione</th><th>Chi decide</th></tr></thead><tbody>${CHI.map(([a, b]) => `<tr><td class="principale">${esc(a)}</td><td data-etichetta="Chi decide">${esc(b)}</td></tr>`).join("")}</tbody></table></div></section>
+      <section class="blocco"><h2>Da dove vengono i numeri</h2><p>${esc(TX.testo_fonti || "")}</p>
+      <ul class="elenco tx-fonti">${(TX.fonti || []).map((f) => `<li>${ext(f.url, f.fonte)} <span class="nota">· serie ${esc(f.nome)} · scaricata il ${esc(dataBreve(f.scaricato))}${f.nota ? " · " + esc(f.nota) : ""}</span></li>`).join("")}</ul>
+      ${L.length ? `<p class="nota">Limiti noti: ${L.map((x) => `${esc(txCitta(x.citta))}: ${esc(x.nota_locale)}`).join(" · ")}.</p>` : ""}
+      <p class="nota">Programmi: ${ext(repo + "/blob/main/dati/script/10e_fisco_lavoro_famiglie.py", "scarico dei dati")} · ${ext(repo + "/blob/main/analisi/chi_paga/osservatorio.py", "calcolatore")} · ${ext(repo + "/blob/main/analisi/chi_paga/parametri.yaml", "regole con le norme")}.</p></section>`;
+  }
+  function tassePagina(params) {
+    if (!TX.lavoro) return `${schedeProgramma("tasse")}${vuoto("Osservatorio non ancora disponibile.")}`;
+    TXL = TXL || txRighe(TX.lavoro); TXF = TXF || txRighe(TX.famiglie);
+    const v = TX_VISTE.some((x) => x[0] === params.get("v")) ? params.get("v") : "lavoro";
+    const corpo = v === "famiglie" ? txFamiglie(params) : v === "europa" ? txEuropa() : v === "proposte" ? txProposte() : v === "fonti" ? txFonti() : txLavoro(params);
+    return `${schedeProgramma("tasse")}
+      <p class="risposta">${esc(TX.in_breve || "")}</p>
+      <p class="nota">${esc(TX.come_leggere || "")}</p>
+      <nav class="schede" aria-label="Parti dell'osservatorio">${TX_VISTE.map(([k, t]) => `<a href="${txLink({ v: k })}" ${k === v ? 'aria-current="page"' : ""}>${esc(t)}</a>`).join("")}</nav>
+      ${corpo}`;
   }
 
   // ---------- Governi a confronto (storia/governi_confronto.csv) ----------
@@ -2979,6 +3078,7 @@
       else if (b === "scuole") { html = scuoleEconomiche(params); titolo = "Le scuole economiche"; }
       else if (b === "risparmi") { html = risparmiPagina(); titolo = "Dove lo Stato può risparmiare"; }
       else if (b === "chi-paga") { html = chiPaga(params); titolo = "Chi paga davvero"; }
+      else if (b === "tasse") { html = tassePagina(params); titolo = "Quanto resta in tasca"; }
       else if (b === "confronti") { html = confronti(params); titolo = "Confronti"; }
       else if (b === "sintesi") { html = sintesi(); titolo = "Le idee in sintesi"; }
       else if (b === "equita") { html = equita(); titolo = "Equità e linguaggio inclusivo"; }
@@ -3049,6 +3149,7 @@
     if ($("#st-dec")) montaStoria();
     if ($("#vf-per")) montaVerifica();
     if ($("#pv-lista")) montaPV();
+    if ($("#tx-citta")) $("#tx-citta").addEventListener("change", (e) => { location.hash = txLink({ c: e.target.value }); });
     if ($("#gv-sel")) $("#gv-sel").addEventListener("change", (e) => { const q = new URLSearchParams(location.hash.split("?")[1] || ""); q.set("g", e.target.value); location.hash = "#/dati/governi?" + q.toString(); });
     if ($("#classifica")) { $$("input[type=range]", main).forEach((el) => el.addEventListener("input", aggiornaClassifica)); aggiornaClassifica(); }
     if ($("#q")) { $("#q").addEventListener("input", aggiornaRicerca); aggiornaRicerca(); $("#q").focus(); }

@@ -1388,3 +1388,28 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 @media(max-width:650px){ .ga-rel button.ga-eco-nodo { font-size:12px; gap:4px; width:clamp(68px,24%,96px); } .ga-eco-icona { width:40px; height:40px; box-shadow:0 0 0 3px var(--c-sfondo); } .ga-eco-icona svg { width:19px; height:19px; } .ga-eco-centro { font-size:11px; width:24%; } }
 @media(max-width:350px){ .ga-rel button.ga-eco-nodo { font-size:11px; } .ga-eco-icona { width:34px; height:34px; } .ga-eco-icona svg { width:17px; height:17px; } .ga-eco-centro span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; } }
 @media(prefers-reduced-motion:reduce){ .ga-eco-l,.ga-eco-tr,.ga-eco-tr2,.ga-eco-icona,.ga-rel button.ga-eco-nodo { transition:none; } .ga-eco-nodo:hover .ga-eco-icona { transform:none; } }
+
+/* Quanto resta in tasca (osservatorio della tassazione) */
+.tx-filtri{ display:flex; flex-wrap:wrap; gap:12px; margin:8px 0 12px; }
+.tx-leg{ display:flex; flex-wrap:wrap; gap:6px 16px; margin:12px 0 4px; font-size:14px; color:var(--c-testo-2); }
+.tx-leg span::before{ content:""; display:inline-block; width:12px; height:12px; border-radius:2px; margin-right:6px; vertical-align:-1px; }
+.tx-netto,.tx-leg .tx-netto::before{ background:var(--c-favorevole); }
+.tx-contr,.tx-leg .tx-contr::before{ background:var(--g-positivo); }
+.tx-stato,.tx-leg .tx-stato::before{ background:var(--c-accento); }
+.tx-locali,.tx-leg .tx-locali::before{ background:var(--c-attenzione); }
+.tx-leg span{ background:none; }
+.tx-barre{ list-style:none; padding:0; margin:12px 0; display:grid; gap:12px; }
+.tx-barre li{ display:grid; grid-template-columns:minmax(0,17em) 1fr auto; gap:10px; align-items:center; }
+.tx-nome small{ display:block; color:var(--c-testo-2); font-size:13px; }
+.tx-asse{ display:flex; height:20px; background:var(--g-traccia); border-radius:3px; overflow:hidden; }
+.tx-asse>span{ display:block; height:100%; }
+.tx-barre .num{ font-variant-numeric:tabular-nums; white-space:nowrap; text-align:right; }
+.tx-barre .num small{ color:var(--c-testo-2); }
+.tx-controllo .tx-nome{ font-style:italic; color:var(--c-testo-2); }
+.tx-controllo .tx-asse>span{ opacity:.55; }
+.tx-caso{ margin:18px 0 4px; font-size:var(--t-corpo-l); }
+.tx-proposta{ display:inline-block; font-size:12px; line-height:1.4; padding:0 6px; border-radius:var(--r-s); border:1px solid var(--c-attenzione); color:var(--c-attenzione); background:var(--c-attenzione-tenue); white-space:nowrap; }
+.tx-scelta td{ background:var(--c-accento-tenue); }
+.tx-dettaglio{ margin:12px 0; }
+@media (max-width:640px){ .tx-barre li{ grid-template-columns:1fr auto; } .tx-barre li .tx-asse{ grid-column:1 / -1; grid-row:2; } }
+.tx-fonti li, .tx-fonti a{ white-space:normal; overflow-wrap:anywhere; min-width:0; max-width:100%; }

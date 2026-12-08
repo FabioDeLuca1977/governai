@@ -74,14 +74,37 @@ def detrazione_autonomo(r: float) -> float:
                                  "fino_5500", "tra_5500_28000", "tra_28000_55000", 5500)
 
 
-def irpef_e_addizionali(imponibile: float, detrazioni: float) -> tuple[float, float]:
+def addizionale_da_regimi(y: float, regimi: list[dict]) -> float:
+    """Addizionale per un reddito imponibile y, con le regole di una Regione o di un Comune scritte come «regimi»
+    (dati/serie/10e_addizionali_capoluoghi.csv): vale il primo regime con y <= fino; imposta per scaglioni (aliquote in %)
+    meno l'eventuale detrazione fissa e la detrazione che cresce in modo lineare (Bolzano)."""
+    for r in regimi:
+        if r.get("fino") is None or y <= r["fino"]:
+            t = sum(max(0.0, min(y, a) - da) * al / 100 for da, a, al in r["scaglioni"] if y > da)
+            d = r.get("detrazione", 0.0)
+            li = r.get("lineare")
+            if li and y > li["da"]:
+                d += min(li["max"], li["max"] * (y - li["da"]) / li["ampiezza"])
+            return max(0.0, t - d)
+    return 0.0
+
+
+def addizionali_separate(imponibile: float, luogo: dict | None = None) -> tuple[float, float]:
+    """(regionale, comunale). Senza luogo: aliquote medie di parametri.yaml; con luogo: regole vere del capoluogo."""
+    if luogo is None:
+        a = P["addizionali"]
+        return imponibile * a["regionale"]["valore"], imponibile * a["comunale"]["valore"]
+    return (addizionale_da_regimi(imponibile, luogo["regimi_regione"]),
+            addizionale_da_regimi(imponibile, luogo["regimi_comune"]))
+
+
+def irpef_e_addizionali(imponibile: float, detrazioni: float, luogo: dict | None = None) -> tuple[float, float]:
     """Restituisce (IRPEF netta, addizionali). Le addizionali non sono dovute se l'IRPEF netta e' zero."""
     netta = max(0.0, irpef_lorda(imponibile) - detrazioni)
     st = P["irpef"]["sterilizzazione_oltre_200k"]
     if st["applica_senza_oneri"] and imponibile > st["soglia"]:
         netta += st["importo"]
-    a = P["addizionali"]
-    add = imponibile * (a["regionale"]["valore"] + a["comunale"]["valore"]) if netta > 0 else 0.0
+    add = sum(addizionali_separate(imponibile, luogo)) if netta > 0 else 0.0
     return netta, add
 
 
@@ -108,14 +131,15 @@ def contributi_gs_professionista(reddito: float) -> float:
     return min(reddito, massimale()) * P["inps"]["gestione_separata"]["professionisti"]
 
 
-def irap_societa(base: float, tipo: str) -> float:
+def irap_societa(base: float, tipo: str, aliquota: float | None = None) -> float:
+    """IRAP con la deduzione forfettaria; `aliquota` (decimale) = quella della Regione, se nota (serie 10e)."""
     i = P["irap"]
     deduzione = 0.0
     for soglia, importo in i["deduzione_forfettaria"][tipo]:
         if base <= soglia:
             deduzione = importo
             break
-    return max(0.0, base - deduzione) * i["aliquota"]
+    return max(0.0, base - deduzione) * (i["aliquota"] if aliquota is None else aliquota)
 
 
 # ---------------------------------------------------------------- riga di risultato
@@ -200,13 +224,13 @@ def gruppo_snc(r: float) -> list[dict]:
                       f"contributi {eur(contr)}")]
 
 
-def srl_conti(utile: float, compenso: float) -> dict:
+def srl_conti(utile: float, compenso: float, irap_aliquota: float | None = None) -> dict:
     """Conti di una SRL senza dipendenti con utile ante imposte e ante compenso = `utile`."""
     gs = P["inps"]["gestione_separata"]
     contr_tot = min(compenso, massimale()) * gs["amministratori"]
     contr_amm = contr_tot * gs["quota_carico_amministratore"]
     contr_soc = contr_tot - contr_amm
-    irap = irap_societa(utile, "societa_capitali")      # compensi agli amministratori non deducibili IRAP
+    irap = irap_societa(utile, "societa_capitali", irap_aliquota)  # compensi agli amministratori non deducibili IRAP
     base_ires = utile - compenso - contr_soc
     ires = max(0.0, base_ires) * P["ires"]["aliquota"]
     dividendo = utile - compenso - contr_soc - irap - ires
@@ -214,10 +238,10 @@ def srl_conti(utile: float, compenso: float) -> dict:
                 base_ires=base_ires, dividendo=dividendo)
 
 
-def srl_socio(utile: float, compenso: float) -> dict:
-    c = srl_conti(utile, compenso)
+def srl_socio(utile: float, compenso: float, luogo: dict | None = None) -> dict:
+    c = srl_conti(utile, compenso, None if luogo is None else luogo["irap"])
     imp = compenso - c["contr_amm"]
-    irpef, add = irpef_e_addizionali(imp, detrazione_dipendente(imp) if compenso > 0 else 0.0)
+    irpef, add = irpef_e_addizionali(imp, detrazione_dipendente(imp) if compenso > 0 else 0.0, luogo)
     rit = max(0.0, c["dividendo"]) * P["dividendi"]["ritenuta_persona_fisica"]
     c.update(irpef=irpef, add=add, ritenuta=rit,
              imposte=c["irap"] + c["ires"] + rit + irpef + add, contributi=c["contr_tot"])
@@ -340,6 +364,24 @@ def prove() -> None:
     # 6. SRL, tutto dividendi, 1.000.000: IRAP 3,9% + IRES 24% + 26% sul resto = 46,64%
     a = srl_socio(1_000_000, 0)
     vicino(a["imposte"], 39000 + 240000 + 0.26 * (1_000_000 - 39000 - 240000))
+    # 7. Addizionali con le regole vere di un luogo (forma «regimi» della serie 10e). Lazio 2026: fino a 28.000 euro
+    #    1,73% su tutto (28.000 -> 484,40); da 28.001 a 30.000 scaglioni 1,73% / 3,33% meno 60 euro di detrazione
+    #    (29.000 -> 259,50 + 466,20 - 60 = 665,70): il salto di circa 180 euro e' nella legge regionale, non un errore.
+    lazio = [{"fino": 28000, "scaglioni": [[0, 1e12, 1.73]]},
+             {"fino": 30000, "scaglioni": [[0, 15000, 1.73], [15000, 1e12, 3.33]], "detrazione": 60},
+             {"fino": None, "scaglioni": [[0, 15000, 1.73], [15000, 1e12, 3.33]]}]
+    vicino(addizionale_da_regimi(28000, lazio), 484.40)
+    vicino(addizionale_da_regimi(29000, lazio), 665.70)
+    vicino(addizionale_da_regimi(40000, lazio), 259.50 + 25000 * 0.0333)
+    # Comune con soglia di esenzione 12.000 e aliquota 0,8%: sotto la soglia zero, sopra si paga su tutto il reddito
+    com = [{"fino": 12000, "scaglioni": []}, {"fino": None, "scaglioni": [[0, 1e12, 0.8]]}]
+    vicino(addizionale_da_regimi(12000, com), 0)
+    vicino(addizionale_da_regimi(12001, com), 96.01)
+    luogo = {"regimi_regione": lazio, "regimi_comune": com, "irap": 0.0482}
+    vicino(sum(addizionali_separate(29000, luogo)), 665.70 + 232.0)
+    # IRAP regionale: stessa base, aliquota del Lazio 4,82% invece di 3,9%
+    vicino(irap_societa(100000, "societa_capitali", 0.0482), 92000 * 0.0482)
+    vicino(srl_socio(100000, 0, luogo)["irap"], 92000 * 0.0482)
     print("Casi di prova: tutti superati.")
 
 

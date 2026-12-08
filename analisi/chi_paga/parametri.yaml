@@ -206,3 +206,62 @@ srl:
     o di attivita' non commerciale). La variante "con compenso" cerca il compenso che riduce al minimo
     imposte + contributi (passo 1.000 euro).
   passo_ricerca_compenso: 1000
+
+# ---------------------------------------------------------------- Osservatorio della tassazione (osservatorio.py)
+# Regole per le famiglie. Gli importi dell'Assegno unico NON stanno qui: osservatorio.py li legge dalla tabella INPS
+# scaricata (dati/serie/10e_assegno_unico_2026.csv, circolare INPS n. 7/2026, allegato 1).
+famiglie:
+  isee:
+    scala: {1: 1.00, 2: 1.57, 3: 2.04, 4: 2.46, 5: 2.85}
+    componente_in_piu: 0.35
+    maggiorazione_figli: {2: 0.10, 3: 0.20}
+    maggiorazione_genitori_lavoratori: 0.20
+    deduzione_lavoro_quota: 0.20
+    deduzione_lavoro_max: 3000
+    fonte: "DPCM 159/2013, art. 1 e all. 1 (scala, +0,2 con tre figli, +0,2 con figli minori e genitori tutti al lavoro), art. 4 (deduzione del 20% del reddito da lavoro fino a 3.000 euro); L. 199/2025, art. 1, c. 208 (dal 2026, solo per AUU e altre prestazioni: +0,1 con due figli ed esclusione della prima casa fino a 91.500 euro di valore IMU)"
+    link:
+      - "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:2013-12-05;159"
+      - "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199"
+    ipotesi: "Patrimonio mobiliare sotto le franchigie e prima casa sotto il valore escluso: l'ISEE dipende solo dai redditi. Genitori considerati al lavoro tutto l'anno. L'ISEE usa i redditi di due anni prima: qui si suppone che siano uguali a quelli di oggi."
+  detrazione_coniuge:
+    reddito_max_a_carico: 2840.51
+    fonte: "art. 12, c. 1, lett. a) e c. 2, TUIR (800 - 110 x reddito/15.000 fino a 15.000; 690 fino a 40.000; poi in calo fino a 80.000)"
+    link: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917"
+  detrazione_figli:
+    eta_minima: 21
+    importo: 950
+    fonte: "art. 12, c. 1, lett. c), TUIR come modificato dal d.lgs. 230/2021 (dal 2022 per i figli sotto i 21 anni c'e' l'Assegno unico, non la detrazione) e dalla L. 207/2024 (detrazione solo per figli da 21 a 29 anni)"
+    nota: "I figli delle famiglie tipo sono minorenni: nessuna detrazione, solo Assegno unico."
+  eta_figli: "tra 3 e 17 anni (nessuna maggiorazione per figli sotto 1 anno o tra 1 e 3 anni)"
+  bonus_madri_2026:
+    incluso: false
+    nota: "Bonus per le madri lavoratrici 2026 (L. 199/2025): importo e regole non ancora verificati sul testo di legge, quindi non contato. Dal 2027 la manovra propone 100 euro al mese (A.C. 3174, art. 57): vedi proposte_non_legge."
+  rifiuti:
+    ipotesi: "TARI stimata = costo del servizio rifiuti per abitante del Comune (ISPRA) x numero di componenti. La TARI vera dipende da metri quadrati e componenti e una parte del costo la pagano le attivita' economiche: la stima e' un ordine di grandezza, non la bolletta."
+  rc_auto:
+    contributo_ssn: 0.105
+    fonte: "d.lgs. 446/1997 art. 60 e d.lgs. 68/2011 art. 17 (imposta provinciale 12,5% +/- 3,5 punti); contributo al Servizio sanitario nazionale 10,5% (art. 334 d.lgs. 209/2005)"
+    ipotesi: "Un'auto per famiglia con il premio medio IVASS della provincia. Si suppone che il prezzo IVASS comprenda imposta e contributo SSN: imposta = premio x aliquota / (1 + aliquota + 10,5%). Da verificare nella nota di metodo IVASS."
+  imu_prima_casa: "Abitazione principale non di lusso (categorie diverse da A/1, A/8, A/9): esente dall'IMU (L. 160/2019, art. 1, c. 740). Per le case di lusso vale l'aliquota del prospetto comunale con 200 euro di detrazione."
+
+# Proposte di legge: NON sono legge. Si calcolano a parte e la pagina le mostra con l'etichetta «proposta, non legge».
+proposte_non_legge:
+  atto: "A.C. 3174-bis, disegno di legge di bilancio 2027, in esame alla Camera (V Commissione Bilancio, sede referente)"
+  link: "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3174-bis"
+  verificato_il: "2026-12-08"
+  forfettario_100k:
+    articolo: "art. 9, c. 2"
+    limite_ricavi_imposte: 100000
+    limite_iva: 85000
+    uscita_imposte: 115000
+    descrizione: "Limite dei ricavi del forfettario portato a 100.000 euro per le imposte sui redditi (e le addizionali); per l'IVA resta 85.000. Si esce dal regime nello stesso anno se i ricavi superano 115.000 euro."
+  irpef_2027:
+    articolo: "art. 9, c. 1"
+    scaglioni: [[28000, 0.23], [55000, 0.33], [null, 0.43]]
+    descrizione: "Solo per il 2027: aliquota del 33% fino a 55.000 euro invece di 50.000."
+  bonus_madri_2027:
+    articolo: "art. 57"
+    mese: 100
+    reddito_lavoro_max: 40000
+    descrizione: "100 euro al mese, esenti, alle madri lavoratrici con due figli (fino ai 10 anni del secondo) o con tre o piu' (fino ai 18 anni del piu' piccolo), reddito da lavoro fino a 40.000 euro."
+  nota: "Testo presentato il 30/10/2026; le modifiche approvate in Commissione non sono state verificate."

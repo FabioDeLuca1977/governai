@@ -1,0 +1,19 @@
+# Testi della pagina «Quanto resta in tasca» (osservatorio della tassazione del lavoro e delle famiglie).
+# I numeri vengono da analisi/chi_paga/osservatorio.py, che si ricalcola ogni giorno con i dati scaricati
+# da dati/script/10e_fisco_lavoro_famiglie.py. Qui ci sono solo le parole.
+titolo: "Quanto resta in tasca"
+in_breve: "Su 100 euro guadagnati, quanti ne restano davvero? Dipende da come lavori, da quanti siete in famiglia e da dove vivi. Qui trovi i conti con le regole di legge del 2026, città per città."
+come_leggere: "Il lordo è quello che il lavoro produce prima di imposte e contributi. Le imposte vanno allo Stato, alla Regione e al Comune. I contributi pagano la tua pensione futura. Il netto è quello che resta a te."
+testo_lavoro:
+  intro: "Stesso lordo, forme di lavoro diverse. Scegli la città e il reddito."
+  ipotesi: "Persona senza familiari a carico e senza spese da detrarre. Il professionista non ha costi veri: il forfettario tassa comunque solo il 78% dei ricavi. Per il commerciante forfettario i costi veri (le merci) sono il 60% dei ricavi. Le società non hanno dipendenti. Per il dipendente i contributi del datore di lavoro sono a parte e non sono nel lordo."
+  dove_vivi: "Lo stesso stipendio lascia in tasca cifre diverse a seconda della città, per colpa delle addizionali di Regione e Comune."
+testo_famiglie:
+  intro: "Famiglie tipo con lavoro dipendente. Contiamo stipendio netto, Assegno unico per i figli e le imposte locali su casa e auto."
+  ipotesi: "Figli tra 3 e 17 anni. Casa di proprietà non di lusso: niente IMU. TARI stimata dal costo dei rifiuti per abitante (ISPRA): è un ordine di grandezza, non la bolletta. Un'auto con il premio medio della provincia (IVASS). ISEE calcolato solo sui redditi: niente risparmi né seconde case."
+  riforma_2022: "Dal 2022 per i figli sotto i 21 anni non ci sono più detrazioni IRPEF: c'è l'Assegno unico, pagato dall'INPS anche a chi non paga imposte. Restano la detrazione per il coniuge a carico e quella per i figli da 21 a 29 anni."
+testo_europa:
+  intro: "Le stesse famiglie tipo dell'OCSE in Italia, Francia, Germania e Spagna. Su 100 euro lordi, quanti restano dopo imposte, contributi e assegni per i figli."
+  nota: "Dati OCSE (Taxing Wages), ultimo anno disponibile. Il salario medio cambia da paese a paese: si confrontano le percentuali, non gli euro. La riga «calcolo GovernAI» rifà il conto italiano con le regole 2026: se è vicina al dato OCSE, il nostro calcolatore è affidabile."
+testo_proposte: "Queste misure sono nella manovra 2027, ancora in discussione alla Camera. Non sono legge: possono cambiare o saltare."
+testo_fonti: "Ogni numero viene da una fonte ufficiale scaricata ogni giorno da un programma. Per ogni imposta diciamo chi la decide."

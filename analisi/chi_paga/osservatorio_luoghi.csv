@@ -1,0 +1,23 @@
+citta,regione,anno_regole_comune,irap,imu_lusso_pct,imu_altri_pct,rc_aliquota,rc_premio,rifiuti_pc,nota_locale
+TORINO,PIEMONTE,2025,0.039,0.6,1.06,0.16,454.0,270.41,
+AOSTA,VALLE D'AOSTA,2025,0.039,0.6,0.86,0.09,340.3,231.04,
+MILANO,LOMBARDIA,2025,0.039,0.68,1.14,0.16,412.1,219.48,
+TRENTO,TRENTO,2026,0.0268,nan,nan,,347.6,204.84,"imposta RC auto con regole proprie dell'autonomia speciale: non calcolata; IMIS (Trento), IMI (Bolzano) e ILIA (Friuli-Venezia Giulia, L.R. 17/2022) al posto dell'IMU: aliquote non lette"
+BOLZANO,BOLZANO,2025,0.039,nan,nan,,389.3,209.55,"imposta RC auto con regole proprie dell'autonomia speciale: non calcolata; IMIS (Trento), IMI (Bolzano) e ILIA (Friuli-Venezia Giulia, L.R. 17/2022) al posto dell'IMU: aliquote non lette"
+VENEZIA,VENETO,2025,0.0408,0.64,1.1,0.16,424.7,443.76,
+TRIESTE,FRIULI VENEZIA GIULIA,2025,0.039,nan,nan,,362.7,213.72,"imposta RC auto con regole proprie dell'autonomia speciale: non calcolata; IMIS (Trento), IMI (Bolzano) e ILIA (Friuli-Venezia Giulia, L.R. 17/2022) al posto dell'IMU: aliquote non lette"
+GENOVA,LIGURIA,2025,0.039,0.58,1.06,0.16,483.5,291.33,
+BOLOGNA,EMILIA ROMAGNA,2025,0.039,0.6,1.06,0.16,440.7,268.93,
+FIRENZE,TOSCANA,2025,0.039,0.6,1.06,0.16,507.0,356.28,
+PERUGIA,UMBRIA,2025,0.043,0.6,1.06,0.16,411.0,348.18,
+ANCONA,MARCHE,2025,0.0473,0.6,1.06,0.16,439.6,229.32,
+ROMA,LAZIO,2025,0.0482,0.6,1.14,0.16,504.7,286.6,
+L'AQUILA,ABRUZZO,2025,0.0482,0.6,1.01,0.155,375.1,192.35,
+CAMPOBASSO,MOLISE,2025,0.049699999999999994,0.6,1.06,0.16,331.4,178.44,
+NAPOLI,CAMPANIA,2025,0.049699999999999994,0.6,1.06,0.16,595.5,282.79,
+BARI,PUGLIA,2025,0.0482,0.6,1.06,0.16,411.3,213.06,
+POTENZA,BASILICATA,2025,0.039,0.6,1.14,0.16,309.8,268.8,
+CATANZARO,CALABRIA,2025,0.0482,0.6,1.06,0.16,367.7,179.41,
+PALERMO,SICILIA,2026,0.039,0.6,1.06,0.16,416.6,228.25,
+CAGLIARI,SARDEGNA,2025,0.029300000000000003,0.6,1.06,0.16,420.9,368.45,
+ITALIA (addizionali medie),,2026,0.039,,,,,,

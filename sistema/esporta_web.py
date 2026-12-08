@@ -421,6 +421,33 @@ def chi_paga() -> dict:
             "neutralita": pd.read_csv(neutr).to_dict("records") if neutr.exists() else []}
 
 
+def tassazione() -> dict:
+    """Osservatorio della tassazione (analisi/chi_paga/osservatorio.py): righe compatte (colonne + valori) per il sito."""
+    d = RADICE / "analisi" / "chi_paga"
+    if not (d / "osservatorio_lavoro.csv").exists():
+        return {}
+    def compatta(nome: str, colonne: list[str]) -> dict:
+        t = pd.read_csv(d / nome)[colonne]
+        return {"col": colonne, "righe": [[pulisci(v) for v in r] for r in t.itertuples(index=False)]}
+    reg = pd.read_csv(RADICE / "dati" / "serie" / "_registro_10e.csv").fillna("")
+    luoghi = pd.read_csv(d / "osservatorio_luoghi.csv").fillna("")
+    return {
+        **(yaml.safe_load(leggi(d / "tassazione_pagina.yaml")) or {}),
+        "lavoro": compatta("osservatorio_lavoro.csv", ["forma", "variante", "citta", "lordo", "imposte_stato", "irap",
+                                                       "addizionale_regionale", "addizionale_comunale", "contributi", "netto",
+                                                       "contributi_datore", "regola", "nota"]),
+        "famiglie": compatta("osservatorio_famiglie.csv", ["famiglia", "componenti", "figli", "redditi", "citta", "lordo",
+                                                           "contributi", "irpef", "addizionale_regionale", "addizionale_comunale",
+                                                           "bonus_lavoro", "isee_stimato", "assegno_unico", "tari_stimata",
+                                                           "imposta_rc_auto", "resta_alla_famiglia", "resta_pct"]),
+        "ocse": pd.read_csv(d / "osservatorio_ocse.csv").fillna("").to_dict("records"),
+        "proposte": pd.read_csv(d / "osservatorio_proposte.csv").fillna("").to_dict("records"),
+        "luoghi": luoghi.to_dict("records"),
+        "fonti": reg[["nome", "fonte", "url", "scaricato", "nota"]].to_dict("records"),
+        "atto_proposte": (yaml.safe_load(leggi(d / "parametri.yaml")) or {}).get("proposte_non_legge", {}).get("link", ""),
+    }
+
+
 def governi() -> dict:
     """Governi a confronto (storia/script/governi.py): indicatori per mandato, Italia rispetto a Francia, Germania e
     Spagna. Nella pagina i governi sono indicati per date: i nomi restano solo in storia/governi.csv come dato storico."""
@@ -652,6 +679,7 @@ def main() -> int:
         "proposte_validate": json.loads(leggi(RADICE / "proposte" / "validati.json") or "[]"),
         "storia": storia(),
         "chi_paga": chi_paga(),
+        "tassazione": tassazione(),
         "governi": governi(),
         "quattro_domande": {k: v for f in sorted((RADICE / "programma").glob("quattro_domande_*.yaml"))
                             for k, v in ((yaml.safe_load(leggi(f)) or {}).get("proposte") or {}).items()},
