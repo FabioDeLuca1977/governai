@@ -283,77 +283,160 @@
         ${s.proposte.length ? `<span class="mini-codici">Collegata a: ${s.proposte.map((c) => proposta(c) ? `<a href="${linkP(c)}">${c}</a>` : esc(c)).join("")}</span>` : ""}</span></li>`;
   }
 
-  // ---------- Mappa dei ministeri (home) ----------
+  // ---------- Le aree di governo (home e #/programma/mappa): tre viste sincronizzate, GovernAI 4.0 ----------
+  // Solo dati reali di programma/mappa_ministeri.yaml: relazioni (sinergia, tensione, entrambe), temi, proposte.
+  // Un solo stato: ministero scelto, vista, filtro e relazione aperta. Cambiare vista non azzera la scelta.
   const TIPO_REL = { sinergia: ["favorevole", "handshake", "Sinergia"], tensione: ["attenzione", "scale", "Tensione"], entrambe: ["", "arrow-left-right", "Sinergia e tensione"] };
+  const KIND = { sinergia: ["sinergia", "S", "sinergia"], tensione: ["tensione", "T", "tensione"], entrambe: ["mista", "S/T", "sinergia e tensione"] };
   const MAPPA = D.mappa || {};
   const relazioniDi = (k) => (MAPPA.relazioni || []).filter((r) => r.aree.includes(k));
+  const relCoppia = (a, b) => (MAPPA.relazioni || []).find((r) => r.aree.includes(a) && r.aree.includes(b) && a !== b);
+  const chiaveCoppia = (a, b) => [a, b].sort().join("|");
+  const REL = { sel: null, vista: "architettura", filtro: "tutte", aperta: null };
+  const VISTE = [["architettura", "layout-grid", "Architettura"], ["atlante", "grid-3x3", "Atlante"], ["flussi", "workflow", "Flussi"]];
+  const FILTRI = [["tutte", "Tutte"], ["sinergia", "Sinergie"], ["tensione", "Tensioni"]];
+  const passaFiltro = (r) => REL.filtro === "tutte" || r.tipo === REL.filtro || r.tipo === "entrambe";
+  const nomeBreve = (k) => ((MAPPA.aree || {})[k] || {}).breve || D.aree[k] || k;
+  const iconaMin = (k) => icona(((MAPPA.aree || {})[k] || {}).icona || "landmark");
+  const nProposte = (k) => D.proposte.filter((p) => p.area === k).length;
+  const kindTag = (r) => { const [d, s, t] = KIND[r.tipo] || KIND.entrambe; return `<span class="ga-rel-kind" data-kind="${d}"><span aria-hidden="true">${s}</span><span class="vh">${t}</span></span>`; };
+  const ordineRel = (k) => { const altro = (r) => r.aree[0] === k ? r.aree[1] : r.aree[0], o = { tensione: 0, entrambe: 1, sinergia: 2 }; return (x, y) => (o[x.tipo] ?? 3) - (o[y.tipo] ?? 3) || altro(x).localeCompare(altro(y)); };
+
   function mappaMinisteri(perArea) {
     const aree = MAPPA.aree || {};
     if (!Object.keys(aree).length) return `<section class="sezione" aria-labelledby="t-temi">
         <div class="sezione-testa"><h2 id="t-temi">Le proposte per tema</h2><a href="#/programma">Tutte e ${D.proposte.length}</a></div>
         <div class="temi">${perArea.map(([k, nome, c]) => `<a href="#/programma?tema=${k}">${esc(nome)}<span>${c}</span></a>`).join("")}</div></section>`;
-    const pos = {};
-    perArea.forEach(([k], i) => { const a = (-90 + i * 360 / perArea.length) * Math.PI / 180; pos[k] = [50 + 39 * Math.cos(a), 50 + 39 * Math.sin(a)]; });
-    const linee = (MAPPA.relazioni || []).filter((r) => pos[r.aree[0]] && pos[r.aree[1]]).map((r) => {
-      const [[x1, y1], [x2, y2]] = r.aree.map((k) => pos[k]);
-      return `<line class="rel-${esc(r.tipo)}" data-a="${r.aree[0]}" data-b="${r.aree[1]}" x1="${x1.toFixed(2)}" y1="${y1.toFixed(2)}" x2="${x2.toFixed(2)}" y2="${y2.toFixed(2)}"/>`;
-    }).join("");
-    const nodi = perArea.map(([k, nome, c]) => { const a = aree[k] || {}; return `<button type="button" class="nodo" data-ministero="${k}" aria-pressed="false" style="left:${pos[k][0].toFixed(2)}%;top:${pos[k][1].toFixed(2)}%"><span class="nodo-icona">${icona(a.icona || "landmark")}</span><span class="nodo-nome">${esc(a.breve || nome)}</span><span class="vh">: ${c} proposte, ${relazioniDi(k).length} collegamenti con altri ministeri</span></button>`; }).join("");
     return `<section class="sezione" aria-labelledby="t-mappa">
-        <div class="sezione-testa"><h2 id="t-mappa">La mappa del governo</h2><a href="#/programma">Tutte le ${D.proposte.length} proposte</a></div>
-        <p class="nota" style="margin-top:-8px">Nove ministeri, i temi di cui si occupano e dove lavorano insieme o si contendono le risorse. Passa sopra un ministero per vedere i suoi collegamenti, sceglilo per approfondire.</p>
-        <div class="mappa">
-          <div class="mappa-rete" id="mappa-rete">
-            <style>${perArea.map(([k]) => `.mappa-rete:not([data-sel]):has(.nodo[data-ministero="${k}"]:hover) line[data-a="${k}"],.mappa-rete:not([data-sel]):has(.nodo[data-ministero="${k}"]:hover) line[data-b="${k}"],.mappa-rete[data-sel=""]:has(.nodo[data-ministero="${k}"]:hover) line[data-a="${k}"],.mappa-rete[data-sel=""]:has(.nodo[data-ministero="${k}"]:hover) line[data-b="${k}"]{opacity:1;stroke-width:3.5}`).join("")}</style>
-            <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">${linee}</svg>
-            <a class="mappa-centro" href="#/governo">${icona("users-round")}<span>Consiglio dei ministri</span></a>
-            ${nodi}
-          </div>
-          <div class="card mappa-scheda" id="mappa-scheda" aria-live="polite">${mappaScheda(null)}</div>
-        </div>
+        <p class="etichetta sez-etichetta">${icona("landmark")} Le aree di governo</p>
+        <div class="sezione-testa"><h2 id="t-mappa">L'architettura di governo</h2><a href="#/programma">Tutte le ${D.proposte.length} proposte</a></div>
+        <p class="nota" style="margin-top:-8px">Nove ministeri, i temi di cui si occupano e dove lavorano insieme o si contendono le risorse. Tre modi di leggerli: la griglia dei ministeri, l'atlante di tutte le relazioni, i flussi di un ministero.</p>
+        <div class="ga-rel" id="ga-rel">${relCorpo()}</div>
       </section>`;
   }
-  function mappaLegenda() {
-    return `<ul class="mappa-legenda" aria-label="Legenda dei collegamenti">${Object.entries(TIPO_REL).map(([t, [, , testo]]) => `<li><svg viewBox="0 0 40 8" aria-hidden="true"><line class="rel-${t}" x1="2" y1="4" x2="38" y2="4"/></svg>${testo}</li>`).join("")}</ul>`;
+  function relCorpo() {
+    const keys = Object.keys(MAPPA.aree || {}).sort();
+    const tab = ([v, ic, t]) => `<button type="button" role="tab" id="ga-tab-${v}" aria-selected="${REL.vista === v}" aria-controls="ga-vista-${v}" tabindex="${REL.vista === v ? 0 : -1}" data-rel-vista="${v}">${icona(ic)}${t}</button>`;
+    const filtro = ([f, t]) => `<button type="button" aria-pressed="${REL.filtro === f}" data-rel-filtro="${f}">${t}</button>`;
+    const pannello = (v, html) => `<div role="tabpanel" id="ga-vista-${v}" aria-labelledby="ga-tab-${v}" tabindex="0" class="ga-rel-vista"${REL.vista === v ? "" : " hidden"}>${html}</div>`;
+    return `<div class="ga-rel-main">
+        <div class="ga-rel-tabs" role="tablist" aria-label="Come vedere i ministeri">${VISTE.map(tab).join("")}</div>
+        <div class="ga-rel-filters" role="group" aria-label="Relazioni da mostrare">${FILTRI.map(filtro).join("")}</div>
+        ${pannello("architettura", relArchitettura(keys))}
+        ${pannello("atlante", REL.vista === "atlante" ? relAtlante(keys) : "")}
+        ${pannello("flussi", REL.vista === "flussi" ? relFlussi(keys) : "")}
+      </div>
+      <aside class="ga-rel-panel" aria-labelledby="ga-rel-titolo">${relPannello()}</aside>
+      <p class="vh" id="ga-rel-annuncio" aria-live="polite"></p>`;
   }
-  function mappaScheda(k) {
-    const aree = MAPPA.aree || {};
-    if (!k) return `<p class="etichetta">Come leggere la mappa</p>
-      <h3>Scegli un ministero</h3>
-      <p>Ogni ministero mostra i temi di cui si occupa, le sue proposte e i collegamenti con gli altri ministeri, ricavati dai dossier ministeriali.</p>
-      ${mappaLegenda()}
-      <p class="nota">Le linee indicano dove due ministeri lavorano sugli stessi problemi (sinergia) o dove le loro scelte si limitano a vicenda, di solito per le risorse (tensione).</p>`;
-    const a = aree[k] || {}, rel = relazioniDi(k), n = D.proposte.filter((p) => p.area === k).length;
+  function relArchitettura(keys) {
+    return `<div class="ga-rel-grid">${keys.map((k) => `<button type="button" class="ga-rel-tile" data-rel-min="${k}" aria-pressed="${REL.sel === k}">${iconaMin(k)}<strong>${esc(nomeBreve(k))}</strong><small>${nProposte(k)} proposte · ${relazioniDi(k).length} ministeri collegati</small><span class="vh">: ${esc(D.aree[k])}</span></button>`).join("")}</div>
+      <a class="ga-rel-consiglio" href="#/governo">${icona("users-round")}<span><strong>Consiglio dei ministri</strong><small>Il governo ombra che mette alla prova le proposte</small></span>${icona("arrow-right")}</a>`;
+  }
+  function relLegenda(conLinee) {
+    return `<ul class="ga-rel-legend" aria-label="Legenda">${Object.entries(KIND).map(([t, [d, s, testo]]) => `<li>${conLinee ? `<span class="ga-rel-campione" data-kind="${d}" aria-hidden="true"></span>` : `<span class="ga-rel-kind" data-kind="${d}" aria-hidden="true">${s}</span>`}${testo.charAt(0).toUpperCase() + testo.slice(1)}</li>`).join("")}${conLinee ? "" : `<li><span class="ga-rel-kind" aria-hidden="true">—</span>Nessuna relazione nei dossier</li>`}</ul>`;
+  }
+  function relAtlante(keys) {
+    const cella = (a, b) => {
+      if (a === b) return `<td class="ga-rel-diag"><span aria-hidden="true">·</span><span class="vh">non applicabile</span></td>`;
+      const r = relCoppia(a, b), cur = REL.sel && (a === REL.sel || b === REL.sel) ? " ga-rel-current" : "";
+      if (!r) return `<td class="ga-rel-vuota${cur}"><span aria-hidden="true">—</span><span class="vh">${esc(nomeBreve(a))} e ${esc(nomeBreve(b))}: nessuna relazione nei dossier</span></td>`;
+      const off = !passaFiltro(r), aperta = REL.aperta === chiaveCoppia(a, b);
+      return `<td class="${cur.trim()}"><button type="button" data-rel-coppia="${a}|${b}"${off ? ' class="ga-rel-off"' : ""}${aperta ? ' aria-current="true"' : ""} aria-label="${esc(nomeBreve(a))} e ${esc(nomeBreve(b))}: ${KIND[r.tipo][2]}. ${esc(r.tema)}${off ? ". Nascosta dal filtro" : ""}">${kindTag(r)}</button></td>`;
+    };
+    const lista = (MAPPA.relazioni || []).filter(passaFiltro);
+    return `<div class="ga-rel-matrix-wrap" tabindex="0" role="region" aria-label="Atlante delle relazioni, scorre in orizzontale">
+        <table class="ga-rel-matrix"><caption class="vh">Atlante delle relazioni tra i nove ministeri: S sinergia, T tensione, S/T entrambe, trattino nessuna relazione</caption>
+        <thead><tr><td></td>${keys.map((k) => `<th scope="col" class="${REL.sel === k ? "ga-rel-current" : ""}"><span class="ga-rel-th">${iconaMin(k)}<span>${esc(nomeBreve(k))}</span></span></th>`).join("")}</tr></thead>
+        <tbody>${keys.map((a) => `<tr><th scope="row" class="${REL.sel === a ? "ga-rel-current" : ""}"><button type="button" class="ga-rel-riga" data-rel-min="${a}" aria-pressed="${REL.sel === a}">${iconaMin(a)}${esc(nomeBreve(a))}</button></th>${keys.map((b) => cella(a, b)).join("")}</tr>`).join("")}</tbody></table>
+      </div>
+      ${relLegenda(false)}
+      <details class="ga-rel-testo"><summary>Le stesse relazioni in elenco (${lista.length})</summary><ul>${lista.map((r) => `<li><button type="button" class="ga-rel-link" data-rel-coppia="${r.aree[0]}|${r.aree[1]}">${esc(nomeBreve(r.aree[0]))} e ${esc(nomeBreve(r.aree[1]))}</button>: ${KIND[r.tipo][2]}, ${esc(r.tema)}</li>`).join("")}</ul></details>`;
+  }
+  function relFlussi(keys) {
+    if (!REL.sel) return `<p class="ga-rel-vuoto">Scegli il ministero da cui partono i flussi.</p>
+      <div class="ga-rel-grid ga-rel-grid-mini">${keys.map((k) => `<button type="button" class="ga-rel-tile" data-rel-min="${k}" aria-pressed="false">${iconaMin(k)}<strong>${esc(nomeBreve(k))}</strong></button>`).join("")}</div>`;
+    const k = REL.sel, altro = (r) => r.aree[0] === k ? r.aree[1] : r.aree[0];
+    const tutte = relazioniDi(k).sort(ordineRel(k)), rel = tutte.filter(passaFiltro);
+    const senza = keys.filter((x) => x !== k && !relCoppia(k, x));
+    return `<div class="ga-rel-flow">
+        <div class="ga-rel-source">${iconaMin(k)}<span>${esc(nomeBreve(k))}</span><small>${nProposte(k)} proposte</small></div>
+        <ul class="ga-rel-branches" aria-label="Ministeri collegati a ${esc(nomeBreve(k))}">${rel.map((r) => { const o = altro(r); return `<li class="ga-rel-branch" data-kind="${KIND[r.tipo][0]}"><button type="button" class="ga-rel-target" data-rel-coppia="${k}|${o}"${REL.aperta === chiaveCoppia(k, o) ? ' aria-current="true"' : ""}><span class="ga-rel-target-testa">${iconaMin(o)}<strong>${esc(nomeBreve(o))}</strong>${kindTag(r)}</span><small>${esc(r.tema)}</small><small>${(r.proposte || []).length} proposte collegate</small></button></li>`; }).join("") || `<li class="nota">Nessuna relazione con questo filtro.</li>`}</ul>
+      </div>
+      ${relLegenda(true)}
+      <p class="nota">Le linee hanno tutte lo stesso spessore: dicono il tipo di relazione, non la sua forza, che i dossier non misurano.${tutte.length > rel.length ? ` ${tutte.length - rel.length === 1 ? "Una relazione nascosta" : `${tutte.length - rel.length} relazioni nascoste`} dal filtro.` : ""}${senza.length ? ` Nessuna relazione nei dossier con: ${senza.map((x) => esc(nomeBreve(x))).join(", ")}.` : ""}</p>`;
+  }
+  function relPannello() {
+    const R = MAPPA.relazioni || [], k = REL.sel;
+    if (!k) {
+      const c = (t) => R.filter((r) => r.tipo === t || r.tipo === "entrambe").length;
+      return `<p class="etichetta">${icona("info")} Come leggere</p>
+        <h3 id="ga-rel-titolo" tabindex="-1">Scegli un ministero</h3>
+        <p>Ogni ministero mostra i temi di cui si occupa, le sue proposte e le relazioni con gli altri, ricavate dai dossier ministeriali.</p>
+        <div class="ga-rel-stats"><div><strong>${Object.keys(MAPPA.aree || {}).length}</strong>ministeri</div><div><strong>${R.length}</strong>relazioni</div><div><strong>${c("sinergia")}</strong>con sinergia</div><div><strong>${c("tensione")}</strong>con tensione</div></div>
+        <p class="nota">Sinergia: due ministeri lavorano sugli stessi problemi. Tensione: le scelte dell'uno limitano l'altro, di solito per le risorse. Molte relazioni hanno entrambe.</p>`;
+    }
+    const a = (MAPPA.aree || {})[k] || {}, tutte = relazioniDi(k).sort(ordineRel(k)), rel = tutte.filter(passaFiltro);
     const altro = (r) => r.aree[0] === k ? r.aree[1] : r.aree[0];
-    const ordine = { tensione: 0, entrambe: 1, sinergia: 2 };
-    rel.sort((x, y) => (ordine[x.tipo] ?? 3) - (ordine[y.tipo] ?? 3) || altro(x).localeCompare(altro(y)));
+    const conta = (t) => tutte.filter((r) => r.tipo === t || r.tipo === "entrambe").length;
     return `<p class="etichetta">${icona(a.icona || "landmark")} Ministero</p>
-      <h3 tabindex="-1" id="mappa-titolo">${esc(D.aree[k])}</h3>
-      ${a.domanda ? `<p>${esc(a.domanda)}</p>` : ""}
+      <h3 id="ga-rel-titolo" tabindex="-1">${esc(D.aree[k])}</h3>
+      ${a.domanda ? `<p class="ga-rel-domanda">${esc(a.domanda)}</p>` : ""}
+      <div class="ga-rel-stats"><div><strong>${nProposte(k)}</strong>proposte</div><div><strong>${tutte.length}</strong>ministeri collegati</div><div><strong>${conta("sinergia")}</strong>relazioni con sinergia</div><div><strong>${conta("tensione")}</strong>relazioni con tensione</div></div>
       ${(a.temi || []).length ? `<p class="etichetta">Di che cosa si occupa</p><ul class="mappa-temi">${a.temi.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
-      <div class="azioni"><a class="btn s primario" href="#/programma?tema=${k}">Le ${n} proposte ${icona("arrow-right")}</a>${a.dossier ? `<span class="btn s">${ext(repo + "/blob/main/" + a.dossier, "Il dossier completo")}</span>` : ""}</div>
-      <p class="etichetta">Collegamenti con gli altri ministeri (${rel.length})</p>
-      ${rel.length ? `<ul class="mappa-rel">${rel.map((r) => { const o = altro(r), t = TIPO_REL[r.tipo] || TIPO_REL.entrambe; return `<li>
-        <div class="mappa-rel-testa">${chip(t)}<button type="button" class="mappa-vai" data-ministero="${o}">${icona((aree[o] || {}).icona || "landmark")}${esc((aree[o] || {}).breve || D.aree[o])}<span class="vh"> (apri questo ministero)</span></button></div>
-        <strong>${esc(r.tema)}</strong>
-        ${r.spiegazione ? `<p>${esc(r.spiegazione)}</p>` : ""}
-        ${(r.proposte || []).length ? `<div class="mini-codici">Proposte: ${r.proposte.map((c) => proposta(c) ? `<a href="${linkP(c)}" title="${esc(proposta(c).titolo)}">${c}</a>` : esc(c)).join("")}</div>` : ""}</li>`; }).join("")}</ul>` : `<p class="nota">Nessun collegamento indicato nei dossier.</p>`}
-      ${mappaLegenda()}`;
+      <div class="azioni"><a class="btn s primario" href="#/programma?tema=${k}">Le ${nProposte(k)} proposte ${icona("arrow-right")}</a>${a.dossier ? `<span class="btn s">${ext(repo + "/blob/main/" + a.dossier, "Il dossier completo")}</span>` : ""}</div>
+      <p class="etichetta">Relazioni con gli altri ministeri (${rel.length}${rel.length < tutte.length ? ` di ${tutte.length}` : ""})</p>
+      ${rel.map((r) => { const o = altro(r), t = TIPO_REL[r.tipo] || TIPO_REL.entrambe; return `<details data-coppia="${chiaveCoppia(k, o)}"${REL.aperta === chiaveCoppia(k, o) ? " open" : ""}><summary>${iconaMin(o)}<span><strong>${esc(nomeBreve(o))}</strong> · ${esc(r.tema)}</span></summary>
+        <div class="ga-rel-dett"><p class="chips">${chip(t)}</p>${r.spiegazione ? `<p>${esc(r.spiegazione)}</p>` : ""}
+        ${(r.proposte || []).length ? `<div class="mini-codici">Proposte: ${r.proposte.map((c) => proposta(c) ? `<a href="${linkP(c)}" title="${esc(proposta(c).titolo)}">${c}</a>` : esc(c)).join("")}</div>` : ""}
+        <button type="button" class="ga-rel-link" data-rel-min="${o}" data-rel-pannello="1">${iconaMin(o)}Apri ${esc(nomeBreve(o))}</button></div></details>`; }).join("") || `<p class="nota">${tutte.length ? "Nessuna relazione con questo filtro." : "Nessuna relazione indicata nei dossier."}</p>`}`;
   }
-  function mappaSeleziona(k, dalPannello) {
-    const rete = $("#mappa-rete"), scheda = $("#mappa-scheda");
-    if (!rete || !scheda) return;
-    const gia = rete.dataset.sel === k;
-    const sel = gia ? "" : k;
-    rete.dataset.sel = sel;
-    const vicini = new Set(sel ? relazioniDi(sel).flatMap((r) => r.aree) : []);
-    $$(".nodo", rete).forEach((b) => { b.setAttribute("aria-pressed", b.dataset.ministero === sel); b.classList.toggle("vicino", !!sel && b.dataset.ministero !== sel && vicini.has(b.dataset.ministero)); b.classList.toggle("lontano", !!sel && !vicini.has(b.dataset.ministero) && b.dataset.ministero !== sel); });
-    $$(":scope > svg > line", rete).forEach((l) => { const on = sel && (l.dataset.a === sel || l.dataset.b === sel); l.classList.toggle("attiva", !!on); l.classList.toggle("spenta", !!sel && !on); });
-    scheda.innerHTML = mappaScheda(sel || null);
+  // Ridisegna il componente e rimette il fuoco dove era (o dove serve)
+  function relAggiorna(fuoco, annuncio) {
+    const box = $("#ga-rel");
+    if (!box) return;
+    box.innerHTML = relCorpo();
     icone();
-    if (dalPannello && sel) { $("#mappa-titolo").focus({ preventScroll: true }); if (innerWidth < 900) scheda.scrollIntoView({ block: "start", behavior: "smooth" }); }
-    else if (sel && innerWidth < 900) scheda.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    const el = fuoco && $(fuoco, box);
+    if (el) el.focus({ preventScroll: !fuoco.includes("titolo") && !fuoco.includes("summary") });
+    if (annuncio) setTimeout(() => { const a = $("#ga-rel-annuncio"); if (a) a.textContent = annuncio; }, 60);
   }
+  function relClick(e) {
+    const v = e.target.closest("[data-rel-vista]");
+    if (v) { REL.vista = v.dataset.relVista; relAggiorna(`#ga-tab-${REL.vista}`, `Vista ${v.textContent.trim()}`); return true; }
+    const f = e.target.closest("[data-rel-filtro]");
+    if (f) { REL.filtro = f.dataset.relFiltro; relAggiorna(`[data-rel-filtro="${REL.filtro}"]`, `Relazioni mostrate: ${f.textContent.trim().toLowerCase()}`); return true; }
+    const m = e.target.closest("[data-rel-min]");
+    if (m) {
+      const k = m.dataset.relMin, dalPannello = !!m.dataset.relPannello;
+      REL.sel = k; REL.aperta = null;
+      relAggiorna(dalPannello ? "#ga-rel-titolo" : `.ga-rel-vista:not([hidden]) [data-rel-min="${k}"]`, `${D.aree[k]}: ${nProposte(k)} proposte, ${relazioniDi(k).length} ministeri collegati`);
+      if (innerWidth < 1000 && !dalPannello) $(".ga-rel-panel").scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      return true;
+    }
+    const c = e.target.closest("[data-rel-coppia]");
+    if (c) {
+      const [a, b] = c.dataset.relCoppia.split("|");
+      if (REL.sel !== a && REL.sel !== b) REL.sel = a;
+      const o = REL.sel === a ? b : a;
+      REL.aperta = chiaveCoppia(a, b);
+      if (!passaFiltro(relCoppia(a, b))) REL.filtro = "tutte";
+      relAggiorna(`.ga-rel-panel details[data-coppia="${REL.aperta}"] summary`, `${nomeBreve(REL.sel)} e ${nomeBreve(o)}: ${KIND[relCoppia(a, b).tipo][2]}`);
+      return true;
+    }
+    return false;
+  }
+  // Tab con frecce, Home e Fine
+  document.addEventListener("keydown", (e) => {
+    const t = e.target.closest && e.target.closest('.ga-rel-tabs [role="tab"]');
+    if (!t) return;
+    const i = VISTE.findIndex(([v]) => v === t.dataset.relVista), n = VISTE.length;
+    const j = e.key === "ArrowRight" ? (i + 1) % n : e.key === "ArrowLeft" ? (i - 1 + n) % n : e.key === "Home" ? 0 : e.key === "End" ? n - 1 : -1;
+    if (j < 0) return;
+    e.preventDefault();
+    REL.vista = VISTE[j][0];
+    relAggiorna(`#ga-tab-${REL.vista}`, `Vista ${VISTE[j][2]}`);
+  });
 
   // Calendario di avvio: la spesa sulle risorse generali segue il gettito di ogni anno, con un ponte di fondi UE nel 2027-29
   function calendarioAvvio(sc) {
@@ -3011,8 +3094,7 @@
     if (tvs) { tvScarica(tvs.dataset.tvScarica, tvs.hasAttribute("data-tv-pesi")); return; }
     const qz = e.target.closest(".quiz-opz");
     if (qz) { rispostaQuiz(qz); return; }
-    const mi = e.target.closest("[data-ministero]");
-    if (mi) { mappaSeleziona(mi.dataset.ministero, mi.classList.contains("mappa-vai")); return; }
+    if (e.target.closest("#ga-rel") && relClick(e)) return;
     const f = e.target.closest("[data-filtro]");
     if (f) {
       $$("[data-filtro]").forEach((x) => x.setAttribute("aria-pressed", x === f));
