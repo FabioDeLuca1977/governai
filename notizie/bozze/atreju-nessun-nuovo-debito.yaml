@@ -1,0 +1,96 @@
+id: atreju-nessun-nuovo-debito
+tipo: notizia
+titolo: "Il governo non lascerà un euro di debito creato da noi alle future generazioni"
+tema: Conti pubblici
+data: "2026-12-08"
+riverifica: "2027-03-08"
+giudizio: fuorviante
+in_breve: >-
+  Il ministro dell'Economia Giancarlo Giorgetti, ad Atreju il 7 dicembre, ha detto che il governo non vuole lasciare
+  un euro di debito creato da questo governo, subito dopo aver parlato dell'avanzo primario. È un'intenzione, ma
+  suggerisce che oggi non se ne crei. Non è così:
+  il debito è salito di 332 miliardi tra il 2022 e il 2025 e i piani del governo prevedono deficit, quindi nuovo debito,
+  ogni anno fino al 2029. È vero che il bilancio senza interessi è in attivo dal 2024 e che una parte dell'aumento
+  viene dal Superbonus, deciso prima.
+fatti:
+  - testo: "La frase: il governo non vuole lasciare «un euro di debito creato da noi alle future generazioni». Secondo ANSA e Open la dice subito dopo aver ricordato di aver definito l'avanzo primario, in Senato, un concetto «etico-morale». Il titolo del Secolo d'Italia la trasforma in «nemmeno un euro di nuovo debito»."
+    fonte: "ANSA, Secolo d'Italia e Open, 7 dicembre 2026"
+    link: https://www.open.online/2026/12/07/giorgetti-atreju-stop-superbonus-nuvoloni/
+    tipo: verificare
+  - testo: "Debito pubblico: 2.764,6 miliardi a fine 2022, 3.097,1 a fine 2025, cioè 332,5 miliardi in più. In rapporto al PIL: 138,4% nel 2022, 134,0% nel 2023, 134,3% nel 2024, 136,7% nel 2025."
+    fonte: "Eurostat, debito delle amministrazioni pubbliche (gov_10dd_edpt1), dati/serie/01_debito_mio_eur.csv e debito_pil.csv"
+    link: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table
+  - testo: "Deficit, cioè nuovo debito dell'anno: 7,1% del PIL nel 2023, 3,4% nel 2024, 3,1% nel 2025."
+    fonte: "Eurostat, gov_10dd_edpt1, dati/serie/deficit_pil.csv"
+    link: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table
+  - testo: "Nel 2023, primo bilancio intero di questo governo, anche senza interessi i conti erano in passivo: deficit del 7,1% del PIL e interessi del 3,6%, quindi un saldo primario di circa -3,5%, per lo più per i crediti del Superbonus."
+    fonte: "Eurostat, gov_10dd_edpt1 e gov_10a_main, dati/serie/deficit_pil.csv e spesa_interessi_pil.csv; calcolo GovernAI"
+    link: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table
+    tipo: stima
+  - testo: "Senza contare gli interessi, il bilancio è in attivo: avanzo primario dello 0,5% del PIL nel 2024 e dello 0,8% nel 2025; previsto all'1,2% nel 2026."
+    fonte: "MEF, Documento programmatico di finanza pubblica 2026 (2 ottobre 2026), pag. 2"
+    link: https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf
+  - testo: "Il piano del governo prevede deficit del 2,9% nel 2026, 3,4% nel 2027, 3,2% nel 2028 e 2,3% nel 2029; il debito sale al 138,1% del PIL nel 2026 e al 138,5% nel 2027, poi scende al 136,6% nel 2029."
+    fonte: "MEF, DPFP 2026, Tavola di sintesi, pag. 4; Documento programmatico di bilancio 2027, Tabella III.1-2, pag. 27; dati/serie/00b_quadro_programmatico.csv"
+    link: https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf
+  - testo: "Il deficit del 2027 sale per una scelta del governo: usare la clausola europea per spendere di più in difesa ed energia, 0,3 punti di PIL ciascuna. La Commissione europea l'ha valutata positivamente l'8 ottobre 2026."
+    fonte: "MEF, DPFP 2026, pag. 3; Ufficio parlamentare di bilancio, audizione sul DPFP 2026, pag. 70, nota 48"
+    link: https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf
+  - testo: "Secondo il MEF il debito sale nel 2025-2026 soprattutto per l'incasso dei crediti dei bonus edilizi maturati tra il 2020 e il 2024: un effetto dei crediti, non del deficit dell'anno."
+    fonte: "MEF, DPFP 2026, pagg. 2 e 58"
+    link: https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf
+  - testo: "Chi ha deciso il Superbonus: il decreto-legge 34 del 19 maggio 2020, convertito dal Parlamento con la legge 77 del 17 luglio 2020. Le regole e i costi sono nella scheda «superbonus»."
+    fonte: "Normattiva, decreto-legge 34/2020"
+    link: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-05-19;34
+  - testo: "La cessione dei crediti è stata fermata con il decreto-legge 11 del 16 febbraio 2023, convertito con la legge 38 dell'11 aprile 2023. I crediti per lavori del 2023 si contano comunque nel deficit di quell'anno."
+    fonte: "ISTAT, comunicato del 26 settembre 2023 sul parere Eurostat"
+    link: https://www.istat.it/comunicato-stampa/superbonus-il-parere-eurostat-dopo-lo-scambio-di-informazioni-con-istat/
+manca:
+  - "Che cosa vuol dire «creato da noi»: se conta solo il bilancio senza interessi, da due anni c'è un attivo; se conta il debito vero, quello che pagheranno i giovani, cresce ogni anno."
+  - "Gli interessi sul debito vecchio sono anch'essi nuovo debito, se il bilancio totale è in deficit."
+  - "Secondo il MEF i crediti che pesano sul debito sono maturati nel 2020-2024: quindi anche nei primi due anni di questo governo, con le eccezioni lasciate dal decreto del 2023."
+  - "Anche prima i conti si chiudevano in deficit (per esempio 2,5% del PIL nel 2015, 1,5% nel 2019): il problema non nasce con questo governo, ma la frase dice di non aggiungerne."
+punti_di_vista:
+  - chi: Il governo
+    testo: "L'avanzo primario c'è dal 2024 e cresce; il debito sale per i crediti del Superbonus ereditati e scenderà dal 2028."
+  - chi: "Ufficio parlamentare di bilancio"
+    testo: "Dopo il picco del 2027 il calo del debito dipende tutto da un avanzo primario sempre più alto, mentre il costo del debito cresce: un percorso con rischi."
+  - chi: Opposizioni
+    testo: "Il debito è al massimo in euro e il governo sceglie più deficit per la difesa: la promessa ai giovani non regge."
+  - chi: Economisti attenti alla crescita
+    testo: "Non conta zero deficit ma un debito che scende rispetto al PIL: con investimenti utili un po' di deficit può pagarsi da solo."
+valori: [FUT, RIS, FID]
+proposte: [01-P1, 01-P16, 01-P17]
+domande:
+  - "Per te «nuovo debito» è il deficit totale o il deficit senza interessi? La risposta cambia il giudizio sulla frase."
+da_verificare:
+  - "Parole esatte nella registrazione di Radio Radicale (scheda 805890, dalle 17:57)."
+  - "Quanta parte dei 332 miliardi di debito in più nel 2023-2025 viene dai crediti dei bonus edilizi: il MEF ne indica il peso, non una cifra unica per tutto il periodo."
+fonti:
+  - [https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table, "Eurostat, deficit e debito delle amministrazioni pubbliche"]
+  - [https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf, "MEF, Documento programmatico di finanza pubblica 2026"]
+  - [https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf, "UPB, audizione sul DPFP 2026"]
+  - [https://www.ansa.it/sito/notizie/politica/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_3e716bc9-46f5-4748-8ab8-6c7f11101176.html, "ANSA, 7 dicembre 2026"]
+  - [https://www.secoloditalia.it/2026/12/giorgetti-ad-atreju-mai-piu-calimero-il-governo-non-lascera-nemmeno-un-euro-di-nuovo-debito/, "Secolo d'Italia, 7 dicembre 2026"]
+  - [https://www.open.online/2026/12/07/giorgetti-atreju-stop-superbonus-nuvoloni/, "Open, 7 dicembre 2026"]
+  - [https://www.radioradicale.it/scheda/805890/atreju-2026-il-futuro-ci-chiama-ancora-quarta-giornata, "Radio Radicale, registrazione del panel del 7 dicembre"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026: frase dal palco molto ripresa, anche nei titoli"
+controllo:
+  esito: concorda_con_correzioni
+  note: >
+    Controllo indipendente dell'8 dicembre 2026. Aperti tutti i link: funzionano; le fonti sulla frase sono di
+    dicembre 2026. Cifre controllate con dati/serie: debito 2.764,6 (2022) e 3.097,1 miliardi (2025), +332,5;
+    debito/PIL 138,4, 134,0, 134,3, 136,7; deficit 7,1, 3,4, 3,1. Avanzo primario 0,5 e 0,8 e previsione 1,2 nel DPFP
+    (pag. 2); deficit e debito programmatici nella Tavola di sintesi del DPFP (pag. 4) e nel DPB (pag. 27); clausola
+    per difesa ed energia (DPFP pag. 3; UPB pag. 70, nota 48); crediti edilizi 2020-2024 (DPFP pagg. 2 e 58);
+    DL 34/2020 e legge 77/2020 su Normattiva; DL 11/2023, legge 38/2023 e crediti 2023 nel deficit 2023 (ISTAT, 26
+    settembre 2023). Correzioni: 1) aggiunto il contesto della frase, detta subito dopo l'avanzo primario, che dà
+    peso alla lettura «senza interessi»; 2) aggiunto, come stima, il saldo primario negativo del 2023 (circa -3,5%),
+    che vale anche per quella lettura; 3) per il quadro programmatico il link ora va al DPFP, con le pagine;
+    4) pagina della nota UPB; 5) Open aggiunto alle fonti. Giudizio: «fuorviante» regge con le stesse regole usate
+    per le altre frasi: la frase fa credere che il governo non aggiunga debito, mentre il debito sale ogni anno e il
+    deficit 2027 sale per scelta. Chi approva valuti però che, letta come «avanzo primario», la frase è vera dal 2024:
+    «in parte» sarebbe difendibile. Ancora aperto: parole esatte nella registrazione; quota dei bonus edilizi nei
+    332 miliardi.

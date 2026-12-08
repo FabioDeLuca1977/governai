@@ -1,0 +1,89 @@
+id: atreju-interessi-14-miliardi
+tipo: notizia
+titolo: "Per l'aumento dei tassi pagheremo 14 miliardi in più di interessi"
+tema: Conti pubblici
+data: "2026-12-08"
+riverifica: "2027-03-08"
+giudizio: in_parte
+in_breve: >-
+  Il ministro dell'Economia Giancarlo Giorgetti, ad Atreju il 7 dicembre, ha detto che l'aumento dei tassi costerà
+  14 miliardi in più. Il cuore è giusto: la spesa per interessi sale molto. Ma i 14 miliardi non si trovano nei
+  conti della pubblica amministrazione pubblicati dal suo ministero e il periodo non è chiaro: le agenzie scrivono «quest'anno» oppure «da quest'anno al
+  prossimo». Radiocor gli fa dire anche «sul bilancio dello Stato», che è un conto diverso da quello di tutta la pubblica
+  amministrazione. Per il 2026 l'aumento previsto è di 9,7 miliardi, e il MEF lo attribuisce soprattutto all'inflazione.
+fatti:
+  - testo: "La frase: per un paese con debito alto, l'aumento dei tassi «non è indolore»; il costo è 14 miliardi in più. Le testate riportano il periodo in due modi: «quest'anno» (Radiocor, titolo ANSA) e «da quest'anno al prossimo» (testo ANSA, Secolo d'Italia, Open). Adnkronos non indica il periodo. Solo Radiocor aggiunge che si tratta di interessi «sul bilancio dello Stato»."
+    fonte: "ANSA, Radiocor, Secolo d'Italia, Open, Adnkronos, 7-8 dicembre 2026"
+    link: https://www.ansa.it/sito/notizie/politica/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_3e716bc9-46f5-4748-8ab8-6c7f11101176.html
+    tipo: verificare
+  - testo: "L'intervento è registrato da Radio Radicale: panel «Stabilità, serietà, credibilità: le 5 leggi di bilancio del governo Meloni», lunedì 7 dicembre, Giorgetti dalle 17:57 per 31 minuti."
+    fonte: "Radio Radicale, scheda 805890"
+    link: https://www.radioradicale.it/scheda/805890/atreju-2026-il-futuro-ci-chiama-ancora-quarta-giornata
+  - testo: "Spesa per interessi della pubblica amministrazione: 77,8 miliardi nel 2023, 85,5 nel 2024, 87,2 nel 2025."
+    fonte: "Eurostat, conti delle amministrazioni pubbliche (gov_10a_main, D41), dati/serie/01_interessi_mio_eur.csv"
+    link: https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table
+  - testo: "Previsione del MEF a legislazione vigente: 96,9 miliardi nel 2026 e 103,7 nel 2027. Rispetto al 2025 sono 9,7 miliardi in più nel 2026; dal 2026 al 2027 altri 6,8; dal 2025 al 2027 in tutto 16,5."
+    fonte: "MEF, Documento programmatico di finanza pubblica 2026 (2 ottobre 2026), Tavola II.1.1A, pag. 54; differenze calcolate da GovernAI"
+    link: https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf
+  - testo: "In rapporto al PIL gli interessi passano dal 3,8% del 2025 al 4,2% nel 2026 e al 4,3% nel 2027."
+    fonte: "MEF, Documento programmatico di bilancio 2027 (13 ottobre 2026), Tabella III.1-6, conto della PA a politiche invariate, pag. 30"
+    link: https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00393/Italys-DBP-2027.pdf
+  - testo: "Per il 2026 il MEF scrive che l'aumento dipende soprattutto dall'inflazione, che rivaluta i titoli indicizzati; il rialzo dei rendimenti pesa meno quest'anno e di più negli anni successivi."
+    fonte: "MEF, DPFP 2026, pagg. 51-52"
+    link: https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf
+  - testo: "Rispetto alle previsioni di aprile (DFP), gli interessi sono più alti di 16,6 miliardi in tutto nel 2026-2029: 1,9 nel 2026, 3,5 nel 2027, 5,6 nel 2028 e 5,6 nel 2029."
+    fonte: "Ufficio parlamentare di bilancio, audizione sul DPFP 2026 (12 ottobre 2026), pagg. 32-33"
+    link: https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf
+  - testo: "Chi decide i tassi: la Banca centrale europea li ha alzati di 0,25 punti a giugno e di nuovo il 10 settembre 2026; i rendimenti dei titoli li fanno i mercati."
+    fonte: "Ufficio parlamentare di bilancio, audizione sul DPFP 2026, pag. 33"
+    link: https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf
+manca:
+  - "Rispetto a che cosa sono i 14 miliardi: all'anno scorso, alle previsioni di primavera o a un altro periodo? Nessuna delle letture possibili dà 14 nei documenti ufficiali."
+  - "«Quest'anno» e «da quest'anno al prossimo» sono cose diverse: 9,7 miliardi nel solo 2026, 6,8 dal 2026 al 2027, 16,5 dal 2025 al 2027."
+  - "Tassi e inflazione: nel 2026 pesa di più l'inflazione sui titoli indicizzati che il rialzo dei tassi."
+  - "In rapporto al PIL l'aumento è più piccolo, perché anche il PIL in euro cresce."
+  - "Il governo non decide i tassi, ma decide deficit e debito: più debito vuol dire più titoli da rifinanziare ai tassi nuovi."
+  - "Il bilancio dello Stato e il conto della pubblica amministrazione sono due conti diversi: se il ministro parlava del primo, la cifra va cercata lì."
+punti_di_vista:
+  - chi: Il governo
+    testo: "Con un debito alto ogni rialzo dei tassi toglie soldi a sanità e scuola: per questo servono conti in ordine e credibilità sui mercati."
+  - chi: "Ufficio parlamentare di bilancio"
+    testo: "Il rischio sale: con le attese di mercato più recenti gli interessi sarebbero più alti delle previsioni ufficiali di 0,1-0,2 punti di PIL nel 2027-2029."
+  - chi: Opposizioni e chi chiede più spesa
+    testo: "Gli interessi crescono anche per scelte di bilancio: più deficit per la difesa allunga il debito da rifinanziare a tassi più alti."
+  - chi: Economisti attenti alla crescita
+    testo: "Il debito pesa meno se cresce il PIL nominale: contano produttività e investimenti, non solo il taglio della spesa."
+valori: [RIS, FUT, FID]
+proposte: [01-P1, 01-P17]
+domande:
+  - "Quando senti una cifra «in più», ti chiedi rispetto a che anno e a quale previsione?"
+da_verificare:
+  - "Parole esatte e periodo detto dal ministro: da ascoltare nella registrazione di Radio Radicale (scheda 805890, dalle 17:57); la trascrizione automatica non era raggiungibile l'8 dicembre."
+  - "Da dove viene la cifra di 14 miliardi: forse un confronto con un anno o una previsione diversi, o il bilancio dello Stato invece del conto della PA. Nessun documento ufficiale trovato."
+fonti:
+  - [https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf, "MEF, Documento programmatico di finanza pubblica 2026"]
+  - [https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf, "UPB, audizione sul DPFP 2026"]
+  - [https://www.radioradicale.it/scheda/805890/atreju-2026-il-futuro-ci-chiama-ancora-quarta-giornata, "Radio Radicale, registrazione del panel del 7 dicembre"]
+  - [https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/giorgetti-quest-anno-pagheremo-14-mld-in-piu--per-interessi-su-bilancio-rco-nRC_07122026_1817_480219976.html, "Radiocor, 7 dicembre 2026"]
+  - [https://www.secoloditalia.it/2026/12/giorgetti-ad-atreju-mai-piu-calimero-il-governo-non-lascera-nemmeno-un-euro-di-nuovo-debito/, "Secolo d'Italia, 7 dicembre 2026"]
+  - [https://www.open.online/2026/12/07/giorgetti-atreju-stop-superbonus-nuvoloni/, "Open, 7 dicembre 2026"]
+  - [https://www.adnkronos.com/economia/giorgetti-conti-pubblici-allarme-debito-energia-tech_4XiyvPHPwhXEwxNF4m6Rle, "Adnkronos, 8 dicembre 2026"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026: frase dal palco molto ripresa, con il periodo riportato in modi diversi dalle agenzie"
+controllo:
+  esito: concorda_con_correzioni
+  note: >
+    Controllo indipendente dell'8 dicembre 2026. Aperti tutti i link: funzionano e sono tutti di dicembre 2026 per le
+    frasi di Atreju. Cifre controllate: interessi 2023-2025 con dati/serie/01_interessi_mio_eur.csv (77,8; 85,5; 87,2);
+    96,9 e 103,7 miliardi nella Tavola II.1.1A del DPFP (pag. 54) e differenze 9,7, 6,8 e 16,5; 3,8, 4,2 e 4,3% del PIL
+    nel DPB (Tabella III.1-6, pag. 30); inflazione come causa principale nel DPFP (pagg. 51-52); 16,6 miliardi e la
+    ripartizione per anno nell'UPB (pagg. 32-33); rialzi BCE di giugno e del 10 settembre (UPB, pag. 33); stima UPB di
+    0,1-0,2 punti in più con le attese di mercato (pag. 56 dell'audizione). Nessun confronto dà 14 miliardi: neppure
+    2025-2027 (16,5 nel DPFP, circa 16 con il 4,3% del DPB). Il giudizio «in parte» regge: la spesa sale davvero, ma
+    cifra e periodo non hanno fonte. Correzioni: 1) aggiunto che Radiocor riporta «sul bilancio dello Stato», conto
+    diverso da quello della PA, anche nel riassunto e in «manca»; 2) titolo completo del panel e durata
+    dell'intervento (Radio Radicale); 3) fonte del DPB precisata (tabella e pagina); 4) tolta dal fatto sulla BCE la
+    frase sul governo, che la fonte citata non contiene, e spostata in «manca»; 5) data del secondo rialzo BCE.
+    Ancora aperto: parole esatte e periodo nella registrazione (la trascrizione automatica di Radio Radicale dà errore
+    404); cifra degli interessi nel bilancio dello Stato, non controllata.

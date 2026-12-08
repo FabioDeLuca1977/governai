@@ -1,0 +1,117 @@
+id: atreju-albania-800-milioni
+tipo: notizia
+titolo: "«In Albania il governo ha buttato 800 milioni di soldi pubblici»"
+tema: Immigrazione e conti pubblici
+data: "2026-12-08"
+riverifica: "2027-03-08"
+giudizio: fuorviante
+in_breve: >-
+  Lo ha detto la segretaria del Pd Elly Schlein il 5 dicembre 2026, in risposta al discorso di Meloni ad Atreju (riportato da
+  Open e Adnkronos). Nessun atto ufficiale porta la cifra di 800 milioni. La legge che ha ratificato l'accordo con l'Albania
+  autorizza circa 611 milioni in cinque anni, dal 2024 al 2028, tra costruzione e fondo di gestione, circa 650 con tutte le
+  altre spese; con un aumento del 2024 si arriva a circa 680 secondo le stime riprese da Pagella Politica. Ed è un tetto
+  di spesa, non soldi già spesi. La spesa documentata è molto più bassa:
+  circa 61 milioni fatturati per costruire i centri, secondo dati del Ministero della Difesa ottenuti da ActionAid. È vero
+  però che i centri sono stati usati molto meno del previsto. «Buttato» è un giudizio, non un fatto da verificare.
+fatti:
+  - testo: "La frase riportata: in Albania il governo «ha buttato 800 milioni di soldi pubblici». È una risposta al discorso di Meloni ad Atreju."
+    fonte: "Open, 5 dicembre 2026; Adnkronos, 6 dicembre 2026"
+    link: https://www.open.online/2026/12/05/meloni-atreju-replica-schlein-opposizioni/
+  - testo: "Chi ha deciso: il governo ha firmato il protocollo con l'Albania a Roma il 6 novembre 2023; il Parlamento lo ha ratificato con la legge 21 febbraio 2024, n. 14 (Gazzetta Ufficiale n. 44 del 22 febbraio 2024). Il protocollo dura cinque anni e si rinnova da solo per altri cinque; per il rinnovo servirà una nuova legge di spesa. Il protocollo fissa un massimo di 3.000 migranti presenti insieme in Albania."
+    fonte: "Normattiva, legge 21 febbraio 2024, n. 14"
+    link: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-02-21;14
+  - testo: "Quanto autorizza la legge (articolo 6): per il 2024, 47,68 milioni per costruire e attrezzare i centri (Interno e Giustizia); un fondo del Ministero dell'Interno di 89,1 milioni nel 2024 e 118,6 milioni all'anno dal 2025 al 2028, per gestione, personale in missione, avvocati, rimborsi all'Albania. A questo si aggiungono pochi milioni per assumere personale della giustizia."
+    fonte: "Camera dei deputati, Servizio Bilancio, dossier sulla verifica delle quantificazioni, A.C. 1620-A (gennaio 2024)"
+    link: https://documenti.camera.it/leg19/dossier/testi/VQ1620A.htm
+  - testo: "Somma: circa 611 milioni dal 2024 al 2028 tra costruzione e fondo. L'articolo 6 copre anche assunzioni, interpreti e uffici giudiziari: con queste spese il totale arriva a circa 645-655 milioni (654 secondo la stima del dossier della Camera ripresa da Pagella Politica). È un massimo autorizzato, non spesa effettiva."
+    fonte: "Calcolo di GovernAI sul dossier della Camera (articolo 6, commi 1, 4, 5 e 6); Pagella Politica, 21 ottobre 2024"
+    tipo: stima
+  - testo: "Con l'aumento deciso da un decreto-legge di aprile 2024, la spesa prevista per il 2024-2028 sale a circa 680 milioni. Il 16 ottobre 2024 il ministro dell'Interno alla Camera ha indicato circa 134 milioni all'anno. Le cifre di 800 milioni o di un miliardo, già usate da esponenti dell'opposizione nel 2024 (gli 800 milioni anche dalla stessa segretaria del Pd), erano state giudicate esagerate."
+    fonte: "Pagella Politica, 21 ottobre 2024, sulla relazione tecnica e sul question time del 16 ottobre 2024"
+    link: https://pagellapolitica.it/articoli/costo-centri-migranti-albania
+    tipo: verificare
+  - testo: "Spesa per costruire i centri, tramite il Ministero della Difesa: gare per 82,0 milioni, contratti firmati per 74,2 milioni, fatturati 61,3 milioni. Il fondo dell'Interno è stato poi allargato, a dicembre 2024, ad altre spese per l'immigrazione, non solo all'Albania."
+    fonte: "ActionAid e Università di Bari, «Trattenuti», focus n. 1 (dicembre 2025), su dati ottenuti con accesso civico"
+    link: https://trattenuti.actionaid.it/wp-content/uploads/2025/12/Trattenuti-focus-01.pdf
+    tipo: verificare
+  - testo: "La gestione dei centri è stata affidata a una cooperativa con un contratto di 24 mesi da circa 133,8 milioni: è il valore massimo del contratto, non quanto è stato pagato."
+    fonte: "Il Sole 24 Ore, 6 novembre 2025"
+    link: https://en.ilsole24ore.com/art/centres-albania-two-years-without-peace-and-its-dark-actual-costs-AHg29UZD
+    tipo: verificare
+  - testo: "Per il 2025 il ministro dell'Interno ha indicato una spesa di circa 50 milioni."
+    fonte: "Il Fatto Quotidiano, 1° agosto 2026, ripreso da Antimafia Duemila"
+    link: https://antimafiaduemila.com/home/terzo-millennio-news/crisi/migranti-milioni-di-euro-e-appena-101-rimpatri-tutti-i-numeri-del-modello-albania
+    tipo: verificare
+  - testo: "Persone: al 14 luglio 2026 erano state trasferite a Gjader 685 persone; 101 rimpatriate. Il centro di Gjader ha poco più di mille posti. A giugno 2026 c'erano circa 70 persone, tutte nella parte usata come centro per il rimpatrio."
+    fonte: "Dati del Ministero dell'Interno riportati da Il Fatto Quotidiano (1° agosto 2026); Il Post, 11 giugno 2026"
+    link: https://www.ilpost.it/2026/06/11/centri-migranti-albania-nuove-regole-europee/
+    tipo: verificare
+  - testo: "Perché i centri sono stati poco usati: i giudici non hanno convalidato molti trattenimenti; il 1° agosto 2025 la Corte di giustizia dell'Unione europea ha stabilito che la scelta dei «paesi di origine sicuri» deve poter essere controllata da un giudice. Con il decreto-legge 28 marzo 2025, n. 37 (legge 75 del 2025) il governo ha trasformato Gjader anche in centro per il rimpatrio di persone già trattenute in Italia."
+    fonte: "Agenzia dell'Unione europea per l'asilo, scheda sulla sentenza C-758/24 e C-759/24; Normattiva, decreto-legge 37 del 2025"
+    link: https://dip.euaa.europa.eu/developments/italy/eu-court-justice-ruled-designation-country-safe-must-be-subject-judicial-review
+  - testo: "La Corte dei conti non si è pronunciata sulla spesa: il 29 ottobre 2025 ActionAid ha presentato un esposto alla procura regionale della Corte dei conti per verificare un possibile danno erariale."
+    fonte: "ActionAid e Università di Bari, «Trattenuti», focus n. 1 (dicembre 2025), capitolo 3; Avvenire, 9 dicembre 2025"
+    link: https://www.avvenire.it/attualita/facciamo-il-punto-su-quanto-sono-costati-finora-i-centri-in-albania_101896
+    tipo: verificare
+manca:
+  - "La differenza tra soldi stanziati, contratti firmati e soldi pagati. Gli 800 milioni non corrispondono a nessuna delle tre."
+  - "Una parte del fondo dal 2025 può pagare anche altre spese per l'immigrazione: non tutto lo stanziato va all'Albania."
+  - "Il governo non pubblica un conto annuale della spesa effettiva per i centri: le cifre vengono da accessi civici e risposte sparse."
+  - "Il costo per persona: con poche centinaia di trattenuti, ogni presenza costa molto più che in un centro in Italia. Su questo si fonda il giudizio «buttato»."
+  - "La cifra non è nuova: gli stessi 800 milioni circolano dall'ottobre 2024, quando i centri avevano appena aperto, e non sono stati aggiornati con i dati di spesa usciti dopo."
+  - "Il contesto europeo: dal 12 giugno 2026 valgono nuove regole europee sull'asilo, e si discute un regolamento europeo sui rimpatri che ammette centri fuori dall'Unione."
+punti_di_vista:
+  - chi: Governo e chi difende il modello
+    testo: "I centri scoraggiano le partenze, anticipano le nuove regole europee sui rimpatri e sono stati frenati dai giudici. Con le nuove norme saranno usati di più e il costo per persona scenderà."
+  - chi: Opposizione e organizzazioni per i diritti
+    testo: "Centinaia di milioni per poche centinaia di persone e un centinaio di rimpatri: è uno spreco. Gli stessi soldi renderebbero di più in Italia, per accoglienza, commissioni d'asilo e rimpatri."
+  - chi: Prima i conti
+    testo: "Prima di giudicare serve un conto ufficiale: quanto stanziato, quanto pagato, quante persone e quanti rimpatri ogni anno, con una verifica indipendente della Corte dei conti."
+valori: [RIS, FID, SIC]
+proposte: [01-P17, 08-P7]
+domande:
+  - "Quando senti una cifra spesa, è quanto è stato deciso, quanto è stato firmato o quanto è stato pagato?"
+  - "Come si misura se un centro funziona: con il numero di persone, di rimpatri, o con l'effetto sulle partenze?"
+da_verificare:
+  - "Totale esatto delle autorizzazioni di spesa nel testo finale della legge 14 del 2024 e nel decreto-legge di aprile 2024 che le ha aumentate."
+  - "Spesa effettivamente pagata ogni anno dal fondo del Ministero dell'Interno: rendiconto dello Stato o relazione della Corte dei conti."
+  - "La cifra di circa 50 milioni nel 2025 attribuita al ministro dell'Interno: va ritrovata nel resoconto ufficiale."
+  - "Persone trasferite e rimpatriate da Gjader dopo il 14 luglio 2026: dato ufficiale aggiornato."
+  - "Esito dell'esposto di ActionAid alla Corte dei conti."
+  - "Dove Schlein ha detto la frase (Open e Adnkronos non lo indicano)."
+  - "Il limite di 3.000 presenti insieme: ritrovare l'articolo esatto nel testo del protocollo in Gazzetta Ufficiale."
+fonti:
+  - [https://www.open.online/2026/12/05/meloni-atreju-replica-schlein-opposizioni/, "Open, 5 dicembre 2026"]
+  - [https://www.adnkronos.com/politica/atreju-meloni-centrosinistra-contrattacco_6JCJmjK4loULcH7jTwqVrQ, "Adnkronos, 6 dicembre 2026"]
+  - ["https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-02-21;14", "Normattiva, legge 14 del 2024"]
+  - [https://documenti.camera.it/leg19/dossier/testi/VQ1620A.htm, "Camera dei deputati, dossier sulle quantificazioni (A.C. 1620-A)"]
+  - [https://pagellapolitica.it/articoli/costo-centri-migranti-albania, "Pagella Politica, quanto costano i centri (2024)"]
+  - [https://trattenuti.actionaid.it/wp-content/uploads/2025/12/Trattenuti-focus-01.pdf, "ActionAid e Università di Bari, Trattenuti, focus 1"]
+  - [https://www.avvenire.it/attualita/facciamo-il-punto-su-quanto-sono-costati-finora-i-centri-in-albania_101896, "Avvenire, quanto sono costati i centri (2025)"]
+  - [https://en.ilsole24ore.com/art/centres-albania-two-years-without-peace-and-its-dark-actual-costs-AHg29UZD, "Il Sole 24 Ore, due anni di centri in Albania"]
+  - [https://www.ilpost.it/2026/06/11/centri-migranti-albania-nuove-regole-europee/, "Il Post, 11 giugno 2026"]
+  - [https://antimafiaduemila.com/home/terzo-millennio-news/crisi/migranti-milioni-di-euro-e-appena-101-rimpatri-tutti-i-numeri-del-modello-albania, "Antimafia Duemila (da Il Fatto Quotidiano), 1° agosto 2026"]
+  - ["https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-03-28;37", "Normattiva, decreto-legge 37 del 2025"]
+  - [https://dip.euaa.europa.eu/developments/italy/eu-court-justice-ruled-designation-country-safe-must-be-subject-judicial-review, "EUAA, sentenza della Corte di giustizia del 1° agosto 2025"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026: replica dell'opposizione al discorso dal palco, molto ripresa"
+controllo:
+  esito: concorda_con_correzioni
+  note: >
+    Controllati: frase e data su Open (5 dicembre 2026) e Adnkronos (6 dicembre 2026), entrambi di dicembre 2026;
+    Normattiva (legge 14 del 2024, Gazzetta Ufficiale n. 44 del 22 febbraio 2024); dossier della Camera VQ1620A
+    (47,68 milioni nel 2024; fondo di 89,1 milioni nel 2024 e 118,6 all'anno dal 2025 al 2028); Pagella Politica
+    (680 milioni, 134 all'anno, 800 milioni giudicati esagerati); ActionAid (82,0, 74,2 e 61,3 milioni dalla tabella
+    del Ministero della Difesa); Il Sole 24 Ore (133,8 milioni, 24 mesi); Antimafia Duemila (685, 101, circa 50 milioni);
+    Il Post; EUAA (sentenza del 1° agosto 2025); Avvenire.
+    Correzioni: 1) «circa 620 con le assunzioni» era troppo basso: l'articolo 6 copre anche interpreti e uffici
+    giudiziari, il totale è circa 645-655 milioni (il dossier della Camera, secondo Pagella Politica, 654); corretti fatto
+    e in_breve; 2) il limite di 3.000 persone era attribuito a Il Post, che non lo dice (dice poco più di mille posti):
+    spostato nel fatto sulla legge e messo in da_verificare; 3) l'esposto di ActionAid non risulta alla procura «del
+    Lazio»: corretto in procura regionale della Corte dei conti, con data 29 ottobre 2025 e fonte ActionAid; 4) aggiunto
+    che la cifra di 800 milioni è usata dal 2024, anche dalla stessa segretaria del Pd (Pagella Politica).
+    Giudizio fuorviante confermato: 800 milioni non corrisponde né allo stanziato (circa 650-680) né al firmato né al
+    pagato, e «buttato» fa pensare a soldi già spesi. Stessa severità della scheda su Meloni: lì le cifre reggono almeno
+    su un confronto ufficiale, qui su nessuno.
+    Aperto: spesa effettiva annuale (rendiconto), cifra di 50 milioni nel resoconto ufficiale, articolo del limite di 3.000.

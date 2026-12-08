@@ -114,7 +114,7 @@ Non scrivere tu pareri, posizioni o decisioni, e non correggerli. Se un JSON non
 Metodo e regole sono in `notizie/notizie.yaml` (sezione `metodo`), il formato delle bozze in `notizie/bozze/README.md`. Il lavoro del giorno è in `notizie/stato/coda.md`, scritto ogni mattina da `notizie/aggiorna.py`. Se la coda è di ieri, rilancialo: `python -I notizie/aggiorna.py`.
 
 **Al massimo due verifiche al giorno**, in quest'ordine di priorità:
-1. le richieste delle persone in `notizie/richieste/*.md` (escluso `README.md`), la più vecchia per prima;
+1. le richieste delle persone in `notizie/richieste/*.md` (escluso `README.md`), la più vecchia per prima; salta quelle con una riga «Non prima del: AAAA-MM-GG» ancora nel futuro;
 2. le schede «da riverificare» o con una «fonte cambiata»: la riverifica usa lo stesso `id`;
 3. se resta posto, una notizia nuova tra quelle «verificate di recente da altri» nella coda. Va scelta solo se riguarda decisioni pubbliche, conti, leggi o dati ufficiali, e se non è già coperta da una scheda. Non sono candidate le immagini false, la cronaca o le persone private. Alterna le parti politiche: scegli per diffusione, non per chi colpisce.
 

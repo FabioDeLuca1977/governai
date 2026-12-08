@@ -1,0 +1,111 @@
+id: atreju-sbarchi-rimpatri
+tipo: notizia
+titolo: "«Sbarchi ridotti del 70%, rimpatri quasi raddoppiati»"
+tema: Immigrazione
+data: "2026-12-08"
+riverifica: "2027-03-08"
+giudizio: in_parte
+in_breve: >-
+  La presidente del Consiglio Giorgia Meloni lo ha detto ad Atreju il 5 dicembre 2026 (riportato da Secolo d'Italia e LaPresse).
+  Sugli sbarchi il numero regge se il confronto è con il 2022: da gennaio a novembre sono arrivate via mare 29.170 persone,
+  contro 94.343 nello stesso periodo del 2022 (-69%). Rispetto al 2025 il calo è del 54%. Sui rimpatri il «quasi raddoppio»
+  (+92%) si ottiene sommando rimpatri forzati e volontari assistiti del 2026 e confrontandoli con il 2022, che sembra
+  contare solo i forzati. A parità di tipo, i rimpatri forzati fino a novembre crescono di circa due terzi (+64%).
+  Eurostat, che conta in modo diverso, dà +71% tra il 2022 e il 2025. Il 2022 era ancora sotto i livelli di prima
+  della pandemia. Il calo degli arrivi dipende anche da Libia e Tunisia, che bloccano le partenze.
+fatti:
+  - testo: "La frase è nel discorso del 5 dicembre 2026 ad Atreju: «sbarchi ridotti del 70%, rimpatri quasi raddoppiati». Il discorso non dice né l'anno di confronto né il periodo, ma solo «in questi anni»."
+    fonte: "Secolo d'Italia, trascrizione integrale del discorso; LaPresse, diretta del 5 dicembre 2026"
+    link: https://www.lapresse.it/politica/2026/12/05/atreju-meloni-sul-palco-della-kermesse-di-fdi-al-circo-massimo-la-diretta/
+  - testo: "Migranti arrivati via mare dal 1° gennaio al 30 novembre: 29.170 nel 2026, 63.306 nel 2025 e 63.537 nel 2024. Anni interi: 105.131 nel 2022, 157.651 nel 2023, 66.617 nel 2024 e 66.316 nel 2025."
+    fonte: "Ministero dell'Interno, Dipartimento della Pubblica Sicurezza, cruscotto statistico giornaliero del 30 novembre 2026"
+    link: https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2026-11/Cruscotto%20statistico%20giornaliero%2030-11-2026.pdf
+  - testo: "Dal 1° gennaio al 30 novembre 2022 gli arrivi via mare sono stati 94.343; nello stesso periodo del 2023 152.272."
+    fonte: "Ministero dell'Interno, cruscotto statistico giornaliero del 30 novembre 2023 (copia su immigrazione.it)"
+    link: https://immigrazione.it/docs/2023/cruscotto-statistico-giornaliero-30-novembre-2023.pdf
+  - testo: "Calcolo sugli stessi undici mesi: -69% rispetto al 2022, -81% rispetto al 2023, -54% rispetto al 2025. Il governo è in carica dal 22 ottobre 2022: il 2022 è quasi tutto del governo precedente, il 2023 è il primo anno intero di questo governo."
+    fonte: "Calcolo di GovernAI sui cruscotti del Ministero dell'Interno"
+    tipo: stima
+  - testo: "Rimpatri secondo il Viminale: 5.704 nel 2024 (5.414 per espulsione e 290 volontari assistiti) e 6.772 nel 2025 (6.097 per espulsione e 675 volontari assistiti). Nel primo semestre 2026 sono 4.432, +34% sul primo semestre 2025."
+    fonte: "Ministero dell'Interno, Dossier Viminale 2026 (agosto 2026), pagina 31"
+    link: https://www.interno.gov.it/sites/default/files/2026-08/dossier_viminale_2026.pdf
+  - testo: "Rimpatri del 2026 fino al 30 novembre: 8.270, di cui 7.067 forzati e 1.203 volontari assistiti. Il 4 dicembre il ministro dell'Interno ha scritto 8.369 rimpatri, senza dire il periodo né il tipo."
+    fonte: "Dati del Ministero dell'Interno riportati da Baritalia News (agenzia SIR), 3 dicembre 2026; ANSA, 4 dicembre 2026"
+    link: https://www.ansa.it/ansamed/it/notizie/rubriche/politica/2026/12/04/piantedosi-21-migranti-espulsi-nel-primo-semestre-del-2026_5ba44eb5-45c7-49cc-93c1-0e43e5da1c3a.html
+    tipo: verificare
+  - testo: "Rimpatri del 2022: 4.304 secondo i dati del Viminale ripresi dalla stampa. L'articolo non lo dice in modo chiaro, ma nella stessa serie il 2024 vale 5.414, cioè solo i rimpatri per espulsione del Dossier Viminale: è probabile che anche il 2022 conti solo i forzati. Con questo punto di partenza: 7.067 rimpatri forzati nel 2026 (fino al 30 novembre) sono +64%; 8.270 rimpatri totali sono +92%, ma questo confronto somma anche i volontari solo nel 2026."
+    fonte: "Open, 9 gennaio 2026, su dati del Viminale pubblicati dal Corriere della Sera; calcolo di GovernAI"
+    link: https://www.open.online/2026/01/09/dati-rimpratri-ricorsi-espulsioni-analisi-immigrazione/
+    tipo: verificare
+  - testo: "Eurostat conta i cittadini di paesi terzi rimpatriati dopo un ordine di lasciare il paese: 2.790 nel 2022, 3.275 nel 2023, 4.480 nel 2024, 4.780 nel 2025 (+71% tra 2022 e 2025). Gli ordini di lasciare il paese sono scesi da 28.185 a 21.295: nel 2025 è partito circa uno su cinque."
+    fonte: "Eurostat, tabelle migr_eirtn e migr_eiord (aggiornate a settembre 2026); dati/serie/07_rimpatri_eurostat.csv e 07_ordini_allontanamento_eurostat.csv"
+    link: https://ec.europa.eu/eurostat/databrowser/view/migr_eirtn/default/table
+  - testo: "Nel 2019 i rimpatri forzati erano stati 6.531. Quelli del 2026 (7.067 al 30 novembre) sono già un po' di più. Il 2022, punto di partenza del «raddoppio», era ancora basso: anche per Eurostat l'Italia passa da 6.470 nel 2019 a 2.790 nel 2022."
+    fonte: "Pagella Politica, 19 agosto 2025, su dati del Garante nazionale dei diritti delle persone private della libertà; Eurostat migr_eirtn (dati/serie/07_rimpatri_eurostat.csv)"
+    link: https://pagellapolitica.it/articoli/numeri-rimpatri-migranti-governo-meloni
+    tipo: verificare
+  - testo: "Chi ferma le partenze: dal 2023 al 30 giugno 2026 il Viminale conta 275.463 partenze bloccate in collaborazione con Libia e Tunisia, di cui 20.157 nel primo semestre 2026."
+    fonte: "Ministero dell'Interno, Dossier Viminale 2026, pagina 30"
+    link: https://www.interno.gov.it/sites/default/files/2026-08/dossier_viminale_2026.pdf
+  - testo: "Sulla rotta del Mediterraneo centrale gli attraversamenti irregolari sono scesi del 55% nei primi sette mesi del 2026 (16.454). La Libia resta il primo paese di partenza. Frontex cita la cooperazione con i paesi di partenza tra le cause del calo in tutta l'Unione."
+    fonte: "Frontex, comunicato del 14 agosto 2026, dati provvisori"
+    link: https://www.frontex.europa.eu/media-centre/news/news-release/frontex-preliminary-data-show-irregular-border-crossings-into-eu-down-37-in-first-seven-months-of-2026-mffdGl?etrans=el
+  - testo: "Chi ha deciso: il governo con decreti-legge convertiti dal Parlamento, per esempio il decreto-legge 20 del 2023 (legge 50 del 2023) su ingressi per lavoro e immigrazione irregolare. L'Unione europea ha firmato con la Tunisia il memorandum del 16 luglio 2023, alla presenza di Meloni, Rutte e von der Leyen. I rimpatri dipendono anche dagli accordi di riammissione e dalla collaborazione dei paesi di origine, e dai giudici che convalidano i trattenimenti."
+    fonte: "Normattiva, decreto-legge 10 marzo 2023, n. 20; Commissione europea, comunicato del 16 luglio 2023"
+    link: https://enlargement.ec.europa.eu/news/european-union-and-tunisia-political-agreement-comprehensive-partnership-package-2023-07-16_en
+manca:
+  - "L'anno di confronto: la stessa riduzione è -69% sul 2022, -81% sul 2023 e -54% sul 2025. Il ministro dell'Interno, negli stessi giorni, ha parlato di -81% e -82% rispetto al primo anno di governo."
+  - "Il 2026 non è finito: il confronto giusto è sugli stessi mesi, non tra undici mesi e un anno intero."
+  - "Quale rimpatrio: forzato, volontario assistito, o tutti insieme. Il raddoppio c'è solo sommando i due nel 2026 e confrontandoli con un 2022 che sembra contare solo i forzati."
+  - "Il punto di partenza: nel 2022 i rimpatri erano ancora sotto il livello di prima della pandemia, quindi la crescita in percentuale sembra più grande."
+  - "Il cruscotto conta solo gli arrivi via mare. Non conta chi arriva via terra dai Balcani o in aereo."
+  - "Meno arrivi non vuol dire meno partenze: una parte delle persone è fermata in Libia e Tunisia, prima di partire o in mare."
+  - "Per i costi dell'immigrazione si veda la scheda «immigrati-costano»; per i centri in Albania la scheda «atreju-albania-800-milioni»."
+punti_di_vista:
+  - chi: Sicurezza e controllo dei confini
+    testo: "Gli accordi con i paesi di partenza e di origine funzionano e vanno estesi: meno arrivi irregolari, più rimpatri, più fiducia dei cittadini nelle regole."
+  - chi: Diritti umani
+    testo: "Il calo si paga con respingimenti affidati a Libia e Tunisia, dove i migranti subiscono abusi. Contano anche i morti in mare e chi resta bloccato, non solo gli arrivi."
+  - chi: Lavoro e demografia
+    testo: "I rimpatri restano pochi rispetto agli ordini di lasciare il paese. Servono canali regolari di ingresso per lavoro e decisioni rapide sulle domande d'asilo, più che record annuali."
+valori: [SIC, FID, CIT]
+domande:
+  - "Un calo in percentuale: rispetto a quale anno? E sono gli stessi mesi?"
+  - "Il calo è merito di chi governa a Roma, di Bruxelles o dei governi di Libia e Tunisia?"
+da_verificare:
+  - "Rimpatri del 2022 sul documento originale del Viminale (4.304 è un dato ripreso dalla stampa), se comprendono i volontari assistiti e quanti erano i volontari assistiti nel 2022 (Pagella Politica dà 49 nel 2023 e 290 nel 2024)."
+  - "Divisione 2026 tra rimpatri forzati e volontari: oggi si legge solo sulla stampa (8.270 al 30 novembre, 8.315 al 1° dicembre, 8.369 al 4 dicembre)."
+  - "Perché Eurostat conta meno rimpatri del Viminale (4.780 contro 6.772 nel 2025): definizioni diverse da chiarire."
+  - "Nel file dati/serie/07_sbarchi_mensili.csv settembre 2026 vale 3.224; il cruscotto del 30 novembre lo aggiorna a 3.329. Va riscaricato."
+  - "Il dato della stampa secondo cui il 2018 aveva 8.033 rimpatri, il più alto della serie prima del 2026 (Brussels Signal, 4 dicembre 2026)."
+fonti:
+  - [https://www.secoloditalia.it/2026/12/meloni-ad-atreju-non-mollo-il-discorso-integrale-della-premier/, "Secolo d'Italia, discorso integrale del 5 dicembre 2026"]
+  - [https://www.lapresse.it/politica/2026/12/05/atreju-meloni-sul-palco-della-kermesse-di-fdi-al-circo-massimo-la-diretta/, "LaPresse, diretta del 5 dicembre 2026"]
+  - [https://www.ilfoglio.it/politica/2026/12/05/news/meloni-ad-atreju-la-sinistra-vuole-chiudere-i-centri-in-albania-bene-noi-li-moltiplicheremo--415870, "Il Foglio, 5 dicembre 2026"]
+  - ["https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2026-11/Cruscotto%20statistico%20giornaliero%2030-11-2026.pdf", "Viminale, cruscotto del 30 novembre 2026"]
+  - [https://immigrazione.it/docs/2023/cruscotto-statistico-giornaliero-30-novembre-2023.pdf, "Viminale, cruscotto del 30 novembre 2023"]
+  - [https://www.interno.gov.it/sites/default/files/2026-08/dossier_viminale_2026.pdf, "Ministero dell'Interno, Dossier Viminale 2026"]
+  - [https://ec.europa.eu/eurostat/databrowser/view/migr_eirtn/default/table, "Eurostat, rimpatri dopo un ordine di lasciare il paese"]
+  - ["https://www.frontex.europa.eu/media-centre/news/news-release/frontex-preliminary-data-show-irregular-border-crossings-into-eu-down-37-in-first-seven-months-of-2026-mffdGl?etrans=el", "Frontex, gennaio-luglio 2026"]
+  - ["https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-03-10;20", "Normattiva, decreto-legge 20 del 2023"]
+  - [https://enlargement.ec.europa.eu/news/european-union-and-tunisia-political-agreement-comprehensive-partnership-package-2023-07-16_en, "Commissione europea, memorandum con la Tunisia"]
+  - [https://pagellapolitica.it/articoli/numeri-rimpatri-migranti-governo-meloni, "Pagella Politica, i numeri dei rimpatri (2025)"]
+  - [https://www.baritalianews.it/152575/2026/12/03/migranti-piantedosi-rivendica-i-risultati-del-governo-sbarchi-ridotti-dell82-rimpatri-quasi-raddoppiati/, "Baritalia News, dati del Viminale al 30 novembre 2026"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026: frase dal palco molto ripresa (discorso della presidente del Consiglio del 5 dicembre)"
+controllo:
+  esito: concorda_con_correzioni
+  note: >
+    Controllati: frase e data (5 dicembre 2026) su Secolo d'Italia e LaPresse, entrambi di dicembre 2026; cruscotti del
+    Viminale del 30/11/2026 e del 30/11/2023 (29.170, 63.306, 63.537, 94.343, 152.272 e anni interi tutti giusti; la somma
+    dei mesi 2026 dà 29.170); Dossier Viminale 2026 pagine 30 e 31 (5.704, 6.772, 4.432, +34%, 275.463, 20.157 giusti);
+    Eurostat nel file dati (2.790 e 4.780, +71%; ordini 28.185 e 21.295); Baritalia News, ANSA, Open, Pagella Politica,
+    Frontex e Commissione europea. Percentuali ricalcolate: -69%, -81%, -54%, +64%, +92%, +71%: tutte giuste.
+    Correzioni: 1) il +92% confronta il totale 2026 (forzati più volontari) con un 2022 che, nella stessa serie di Open,
+    sembra contare solo i forzati: detto in chiaro in in_breve, nei fatti e in manca; 2) il fatto sul 2019 diceva che i
+    numeri di oggi non sono lontani dal 2019, ma i forzati del 2026 lo superano già: riscritto, con il dato Eurostat che
+    mostra un 2022 ancora basso; 3) aggiunta in manca la nota sul punto di partenza basso.
+    Giudizio in_parte confermato: il -70% regge sul 2022, il «quasi raddoppio» regge solo sommando i tipi di rimpatrio.
+    Stessa severità della scheda su Schlein: qui le cifre corrispondono ad almeno un confronto ufficiale, lì no.
+    Aperto: rimpatri 2022 e volontari 2022 sul documento originale del Viminale; dati 2026 per tipo solo da stampa.

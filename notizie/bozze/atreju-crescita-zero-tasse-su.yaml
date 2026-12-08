@@ -1,0 +1,80 @@
+id: atreju-crescita-zero-tasse-su
+tipo: notizia
+titolo: "Il governo ha portato l'Italia alla crescita zero e la pressione fiscale a livelli record"
+tema: Economia e fisco
+data: "2026-12-08"
+riverifica: "2027-03-08"
+giudizio: in_parte
+in_breve: >-
+  Giuseppe Conte, presidente del M5S, ha risposto al discorso di Meloni ad Atreju con due accuse, la sera del 5
+  dicembre e non dal palco di Atreju: crescita zero e pressione fiscale a livelli record. La pressione fiscale è davvero salita, dal 41,9% del PIL nel 2022 al 43,0% nel
+  2025, ma non è un record: nel 2013 era al 43,5%. La crescita è debole, +0,1% nel terzo trimestre 2026, ma non zero:
+  +0,9% in un anno. E la «locomotiva» del 2021-2022 era soprattutto il rimbalzo dopo il crollo del 2020.
+fatti:
+  - testo: "Le parole sono riportate in due modi: da Open senza virgolette, da Adnkronos come discorso diretto («crescita zero», pressione fiscale «a livelli record»). Adnkronos scrive che Conte ha parlato «ad una iniziativa in serata», senza dire dove; Conte sarà ospite di Atreju solo più avanti."
+    fonte: "Open, 5 dicembre 2026; Adnkronos, 6 dicembre 2026"
+    link: https://www.adnkronos.com/politica/atreju-meloni-centrosinistra-contrattacco_6JCJmjK4loULcH7jTwqVrQ
+    tipo: verificare
+  - testo: "PIL del terzo trimestre 2026: +0,1% sul trimestre prima e +0,9% sullo stesso trimestre del 2025. La crescita già acquisita per il 2026 è dello 0,9%."
+    fonte: "ISTAT, Conti economici trimestrali, III trimestre 2026 (1 dicembre 2026)"
+    link: https://www.istat.it/comunicato-stampa/conti-economici-trimestrali-iii-trimestre-2026/
+  - testo: "Nel 2026 l'Italia cresce meno dell'area euro: +0,2% e +0,1% nel secondo e terzo trimestre, contro +0,7% e +0,4%."
+    fonte: "Eurostat, namq_10_gdp, dati/serie/00c_pil_trimestrale.csv"
+    link: https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table
+  - testo: "Crescita annua del PIL reale in Italia: -8,7% nel 2020, +9,2% nel 2021, +4,9% nel 2022, +1,0% nel 2023, +1,1% nel 2024, +0,6% nel 2025. Area euro nel 2025: +1,2%; Germania +0,2%, Francia +0,8%, Spagna +2,6%."
+    fonte: "Eurostat, nama_10_gdp, aggiornamento del 7 dicembre 2026"
+    link: https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table
+  - testo: "Pressione fiscale: 41,9% del PIL nel 2022, 41,4% nel 2023, 42,3% nel 2024, 43,0% nel 2025. Il massimo della serie dal 2005 è il 43,5% del 2013; anche 2012, 2014 e 2015 erano più alti del 2025, e il 2020 era uguale (43,0%)."
+    fonte: "Eurostat, gov_10a_taxag, dati/serie/01_pressione_fiscale_pil.csv"
+    link: https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table
+  - testo: "Anche per l'ISTAT, con la definizione nazionale, la pressione fiscale sale di 0,7 punti nel 2025."
+    fonte: "ISTAT, PIL e indebitamento delle Amministrazioni pubbliche, anni 2023-2025 (2 marzo 2026)"
+    link: https://www.istat.it/comunicato-stampa/pil-e-indebitamento-delle-ap-anni-2023-2025/
+  - testo: "Per il 2026 il MEF prevede una pressione fiscale del 43,0%, appena 0,1 punti sopra il 2025 (che il MEF, con la definizione nazionale, stima al 42,9%), e attribuisce l'aumento soprattutto alla lotta all'evasione."
+    fonte: "MEF, Documento programmatico di finanza pubblica 2026, pag. 52"
+    link: https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf
+manca:
+  - "Che cosa vuol dire «record»: rispetto al 2022 è salita, rispetto alla storia no."
+  - "Pressione fiscale più alta non vuol dire sempre aliquote più alte: pesano più occupati, più gettito recuperato, i prezzi che spingono i redditi negli scaglioni e il taglio del cuneo trasformato in parte in bonus, contato come spesa (vedi la scheda «tasse-piu-alte»)."
+  - "La crescita del 2021-2022 era in gran parte il recupero dopo il crollo del 2020, sotto governi diversi."
+  - "Non tutto dipende dal governo: guerra, prezzi dell'energia, tassi della BCE e rallentamento della Germania pesano su tutta l'Europa."
+punti_di_vista:
+  - chi: Opposizioni
+    testo: "La crescita si è fermata e le tasse pagate sono aumentate: il governo non ha usato le risorse per salari, sanità e scuola."
+  - chi: Il governo
+    testo: "Le aliquote non sono salite: la pressione cresce perché lavorano più persone e si recupera evasione; la crescita resta positiva in un'Europa ferma."
+  - chi: Meno tasse, meno spesa
+    testo: "Il peso fiscale è comunque alto: per crescere serve un taglio stabile delle tasse sul lavoro pagato con meno spesa e meno agevolazioni."
+  - chi: Prima i conti e i servizi
+    testo: "Con debito e interessi in salita non c'è spazio per tagli generalizzati: meglio spostare il peso dal lavoro alle rendite e spendere meglio."
+valori: [RIS, EQU, INN]
+proposte: [01-P9, 01-P2, 01-P4]
+domande:
+  - "Una pressione fiscale più alta perché si evade meno è una cattiva notizia o una buona notizia?"
+da_verificare:
+  - "Parole esatte e luogo della frase: Open la riporta senza virgolette, Adnkronos come discorso diretto detto «ad una iniziativa» la sera del 5 dicembre, senza dire quale; serve una registrazione."
+fonti:
+  - [https://www.istat.it/comunicato-stampa/conti-economici-trimestrali-iii-trimestre-2026/, "ISTAT, Conti economici trimestrali, III trimestre 2026"]
+  - [https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table, "Eurostat, entrate fiscali in % del PIL"]
+  - [https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table, "Eurostat, PIL e crescita annua"]
+  - [https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf, "MEF, Documento programmatico di finanza pubblica 2026"]
+  - [https://www.open.online/2026/12/05/meloni-atreju-replica-schlein-opposizioni/, "Open, 5 dicembre 2026"]
+  - [https://www.adnkronos.com/politica/atreju-meloni-centrosinistra-contrattacco_6JCJmjK4loULcH7jTwqVrQ, "Adnkronos, 6 dicembre 2026"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026: risposta delle opposizioni molto ripresa, con le stesse regole delle frasi dal palco"
+controllo:
+  esito: concorda_con_correzioni
+  note: >
+    Controllo indipendente dell'8 dicembre 2026. Aperti tutti i link: funzionano; Open (5 dicembre) e Adnkronos (6
+    dicembre) sono di dicembre 2026 e riportano entrambi il nome di Conte. Cifre controllate: PIL +0,1% sul
+    trimestre, +0,9% sull'anno e crescita acquisita 0,9% (ISTAT, 1 dicembre 2026); trimestri 2026 di Italia e area
+    euro con dati/serie/00c_pil_trimestrale.csv; crescita annua 2020-2025 di Italia, area euro, Germania, Francia e
+    Spagna con l'API Eurostat nama_10_gdp (aggiornata il 7 dicembre 2026), tutte giuste; pressione fiscale con
+    dati/serie/01_pressione_fiscale_pil.csv: 41,9 (2022), 41,4, 42,3, 43,0 (2025); massimo della serie 43,5 nel 2013,
+    poi 43,4 nel 2012, 43,3 nel 2014, 43,2 nel 2015; +0,7 punti nel comunicato ISTAT del 2 marzo 2026; 43,0% nel 2026
+    nel DPFP (pag. 52). Correzioni: 1) Adnkronos dice che Conte ha parlato «ad una iniziativa in serata» e che andrà
+    ad Atreju più avanti: la frase non è stata detta ad Atreju, e il riassunto ora lo dice; 2) aggiunto che il 2020
+    era al 43,0% come il 2025; 3) per il MEF il 2025 è al 42,9% (definizione nazionale), da qui il +0,1. Il giudizio
+    «in parte» regge ed è coerente con le altre schede di Atreju: la pressione è salita e la crescita è debole, ma non
+    è un record e non è zero. Ancora aperto: parole esatte e luogo dell'iniziativa.

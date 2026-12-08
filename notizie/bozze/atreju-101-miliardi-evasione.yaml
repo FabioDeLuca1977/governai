@@ -1,0 +1,103 @@
+# Bozza nuova, 2026-12-08. Non pubblicata: la approva una persona del progetto.
+# Il campo `controllo` lo scrive il secondo revisore.
+id: atreju-101-miliardi-evasione
+tipo: notizia
+titolo: "«101 miliardi frutto della lotta all'evasione» in quattro anni"
+tema: Fisco
+data: "2026-12-08"
+riverifica: "2027-03-08"
+giudizio: in_parte
+in_breve: >-
+  La somma esiste ed è ufficiale: 101 miliardi incassati da Agenzia delle entrate e Agenzia delle
+  entrate-Riscossione, ma in tre anni (2023-2025), non in quattro. E non è tutta lotta all'evasione fiscale:
+  21 miliardi sono incassi per conto di INPS, Comuni e altri enti, e 11,5 vengono da rottamazioni e definizioni
+  agevolate. Il recupero è comunque cresciuto ogni anno. Ma soldi recuperati non vuol dire meno evasione: la stima
+  ufficiale più recente, sul 2023, è ancora intorno ai 100 miliardi l'anno di sole imposte.
+fatti:
+  - testo: "5 dicembre 2026, Atreju: secondo il Secolo d'Italia la sottosegretaria all'Economia parla di «101 miliardi frutto della lotta all'evasione» in quattro anni."
+    tipo: verificare
+    fonte: "Secolo d'Italia, 5 dicembre 2026 (unica testata che riporta la frase); la registrazione di Radio Radicale conferma l'intervento alle 16:44, la trascrizione non è ancora pubblicata"
+    link: https://www.secoloditalia.it/2026/12/atreju-meno-tasse-e-piu-soldi-in-busta-paga-leo-fa-il-punto-sulla-riforma-osnato-sfida-la-sinistra-sui-numeri/
+  - testo: "La stessa cifra era già stata data dal viceministro dell'Economia come totale di tre anni, 2023-2025."
+    tipo: verificare
+    fonte: "Businessonline, 20 settembre 2026, su un'audizione parlamentare"
+    link: https://www.businessonline.it/news/leo-esulta-recuperati-101-miliardi-di-evasione-fiscale-in-3-anni-ma-quanti-soldi-mancano-ancora-allappello-dati-e-numeri_n87398.html
+  - testo: "2023: 24,7 miliardi recuperati per lo Stato, di cui 19,6 da controlli ordinari e 5,1 da misure straordinarie (rottamazione delle cartelle, liti pendenti, pace fiscale). Con 6,7 miliardi riscossi per altri enti il totale è 31,4."
+    fonte: "Agenzia delle entrate, comunicato del 5 febbraio 2024; il totale di 31,4 e i 6,7 per altri enti sono nelle slide ufficiali «Risultati 2024» (p. 3)"
+    link: https://agenziaentrate.gov.it/portale/documents/20143/5866243/005_Com.+st.+Risultati+2023+Agenzia+Entrate+e+Agenzia+entrate-Riscossione_05.02.2024/4d1e69ca-000a-07e9-1166-2048cc3e6957
+  - testo: "2024: 26,3 miliardi per lo Stato (22,8 ordinari, 3,5 straordinari) più 7,1 per altri enti: 33,4 in tutto."
+    fonte: "Agenzia delle entrate, comunicato del 18 febbraio 2025 e slide ufficiali «Risultati 2024» (pp. 3 e 5)"
+    link: https://www.agenziaentrate.gov.it/portale/documents/20143/349065/Risultati+2024_5+02+2024_AdE_AdeR.pdf/92a4dcd2-15d8-6691-42d7-96cd55c9b731
+  - testo: "2025: 29,0 miliardi per lo Stato (15,9 versati dopo un atto dell'Agenzia, 6,9 dopo una cartella, 3,3 da lettere di compliance, 2,9 straordinari) più 7,2 per altri enti: 36,2 in tutto. Il comunicato attribuisce «alla sola lotta all'evasione fiscale» i 29 miliardi; ma nel titolo e nelle slide del 2024 l'Agenzia chiama recupero dell'evasione anche il totale."
+    fonte: "Agenzia delle entrate, comunicato del 25 marzo 2026"
+    link: https://www.agenziaentrate.gov.it/portale/documents/20143/9762045/014_Com.+st.+Risultati+2025+Agenzia+Entrate+e+Agenzia+entrate-Riscossione_25.03.2026/de3a77ef-f789-3e55-3dc7-b5b002a1339a
+  - testo: "Chi ha fatto i recuperi: le due Agenzie, che sono amministrazioni tecniche. La Guardia di finanza collabora a indagini e controlli, ma i 101 miliardi sono i numeri delle Agenzie. Le misure straordinarie le decide il Parlamento con legge, per esempio la definizione delle liti nella legge di bilancio 2023."
+    fonte: "Agenzia delle entrate, comunicati del 5 febbraio 2024 e del 25 marzo 2026; slide «Risultati 2024», p. 5 (definizione delle liti, legge di bilancio 2023)"
+    link: https://www.agenziaentrate.gov.it/portale/documents/20143/349065/Risultati+2024_5+02+2024_AdE_AdeR.pdf/92a4dcd2-15d8-6691-42d7-96cd55c9b731
+  - testo: "Il recupero misura soldi incassati in un anno su debiti degli anni precedenti; non misura quanto si evade. Il recupero ordinario nel 2024 vale l'1,27% del PIL: un record, sopra l'1,17% del 2022."
+    fonte: "Osservatorio sui conti pubblici italiani, Quanta evasione fiscale recuperiamo? (28 febbraio 2025)"
+    link: https://osservatoriocpi.unicatt.it/ocpi-pubblicazioni-quanta-evasione-fiscale-recuperiamo
+  - testo: "Evasione stimata nel 2023: tra 98,7 e 100,1 miliardi di sole imposte; la quota evasa è tra il 17,1% e il 17,3%, contro il 19,5-19,7% del 2019. Per il 2024 e il 2025 non ci sono ancora stime."
+    fonte: "MEF, Relazione sull'economia non osservata e sull'evasione fiscale e contributiva 2026 (30 settembre 2026)"
+    link: https://www.mef.gov.it/export/sites/MEF/ministero/commissioni/rel_ev/documenti/1_Relazione-evasione-fiscale-e-contributiva-2026_09_30.pdf
+tabella_titolo: "Quanto hanno incassato le due Agenzie (miliardi di euro)"
+tabella:
+  - ["Anno", "Totale", "Per lo Stato", "di cui straordinari", "Per altri enti"]
+  - ["2023", "31,4", "24,7", "5,1", "6,7"]
+  - ["2024", "33,4", "26,3", "3,5", "7,1"]
+  - ["2025", "36,2", "29,0", "2,9", "7,2"]
+  - ["Tre anni", "101,0", "80,0", "11,5", "21,0"]
+tabella_fonte: "Agenzia delle entrate, comunicati sui risultati 2023, 2024 e 2025 e slide sui risultati 2024. Somme di GovernAI."
+manca:
+  - "Gli anni: sono tre, 2023-2025. I dati del 2026 arriveranno nel 2027. L'errore sugli anni non gonfia la cifra: sono tre anni interi di questo governo, e con quattro anni il totale sarebbe più alto."
+  - "Che cosa si somma: 21 dei 101 miliardi sono contributi, multe e tributi locali riscossi per INPS, Comuni e altri enti, controllati da quegli enti e non dal fisco."
+  - "Recupero e evasione sono due misure diverse: si può recuperare di più anche se l'evasione non scende, e viceversa. Per la tendenza conta la quota evasa, che si conosce con circa tre anni di ritardo (vedi la scheda «evasione-100-miliardi»)."
+  - "Una parte del 2023 viene da controlli e cartelle avviati negli anni precedenti, anche sotto altri governi."
+  - "Le rottamazioni portano incassi subito ma con sconti su sanzioni e interessi: secondo l'Osservatorio CPI possono ridurre le entrate rispetto al pagamento pieno."
+punti_di_vista:
+  - chi: Chi governa e le Agenzie
+    testo: "Il recupero cresce ogni anno grazie a banche dati incrociate, analisi del rischio e lettere che invitano a correggere prima del controllo: è un risultato vero e misurabile."
+  - chi: Osservatorio sui conti pubblici italiani
+    testo: "Il recupero ordinario è davvero ai massimi, ma non dice quanta evasione c'è. Le rottamazioni incassano a sconto, circa il 72% del dovuto, e rischiano di rendere più conveniente evadere."
+  - chi: Pene certe, niente condoni
+    testo: "Contare insieme recupero ordinario, rottamazioni e incassi per altri enti gonfia il risultato: servono dati separati e l'impegno a non fare nuove sanatorie."
+  - chi: Tasse più semplici
+    testo: "Meno adempimenti e accordi preventivi con il fisco riducono la voglia di evadere: il successo si misura con la quota evasa che scende, non con gli incassi."
+valori: [EQU, FID, RIS]
+proposte: [01-P10]
+domande:
+  - "Un numero record di soldi recuperati vuol dire che si evade meno? Quale dato guarderesti per saperlo?"
+da_verificare:
+  - "Parole esatte della sottosegretaria, e in particolare «in quattro anni»: riportate solo dal Secolo d'Italia; la trascrizione di Radio Radicale del 5 dicembre non è ancora pubblicata."
+  - "Dove e quando il viceministro ha dato i 101 miliardi in tre anni: lo riporta solo Businessonline, senza la data dell'audizione."
+fonti:
+  - [https://agenziaentrate.gov.it/portale/documents/20143/5866243/005_Com.+st.+Risultati+2023+Agenzia+Entrate+e+Agenzia+entrate-Riscossione_05.02.2024/4d1e69ca-000a-07e9-1166-2048cc3e6957, "Agenzia delle entrate, risultati 2023"]
+  - [https://www.agenziaentrate.gov.it/portale/cs_febbraio_18_2025, "Agenzia delle entrate, comunicato sui risultati 2024, 18 febbraio 2025"]
+  - [https://www.agenziaentrate.gov.it/portale/documents/20143/349065/Risultati+2024_5+02+2024_AdE_AdeR.pdf/92a4dcd2-15d8-6691-42d7-96cd55c9b731, "Agenzia delle entrate, slide sui risultati 2024 (con i dati 2019-2024)"]
+  - [https://www.agenziaentrate.gov.it/portale/documents/20143/9762045/014_Com.+st.+Risultati+2025+Agenzia+Entrate+e+Agenzia+entrate-Riscossione_25.03.2026/de3a77ef-f789-3e55-3dc7-b5b002a1339a, "Agenzia delle entrate, comunicato sui risultati 2025, 25 marzo 2026"]
+  - [https://www.businessonline.it/news/leo-esulta-recuperati-101-miliardi-di-evasione-fiscale-in-3-anni-ma-quanti-soldi-mancano-ancora-allappello-dati-e-numeri_n87398.html, "Businessonline, 20 settembre 2026"]
+  - [https://www.mef.gov.it/export/sites/MEF/ministero/commissioni/rel_ev/documenti/1_Relazione-evasione-fiscale-e-contributiva-2026_09_30.pdf, "MEF, Relazione sull'evasione fiscale e contributiva 2026"]
+  - [https://osservatoriocpi.unicatt.it/ocpi-pubblicazioni-quanta-evasione-fiscale-recuperiamo, "Osservatorio CPI, Quanta evasione fiscale recuperiamo?"]
+  - [https://www.secoloditalia.it/2026/12/atreju-meno-tasse-e-piu-soldi-in-busta-paga-leo-fa-il-punto-sulla-riforma-osnato-sfida-la-sinistra-sui-numeri/, "Secolo d'Italia, cronaca del panel sul fisco, 5 dicembre 2026"]
+  - [https://www.radioradicale.it/scheda/805625, "Radio Radicale, registrazione di Atreju 2026, 5 dicembre"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026: frase dal palco molto ripresa; la stessa cifra era già stata data nel 2026 per tre anni e qui è attribuita a quattro anni invece che a tre."
+controllo:
+  esito: concorda_con_correzioni
+  note: >
+    Controllo indipendente del 2026-12-08. Aperti tutti i link: funzionano. Trovati sul sito dell'Agenzia delle entrate
+    gli originali: comunicato 2025 (25 marzo 2026) e slide ufficiali sui risultati 2024, che hanno anche il totale 2023
+    (31,4, con 6,7 per altri enti) e il 2022 (25,2). Cifre lette nei PDF: 2023 24,7 (19,6 + 5,1); 2024 26,3 (22,8 + 3,5)
+    + 7,1 = 33,4; 2025 29,0 (15,9 + 6,9 + 3,3 + 2,9) + 7,2 = 36,2. Somme ricalcolate: 101,0; 80,0; 11,5; 21,0, giuste.
+    MEF, Relazione 2026: 98,7-100,1 miliardi e 17,1-17,3% nel 2023, 19,5-19,7% nel 2019, confermati.
+    Il Secolo d'Italia mette «in quattro anni» nella stessa frase dei 21 e dei 101 miliardi; nessuna altra testata,
+    quindi solo ruoli e niente nomi. Trascrizione di Radio Radicale non ancora scaricabile.
+    Correzioni: 1) comunicati 2024 e 2025 citati dal sito dell'Agenzia al posto delle copie su siti terzi, e il 31,4
+    del 2023 dalle slide ufficiali; 2) Osservatorio CPI: l'1,27% del PIL è un record rispetto all'1,17% del 2022;
+    «dal 2017» si riferiva alla cifra in euro, non al rapporto col PIL; 3) per equità, detto che anche l'Agenzia chiama
+    recupero dell'evasione il totale con gli altri enti; 4) aggiunto che l'errore sugli anni non gonfia la cifra;
+    5) punto di vista dell'Osservatorio riscritto più vicino al testo (pagato circa il 72% del dovuto);
+    6) tolto da «da verificare» il punto sulle copie, ora risolto.
+    Giudizio «in parte» confermato: cifra giusta, anni sbagliati, e dentro ci sono 21 miliardi per altri enti e
+    11,5 di misure straordinarie. Aperto: parole esatte dal palco (audio); data dell'audizione del viceministro.

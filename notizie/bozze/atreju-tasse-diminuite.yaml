@@ -1,0 +1,112 @@
+# Bozza nuova, 2026-12-08. Non pubblicata: la approva una persona del progetto.
+# Il campo `controllo` lo scrive il secondo revisore.
+id: atreju-tasse-diminuite
+tipo: notizia
+titolo: "«Le tasse le abbiamo diminuite per tutti»: e «una maggiore pressione fiscale non significa un aumento delle tasse»"
+tema: Fisco
+data: "2026-12-08"
+riverifica: "2027-03-08"
+giudizio: fuorviante
+in_breve: >-
+  I tagli ci sono: cuneo fiscale e IRPEF valgono circa 21 miliardi l'anno nel 2026. È una cifra annua, non il totale di quattro anni.
+  Ma non valgono «per tutti»: con i prezzi saliti, secondo l'UPB molti pensionati, autonomi e dipendenti tra
+  32.000 e 45.000 euro pagano in proporzione più che con le regole del 2021 adeguate all'inflazione.
+  È vero che la pressione fiscale può salire senza nuove tasse, per più occupati, recupero dell'evasione e
+  regole contabili; ma tra le cause c'è anche il drenaggio fiscale, cioè tasse più alte senza una legge nuova.
+  Le frasi sono riportate da un solo giornale: le parole esatte sono da verificare.
+fatti:
+  - testo: "5 dicembre 2026, Atreju, panel «Dal ceto medio ai giovani: la rivoluzione fiscale continua». Secondo il Secolo d'Italia il viceministro dell'Economia dice che le tasse sono diminuite «per tutti» e che più pressione fiscale non significa più tasse; la sottosegretaria all'Economia parla di «21 miliardi di tasse in meno» in quattro anni."
+    tipo: verificare
+    fonte: "Secolo d'Italia, 5 dicembre 2026 (unica testata che riporta le frasi)"
+    link: https://www.secoloditalia.it/2026/12/atreju-meno-tasse-e-piu-soldi-in-busta-paga-leo-fa-il-punto-sulla-riforma-osnato-sfida-la-sinistra-sui-numeri/
+  - testo: "La registrazione integrale di Radio Radicale conferma il panel del 5 dicembre e i due interventi (sottosegretaria alle 16:44, viceministro alle 16:50 e alle 17:24). La trascrizione automatica non è ancora disponibile: le parole non sono confermate."
+    fonte: "Radio Radicale, Atreju 2026, seconda giornata (5 dicembre 2026), scheda 805625"
+    link: https://www.radioradicale.it/scheda/805625
+  - testo: "Chi ha deciso i tagli: il Parlamento, con le leggi di bilancio per il 2025 e il 2026 proposte dal governo. Nel 2026 valgono circa 21 miliardi l'anno: cuneo fiscale come detrazione IRPEF 8,6 miliardi e come bonus 4,4; tre aliquote IRPEF 5,3; aliquota dal 35% al 33% per i redditi tra 28.000 e 50.000 euro 2,7."
+    tipo: stima
+    fonte: "UPB, audizione sul ddl di bilancio 2025 (tab. 3.4, anno 2026) e audizione sul ddl di bilancio 2026 (novembre 2025); somma calcolata da GovernAI"
+    link: https://www.upbilancio.it/wp-content/uploads/2024/11/UPB_Audizione-DDL-bilancio-2025.pdf
+  - testo: "Il 30 settembre 2026 la Presidente del Consiglio presenta i 21 miliardi come cifra annua: lo Stato vi rinuncia «ogni anno» con cuneo e IRPEF. Il 28 ottobre 2026, in conferenza stampa sulla manovra 2027, parla invece di circa 21 miliardi «complessivamente», senza dire se all'anno."
+    tipo: verificare
+    fonte: "Soldionline, 30 settembre 2026 (messaggio a Conflavoro); Finanza e Fisco, 28 ottobre 2026 (conferenza stampa sulla manovra 2027). Nessun documento del MEF con la cifra esatta"
+    link: https://www.soldionline.it/notizie/economia-politica/fisco-meloni-rivendica-21-miliardi-lanno-di-tagli-cosa-cambia-per-lavoratori-e-p
+  - testo: "Una parte del taglio del cuneo nasce nel 2022 come sgravio temporaneo sui contributi; i governi successivi lo hanno aumentato e prorogato, e la legge di bilancio per il 2025 lo ha reso stabile dentro l'IRPEF."
+    fonte: "UPB, audizione sul ddl di bilancio 2026, cap. 4"
+    link: https://www.upbilancio.it/wp-content/uploads/2025/11/Audizione-UPB-DDL-bilancio-2026.pdf
+  - testo: "Prezzi saliti del 17,2% nel 2021-2025. Rispetto alle regole del 2021 adeguate all'inflazione, nel 2026 i dipendenti tra 10.000 e 32.000 euro pagano 2-3 punti in meno; tra 32.000 e 45.000 euro pagano di più; pensionati e autonomi pagano di più per gran parte dei redditi (sotto i 40.000 euro)."
+    fonte: "UPB, audizione sul ddl di bilancio 2026: prezzi al par. 4.1.4; confronto alla fig. 4.6 e nel testo collegato"
+    link: https://www.upbilancio.it/wp-content/uploads/2025/11/Audizione-UPB-DDL-bilancio-2026.pdf
+  - testo: "Pressione fiscale: 41,9% del PIL nel 2022, 41,4% nel 2023, 42,3% nel 2024, 43,0% nel 2025. Nella media UE: 40,6%, 39,9%, 40,2%, 40,7%. Dal 2022 l'Italia sale di 1,1 punti, l'UE di 0,1."
+    fonte: "Eurostat, gov_10a_taxag (dati/serie/01_pressione_fiscale_pil.csv)"
+    link: https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table
+  - testo: "2025: pressione al 43,1% (definizione nazionale). I contributi sociali crescono del 10%, anche perché finisce lo sgravio sui contributi dei dipendenti; l'IRPEF cala molto; crescono IRES e imposte sostitutive."
+    fonte: "ISTAT, PIL e indebitamento delle AP, anni 2023-2025 (2 marzo 2026)"
+    link: https://www.istat.it/wp-content/uploads/2026/03/PIL-E-INDEBITAMENTO-AP_Anni-2023-2025.pdf
+  - testo: "Il bonus del cuneo (4,4 miliardi l'anno) si conta come spesa e non come minore tassa: vale circa 0,2 punti di pressione fiscale."
+    tipo: stima
+    fonte: "Scheda «tasse-piu-alte» di GovernAI, su dati UPB; calcolo GovernAI"
+    link: https://www.upbilancio.it/wp-content/uploads/2024/11/UPB_Audizione-DDL-bilancio-2025.pdf
+  - testo: "Tasso di occupazione 15-64 anni: 60,1% nel 2022, 62,5% nel 2025."
+    fonte: "Eurostat, lfsi_emp_a (dati/serie/02_tasso_occupazione.csv)"
+    link: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?geo=IT&age=Y15-64&sex=T&indic_em=EMP_LFS&unit=PC_POP
+  - testo: "Con la manovra 2027 la pressione fiscale salirebbe dal 43,0% del 2026 al 43,2%: le coperture sono quasi tutte aumenti di imposte, molte sul settore finanziario; i tagli IRPEF del 2027 sono temporanei."
+    fonte: "Osservatorio sui conti pubblici italiani, La legge di bilancio 2027-2029: un commento (6 novembre 2026)"
+    link: "https://osservatoriocpi.unicatt.it/content/dam/siti-web/ricerca/osservatorio_cpi/pubblicazioni/2026/ocpi-La legge di bilancio 2027 2029 un commento.pdf.coredownload.pdf"
+manca:
+  - "Che cos'è la pressione fiscale: tasse e contributi divisi per il PIL. Sale se le entrate crescono più del PIL, anche senza leggi nuove."
+  - "Perché può salire senza aliquote più alte: più persone al lavoro con ritenuta in busta paga; drenaggio fiscale, cioè stipendi che crescono con i prezzi e finiscono in fasce più tassate perché scaglioni e detrazioni non si adeguano; più evasione recuperata; profitti e salari che crescono più del resto del PIL; regole contabili, come il bonus contato come spesa."
+  - "Il drenaggio fiscale però è un aumento vero per chi lo subisce: nessuno vota una legge, ma si paga una quota più alta del proprio reddito reale."
+  - "«Per tutti» non si dimostra con una media: la pressione o il taglio medio possono scendere mentre alcuni gruppi pagano di più. Servono i conti per tipo di contribuente, come quelli dell'UPB."
+  - "Nominale e reale: rispetto al 2021 quasi tutti hanno regole più leggere sulla carta; tenendo conto dei prezzi, no."
+  - "Il confronto con l'Europa: nello stesso periodo la pressione è salita in Italia molto più che nella media UE. Il livello rispetto agli altri paesi è nella scheda «tasse-piu-alte»."
+punti_di_vista:
+  - chi: Chi governa
+    testo: "La pressione sale perché lavorano più persone, si recupera più evasione e il bonus del cuneo si conta come spesa. Le regole sul lavoro dipendente sono più leggere di prima e i redditi bassi ne hanno avuto il beneficio maggiore."
+  - chi: Ufficio parlamentare di bilancio
+    testo: "I tagli hanno reso l'IRPEF più progressiva e più che compensato i prezzi per i dipendenti fino a 32.000 euro; non per pensionati, autonomi e redditi medi. Il sistema è diventato complicato e diverso a seconda del tipo di reddito."
+  - chi: Chi è all'opposizione e parte degli economisti
+    testo: "Se la pressione è al massimo da anni, dire che le tasse sono scese per tutti non regge: il drenaggio ha tolto a molti quello che i tagli hanno dato, e le nuove coperture sono altre imposte."
+  - chi: Meno spesa, meno tasse
+    testo: "Tagli stabili solo con meno spesa: proposta discussa nello stesso panel, ridurre la spesa dell'1% l'anno e usare i risparmi per abbassare le tasse."
+valori: [RIS, EQU, FID]
+proposte: [01-P27, 01-P9]
+domande:
+  - "Quando senti «le tasse sono scese», chiediti: per chi, rispetto a quale anno, e tenendo conto dei prezzi?"
+  - "Una cifra di miliardi è all'anno o in totale? Chi la dice lo precisa?"
+da_verificare:
+  - "Parole esatte del viceministro e della sottosegretaria: riportate solo dal Secolo d'Italia; la trascrizione di Radio Radicale del 5 dicembre non è ancora pubblicata. Se l'audio confermasse «in quattro anni» come totale, la cifra sarebbe sbagliata per difetto."
+  - "La cifra di 21 miliardi è una nostra somma su tabelle UPB; non c'è un documento del MEF che la riporti voce per voce."
+  - "Effetto del bonus sul cuneo in punti di pressione fiscale: nessuna stima ufficiale, solo il nostro calcolo."
+fonti:
+  - [https://www.secoloditalia.it/2026/12/atreju-meno-tasse-e-piu-soldi-in-busta-paga-leo-fa-il-punto-sulla-riforma-osnato-sfida-la-sinistra-sui-numeri/, "Secolo d'Italia, cronaca del panel sul fisco, 5 dicembre 2026"]
+  - [https://www.radioradicale.it/scheda/805625, "Radio Radicale, registrazione di Atreju 2026, 5 dicembre"]
+  - [https://www.upbilancio.it/wp-content/uploads/2025/11/Audizione-UPB-DDL-bilancio-2026.pdf, "UPB, audizione sul ddl di bilancio 2026"]
+  - [https://www.upbilancio.it/wp-content/uploads/2024/11/UPB_Audizione-DDL-bilancio-2025.pdf, "UPB, audizione sul ddl di bilancio 2025"]
+  - [https://www.istat.it/wp-content/uploads/2026/03/PIL-E-INDEBITAMENTO-AP_Anni-2023-2025.pdf, "ISTAT, PIL e indebitamento delle AP 2023-2025"]
+  - [https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table, "Eurostat, entrate fiscali in % del PIL"]
+  - ["https://osservatoriocpi.unicatt.it/content/dam/siti-web/ricerca/osservatorio_cpi/pubblicazioni/2026/ocpi-La legge di bilancio 2027 2029 un commento.pdf.coredownload.pdf", "Osservatorio CPI, commento alla legge di bilancio 2027"]
+  - [https://pagellapolitica.it/articoli/fact-checking-difesa-meloni-aumento-pressione-fiscale, "Pagella Politica, 2025, sulla stessa difesa della pressione fiscale"]
+  - [https://www.finanzaefisco.com/ddl-di-bilancio-2027-via-libera-del-consiglio-dei-ministri-alla-manovra-2027/, "Finanza e Fisco, conferenza stampa sulla manovra 2027, 28 ottobre 2026"]
+  - [https://www.soldionline.it/notizie/economia-politica/fisco-meloni-rivendica-21-miliardi-lanno-di-tagli-cosa-cambia-per-lavoratori-e-p, "Soldionline, messaggio a Conflavoro, 30 settembre 2026"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026: frase dal palco molto ripresa, sul rapporto tra tagli alle tasse e pressione fiscale record."
+controllo:
+  esito: concorda_con_correzioni
+  note: >
+    Controllo indipendente del 2026-12-08. Aperti tutti i link di fatti e fonti: funzionano tutti.
+    Cifre controllate sulle fonti: UPB 2025, tab. 3.4, anno 2026 (cuneo IRPEF 8,57, bonus 4,41, aliquote 5,33 miliardi);
+    UPB 2026 (aliquota dal 35 al 33%: circa 2,7 miliardi; prezzi +17,2% nel 2021-25; confronto con il 2021 indicizzato, fig. 4.6);
+    somma 21,0 miliardi giusta. Eurostat uguale a dati/serie/01_pressione_fiscale_pil.csv (Italia 41,9 / 41,4 / 42,3 / 43,0;
+    UE 40,6 / 39,9 / 40,2 / 40,7; +1,1 e +0,1 punti). ISTAT 43,1% e contributi +10% confermati. Occupazione 60,1 e 62,5
+    uguali a dati/serie/02_tasso_occupazione.csv. Osservatorio CPI: 43,0% nel 2026 e 43,2% nel 2027 confermati.
+    Il Secolo d'Italia riporta le due frasi come scritte; nessuna altra testata le riporta, quindi solo ruoli e niente nomi.
+    La trascrizione di Radio Radicale non si scarica ancora (file non trovati).
+    Correzioni: 1) titolo, la seconda frase tra virgolette era riassunta e ora è come la riporta il giornale;
+    2) fatto sulla Presidente del Consiglio: solo il 30 settembre dice «ogni anno»; il 28 ottobre dice «complessivamente»,
+    senza dire se all'anno; 3) in breve: «non in quattro anni» detto in modo più chiaro; 4) fonte del 17,2% (par. 4.1.4);
+    5) link UPB 2025 sul sito italiano; 6) aggiunta la fonte Soldionline.
+    Giudizio «fuorviante» confermato: sulla carta le regole IRPEF sono più leggere quasi per tutti, ma tenendo conto dei
+    prezzi pensionati, autonomi sotto i 40.000 euro e dipendenti tra 32.000 e 45.000 pagano di più (UPB). La seconda frase
+    è vera in parte, e la scheda lo dice. Aperto: parole esatte dal palco (audio); se «21 miliardi» era detto all'anno o
+    in totale; stima dello 0,2 sul bonus, solo nostra.
