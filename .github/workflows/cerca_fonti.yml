@@ -1,0 +1,57 @@
+# Prima ricerca delle fonti ufficiali per una richiesta «Chiedi di scaricare i dati».
+# Quando qualcuno apre una richiesta con etichetta `dati`, sistema/cerca_fonti.py cerca l'argomento
+# nell'archivio del sito, in dati.gov.it, nell'Istat e nei disegni di legge di Senato e Camera,
+# e risponde nella richiesta in pochi minuti con l'elenco delle fonti trovate.
+# Nessuna chiave API e nessuna AI: non scrive dati nel sito, indica solo dove guardare.
+# Poi il livello AI scrive lo script che scarica i dati (sistema/istruzioni_claude.md, punto 2f).
+name: Cerca le fonti ufficiali
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      argomento:
+        description: "Argomento da cercare (prova)"
+        required: true
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: cerca-fonti-${{ github.event.issue.number || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  cerca:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      contains(github.event.issue.labels.*.name, 'dati') ||
+      startsWith(github.event.issue.title, '[Dati]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Dipendenze
+        run: pip install requests pyyaml
+      - name: Cerca
+        env:
+          # il testo della richiesta passa solo come variabile: è un dato, non un comando
+          ARGOMENTO: ${{ github.event.issue.body || inputs.argomento }}
+          TITOLO: ${{ github.event.issue.title }}
+        run: python -I sistema/cerca_fonti.py --da-env > risposta.md
+      - name: Rispondi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: |
+          if [ -n "$NUMERO" ]; then
+            gh issue comment "$NUMERO" --body-file risposta.md
+          else
+            cat risposta.md >> "$GITHUB_STEP_SUMMARY"
+          fi

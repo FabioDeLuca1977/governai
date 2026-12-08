@@ -9,6 +9,7 @@ body:
         In GovernAI ogni argomento deve poggiare su **dati ufficiali scaricati da uno script ripetibile**, non su opinioni.
 
         **Come funziona.**
+        0. In pochi minuti un programma risponde qui sotto con una prima ricerca nelle fonti ufficiali: leggi in Gazzetta Ufficiale, disegni di legge di Senato e Camera, dati aperti delle amministrazioni (dati.gov.it), Istat e i dati che il sito ha già. È solo un elenco di dove guardare, non una verifica.
         1. Un membro del progetto legge la richiesta.
         2. Se la approva, le applica l'etichetta `analisi-approvata`.
         3. Il livello AI:
