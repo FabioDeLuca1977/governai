@@ -1253,3 +1253,19 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .verdetto .stato { margin-top:10px; }
 .verdetto .risposta { margin:12px 0 0; }
 .nt-titolo + .verdetto .chips { margin:0; }
+
+/* Chiedi un parere sul governo di oggi (home e #/parere) */
+.parere-home{display:grid;gap:16px 32px;margin:28px 0 8px;padding:22px 24px;border:1px solid var(--c-bordo,#d9d6cf);border-left:4px solid var(--c-firma);border-radius:12px;background:var(--c-superficie,#fff)}
+.parere-home h2{margin:4px 0 6px;font-size:24px}
+.parere-home .etichetta{color:var(--c-firma)}
+@media (min-width:900px){.parere-home{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);align-items:center}}
+.parere-form label{display:block;font-weight:600;margin-bottom:6px}
+.parere-riga{display:flex;gap:8px}
+.parere-riga input{flex:1;min-width:0;font:inherit;font-size:17px;padding:10px 14px;border:1px solid var(--c-bordo,#c9c5bc);border-radius:8px;background:var(--c-sfondo,#fff);color:inherit}
+.parere-riga input:focus{outline:2px solid var(--c-firma);outline-offset:1px}
+.parere-riga .btn{white-space:nowrap}
+.parere-chip{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.parere-verdetto{margin-top:20px}
+.parere-verdetto p{margin:8px 0}
+.parere-home>div{min-width:0}
+@media (max-width:599px){.parere-home{padding:18px 16px}.parere-riga .btn{padding-left:14px;padding-right:14px}}
