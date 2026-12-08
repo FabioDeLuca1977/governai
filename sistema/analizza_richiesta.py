@@ -254,16 +254,19 @@ def importa_issue_approvate() -> list[str]:
         consiglio = (any(l.get("name") == "consiglio" for l in iss.get("labels", []))
                      or iss["title"].startswith("[Consiglio]"))
         notizia = iss["title"].startswith("[Consiglio] Notizia:")
-        cartella = RADICE / "notizie" / "richieste" if notizia else RADICE / "governo" / "richieste" if consiglio else OUT / "richieste"
+        # le richieste di dati su un argomento (etichetta "dati" o titolo "[Dati]") vanno in dati/richieste/
+        dati = (any(l.get("name") == "dati" for l in iss.get("labels", [])) or iss["title"].startswith("[Dati]"))
+        cartella = (RADICE / "dati" / "richieste" if dati else RADICE / "notizie" / "richieste" if notizia
+                    else RADICE / "governo" / "richieste" if consiglio else OUT / "richieste")
         gia = list(OUT.glob(f"*-{nome}.json")) + [cartella / f"{nome}.md", cartella / "fatte" / f"{nome}.md"]
         if any(p.exists() for p in gia):
             continue
         cartella.mkdir(parents=True, exist_ok=True)
-        titolo = iss["title"].removeprefix("[Suggerimento]").removeprefix("[Consiglio]").strip()
+        titolo = iss["title"].removeprefix("[Suggerimento]").removeprefix("[Consiglio]").removeprefix("[Dati]").strip()
         testo = (f"# {titolo}\n\n{iss.get('body') or ''}\n\n"
                  f"*Suggerimento pubblico: issue #{iss['number']} di @{iss['user']['login']}.*\n")
         (cartella / f"{nome}.md").write_text(testo, encoding="utf-8")
-        nuove.append(("notizie/" if notizia else "consiglio/" if consiglio else "") + nome)
+        nuove.append(("dati/" if dati else "notizie/" if notizia else "consiglio/" if consiglio else "") + nome)
     return nuove
 
 

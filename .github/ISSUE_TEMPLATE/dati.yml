@@ -1,0 +1,41 @@
+name: Chiedi di scaricare i dati su un argomento
+description: "Un argomento della politica senza dati ufficiali nel sito? Dopo una revisione umana, il livello AI cerca le fonti, scrive lo script che le scarica e le controlla con una fonte indipendente."
+title: "[Dati] "
+labels: ["dati"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        In GovernAI ogni argomento deve poggiare su **dati ufficiali scaricati da uno script ripetibile**, non su opinioni.
+
+        **Come funziona.**
+        1. Un membro del progetto legge la richiesta.
+        2. Se la approva, le applica l'etichetta `analisi-approvata`.
+        3. Il livello AI:
+           - cerca le fonti ufficiali (Istat, ministeri, Ragioneria, Eurostat, OCSE…);
+           - cerca almeno una fonte **indipendente da chi governa** (Corte dei conti, UPB, autorità, enti internazionali) per un controllo incrociato;
+           - scrive lo script che scarica i dati ogni giorno e li registra con fonte e data.
+        4. Un secondo controllo apre ogni fonte e confronta i numeri.
+        5. I dati compaiono nel sito e nelle risposte di «Chiedi un parere».
+
+        Scrivi in modo rispettoso: i contenuti offensivi o fuori tema verranno chiusi.
+  - type: input
+    id: argomento
+    attributes:
+      label: Argomento
+      placeholder: "Es. Ponte sullo Stretto di Messina"
+    validations:
+      required: true
+  - type: textarea
+    id: domanda
+    attributes:
+      label: Che cosa vuoi sapere
+      description: La domanda a cui i dati dovrebbero rispondere.
+      placeholder: "Es. Quanto ha stanziato e speso lo Stato dal 2022, e a che punto sono i lavori?"
+    validations:
+      required: true
+  - type: textarea
+    id: fonti
+    attributes:
+      label: Fonti che conosci (facoltativo)
+      description: Link a dati ufficiali, rapporti o delibere.

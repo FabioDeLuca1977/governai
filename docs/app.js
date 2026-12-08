@@ -2421,17 +2421,14 @@
   // ---------- Chiedi un parere sul governo di oggi ----------
   // Nessuna AI in diretta: la risposta si compone solo con dati già pubblicati nel sito
   // (Governi a confronto, indicatori del giorno, Osservatorio, notizie, proposte).
-  const ARGOMENTI = [
-    { id: "lavoro", t: "Occupazione e lavoro", ic: "briefcase", k: ["occupa", "lavor", "disoccup", "impieg", "precar", "salar", "stipend", "part time", "contratt", "posti"], gv: (r) => ["lavoro", "qualità del lavoro"].includes(r.amb), ind: ["disoccupazione", "disoccupazione_giovani"], tema: "lavoro" },
-    { id: "prezzi", t: "Prezzi e inflazione", ic: "shopping-cart", k: ["prezz", "inflaz", "bollett", "carovit", "caro ", "costo della vita", "carburant", "spesa"], gv: (r) => /inflazione/i.test(r.ind), ind: ["inflazione", "fiducia_consumatori"], tema: "prezzi" },
-    { id: "conti", t: "Debito e conti pubblici", ic: "landmark", k: ["debit", "deficit", "conti", "spread", "btp", "bilanc", "manovr", "tass", "fisc", "pression", "interess"], gv: (r) => r.amb === "conti" || /spread/i.test(r.ind), ind: ["debito_trimestrale", "deficit_annuo", "interessi", "spread"], tema: "conti" },
-    { id: "crescita", t: "Crescita e imprese", ic: "trending-up", k: ["cresc", "pil", "economi", "produtt", "impres", "industri", "investiment", "svilupp"], gv: (r) => r.amb === "crescita", ind: ["pil_trimestrale", "produzione_industriale"], tema: "crescita" },
-    { id: "giovani", t: "Giovani", ic: "graduation-cap", k: ["giovan", "neet", "ragazz", "under 30", "fuga dei cervelli"], gv: (r) => /giovanile|emigrazione/i.test(r.ind), ind: ["disoccupazione_giovani", "neet"], tema: "giovani" },
-    { id: "societa", t: "Povertà, famiglie ed emigrazione", ic: "users", k: ["povert", "famigl", "nascit", "natalit", "figli", "emigra", "disugual"], gv: (r) => r.amb === "società", ind: ["fecondita"], tema: "famiglie" },
-  ];
+  const ARGOMENTI = (((D.parere || {}).argomenti) || []).map((a) => {
+    const g = a.governi || {}, nomi = (g.nomi || []).map((x) => x.toLowerCase());
+    return { ...a, t: a.titolo, ic: a.icona, k: a.parole || [], ind: a.indicatori || [], serie: a.serie || [], incroci: a.incroci || [],
+      gv: (r) => (g.ambiti || []).includes(r.amb) || nomi.some((x) => r.ind.toLowerCase().includes(x)) };
+  });
   const normTesto = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ");
   const PAROLE_VUOTE = new Set("come andato andata andati governo governi oggi tema temi sulla sullo sulle sugli sull della delle dello degli dell nella nelle cosa cose quanto quanta perche fatto fatta stato stata stati sono parere giudizio attuale questo questa quello quella anni anno meloni italia italiano italiana".split(" "));
-  const SINONIMI = { messina: ["messina", "stretto"], stretto: ["stretto", "messina"], occupazione: ["occupa", "lavor"], sanita: ["sanit", "salute", "ospedal"], scuola: ["scuol", "istruzion"], casa: ["casa", "affitt", "abitat"], migranti: ["migra", "immigra"], immigrazione: ["immigra", "migra"], pensioni: ["pension"], giustizia: ["giustizi", "tribunal", "process"] };
+  const SINONIMI = { messina: ["messina", "stretto"], stretto: ["stretto", "messina"], occupazione: ["occupa", "lavor"], sanita: ["sanit", "salute", "ospedal"], scuola: ["scuol", "istruzion"], casa: ["casa", "affitt", "abitat"], migranti: ["migra", "immigra"], immigrazione: ["immigra", "migra"], pensioni: ["pension"], giustizia: ["giustizi", "tribunal", "process"], ferrovie: ["ferrovi", "treni", "treno", "rfi", "pendolar"], treni: ["treni", "treno", "ferrovi", "pendolar"], ponti: ["ponti", "viadott", "opere pubbliche"] };
   function parere(params) {
     const q = (params.get("q") || "").trim().slice(0, 160);
     const A = ARGOMENTI.find((x) => x.id === params.get("t")) || (q ? ARGOMENTI.find((x) => x.k.some((k) => (" " + normTesto(q) + " ").includes(k))) : null);
@@ -2444,16 +2441,21 @@
     // ricerca libera negli atti dell'Osservatorio, nelle notizie e nelle proposte
     const parole = normTesto(q).split(" ").filter((w) => w.length >= 4 && !PAROLE_VUOTE.has(w));
     const gruppi = parole.map((w) => (SINONIMI[w] || [w.length > 6 ? w.slice(0, w.length - 2) : w]));
-    const punteggio = (testo) => { const t = normTesto(testo); return gruppi.filter((g) => g.some((x) => t.includes(x))).length; };
+    const punteggio = (testo) => { const t = " " + normTesto(testo); return gruppi.filter((g) => g.some((x) => t.includes(" " + x))).length; };
     const soglia = gruppi.length <= 2 ? gruppi.length : Math.ceil(gruppi.length * 0.6);
-    const volte = (testo) => { const t = normTesto(testo); return gruppi.flat().reduce((n, x) => n + t.split(x).length - 1, 0); };
+    const volte = (testo) => { const t = " " + normTesto(testo); return gruppi.flat().reduce((n, x) => n + t.split(" " + x).length - 1, 0); };
     const trova = (lista, testo) => gruppi.length ? lista.map((x) => [x, punteggio(testo(x)), volte(testo(x))]).filter(([, s]) => s >= soglia).sort((a, b) => b[1] - a[1] || b[2] - a[2]).map(([x]) => x) : [];
     const ATTI = (D.osservatorio || {}).atti || [], NN = ((D.notizie || {}).notizie) || [];
     const perArg = (testo) => A && A.k.some((k) => (" " + normTesto(testo) + " ").includes(k));
     const atti = [...new Set([...trova(ATTI, (a) => a.titolo + " " + a.in_breve), ...ATTI.filter((a) => perArg(a.titolo + " " + a.in_breve))])].slice(0, 5);
+    const CAT = ((D.fonti || {}).serie) || [];
+    const testoSerie = (x) => [x.nome.replace(/^[0-9a-z]+_/, "").replace(/_/g, " "), x.fonte, x.nota].join(" ");
+    const serie = [...new Set([...(A ? A.serie.map((n) => CAT.find((x) => x.nome === n)).filter(Boolean) : []), ...trova(CAT, testoSerie)])].slice(0, 8);
+    const cifre = A && A.cifre ? { s: CAT.find((x) => x.nome === A.cifre.serie), arg: A.cifre.argomento } : null;
+    const incroci = A ? A.incroci.map((c) => ({ ...c, s: CAT.find((x) => x.nome === c.serie) })).filter((c) => c.s) : [];
     const tm = A ? (((D.temi || {}).temi) || []).find((t) => t.id === A.tema) : null;
     const notizie = [...new Set([...(tm ? (tm.notizie || []).map((x) => NN.find((n) => n.id === x)).filter(Boolean) : []), ...trova(NN, (n) => n.titolo + " " + n.in_breve)])].slice(0, 4);
-    const proposte = [...new Set([...(tm ? (tm.proposte || []).map(proposta).filter(Boolean) : []), ...trova(D.proposte, (p) => p.titolo + " " + (p.scheda || ""))])].slice(0, 4);
+    const proposte = [...new Set([...trova(D.proposte, (p) => p.titolo + " " + (p.scheda || "")).slice(0, 2), ...(tm ? (tm.proposte || []).map(proposta).filter(Boolean) : [])])].slice(0, 4);
     // confronto con i governi precedenti (stessi dati di #/dati/governi)
     const R = GV.righe || [], ult = R.length ? R[R.length - 1].u : null;
     const righe = A && ult ? R.filter((r) => r.u === ult && r.v === "base" && A.gv(r)) : [];
@@ -2466,15 +2468,17 @@
     const recenti = ind.filter((i) => i.delta12 != null && i.meglio).map((i) => { const meglio = i.meglio === "giu" ? i.delta12 < 0 : i.delta12 > 0; return { i, meglio, fermo: Math.abs(i.delta12) < 0.05 }; });
     const fmt = (x, um) => x == null ? "—" : `${nf(x, Math.abs(x) >= 100 ? 0 : 1)}${um && um.startsWith("%") ? "%" : um === "punti" ? " punti" : um === "migliaia" ? " mila" : ""}`;
     let sogg = q.replace(/[?!.]+$/, "").trim(), prima;
-    do { prima = sogg; sogg = sogg.replace(/^(e|ma|invece|allora|come|com'è|com’è|cosa|che cosa|è|e'|andat[oaie]|ha fatto|il governo|governo|di oggi|attuale|sul|sulla|sullo|sui|sulle|su|tema|argomento|il|la|lo|di|del|della|dello)\s+/i, "").trim(); } while (sogg !== prima);
+    do { prima = sogg; sogg = sogg.replace(/^(e|ma|invece|allora|come|com'è|com’è|cosa|che cosa|è|e'|andat[oaie]|ha fatto|il governo|governo|di oggi|attuale|sul|sulla|sullo|sui|sulle|su|tema|argomento|il|la|lo|di|del|della|dello|con|col|coi|le|i|gli|per|nei|nelle|negli|nel)\s+/i, "").trim(); } while (sogg !== prima);
     const titoloDom = A ? A.t.toLowerCase() : `«${sogg || q}»`;
     const haDati = c.n > 0 || recenti.length > 0;
+    const haSerie = serie.length > 0 || incroci.length > 0 || !!(cifre && cifre.s);
     const verdetto = haDati ? `<div class="verdetto parere-verdetto"><p class="etichetta">Il parere in breve, con i dati</p>
         ${c.n ? `<p class="chips">${chip(esito(c.med))}</p><p>Su ${A.t.toLowerCase()} il ${esc(nomeG)} (anni contati ${esc(anni)}), confrontato con gli altri ${(righe[0] || {}).n - 1 || ""} governi dal 1979 ${c.n === 1 ? `sull'unico indicatore misurato è <strong>${c.alto ? "nel primo terzo" : c.medio ? "nel terzo centrale" : "nell'ultimo terzo"}</strong>.` : `sugli stessi ${c.n} indicatori, è <strong>nel primo terzo in ${c.alto || "nessuno"}</strong>, nel terzo centrale in ${c.medio || "nessuno"} e <strong>nell'ultimo terzo in ${c.basso || "nessuno"}</strong>.`}${cr.n && esito(cr.med)[2] !== esito(c.med)[2] ? ` Se si conta che le scelte di un governo pesano un anno dopo, il quadro cambia: ${esc(esito(cr.med)[2].toLowerCase())}.` : cr.n ? " Il quadro non cambia se si conta che le scelte pesano un anno dopo." : ""}</p>` : ""}
         ${recenti.length ? `<p>Negli ultimi 12 mesi: ${recenti.map((x) => `${esc((([n]) => n.charAt(0).toLowerCase() + n.slice(1))([x.i.nome.replace(/ \(.*\)$/, "")]))} ${x.fermo ? "stabile" : x.meglio ? "in miglioramento" : "in peggioramento"} (${x.i.delta12 > 0 ? "+" : ""}${nf(x.i.delta12, 1)}${/^%/.test(x.i.unita || "") ? " punti" : x.i.unita === "pb" || /punti base/.test(x.i.unita || "") ? " punti base" : ""}, ultimo dato ${esc(periodoBreve(x.i.periodo))})`).join("; ")}.</p>` : ""}
         <p class="nota">È un parere sui risultati, non sulle intenzioni: i numeri dipendono anche dall'economia europea, dai prezzi dell'energia e dalle scelte dei governi precedenti. Nessun partito, nessun favoritismo: lo stesso metro vale per tutti i governi.</p></div>`
-      : `<div class="avviso info"><div class="avviso-titolo">${icona("info")}Su questo tema non diamo un parere</div><p>Non abbiamo ancora indicatori misurati sul tema ${esc(titoloDom)}: un parere senza dati sarebbe solo un'opinione. Qui sotto trovi che cosa c'è già nel sito${atti.length + notizie.length + proposte.length ? "" : " (per ora niente)"}; puoi chiedere un approfondimento al governo ombra.</p><p><a class="btn s" href="${esc(linkConsiglio())}" target="_blank" rel="noopener">Chiedi un approfondimento<span class="vh"> (si apre in una nuova scheda)</span></a></p></div>`;
-    return `${testa}<h1>Com'è andato il governo di oggi su ${esc(titoloDom)}?</h1>
+      : haSerie ? `<div class="avviso info"><div class="avviso-titolo">${icona("info")}Qui non diamo ancora un giudizio in breve</div><p>Su ${esc(titoloDom)} ci sono dati ufficiali già scaricati, che trovi qui sotto, ma non ancora un confronto con i governi precedenti costruito con lo stesso metro: un giudizio senza quel confronto sarebbe solo un'opinione.</p></div>`
+      : `<div class="avviso info"><div class="avviso-titolo">${icona("download")}Su questo argomento non abbiamo ancora scaricato dati</div><p>Ogni argomento della politica deve poggiare su dati ufficiali scaricati da uno script ripetibile. Su ${esc(titoloDom)} non ne abbiamo ancora: chiedili e il livello AI cerca le fonti ufficiali e indipendenti, scrive lo script e li aggiunge al sito dopo un controllo.</p><p><a class="btn s" href="${esc(linkDati(sogg || q))}" target="_blank" rel="noopener">${icona("download")}Chiedi di scaricare i dati<span class="vh"> (si apre in una nuova scheda)</span></a></p></div>`;
+    return `${testa}<h1>${A ? `${esc(A.t)}: com'è andato il governo di oggi?` : `Com'è andato il governo di oggi su ${esc(titoloDom)}?`}</h1>
       ${modulo}<div class="parere-chip" role="group" aria-label="Altri temi">${chipArg}</div>
       ${verdetto}
       ${righe.length ? `<section class="sezione" aria-labelledby="pr-gov"><div class="sezione-testa"><h2 id="pr-gov">Indicatore per indicatore</h2><a href="#/dati/governi?g=${esc(ult)}">Tutti gli indicatori del governo</a></div>
@@ -2483,12 +2487,37 @@
         <tbody>${righe.map((r) => `<tr><td class="principale" data-etichetta="Indicatore">${esc(r.ind)}<small>${esc(r.verso)}</small></td><td class="num" data-etichetta="Italia">${fmt(r.it, r.um)}</td><td class="num" data-etichetta="Vicini">${r.vic != null ? fmt(r.vic, r.um) : "solo dato italiano"}</td><td class="num" data-etichetta="Posto">${r.rango != null ? `${r.rango}° su ${r.n}` : "—"}</td><td data-etichetta="Lettura">${conVerso(r) ? chip(pos(r) >= 66.7 ? ["favorevole", "circle-check", "primo terzo"] : pos(r) >= 33.3 ? ["attenzione", "minus", "terzo centrale"] : ["alto", "triangle-alert", "ultimo terzo"]) : chip(["neutro", "info", "solo descrittivo"])}</td></tr>`).join("")}</tbody></table></div>
         <p class="nota">Hai sentito un confronto e non sai se è giusto? <a href="#/dati/verifica?g=${esc(ult)}">Verificalo indicatore per indicatore</a>.</p></section>` : ""}
       ${ind.length ? `<section class="sezione" aria-labelledby="pr-oggi"><h2 id="pr-oggi">I dati di oggi</h2><div class="indicatori">${ind.map(cardIndicatore).join("")}</div></section>` : ""}
+      ${cifre && cifre.s ? `<section class="sezione" aria-labelledby="pr-cifre"><h2 id="pr-cifre">I fatti, con le fonti</h2><p class="nota" style="margin-top:-8px">Cifre lette da documenti ufficiali, ognuna con la fonte e con chi la produce: chi governa, il Parlamento, un ente indipendente o internazionale.</p><div class="pr-serie">${serieScheda(cifre.s, "Le cifre principali", "", { aperta: true, filtro: cifre.arg })}</div></section>` : ""}
+      ${incroci.length ? `<section class="sezione" aria-labelledby="pr-incroci"><h2 id="pr-incroci">Controlli incrociati</h2><p class="nota" style="margin-top:-8px">La stessa misura data da chi governa e da chi controlla. Se i numeri non tornano, lo diciamo.</p><div class="pr-serie">${incroci.map((x) => serieScheda(x.s, `Controllo incrociato: ${x.cosa}`, `${x.governo} contro ${x.indipendente}`)).join("")}</div></section>` : ""}
+      ${serie.length ? `<section class="sezione" aria-labelledby="pr-serie"><div class="sezione-testa"><h2 id="pr-serie">Dati ufficiali scaricati</h2><a href="#/dati/fonti">Tutte le ${CAT.length} serie</a></div><p class="nota" style="margin-top:-8px">Serie che il sistema scarica da solo dalle fonti ufficiali, con la data dell'ultimo scarico. Apri una serie per vedere i numeri.</p><div class="pr-serie">${serie.map((x) => serieScheda(x)).join("")}</div></section>` : ""}
       ${atti.length ? `<section class="sezione" aria-labelledby="pr-atti"><div class="sezione-testa"><h2 id="pr-atti">Che cosa sta facendo il governo</h2><a href="#/osservatorio">Tutti gli atti commentati</a></div><p class="nota" style="margin-top:-8px">Atti del Governo in carica letti con il nostro metro: fatti, chi ci guadagna, chi paga.</p>
         <ul class="nt-lista">${atti.map((a) => `<li><a class="card" href="#/osservatorio/${esc(a.id)}"><span class="nt-ic">${icona("file-text")}</span><span><strong>${esc(a.titolo)}</strong><span class="nota">${esc(a.in_breve || "")}</span></span></a></li>`).join("")}</ul></section>` : ""}
       ${notizie.length ? `<section class="sezione" aria-labelledby="pr-notizie"><h2 id="pr-notizie">Notizie verificate</h2><ul class="nt-lista">${notizie.map((n) => `<li><a class="card" href="#/notizie/${esc(n.id)}"><span class="nt-ic">${icona("newspaper")}</span><span><strong>«${esc(n.titolo)}»</strong><span class="chips">${chipGiudizio(n.giudizio)}</span></span></a></li>`).join("")}</ul></section>` : ""}
       ${proposte.length ? `<section class="sezione" aria-labelledby="pr-proposte"><h2 id="pr-proposte">Che cosa faremmo noi</h2><div class="proposte-lista">${proposte.map((p) => cardProposta(p)).join("")}</div></section>` : ""}
       ${haDati ? `<div class="avviso info sezione"><div class="avviso-titolo">${icona("message-circle-question")}Vuoi un'analisi più a fondo?</div><p>Il governo ombra può esaminare la tua domanda con esperti, ministri e opposizione leale, e lascia un verbale pubblico. <a href="${esc(linkConsiglio())}" target="_blank" rel="noopener">Chiedi un approfondimento<span class="vh"> (si apre in una nuova scheda)</span></a></p></div>` : ""}
       ${parereMetodo()}`;
+  }
+  const linkDati = (tema) => `${repo}/issues/new?template=dati.yml&title=${encodeURIComponent("[Dati] " + tema)}`;
+  const nomeSerie = (n) => { const t = n.replace(/^[0-9]+[a-z]?_/, "").replace(/_/g, " "); return t.charAt(0).toUpperCase() + t.slice(1); };
+  const serieScheda = (x, titolo, sotto, o = {}) => `<details class="card pr-s" data-csv="${esc(x.file)}"${o.filtro ? ` data-filtro="${esc(o.filtro)}"` : ""}${o.aperta ? " open" : ""}><summary><strong>${esc(titolo || nomeSerie(x.nome))}</strong><span class="nota">${esc(sotto || x.fonte)}${x.scaricato ? ` · scaricata il ${esc(dataBreve(x.scaricato))}` : ""}</span></summary><div class="pr-csv nota">Caricamento dei numeri…</div><p class="nota">${x.nota ? esc(x.nota) + " · " : ""}${x.url && x.url.startsWith("http") ? ext(x.url, "fonte") + " · " : ""}${ext(repo + "/blob/main/" + x.file, "file completo")}</p></details>`;
+  function caricaCsv(d) {
+    if (d.dataset.pronto) return;
+    d.dataset.pronto = "1"; const box = $(".pr-csv", d);
+    fetch(repo.replace("https://github.com/", "https://raw.githubusercontent.com/") + "/main/" + d.dataset.csv).then((r) => r.ok ? r.text() : Promise.reject(r.status))
+      .then((t) => { box.classList.remove("nota"); box.innerHTML = csvTabella(t, d.dataset.filtro); }).catch(() => { box.textContent = "I numeri non si caricano adesso: apri il file completo."; });
+  }
+  function csvTabella(testo, filtro) {
+    const righe = testo.trim().split(/\r?\n/).map((l) => { const c = []; let v = "", q = false; for (const ch of l) { if (ch === '"') q = !q; else if (ch === "," && !q) { c.push(v); v = ""; } else v += ch; } c.push(v); return c; });
+    let [testa, ...dati] = righe;
+    let via = -1;
+    if (filtro) { via = testa.findIndex((_, k) => dati.some((r) => r[k] === filtro)); if (via >= 0) dati = dati.filter((r) => r[via] === filtro); }
+    const iGeo = testa.findIndex((h) => /^(geo|paese|country)$/i.test(h)), iT = testa.findIndex((h) => /^(time|anno|periodo|year)$/i.test(h));
+    if (iGeo >= 0 && dati.some((r) => /^(IT|Italia)$/.test(r[iGeo]))) dati = dati.filter((r) => /^(IT|Italia)$/.test(r[iGeo]));
+    if (iT >= 0) dati = dati.sort((a, b) => String(a[iT]).localeCompare(String(b[iT]))).slice(-12);
+    else dati = dati.slice(0, 12);
+    const tieni = testa.map((_, k) => k).filter((k) => k !== via && !/^(flag|freq|verificata_il)$/i.test(testa[k]) && (dati.length < 2 || new Set(dati.map((r) => r[k])).size > 1 || k === iGeo || k === iT || /^(chi_la_produce|fonte|cifra|valore)$/i.test(testa[k])));
+    const num = (v) => /^https?:\/\//.test(v) ? ext(v, "apri") : /^-?\d+(\.\d+)?$/.test(v) ? nf(+v, Math.abs(+v) >= 100 || Number.isInteger(+v) && !String(v).includes(".") ? 0 : (String(v).split(".")[1] || "").length > 1 ? 2 : 1) : esc(v);
+    return `<div class="tabella-scorre"><table class="tabella"><thead><tr>${tieni.map((k) => `<th>${esc(testa[k].replace(/_/g, " "))}</th>`).join("")}</tr></thead><tbody>${dati.map((r) => `<tr>${tieni.map((k) => `<td>${num(r[k] || "")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${iGeo >= 0 ? "" : ""}`;
   }
   const parereMetodo = () => `<details class="sezione"><summary>Come costruiamo il parere</summary><div class="testo-lettura"><p>Non c'è un'AI che scrive in diretta: la risposta mette insieme solo dati già pubblicati e controllati nel sito. Il confronto con i governi dal 1979 è quello di <a href="#/dati/governi">Governi a confronto</a>: serie ufficiali (Eurostat, Istat, OCSE), stessi indicatori per tutti, sempre misurati rispetto a Francia, Germania e Spagna, per togliere gli shock che colpiscono tutta l'Europa. Il «parere in breve» è la mediana delle posizioni: primo terzo, terzo centrale o ultimo terzo. Se un tema non ha indicatori misurati, non diamo un parere.</p></div></details>`;
 
@@ -2910,6 +2939,7 @@
     if ($("#f-corpo")) { ["#f-cerca", "#f-tema", "#f-classe", "#f-incluse"].forEach((s) => $(s).addEventListener("input", aggiornaElenco)); aggiornaElenco(); }
     if ($("#c-corpo")) { const filtra = () => { const t = $("#c-cerca").value.toLowerCase(), f = $("#c-fondo").value, l = $("#c-livello").value; $$("#c-corpo tr").forEach((tr) => { tr.hidden = (t && !tr.dataset.testo.includes(t)) || (f && tr.dataset.fondo !== f) || (l && tr.dataset.livello !== l); }); }; ["#c-cerca", "#c-fondo", "#c-livello"].forEach((s) => $(s).addEventListener("input", filtra)); }
     if ($("#pp-app")) montaProponi();
+    $$("details[open][data-csv]", main).forEach(caricaCsv);
     if ($("#parere-form")) $("#parere-form").addEventListener("submit", (e) => { e.preventDefault(); const v = $("#parere-q").value.trim(); location.hash = "#/parere" + (v ? "?q=" + encodeURIComponent(v) : ""); });
     if ($("#st-dec")) montaStoria();
     if ($("#vf-per")) montaVerifica();
@@ -2937,6 +2967,7 @@
   main.addEventListener("toggle", (e) => {
     const d = e.target;
     if (!(d instanceof HTMLDetailsElement) || !d.open) return;
+    if (d.dataset.csv) { caricaCsv(d); return; }
     const corpo = $(":scope > .corpo", d);
     if (!corpo || corpo.dataset.pronto || !corpo.classList.contains("md")) return;
     if (d.dataset.md === "scheda") { const p = proposta(decodeURIComponent(location.hash.split(/[/?]/)[2] || "")); corpo.innerHTML = md((p.scheda || "").replace(/^## .*\n/, "")); }

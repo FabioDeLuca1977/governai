@@ -1269,3 +1269,8 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .parere-verdetto p{margin:8px 0}
 .parere-home>div{min-width:0}
 @media (max-width:599px){.parere-home{padding:18px 16px}.parere-riga .btn{padding-left:14px;padding-right:14px}}
+.pr-serie{display:grid;gap:10px}
+.pr-s summary{cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.pr-s summary strong{font-size:17px}
+.pr-s[open] summary{margin-bottom:10px}
+.pr-s .tabella{font-size:14px}

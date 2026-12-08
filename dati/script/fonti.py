@@ -110,7 +110,11 @@ def scarica(url: str, nome: str) -> Path:
     RAW.mkdir(parents=True, exist_ok=True)
     dest = RAW / nome
     try:
-        dest.write_bytes(_get(url).content)
+        corpo = _get(url).content
+        # un sito in manutenzione risponde 200 con una pagina HTML: non deve prendere il posto dei dati
+        if not nome.lower().endswith((".htm", ".html")) and corpo.lstrip()[:15].lower().startswith((b"<!doctype html", b"<html")):
+            raise requests.RequestException(f"{url} ha restituito una pagina HTML invece di un file di dati")
+        dest.write_bytes(corpo)
     except requests.RequestException as e:
         if not dest.exists():
             raise

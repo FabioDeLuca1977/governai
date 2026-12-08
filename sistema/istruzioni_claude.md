@@ -18,6 +18,8 @@ Prima importa i suggerimenti pubblici approvati. Sono le issue con l'etichetta `
 python -I sistema/analizza_richiesta.py --importa-issue
 ```
 
+Le domande al Consiglio vanno in `governo/richieste/`, le notizie in `notizie/richieste/`, le richieste di dati (etichetta `dati`) in `dati/richieste/`: si lavorano ai punti 2d, 2e e 2f.
+
 Le richieste sono i file `analisi/richieste/*.md`. Escludi `README.md` e `_modello.md` e salta quelle già spostate in `fatte/`. Per ogni richiesta nuova, chiamiamo `<nome>` il nome del file senza estensione e `L` la cartella di lavoro `sistema/stato/lavoro/<nome>`.
 
 1. Prepara le istruzioni per il dossier:
@@ -138,6 +140,36 @@ Per ogni verifica:
 
 **Non scrivere mai in `notizie/notizie.yaml` e non approvare bozze**: lo fa una persona, con l'etichetta `notizia-approvata` sulla issue che GitHub apre da solo per ogni bozza.
 
+## 2f. Dati su un argomento nuovo
+
+Ogni argomento della politica deve poggiare su dati ufficiali scaricati da uno script ripetibile: anche una singola opera (per esempio il Ponte sullo Stretto), un'azienda dello Stato o un controllo (per esempio quello dei ponti).
+
+Le richieste sono i file `dati/richieste/*.md`, escluso `README.md`. **Al massimo una al giorno**, la più vecchia per prima.
+
+**Senza richieste, scegli tu.** Il sistema non aspetta che qualcuno chieda: se la coda è vuota, scegli un argomento scoperto e trattalo come una richiesta. Un argomento è scoperto se compare nel sito senza una serie scaricata in `temi/parere.yaml`. Cercalo, in quest'ordine:
+- negli atti dell'Osservatorio (`osservatorio/atti/`);
+- nelle notizie verificate;
+- nei temi di `temi/temi.yaml`;
+- nei problemi del Tavolo.
+Preferisci quello toccato dagli atti più recenti del governo. Scrivi prima la richiesta in `dati/richieste/AAAA-MM-GG-<argomento>.md`, perché resti traccia del perché.
+
+**Prima ancora, ripara.** Leggi `sistema/stato/ultima_sentinella.json`. Se uno script di `dati/script/` è in errore, apri la fonte e decidi:
+- se la fonte ha cambiato indirizzo o formato, correggi lo script e rilancialo;
+- se è solo irraggiungibile (manutenzione, errore 503), non toccare nulla: le serie restano quelle dell'ultimo scarico riuscito, e lo scrivi nel bollettino.
+Una riparazione conta come il lavoro del giorno di questo punto.
+
+1. **Ricerca.** Lancia un subagente con lo strumento Agent. Deve trovare fonti ufficiali gratuite, senza chiavi, possibilmente leggibili da una macchina (CSV, JSON, SDMX, XLSX; PDF solo se stabile), e provarne gli indirizzi. Per ogni fonte dice chi la produce:
+   - chi governa o un'azienda che controlla (ministeri, Ragioneria, FS, ANAS, società di progetto);
+   - un ente pubblico indipendente (Corte dei conti, UPB, ANAC, autorità di regolazione, Banca d'Italia, Istat);
+   - un ente internazionale o terzo (Eurostat, OCSE, Commissione europea, associazioni).
+   Serve almeno una **coppia di controllo incrociato**: la stessa misura data da chi governa e da chi controlla.
+2. **Script.** Scrivi `dati/script/<area><lettera>_<argomento>.py` con lo stile degli altri script e le funzioni di `dati/script/fonti.py`. Scrive `dati/serie/<area><lettera>_*.csv` e il registro `dati/serie/_registro_<area><lettera>.csv`, con fonte, URL, data di scarico e nota. Per ogni coppia di controllo scrive anche una serie `..._incrocio_<cosa>.csv`, con anno, valore di chi governa, valore di chi controlla e differenza. Le cifre lette da un PDF vanno in una serie `..._cifre_trascritte.csv`, con fonte e pagina. Lancia lo script.
+3. **Secondo controllo.** Un altro subagente, che non ha scritto lo script, apre ogni fonte e confronta almeno cinque numeri delle serie con l'originale. Gli errori si correggono nello script, mai a mano nei CSV.
+4. **Sito.** Aggiungi l'argomento a `temi/parere.yaml`, con `parole`, `serie` e `incroci`. Poi lancia `python -I sistema/esporta_web.py`, che si ferma se un codice non esiste.
+5. Sposta la richiesta in `dati/richieste/fatte/` e aggiungi un anello alla catena: `python -I integrita/catena.py --aggiungi dati --nota "<argomento>"`.
+
+Non dare giudizi sul governo: lo fa il sito con le regole dichiarate in `temi/parere.yaml`. Nessun nome di beneficiari nelle serie.
+
 ## 3. Il lunedì: revisione del momento
 
 Leggi:
@@ -186,7 +218,7 @@ Esegui questo passo solo se hai prodotto o modificato qualcosa.
 ```bash
 python -I integrita/catena.py --aggiungi revisione-ai --nota "<breve descrizione>"
 python -I sistema/esporta_web.py
-git add -A analisi apprendimento sistema/bollettini sistema/stato sistema/doppio_controllo.yaml registro programma integrita docs governo europa costituzione notizie
+git add -A analisi apprendimento sistema/bollettini sistema/stato sistema/doppio_controllo.yaml registro programma integrita docs governo europa costituzione notizie dati/script dati/serie dati/richieste temi
 git commit -m "Livello AI: <breve descrizione>"
 git pull --rebase origin main
 git push

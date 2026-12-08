@@ -690,6 +690,7 @@ def main() -> int:
                       "legislazione": leggi(RADICE / "legislazione" / "README.md")},
     }
     dati["temi"] = temi_web(dati)
+    dati["parere"] = parere_web(dati)
     dest = RADICE / "docs" / "data.js"
     dest.parent.mkdir(exist_ok=True)
     dest.write_text("window.GOVERNAI = " + json.dumps(dati, ensure_ascii=False, separators=(",", ":")) + ";\n",
@@ -697,6 +698,38 @@ def main() -> int:
     print(f"docs/data.js: {dest.stat().st_size / 1024:.0f} KB, {len(proposte)} proposte, {len(scen)} scenari, "
           f"{len(ind)} indicatori, {len(boll)} bollettini")
     return 0
+
+
+def parere_web(dati: dict) -> dict:
+    """Argomenti di «Chiedi un parere» (temi/parere.yaml). Ogni codice deve esistere: indicatori, serie scaricate,
+    temi e voci di Governi a confronto. Un argomento senza nessun dato scaricato ferma l'esportazione."""
+    f = RADICE / "temi" / "parere.yaml"
+    if not f.exists():
+        return {}
+    P = yaml.safe_load(leggi(f)) or {}
+    ind = {i["id"] for i in dati.get("indicatori", [])}
+    serie = {x["nome"] for x in (dati.get("fonti") or {}).get("serie", [])}
+    temi = {t["id"] for t in (dati.get("temi") or {}).get("temi", [])}
+    righe = (dati.get("governi") or {}).get("righe", [])
+    ambiti, nomi = {r["amb"] for r in righe}, [r["ind"].lower() for r in righe]
+    errori = []
+    for a in P.get("argomenti", []):
+        i, g = a.get("id"), a.get("governi") or {}
+        errori += [f"{i}: indicatore '{x}' non esiste" for x in a.get("indicatori", []) if x not in ind]
+        errori += [f"{i}: serie '{x}' non scaricata" for x in a.get("serie", []) if x not in serie]
+        errori += [f"{i}: incrocio '{c.get('cosa')}' senza serie scaricata" for c in a.get("incroci", [])
+                   if c.get("serie") not in serie or not (c.get("governo") and c.get("indipendente"))]
+        errori += [f"{i}: tema '{a['tema']}' non esiste" for _ in [0] if a.get("tema") and a["tema"] not in temi]
+        errori += [f"{i}: ambito '{x}' non esiste in Governi a confronto" for x in g.get("ambiti", []) if x not in ambiti]
+        errori += [f"{i}: nessun indicatore di Governi a confronto contiene '{x}'" for x in g.get("nomi", [])
+                   if not any(x.lower() in n for n in nomi)]
+        cf = a.get("cifre") or {}
+        errori += [f"{i}: serie '{cf['serie']}' delle cifre non scaricata" for _ in [0] if cf and cf.get("serie") not in serie]
+        if not (a.get("indicatori") or a.get("serie") or g or cf):
+            errori.append(f"{i}: nessun dato scaricato; prima lo script, poi l'argomento")
+    if errori:
+        raise SystemExit("temi/parere.yaml: " + "; ".join(errori))
+    return P
 
 
 def temi_web(dati: dict) -> dict:

@@ -1,0 +1,90 @@
+# Chiedi un parere sul governo di oggi (#/parere): gli argomenti pronti.
+# Ogni argomento dice dove prendere i dati, non che cosa pensare: il parere si calcola nel sito
+# solo con dati già scaricati dagli script di dati/script e controllati.
+#   parole:     radici di parola (senza accenti) che riconoscono l'argomento in una domanda scritta
+#   governi:    indicatori di «Governi a confronto» (storia/) da usare: ambiti interi o parti del nome
+#   indicatori: indicatori del giorno (sistema/config.yaml)
+#   serie:      serie scaricate (dati/serie/<nome>.csv) da mostrare tra i «dati ufficiali»
+#   incroci:    stessa misura da chi governa e da chi controlla (cosa, governo, indipendente, serie con il confronto)
+#   cifre:      cifre trascritte da documenti ufficiali: serie ..._cifre_trascritte e valore della colonna argomento
+#   tema:       pagina tema collegata (temi/temi.yaml)
+# sistema/esporta_web.py controlla che ogni codice esista e si ferma se uno è sbagliato.
+# Regola: un argomento senza dati scaricati non si aggiunge. Prima lo script, poi l'argomento.
+
+argomenti:
+  - id: lavoro
+    titolo: Occupazione e lavoro
+    icona: briefcase
+    parole: [occupa, lavor, disoccup, impieg, precar, salar, stipend, part time, contratt, posti di lavoro]
+    governi: {ambiti: [lavoro, qualità del lavoro]}
+    indicatori: [disoccupazione, disoccupazione_giovani]
+    tema: lavoro
+
+  - id: prezzi
+    titolo: Prezzi e inflazione
+    icona: shopping-cart
+    parole: [prezz, inflaz, bollett, carovit, costo della vita, carburant]
+    governi: {nomi: [inflazione]}
+    indicatori: [inflazione, fiducia_consumatori]
+    tema: prezzi
+
+  - id: conti
+    titolo: Debito e conti pubblici
+    icona: landmark
+    parole: [debit, deficit, conti pubblici, spread, btp, bilancio dello stato, manovr, tass, fisc, pression fiscale, interessi]
+    governi: {ambiti: [conti], nomi: [spread]}
+    indicatori: [debito_trimestrale, deficit_annuo, interessi, spread]
+    tema: conti
+
+  - id: crescita
+    titolo: Crescita e imprese
+    icona: trending-up
+    parole: [cresc, pil, economi, produtt, impres, industri, investiment, svilupp]
+    governi: {ambiti: [crescita]}
+    indicatori: [pil_trimestrale, produzione_industriale]
+    tema: crescita
+
+  - id: giovani
+    titolo: Giovani
+    icona: graduation-cap
+    parole: [giovan, neet, ragazz, under 30, fuga dei cervelli]
+    governi: {nomi: [giovanile, emigrazione]}
+    indicatori: [disoccupazione_giovani, neet]
+    tema: giovani
+
+  - id: societa
+    titolo: Povertà, famiglie ed emigrazione
+    icona: users
+    parole: [povert, famigl, nascit, natalit, figli, emigra, disugual]
+    governi: {ambiti: [società]}
+    indicatori: [fecondita]
+    tema: famiglie
+
+  # Infrastrutture: non c'è ancora il confronto con i governi precedenti (storia/), quindi niente giudizio in breve.
+  # Si mostrano i dati scaricati da dati/script/04h_ferrovie_ponti_opere.py e i controlli incrociati.
+  - id: ferrovie
+    titolo: Treni e ferrovie
+    icona: train-front
+    parole: [ferrovi, treni, treno, rfi, trenitalia, pendolar, alta velocita, puntualita]
+    serie: [04h_puntualita_rfi, 04h_investimenti_ferrovia_strada_it, 04h_investimenti_trasporti_ue, 04h_passeggeri_treno_ue, 04e_treni_regionali_eta, 04e_rete_ferroviaria_ue]
+    incroci:
+      - cosa: puntualità dei treni
+        governo: RFI, gruppo FS, togliendo i ritardi per cause esterne
+        indipendente: tutti i treni, senza esclusioni (stesso PDF di RFI; manca ancora una misura di un'autorità indipendente)
+        serie: 04h_incrocio_puntualita
+    tema: territori
+
+  - id: ponte
+    titolo: Ponte sullo Stretto di Messina
+    icona: milestone
+    parole: [ponte sullo stretto, stretto di messina, ponte di messina, messina]
+    serie: [04h_ponte_spostamento_fondi]
+    cifre: {serie: 04h_cifre_trascritte, argomento: Ponte sullo Stretto}
+    tema: territori
+
+  - id: ponti
+    titolo: Controllo di ponti e viadotti
+    icona: construction
+    parole: [viadott, controllo dei ponti, ponti, gallerie, ainop, ansfisa, morandi]
+    cifre: {serie: 04h_cifre_trascritte, argomento: Ponti e viadotti}
+    tema: territori
