@@ -23,7 +23,7 @@ indicatori:
 
 # --- Regole di allerta -----------------------------------------------------------
 # condizione su: valore (ultimo dato), delta (variazione sull'osservazione precedente),
-# delta12 (variazione su 12 osservazioni prima, cioè un anno per i mensili).
+# delta12 (variazione sullo stesso periodo di un anno prima: mese, trimestre o anno; vedi pipeline.anno_prima).
 # priorita: misure da privilegiare nel programma del momento; sospendi: misure da escludere finché dura l'allerta;
 # azione: cosa fa il sistema.
 regole:

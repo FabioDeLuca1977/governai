@@ -233,6 +233,9 @@
   }
   const valoreInd = (i) => nf(i.valore, i.id === "fecondita" ? 2 : 1);
   const unitaInd = (i) => ({ "%": "%", "% PIL": "% del PIL", pb: "punti base", indice: "2021 = 100", saldo: "saldo", "": "figli per donna" }[i.unita] ?? i.unita);
+  // avvertenze delle trappole dei numeri (sistema/trappole.py): [[trappola, testo], ...]
+  const TRAPPOLE = D.trappole || [];
+  const trappoleDi = (i) => ((i && i.trappole) || {}).avvertenze || [];
   const nomeInd = (i) => String(i.nome).replace(/\s*\((?:%|% annua|punti base|% PIL[^)]*|2021=100|saldo|figli per donna|% sul trimestre prec\.)\)/, "").replace(/\(HICP, % annua\)/, "(HICP)");
   function badgeInd(i) {
     const f = i.fonte || {};
@@ -2264,6 +2267,8 @@
     const parti = [];
     if (e) parti.push(`<span class="cc-${e[0]}">${icona(e[1])}${esc(e[2])}</span>`);
     if (r.n) parti.push(`${icona("history")}Rivisto ${r.n} ${r.n === 1 ? "volta" : "volte"} dal ${esc(dataBreve(r.dal))}`);
+    const nt = trappoleDi(i).length;
+    if (nt) parti.push(`${icona("triangle-alert")}${nt} ${nt === 1 ? "avvertenza" : "avvertenze"} prima di trarre conclusioni`);
     if (!parti.length) return "";
     return `<p class="controllo-riga">${parti.join(" · ")} · <a href="#/dati/controllo#c-${esc(i.id)}" data-ancora>dettagli</a></p>`;
   }
@@ -2294,6 +2299,9 @@
           <tbody>${p.ed.slice().reverse().map(([per, x]) => { const d = x.oggi - x.prima; return `<tr><td>${esc(periodoBreve(per))}</td><td class="num">${nf(x.prima, 2)}<span class="nota cc-quando">${esc(dataEd(x.prima_edizione))}</span></td><td class="num">${nf(x.oggi, 2)}<span class="nota cc-quando">${x.edizioni} versioni</span></td><td class="num">${d > 0 ? "+" : d < 0 ? "−" : ""}${nf(Math.abs(d), 2)}</td></tr>`; }).join("")}</tbody></table></div>` : ""}
         ${r.n ? `<p class="nota">Nel dato Eurostat usato dal sito, dal ${esc(dataBreve(r.dal))}: ${r.n} valori rivisti (${r.al_rialzo} al rialzo, ${r.al_ribasso} al ribasso). Gli ultimi:</p>
           <ul class="elenco">${r.revisioni.slice(0, 5).map((x) => `<li>${esc(periodoBreve(x.periodo))}: da ${v(x.da)} a ${v(x.a)} <span class="nota">(versione del ${esc(dataBreve(x.versione))})</span></li>`).join("")}</ul>` : `<p class="nota">Nessuna revisione nel dato Eurostat dal ${esc(dataBreve(r.dal || ""))}.</p>`}
+        <h3>4. Prima di trarre conclusioni</h3>
+        ${trappoleDi(i).length ? `<ul class="tp-elenco">${trappoleDi(i).map(([t, y]) => `<li><span class="tp-tag">${esc((TRAPPOLE.find((x) => x.id === t) || {}).titolo || t)}</span> ${esc(y)}</li>`).join("")}</ul>` : `<p class="nota">Nessuna avvertenza: la variazione è chiara, confrontabile e non dipende dal punto di partenza.</p>`}
+        ${(i.trappole || {}).misure && i.trappole.misure.anno_prima ? `<p class="nota">Il confronto «su un anno» usa ${esc(periodoBreve(i.trappole.misure.anno_prima))} contro ${esc(periodoBreve(i.trappole.misure.periodo))}.</p>` : ""}
       </section>`;
     };
     return `${schedeDati("controllo")}
@@ -2304,6 +2312,10 @@
         <div class="card kpi"><p class="etichetta">Valori rivisti</p><p class="numero">${tot}</p><p class="nota">nel dato Eurostat, da quando li conserviamo</p></div>
         <div class="card kpi"><p class="etichetta">Misure indipendenti controllate</p><p class="numero">${L.filter((i) => ((i.controllo.indipendente || {}).ultimo_controllo)).length}<small>su ${L.filter((i) => (i.controllo.indipendente || {}).link).length}</small></p><p class="nota">aggiornate il lunedì</p></div>
       </div>
+      <details class="card sezione tp-lista" id="trappole"><summary><strong>Le trappole dei numeri</strong> · ${TRAPPOLE.length} domande da farsi prima di dire «sale», «scende», «merito» o «colpa»</summary>
+        <p class="nota">Ricavate da Darrell Huff, <em>Mentire con le statistiche</em>, per non cadere noi negli stessi errori. Quelle segnate «ogni giorno» le controlla il sistema su ogni indicatore (punto 4 di ogni scheda qui sotto); le altre sono regole per chi scrive i commenti e le verifiche. Elenco: ${ext(repo + "/blob/main/sistema/trappole.yaml", "sistema/trappole.yaml")}.</p>
+        <ol class="tp-domande">${TRAPPOLE.map((t) => `<li><strong>${esc(t.titolo)}</strong> <span class="tp-tag">${t.controllo === "auto" ? "ogni giorno" : "regola"}</span><br>${esc(t.domanda)}<br><span class="nota">${esc(t.rischio)}${t.dove ? " " + esc(t.dove) : ""}</span></li>`).join("")}</ol>
+      </details>
       <div class="avviso info"><div class="avviso-titolo">${icona("info")}Revisione non vuol dire errore</div><p>Le prime stime escono presto, con informazioni incomplete, e poi vengono corrette quando arrivano i dati pieni. È normale e previsto dalle regole europee. Conta sapere quanto e in che direzione cambiano: per questo le mostriamo. <a href="#/notizie">Verifica le notizie</a> · ${ext(repo + "/blob/main/benchmark/fonti_dati_autorevoli.md", "la nota sulle fonti")}</p></div>
       ${lezioni.length ? `<section class="sezione" aria-labelledby="cc-lezioni"><h2 id="cc-lezioni">Che cosa dicono le revisioni</h2><p class="nota" style="margin-top:-8px">Per questi dati la prima stima tende a cambiare sempre nella stessa direzione: chi la legge deve saperlo.</p><ul class="elenco-punti">${lezioni.map(([i, p]) => `<li><a href="#c-${esc(i.id)}" data-ancora>${esc(nomeInd(i))}</a>: negli ultimi ${p.ed.length} periodi la prima stima è stata rivista ${p.su >= p.giu ? `al rialzo ${p.su}` : `al ribasso ${p.giu}`} volte su ${p.ed.length}, in media di ${p.media > 0 ? "+" : "−"}${nf(Math.abs(p.media), 2)} ${i.unita === "pb" ? "punti base" : i.unita === "indice" ? "punti di indice" : "punti"}.</li>`).join("")}</ul></section>` : ""}
       ${L.map(scheda).join("")}
@@ -2669,7 +2681,8 @@
     const c = conta(righe), cr = conta(rit);
     const esito = (m) => m == null ? null : m >= 66.7 ? ["favorevole", "thumbs-up", "Meglio della maggior parte dei governi"] : m >= 33.3 ? ["attenzione", "minus", "Nella media dei governi"] : ["alto", "thumbs-down", "Peggio della maggior parte dei governi"];
     const ind = A ? A.ind.map((x) => D.indicatori.find((i) => i.id === x)).filter(Boolean) : [];
-    const recenti = ind.filter((i) => i.delta12 != null && i.meglio).map((i) => { const meglio = i.meglio === "giu" ? i.delta12 < 0 : i.delta12 > 0; return { i, meglio, fermo: Math.abs(i.delta12) < 0.05 }; });
+    // variazione sullo stesso periodo di un anno prima (sistema/pipeline.anno_prima) e trappole dei numeri (sistema/trappole.py)
+    const recenti = ind.filter((i) => i.delta12 != null && i.meglio).map((i) => { const meglio = i.meglio === "giu" ? i.delta12 < 0 : i.delta12 > 0; const av = trappoleDi(i); const soglia = ((i.trappole || {}).misure || {}).soglia_rumore || 0.05; return { i, meglio, av, fermo: Math.abs(i.delta12) <= soglia + 1e-9 || av.some(([t, x]) => t === "rumore" && x.includes("«stabile»")) }; });
     const fmt = (x, um) => x == null ? "—" : `${nf(x, Math.abs(x) >= 100 ? 0 : 1)}${um && um.startsWith("%") ? "%" : um === "punti" ? " punti" : um === "migliaia" ? " mila" : ""}`;
     let sogg = q.replace(/[?!.]+$/, "").trim(), prima;
     do { prima = sogg; sogg = sogg.replace(/^(e|ma|invece|allora|come|com'è|com’è|cosa|che cosa|è|e'|andat[oaie]|ha fatto|il governo|governo|di oggi|attuale|sul|sulla|sullo|sui|sulle|su|tema|argomento|il|la|lo|di|del|della|dello|con|col|coi|le|i|gli|per|nei|nelle|negli|nel)\s+/i, "").trim(); } while (sogg !== prima);
@@ -2678,7 +2691,9 @@
     const haSerie = serie.length > 0 || incroci.length > 0 || !!(cifre && cifre.s);
     const verdetto = haDati ? `<div class="verdetto parere-verdetto"><p class="etichetta">Il parere in breve, con i dati</p>
         ${c.n ? `<p class="chips">${chip(esito(c.med))}</p><p>Su ${A.t.toLowerCase()} il ${esc(nomeG)} (anni contati ${esc(anni)}), confrontato con gli altri ${(righe[0] || {}).n - 1 || ""} governi dal 1979 ${c.n === 1 ? `sull'unico indicatore misurato è <strong>${c.alto ? "nel primo terzo" : c.medio ? "nel terzo centrale" : "nell'ultimo terzo"}</strong>.` : `sugli stessi ${c.n} indicatori, è <strong>nel primo terzo in ${c.alto || "nessuno"}</strong>, nel terzo centrale in ${c.medio || "nessuno"} e <strong>nell'ultimo terzo in ${c.basso || "nessuno"}</strong>.`}${cr.n && esito(cr.med)[2] !== esito(c.med)[2] ? ` Se si conta che le scelte di un governo pesano un anno dopo, il quadro cambia: ${esc(esito(cr.med)[2].toLowerCase())}.` : cr.n ? " Il quadro non cambia se si conta che le scelte pesano un anno dopo." : ""}</p>` : ""}
-        ${recenti.length ? `<p>Negli ultimi 12 mesi: ${recenti.map((x) => `${esc((([n]) => n.charAt(0).toLowerCase() + n.slice(1))([x.i.nome.replace(/ \(.*\)$/, "")]))} ${x.fermo ? "stabile" : x.meglio ? "in miglioramento" : "in peggioramento"} (${x.i.delta12 > 0 ? "+" : ""}${nf(x.i.delta12, 1)}${/^%/.test(x.i.unita || "") ? " punti" : x.i.unita === "pb" || /punti base/.test(x.i.unita || "") ? " punti base" : ""}, ultimo dato ${esc(periodoBreve(x.i.periodo))})`).join("; ")}.</p>` : ""}
+        ${recenti.length ? `<p>Rispetto a un anno prima: ${recenti.map((x) => `${esc((([n]) => /^.[A-Z]/.test(n) ? n : n.charAt(0).toLowerCase() + n.slice(1))([x.i.nome.replace(/ \(.*\)$/, "")]))} ${x.fermo ? "stabile" : x.meglio ? "in miglioramento" : "in peggioramento"} (${x.i.delta12 > 0 ? "+" : ""}${nf(x.i.delta12, Math.abs(x.i.delta12) < 0.1 ? 2 : 1)}${/^%/.test(x.i.unita || "") ? " punti" : x.i.unita === "pb" || /punti base/.test(x.i.unita || "") ? " punti base" : ""}, ultimo dato ${esc(periodoBreve(x.i.periodo))}${x.av.some(([t]) => t === "stima" ) && x.i.provvisorio ? ", provvisorio" : ""})${x.fermo ? "" : x.av.some(([t, y]) => t === "confronto" && y.includes("solo italiana")) ? " — come nell'area euro" : x.av.some(([t, y]) => t === "confronto" && y.includes("comune ad altri")) ? " — in parte anche nell'area euro" : x.av.some(([t, y]) => t === "confronto" && y.includes("verso opposto")) ? " — al contrario dell'area euro" : ""}`).join("; ")}.</p>
+          ${(() => { const at = recenti.flatMap((x) => x.av.filter(([t]) => t === "base" || t === "rottura").map(([, y]) => `<li><strong>${esc(nomeInd(x.i))}.</strong> ${esc(y)}</li>`)).slice(0, 4);
+            return at.length ? `<p class="nota" style="margin-bottom:4px">${icona("triangle-alert")}Prima di trarre conclusioni:</p><ul class="tp-elenco nota">${at.join("")}</ul><p class="nota"><a href="#/dati/controllo">Le trappole dei numeri, indicatore per indicatore</a></p>` : ""; })()}` : ""}
         <p class="nota">È un parere sui risultati, non sulle intenzioni: i numeri dipendono anche dall'economia europea, dai prezzi dell'energia e dalle scelte dei governi precedenti. Nessun partito, nessun favoritismo: lo stesso metro vale per tutti i governi.</p></div>`
       : haSerie ? `<div class="avviso info"><div class="avviso-titolo">${icona("info")}Qui non diamo ancora un giudizio in breve</div><p>Su ${esc(titoloDom)} ci sono dati ufficiali già scaricati, che trovi qui sotto, ma non ancora un confronto con i governi precedenti costruito con lo stesso metro: un giudizio senza quel confronto sarebbe solo un'opinione.</p></div>`
       : `<div class="avviso info"><div class="avviso-titolo">${icona("download")}Su questo argomento non abbiamo ancora scaricato dati</div><p>Ogni argomento della politica deve poggiare su dati ufficiali scaricati da uno script ripetibile. Su ${esc(titoloDom)} non ne abbiamo ancora: chiedili e il livello AI cerca le fonti ufficiali e indipendenti, scrive lo script e li aggiunge al sito dopo un controllo.</p><p><a class="btn s" href="${esc(linkDati(sogg || q))}" target="_blank" rel="noopener">${icona("download")}Chiedi di scaricare i dati<span class="vh"> (si apre in una nuova scheda)</span></a></p></div>`;

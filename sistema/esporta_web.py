@@ -27,6 +27,7 @@ sys.path.insert(0, str(RADICE / "integrita"))
 import catena  # noqa: E402
 import decidi  # noqa: E402
 import pipeline  # noqa: E402
+import trappole  # noqa: E402  (le trappole dei numeri: avvertenze accanto a ogni indicatore)
 
 AREE = {"01": "Economia, Imprese, Turismo", "02": "Lavoro, Welfare, Famiglia", "03": "Ambiente, Energia, Agricoltura",
         "04": "Infrastrutture e Territori", "05": "Istruzione, Ricerca, Cultura", "06": "Salute",
@@ -627,7 +628,10 @@ def main() -> int:
     cat_fonti = catalogo_fonti()
     registro = {x["nome"]: x for x in cat_fonti["serie"]}
     dc = json.loads(leggi(QUI / "stato" / "doppio_controllo.json") or "{}")
+    avvertenze = trappole.controlla(conf, dc)
     for i, cfg in zip(ind, conf.get("indicatori", [])):
+        if cfg["id"] in avvertenze:
+            i["trappole"] = avvertenze[cfg["id"]]
         c = (dc.get("indicatori") or {}).get(i.get("id"))
         if c:
             i["controllo"] = {**c, "aggiornato": dc.get("aggiornato")}
@@ -680,6 +684,8 @@ def main() -> int:
         "storia": storia(),
         "chi_paga": chi_paga(),
         "tassazione": tassazione(),
+        "trappole": [{k: t.get(k) for k in ("id", "titolo", "domanda", "rischio", "controllo", "dove")}
+                     for t in trappole.leggi_regole()["trappole"]],
         "governi": governi(),
         "quattro_domande": {k: v for f in sorted((RADICE / "programma").glob("quattro_domande_*.yaml"))
                             for k, v in ((yaml.safe_load(leggi(f)) or {}).get("proposte") or {}).items()},

@@ -152,7 +152,7 @@
   "periodo": "2025",
   "valore": 136.7,
   "delta": 2.4,
-  "delta12": null,
+  "delta12": 2.4,
   "provvisorio": false,
   "stato": "ok"
  },
@@ -167,7 +167,7 @@
   "periodo": "2025",
   "valore": -3.1,
   "delta": 0.3,
-  "delta12": null,
+  "delta12": 0.3,
   "provvisorio": false,
   "stato": "ok"
  },
@@ -182,7 +182,7 @@
   "periodo": "2025",
   "valore": 3.8,
   "delta": -0.1,
-  "delta12": null,
+  "delta12": -0.1,
   "provvisorio": false,
   "stato": "ok"
  },
@@ -198,7 +198,7 @@
   "periodo": "2025",
   "valore": 13.3,
   "delta": -1.9,
-  "delta12": null,
+  "delta12": -1.9,
   "provvisorio": false,
   "stato": "ok"
  },
@@ -213,7 +213,7 @@
   "periodo": "2024",
   "valore": 1.18,
   "delta": -0.03,
-  "delta12": null,
+  "delta12": -0.03,
   "provvisorio": false,
   "stato": "ok"
  }

@@ -1,0 +1,181 @@
+# Le trappole dei numeri: che cosa il sistema deve controllare prima di trarre una conclusione.
+#
+# Ricavate, in chiave difensiva, da Darrell Huff, «Mentire con le statistiche» (1954; ed. it. Monti&Ambrosini 2007,
+# a cura di G. Livraghi e R. Puglisi). Il libro insegna a riconoscere gli inganni; qui serve a non cadere noi
+# negli stessi errori, anche senza volerlo, quando leggiamo un indicatore o giudichiamo un governo.
+#
+# Ogni trappola dice:
+#   domanda:   la «seconda occhiata» da dare al numero
+#   rischio:   come potrebbe ingannare GovernAI (o chi legge il sito)
+#   controllo: chi la controlla e dove.  auto = sistema/trappole.py ogni giorno;  regola = vale per chi scrive
+#              (osservatorio, verifica delle notizie, governo ombra) ed è controllata nelle revisioni.
+#
+# sistema/trappole.py usa questo file: le trappole con «auto» hanno un controllo con lo stesso id.
+# Le avvertenze escono sul sito accanto a ogni indicatore (#/dati/controllo) e in «Chiedi un parere».
+
+trappole:
+  - id: rumore
+    titolo: Una variazione più piccola dell'errore
+    capitolo: "Molto rumore per (quasi) niente"
+    domanda: La variazione è più grande delle correzioni che il dato riceve di solito e delle sue oscillazioni normali?
+    rischio: Chiamare «aumento» o «calo» un movimento che sta dentro gli arrotondamenti, le revisioni o l'errore del campione.
+    controllo: auto
+
+  - id: base
+    titolo: Il punto di partenza scelto
+    capitolo: "Cosa manca? La base"
+    domanda: Un anno fa il dato era a un livello insolito, molto alto o molto basso?
+    rischio: Un confronto che parte da un punto anomalo (un crollo, un picco) mostra un «rimbalzo» o una «discesa» che dipende dalla base, non da ciò che è successo dopo.
+    controllo: auto
+
+  - id: rottura
+    titolo: Il dato ha cambiato definizione
+    capitolo: "Qualcuno ha cambiato argomento?"
+    domanda: Nel periodo confrontato la fonte ha cambiato metodo, definizione o campione (rottura di serie)?
+    rischio: Confrontare due numeri che misurano cose diverse e leggere la differenza come un fatto.
+    controllo: auto
+
+  - id: stima
+    titolo: Prima stima, non dato definitivo
+    capitolo: "Come fa a saperlo?"
+    domanda: L'ultimo valore è provvisorio o stimato dalla fonte?
+    rischio: Trarre una conclusione da un numero che sarà corretto, a volte sempre nella stessa direzione.
+    controllo: auto
+
+  - id: confronto
+    titolo: Il confronto con gli altri Paesi
+    capitolo: "Cosa manca? Il confronto"
+    domanda: Negli altri Paesi europei il dato si è mosso nello stesso modo?
+    rischio: Attribuire al governo italiano, nel bene o nel male, un cambiamento che è avvenuto ovunque (prezzi dell'energia, tassi BCE, crisi mondiali).
+    controllo: auto
+
+  - id: post_hoc
+    titolo: Dopo non vuol dire a causa di
+    capitolo: "Post hoc ritorna"
+    domanda: Ci sono prove che la misura abbia causato il cambiamento, o è solo successo dopo?
+    rischio: Dare merito o colpa a una legge per ciò che è accaduto dopo, senza tempi di effetto, gruppo di confronto o valutazione.
+    controllo: regola
+    dove: "Governi a confronto mostra due versioni (anni del mandato e anni spostati di uno) e il confronto con Francia, Germania e Spagna; i commenti dell'osservatorio separano i fatti dal giudizio (osservatorio/metodo.md, regola 10)."
+
+  - id: media
+    titolo: Quale media?
+    capitolo: "La media ben scelta"
+    domanda: È una media aritmetica, una mediana o un caso tipo? Quanto sono diversi i casi tra loro?
+    rischio: Una media alzata da pochi valori molto alti descrive una persona che non esiste; una «famiglia tipo» non è la famiglia di chi legge.
+    controllo: regola
+    dove: "Quanto resta in tasca mostra i casi tipo per livelli di reddito e città per città, non una media nazionale sola; le addizionali medie sono dichiarate come tali."
+
+  - id: percentuali
+    titolo: Percentuali senza numeri assoluti (e viceversa)
+    capitolo: "Cosa manca? Le cifre assolute"
+    domanda: Quanti sono in numeri? Su quale totale? Il totale (popolazione, PIL) è cambiato?
+    rischio: «+50%» su 2 casi, o «più morti» con una popolazione più grande; un rapporto al PIL che scende perché sale il PIL, non perché scende il debito.
+    controllo: auto
+    dove: "Le avvertenze sulla natura di ogni indicatore (sotto, «indicatori») dicono quando il numero è un rapporto o un indice."
+
+  - id: campione
+    titolo: Chi è stato contato
+    capitolo: "Il campione con la distorsione incorporata"
+    domanda: Il dato viene da un'indagine a campione, da registri amministrativi o da risposte volontarie? Chi manca?
+    rischio: Prendere per rappresentativo un sondaggio autoselezionato, o una dichiarazione per un comportamento («dicono di» non è «fanno»).
+    controllo: regola
+    dove: "I sondaggi e le richieste pubbliche del sito non si usano come misura dell'opinione del Paese; le indagini ufficiali sono segnate come tali nelle avvertenze."
+
+  - id: grafico
+    titolo: Il grafico che esagera
+    capitolo: "Il grafico ad effetto e la figura unidimensionale"
+    domanda: L'asse parte da zero? Le figure crescono in altezza o in area? La scala è la stessa nei grafici confrontati?
+    rischio: Un asse tagliato trasforma un decimale in un crollo; un'icona grande il doppio sembra quattro volte più grande.
+    controllo: regola
+    dove: "Le barre del sito partono da zero; le linee hanno l'asse dichiarato; niente icone proporzionali."
+
+  - id: precisione
+    titolo: Precisione falsa
+    capitolo: "Come statisticulare"
+    domanda: I decimali mostrati sono reali o solo un effetto del calcolo?
+    rischio: «40,13 euro» sembra più vero di «circa 40»; una stima arrotondata con troppe cifre sembra una misura.
+    controllo: regola
+    dove: "Il sito arrotonda alle cifre che il dato sostiene; le stime e le ipotesi si scrivono come tali."
+
+  - id: estrapolazione
+    titolo: La tendenza che continua per sempre
+    capitolo: "È credibile?"
+    domanda: La previsione suppone che tutto resti com'è? È stata confrontata con quello che poi è successo?
+    rischio: Proiettare in avanti una tendenza breve e presentarla come certezza.
+    controllo: regola
+    dove: "Le previsioni del governo ombra sono registrate e confrontate con i risultati (apprendimento/)."
+
+  - id: chi_lo_dice
+    titolo: Chi lo dice, e che interesse ha
+    capitolo: "Chi lo dice?"
+    domanda: Chi ha prodotto il numero? Ha un interesse nel risultato? La fonte autorevole citata dice davvero quella cosa?
+    rischio: Accettare un numero perché porta un nome importante, anche quando quel nome ha fornito solo i dati e la conclusione è di altri.
+    controllo: regola
+    dove: "Ogni serie ha fonte, link e data di scarico; il doppio controllo confronta con chi produce il dato e con una misura indipendente."
+
+# Natura di ogni indicatore del cruscotto (id di sistema/config.yaml): avvertenze fisse, sempre valide.
+# tipo: indagine (campione), amministrativo, mercato, conti (contabilità nazionale), opinione.
+indicatori:
+  inflazione:
+    tipo: conti
+    avvertenze:
+      - [percentuali, "È una variazione annua: se l'inflazione scende, i prezzi continuano a salire, solo più piano. I prezzi tornano indietro solo con un'inflazione sotto zero."]
+  disoccupazione:
+    tipo: indagine
+    avvertenze:
+      - [campione, "Viene dall'indagine Istat sulle forze di lavoro, fatta a campione: un decimo in più o in meno in un mese può essere solo errore di campionamento."]
+      - [percentuali, "Il tasso scende anche quando chi cerca lavoro smette di cercarlo (diventa inattivo): va letto con il tasso di occupazione e di inattività."]
+  disoccupazione_giovani:
+    tipo: indagine
+    avvertenze:
+      - [campione, "Indagine a campione su un gruppo piccolo: le variazioni mensili sono molto rumorose, conta la tendenza su più mesi."]
+      - [percentuali, "È la quota dei disoccupati tra i giovani che lavorano o cercano lavoro, non tra tutti i giovani: chi studia non conta."]
+  rendimento_btp:
+    tipo: mercato
+    avvertenze:
+      - [confronto, "Dipende molto dai tassi della BCE e dei mercati mondiali: va letto con lo spread, che toglie la parte comune a tutti."]
+  spread:
+    tipo: mercato
+    avvertenze:
+      - [confronto, "È già un confronto: il rendimento dei titoli italiani meno quello dei titoli tedeschi. Toglie la parte dei tassi comune a tutta l'area euro."]
+      - [rumore, "È un prezzo di mercato: si muove ogni giorno e una media mensile può cambiare molto per pochi giorni di tensione."]
+  pil_trimestrale:
+    tipo: conti
+    avvertenze:
+      - [percentuali, "È la crescita sul trimestre prima, non il livello del PIL: un trimestre a zero dopo uno buono non è una recessione."]
+      - [stima, "La prima stima del PIL viene rivista più volte, anche di qualche decimo."]
+  debito_trimestrale:
+    tipo: conti
+    avvertenze:
+      - [percentuali, "È un rapporto con il PIL degli ultimi 12 mesi: può scendere perché cresce il PIL, anche solo per l'inflazione, senza che il debito diminuisca."]
+      - [rumore, "Il dato trimestrale non è destagionalizzato: un trimestre va confrontato con lo stesso trimestre dell'anno prima, non con quello appena precedente."]
+  produzione_industriale:
+    tipo: indagine
+    avvertenze:
+      - [percentuali, "È un indice (2021 = 100): conta la variazione, non il livello in sé."]
+      - [rumore, "Il dato mensile oscilla molto: conta la media di tre mesi o il confronto con un anno prima."]
+  fiducia_consumatori:
+    tipo: opinione
+    avvertenze:
+      - [campione, "È un saldo tra risposte positive e negative a un sondaggio: misura quello che le persone dicono di aspettarsi, non quello che fanno."]
+  debito_annuo:
+    tipo: conti
+    avvertenze:
+      - [percentuali, "È un rapporto con il PIL: può scendere perché cresce il PIL (anche per l'inflazione), senza meno debito in euro."]
+  deficit_annuo:
+    tipo: conti
+    avvertenze:
+      - [percentuali, "È un rapporto con il PIL; e dipende dal ciclo economico: in recessione il deficit sale anche senza nuove spese."]
+      - [stima, "Il deficit degli anni passati viene rivisto, a volte molto (per esempio per i crediti del Superbonus)."]
+  interessi:
+    tipo: conti
+    avvertenze:
+      - [post_hoc, "La spesa per interessi segue con anni di ritardo i tassi di mercato, perché i titoli si rinnovano poco per volta: il governo in carica paga in parte i tassi dei governi precedenti."]
+  neet:
+    tipo: indagine
+    avvertenze:
+      - [percentuali, "È una quota dei giovani che vivono in Italia: può scendere anche perché emigrano giovani senza lavoro, non solo perché ne trovano uno qui."]
+  fecondita:
+    tipo: amministrativo
+    avvertenze:
+      - [post_hoc, "Le nascite di un anno dipendono da scelte fatte almeno un anno prima: un cambiamento non si può attribuire alle misure dello stesso anno."]

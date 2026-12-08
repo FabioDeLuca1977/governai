@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import os
 import shutil
 import subprocess
@@ -67,6 +68,13 @@ def serie_indicatore(ind: dict) -> pd.DataFrame | None:
     return d.sort_values("time").reset_index(drop=True)
 
 
+def anno_prima(periodo) -> str | None:
+    """Lo stesso periodo un anno prima: 2026-10 -> 2025-10, 2026-Q3 -> 2025-Q3, 2025 -> 2024."""
+    p = str(periodo).strip()
+    m = re.fullmatch(r"(\d{4})(-(?:Q\d|\d{2}))?", p)
+    return f"{int(m.group(1)) - 1}{m.group(2) or ''}" if m else None
+
+
 def calcola_indicatori(conf: dict) -> list[dict]:
     out = []
     for ind in conf.get("indicatori", []):
@@ -76,7 +84,11 @@ def calcola_indicatori(conf: dict) -> list[dict]:
             continue
         v = float(d.valore.iloc[-1])
         prec = float(d.valore.iloc[-2]) if len(d) > 1 else None
-        p12 = float(d.valore.iloc[-13]) if len(d) > 12 else None
+        # delta12 = variazione su UN ANNO prima, cercata per periodo e non per posizione:
+        # 12 righe prima sono un anno solo per i mensili (per i trimestrali erano 3 anni, per gli annuali 12).
+        pa = anno_prima(d.time.iloc[-1])
+        riga = d[d.time.astype(str) == pa] if pa else d.iloc[0:0]
+        p12 = float(riga.valore.iloc[-1]) if len(riga) else None
         out.append({"id": ind["id"], "nome": ind["nome"], "unita": ind.get("unita", ""), "meglio": ind.get("meglio"),
                     "valori": ind.get("valori", []), "periodo": str(d.time.iloc[-1]), "valore": round(v, 3),
                     "delta": None if prec is None else round(v - prec, 3),
@@ -301,7 +313,7 @@ def main() -> int:
     else:
         b.append("- Download non eseguito in questa esecuzione.")
 
-    b += ["", "## 2. Cruscotto", "", "| | Indicatore | Periodo | Valore | Var. | Var. 12 periodi |", "|---|---|---|---|---|---|"]
+    b += ["", "## 2. Cruscotto", "", "| | Indicatore | Periodo | Valore | Var. | Var. su un anno prima |", "|---|---|---|---|---|---|"]
     for i in ind:
         if i.get("stato") != "ok":
             b.append(f"| ⚪ | {i['nome']} | — | {i['stato']} | | |")

@@ -1412,4 +1412,12 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .tx-scelta td{ background:var(--c-accento-tenue); }
 .tx-dettaglio{ margin:12px 0; }
 @media (max-width:640px){ .tx-barre li{ grid-template-columns:1fr auto; } .tx-barre li .tx-asse{ grid-column:1 / -1; grid-row:2; } }
+.elenco.tx-fonti{ display:grid; gap:8px; overflow-x:visible; }
 .tx-fonti li, .tx-fonti a{ white-space:normal; overflow-wrap:anywhere; min-width:0; max-width:100%; }
+/* Le trappole dei numeri (sistema/trappole.py) */
+.tp-tag{ display:inline-block; font-size:12px; line-height:1.4; padding:0 6px; border-radius:var(--r-s); border:1px solid var(--c-bordo, currentColor); color:var(--c-testo-2); margin-right:4px; white-space:normal; max-width:100%; }
+.tp-elenco{ list-style:none; padding:0; margin:8px 0; display:grid; gap:10px; }
+.tp-elenco li{ display:block; }
+.tp-elenco .tp-tag{ display:block; width:fit-content; margin-bottom:2px; }
+.tp-lista summary{ cursor:pointer; }
+.tp-domande{ padding-left:1.4em; display:grid; gap:10px; margin-top:12px; }
