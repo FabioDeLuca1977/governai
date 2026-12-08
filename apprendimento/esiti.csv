@@ -169,7 +169,7 @@ id,proposta,nome,unita,direzione,base,periodo_base,obiettivo,valori,ultimo,perio
 06-C8-b,06-C8,"Ricoveri evitabili degli over 75 seguiti dalle squadre, rispetto ai distretti di controllo",% differenza,giu,,,,"BEN,INN",,,,,manuale
 06-C9-a,06-C9,Studentesse e studenti delle secondarie coperti da un'équipe di benessere con almeno gli standard minimi,% studenti,su,,,90.0,"BEN,EQU",,,,,manuale
 06-C9-b,06-C9,Tempo tra segnalazione e primo colloquio con lo psicologo dell'équipe,giorni,giu,,,10.0,"BEN,RIS",,,,,manuale
-01-P13-a,01-P13,"Spesa in R&S delle imprese, % PIL",% PIL,su,0.8,2024,0.9,"INN,FUT",0.8,2024,0.0,,in osservazione
+01-P13-a,01-P13,"Spesa in R&S delle imprese, % PIL",% PIL,su,0.8,2024,0.9,"INN,FUT",0.76,2025,-0.4,,in osservazione
 01-P13-b,01-P13,Quota del credito R&S coperta da certificazione preventiva,% credito,su,,,75.0,"FID,INN",,,,,manuale
 01-P13-c,01-P13,Imprese con meno di 50 addetti che usano il credito R&S,imprese,su,,,,"INN,EQU",,,,,manuale
 01-P14-a,01-P14,Valore dei contratti pre-commerciali e per l'innovazione aggiudicati nell'anno,mln euro,su,,2019-2025,200.0,"INN,FID",,,,,manuale

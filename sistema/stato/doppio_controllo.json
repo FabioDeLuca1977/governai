@@ -4,7 +4,7 @@
   "inflazione": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 3,
+    "versioni": 4,
     "revisioni": [],
     "n": 0,
     "al_rialzo": 0,
@@ -31,7 +31,7 @@
   "disoccupazione": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 2,
+    "versioni": 3,
     "revisioni": [
      {
       "periodo": "2026-09",
@@ -156,7 +156,7 @@
   "disoccupazione_giovani": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 2,
+    "versioni": 3,
     "revisioni": [
      {
       "periodo": "2026-09",
@@ -407,17 +407,15 @@
     "ente": "Banca centrale europea",
     "nome": "Differenza tra i rendimenti a lungo termine di Italia e Germania",
     "pagina": "https://data.ecb.europa.eu/data/datasets/IRS",
-    "esito": "confermato",
-    "periodo_fonte": "2026-10",
-    "valore_fonte": 126.4,
-    "differenza": -0.0,
+    "esito": "non_raggiungibile",
+    "dettaglio": "503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/IRS/M.DE.L.L40.CI.0000.EUR.N.Z?format=csvdata&lastNObservations=36",
     "data": "2026-12-08"
    }
   },
   "pil_trimestrale": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 3,
+    "versioni": 4,
     "revisioni": [
      {
       "periodo": "2026-Q3",
@@ -518,7 +516,7 @@
   "debito_trimestrale": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 1,
+    "versioni": 2,
     "revisioni": [],
     "n": 0,
     "al_rialzo": 0,
@@ -534,7 +532,7 @@
   "produzione_industriale": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 2,
+    "versioni": 3,
     "revisioni": [
      {
       "periodo": "2026-08",
@@ -641,15 +639,18 @@
     "ente": "Istat",
     "nome": "Indice della produzione industriale (base 2021), totale industria, destagionalizzato",
     "pagina": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0600IND,1.0/IND_PRODUCTION",
-    "esito": "non_raggiungibile",
-    "dettaglio": "HTTPSConnectionPool(host='esploradati.istat.it', port=443): Read timed out.",
+    "edizioni": {},
+    "esito": "confermato",
+    "periodo_fonte": "2026-09",
+    "valore_fonte": 94.1,
+    "differenza": 0.0,
     "data": "2026-12-08"
    }
   },
   "fiducia_consumatori": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 2,
+    "versioni": 3,
     "revisioni": [
      {
       "periodo": "2026-10",

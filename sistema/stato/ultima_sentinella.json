@@ -1,109 +1,61 @@
 {
- "data": "2026-12-07T18:54:09",
+ "data": "2026-12-08T17:57:15",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [
-  "nama_10_a10",
-  "nama_10_a10_e",
-  "nama_10_fcs",
-  "nama_10_gdp",
-  "nama_10_lp_ulc",
-  "namq_10_gdp"
+  "irt_lt_mcby_m",
+  "rail_pa_total",
+  "rd_e_gerdfund",
+  "rd_e_gerdtot",
+  "sts_inpr_m"
  ],
  "file_aggiornati": [
-  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
+  "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
+  "https://www.cisl.it/wp-content/uploads/2025/09/Sfratti-Italia-serie-storica-2001-24.pdf",
   "https://www.istat.it/wp-content/uploads/2026/05/Tavole-alunni-con-disabilita-as.-2024-25.xlsx",
   "https://www.istat.it/wp-content/uploads/2026/10/SR-Spese-2025_Tavole-allegate.xlsx",
-  "https://www.istat.it/wp-content/uploads/2026/10/Serie-storiche-SETTEMBRE-retribuzioni-2026.xlsx",
-  "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
+  "https://www.istat.it/wp-content/uploads/2026/10/Serie-storiche-SETTEMBRE-retribuzioni-2026.xlsx"
  ],
- "documenti_nuovi": [
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "http://www.gazzettaufficiale.it/eli/gu/2026/12/04/283/sg/html"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=140"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=285"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=96"
-  }
- ],
+ "documenti_nuovi": [],
  "errori": [],
  "script": {
-  "00_macro.py": "ok",
   "00c_congiuntura.py": "ok",
-  "01_economia.py": "ok",
   "02_lavoro.py": "ok",
   "02f_lavoro_salari.py": "ok",
-  "03f_ambiente_redditi.py": "ok",
-  "03j_agricoltura_gruppi.py": "ok",
+  "04c_casa_redditi.py": "ok",
+  "04d_casa_gruppi.py": "ok",
+  "04h_ferrovie_ponti_opere.py": "ok",
+  "05_istruzione.py": "ok",
   "05d_scuola_gruppi.py": "ok",
   "06e_sanita_spesa_privata.py": "ok",
-  "10c_fisco_aliquote.py": "ok",
-  "bm_benchmark.py": "ok"
+  "09_pa_digitale.py": "ok"
  },
  "serie_cambiate": [
+  "00c_debito_trimestrale",
+  "00c_disoccupazione_mensile",
+  "00c_fiducia_consumatori",
+  "00c_inflazione_annua",
   "00c_pil_trimestrale",
-  "01_produttivita_ora_i15",
-  "03j_dipendenti_ore",
-  "03j_redditi_lavoro_dipendente",
-  "06e_oop_consumi",
-  "bm_01_produttivita_ora",
-  "pil_mld_eur"
+  "00c_produzione_industriale",
+  "04c_tassi_mutui",
+  "04h_cifre_trascritte",
+  "04h_incrocio_puntualita",
+  "04h_investimenti_ferrovia_strada_it",
+  "04h_investimenti_trasporti_ue",
+  "04h_passeggeri_treno_ue",
+  "04h_ponte_spostamento_fondi",
+  "04h_puntualita_rfi",
+  "05_controllo_documenti",
+  "05_riepilogo_verifiche",
+  "05_rs_gerd_finanziata_pa",
+  "05_rs_gerd_settore",
+  "10e_addizionali_capoluoghi",
+  "10e_assegno_unico_2026",
+  "10e_costo_rifiuti_capoluoghi",
+  "10e_imu_capoluoghi",
+  "10e_irap_regioni_2026",
+  "10e_ocse_taxing_wages",
+  "10e_premio_rcauto_province",
+  "10e_rcauto_province"
  ],
  "modalita": "mirato"
 }
