@@ -430,7 +430,10 @@ def tassazione() -> dict:
     def compatta(nome: str, colonne: list[str]) -> dict:
         t = pd.read_csv(d / nome)[colonne]
         return {"col": colonne, "righe": [[pulisci(v) for v in r] for r in t.itertuples(index=False)]}
-    reg = pd.read_csv(RADICE / "dati" / "serie" / "_registro_10e.csv").fillna("")
+    reg = pd.concat([pd.read_csv(f).fillna("") for f in (RADICE / "dati" / "serie" / "_registro_10e.csv",
+                                                           RADICE / "dati" / "serie" / "_registro_10f.csv") if f.exists()])
+    fb = RADICE / "dati" / "serie" / "10f_bollo_auto_regioni_2026.csv"
+    bollo = pd.read_csv(fb).astype(object).where(lambda x: x.notna(), None).to_dict("records") if fb.exists() else []
     luoghi = pd.read_csv(d / "osservatorio_luoghi.csv").fillna("")
     return {
         **(yaml.safe_load(leggi(d / "tassazione_pagina.yaml")) or {}),
@@ -445,6 +448,7 @@ def tassazione() -> dict:
         "proposte": pd.read_csv(d / "osservatorio_proposte.csv").fillna("").to_dict("records"),
         "luoghi": luoghi.to_dict("records"),
         "fonti": reg[["nome", "fonte", "url", "scaricato", "nota"]].to_dict("records"),
+        "bollo": [{k: (pulisci(v) if isinstance(v, float) else v) for k, v in r.items()} for r in bollo],
         "atto_proposte": (yaml.safe_load(leggi(d / "parametri.yaml")) or {}).get("proposte_non_legge", {}).get("link", ""),
     }
 

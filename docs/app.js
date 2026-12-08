@@ -1346,7 +1346,7 @@
   let TXL = null, TXF = null;
   const txCitta = (c) => c === TX_MEDIA ? "Italia, addizionali medie" : String(c).toLowerCase().replace(/(^|[\s'])\S/g, (m) => m.toUpperCase());
   const txEur = (v) => `${nf(Math.round(+v || 0), 0)} €`;
-  const TX_VISTE = [["lavoro", "Lavoro"], ["famiglie", "Famiglie"], ["europa", "Con l'Europa"], ["proposte", "Proposte non ancora legge"], ["fonti", "Fonti e chi decide"]];
+  const TX_VISTE = [["lavoro", "Lavoro"], ["famiglie", "Famiglie"], ["bollo", "Bollo auto"], ["europa", "Con l'Europa"], ["proposte", "Proposte non ancora legge"], ["fonti", "Fonti e chi decide"]];
   const TX_LIVELLI = [20000, 30000, 50000, 75000, 100000, 150000, 300000];
   const TX_GRUPPI = [["sola", "Persona sola", (f) => f.startsWith("Persona sola")], ["genitore", "Genitore solo", (f) => f.startsWith("Genitore solo")], ["uno", "Coppia, un reddito", (f) => f.startsWith("Coppia, un solo")], ["due", "Coppia, due redditi", (f) => f.startsWith("Coppia, due")]];
   const txLink = (q) => { const p = new URLSearchParams(location.hash.split("?")[1] || ""); Object.entries(q).forEach(([k, v]) => p.set(k, v)); return "#/programma/tasse?" + p.toString(); };
@@ -1418,7 +1418,7 @@
       <p class="nota">Calcolo con le addizionali medie. Testo della manovra presentato il 30/10/2026: le modifiche votate in Commissione non sono ancora verificate.</p>`;
   }
   function txFonti() {
-    const CHI = [["IRPEF e imposta sostitutiva del forfettario", "Stato (Parlamento)"], ["Addizionale regionale all'IRPEF", "Regione, entro i limiti di legge"], ["Addizionale comunale all'IRPEF", "Consiglio comunale, fino allo 0,8%"], ["IRAP (società)", "Stato, con aumento o riduzione della Regione fino a 0,92 punti"], ["IMU", "Consiglio comunale; prima casa non di lusso esente per legge"], ["TARI", "Consiglio comunale, che deve coprire tutto il costo dei rifiuti"], ["Imposta sull'RC auto", "Provincia o Città metropolitana (12,5% ± 3,5 punti)"], ["Contributi", "Stato; li incassa l'INPS e diventano pensione"], ["Assegno unico", "Stato; lo paga l'INPS in base all'ISEE"]];
+    const CHI = [["IRPEF e imposta sostitutiva del forfettario", "Stato (Parlamento)"], ["Addizionale regionale all'IRPEF", "Regione, entro i limiti di legge"], ["Addizionale comunale all'IRPEF", "Consiglio comunale, fino allo 0,8%"], ["IRAP (società)", "Stato, con aumento o riduzione della Regione fino a 0,92 punti"], ["IMU", "Consiglio comunale; prima casa non di lusso esente per legge"], ["TARI", "Consiglio comunale, che deve coprire tutto il costo dei rifiuti"], ["Imposta sull'RC auto", "Provincia o Città metropolitana (12,5% ± 3,5 punti)"], ["Bollo auto (tassa automobilistica)", "Regione o Provincia autonoma, sulle tariffe base dello Stato; superbollo oltre 185 kW: Stato"], ["Contributi", "Stato; li incassa l'INPS e diventano pensione"], ["Assegno unico", "Stato; lo paga l'INPS in base all'ISEE"]];
     const L = (TX.luoghi || []).filter((x) => x.nota_locale);
     return `<section class="card blocco"><h2>Chi decide ogni imposta</h2><div class="tabella-scorre"><table class="tabella"><thead><tr><th>Imposta o prestazione</th><th>Chi decide</th></tr></thead><tbody>${CHI.map(([a, b]) => `<tr><td class="principale">${esc(a)}</td><td data-etichetta="Chi decide">${esc(b)}</td></tr>`).join("")}</tbody></table></div></section>
       <section class="blocco"><h2>Da dove vengono i numeri</h2><p>${esc(TX.testo_fonti || "")}</p>
@@ -1426,11 +1426,34 @@
       ${L.length ? `<p class="nota">Limiti noti: ${L.map((x) => `${esc(txCitta(x.citta))}: ${esc(x.nota_locale)}`).join(" · ")}.</p>` : ""}
       <p class="nota">Programmi: ${ext(repo + "/blob/main/dati/script/10e_fisco_lavoro_famiglie.py", "scarico dei dati")} · ${ext(repo + "/blob/main/analisi/chi_paga/osservatorio.py", "calcolatore")} · ${ext(repo + "/blob/main/analisi/chi_paga/parametri.yaml", "regole con le norme")}.</p></section>`;
   }
+  // bollo auto per regione (dati/script/10f_bollo_auto.py): tariffari ufficiali 2026, auto Euro 6
+  function txBollo() {
+    const B = TX.bollo || [], T = TX.testo_bollo || {};
+    const con = B.filter((r) => r.bollo_70kw != null).sort((a, b) => a.bollo_70kw - b.bollo_70kw), senza = B.filter((r) => r.bollo_70kw == null);
+    if (!con.length) return vuoto("Tariffari del bollo non ancora disponibili.");
+    const min = con[0], max = con[con.length - 1], top = Math.max(...con.map((r) => r.bollo_110kw || 0)) || 1;
+    const pari = (x) => { const n = con.filter((r) => Math.round(r.bollo_70kw) === Math.round(x.bollo_70kw)).map((r) => r.regione); return n.length > 1 ? n.slice(0, -1).join(", ") + " e " + n[n.length - 1] : n[0]; };
+    const eur = (x) => x == null ? "—" : `${nf(x, 0)} €`, kw = (x) => x == null ? "—" : `${nf(x, 2)} €`;
+    return `<section class="blocco"><h2>Quanto costa il bollo, regione per regione</h2>
+        <p>${esc(T.intro || "")}</p>
+        <div class="avviso info"><p>Per un'auto Euro 6 da 70 kW (95 cavalli) si va da <strong>${eur(min.bollo_70kw)}</strong> (${esc(pari(min))}) a <strong>${eur(max.bollo_70kw)}</strong> (${esc(pari(max))}) all'anno. Per la stessa auto la differenza è di ${eur(max.bollo_70kw - min.bollo_70kw)}.</p></div>
+        <p class="nota">${esc(T.ipotesi || "")} ${esc(T.superbollo || "")}</p>
+        <ul class="tx-barre">${con.map((r) => `<li><span class="tx-nome">${esc(r.regione)}<small>${esc(r.chi_pubblica || "")}</small></span>
+          <span class="tx-asse" role="img" aria-label="${esc(r.regione)}: ${eur(r.bollo_70kw)} per 70 kW, ${eur(r.bollo_110kw)} per 110 kW"><span class="tx-locali" style="width:${(r.bollo_70kw / top * 100).toFixed(1)}%"></span><span class="tx-stato" style="width:${((r.bollo_110kw - r.bollo_70kw) / top * 100).toFixed(1)}%"></span></span>
+          <span class="num">${eur(r.bollo_70kw)} <small>· ${eur(r.bollo_110kw)}</small></span></li>`).join("")}</ul>
+        <p class="tx-leg"><span class="tx-locali">Auto da 70 kW</span><span class="tx-stato">In più per un'auto da 110 kW (150 cavalli)</span></p>
+      </section>
+      <section class="card blocco"><h2>Le tariffe lette nei tariffari ${esc(String((B[0] || {}).anno || ""))}</h2>
+        <div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Regione</th><th class="num">€ per kW fino a 100</th><th class="num">€ per kW oltre 100</th><th class="num">Auto 70 kW</th><th class="num">Auto 110 kW</th><th>Fonte</th></tr></thead>
+        <tbody>${con.concat(senza).map((r) => `<tr><td class="principale">${esc(r.regione)}</td><td class="num" data-etichetta="€/kW fino a 100">${kw(r.euro_kw_fino_100)}</td><td class="num" data-etichetta="€/kW oltre 100">${kw(r.euro_kw_oltre_100)}</td><td class="num" data-etichetta="Auto 70 kW">${eur(r.bollo_70kw)}</td><td class="num" data-etichetta="Auto 110 kW">${eur(r.bollo_110kw)}</td><td data-etichetta="Fonte">${r.url ? ext(r.url, "tariffario") : ext(r.pagina, "pagina ufficiale")}${r.nota ? ` <span class="nota">${esc(r.nota)}</span>` : ""}</td></tr>`).join("")}</tbody></table></div>
+        <p class="nota">${esc(T.mancano || "")} Programma: ${ext(repo + "/blob/main/dati/script/10f_bollo_auto.py", "dati/script/10f_bollo_auto.py")}.</p>
+      </section>`;
+  }
   function tassePagina(params) {
     if (!TX.lavoro) return `${schedeProgramma("tasse")}${vuoto("Osservatorio non ancora disponibile.")}`;
     TXL = TXL || txRighe(TX.lavoro); TXF = TXF || txRighe(TX.famiglie);
     const v = TX_VISTE.some((x) => x[0] === params.get("v")) ? params.get("v") : "lavoro";
-    const corpo = v === "famiglie" ? txFamiglie(params) : v === "europa" ? txEuropa() : v === "proposte" ? txProposte() : v === "fonti" ? txFonti() : txLavoro(params);
+    const corpo = v === "famiglie" ? txFamiglie(params) : v === "bollo" ? txBollo() : v === "europa" ? txEuropa() : v === "proposte" ? txProposte() : v === "fonti" ? txFonti() : txLavoro(params);
     return `${schedeProgramma("tasse")}
       <p class="risposta">${esc(TX.in_breve || "")}</p>
       <p class="nota">${esc(TX.come_leggere || "")}</p>
@@ -2708,6 +2731,7 @@
       ${ind.length ? `<section class="sezione" aria-labelledby="pr-oggi"><h2 id="pr-oggi">I dati di oggi</h2><div class="indicatori">${ind.map(cardIndicatore).join("")}</div></section>` : ""}
       ${cifre && cifre.s ? `<section class="sezione" aria-labelledby="pr-cifre"><h2 id="pr-cifre">I fatti, con le fonti</h2><p class="nota" style="margin-top:-8px">Cifre lette da documenti ufficiali, ognuna con la fonte e con chi la produce: chi governa, il Parlamento, un ente indipendente o internazionale.</p><div class="pr-serie">${serieScheda(cifre.s, "Le cifre principali", "", { aperta: true, filtro: cifre.arg })}</div></section>` : ""}
       ${incroci.length ? `<section class="sezione" aria-labelledby="pr-incroci"><h2 id="pr-incroci">Controlli incrociati</h2><p class="nota" style="margin-top:-8px">La stessa misura data da chi governa e da chi controlla. Se i numeri non tornano, lo diciamo.</p><div class="pr-serie">${incroci.map((x) => serieScheda(x.s, `Controllo incrociato: ${x.cosa}`, `${x.governo} contro ${x.indipendente}`)).join("")}</div></section>` : ""}
+      ${A && A.pagina ? `<p class="sezione"><a class="btn" href="${esc(/bollo|automobilist/.test(normTesto(q)) && A.pagina.bollo ? A.pagina.bollo : A.pagina.href)}">${icona("arrow-right")}${esc(/bollo|automobilist/.test(normTesto(q)) && A.pagina.bollo ? "Il bollo auto regione per regione" : A.pagina.testo)}</a></p>` : ""}
       ${serie.length ? `<section class="sezione" aria-labelledby="pr-serie"><div class="sezione-testa"><h2 id="pr-serie">Dati ufficiali scaricati</h2><a href="#/dati/fonti">Tutte le ${CAT.length} serie</a></div><p class="nota" style="margin-top:-8px">Serie che il sistema scarica da solo dalle fonti ufficiali, con la data dell'ultimo scarico. Apri una serie per vedere i numeri.</p><div class="pr-serie">${serie.map((x) => serieScheda(x)).join("")}</div></section>` : ""}
       ${atti.length ? `<section class="sezione" aria-labelledby="pr-atti"><div class="sezione-testa"><h2 id="pr-atti">Che cosa sta facendo il governo</h2><a href="#/osservatorio">Tutti gli atti commentati</a></div><p class="nota" style="margin-top:-8px">Atti del Governo in carica letti con il nostro metro: fatti, chi ci guadagna, chi paga.</p>
         <ul class="nt-lista">${atti.map((a) => `<li><a class="card" href="#/osservatorio/${esc(a.id)}"><span class="nt-ic">${icona("file-text")}</span><span><strong>${esc(a.titolo)}</strong><span class="nota">${esc(a.in_breve || "")}</span></span></a></li>`).join("")}</ul></section>` : ""}

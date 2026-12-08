@@ -17,3 +17,8 @@ testo_europa:
   nota: "Dati OCSE (Taxing Wages), ultimo anno disponibile. Il salario medio cambia da paese a paese: si confrontano le percentuali, non gli euro. La riga «calcolo GovernAI» rifà il conto italiano con le regole 2026: se è vicina al dato OCSE, il nostro calcolatore è affidabile."
 testo_proposte: "Queste misure sono nella manovra 2027, ancora in discussione alla Camera. Non sono legge: possono cambiare o saltare."
 testo_fonti: "Ogni numero viene da una fonte ufficiale scaricata ogni giorno da un programma. Per ogni imposta diciamo chi la decide."
+testo_bollo:
+  intro: "Il bollo auto è una tassa della Regione: si paga ogni anno solo perché si possiede l'auto, anche se resta ferma. Lo Stato fissa le tariffe di base per kW di potenza e classe Euro; ogni Regione può aumentarle, di solito fino al 10%, e decide sconti ed esenzioni. Le Province di Trento e Bolzano hanno tariffe proprie."
+  ipotesi: "Auto a benzina o diesel Euro 6, pagamento per un anno intero. I primi 100 kW si pagano alla tariffa base, ogni kW in più alla tariffa più alta. Non sono contati gli sconti per auto elettriche, ibride, a GPL o a metano, per la domiciliazione bancaria o per le auto storiche."
+  superbollo: "Sopra i 185 kW lo Stato aggiunge il superbollo: 20 euro per ogni kW in più, uguale in tutta Italia."
+  mancano: "Dove la riga è vuota il tariffario ufficiale non si legge ancora in automatico (per esempio perché la tabella è un'immagine): c'è il link al documento, non un numero inventato."

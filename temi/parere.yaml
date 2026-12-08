@@ -28,6 +28,15 @@ argomenti:
     indicatori: [inflazione, fiducia_consumatori]
     tema: prezzi
 
+  # Prima di «conti»: le domande sulle tasse che una persona paga (bollo, IMU, addizionali, busta paga) vanno qui.
+  - id: tasse
+    titolo: Tasse che paghi
+    icona: receipt
+    parole: [bollo, tassa automobilistic, tasse automobilistic, superbollo, " imu ", " tari ", tassa rifiuti, addizional, irap, rc auto, " rca ", assegno unico, forfettar, partita iva, busta paga, netto, quanto resta, tasse locali, tassa sulla casa]
+    serie: [10f_bollo_auto_regioni_2026, 10e_addizionali_capoluoghi, 10e_imu_capoluoghi, 10e_rcauto_province, 10e_costo_rifiuti_capoluoghi, 10e_irap_regioni_2026, 10e_assegno_unico_2026]
+    pagina: {href: "#/programma/tasse", testo: "Quanto resta in tasca: tasse, contributi e netto, città per città", bollo: "#/programma/tasse?v=bollo"}
+    tema: tasse
+
   - id: conti
     titolo: Debito e conti pubblici
     icona: landmark
