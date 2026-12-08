@@ -1,0 +1,125 @@
+{
+ "esperto": "pa_digitale",
+ "sintesi": "Risposta alla domanda: dal punto di vista dell'organizzazione pubblica, uno spreco eliminato non ritorna solo se accadono tre cose insieme: la misura è calcolata in automatico dai sistemi informativi e non autodichiarata, il risparmio è certificato a consuntivo da un soggetto terzo, e lo stanziamento o il posto vengono tolti davvero dal bilancio e dal piano dei fabbisogni. Le esperienze documentate (Danimarca, Regno Unito, Canada, Province italiane) mostrano che senza questi tre passaggi le efficienze dichiarate si realizzano solo in piccola parte o ricrescono in pochi anni. Delle sei regole in esame, l'automazione delle procedure ripetitive e gli indicatori di rischio negli appalti hanno la base di dati più solida e uno strumento già nel programma (09-C7 in vigore, 08-P7 in vigore); la pubblicazione dei costi standard è matura solo per i Comuni (OpenCivitas), mentre per lo Stato manca ancora il costo per servizio. La revisione a base zero di tutti i programmi ogni anno è la regola con il rischio più alto di nuova burocrazia: l'evidenza favorisce un riesame a ciclo pluriennale e selettivo. Sulle clausole di scadenza delle spese fiscali non ho competenza tecnica e rinvio agli esperti di finanza pubblica. Il valore in euro dell'automazione non è oggi verificabile: esistono solo stime GovernAI, che non devono essere usate come copertura.",
+ "pareri": [
+  {
+   "tema": "Automazione delle procedure ripetitive: quanto vale, chi la applica, quale norma, quali Paesi",
+   "parere": "Quanto vale: non esiste una misura italiana; il valore certo oggi è zero ore certificate. Le misure estere indicano guadagni di tempo reali ma modesti e dispersi (minuti per pratica in molti uffici), che diventano risparmio di bilancio solo se si chiudono attività intere e si riducono gli stanziamenti. La stima GovernAI per 09-C7 (0,1-0,4 mld l'anno) è un ordine di grandezza, da verificare con la prima certificazione. Chi la applica: Dipartimento per la trasformazione digitale e AgID per metodo e strumenti, Funzione pubblica per l'organizzazione del lavoro, RGS per la certificazione; negli enti serve una squadra operativa, perché la maggior parte delle amministrazioni non ha le competenze per farlo da sola. Norma: il decreto legislativo di 09-C7 contiene già gli elementi che rendono permanente il risultato (mappa dei processi nel PIAO, certificazione annuale AgID/RGS, divieto di usare le economie prima della certificazione); l'elemento che impedisce il ritorno è il collegamento con il piano dei fabbisogni (posto non ricoperto solo dopo certificazione). Paesi: Regno Unito, Francia, Danimarca ed Estonia hanno programmi documentati; nessuno ha ancora dimostrato risparmi di bilancio rilevanti e verificati da un revisore esterno.",
+   "evidenze": [
+    {"fonte": "AgID, censimento dell'IA nella PA, 2025 (via scheda 09-C7; fonte secondaria)", "dato": "45 enti su 108 censiti hanno iniziative di IA, 120 progetti in tutto; nessuna mappa nazionale dei processi ripetitivi né misura delle ore liberate"},
+    {"fonte": "Governo del Regno Unito, sperimentazione di assistenti IA nell'amministrazione, gov.uk, 2025", "dato": "circa 20.000 dipendenti coinvolti; risparmio dichiarato di quasi due settimane di lavoro l'anno a testa (misura basata su autodichiarazioni, da verificare sul rapporto originale)"},
+    {"fonte": "Rigsrevisionen (Corte dei conti danese), relazione sulla posta digitale, gennaio 2016 (via scheda 09-C12)", "dato": "nello Stato tagliati nel 2015 48 milioni di corone su 244 attesi, circa un quinto, perché il tempo risparmiato era sparso in molti uffici"},
+    {"fonte": "National Audit Office (Regno Unito), The Efficiency Programme: a second review of progress, 2007 (via scheda 09-C12)", "dato": "solo il 26% dei 13,3 mld di sterline di efficienze dichiarate era dimostrato"},
+    {"fonte": "Francia, piano Notre IA, 16.6.2026, e ispezioni IGF-IGAS-IGA, aprile 2026 (via scheda 09-C9; da verificare sui testi)", "dato": "tempo risparmiato stimato 12% nella redazione e fino al 16% nella sintesi, su 465 questionari finali; oltre 140 prodotti di IA nello Stato con poca condivisione tra ministeri"},
+    {"fonte": "Riigikontroll (Corte dei conti estone), rassegna sulle soluzioni di IA nel settore pubblico, 2026 (via scheda 09-C9; da verificare sul testo)", "dato": "la maggior parte delle soluzioni è ancora in prova e non ha prodotto risparmi rilevanti"},
+    {"fonte": "OCSE, Governing with Artificial Intelligence, 2025", "dato": "la maggior parte delle iniziative di IA nei governi resta allo stadio pilota; raccomandati misure trasparenti dei risultati e dialogo con il personale"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non sappiamo quante ore di lavoro ripetitivo ci sono nella PA italiana né quante sono automatizzabili con qualità accettabile: la mappa di 09-C7 non esiste ancora. Le misure estere di tempo risparmiato sono quasi tutte autodichiarate, su campioni piccoli o volontari. Non c'è evidenza solida su quanta parte del tempo liberato diventi servizio migliore o risparmio. Il costo ricorrente di licenze, calcolo e manutenzione degli strumenti non è stimato da fonti ufficiali: può ridurre molto il risparmio netto. La stima 0,1-0,4 mld è GovernAI, da verificare."
+  },
+  {
+   "tema": "Revisione della spesa annuale e a base zero, riesame delle funzioni: sostenibilità amministrativa",
+   "parere": "Una revisione a base zero di tutti i programmi ogni anno non è sostenibile per la capacità amministrativa attuale e tende a diventare un adempimento formale: l'evidenza comparata favorisce un riesame selettivo e a rotazione (ogni funzione rivista una volta in un ciclo di 3-5 anni), con domande standard, decisioni raccolte in un unico pacchetto di bilancio e un tetto che impedisce alla spesa chiusa di ricrescere. Per il personale, il dato italiano dice che il taglio senza riesame è già stato fatto: il personale amministrativo delle Funzioni centrali è sceso di un quarto in 14 anni senza chiudere funzioni, creando carenze dove il lavoro non è calato. La regola che dura è quindi quella che chiude attività e riduce lo stanziamento, non quella che riduce le teste. Chi la applica: MEF-RGS con Funzione pubblica; i ministeri fanno l'analisi. Quanto vale: da verificare; gli scenari della scheda 09-C12 (0,45-1,8 mld netti l'anno a regime) sono stime GovernAI costruite per analogia e non misure. La frequenza (annuale o a ciclo) e l'obbligatorietà sono scelte che spettano al Consiglio; il vincolo tecnico è il carico sugli uffici.",
+   "evidenze": [
+    {"fonte": "RGS, Conto annuale (OpenBDAP), elaborazione GovernAI dati/script/09b_personale_rgs.py", "dato": "personale delle Funzioni centrali da 268.930 (2010) a 199.895 (2024), -26%; ministeri -32%, enti previdenziali -28%"},
+    {"fonte": "Governo del Canada, Budget Plan 1995; Revisore generale 1998; J. Bourgon, Program Review, 2009 (via scheda 09-C12)", "dato": "spesa dei programmi riesaminati -18,9% in tre anni; personale federale da 231.400 a 186.314 in cinque anni; nel 2003 l'occupazione pubblica era tornata ai livelli precedenti (FMI, 2016)"},
+    {"fonte": "Corte dei conti, Sezione autonomie, delib. 8/SEZAUT/2016/FRG (via scheda 09-C12)", "dato": "circa 20.000 dipendenti provinciali ricollocati in circa due anni; risparmi non dimostrati; il blocco delle assunzioni negli enti di arrivo ha impedito di assumere i profili mancanti"},
+    {"fonte": "FMI, Managing Government Compensation and Employment, 2016", "dato": "i blocchi lineari di assunzioni e stipendi danno sollievo temporaneo e poi si sfaldano; le analisi funzionali seguite da riforme strutturali durano di più"},
+    {"fonte": "OCSE, Best Practices for Spending Reviews, 2022 (contenuto richiamato a memoria: da verificare sul testo)", "dato": "raccomanda revisioni integrate nel ciclo di bilancio, con mandato e perimetro definiti, e non l'esame integrale annuale di tutta la spesa"},
+    {"fonte": "Dossier 09, su RGS Conto annuale 2024 (via stampa, primario non verificato)", "dato": "età media del personale stabile 49 anni e 4 mesi; 54% oltre i 50 anni: gli uffici che dovrebbero fare il riesame sono gli stessi che perdono personale esperto"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste una valutazione controfattuale delle revisioni della spesa italiane dal 2012 a oggi che separi i risparmi veri dagli spostamenti di spesa. Non sappiamo quante ore-persona costi un riesame per ministero: il costo della scheda 09-C12 è una stima GovernAI. L'esperienza del bilancio a base zero annuale (Stati Uniti, fine anni Settanta) è citata in letteratura come abbandonata per eccesso di carico documentale, ma non l'ho verificata su fonte primaria: da verificare. La letteratura è divisa su obiettivi fissati prima (più risparmio, più tagli lineari) o dopo l'analisi (più qualità, meno risparmio)."
+  },
+  {
+   "tema": "Indicatori di rischio negli appalti",
+   "parere": "È la regola con la migliore base di dati già disponibile e il costo più basso. Quanto vale: l'ordine di grandezza del maggior prezzo pagato nelle gare con una sola offerta è circa 1,2 mld l'anno per tutte le amministrazioni (stima GovernAI su dati ANAC); se un quarto di queste gare trovasse concorrenza il risparmio sarebbe circa 0,29 mld l'anno, non tutto dello Stato e non utilizzabile come copertura. Chi la applica: ANAC sulla Banca dati nazionale dei contratti pubblici; i responsabili anticorruzione e la Corte dei conti usano gli indicatori per orientare i controlli. Norma: il DDL di 08-P7 (già adottato in variante PIENA) con modifica dell'art. 28 del d.lgs. 36/2023. Condizione tecnica decisiva: la completezza dei dati viene prima dell'indicatore, perché oggi chi comunica meno sembra meno a rischio. Gli indicatori riguardano enti e procedure, non persone, quindi rispettano il vincolo sulla sorveglianza. Paesi: l'indicatore di offerta unica è usato dalla Commissione europea nel Single Market Scoreboard; cruscotti pubblici di rischio esistono a livello europeo (progetto Opentender/DIGIWHIST) e in singoli Paesi, ma le prove che la sola pubblicazione riduca gli sprechi sono limitate.",
+   "evidenze": [
+    {"fonte": "ANAC, BDNCP open data 2024, elaborazione GovernAI (trasparenza/rapporto.md)", "dato": "54,8% delle procedure con confronto competitivo valutabili aggiudicato con una sola offerta; numero di offerte noto solo per circa 56.000 procedure non dirette su 191.000 (29%)"},
+    {"fonte": "UIF-Banca d'Italia, Quaderno 23/2024 (via scheda 08-P7)", "dato": "55% di offerte uniche nel 2018-2023; i dati mancano di più in alcuni tipi di enti e territori"},
+    {"fonte": "ANAC, open data CIG e aggiudicazioni, I semestre 2025, calcolo GovernAI dati/script/09d_appalti_offerta_unica.py", "dato": "9.781 gare per 24,7 mld; 35,9% con una sola offerta; ribasso mediano 1,75% con offerta unica contro 16,1% nelle gare simili con concorrenza; maggior prezzo stimato 0,58 mld in sei mesi"},
+    {"fonte": "Commissione europea, Single Market Scoreboard, appalti pubblici", "dato": "una quota di offerte uniche superiore al 20% è classificata come risultato insoddisfacente"},
+    {"fonte": "ANAC, Report trimestrale sulla qualificazione delle stazioni appaltanti, I trimestre 2026", "dato": "3.919 amministrazioni qualificate per bandire gare e 6.348 per l'esecuzione, a fronte di 7.896 Comuni: la qualità del dato dipende da poche stazioni e dalle piattaforme certificate"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La differenza di ribasso tra gare con una e più offerte è una correlazione: parte delle offerte uniche ha ragioni legittime (mercati piccoli, urgenza, specificità tecnica) e il risparmio reale può essere molto inferiore alla stima. Non conosciamo il tasso di falsi positivi degli indicatori sui dati italiani: la validazione indipendente prevista da 08-P7 non è ancora stata fatta. Gli enti possono adattarsi (inviti di comodo) e l'indicatore perde valore nel tempo. Non c'è una valutazione rigorosa dell'effetto dei cruscotti pubblici sui prezzi pagati in altri Paesi: da verificare."
+  },
+  {
+   "tema": "Pubblicazione dei costi standard e valutazione ex post: quali dati servono",
+   "parere": "Per i Comuni lo strumento esiste ed è utilizzabile subito: i fabbisogni standard e OpenCivitas individuano dove la spesa in più non corrisponde a servizi in più. Per le amministrazioni centrali il costo per servizio (per pratica, per certificato) oggi non è rilevato in modo confrontabile: pubblicarlo richiede prima indicatori di servizio calcolati dai sistemi informativi (09-C6) e una classificazione comune delle funzioni. Lo standard è un confronto tra enti simili, non una misura dello spreco: pubblicato senza diagnosi produce classifiche fuorvianti e incentiva a tagliare i servizi invece dei costi. La valutazione ex post obbligatoria è fattibile senza nuova burocrazia solo se usa dati amministrativi già raccolti e scambiati via PDND, con accesso dei valutatori in ambiente sicuro (09-C1); se si basa su relazioni compilate dagli uffici diventa un adempimento, come è accaduto con AIR e VIR. Quanto vale: per i Comuni il margine teorico è 1,21 mld l'anno e quello robusto 0,84 mld (stima GovernAI su un solo anno di dati); resta ai Comuni e non è una copertura. Chi la applica: Commissione tecnica per i fabbisogni standard e SOSE per i Comuni; Funzione pubblica, RGS e ISTAT per lo Stato. Paesi: Norvegia (KOSTRA) e Svezia (Kolada) pubblicano da anni costi e risultati confrontabili per ogni comune; il contenuto preciso è da verificare sulle fonti.",
+   "evidenze": [
+    {"fonte": "OpenCivitas (SOSE/Sogei, Commissione tecnica per i fabbisogni standard), open data Comuni 2023, pubblicati il 1.10.2026; calcolo GovernAI dati/script/09c_comuni_efficienza.py", "dato": "774 Comuni su 6.557, con 9,6 milioni di abitanti, spendono più dello standard e rendono meno servizi; in mediana +12% di spesa e -16,5% di servizi; 1,21 mld l'anno sopra lo standard; i primi 10 Comuni fanno il 54% dell'eccesso"},
+    {"fonte": "Dipartimento per la trasformazione digitale, dati PDND al 31.5.2026 (via dossier 09)", "dato": "oltre 9.400 enti aderenti e oltre 14.000 e-service; non è pubblicato quanti e-service sono usati nei procedimenti: l'adesione è alta, l'uso non è misurato"},
+    {"fonte": "Osservatorio CPI, Università Cattolica, 26.9.2025, sui tempi di pagamento MEF-RGS", "dato": "il tempo medio ufficiale (30 giorni nel 2024) sottostima i tempi effettivi; la distorsione non è quantificata: un indicatore pubblicato può essere misurato male per anni"},
+    {"fonte": "Dossier 09, sezione B3", "dato": "AIR e VIR spesso formali e dati sottostanti raramente pubblicati in formato riusabile: valutazione qualitativa, da verificare con DAGL e Senato"},
+    {"fonte": "ISTAT, popolazione residente al 1° gennaio 2026 (via dossier 09)", "dato": "7.896 Comuni, il 69,9% sotto i 5.000 abitanti: enti senza personale per produrre dati di costo aggiuntivi a mano"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "I dati OpenCivitas usati sono di un solo anno e non coprono le Regioni a statuto speciale; il fabbisogno standard non vede turismo, emergenze e qualità dei servizi. Non sappiamo quante amministrazioni centrali abbiano una contabilità analitica in grado di calcolare un costo per servizio: da verificare con RGS. L'evidenza che la sola pubblicazione di costi comparati cambi i comportamenti degli enti è debole e mista; l'effetto sembra dipendere dall'assistenza tecnica che la accompagna. Non ho verificato su fonte primaria i sistemi norvegese e svedese."
+  },
+  {
+   "tema": "Vincoli della domanda: nessuna nuova burocrazia, nessuna sorveglianza sui singoli dipendenti",
+   "parere": "I due vincoli sono rispettabili e in parte già garantiti dal diritto vigente. Sorveglianza: per trovare e mantenere le efficienze bastano misure aggregate per attività e per ufficio (tempi, arretrati, errori, ore per processo), con soglie minime di aggregazione; il monitoraggio continuo dei singoli non è necessario e i sistemi che valutano o monitorano i lavoratori sono ad alto rischio per l'AI Act. Il rischio concreto è indiretto: nei piccoli uffici un dato per ufficio identifica la persona. Burocrazia: sei regole permanenti affidate a soggetti diversi (RGS, AgID, ANAC, Funzione pubblica, Commissione fabbisogni, Corte dei conti) possono generare sei flussi di rendicontazione paralleli sugli stessi enti. La condizione tecnica è una sola raccolta dati, dentro strumenti che esistono già (PIAO, Conto annuale, BDNCP, OpenCivitas, PDND), con il principio che un dato già in possesso della PA non si richiede di nuovo all'ente, e con obblighi graduati per dimensione (soglia dei 50 dipendenti già prevista da 09-C6 e 09-C9).",
+   "evidenze": [
+    {"fonte": "Regolamento (UE) 2024/1689, art. 5 e allegato III, punto 4", "dato": "vietato il riconoscimento delle emozioni sul luogo di lavoro; i sistemi di IA usati per valutare o monitorare i lavoratori sono ad alto rischio"},
+    {"fonte": "L. 300/1970, art. 4; Regolamento (UE) 2016/679, artt. 22 e 35", "dato": "controlli a distanza solo con accordo sindacale o autorizzazione; limiti alle decisioni interamente automatizzate; valutazione d'impatto preventiva"},
+    {"fonte": "Funzione pubblica, Procedimenti disciplinari 2024 (dati al 30.6.2025; via scheda 09-C6)", "dato": "11.328 procedimenti avviati su circa 3,37 milioni di dipendenti (0,34%) e 590 licenziamenti: i comportamenti gravi sono una quota piccola, il problema prevalente è organizzativo"},
+    {"fonte": "Dichiarazione del Ministro per la PA ripresa da OCPI, 2026 (dato ufficiale da costruire)", "dato": "98% del personale con valutazione massima: la misura individuale oggi non discrimina, quindi una regola basata su di essa non funzionerebbe"},
+    {"fonte": "ISTAT 2026 e ANAC 2026 (via dossier 09)", "dato": "5.522 Comuni sotto i 5.000 abitanti; la maggior parte degli enti si appoggia ad altri già per gli appalti: ogni nuovo adempimento manuale ricade su uffici di poche persone"}
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non esiste una misura del carico di rendicontazione che grava oggi sugli enti (ore l'anno per PIAO, trasparenza, BDNCP, monitoraggi): senza una base non si può dimostrare che le nuove regole non lo aumentano. Non sappiamo quanti dati richiesti dalle sei regole siano già ricavabili in automatico dai sistemi esistenti. La soglia di aggregazione che protegge davvero le persone nei piccoli uffici va definita con il Garante. La certezza è alta sul quadro giuridico, media sulla fattibilità della raccolta unica."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "09-C7",
+   "giudizio": "favorevole",
+   "motivo": "È la regola del programma che risponde più direttamente alla domanda: mappa dei processi nel PIAO, certificazione annuale AgID/RGS delle ore liberate e divieto di usare le economie prima della certificazione. La variante ESSENZIALE in vigore (amministrazioni centrali, INPS, Agenzie) è coerente con l'evidenza, che consiglia di partire dove i volumi sono alti e di misurare prima di estendere. Il metodo di misura delle ore va definito prima dei primi progetti, altrimenti manca il confronto prima-dopo."
+  },
+  {
+   "proposta": "09-C9",
+   "giudizio": "condizionato",
+   "motivo": "Senza un soggetto che lavori dentro gli enti la mappa e l'automazione di 09-C7 restano sulla carta: è il punto debole documentato in Francia (oltre 140 prodotti non condivisi). Ma il caso britannico mostra difficoltà a reclutare profili tecnici (da verificare) e una squadra di 130 persone a regime è una spesa permanente nuova, mentre l'allerta sullo spread sconsiglia nuova spesa permanente.",
+   "condizione": "Partire dalla variante PILOTA (25 persone, risorse di coesione una tantum, ammissibilità da verificare) agganciata agli enti di 09-C7, con misura delle ore prima e dopo su un campione verificato da un valutatore indipendente; passare a ESSENZIALE o PIENA solo dopo la prima certificazione."
+  },
+  {
+   "proposta": "09-C11",
+   "giudizio": "condizionato",
+   "motivo": "Le regole contro l'elusione (spesa consolidata con le partecipate, spesa totale per funzione, costo per servizio, certificazione RGS a consuntivo) sono esattamente i meccanismi che l'evidenza indica per evitare che lo spreco ritorni sotto altra voce. Però la misura per funzione sul perimetro consolidato richiede dati che oggi non sono rilevati in modo uniforme, e un'unità di certificazione di 80 persone è un carico nuovo per la RGS. La destinazione del risparmio (tasse, premio al personale) è una scelta di valori che spetta al Consiglio.",
+   "condizione": "Adottarla solo insieme a 09-C7 e in variante PILOTA finché non esiste una prima certificazione; il decreto sul metodo deve usare dati già trasmessi (Conto annuale, rendiconti, BDAP) senza nuove rilevazioni a carico degli enti; nessun importo del dividendo va iscritto in bilancio prima della certificazione."
+  },
+  {
+   "proposta": "09-C12",
+   "giudizio": "condizionato",
+   "motivo": "Il riesame per funzioni con decisioni in un unico pacchetto e tetto quinquennale alla spesa chiusa è la forma di revisione della spesa meglio sostenuta dall'evidenza (Canada, FMI). I rischi attuativi sono documentati: ricollocazione che diventa parcheggio (Portogallo, meno del 10% ricollocato in due anni, dato di stampa), risparmi non dimostrati (Province 2015-2017), ricrescita dopo la fine del programma (Canada 2003). Il riesame di tutte le funzioni di tutti i ministeri in tre anni è ambizioso rispetto alla capacità degli uffici. La messa in disponibilità di chi rifiuta due offerte è una scelta di valori, non tecnica.",
+   "condizione": "Avviare con la variante PILOTA su tre ministeri, partendo dalle funzioni già automatizzate con 09-C7; verificare prima che nella stessa provincia esistano posti vacanti reali e compatibili; pubblicare tempi ed errori prima e dopo ogni chiusura."
+  },
+  {
+   "proposta": "09-C6",
+   "giudizio": "favorevole",
+   "motivo": "Gli indicatori di servizio per ufficio calcolati dai sistemi informativi sono la base di misura di cui hanno bisogno la certificazione dei risparmi, il costo per servizio e la valutazione ex post; senza di essi un'efficienza che peggiora il servizio non si vede. La proposta esclude espressamente biometria, monitoraggio continuo e decisioni automatizzate sulle persone, in linea con il vincolo della domanda. Il costo è basso; la variante è una scelta del Consiglio, ma la parte sugli indicatori è quella tecnicamente necessaria alle altre regole."
+  },
+  {
+   "proposta": "09-C1",
+   "giudizio": "favorevole",
+   "motivo": "La valutazione ex post obbligatoria è credibile solo se dati, codice e ipotesi sono pubblici e replicabili da terzi, e se i microdati sono accessibili in ambiente sicuro: è il contenuto della proposta. Senza questa infrastruttura la valutazione ex post replica il limite di AIR e VIR. Va coordinata con il mandato M030 sul recepimento della direttiva (UE) 2023/2864. Il costo a regime (0,035-0,07 mld) è una stima GovernAI, da verificare."
+  },
+  {
+   "proposta": "09-C13",
+   "giudizio": "condizionato",
+   "motivo": "Usa uno standard che esiste già per legge e accompagna la pubblicazione con una diagnosi fatta insieme al Comune, che è ciò che l'evidenza indica come necessario perché il confronto produca cambiamenti. Il limite è nei dati: un solo anno, nessuna Regione a statuto speciale, fattori che lo standard non vede.",
+   "condizione": "Selezione su due anni consecutivi di dati come previsto, diagnosi prima di ogni pubblicazione nominativa, e squadre tecniche effettivamente disponibili (09-C3 è in vigore): senza assistenza i Comuni piccoli non hanno la capacità di scrivere e attuare il piano."
+  },
+  {
+   "proposta": "08-P7",
+   "giudizio": "favorevole",
+   "motivo": "Base di dati esistente, costo minimo, indicatori su enti e procedure e non su persone, validazione indipendente annuale dei falsi positivi. L'obbligo di completezza dei dati è la parte più importante e va attuato per primo, con trasmissione automatica dalle piattaforme certificate, per non caricare i piccoli Comuni. La stima di 0,29 mld di risparmio è un ordine di grandezza GovernAI e non va usata come copertura."
+  }
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "inflazione", "condizione": ">", "soglia": 4.5, "periodo": "2026-12", "probabilita": 0.8},
+  {"indicatore": "pil_trimestrale", "condizione": "<", "soglia": 0.3, "periodo": "2026-Q4", "probabilita": 0.75},
+  {"indicatore": "disoccupazione", "condizione": ">", "soglia": 6.3, "periodo": "2026-12", "probabilita": 0.7}
+ ]
+}

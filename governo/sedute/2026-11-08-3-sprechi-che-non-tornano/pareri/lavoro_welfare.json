@@ -1,0 +1,182 @@
+{
+  "esperto": "lavoro_welfare",
+  "sintesi": "Risposta alla domanda: nella mia materia gli sprechi tornano soprattutto per tre vie. La prima sono gli incentivi all'assunzione e gli sgravi contributivi prorogati di anno in anno senza una valutazione con gruppo di confronto. La seconda sono le deroghe pensionistiche temporanee rinnovate a ogni manovra. La terza sono i risparmi di personale annunciati e poi riassorbiti con esternalizzazioni, contratti flessibili e nuove assunzioni. Le regole che reggono meglio alla prova dei dati sono la valutazione ex post disegnata prima dell'avvio, sui dati amministrativi INPS e delle comunicazioni obbligatorie, e la scadenza con voto esplicito; per lavoro e welfare però la valutazione deve guardare ad almeno 2-3 anni, perché gli effetti di formazione e politiche attive maturano tardi, e una revisione a base zero annuale rischia di chiudere le misure sbagliate. Due avvertenze tecniche: la spesa per prestazioni che cresce perché l'aiuto arriva a chi ne ha diritto non è uno spreco, e un risparmio ottenuto perché l'aiuto non viene richiesto non è efficienza; inoltre gli sgravi contributivi non stanno nel perimetro delle spese fiscali e rischiano di sfuggire alla clausola di scadenza (perimetro da verificare). Sull'automazione l'evidenza dice che il risparmio arriva solo se si chiudono funzioni intere e si ricolloca davvero il personale; la misura va tenuta a livello di processo e di ufficio, non di singolo dipendente. Quanto valga ogni regola in euro, per la parte lavoro e welfare, è da verificare: nessuna stima validata è disponibile nei documenti della seduta.",
+  "pareri": [
+    {
+      "tema": "Valutazione ex post obbligatoria di incentivi all'assunzione e politiche attive",
+      "parere": "È la regola con il fondamento empirico più solido nella mia materia, a tre condizioni. 1) Il disegno di valutazione (gruppo di confronto, indicatore, dati) va scritto nella norma che istituisce o proroga la misura, non dopo: senza gruppo di confronto si misura il numero di assunzioni agevolate, non quelle aggiuntive. 2) L'orizzonte minimo è 2-3 anni: una valutazione a 12 mesi penalizza la formazione e premia gli incentivi con effetto immediato ma in buona parte non aggiuntivo. 3) Chi valuta deve avere accesso per legge ai dati INPS e alle comunicazioni obbligatorie in forma pseudonimizzata. Chi la applica: INAPP e INPS per i dati, UPB o un valutatore terzo per il giudizio; il ministero che gestisce la misura non valuta sé stesso. Norma: clausola valutativa tipo nella L. 196/2009 o nella legge di 01-P2, con accesso ai dati e pubblicazione dei risultati. Paesi: Germania (ricerca valutativa IAB prevista dal codice sociale) e Danimarca (agenzia STAR, sperimentazioni randomizzate e banca delle evidenze sulle politiche del lavoro); i riferimenti normativi puntuali sono da verificare.",
+      "evidenze": [
+        {
+          "fonte": "Card, Kluve e Weber, «What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations», Journal of the European Economic Association, 2018",
+          "dato": "Meta-analisi di oltre 200 studi: effetti medi vicini a zero nel breve periodo, più positivi dopo 2-3 anni; i programmi di formazione rendono di più nel medio periodo; i programmi di occupazione pubblica diretta risultano i meno efficaci"
+        },
+        {
+          "fonte": "Sestito e Viviano, «Firing costs and firm hiring: evidence from an Italian reform», Economic Policy, 2018 (Banca d'Italia)",
+          "dato": "Sull'esonero contributivo del 2015: una quota rilevante delle nuove assunzioni a tempo indeterminato è attribuibile all'incentivo, ma con costo elevato per posto aggiuntivo; le quote precise (ordine del 40%, dati del Veneto) sono da verificare sul testo"
+        },
+        {
+          "fonte": "Scheda 02-C9, programma GovernAI (Ministero del lavoro e INAPP, note di monitoraggio GOL)",
+          "dato": "GOL: 4,4 mld PNRR più 1 mld; 3.076.507 beneficiari rendicontati al 31/12/2025 contro un obiettivo di 3 milioni. Il dato misura le prese in carico, non l'effetto sull'occupazione; la scheda stessa indica le cifre come da riscontrare sull'originale"
+        },
+        {
+          "fonte": "Scheda 02-C10, programma GovernAI (INAPP-INPS, XXII rapporto sull'apprendistato)",
+          "dato": "569.264 apprendisti nel 2022, il 97,7% con contratto professionalizzante; solo circa uno su cinque ha svolto la formazione pubblica prevista: l'agevolazione contributiva è pagata anche quando la formazione non c'è"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non esiste una stima validata di quanta spesa italiana per incentivi al lavoro sia priva di effetto aggiuntivo: il valore in euro della regola è da verificare. La letteratura è divisa sull'entità del peso morto degli sgravi generalizzati (per esempio sulla decontribuzione per il Mezzogiorno le valutazioni disponibili sono poche e da verificare). Le valutazioni randomizzate in Italia sono rare e i risultati di altri Paesi non si trasferiscono automaticamente a un mercato del lavoro con forti divari territoriali."
+    },
+    {
+      "tema": "Clausole di scadenza su agevolazioni fiscali e contributive per il lavoro",
+      "parere": "La scadenza con voto esplicito e scheda di valutazione è efficace contro la proroga automatica, ma nel lavoro ha due effetti collaterali noti che la norma deve prevenire. Primo: gli incentivi che scadono a data fissa spostano le assunzioni nel tempo (anticipo prima della scadenza, calo subito dopo) senza aumentarle; servono scadenze annunciate con almeno 12 mesi di anticipo e, dove si riduce, un'uscita graduale. Secondo: il perimetro. Gli esoneri e gli sgravi contributivi sono minori entrate degli enti previdenziali e, salvo verifica, non rientrano tra le 573 spese fiscali censite dal MEF: se la clausola di 01-P2 vale solo per le spese fiscali, la parte più costosa degli incentivi al lavoro resta fuori. Chi la applica: MEF per le spese fiscali, Ministero del lavoro e INPS per le agevolazioni contributive, con la stessa Commissione indipendente. Scelta di valore che spetta al Consiglio: quali agevolazioni per famiglia e disabilità esentare dalla scadenza (01-P2 le esenta dalla scadenza ma non dalla valutazione).",
+      "evidenze": [
+        {
+          "fonte": "Scheda 01-P2, programma GovernAI (MEF, Rapporto sulle spese fiscali 2025; UPB, Focus 4/2024)",
+          "dato": "573 spese fiscali erariali per 129,7 mld nel 2026; l'UPB ne contava 466 nel 2018 e 625 nel 2024"
+        },
+        {
+          "fonte": "INPS, Osservatorio sul precariato, dati 2015-2016",
+          "dato": "Picco di assunzioni e trasformazioni a tempo indeterminato a dicembre 2015, prima della riduzione dell'esonero triennale, e calo nei mesi successivi; l'entità precisa è da verificare"
+        },
+        {
+          "fonte": "INPS, Rapporto annuale (sezione sulle agevolazioni contributive)",
+          "dato": "L'importo annuo complessivo delle agevolazioni contributive e la sua crescita negli ultimi anni: da verificare"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho verificato sul testo del Rapporto MEF se e quali agevolazioni contributive siano già censite tra le spese fiscali: il rischio di perimetro va confermato dalla Ragioneria. Non sappiamo quanta parte dei 7,37 mld di riordino del Piano strutturale riguardi misure per il lavoro (è l'oggetto del mandato M011). L'esperienza internazionale sulle clausole di scadenza è mista: dove il rinnovo è in blocco, la scadenza diventa un rito."
+    },
+    {
+      "tema": "Automazione delle procedure ripetitive della PA: effetti sul lavoro e condizioni perché il risparmio sia vero",
+      "parere": "L'automazione libera ore, ma il risparmio di bilancio arriva solo se si chiudono funzioni intere, si ricolloca davvero il personale e si misura la spesa totale per funzione (personale più esternalizzazioni, somministrazione e consulenze). Le esperienze documentate mostrano che i risparmi dichiarati superano di molto quelli dimostrati e che la mobilità senza posti concreti e formazione diventa un parcheggio. Tre rischi specifici per il lavoro: l'esposizione è più alta per le mansioni impiegatizie, in maggioranza svolte da donne; la non sostituzione riduce gli ingressi di giovani nella PA mentre la disoccupazione under 25 è al 21,8%; il personale delle ditte esternalizzate non ha le garanzie dei dipendenti pubblici. Sul vincolo posto dalla domanda: la misura delle ore liberate va fatta per processo e per ufficio; il controllo a distanza dell'attività del singolo è già limitato dall'art. 4 della L. 300/1970, che si applica anche al lavoro pubblico (rinvio dell'art. 51 del d.lgs. 165/2001, da verificare sul testo vigente). Chi la applica: Funzione pubblica e AgID per la mappa, RGS per la certificazione, con accordo sindacale prima di ogni progetto.",
+      "evidenze": [
+        {
+          "fonte": "Scheda 09-C12, programma GovernAI (Rigsrevisionen, Danimarca, gennaio 2016)",
+          "dato": "Posta digitale obbligatoria: nel 2015 lo Stato ha tagliato 48 milioni di corone su 244 attesi, circa un quinto, perché il tempo risparmiato era disperso in molti uffici"
+        },
+        {
+          "fonte": "Scheda 09-C12, programma GovernAI (National Audit Office, Regno Unito, 2007)",
+          "dato": "Programma Gershon: dei 13,3 mld di sterline di efficienze dichiarate, solo il 26% era dimostrato"
+        },
+        {
+          "fonte": "Scheda 09-C12, programma GovernAI (dati dei ministeri portoghesi riportati dalla stampa; Corte dei conti, Sezione autonomie, 8/2016)",
+          "dato": "Portogallo 2006-2008: su 1.734 dipendenti in mobilità speciale meno del 10% ricollocato in due anni. Italia, Province 2015-2017: circa 20.000 dipendenti ricollocati in circa due anni, risparmi non dimostrati"
+        },
+        {
+          "fonte": "ILO, Working Paper 140, 2025 (citato nella scheda 09-C7)",
+          "dato": "Nei Paesi ad alto reddito il 9,6% dei posti di lavoro femminili è nella fascia di massima esposizione all'IA generativa, contro il 3,5% di quelli maschili"
+        },
+        {
+          "fonte": "INPS, Osservatorio sui lavoratori pubblici, 11/11/2025 (citato nella scheda 09-C8)",
+          "dato": "Oltre 3,7 milioni di lavoratrici e lavoratori pubblici; 661.919 (17,7%) nella fascia 55-59 anni; al massimo un terzo andrà in pensione entro dieci anni"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non esiste una mappa nazionale dei processi ripetitivi né una misura delle ore liberabili nella PA italiana: gli scenari di risparmio di 09-C11 e 09-C12 sono stime del progetto, non dati. La letteratura sull'effetto dell'IA generativa sull'occupazione impiegatizia è recente e discorde tra sostituzione e complemento. Il dato portoghese viene dalla stampa, non da una fonte ufficiale verificata."
+    },
+    {
+      "tema": "Revisione della spesa e prestazioni sociali: distinguere lo spreco dal diritto non esercitato",
+      "parere": "Nelle prestazioni sociali la revisione annuale o a base zero deve usare due indicatori insieme: la spesa e la quota di aventi diritto raggiunti. Senza il secondo, una misura complicata che pochi chiedono appare efficiente e una misura automatica che arriva a tutti appare uno spreco. Lo spreco vero in questo campo è di tre tipi: pagamenti non dovuti perché i redditi usati sono vecchi di due anni, costi di intermediazione, e sovrapposizioni tra bonus. Su tutti e tre la leva è la qualità dei dati (registro mensile dei redditi, ISEE precompilato), non il taglio lineare. Chi la applica: INPS misura e pubblica ogni anno la quota di aventi diritto raggiunti per fascia di ISEE e territorio, in forma aggregata. Scelta di valore che spetta al Consiglio: quanta maggiore spesa per prestazioni accettare come effetto di un accesso più semplice, con lo spread in salita e l'allerta che sconsiglia nuova spesa permanente.",
+      "evidenze": [
+        {
+          "fonte": "Scheda 09-C14, programma GovernAI (INPS; Banca d'Italia)",
+          "dato": "L'Assegno unico, quasi automatico, raggiunge il 94,8% dei figli; il bonus nido arriva al 31% delle famiglie con ISEE sotto 25.000 euro; l'Assegno di inclusione raggiunge 608.000 famiglie, circa metà della platea potenziale stimata dalla Banca d'Italia"
+        },
+        {
+          "fonte": "Scheda 09-C14, programma GovernAI (INPS; Ministero del lavoro)",
+          "dato": "Nel 2025 l'83,4% degli 11 milioni di ISEE è passato da un CAF; lo Stato paga almeno 0,68 mld l'anno a CAF e patronati; 1,2 milioni di famiglie ricevono l'Assegno unico senza ISEE, in media 82 euro al mese contro 372"
+        },
+        {
+          "fonte": "Scheda 02-C4, programma GovernAI (ISTAT, La povertà in Italia 2025; INPS)",
+          "dato": "5,4 milioni di persone in povertà assoluta (9,3%), 2,1 milioni di famiglie; l'ADI raggiunge 690 mila nuclei a giugno 2026, circa un terzo delle famiglie in povertà assoluta"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "L'importo dei pagamenti non dovuti e recuperati dall'INPS sulle prestazioni legate al reddito è da verificare. I due dati sui nuclei ADI (608.000 e 690 mila) vengono da schede diverse e da date diverse: vanno riconciliati sulla fonte INPS. La maggiore spesa attesa da un accesso più semplice non è stimata (mandato M031). Le stime di platea potenziale dipendono da ipotesi su redditi e patrimoni non dichiarati."
+    },
+    {
+      "tema": "Pensioni: le deroghe temporanee come spesa che ritorna",
+      "parere": "La voce di spesa sociale in cui il ritorno è più documentato è quella delle uscite anticipate in deroga, introdotte come temporanee e rinnovate o sostituite a ogni legge di bilancio, e delle sospensioni dell'adeguamento automatico dei requisiti alla speranza di vita. Una regola permanente coerente con la domanda è procedurale: ogni deroga ai requisiti ordinari ha una scadenza, una stima pluriennale validata dalla Ragioneria e una relazione ex post dell'INPS su quanti l'hanno usata e a quale costo effettivo, prima di ogni proroga. L'esperienza internazionale dice che i meccanismi automatici aiutano ma non bastano: i governi li sospendono quando scattano. La scelta tra flessibilità in uscita e sostenibilità è politica e spetta al Consiglio; tecnicamente segnalo solo che la proroga senza consuntivo è il meccanismo con cui la spesa ritorna.",
+      "evidenze": [
+        {
+          "fonte": "OCSE, Pensions at a Glance 2021, capitolo sui meccanismi automatici di aggiustamento",
+          "dato": "Circa due terzi dei Paesi OCSE hanno qualche meccanismo automatico; diversi sono stati sospesi o modificati quando sono scattati (per esempio il meccanismo di equilibrio svedese dopo il 2009)"
+        },
+        {
+          "fonte": "Leggi di bilancio 2019-2026 e d.l. 4/2019",
+          "dato": "Sequenza di deroghe annuali (Quota 100, poi 102 e 103; Opzione donna; APE sociale) e sospensione fino al 2026 dell'adeguamento alla speranza di vita del requisito contributivo per la pensione anticipata; il costo complessivo a consuntivo è da verificare su INPS e UPB"
+        },
+        {
+          "fonte": "giuridico/quadro.md, programma GovernAI (Corte cost. 70/2015, 173/2016, 234/2020)",
+          "dato": "Limiti costituzionali: prelievi al massimo triennali, progressivi e interni al sistema; tagli alla perequazione graduati e non ripetuti"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho potuto verificare in questa seduta i consuntivi INPS e UPB delle singole deroghe né le norme vigenti a dicembre 2026 su uscite anticipate e adeguamento dei requisiti: gli importi sono da verificare. Gli effetti delle uscite anticipate sull'occupazione dei giovani sono controversi: la letteratura prevalente non trova una sostituzione uno a uno."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "01-P2",
+      "giudizio": "condizionato",
+      "motivo": "La scadenza con scheda di valutazione e voto esplicito è lo strumento giusto contro gli incentivi al lavoro prorogati senza prova. Così com'è, però, rischia di lasciare fuori gli sgravi contributivi e di produrre anticipi e cali di assunzioni attorno alle date di scadenza.",
+      "condizione": "Estendere la stessa regola (scadenza, scheda, voto) alle agevolazioni contributive gestite dall'INPS, dopo verifica del perimetro con la Ragioneria; per gli incentivi all'assunzione prevedere preavviso di almeno 12 mesi e uscita graduale; scrivere nella scheda di valutazione l'indicatore delle assunzioni aggiuntive con gruppo di confronto e un orizzonte di almeno 24 mesi."
+    },
+    {
+      "proposta": "09-C7",
+      "giudizio": "favorevole",
+      "motivo": "È costruita secondo l'evidenza: misura le ore prima di contare risparmi, prevede un accordo con i sindacati, la riqualificazione con priorità alle aree più esposte, dati per genere e una clausola per il personale delle ditte esternalizzate. La misura per processo e per ufficio rispetta il vincolo sulla sorveglianza dei singoli."
+    },
+    {
+      "proposta": "09-C11",
+      "giudizio": "condizionato",
+      "motivo": "Le regole contro l'elusione (spesa consolidata con le partecipate, spesa totale per funzione, costo per servizio) rispondono ai modi documentati in cui la spesa di personale ritorna. Gli scenari da 50.000 a 218.000 posti non sostituiti sono però stime del progetto senza una mappa dei processi, e la non sostituzione riduce gli ingressi di giovani con la disoccupazione under 25 al 21,8%.",
+      "condizione": "Partire dalla variante PILOTA sulle tre amministrazioni di 09-C7; non usare gli scenari come copertura né come obiettivo di posti; pubblicare ogni anno il saldo tra uscite e ingressi per età e genere e mantenere una quota di ingressi per giovani nei profili tecnici (09-C3, apprendisti di 02-C10)."
+    },
+    {
+      "proposta": "09-C12",
+      "giudizio": "condizionato",
+      "motivo": "Chiudere funzioni intere è il solo modo documentato di trasformare l'automazione in risparmio, ma le ricollocazioni riuscite sono poche: sotto il 10% in due anni in Portogallo, risparmi non dimostrati per le Province italiane. La cessazione del rapporto dopo due rifiuti e 24 mesi di disponibilità pesa in modo diverso su chi ha carichi di cura o vive lontano dai posti offerti: è una scelta di valore che spetta al Consiglio.",
+      "condizione": "Variante PILOTA con valutazione indipendente; chiusura di una funzione solo quando esistono posti vacanti reali nella stessa provincia e il percorso di riqualificazione è finanziato; definizione per legge di «offerta adeguata» che tenga conto di distanza, orario, carichi di cura e disabilità; obiettivo dell'80% di ricollocati entro 12 mesi verificato prima di ogni estensione."
+    },
+    {
+      "proposta": "01-P18",
+      "giudizio": "favorevole",
+      "motivo": "Un registro mensile dei redditi riduce alla fonte i pagamenti non dovuti e i recuperi successivi su prestazioni oggi calcolate su redditi di due anni prima, e rende possibile l'uscita graduale dall'ADI. È una regola permanente contro lo spreco che non aggiunge adempimenti se sostituisce flussi esistenti. Restano ferme le garanzie sui dati indicate nella scheda (base di legge, finalità chiuse, valutazione d'impatto)."
+    },
+    {
+      "proposta": "09-C14",
+      "giudizio": "condizionato",
+      "motivo": "Riduce costi di intermediazione e disparità di accesso, ma fa crescere la spesa per prestazioni già previste dalla legge. Non è spreco, e una regola contro gli sprechi non deve contarla come tale; va però stimata e coperta, con lo spread in salita.",
+      "condizione": "Attendere la stima INPS-Ragioneria del mandato M031 prima di passare oltre la variante ZERO; pubblicare ogni anno la quota di aventi diritto raggiunti in forma aggregata, per fascia di ISEE e territorio."
+    },
+    {
+      "proposta": "02-C9",
+      "giudizio": "favorevole",
+      "motivo": "Limitatamente al metodo, che è quello chiesto dalla domanda: sperimentazione randomizzata in 10 province nella variante PILOTA, valutazione controfattuale INAPP pubblicata e revisione del percorso intensivo se dopo 3 anni non c'è effetto sull'occupazione. È il modello di clausola valutativa da replicare; l'orizzonte di 3 anni è coerente con la letteratura."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "disoccupazione",
+      "condizione": ">",
+      "soglia": 6.3,
+      "periodo": "2026-12",
+      "probabilita": 0.78
+    },
+    {
+      "indicatore": "disoccupazione_giovani",
+      "condizione": ">",
+      "soglia": 20.0,
+      "periodo": "2026-12",
+      "probabilita": 0.8
+    },
+    {
+      "indicatore": "neet",
+      "condizione": "<",
+      "soglia": 14.0,
+      "periodo": "2026",
+      "probabilita": 0.72
+    }
+  ]
+}

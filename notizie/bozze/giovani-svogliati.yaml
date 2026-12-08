@@ -1,0 +1,95 @@
+# Bozza di riverifica, 2026-12-08. Non pubblicata: la approva una persona del progetto.
+# Il campo `controllo` lo scrive il secondo revisore.
+id: giovani-svogliati
+tipo: spiegazione
+titolo: Le nuove generazioni sono svogliate, ed è per questo che l'Italia va così
+tema: Generazioni ed economia
+data: '2026-12-08'
+riverifica: '2027-03-08'
+giudizio: troppo_semplice
+in_breve: 'Prende un problema vero, un''Italia che cresce poco da trent''anni, e gli dà una sola causa: il carattere dei giovani. I tempi non tornano: la crescita si ferma intorno al 2000 e il debito esplode negli anni ''70 e ''80, prima che chi oggi ha 25-35 anni lavorasse. E i giovani di oggi studiano più dei genitori, anche se meno dei coetanei europei.'
+di_vero:
+- {testo: 'I giovani che non studiano e non lavorano (NEET, 15-29 anni) sono ancora più della media UE: 13,3% contro 11,0% nel 2025.', fonte: 'Eurostat, notizia del 28 maggio 2026', link: 'https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2'}
+- {testo: 'I laureati tra i 25 e i 34 anni sono il 31,1%, contro il 44,8% della media UE: l''Italia è penultima.', fonte: 'ISTAT, Livelli di istruzione e ritorni occupazionali, anno 2025', link: 'https://www.istat.it/wp-content/uploads/2026/11/Report_LivelliRitorniOccupazionali_Anno-2025.pdf'}
+- {testo: Solo il 37% degli studenti finisce l'università nei tempi previsti., fonte: 'OCSE, citato dal Governatore della Banca d''Italia, lezione del 15 gennaio 2026', link: 'https://www.bancaditalia.it/pubblicazioni/interventi-governatore/integov2026/20260115-panetta/index.html'}
+fatti:
+- {testo: 'Il PIL reale per abitante cresceva del 3,0% l''anno negli anni ''70 e dell''1,9% nel 1980-2000, come in Germania e Francia. Poi 0,4% l''anno nel 2000-2008 e 0,2% nel 2008-2023 (0,3% fino al 2025, dato provvisorio). Nel 2008-2023 la Germania è a 0,8%, la Francia a 0,5%, la Spagna a 0,3%.', fonte: 'Commissione europea, banca dati AMECO (serie RVGDP) per 1970-2000; Eurostat, nama_10_pc (aggiornamento del 7 dicembre 2026), per 2000-2025', link: 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ'}
+- {testo: 'La produttività del lavoro (PIL per ora lavorata) cresceva del 3,7% l''anno negli anni ''70 e dell''1,6% negli anni ''80 e ''90; poi 0,0% nel 2000-2010 e circa 0,5% nel 2010-2020. In Germania nello stesso periodo: 3,8%, 2,3%, 2,2%, 0,9%, 1,0%.', fonte: 'Commissione europea, AMECO (PIL reale diviso ore lavorate); controllo con Eurostat nama_10_lp_ulc; ISTAT, Misure di produttività 1995-2024', link: 'https://www.istat.it/comunicato-stampa/misure-di-produttivita-anni-1995-2024/'}
+- {testo: Il debito pubblico passa dal 37% del PIL nel 1970 al 92% nel 1989 e al 120% nel 1994. Il salto avviene negli anni '70 e '80., fonte: 'Banca d''Italia, Il debito pubblico italiano dall''Unità a oggi (2008), e Osservatorio CPI (2025)', link: 'https://osservatoriocpi.unicatt.it/pubblicazioni/2025/le-cause-dell-aumento-del-debito-pubblico-dal-1970-a-oggi.html'}
+- {testo: 'Nel 2025 gli interessi sul debito sono costati 87,2 miliardi, il 3,8% del PIL, il valore più alto dell''area euro: quasi quanto tutta la spesa per scuola e università (4,0% del PIL nel 2024).', fonte: 'Eurostat, gov_10a_main (interessi) e gov_10a_exp, funzione istruzione (COFOG)', link: 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=IT&geo=EA20&sector=S13&na_item=D41PAY&unit=PC_GDP&unit=MIO_EUR'}
+- {testo: 'I NEET sono scesi dal 25,7% del 2015 al 13,3% del 2025: il calo più forte di tutta l''Unione europea.', fonte: 'Eurostat, notizia del 28 maggio 2026', link: 'https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2'}
+- {testo: 'La paga netta reale degli under 30 è scesa del 17,5% rispetto alla media degli anni ''80 (da 1.435 a 1.184 euro al mese, in euro del 2022); per chi ha 51-65 anni il calo è del 6,8%.', fonte: 'Banca d''Italia, Indagine sui bilanci delle famiglie, tavole storiche (S23 rivalutata con S0); calcolo ricontrollato da GovernAI', link: 'https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html'}
+- {testo: 'Tra i dipendenti di 15-24 anni, quelli a termine erano l''11,8% nel 1983 e sono il 49,9% nel 2025 (il massimo è stato il 61,7% nel 2021).', fonte: 'Eurostat, indagine sulle forze di lavoro (lfsa_etgaed e lfsi_pt_a); serie con una rottura nel 1992-1993', link: 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_pt_a?geo=IT&age=Y15-24&sex=T'}
+- {testo: 'Tra il 2013 e il 2022 l''Italia ha perso, al netto dei rientri, oltre 87.000 laureati di 25-34 anni: 132.000 espatri e 45.000 rientri.', fonte: 'ISTAT, Migrazioni interne e internazionali della popolazione residente, anni 2022-2023 (28 maggio 2024)', link: 'https://www.istat.it/it/files/2024/05/Migrazioni-interne-e-internazionali-della-popolazione-residente.pdf'}
+- {testo: 'Ricchezza netta media reale delle famiglie: con capofamiglia fino a 30 anni era 162.000 euro nel 1991 e 111.000 nel 2022 (-32%); con capofamiglia oltre i 65 anni da 149.000 a 304.000 (+104%). I campioni dei più giovani sono piccoli.', fonte: 'Banca d''Italia, Indagine sui bilanci delle famiglie, tavole storiche (S40), euro del 2022', link: 'https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html'}
+- {testo: 'I giovani lasciano la casa dei genitori a 30,2 anni, contro 26,3 nella media UE (2025).', fonte: 'Eurostat, yth_demo_030 (età media stimata di uscita dalla famiglia), dato 2025', link: 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/yth_demo_030?geo=IT&geo=EU27_2020&sex=T'}
+- {testo: 'Gli over 65 sono il 24,7% della popolazione; l''età media del Parlamento eletto nel 2022 è 51 anni, 57 al Senato. Chi decide non è giovane.', fonte: 'ISTAT, Previsioni della popolazione; Dipartimento per le politiche giovanili', link: 'https://www.istat.it/wp-content/uploads/2026/08/Previsioni-popolazione-residente-famiglie-forze-lavoro.pdf'}
+tabella_titolo: Giovani di oggi e generazione dei genitori
+tabella:
+- [Indicatore, Prima, Oggi, Media UE oggi]
+- [Laureati 25-34 anni, 10% (2000), '31,1% (2025)', '44,8%']
+- [NEET 15-29 anni, '25,7% (2015)', '13,3% (2025)', '11,0%']
+- [Dipendenti 15-24 anni a termine, '11,8% (1983)', '49,9% (2025)', —]
+- [Paga netta reale under 30 (euro 2022), 1.435 (anni '80), 1.184 (2022), —]
+- [Età di uscita dalla famiglia, —, '30,2 anni (2025)', '26,3 anni']
+tabella_fonte: ISTAT, Eurostat, OCSE; paghe dalle tavole storiche dell'indagine della Banca d'Italia.
+cause:
+- {testo: 'Produttività ferma: imprese che hanno adottato poco e tardi le tecnologie digitali.', fonte: 'Bugamelli e altri, Banca d''Italia QEF n. 422 (2018); Schivardi e Schmitz, JEEA (2020)', link: 'https://www.bancaditalia.it/pubblicazioni/qef/2018-0422/index.html'}
+- {testo: 'Molte imprese piccole e familiari, gestite più per fedeltà che per merito.', fonte: 'Pellegrino e Zingales, Diagnosing the Italian Disease, NBER (2017)', link: 'https://www.nber.org/papers/w23964'}
+- {testo: Credito finito a imprese poco produttive dopo l'arrivo dell'euro., fonte: 'Gopinath e altri, Quarterly Journal of Economics (2017)', link: 'https://academic.oup.com/qje/article/132/4/1915/3871448'}
+- {testo: 'Giustizia civile lenta: dove i tribunali sono più lenti le imprese restano più piccole.', fonte: 'Giacomelli e Menon, Journal of Economic Geography (2017)', link: 'https://academic.oup.com/joeg/article/17/6/1251/2930580'}
+- {testo: Burocrazia e regole complesse che frenano investimenti e concorrenza., fonte: 'OCSE, Studi economici sull''Italia 2026', link: 'https://www.oecd.org/it/publications/studi-economici-dell-ocse-italia-2026_fea691db-it.html'}
+- {testo: 'Demografia: circa 370.000 nascite nel 2024 e 1,18 figli per donna; milioni di persone in età da lavoro in meno entro il 2050.', fonte: 'ISTAT; Banca d''Italia, lezione del Governatore del 15 gennaio 2026', link: 'https://www.bancaditalia.it/pubblicazioni/interventi-governatore/integov2026/20260115-panetta/index.html'}
+- {testo: 'Poca spesa per l''istruzione: il 4,0% del PIL nel 2024 contro il 4,7% della media UE, e l''8,0% della spesa pubblica, la quota più bassa dell''UE; le pensioni valgono il 15,2% del PIL nel 2025.', fonte: 'Eurostat, gov_10a_exp (COFOG, istruzione), 2024; Ragioneria generale dello Stato, Rapporto n. 27 (2026)', link: 'https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Attivit--i/Spesa-soci/Attivita_di_previsione_RGS/2026/Rapporto-2026-n.27_Sintesi.pdf'}
+- {testo: 'Infine un pregiudizio antico: gli adulti tendono a giudicare carenti i giovani perché ricordano male com''erano loro alla stessa età.', fonte: 'Protzko e Schooler, Kids these days, Science Advances (2019)', link: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6795513'}
+manca: ['I tempi: la crescita si ferma e il debito si forma quando i giovani di oggi non erano ancora al lavoro, o non erano nati.', 'Il confronto giusto: rispetto ai genitori i giovani studiano di più; rispetto ai coetanei europei studiano e lavorano di meno. Sono due cose diverse.', 'Causa o conseguenza: lavoro precario, paghe d''ingresso basse e case care spiegano molti comportamenti che sembrano svogliatezza.', 'Chi decide: le scelte su debito, pensioni, scuola e lavoro le hanno prese governi votati dagli adulti di allora. La responsabilità non è di una generazione sola, né di quella dei padri.']
+punti_di_vista:
+- {chi: Liberale di mercato, testo: 'Il problema non sono i giovani ma le regole: poca concorrenza, burocrazia, tasse alte sul lavoro e un mercato del lavoro con tutele forti per chi è dentro e precarietà per chi entra. Rimedi: più concorrenza, meno tasse sul lavoro, più merito.'}
+- {chi: Keynesiana, testo: 'Il problema è la domanda: austerità, investimenti pubblici tagliati e salari fermi hanno tenuto bassa l''economia, e gli ultimi arrivati pagano di più. Non si può chiedere voglia per un lavoro che manca. Rimedi: investimenti e salari.'}
+- {chi: Istituzionalista, testo: 'Contano le istituzioni: giustizia lenta, amministrazione poco efficiente, scuola poco legata al lavoro, raccomandazioni al posto del merito. Si costruiscono e si correggono in decenni e coinvolgono tutte le generazioni.'}
+- {chi: Equità tra generazioni, testo: 'Il paese ha favorito chi era già dentro: debito degli anni ''70-''80, pensioni generose per alcune coorti, poca spesa per la scuola. I giovani ereditano il conto e pesano poco al voto. Rimedi: un conto generazionale nei bilanci, più scuola e università.'}
+- {chi: 'Conservatrice, attenta a valori e famiglia', testo: 'Prende sul serio la preoccupazione dei padri: impegno, dovere, stabilità familiare e legami tra generazioni contano. Ma se i giovani non formano famiglie è anche perché mancano lavoro stabile e casa: il rimedio è sostenere famiglie e lavoro giovane, non il rimprovero.'}
+valori: [FUT, EQU, BEN, INN]
+proposte: [02-C11, 02-C1, 04-P14, 07-C9, 05-C12, 01-P9]
+domande: ['Se la colpa fosse dei giovani di oggi, quando dovrebbero essere cominciati i problemi? E quando sono cominciati davvero?', 'Che cosa faresti tu, a 25 anni, con un contratto di sei mesi e un affitto che vale metà dello stipendio?', 'Che cosa c''è di vero nella preoccupazione dei padri, e che cosa si potrebbe fare insieme?']
+da_verificare: ['Ore lavorate per età e generazione: non c''è un buon dato pubblico.']
+fonti:
+- ['https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ', 'Eurostat, PIL per abitante in volume (nama_10_pc)']
+- ['https://www.istat.it/comunicato-stampa/misure-di-produttivita-anni-1995-2024/', 'ISTAT, Misure di produttività 1995-2024']
+- ['https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html', 'Banca d''Italia, Indagine sui bilanci delle famiglie, tavole storiche']
+- ['https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2', 'Eurostat, giovani NEET nel 2025']
+- ['https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/yth_demo_030?geo=IT&geo=EU27_2020&sex=T', 'Eurostat, età di uscita dalla famiglia (yth_demo_030)']
+- ['https://www.istat.it/wp-content/uploads/2026/11/Report_LivelliRitorniOccupazionali_Anno-2025.pdf', 'ISTAT, Livelli di istruzione 2025']
+- ['https://www.bancaditalia.it/pubblicazioni/interventi-governatore/integov2026/20260115-panetta/index.html', 'Banca d''Italia, lezione del Governatore, 15 gennaio 2026']
+- ['https://osservatoriocpi.unicatt.it/pubblicazioni/2025/le-cause-dell-aumento-del-debito-pubblico-dal-1970-a-oggi.html', 'Osservatorio CPI, le cause del debito dal 1970']
+- ['https://pmc.ncbi.nlm.nih.gov/articles/PMC6795513', 'Protzko e Schooler, Kids these days (2019)']
+- ['https://www.politichegiovanili.gov.it/media/b4no2apj/5-2new.pdf', 'Dipartimento per le politiche giovanili, età media del Parlamento']
+- ['https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_generazioni.md', 'La nostra ricerca completa, con tutte le tabelle']
+correzioni: ['8 dic 2026: il dato sull''età di uscita dalla famiglia (30,2 anni, UE 26,3, anno 2025) ora rimanda alla tabella Eurostat giusta; la notizia Eurostat citata prima riportava i valori del 2024 (30,1 e 26,2). Aggiornato il collegamento allo studio OCSE 2026. Aggiunta la crescita 2008-2025 e il confronto con Germania, Francia e Spagna.', '8 dic 2026: corretto il collegamento allo studio di Gopinath e altri (Quarterly Journal of Economics, 2017): quello di prima apriva un altro articolo dello stesso fascicolo.']
+motivo: 'Fonte cambiata: Eurostat ha ripubblicato la tabella nama_10_pc il 7 dicembre 2026. Riaperta l''8 dicembre: i valori usati dalla scheda sono uguali a quelli controllati il 7 dicembre (Italia 30.630 euro nel 2000, 31.510 nel 2008, 32.680 nel 2023, 33.260 nel 2025 provvisorio; crescita 0,35% e 0,24% l''anno). Giudizio invariato. Riaperte anche le altre tabelle Eurostat (interessi, istruzione, contratti a termine, NEET, laureati): numeri confermati.'
+controllo:
+  esito: concorda_con_correzioni
+  note: >-
+    Secondo controllo dell'8 dicembre 2026, su tutte le fonti della bozza. Ricalcolati da Eurostat nama_10_pc
+    (aggiornata il 7 dicembre 2026): Italia 0,35% l'anno nel 2000-2008, 0,24% nel 2008-2023, 0,32% nel 2008-2025
+    (2025 provvisorio); 2008-2023 Germania 0,80%, Francia 0,51%, Spagna 0,35%: coincidono con la scheda.
+    yth_demo_030: Italia 30,2 e UE 26,3 nel 2025 (30,1 e 26,2 nel 2024): confermato. Confermati anche interessi
+    2025 (87.158 milioni, 3,8% del PIL, massimo dell'area euro; fuori dall'euro l'Ungheria è pari), istruzione 2024
+    (4,0% del PIL contro 4,7% UE; 8,0% della spesa, minimo UE), contratti a termine (11,8% nel 1983 ricalcolato da
+    lfsa_etgaed e lfsa_eegaed; 49,9% nel 2025; 61,7% nel 2021), NEET, laureati e «penultima» (ISTAT e Eurostat
+    edat_lfse_03: nell'UE solo la Romania è sotto), 37% di laureati in tempo, nascite, debito 37-92-120%, espatri
+    di laureati, over 65, pensioni 15,2% del PIL, età media del Parlamento (documento del Dipartimento per le
+    politiche giovanili). I tre studi segnati «da riaprire» sono stati riaperti: NBER dal PDF del working paper,
+    i due articoli OUP dalle pagine dell'editore e da Crossref; dicono quello che la scheda riporta.
+    Correzioni fatte: 1) il collegamento allo studio di Gopinath e altri era sbagliato (apriva un altro articolo,
+    sulla metropolitana di Londra): sostituito con quello giusto e scritto nelle correzioni pubbliche; 2) tolte da
+    «da verificare» le due voci ora risolte (i tre studi; la posizione «penultima»); 3) aggiunto tra le fonti il
+    documento sull'età media del Parlamento, che non aveva collegamento.
+    Limiti: la banca dati AMECO non rispondeva (errore 504), quindi i tassi 1970-2000 e la produttività per decennio
+    non sono stati ricalcolati oggi; valgono i calcoli del 7 dicembre (benchmark/notizie_verifiche_2026-12-07) e un
+    riscontro con la Banca mondiale (Italia 3,3% e 2,0%, annata diversa). Paghe e ricchezza per età (tavole storiche
+    Banca d'Italia) non ricalcolate oggi: la pagina si apre, i valori sono quelli della verifica del 7 dicembre.
+    «10% (2000)» per i laureati è il dato OCSE; Eurostat dà 10,6%. Lo studio NBER parla di gestione per fedeltà e
+    scarso merito; «piccole e familiari» è una sintesi. Nessun nome di persona nel testo oltre agli autori degli
+    studi; cinque punti di vista; nessuna frase copiata. Il giudizio «troppo semplice» segue dai fatti: problema
+    vero, una sola causa, e i tempi non tornano.

@@ -1,0 +1,225 @@
+{
+ "esperto": "giurista",
+ "sintesi": "Risposta alla domanda: sul piano giuridico uno spreco non ritorna solo se la regola che lo impedisce sta in una fonte che il governo successivo non può cambiare con una legge ordinaria o con un comma della legge di bilancio. In Italia una legge ordinaria non vincola le leggi successive: le regole che devono durare vanno scritte nella L. 243/2012 (legge rinforzata, modificabile solo in modo espresso e a maggioranza assoluta: Corte cost. 88/2014), nei regolamenti parlamentari (art. 64 Cost.) oppure agganciate a un obbligo dell'Unione; tutto il resto vale come autovincolo. Le sei regole sono tutte legittime e in gran parte hanno già una base nell'ordinamento (L. 196/2009 artt. 21 c. 11-bis e 22-bis, verifica dell'impatto della regolamentazione, d.lgs. 36/2023, d.lgs. 216/2010): conviene rafforzare gli strumenti esistenti, non creare organi nuovi, anche per rispettare il vincolo «niente nuova burocrazia». Chi le applica: Parlamento e Governo decidono, RGS, UPB, Corte dei conti e ANAC misurano e certificano; gli uffici collocati presso le Camere richiedono il loro consenso (Corte cost. 129/1981 e 120/2014). «Quanto vale» non è una domanda giuridica: per la legge un risparmio esiste solo quando gli stanziamenti sono ridotti e il risultato è accertato a consuntivo (art. 17 L. 196/2009), quindi nessuna di queste regole può essere usata come copertura in anticipo. I punti da correggere negli articolati riguardano la delega (art. 76 Cost.), l'affidamento sulle agevolazioni pluriennali, gli aiuti di Stato, l'autonomia di Regioni e Comuni (art. 119 Cost.) e la tutela delle persone che lavorano nella PA (art. 4 L. 300/1970, GDPR, AI Act).",
+ "pareri": [
+  {
+   "tema": "Durata delle regole: quale fonte le protegge dal cambio di governo",
+   "parere": "Una legge ordinaria che dice «d'ora in poi ogni rinnovo si vota separatamente» o «il tetto si supera solo con legge motivata» non vincola il legislatore successivo: basta una legge posteriore, anche la legge di bilancio, per derogare. Le regole permanenti reggono in tre sedi: (a) la L. 243/2012, che si modifica solo in modo espresso e a maggioranza assoluta (art. 81, sesto comma, Cost.); è la sede corretta per tetti di spesa per ministero, revisione annuale della spesa come fase obbligatoria del ciclo di bilancio e funzioni di valutazione dell'UPB; (b) i regolamenti di Camera e Senato, per le regole di procedura (voto separato sui rinnovi delle spese fiscali, inammissibilità degli emendamenti che prorogano un'agevolazione senza scheda di valutazione); (c) gli obblighi UE già vigenti (percorso della spesa netta del Reg. 2024/1263, quadri di bilancio a medio termine della direttiva 2011/85/UE come modificata nel 2024). Una legge costituzionale non è necessaria per nessuna delle sei regole. La legge di bilancio non può contenere norme ordinamentali o organizzatorie: le regole vanno in un disegno di legge a sé (per le parti in L. 243/2012 a maggioranza assoluta) o in un collegato. Norma da scrivere: un solo disegno di legge «conti pubblici» che modifica la L. 243/2012 (01-P16 e 01-P17) e la L. 196/2009 (artt. 21 c. 11-bis e 22-bis), più le modifiche coordinate dei regolamenti parlamentari.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenza 88/2014 (registro verificato del progetto, costituzione/giurisprudenza_verificata.json)",
+     "dato": "Giudizio sulla L. 243/2012, legge di attuazione dell'art. 81, sesto comma, Cost.: la legge è approvata a maggioranza assoluta e ha una competenza riservata; una legge ordinaria non può derogarla"
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 129/1981 e 120/2014 (registro verificato del progetto)",
+     "dato": "Autonomia organizzativa e contabile delle Camere: compiti e personale degli uffici presso le Camere (UPB) richiedono il loro consenso e, per le procedure, la modifica dei regolamenti"
+    },
+    {
+     "fonte": "L. 196/2009, art. 21 c. 1-quinquies, e L. 243/2012, art. 15 (richiamati in giuridico/quadro.md e giuridico/conformita_RIESAME.csv)",
+     "dato": "La prima sezione della legge di bilancio non può contenere norme di delega, ordinamentali o organizzatorie"
+    },
+    {
+     "fonte": "Regolamento (UE) 2024/1263; europa/semestre.md (raccomandazione del Consiglio del 10/07/2026)",
+     "dato": "Unico indicatore operativo: crescita della spesa netta; tetti 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029 (giuridico/quadro.md); procedura per disavanzo eccessivo sospesa"
+    },
+    {
+     "fonte": "Scheda 01-P16 del programma (benchmark del progetto): Svezia e Paesi Bassi",
+     "dato": "Tetti pluriennali di spesa in vigore dal 1997 (Svezia) e dal 1994 (Paesi Bassi); la forma giuridica di quei tetti nei due ordinamenti è da verificare su fonte primaria"
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non è deciso dalla giurisprudenza se i tetti per ministero rientrino nel contenuto che la L. cost. 1/2012 (art. 5) riserva alla legge rinforzata: se non vi rientrano, la norma inserita nella L. 243/2012 potrebbe essere trattata come ordinaria e quindi derogabile (questione da lasciare al costituzionalista). Portata dell'art. 22-bis L. 196/2009 vigente e stato del recepimento italiano della direttiva (UE) 2024/1265: da verificare su Normattiva. I regolamenti parlamentari non sono sindacabili dalla Corte: la loro osservanza dipende dalle Presidenze delle Camere."
+  },
+  {
+   "tema": "Clausole di scadenza sulle spese fiscali (01-P2): affidamento, delega e aiuti di Stato",
+   "parere": "La scadenza programmata di un'agevolazione è legittima: rientra nella discrezionalità del legislatore tributario e, con calendario pubblico e preavviso, non lede l'affidamento. Tre correzioni sono necessarie. (1) Delega: ordine e calendario delle scadenze vanno fissati dalla legge delega con criteri precisi, non rimessi alla Commissione (art. 76 Cost.; Corte cost. 192/2024 sui criteri direttivi generici). (2) Affidamento e Statuto del contribuente: la cessazione opera dal periodo d'imposta successivo e fa salve le rate e i crediti già maturati (L. 212/2000, art. 3); le agevolazioni condizionate a investimenti già avviati richiedono una norma transitoria. (3) Diritto UE: vanno escluse dalla decadenza automatica le esenzioni imposte da direttive (IVA, accise su carburante aereo e navale); molte spese fiscali selettive sono regimi di aiuto, e la proroga di un regime autorizzato o esentato è di norma una modifica da notificare o da ricondurre a un regolamento di esenzione vigente (il GBER 651/2014 scade il 31/12/2026). La scadenza quinquennale allinea quindi il calendario nazionale a quello degli aiuti di Stato e riduce il rischio di recupero. Il «voto separato con copertura» per il rinnovo vale solo come autovincolo se resta nella legge delega: per renderlo effettivo serve una modifica dei regolamenti parlamentari o dell'art. 21 L. 196/2009, con la scheda di valutazione come allegato obbligatorio. Chi la applica: Parlamento (rinnovo), MEF-Dipartimento Finanze e Commissione sulle spese fiscali (schede), UPB (validazione). Accesso ai dati dell'Agenzia delle entrate: base di legge espressa, pseudonimizzazione e valutazione d'impatto.",
+   "evidenze": [
+    {
+     "fonte": "Controllo giuridico del progetto, giuridico/conformita_COS.csv e conformita_FIS.csv (01-P2: condizionato)",
+     "dato": "Clausola di scadenza legittima; rischi: criteri di delega generici, rate pluriennali già maturate, autovincolo che non obbliga il legislatore futuro"
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 192/2024 (registro verificato del progetto)",
+     "dato": "Illegittimità di deleghe prive di principi e criteri direttivi sufficientemente specifici"
+    },
+    {
+     "fonte": "MEF, Rapporto annuale sulle spese fiscali 2025 (citato nella scheda 01-P2)",
+     "dato": "573 spese fiscali erariali per 129,7 mld nel 2026; riordino già iscritto nel Piano strutturale: 7,37 mld"
+    },
+    {
+     "fonte": "Raccomandazione del Consiglio del 10/07/2026 all'Italia (CELEX 32026H03925, europa/semestre.md) e giuridico/quadro.md",
+     "dato": "Tra le raccomandazioni 2026: ridurre spese fiscali e sussidi ambientalmente dannosi; GBER 651/2014 in scadenza il 31/12/2026, nuovo regolamento non ancora verificato"
+    },
+    {
+     "fonte": "Esperienze estere (da verificare su fonte primaria)",
+     "dato": "Clausole di scadenza con valutazione prima del rinnovo sono citate per Paesi Bassi, Canada e Germania; nessuna è documentata negli archivi del progetto: da verificare prima di citarle nel verbale"
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non esiste un censimento di quante delle 573 spese fiscali siano regimi di aiuto autorizzati o in esenzione, né di quante derivino da obblighi UE: senza quel censimento il calendario delle scadenze non può essere scritto in legge. Le regole UE sulla proroga dei regimi esistenti (Reg. 2015/1589 e Reg. 794/2004) e il nuovo regolamento generale di esenzione sono da verificare su EUR-Lex. Non sappiamo come la Corte valuterebbe la decadenza di agevolazioni collegate a diritti sociali (salute, disabilità): la scheda le esclude dalla cessazione automatica, scelta prudente."
+  },
+  {
+   "tema": "Revisione della spesa annuale e a base zero, valutazione ex post obbligatoria",
+   "parere": "La revisione annuale ha già una base (L. 196/2009, art. 22-bis: obiettivi di spesa per ministero nel ciclo di bilancio): la norma da scrivere la rende vincolante (tetti in L. 243/2012, 01-P16) e pubblica negli esiti, senza creare una procedura parallela. La «base zero» ha un limite giuridico preciso: la legge di bilancio può azzerare e riassegnare solo la spesa rimodulabile; le spese che derivano da diritti soggettivi o da obblighi di legge (oneri inderogabili, pensioni, stipendi, LEP) si riducono solo modificando la legge sostanziale che le prevede, con atto distinto e nel rispetto dei livelli essenziali e dell'affidamento. Una base zero estesa a tutto il bilancio sarebbe quindi o inefficace o da attuare con collegati di settore; è realistica a rotazione, per programma, sulla quota rimodulabile. La valutazione ex post esiste già per gli atti normativi del Governo (verifica dell'impatto della regolamentazione, L. 246/2005, art. 14) ma è poco applicata: la clausola valutativa di 08-P2 obbliga solo come autovincolo; diventa effettiva se la mancata valutazione ha una conseguenza procedurale (scadenza dell'autorizzazione di spesa o inammissibilità del rifinanziamento nei regolamenti parlamentari). Le revisioni indipendenti dell'UPB (01-P17) richiedono modifica espressa della L. 243/2012 e l'accordo delle Camere. I risparmi si contano solo ex post. Chi applica: ministeri e RGS (revisione), UPB e Corte dei conti (verifica), Parlamento (decisione).",
+   "evidenze": [
+    {
+     "fonte": "giuridico/quadro.md, sezione Bilancio (artt. 81, 97, 119 Cost.; L. 196/2009 art. 17)",
+     "dato": "Copertura per ogni anno nello stesso atto; risparmi contati solo ex post; L. 243/2012 modificabile solo in modo espresso e a maggioranza assoluta"
+    },
+    {
+     "fonte": "Controllo giuridico del progetto su 09-C12 (giuridico/conformita_RIESAME.csv)",
+     "dato": "Le funzioni attribuite per legge si chiudono solo con legge; le chiusure non possono entrare nella legge di bilancio; gli obiettivi di spesa per ministero hanno già la procedura dell'art. 22-bis"
+    },
+    {
+     "fonte": "Controllo giuridico del progetto su 08-P2 (giuridico/conformita_COS.csv)",
+     "dato": "«La clausola valutativa obbliga solo come auto-vincolo»; le regole procedurali richiedono modifiche dei regolamenti parlamentari"
+    },
+    {
+     "fonte": "Scheda 09-C12 (fonti citate: bilancio federale del Canada 1995; National Audit Office 2007; FMI 2016)",
+     "dato": "Canada, Program Review 1994-1999: spesa dei programmi riesaminati -18,9% in tre anni, decisioni in un unico pacchetto di bilancio, ma occupazione pubblica tornata ai livelli precedenti nel 2003; Regno Unito, programma Gershon: solo il 26% delle efficienze dichiarate era dimostrato"
+    },
+    {
+     "fonte": "Scheda 01-P17 (fonte: note di Hacienda sulle revisioni AIReF; fonte secondaria per il seguito dato)",
+     "dato": "Spagna: AIReF ha esaminato 108 mld di spesa nel primo ciclo 2018-2021; le proposte sono state recepite solo in parte"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La quota del bilancio dello Stato effettivamente rimodulabile oggi non è nei documenti letti: è il dato che decide quanto vale la base zero (da chiedere alla RGS). Testo vigente dell'art. 22-bis L. 196/2009 e disciplina attuale della verifica dell'impatto della regolamentazione (regolamento di attuazione): da verificare su Normattiva. Non c'è evidenza che una sanzione procedurale per la valutazione omessa sia stata sperimentata in Italia; la letteratura è divisa tra chi ritiene decisive le regole e chi la volontà politica (i casi Canada 2003 e Spagna vanno nel secondo senso)."
+  },
+  {
+   "tema": "Indicatori di rischio negli appalti e pubblicazione dei costi standard: trasparenza sugli enti, non sulle persone",
+   "parere": "Entrambe le regole sono legittime e di competenza statale: i dati sui contratti pubblici rientrano nella tutela della concorrenza e il confronto dei costi nel coordinamento informativo statistico e informatico dei dati dell'amministrazione statale, regionale e locale (art. 117, secondo comma, lett. e e r, Cost.). Lo Stato può quindi obbligare tutti gli enti a trasmettere e pubblicare dati confrontabili; non può invece, in materie regionali o sulle risorse proprie degli enti, imporre come spendere o vincolare la destinazione dei risparmi (art. 119 Cost.; Corte cost. 370/2003 e 423/2004 sui vincoli di destinazione): costi e fabbisogni standard funzionano come informazione pubblica, criterio di riparto e condizione premiale, non come tetto imposto voce per voce. Per gli appalti (08-P7): l'indicatore di rischio è un atto di conoscenza, non un provvedimento; deve restare privo di effetti automatici (nessuna esclusione, sanzione o rating di impresa), con diritto di replica dell'ente, altrimenti si aprono contenzioso amministrativo e profili di proporzionalità sotto la direttiva 2014/24/UE. Tutela delle persone: negli enti piccoli l'indicatore per stazione appaltante può identificare il RUP o il dirigente, quindi servono soglie minime di casi e aggregazione; il repository testuale degli atti contiene dati personali e segreti commerciali e richiede valutazione d'impatto e parere del Garante. L'aggancio dell'indicatore di completezza alla performance dei dirigenti vale direttamente solo per le amministrazioni statali. Norme da scrivere: modifica dell'art. 28 d.lgs. 36/2023 e delibera ANAC sul cruscotto; per i costi standard, obbligo di pubblicazione in formato aperto dentro d.lgs. 216/2010 (Comuni), d.lgs. 68/2011 (sanità) e prezzi di riferimento ANAC, senza nuovi organismi. Chi applica: ANAC, Commissione tecnica per i fabbisogni standard, Corte dei conti per i controlli.",
+   "evidenze": [
+    {
+     "fonte": "Controllo giuridico del progetto su 08-P7 (giuridico/conformita_COS_nuove.csv e conformita UE)",
+     "dato": "Condizionato: soglia minima di casi e aggregazione per gli enti piccoli; DPIA e parere del Garante sul repository testuale; il cruscotto attua il monitoraggio dell'art. 83 della direttiva 2014/24/UE; eForms obbligatori dal 25/10/2023 con numero di offerte"
+    },
+    {
+     "fonte": "ANAC, BDNCP open data, elaborazione GovernAI (scheda 08-P7)",
+     "dato": "Nel 2024 il 54,8% delle procedure competitive con dato disponibile è stato aggiudicato con una sola offerta; il numero di offerte è noto per circa 56.000 procedure non dirette su 191.000"
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 370/2003 e 423/2004 (registro verificato del progetto)",
+     "dato": "Illegittimità di fondi statali a destinazione vincolata in materie di competenza regionale senza intesa"
+    },
+    {
+     "fonte": "OpenCivitas, open data Comuni 2023 (scheda 09-C13); controllo giuridico giuridico/conformita_COMUNI.csv",
+     "dato": "774 Comuni su 6.557 sopra il fabbisogno standard con servizi sotto lo standard, 1,21 mld; il controllo indica come soluzione sicura il piano facoltativo con premio, senza vincolo di legge sulla destinazione del risparmio"
+    },
+    {
+     "fonte": "Commissione europea, Single Market Scoreboard (citato nella scheda 08-P7)",
+     "dato": "Oltre il 20% di aggiudicazioni con offerta unica è classificato come risultato scarso; l'indicatore è usato per tutti gli Stati membri"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La sentenza 401/2007 (contratti pubblici e tutela della concorrenza) e le sentenze 36/2004 e 417/2005 (limiti al coordinamento della finanza pubblica) sono citate nei controlli del progetto ma non sono nel registro verificato: da verificare prima di citarle nel verbale. La proposta di Public Procurement Act COM(2026) 590 non è adottata: i suoi obblighi sui dati potrebbero cambiare lo standard. Non sappiamo quanti falsi positivi produca il cruscotto: senza la validazione indipendente il rischio di contenzioso per danno reputazionale degli enti non è stimabile. Nessuna esperienza estera sugli indicatori di rischio è documentata con fonte primaria negli archivi letti."
+  },
+  {
+   "tema": "Automazione delle procedure ripetitive: decisione umana e nessuna sorveglianza dei singoli dipendenti",
+   "parere": "L'automazione è consentita e in parte già prevista (uso di strumenti informatici nel procedimento, L. 241/1990 art. 3-bis; procedure automatizzate negli appalti, d.lgs. 36/2023 art. 30), a tre condizioni che la giurisprudenza amministrativa e il diritto UE hanno fissato: conoscibilità della regola automatica, decisione finale imputabile a un funzionario, non discriminazione (GDPR art. 22; L. 132/2025 art. 14; AI Act per i sistemi ad alto rischio dal 2/12/2027). Un atto adottato in modo interamente automatico senza base di legge e senza motivazione ricostruibile è annullabile: il risparmio di tempo si perde nel contenzioso. Sul vincolo posto dalla domanda: la mappa dei processi e la contabilità delle ore liberate (09-C7) devono misurare processi e uffici, non persone. I registri informatici che tracciano l'attività del singolo dipendente sono strumenti di controllo a distanza: richiedono accordo sindacale o autorizzazione, informativa e proporzionalità (L. 300/1970 art. 4; d.lgs. 196/2003 art. 114), e i sistemi di IA che valutano o monitorano chi lavora sono ad alto rischio (AI Act, allegato III, punto 4). La norma deve quindi prevedere dati aggregati per ufficio con soglia minima di persone, divieto di uso disciplinare dei dati di processo e valutazione d'impatto. Strumento: il decreto legislativo richiede una delega vigente con criteri specifici, che oggi nell'articolato di 09-C6 manca; il «patto firmato con i sindacati prima di ogni progetto» come condizione sarebbe una co-decisione su scelte organizzative riservate alla dirigenza (d.lgs. 165/2001 artt. 5 c. 2 e 40 c. 1): sono legittimi informazione e confronto. Per Regioni ed enti locali la mappa è obbligatoria solo con intesa o adesione. Chi applica: ogni amministrazione, con AgID e Dipartimento per la trasformazione digitale per il metodo, RGS per la certificazione dei risparmi.",
+   "evidenze": [
+    {
+     "fonte": "Controllo giuridico del progetto su 09-C7 (giuridico/conformita_COS_nuove.csv)",
+     "dato": "Condizionato: manca la delega (art. 76 Cost.; Corte cost. 192/2024); il patto sindacale come condizione diventa co-decisione; legittimi informazione e confronto e l'informazione ex art. 26 par. 7 AI Act; risparmi solo ex post"
+    },
+    {
+     "fonte": "giuridico/quadro.md, sezioni Diritti e Digitale",
+     "dato": "Dati e IA: base di legge, proporzionalità, DPIA e Garante; decisione umana (GDPR art. 22, L. 132/2025, AI Act); nessuna profilazione generalizzata; alto rischio dell'allegato III dal 2/12/2027 (Reg. 2026/1744)"
+    },
+    {
+     "fonte": "Consiglio di Stato, sez. VI, sentenze n. 2270/2019 e n. 8472/2019 (estremi da verificare su giustizia-amministrativa.it)",
+     "dato": "Decisioni amministrative algoritmiche ammesse a condizione di conoscibilità dell'algoritmo, non esclusività della decisione automatica e non discriminazione"
+    },
+    {
+     "fonte": "Scheda 09-C6, art. 5 e controllo UE (giuridico/conformita_UE_nuove.csv)",
+     "dato": "Il programma esclude già biometria, riconoscimento delle emozioni (vietato dall'art. 5 AI Act) e monitoraggio continuo; pubblicazione di soli dati aggregati con celle sotto 5 casi oscurate"
+    },
+    {
+     "fonte": "Scheda 09-C7 e 09-C12 (fonti citate: Commissione della Camera dei Comuni 2025; Rigsrevisionen 2016)",
+     "dato": "Regno Unito: stima di 45 mld di sterline di risparmi criticata in Parlamento; Danimarca, posta digitale: tagliati 48 milioni di corone su 244 attesi nel 2015"
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non è chiarito se la contabilità delle ore liberate possa essere costruita senza dati individuali: dipende dal metodo AgID non ancora scritto; se servono registri individuali, occorre il parere del Garante. Il testo dell'art. 14 L. 132/2025 e le date dell'AI Act dopo il Reg. 2026/1744 sono ripresi dal quadro del progetto e da verificare sui testi. La giurisprudenza amministrativa sull'IA generativa nel procedimento è ancora scarsa: le sentenze citate riguardano algoritmi deterministici."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "La clausola di scadenza è legittima ed è coerente con la raccomandazione del Consiglio del 10/07/2026. L'articolato però lascia alla Commissione ordine e calendario (rischio art. 76 Cost.), non fa salve le rate e i crediti maturati e affida il «voto separato» a un autovincolo che una legge successiva può ignorare.",
+   "condizione": "Fissare nella delega criteri e calendario delle scadenze; salvezza di rate e crediti maturati e decorrenza dal periodo d'imposta successivo; escludere le esenzioni imposte dal diritto UE e coordinare le scadenze con la durata dei regimi di aiuto; portare la regola del rinnovo con scheda e copertura nei regolamenti parlamentari o nell'art. 21 L. 196/2009; base di legge e valutazione d'impatto per l'accesso ai dati dell'Agenzia delle entrate."
+  },
+  {
+   "proposta": "01-P16",
+   "giudizio": "condizionato",
+   "motivo": "È la sola proposta che colloca la regola in una fonte resistente (L. 243/2012, variante PIENA): la variante ESSENZIALE, in legge ordinaria, è derogabile da qualunque legge di bilancio e quindi non risponde alla domanda. Il superamento del tetto «solo con legge motivata e nota UPB» tocca le procedure delle Camere.",
+   "condizione": "Disegno di legge distinto dalla legge di bilancio, approvato a maggioranza assoluta con modifica espressa della L. 243/2012; modifica coordinata dei regolamenti di Camera e Senato per il voto sul superamento; verifica del costituzionalista sull'appartenenza dei tetti al contenuto riservato alla legge rinforzata; coordinamento con l'art. 22-bis L. 196/2009, senza procedura parallela."
+  },
+  {
+   "proposta": "01-P17",
+   "giudizio": "condizionato",
+   "motivo": "Revisioni indipendenti e «rispetta o spiega» sono compatibili con l'art. 81 Cost. e con il diritto UE sulle istituzioni di bilancio indipendenti. Ogni nuova funzione dell'UPB richiede modifica espressa della L. 243/2012 e il consenso delle Camere (Corte cost. 129/1981 e 120/2014, ora nel registro verificato); l'accesso a dati individuali richiede base di legge e garanzie.",
+   "condizione": "Un solo testo «UPB» a maggioranza assoluta, con intesa preventiva con gli Uffici di presidenza, che coordini il tetto di personale con 01-P1, 04-P4 e 08-P1 (mandato M005); accesso ai dati con finalità determinate, pseudonimizzazione e valutazione d'impatto; le revisioni si fermano alle opzioni e non producono risparmi contabili prima del taglio degli stanziamenti."
+  },
+  {
+   "proposta": "08-P7",
+   "giudizio": "condizionato",
+   "motivo": "Strumento e competenza corretti (legge statale, ANAC, BDNCP; attua l'art. 83 della direttiva 2014/24/UE). I rischi giuridici sono l'identificabilità di RUP e dirigenti negli enti piccoli, i dati personali e i segreti commerciali nel repository testuale e l'estensione a Regioni ed enti locali del peso nella performance.",
+   "condizione": "Soglia minima di casi e aggregazione per gli enti piccoli; valutazione d'impatto e parere del Garante sul repository; riservatezza e segreti commerciali fatti salvi; nessun effetto automatico su esclusioni, sanzioni o rating (da mantenere nel testo); clausola di adeguamento per Regioni ed enti locali; copertura con capitoli individuati, coordinata con il mandato M014."
+  },
+  {
+   "proposta": "09-C7",
+   "giudizio": "condizionato",
+   "motivo": "L'automazione con decisione umana e risparmi contati solo ex post è conforme. Mancano la delega legislativa per il decreto legislativo e una garanzia espressa che la misura delle ore liberate non diventi controllo a distanza dei singoli dipendenti; il patto sindacale come condizione preventiva eccede i limiti della contrattazione.",
+   "condizione": "Inserire una delega con oggetto, criteri e termine; sostituire il patto con informazione e confronto secondo i contratti collettivi; dati di processo solo aggregati per ufficio, con divieto di uso disciplinare e rispetto dell'art. 4 L. 300/1970; mappa obbligatoria per lo Stato e con intesa o adesione per Regioni ed enti locali; risorse di coesione solo su programmi nazionali o con il consenso delle Regioni."
+  },
+  {
+   "proposta": "09-C12",
+   "giudizio": "condizionato",
+   "motivo": "L'articolato è già stato rivisto dopo il controllo preventivo: distingue le funzioni di legge (chiuse con collegato) dagli uffici (regolamenti di organizzazione) e tiene i tagli nella legge di bilancio. Restano sensibili la precedenza sui concorsi (art. 97 Cost.), la collocazione in disponibilità dopo due rifiuti in deroga a 09-C7 e 09-C8 e il tetto quinquennale, che una legge successiva può derogare.",
+   "condizione": "Mantenere precedenza limitata a profili equivalenti e salvezza di concorsi banditi e graduatorie vigenti; criteri oggettivi e non legati all'età per individuare il personale; funzioni imposte dal diritto UE riorganizzabili ma non soppresse; applicazione a Regioni, enti locali e SSN solo con intesa; il tetto di spesa va collegato ai tetti per ministero di 01-P16 se si vuole che resista."
+  },
+  {
+   "proposta": "09-C13",
+   "giudizio": "condizionato",
+   "motivo": "La pubblicazione degli scostamenti dal fabbisogno standard è competenza statale e non lede l'autonomia; il testo attuale ha già reso facoltativo il piano e premiale l'incentivo. Un obbligo di legge sulla destinazione del risparmio di risorse proprie del Comune sarebbe un vincolo di destinazione non consentito dall'art. 119 Cost.",
+   "condizione": "Destinazione del risparmio solo come indirizzo o condizione per il premio; contraddittorio con il Comune prima della pubblicazione (già previsto) e dicitura che non si tratta di accertamento di sprechi; intesa per i contributi in materie regionali e per le Regioni a statuto speciale; sentenze sul coordinamento della finanza pubblica citate nel controllo da verificare."
+  },
+  {
+   "proposta": "08-P2",
+   "giudizio": "condizionato",
+   "motivo": "La clausola valutativa per le leggi con oneri sopra 100 milioni è la norma che risponde alla voce «valutazione ex post obbligatoria», ma nella forma attuale è un autovincolo senza conseguenze se la valutazione non arriva.",
+   "condizione": "Collegare la valutazione omessa a una conseguenza procedurale (durata limitata dell'autorizzazione di spesa o inammissibilità del rifinanziamento) con modifica dei regolamenti parlamentari; coordinare con la verifica dell'impatto della regolamentazione già prevista dalla L. 246/2005, senza duplicarla."
+  },
+  {
+   "proposta": "08-P11",
+   "giudizio": "condizionato",
+   "motivo": "Il sorteggio pubblico è un criterio imparziale coerente con l'art. 97 Cost. e i servizi ispettivi della Ragioneria possono già verificare la spesa di risorse statali e UE. Il limite è l'autonomia regionale sulla spesa con risorse proprie e il rischio di doppi controlli con le autorità di audit dei fondi europei.",
+   "condizione": "Per Regioni ed enti regionali verifica limitata a risorse statali e UE, salvo intesa; coordinamento con le autorità di audit; rapporti senza dati personali; uso dell'assistenza tecnica della coesione verificato programma per programma."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2027-01",
+   "probabilita": 0.72
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.0,
+   "periodo": "2027-02",
+   "probabilita": 0.75
+  },
+  {
+   "indicatore": "disoccupazione",
+   "condizione": "<",
+   "soglia": 7.0,
+   "periodo": "2027-01",
+   "probabilita": 0.78
+  }
+ ]
+}

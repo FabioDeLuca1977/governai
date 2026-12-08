@@ -1,0 +1,114 @@
+{
+ "esperto": "finanza_pubblica",
+ "sintesi": "Risposta alla domanda: gli sprechi eliminati non tornano solo se il risparmio viene tolto dagli stanziamenti per legge e se un tetto pluriennale impedisce alla spesa di ricrescere altrove; le sei regole proposte, da sole, non producono risparmi contabili. L'esperienza documentata è concorde: le revisioni della spesa producono opzioni e non tagli (Paesi Bassi, Spagna), l'automazione realizza una frazione del risparmio atteso se i bilanci non vengono ridotti prima (Danimarca circa un quinto, Regno Unito 26% dimostrato), i tagli percentuali annui spostano risorse senza ridurre il totale (Danimarca). Per i conti il valore diretto di tutte e sei le regole va quindi scritto a zero: gli ordini di grandezza disponibili (revisioni indipendenti 0,2-0,7 mld dopo 3-4 anni; offerte uniche negli appalti 0,29-0,58 mld l'anno su tutte le amministrazioni; Comuni sopra lo standard 1,21 mld l'anno, che restano ai Comuni; riordino delle spese fiscali 7,37 mld già contati nel Piano strutturale) sono stime o importi già impegnati, non coperture, e sotto le regole UE creano spazio solo quando la legge di bilancio taglia davvero. Chi applica: Ragioneria (tetti e monitoraggio), UPB (revisioni indipendenti e rispetta o spiega), Commissione spese fiscali con il MEF (scadenze), ANAC (appalti), AgID con la Ragioneria (certificazione delle ore liberate), Commissione tecnica fabbisogni standard e SOSE (costi standard). Norma: per durare oltre un governo il tetto e i poteri dell'UPB vanno nella L. 243/2012, legge rinforzata a maggioranza assoluta, perché una regola in legge ordinaria è derogabile da ogni legge di bilancio; le altre regole stanno in legge ordinaria o delega. Due avvertenze di contesto: il fondo RIALLOCAZIONE, su cui poggiano i costi di tutte queste regole, è già oltre la capienza (5,93 mld di spesa contro 3,42), e l'allerta sullo spread chiede nessuna nuova spesa permanente: anche i pochi milioni di queste regole vanno compensati dentro i bilanci delle amministrazioni che le applicano. Quanto debba essere rigido il vincolo sui governi futuri è una scelta tra valori (FUT e FID contro flessibilità democratica) che spetta al Consiglio.",
+ "pareri": [
+  {
+   "tema": "Quanto valgono le regole permanenti: zero come copertura, molto come condizione",
+   "parere": "Nessuna delle sei regole genera un risparmio che la Ragioneria possa contare in anticipo. Le regole UE sulla spesa netta riconoscono spazio solo a tagli effettivi di spesa o a nuove entrate decise per legge; il quadro giuridico del progetto fissa che i risparmi si contano solo ex post. Il valore delle regole è indiretto: rendono più probabile che le coperture di spesa già nel menu (RA13, 0,4-1,0 mld a regime nel 2030; RP01) si realizzino e non vengano riassorbite. Raccomando che il verbale riporti per ogni regola due cifre distinte: costo certo (pochi milioni l'anno ciascuna) e risparmio atteso «non copertura», con la fonte. Il margine di spesa netta è nullo in ogni anno fino al 2029 e la deviazione cumulata è già di circa 2,4 mld: un risparmio promesso e non realizzato diventerebbe deficit.",
+   "evidenze": [
+    {"fonte": "GovernAI, dati/verifiche/00_vincolo_bilancio.md, su UPB, Audizione sul DPFP 2026 (12/10/2026) e MEF, DPB 2027", "dato": "Crescita programmata della spesa netta al netto della clausola nazionale pari al tetto in ogni anno 2026-2029 (1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029); deviazione cumulata 0,1% del PIL, circa 2,4 mld; il gettito che non deriva da nuove leggi non crea spazio."},
+    {"fonte": "National Audit Office (Regno Unito), 2007, citato nella scheda 09-C12", "dato": "Dei 13,3 mld di sterline di efficienze dichiarate nel 2007 solo il 26% era dimostrato."},
+    {"fonte": "Rigsrevisionen (Corte dei conti danese), rapporto sulla posta digitale obbligatoria, gennaio 2016", "dato": "Nel 2015 tagliati 48 milioni di corone sui 244 attesi, circa un quinto."},
+    {"fonte": "Ministero delle finanze danese, risposta al Folketing sul contributo di riallocazione (benchmark/nord_europa_efficienza_spesa.md)", "dato": "Taglio del 2% l'anno ai bilanci operativi dal 2016: la spesa totale non è scesa, le risorse sono state spostate."},
+    {"fonte": "GovernAI, programma/coperture_menu.csv, voce RA13 (rivista il 13/11/2026 sul rendiconto 2025)", "dato": "Revisione strutturale della spesa dei ministeri: 0,4-1,0 mld a regime nel 2030; la manovra 2027 conta già 1,2 mld di revisione della spesa dei ministeri (DPB 2027, Tab. I.6-1)."}
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non esiste una stima ufficiale RGS o UPB di quanto risparmio aggiuntivo queste regole produrrebbero in Italia. Non sappiamo quanta parte delle revisioni della spesa già contate nelle manovre 2023-2027 sia stata realizzata a consuntivo: è il dato che servirebbe per tarare le attese, ed è da verificare sui rendiconti e sulle relazioni della Corte dei conti."
+  },
+  {
+   "tema": "Revisione della spesa annuale e a base zero; tetti pluriennali",
+   "parere": "La combinazione che ha retto nel tempo è tetto pluriennale di spesa fissato in anticipo più revisioni selettive a rotazione, non il bilancio a base zero rifatto ogni anno su tutti i programmi. Il tetto (01-P16) è la regola che impedisce il ritorno: se un ministero recupera uno spreco, la somma resta dentro il suo limite o migliora il saldo. La revisione indipendente (01-P17) fornisce le opzioni; il risparmio dipende dalla decisione politica successiva. Rifare ogni anno da zero l'intero bilancio contrasta con il vincolo «nessuna nuova burocrazia»: suggerisco, come dato tecnico, un ciclo in cui ogni programma è riesaminato a base zero una volta ogni cinque anni (2-3 aree l'anno, 15-25 mld), con opzioni di taglio predefinite. Chi applica: RGS per tetti e monitoraggio trimestrale, UPB per le revisioni, Governo e Parlamento per la scelta. Norma: L. 243/2012 a maggioranza assoluta per tetti e poteri UPB; in legge ordinaria (art. 22-bis L. 196/2009) la regola è derogabile da ogni legge di bilancio. La letteratura non è unanime: il tetto contiene la spesa ma non garantisce la riduzione del debito se l'economia non cresce.",
+   "evidenze": [
+    {"fonte": "Commissione UE (Fischer) e FMI (Ljungman, 2008), in benchmark/nord_europa_efficienza_spesa.md", "dato": "Svezia, tetto pluriennale dal 1997: spesa dello Stato centrale da oltre il 36% del PIL nel 1997 a poco più del 32% nel 2000."},
+    {"fonte": "GovernAI, benchmark/conti_pubblici_nord_europa_spagna.md, sezione 2", "dato": "Paesi Bassi: tetti dal 1994 e entrate inattese non spese; Finlandia: tetto dal 2003 che non ha impedito la crescita del debito con economia ferma."},
+    {"fonte": "Hacienda (Spagna), note al Consiglio dei ministri 2018-2024 sulle revisioni AIReF", "dato": "Primo ciclo 2018-2021: 108 mld di spesa esaminata; secondo la stessa AIReF le proposte sono state recepite solo in parte (fonte secondaria, quota esatta da verificare)."},
+    {"fonte": "Consiglio UE, raccomandazione del 10/7/2026 (CELEX 32026H03925), considerando 16", "dato": "Spesa netta italiana cresciuta dell'1,5% nel 2025 contro un massimo raccomandato dell'1,3%: «significativa deviazione»."},
+    {"fonte": "GovernAI, scheda 01-P17 (stima del rapporto di benchmark, non copertura)", "dato": "Rivedere 20 mld, trovare il 10% di margine e realizzarne un terzo vale 0,2-0,7 mld dopo 3-4 anni."}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La portata dell'art. 22-bis L. 196/2009 vigente e il recepimento italiano della direttiva (UE) 2024/1265 sono da verificare sul testo. Che i tetti per ministero rientrino nel contenuto riservato alla L. 243/2012 è da verificare con il costituzionalista. La regola olandese delle varianti a -20% e i risultati delle esperienze di bilancio a base zero integrale all'estero sono da verificare su fonte primaria. Non sappiamo come ripartire per ministero un tetto calcolato in contabilità nazionale: la RGS oggi pubblica gli stanziamenti in contabilità finanziaria."
+  },
+  {
+   "tema": "Clausole di scadenza sulle spese fiscali",
+   "parere": "La clausola di scadenza (01-P2, già adottata in variante PIENA) è la regola con la base più grande, ma per i conti non è una risorsa nuova: è il metodo per ottenere i 7,37 mld di riordino già contati nel Piano strutturale. Il rischio principale è il rinnovo in blocco alla scadenza, che lascerebbe il numero delle agevolazioni invariato e aggiungerebbe solo lavoro: la garanzia è nell'art. 3 della scheda (voto separato per misura e copertura ex art. 17 L. 196/2009), che equivale a trattare ogni proroga come nuova spesa. Sotto il profilo UE il gettito da abrogazione di un'agevolazione è una misura discrezionale di entrata e crea spazio sotto il tetto, a differenza dei risparmi stimati: è quindi la regola più «contabile» delle sei. Chi applica: Commissione per le spese fiscali integrata da esperti indipendenti, Dipartimento delle finanze, Parlamento con voto per misura. La raccomandazione UE 2026 chiede espressamente di ridurre le spese fiscali, comprese IVA e sussidi dannosi per l'ambiente.",
+   "evidenze": [
+    {"fonte": "MEF, Rapporto annuale sulle spese fiscali 2025 (citato nella scheda 01-P2)", "dato": "573 spese fiscali erariali per 129,7 mld nel 2026; il Piano strutturale di bilancio conta 7,37 mld di riordino."},
+    {"fonte": "UPB, Focus 4/2024 (citato nella scheda 01-P2)", "dato": "Le spese fiscali erano 466 nel 2018 e 625 nel 2024."},
+    {"fonte": "Consiglio UE, raccomandazione del 10/7/2026, punto 1", "dato": "Ridurre le spese fiscali ancora in vigore, comprese quelle riguardanti l'IVA e le sovvenzioni dannose per l'ambiente."},
+    {"fonte": "GovernAI, ordine del giorno, sezione 3 e mandato M011", "dato": "Fondo SPESE_FISCALI: spesa 5,10 mld contro gettito 6,33; riconciliazione voce per voce con i 7,37 mld del Piano non ancora consegnata (scadenza 31/1/2027)."}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Senza la riconciliazione M011 non sappiamo quanta parte del gettito SPESE_FISCALI del programma sia già dentro i 7,37 mld del Piano: il rischio di doppio conteggio resta aperto. Le esperienze estere di clausole di scadenza generalizzate (alcuni Stati degli USA, linee guida tedesche sui sussidi) non sono nei documenti verificati del progetto e i loro esiti sono da verificare; la letteratura segnala rinnovi quasi automatici dove manca l'obbligo di copertura."
+  },
+  {
+   "tema": "Appalti, automazione e costi standard: a chi va il risparmio",
+   "parere": "Per queste tre regole il punto di finanza pubblica è dove cade il risparmio e se è catturabile. Appalti (08-P7): la stima di 0,29-0,58 mld l'anno riguarda tutte le amministrazioni che comprano (Stato, Regioni, sanità, Comuni) e si traduce in minore spesa solo se i quadri economici e gli stanziamenti vengono ridotti di conseguenza, altrimenti i ribassi sono reimpiegati; nel bilancio dello Stato cade solo una frazione. Automazione (09-C7, 09-C11, 09-C12): il personale amministrativo delle funzioni centrali è già sceso del 26% dal 2010 senza chiudere funzioni; il risparmio esiste solo se si riducono facoltà assunzionali e stanziamenti dopo la certificazione, e si sovrappone a RP01 e RA13 se non si separano le basi. Costi standard (09-C13): l'eccesso di 1,21 mld resta per scelta ai Comuni e lo Stato non riduce i trasferimenti, quindi l'effetto sul saldo delle amministrazioni pubbliche è nullo o lievemente positivo; la pubblicazione ha valore di trasparenza e di qualità della spesa, non di copertura. In tutti e tre i casi la regola è ben disegnata nelle schede perché non conta risparmi in anticipo; il Consiglio non dovrebbe farlo nemmeno in seduta.",
+   "evidenze": [
+    {"fonte": "GovernAI su open data ANAC (CIG e aggiudicazioni, primo semestre 2025), benchmark/appalti_offerta_unica.md, scheda 08-P7", "dato": "9.781 gare per 24,7 mld; 35,9% con una sola offerta; ribasso mediano 1,75% con offerta unica contro 16,1% con concorrenza; maggior prezzo stimato circa 1,2 mld l'anno; 0,29 mld se un quarto delle gare trova concorrenza, 0,58 con la metà (stima, non copertura)."},
+    {"fonte": "RGS, Conto annuale (OpenBDAP), elaborazione nella scheda 09-C12", "dato": "Personale delle Funzioni centrali da 268.930 nel 2010 a 199.895 nel 2024 (-26%)."},
+    {"fonte": "OpenCivitas, open data Comuni 2023 (pubblicati il 1/10/2026), scheda 09-C13", "dato": "774 Comuni su 6.557 spendono più del fabbisogno standard e rendono meno servizi: 1,21 mld l'anno sopra lo standard; i primi 10 Comuni fanno il 54% dell'eccesso."},
+    {"fonte": "Hansel (centrale d'acquisto finlandese), in benchmark/nord_europa_efficienza_spesa.md", "dato": "Risparmio stimato del 15,8% sugli acquisti gestiti (stima della stessa centrale)."},
+    {"fonte": "Blom-Hansen e altri, American Political Science Review, 2016", "dato": "Riforma comunale danese del 2007: effetto netto sulla spesa nullo."}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non sappiamo quanta parte delle offerte uniche abbia ragioni legittime, né quale quota del risparmio sugli appalti ricada sul bilancio dello Stato: la stima è un ordine di grandezza. Il fabbisogno standard è un confronto tra Comuni simili e indica dove guardare, non quanto si spreca. Per l'automazione non esiste ancora una misura italiana delle ore liberate: i dati esteri non sono trasferibili senza un pilota valutato."
+  },
+  {
+   "tema": "Costo delle regole e capienza del fondo che le paga",
+   "parere": "Le regole costano poco prese una per una (01-P16 0,003 mld, 01-P17 0,006, 01-P2 0,01, 08-P7 0,008, 08-P11 0,010, 09-C13 0,003 nella variante piena), ma poggiano tutte sul fondo RIALLOCAZIONE, che nel programma del momento è già impegnato per 5,93 mld contro 3,42 di capienza, e su riduzioni delle spese di funzionamento del MEF e delle consulenze già usate da più proposte (mandato M014 aperto). Con spread e debito in allerta la regola tecnica è la compensazione dentro l'amministrazione che applica la norma, nello stesso atto e per ogni anno. C'è anche un limite di capacità: con le funzioni già previste l'UPB passerebbe da 40 a circa 100 persone; una crescita così rapida mette a rischio la qualità delle analisi, che è l'unico capitale di un'istituzione indipendente. Un calendario graduale costa meno di una riforma fallita.",
+   "evidenze": [
+    {"fonte": "GovernAI, ordine del giorno della seduta, sezione 3 (fondi contesi)", "dato": "RIALLOCAZIONE: spesa 5,93 mld, gettito disponibile 3,42; risorse generali in pareggio esatto (13,94 contro 13,94)."},
+    {"fonte": "L. 243/2012, artt. 17 c. 4 e 19, come riportati nella scheda 01-P17", "dato": "UPB: al massimo 40 persone e dotazione di 6 mln l'anno; con 01-P1, 04-P4, 08-P1 e 01-P17 PIENA arriverebbe a circa 100 persone."},
+    {"fonte": "GovernAI, cruscotto (contesto.json), dicembre 2026", "dato": "Spread 126,4 pb a ottobre 2026 (+37,5 nel mese); BTP decennale 4,68%; debito 139,9% del PIL nel 2026-Q2 (provvisorio); interessi 3,8% del PIL nel 2025. Allerta spread_in_salita: nessuna nuova spesa permanente finché non rientra."}
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non conosciamo la base certificata delle spese per consulenze e funzionamento da cui tutte queste coperture attingono (è l'oggetto del mandato M014, scadenza 31/1/2027): finché manca, la somma dei piccoli costi potrebbe superare la capienza reale. I costi delle schede sono stime GovernAI non validate dalla Ragioneria."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "01-P16",
+   "giudizio": "condizionato",
+   "motivo": "È la regola che più direttamente impedisce il ritorno della spesa: il tetto per ministero traduce il percorso UE di spesa netta e la riserva non assegnata migliora il saldo se non usata. Solo la variante in L. 243/2012 resiste a un cambio di governo; la versione in legge ordinaria è derogabile dalla legge di bilancio. Non genera risparmi da contare.",
+   "condizione": "Costo (0,003 mld) compensato dentro le spese di funzionamento del MEF nello stesso atto; riserva costruita dentro il percorso di spesa netta e non in aggiunta; verifica del costituzionalista sul contenuto riservato alla L. 243/2012; nessun risparmio iscritto a copertura."
+  },
+  {
+   "proposta": "01-P17",
+   "giudizio": "condizionato",
+   "motivo": "Revisioni indipendenti e «rispetta o spiega» sono lo strumento documentato in Spagna e Paesi Bassi; producono opzioni, non risparmi, e il recepimento spagnolo è stato parziale. Il rischio tecnico è la crescita troppo rapida dell'UPB (da 40 a circa 100 persone sommando le funzioni già previste).",
+   "condizione": "Partire dalla variante ESSENZIALE (una revisione l'anno, 8-10 mld) con piano di assunzioni graduale e un solo disegno di legge UPB; i risparmi entrano in RA13 solo dopo il taglio degli stanziamenti in legge di bilancio e la certificazione a consuntivo."
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "favorevole",
+   "motivo": "Confermo la variante PIENA in vigore: è l'unica delle sei regole il cui effetto è una misura discrezionale di entrata riconosciuta dalle regole UE, ed è chiesta dalla raccomandazione del Consiglio del 10/7/2026. Il gettito fino a 7,37 mld è già nel Piano strutturale e non va contato due volte: la riconciliazione M011 resta necessaria prima di usare gettito ulteriore."
+  },
+  {
+   "proposta": "08-P7",
+   "giudizio": "favorevole",
+   "motivo": "Costo contenuto (0,008 mld) a fronte di un maggior prezzo stimato di circa 1,2 mld l'anno nelle gare con offerta unica. Il risparmio atteso (0,29-0,58 mld) è diffuso tra tutte le amministrazioni e non è una copertura: resta fuori dai conti finché non è accertato a consuntivo."
+  },
+  {
+   "proposta": "09-C7",
+   "giudizio": "condizionato",
+   "motivo": "Il disegno è corretto perché registra il risparmio solo ex post; l'evidenza estera (Danimarca circa un quinto del risparmio atteso, Regno Unito 26% dimostrato) sconsiglia di ampliare la spesa prima di avere una misura italiana delle ore liberate. La quota su COESIONE_2127 insiste su un fondo già saturo (2,00 su 2,00).",
+   "condizione": "Mantenere la variante ESSENZIALE in vigore fino alla prima certificazione AgID-RGS; nessuna economia iscritta a copertura prima della certificazione; basi di calcolo separate da RP01 e RA13 per evitare il doppio conteggio."
+  },
+  {
+   "proposta": "09-C12",
+   "giudizio": "condizionato",
+   "motivo": "La chiusura di funzioni intere con taglio degli stanziamenti è il solo modo documentato per trasformare l'automazione in minore spesa, ma la destinazione preventiva del risparmio (metà alle tasse sul lavoro, un quarto ai servizi, un quarto al debito) impegna risorse non ancora accertate, mentre il margine di spesa netta è nullo fino al 2029.",
+   "condizione": "Destinazione del risparmio solo dopo la certificazione a consuntivo e con legge di bilancio; fino al rientro della deviazione cumulata di spesa netta (circa 2,4 mld) la quota al saldo ha la precedenza; perimetro distinto da RP01, RP02 e RA13."
+  },
+  {
+   "proposta": "09-C13",
+   "giudizio": "favorevole",
+   "motivo": "Costo minimo (0,003 mld) e nessun rischio per i saldi: il risparmio resta ai Comuni e lo Stato non riduce i trasferimenti. Per questo il valore per il bilancio dello Stato è zero e la misura non può essere usata come copertura; il beneficio è nella qualità della spesa locale e nella trasparenza dei costi standard."
+  }
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "interessi", "condizione": ">", "soglia": 4.0, "periodo": "2026", "probabilita": 0.8},
+  {"indicatore": "rendimento_btp", "condizione": ">", "soglia": 4.4, "periodo": "2026-12", "probabilita": 0.75},
+  {"indicatore": "debito_trimestrale", "condizione": ">", "soglia": 138.5, "periodo": "2026-Q3", "probabilita": 0.75}
+ ]
+}

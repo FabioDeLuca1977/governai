@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-07T19:18",
+ "generato": "2026-12-08T09:34",
  "schede": {
   "vitalizi-meloni": {
    "stato": "aggiornata",
@@ -7,9 +7,11 @@
    "fonti_cambiate": []
   },
   "giovani-svogliati": {
-   "stato": "aggiornata",
+   "stato": "fonte_cambiata",
    "riverifica": "2027-03-07",
-   "fonti_cambiate": []
+   "fonti_cambiate": [
+    "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ"
+   ]
   },
   "parlamentari-piu-pagati": {
    "stato": "aggiornata",
@@ -37,9 +39,12 @@
    "fonti_cambiate": []
   },
   "superbonus": {
-   "stato": "aggiornata",
+   "stato": "fonte_cambiata",
    "riverifica": "2027-03-07",
-   "fonti_cambiate": []
+   "fonti_cambiate": [
+    "https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf",
+    "https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf"
+   ]
   },
   "evasione-100-miliardi": {
    "stato": "aggiornata",

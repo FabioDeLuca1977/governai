@@ -1,0 +1,111 @@
+id: superbonus
+tipo: notizia
+titolo: "Il Superbonus ha fatto crescere l'Italia» / «Il Superbonus ha rovinato i conti pubblici"
+tema: Conti pubblici e casa
+data: "2026-12-08"
+riverifica: "2027-03-08"
+giudizio: in_parte
+in_breve: >-
+  Tutte e due le frasi sono vere in parte. Gli incentivi edilizi hanno spinto il PIL, quasi 4 punti in tutto nel
+  2020-2023, ma ogni euro pubblico ha prodotto meno di un euro di crescita e la fine del Superbonus ha tolto circa un
+  punto nel 2024. Il costo, circa 132 miliardi, pesa ancora sul debito nel 2026-2029. La misura è nata con un
+  decreto del governo del 2020 convertito dal Parlamento; la cessione dei crediti è stata fermata con un decreto del 2023.
+fatti:
+  - testo: "Chi ha deciso: la cessione dei crediti e lo sconto in fattura nascono con il decreto-legge 34 del 19 maggio 2020, convertito dal Parlamento con la legge 77 del 17 luglio 2020. Sono stati eliminati in via generale dal 18 febbraio 2023 con il decreto-legge 11 del 16 febbraio 2023, convertito con la legge 38 dell'11 aprile 2023, con eccezioni per i lavori già avviati."
+    fonte: "ISTAT, comunicato del 26 settembre 2023 sul parere Eurostat; Agenzia delle entrate, memoria alla Commissione Bilancio della Camera"
+    link: https://www.istat.it/comunicato-stampa/superbonus-il-parere-eurostat-dopo-lo-scambio-di-informazioni-con-istat/
+  - testo: "Costo per lo Stato del Superbonus: 131,6 miliardi di detrazioni maturate per i lavori conclusi, per 502.427 edifici; il 98,2% dei lavori ammessi è concluso."
+    fonte: "ENEA, report SuperEcobonus al 31 ottobre 2026"
+    link: https://www.efficienzaenergetica.enea.it/images/Report_31_10_2026.pdf
+  - testo: "131,6 miliardi sono circa il 6% del PIL di un anno."
+    fonte: "Calcolo di GovernAI sul dato ENEA e sul PIL nominale ISTAT"
+    link: https://www.istat.it/comunicato-stampa/pil-e-indebitamento-delle-ap-anni-2023-2025/
+    tipo: stima
+  - testo: "Gli investimenti attivati dagli incentivi edilizi hanno aggiunto quasi 4 punti di PIL in tutto nel 2020-2023 (circa 1,5 nel 2021, poi un effetto positivo ma più piccolo); nel 2024 la fine del Superbonus ne ha tolto 1. Nel 2022-2023 solo il 60% degli investimenti in case è dovuto agli incentivi: il resto ci sarebbe stato comunque."
+    fonte: "Ufficio parlamentare di bilancio, comunicato sul Rapporto sulla politica di bilancio 2025 (giugno 2025)"
+    link: https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf
+  - testo: "Superbonus e bonus facciate insieme sono costati oltre 170 miliardi nel 2021-2023. Circa un quarto degli investimenti agevolati (oltre 45 miliardi) ci sarebbe stato comunque; il moltiplicatore è sotto 1: i benefici per l'economia sono stati minori dei costi pubblici."
+    fonte: "Banca d'Italia, Questioni di economia e finanza n. 860 (giugno 2024)"
+    link: https://www.bancaditalia.it/pubblicazioni/qef/2024-0860/
+  - testo: "Gli incentivi spiegano circa metà dell'aumento dei costi di costruzione delle case tra settembre 2021 e dicembre 2023."
+    fonte: "Banca d'Italia, Questioni di economia e finanza n. 903 (dicembre 2024)"
+    link: https://www.bancaditalia.it/pubblicazioni/qef/2024-0903/
+  - testo: "Per i lavori conclusi entro il 2025 il risparmio di energia è di 16,2 TWh l'anno, a fronte di 126,7 miliardi a carico dello Stato: circa 7,8 euro di spesa pubblica per ogni kWh risparmiato ogni anno."
+    fonte: "ENEA, Rapporto annuale detrazioni fiscali 2026 (copia sul sito ANCE); costo per kWh calcolato da GovernAI"
+    link: https://ance.it/wp-content/uploads/allegati/report-enea-detrazioni-fiscali-2026.pdf
+    tipo: stima
+  - testo: "Crediti inesistenti sequestrati per frodi su tutti i bonus edilizi ed energetici nel 2021-2025: oltre 9,4 miliardi."
+    fonte: "Corte dei conti, Relazione sul rendiconto generale dello Stato 2025, sintesi (24 giugno 2026)"
+    link: https://www.corteconti.it/Download?id=081b4029-ada4-401b-9464-50718af50cdf
+  - testo: "Al 10 maggio 2023 Agenzia delle entrate e Guardia di finanza avevano individuato 11,8 miliardi di crediti irregolari: il 58% dal bonus facciate, il 5% dal Superbonus."
+    fonte: "Agenzia delle entrate, memoria alla Commissione Bilancio della Camera per l'indagine sugli incentivi edilizi (documento acquisito il 15 febbraio 2024)"
+    link: https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.29873.15-02-2024-15-00-53.470.pdf
+  - testo: "Nei conti pubblici il credito è «pagabile»: va tutto in spesa, e quindi nel deficit, nell'anno in cui si sostiene la spesa dei lavori. Lo ha stabilito Eurostat per il 2020-2022 e poi anche per il 2023."
+    fonte: "ISTAT, comunicato del 26 settembre 2023 sul parere Eurostat"
+    link: https://www.istat.it/comunicato-stampa/superbonus-il-parere-eurostat-dopo-lo-scambio-di-informazioni-con-istat/
+  - testo: "Il debito sale dopo, quando i crediti si usano per pagare meno tasse: nel 2026-2029 l'aggiustamento tra deficit e debito pesa per 2,6 punti di PIL, soprattutto per il Superbonus. Il debito è previsto al 138,6% del PIL nel 2026, poi in lenta discesa."
+    fonte: "Ufficio parlamentare di bilancio, comunicato sull'audizione sul Documento di finanza pubblica 2026 (aprile 2026)"
+    link: https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf
+manca:
+  - "Deficit e debito sono due cose diverse e arrivano in anni diversi."
+  - "Quale bonus: 132 miliardi è il solo Superbonus; oltre 170 comprende il bonus facciate. Le stime sul PIL dell'Ufficio parlamentare di bilancio riguardano tutti gli incentivi edilizi, non il solo Superbonus."
+  - "Più governi e più maggioranze: la misura è nata nel 2020, è stata prorogata e modificata più volte ed è stata ristretta nel 2023. Nessuna parte politica può dirsi estranea."
+  - "Il contesto del 2020: in pandemia quasi tutti chiedevano spinte all'economia. Le critiche riguardano soprattutto durata, aliquota al 110% e cessione dei crediti senza controlli."
+  - "Secondo l'Ufficio parlamentare di bilancio la misura avrebbe avuto un rapporto migliore tra costi e benefici se fosse stata limitata alla fase iniziale."
+  - "Chi ne ha beneficiato: una piccola parte degli edifici; il 28% sono condomini, il resto case unifamiliari e unità indipendenti."
+punti_di_vista:
+  - chi: Mai più incentivi senza tetto
+    testo: "Gli aiuti edilizi devono avere un tetto di spesa annuo, una quota a carico del proprietario e controlli preventivi; meglio spendere su scuola, sanità o riduzione del debito."
+  - chi: Incentivi mirati per l'energia
+    testo: "Le regole europee sulle case richiedono comunque investimenti: un sistema stabile, con aliquote più basse, legato al risparmio misurato e più generoso per i redditi bassi e le case popolari."
+  - chi: Prima i conti
+    testo: "Finché i crediti già emessi pesano sul debito, niente nuovi incentivi ampi: recuperare le frodi e fare una valutazione indipendente completa prima di ogni nuova misura."
+valori: [RIS, FUT, EQU, INN]
+domande:
+  - "Una misura che fa crescere il PIL per due anni e costa il 6% del PIL è stata un buon affare? Da che cosa dipende la tua risposta?"
+da_verificare:
+  - "Effetto sul deficit 2020-2023: oltre 150 miliardi per il solo Superbonus e oltre 175 miliardi con il bonus facciate, secondo il dossier di finanza pubblica n. 4 della Camera (23 maggio 2024), che riporta la nota ISTAT del 26 aprile 2024. La nota ISTAT originale è ancora da ritrovare: per questo il dato non è tra i fatti."
+  - "«Oltre 200 miliardi per tutti i bonus edilizi»: cifra tolta dalla scheda perché non ritrovata in una fonte primaria."
+  - "Proroghe e modifiche tra il 2020 e il 2023: da elencare con i singoli atti in Gazzetta Ufficiale e con chi li ha approvati."
+  - "Livello del debito prima del Superbonus (oltre il 130% del PIL nel 2019): da confermare sul dato ISTAT o Eurostat."
+  - "Distribuzione per area del Paese e per reddito dei beneficiari: da verificare su ENEA o sull'Ufficio parlamentare di bilancio."
+  - "Il dato sui 16,2 TWh è letto da una copia del rapporto ENEA sul sito ANCE: da collegare al file sul sito ENEA."
+fonti:
+  - [https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, "UPB, comunicato sul Rapporto sulla politica di bilancio 2025"]
+  - [https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf, "UPB, comunicato sull'audizione sul DFP 2026"]
+  - [https://www.efficienzaenergetica.enea.it/images/Report_31_10_2026.pdf, "ENEA, report SuperEcobonus al 31 ottobre 2026"]
+  - [https://www.bancaditalia.it/pubblicazioni/qef/2024-0860/, "Banca d'Italia, QEF n. 860"]
+  - [https://www.bancaditalia.it/pubblicazioni/qef/2024-0903/, "Banca d'Italia, QEF n. 903"]
+  - [https://www.istat.it/comunicato-stampa/superbonus-il-parere-eurostat-dopo-lo-scambio-di-informazioni-con-istat/, "ISTAT, come si registra il Superbonus nei conti"]
+  - ["https://www.corteconti.it/Download?id=081b4029-ada4-401b-9464-50718af50cdf", "Corte dei conti, Relazione sul rendiconto 2025, sintesi"]
+  - [https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.29873.15-02-2024-15-00-53.470.pdf, "Agenzia delle entrate, memoria alla Commissione Bilancio della Camera"]
+  - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo2.md, "La nostra ricerca completa"]
+correzioni:
+  - "7 dic 2026: aggiornati i dati ENEA al 31 ottobre 2026 (131,6 miliardi); aggiunti risparmio energetico e frodi da fonti ufficiali."
+  - "8 dic 2026: riaperte tutte le fonti. I due documenti dell'Ufficio parlamentare di bilancio non sono cambiati nel contenuto: numeri e giudizio confermati. Aggiunti chi ha deciso (decreti del 2020 e del 2023), la quota del 60% di investimenti dovuti agli incentivi nel 2022-2023 e il peso sul debito nel 2026-2029; precisata la fonte dei crediti irregolari (memoria dell'Agenzia delle entrate, dati al 10 maggio 2023); tolta la cifra «oltre 200 miliardi», senza fonte primaria."
+
+# solo nella bozza
+motivo: "Fonte cambiata: la sentinella segnala i due comunicati dell'Ufficio parlamentare di bilancio (Rapporto 2025 e audizione sul DFP 2026). Alla riapertura i file hanno la stessa data di ultima modifica (11 giugno 2025 e 28 aprile 2026) e lo stesso contenuto: è cambiata solo la forma dell'etichetta tecnica (ETag) restituita dal sito."
+controllo:
+  esito: concorda_con_correzioni
+  note: >-
+    Secondo controllo dell'8 dicembre 2026. Riaperti tutti i link e letti i testi (i PDF di UPB, ENEA, ANCE, Corte dei
+    conti e Agenzia delle entrate scaricati e letti per intero nelle parti citate). Confermati sulla fonte: ENEA al 31
+    ottobre 2026 (131.558 milioni di detrazioni, 502.427 edifici, 98,2% concluso, condomini 28,1%); UPB 2025 (quasi 4
+    punti nel 2020-2023, 1,5 nel 2021, meno 1 nel 2024, 60% nel 2022-2023, giudizio sulla fase iniziale); UPB 2026
+    (138,6% nel 2026, aggiustamento stock-flussi 2,6 punti nel 2026-2029); Banca d'Italia n. 860 (oltre 170 miliardi
+    nel 2021-2023, un quarto e oltre 45 miliardi, moltiplicatore sotto 1) e n. 903 (circa metà, settembre 2021-dicembre
+    2023); rapporto ENEA 2026 (16,2 TWh l'anno e 126,7 miliardi: 7,8 euro per kWh, calcolo corretto); Corte dei conti
+    (oltre 9,4 miliardi nel 2021-2025); Agenzia delle entrate (11,8 miliardi al 10 maggio 2023, 58% facciate, 5%
+    Superbonus); ISTAT (credito «pagabile» per 2020-2022 e 2023, stop dal 18 febbraio 2023; decreti 34/2020 e 11/2023
+    con le leggi di conversione); PIL 2025 di 2.258 miliardi (131,6 sono il 5,8%: «circa 6%» regge). Nessun nome di
+    persona; tre punti di vista; nessuna frase copiata oltre 15 parole; stime e calcoli segnati come tali. Il giudizio
+    «in parte» segue dai fatti: tutte e due le frasi hanno un cuore vero e omettono l'altra metà.
+    Una correzione, nel campo da_verificare: sciolto il dubbio sul deficit. Il dossier di finanza pubblica n. 4 della
+    Camera (23 maggio 2024), che riporta la nota ISTAT del 26 aprile 2024, dice oltre 150 miliardi per il solo
+    Superbonus (0,03, 0,9, 2,8 e 3,9 punti di PIL nel 2020-2023) e oltre 175 miliardi con il bonus facciate. Il dato
+    resta tra quelli da verificare perché la nota ISTAT originale non è stata ritrovata; non entra nei fatti e non
+    regge il giudizio. Da sistemare fuori dalla bozza: benchmark/notizie_gruppo2.md attribuisce i 150 miliardi a
+    Superbonus più bonus facciate, ed è sbagliato. Osservazioni minori, non corrette: nel primo fatto il link porta
+    solo al comunicato ISTAT, mentre i decreti del 2020 si leggono nella memoria dell'Agenzia delle entrate (presente
+    tra le fonti); la memoria è datata maggio 2023 anche se acquisita dalla Camera il 15 febbraio 2024.

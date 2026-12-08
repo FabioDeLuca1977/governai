@@ -24,8 +24,9 @@
   "impronta": "573fbecb5600f06d"
  },
  "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ": {
+  "cambiata_il": "2026-12-08",
   "dal": "2026-12-07",
-  "impronta": "1e6e7cf67cf8551e"
+  "impronta": "1f5b3fd1e6928f19"
  },
  "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table": {
   "dal": "2026-12-07",
@@ -198,8 +199,9 @@
   "impronta": "|Tue, 22 Sep 2026 11:41:15 GMT|0"
  },
  "https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf": {
+  "cambiata_il": "2026-12-08",
   "dal": "2026-12-07",
-  "impronta": "\"48523-63747e4809403\"|Wed, 11 Jun 2025 08:49:36 GMT|296227"
+  "impronta": "W/\"48523-63747e4809403\"|Wed, 11 Jun 2025 08:49:36 GMT|"
  },
  "https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf": {
   "cambiata_il": "2026-12-07",
@@ -207,8 +209,8 @@
   "impronta": "W/\"ee471-64e5220490cfd\"|Tue, 31 Mar 2026 13:41:36 GMT|975985"
  },
  "https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf": {
-  "cambiata_il": "2026-12-07",
+  "cambiata_il": "2026-12-08",
   "dal": "2026-12-07",
-  "impronta": "\"3fbef-65082ccd141b8\"|Tue, 28 Apr 2026 10:36:12 GMT|261103"
+  "impronta": "W/\"3fbef-65082ccd141b8\"|Tue, 28 Apr 2026 10:36:12 GMT|"
  }
 }
