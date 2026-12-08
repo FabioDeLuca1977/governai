@@ -292,8 +292,8 @@
   const relazioniDi = (k) => (MAPPA.relazioni || []).filter((r) => r.aree.includes(k));
   const relCoppia = (a, b) => (MAPPA.relazioni || []).find((r) => r.aree.includes(a) && r.aree.includes(b) && a !== b);
   const chiaveCoppia = (a, b) => [a, b].sort().join("|");
-  const REL = { sel: null, vista: "architettura", filtro: "tutte", aperta: null };
-  const VISTE = [["architettura", "layout-grid", "Architettura"], ["atlante", "grid-3x3", "Atlante"], ["flussi", "workflow", "Flussi"]];
+  const REL = { sel: null, vista: "ecosistema", filtro: "tutte", aperta: null };
+  const VISTE = [["ecosistema", "orbit", "Ecosistema"], ["architettura", "layout-grid", "Architettura"], ["atlante", "grid-3x3", "Atlante"], ["flussi", "workflow", "Flussi"]];
   const FILTRI = [["tutte", "Tutte"], ["sinergia", "Sinergie"], ["tensione", "Tensioni"]];
   const passaFiltro = (r) => REL.filtro === "tutte" || r.tipo === REL.filtro || r.tipo === "entrambe";
   const nomeBreve = (k) => ((MAPPA.aree || {})[k] || {}).breve || D.aree[k] || k;
@@ -310,7 +310,7 @@
     return `<section class="sezione" aria-labelledby="t-mappa">
         <p class="etichetta sez-etichetta">${icona("landmark")} Le aree di governo</p>
         <div class="sezione-testa"><h2 id="t-mappa">L'architettura di governo</h2><a href="#/programma">Tutte le ${D.proposte.length} proposte</a></div>
-        <p class="nota" style="margin-top:-8px">Nove ministeri, i temi di cui si occupano e dove lavorano insieme o si contendono le risorse. Tre modi di leggerli: la griglia dei ministeri, l'atlante di tutte le relazioni, i flussi di un ministero.</p>
+        <p class="nota" style="margin-top:-8px">Nove ministeri, i temi di cui si occupano e dove lavorano insieme o si contendono le risorse. Quattro modi di leggerli: l'ecosistema dei legami, la griglia dei ministeri, l'atlante di tutte le relazioni, i flussi di un ministero.</p>
         <div class="ga-rel" id="ga-rel">${relCorpo()}</div>
       </section>`;
   }
@@ -322,12 +322,34 @@
     return `<div class="ga-rel-main">
         <div class="ga-rel-tabs" role="tablist" aria-label="Come vedere i ministeri">${VISTE.map(tab).join("")}</div>
         <div class="ga-rel-filters" role="group" aria-label="Relazioni da mostrare">${FILTRI.map(filtro).join("")}</div>
+        ${pannello("ecosistema", REL.vista === "ecosistema" ? relEcosistema(keys) : "")}
         ${pannello("architettura", relArchitettura(keys))}
         ${pannello("atlante", REL.vista === "atlante" ? relAtlante(keys) : "")}
         ${pannello("flussi", REL.vista === "flussi" ? relFlussi(keys) : "")}
       </div>
       <aside class="ga-rel-panel" aria-labelledby="ga-rel-titolo">${relPannello()}</aside>
       <p class="vh" id="ga-rel-annuncio" aria-live="polite"></p>`;
+  }
+  // Ecosistema: i nove ministeri in cerchio attorno al Consiglio, legami curvi verso il centro
+  function relEcosistema(keys) {
+    const n = keys.length, pos = {}, R = 38, f = (x) => x.toFixed(2), sel = REL.sel;
+    keys.forEach((k, i) => { const a = (-90 + i * 360 / n) * Math.PI / 180; pos[k] = [50 + R * Math.cos(a), 50 + R * Math.sin(a)]; });
+    const linee = (MAPPA.relazioni || []).filter((r) => passaFiltro(r) && pos[r.aree[0]] && pos[r.aree[1]]).map((r) => {
+      const [a, b] = r.aree, [x1, y1] = pos[a], [x2, y2] = pos[b], mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+      const d = `M${f(x1)} ${f(y1)} Q${f(mx + (50 - mx) * .55)} ${f(my + (50 - my) * .55)} ${f(x2)} ${f(y2)}`;
+      const kind = KIND[r.tipo][0], stato = sel ? (r.aree.includes(sel) ? " on" : " off") : "", ap = REL.aperta === chiaveCoppia(a, b) ? " aperta" : "";
+      return `<g class="ga-eco-l${stato}${ap}" data-kind="${kind}" data-a="${a}" data-b="${b}" data-rel-coppia="${a}|${b}"><path class="ga-eco-hit" d="${d}"/><path class="ga-eco-tr" d="${d}"/>${kind === "mista" ? `<path class="ga-eco-tr2" d="${d}"/>` : ""}</g>`;
+    }).join("");
+    const vicini = new Set(sel ? relazioniDi(sel).filter(passaFiltro).flatMap((r) => r.aree) : []);
+    const nodi = keys.map((k) => `<button type="button" class="ga-eco-nodo${sel && k !== sel ? (vicini.has(k) ? " vicino" : " lontano") : ""}" data-rel-min="${k}" aria-pressed="${sel === k}" style="left:${f(pos[k][0])}%;top:${f(pos[k][1])}%"><span class="ga-eco-icona">${iconaMin(k)}</span><span class="ga-eco-nome">${esc(nomeBreve(k))}</span><span class="vh">: ${nProposte(k)} proposte, ${relazioniDi(k).length} ministeri collegati</span></button>`).join("");
+    const anteprima = keys.map((k) => `.ga-eco:has([data-rel-min="${k}"]:is(:hover,:focus-visible)) .ga-eco-l:is([data-a="${k}"],[data-b="${k}"])`).join(",");
+    return `<div class="ga-eco"${sel ? ' data-sel="1"' : ""}><style>${anteprima}{opacity:1}</style>
+        <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="ga-eco-anello" cx="50" cy="50" r="${R}"/><circle class="ga-eco-anello ga-eco-anello-2" cx="50" cy="50" r="${R - 9}"/>${linee}<circle class="ga-eco-hub" cx="50" cy="50" r="12"/></svg>
+        <a class="ga-eco-centro" href="#/governo">${icona("users-round")}<span>Consiglio dei ministri</span></a>
+        ${nodi}
+      </div>
+      ${relLegenda(true)}
+      <p class="nota">Passa sopra un ministero per vedere i suoi legami, sceglilo per leggerli nel pannello; puoi anche toccare una linea. Le linee dicono il tipo di relazione, non la sua forza, che i dossier non misurano.</p>`;
   }
   function relArchitettura(keys) {
     return `<div class="ga-rel-grid">${keys.map((k) => `<button type="button" class="ga-rel-tile" data-rel-min="${k}" aria-pressed="${REL.sel === k}">${iconaMin(k)}<strong>${esc(nomeBreve(k))}</strong><small>${nProposte(k)} proposte · ${relazioniDi(k).length} ministeri collegati</small><span class="vh">: ${esc(D.aree[k])}</span></button>`).join("")}</div>

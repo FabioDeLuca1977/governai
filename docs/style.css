@@ -1351,3 +1351,40 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .ga-rel:has(#ga-vista-flussi:not([hidden])) .ga-rel-main { position:static; }
 @media(max-width:650px){ .ga-rel-branch { grid-template-columns:24px minmax(0,1fr); } .ga-rel-branch::before { margin-left:8px; } .ga-rel-branches::before { left:8px; } .ga-rel-source::after { left:8px; top:100%; width:0; height:12px; border-top:0; border-left:1px solid var(--c-bordo-forte); } .ga-rel-branches::before { top:-12px; } }
 @media(max-width:999px){ .ga-rel-main { position:static; } }
+
+/* GovernAI 4.0, vista Ecosistema: la rete dei ministeri ridisegnata */
+.ga-eco { position:relative; width:100%; max-width:600px; margin:8px auto 0; aspect-ratio:1; }
+.ga-eco > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.ga-eco-anello { fill:none; stroke:var(--c-bordo); stroke-width:1; vector-effect:non-scaling-stroke; }
+.ga-eco-anello-2 { stroke-dasharray:2 4; opacity:.7; }
+.ga-eco-hub { pointer-events:none; fill:var(--c-superficie); stroke:var(--c-firma); stroke-width:1.5; vector-effect:non-scaling-stroke; }
+.ga-eco-l { opacity:.34; transition:opacity .25s; cursor:pointer; }
+.ga-eco-l path { fill:none; vector-effect:non-scaling-stroke; stroke-linecap:round; }
+.ga-eco-hit { stroke:transparent; stroke-width:14; pointer-events:stroke; }
+.ga-eco-tr,.ga-eco-tr2 { pointer-events:none; transition:stroke-width .25s; }
+.ga-eco-tr { stroke:var(--ga-sinergia); stroke-width:2; }
+.ga-eco-l[data-kind="tensione"] .ga-eco-tr { stroke:var(--ga-tensione); stroke-dasharray:6 5; }
+.ga-eco-l[data-kind="mista"] .ga-eco-tr { stroke:var(--c-testo); stroke-width:4; }
+.ga-eco-tr2 { stroke:var(--c-sfondo); stroke-width:1.4; }
+.ga-eco:has(.ga-eco-nodo:is(:hover,:focus-visible)) .ga-eco-l,.ga-eco-l.off { opacity:.07; }
+.ga-eco-l.on { opacity:1; }
+.ga-eco-l.aperta .ga-eco-tr { stroke-width:3; }
+.ga-eco-l.aperta[data-kind="mista"] .ga-eco-tr { stroke-width:5.5; }
+.ga-eco-l.aperta[data-kind="mista"] .ga-eco-tr2 { stroke-width:2; }
+.ga-eco-l:hover { opacity:1; }
+.ga-rel button.ga-eco-nodo { position:absolute; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:6px; width:clamp(76px,22%,124px); padding:6px 4px; border:0; background:transparent; text-align:center; font:600 14px/1.15 var(--f-sans); transition:opacity .25s; }
+.ga-eco-icona { display:grid; place-items:center; width:52px; height:52px; border-radius:50%; background:var(--c-superficie); border:1.5px solid var(--c-firma); color:var(--c-firma); box-shadow:0 0 0 5px var(--c-sfondo),var(--e-1); transition:background .2s, color .2s, transform .2s; }
+.ga-eco-icona svg { width:24px; height:24px; }
+.ga-eco-nome { padding:2px 6px; border-radius:6px; background:var(--c-sfondo); overflow-wrap:anywhere; hyphens:auto; }
+.ga-rel button.ga-eco-nodo:hover { background:transparent; }
+.ga-eco-nodo:hover .ga-eco-icona { transform:scale(1.08); }
+.ga-rel button.ga-eco-nodo[aria-pressed="true"] { background:transparent; color:var(--c-testo); }
+.ga-eco-nodo[aria-pressed="true"] .ga-eco-icona { background:var(--c-accento); border-color:var(--c-accento); color:var(--c-su-accento); box-shadow:0 0 0 5px var(--c-sfondo),0 0 0 7px var(--c-firma); }
+.ga-eco-nodo.vicino .ga-eco-icona { border-width:2.5px; }
+.ga-eco-nodo.lontano { opacity:.45; }
+.ga-eco-centro { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; width:22%; min-height:44px; text-align:center; font:600 12.5px/1.2 var(--f-sans); color:var(--c-testo); text-decoration:none; }
+.ga-eco-centro svg { width:22px; height:22px; color:var(--c-firma); }
+.ga-eco-centro:hover { color:var(--c-firma); }
+@media(max-width:650px){ .ga-rel button.ga-eco-nodo { font-size:12px; gap:4px; width:clamp(68px,24%,96px); } .ga-eco-icona { width:40px; height:40px; box-shadow:0 0 0 3px var(--c-sfondo); } .ga-eco-icona svg { width:19px; height:19px; } .ga-eco-centro { font-size:11px; width:24%; } }
+@media(max-width:350px){ .ga-rel button.ga-eco-nodo { font-size:11px; } .ga-eco-icona { width:34px; height:34px; } .ga-eco-icona svg { width:17px; height:17px; } .ga-eco-centro span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; } }
+@media(prefers-reduced-motion:reduce){ .ga-eco-l,.ga-eco-tr,.ga-eco-tr2,.ga-eco-icona,.ga-rel button.ga-eco-nodo { transition:none; } .ga-eco-nodo:hover .ga-eco-icona { transform:none; } }
