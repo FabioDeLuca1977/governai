@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-08T09:34",
+ "generato": "2026-12-08T18:21",
  "schede": {
   "vitalizi-meloni": {
    "stato": "aggiornata",
@@ -29,14 +29,18 @@
    "fonti_cambiate": []
   },
   "sanita-tagliata": {
-   "stato": "aggiornata",
+   "stato": "fonte_cambiata",
    "riverifica": "2027-03-07",
-   "fonti_cambiate": []
+   "fonti_cambiate": [
+    "https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf"
+   ]
   },
   "tasse-piu-alte": {
-   "stato": "aggiornata",
+   "stato": "fonte_cambiata",
    "riverifica": "2027-03-07",
-   "fonti_cambiate": []
+   "fonti_cambiate": [
+    "https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en"
+   ]
   },
   "superbonus": {
    "stato": "fonte_cambiata",
@@ -57,6 +61,79 @@
    "fonti_cambiate": []
   }
  },
- "bozze": [],
- "richieste": 0
+ "bozze": [
+  {
+   "id": "atreju-101-miliardi-evasione",
+   "titolo": "«101 miliardi frutto della lotta all'evasione» in quattro anni",
+   "data": "2026-12-08",
+   "motivo": "Rassegna Atreju 2026: frase dal palco molto ripresa; la stessa cifra era già stata data nel 2026 per tre anni e qui è attribuita a quattro anni invece che a tre.",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "atreju-albania-800-milioni",
+   "titolo": "«In Albania il governo ha buttato 800 milioni di soldi pubblici»",
+   "data": "2026-12-08",
+   "motivo": "Rassegna Atreju 2026: replica dell'opposizione al discorso dal palco, molto ripresa",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "atreju-crescita-zero-tasse-su",
+   "titolo": "Il governo ha portato l'Italia alla crescita zero e la pressione fiscale a livelli record",
+   "data": "2026-12-08",
+   "motivo": "Rassegna Atreju 2026: risposta delle opposizioni molto ripresa, con le stesse regole delle frasi dal palco",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "atreju-interessi-14-miliardi",
+   "titolo": "Per l'aumento dei tassi pagheremo 14 miliardi in più di interessi",
+   "data": "2026-12-08",
+   "motivo": "Rassegna Atreju 2026: frase dal palco molto ripresa, con il periodo riportato in modi diversi dalle agenzie",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "atreju-nessun-nuovo-debito",
+   "titolo": "Il governo non lascerà un euro di debito creato da noi alle future generazioni",
+   "data": "2026-12-08",
+   "motivo": "Rassegna Atreju 2026: frase dal palco molto ripresa, anche nei titoli",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "atreju-sbarchi-rimpatri",
+   "titolo": "«Sbarchi ridotti del 70%, rimpatri quasi raddoppiati»",
+   "data": "2026-12-08",
+   "motivo": "Rassegna Atreju 2026: frase dal palco molto ripresa (discorso della presidente del Consiglio del 5 dicembre)",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "atreju-tasse-diminuite",
+   "titolo": "«Le tasse le abbiamo diminuite per tutti»: e «una maggiore pressione fiscale non significa un aumento delle tasse»",
+   "data": "2026-12-08",
+   "motivo": "Rassegna Atreju 2026: frase dal palco molto ripresa, sul rapporto tra tagli alle tasse e pressione fiscale record.",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "giovani-svogliati",
+   "titolo": "Le nuove generazioni sono svogliate, ed è per questo che l'Italia va così",
+   "data": "2026-12-08",
+   "motivo": "Fonte cambiata: Eurostat ha ripubblicato la tabella nama_10_pc il 7 dicembre 2026. Riaperta l'8 dicembre: i valori usati dalla scheda sono uguali a quelli controllati il 7 dicembre (Italia 30.630 euro nel 2000, 31.510 nel 2008, 32.680 nel 2023, 33.260 nel 2025 provvisorio; crescita 0,35% e 0,24% l'anno). Giudizio invariato. Riaperte anche le altre tabelle Eurostat (interessi, istruzione, contratti a termine, NEET, laureati): numeri confermati.",
+   "aggiorna": true,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "superbonus",
+   "titolo": "Il Superbonus ha fatto crescere l'Italia» / «Il Superbonus ha rovinato i conti pubblici",
+   "data": "2026-12-08",
+   "motivo": "Fonte cambiata: la sentinella segnala i due comunicati dell'Ufficio parlamentare di bilancio (Rapporto 2025 e audizione sul DFP 2026). Alla riapertura i file hanno la stessa data di ultima modifica (11 giugno 2025 e 28 aprile 2026) e lo stesso contenuto: è cambiata solo la forma dell'etichetta tecnica (ETag) restituita dal sito.",
+   "aggiorna": true,
+   "controllo": "concorda_con_correzioni"
+  }
+ ],
+ "richieste": 5
 }

@@ -1,6 +1,6 @@
 # Semestre europeo e regole di bilancio: l'Italia
 
-*Aggiornato al 07/12/2026. Fonti: CELLAR (atti e documenti UE), DG ECFIN della Commissione (cronologia della procedura per disavanzo eccessivo). Le frasi tra virgolette sono citazioni testuali degli atti. Generato da `europa/scarica_ue.py`: non modificare a mano.*
+*Aggiornato al 08/12/2026. Fonti: CELLAR (atti e documenti UE), DG ECFIN della Commissione (cronologia della procedura per disavanzo eccessivo). Le frasi tra virgolette sono citazioni testuali degli atti. Generato da `europa/scarica_ue.py`: non modificare a mano.*
 
 ## Novità degli ultimi 90 giorni
 
@@ -79,3 +79,8 @@ Scadenze ricorrenti fissate dai regolamenti (verificare sempre il testo vigente 
 | 08/07/2024 | [Proposta di DECISIONE DEL CONSIGLIO sull'esistenza di un disavanzo eccessivo in Italia](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:52024PC0513) | 52024PC0513 |
 | 19/06/2024 | [DOCUMENTO DI LAVORO DEI SERVIZI DELLA COMMISSIONE Relazione per paese 2024 - Italia che accompagna il documento Raccomandazione di RACCOMANDAZIONE DEL CONSIGLIO sulle politiche eco](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:52024SC0612) | 52024SC0612 |
 | 19/06/2024 | [Raccomandazione di RACCOMANDAZIONE DEL CONSIGLIO sulle politiche economiche, sociali, occupazionali, strutturali e di bilancio dell'Italia](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:52024DC0612) | 52024DC0612 |
+
+## Altri atti recenti con impatto sui conti pubblici (GU L)
+
+- **Regolamento 2026/2669** (25/11/2026, GU L del 08/12/2026) — Che modifica il regolamento (UE) n. 472/2013, sul rafforzamento della sorveglianza economica e di bilancio degli Stati membri nella zona euro che si trovano o rischiano di trovarsi in gravi difficoltà per quanto riguarda la loro stabilità … · impatto: *vincolo di bilancio* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2669)
+- **Regolamento 2026/2668** (25/11/2026, GU L del 08/12/2026) — Che modifica i regolamenti (UE) n. 1173/2011 e (UE) n. 473/2013 per quanto riguarda il loro allineamento al quadro di governance economica dell’Unione e l’ulteriore semplificazione di tale quadro · impatto: *vincolo di bilancio*; proposte collegate: 08-P2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2668)
