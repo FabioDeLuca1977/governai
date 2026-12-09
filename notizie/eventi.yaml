@@ -1,0 +1,112 @@
+# Calendario dei grandi eventi politici da seguire con la rassegna delle dichiarazioni.
+# Lo legge ogni giorno il livello AI (sistema/istruzioni_claude.md, punto 2e, «Eventi di partito»).
+#
+# Regole:
+# - Nessuna data inventata. «da confermare» finché la data non è sul programma ufficiale
+#   o in almeno due testate dello stesso anno.
+# - Il livello AI può aggiornare solo i campi «prossima_edizione» e «programma»,
+#   scrivendo da dove ha preso la data (campo «fonte_data»).
+# - Stesso trattamento per tutte le parti: ogni evento ha la stessa rassegna,
+#   con le risposte degli altri partiti.
+
+eventi:
+  - id: atreju
+    nome: Atreju
+    partito: Fratelli d'Italia
+    luogo: Roma
+    periodo_usuale: dicembre
+    programma: "https://www.atreju.org/programma"
+    ultima_edizione: "2026-12-04 / 2026-12-13 (Circo Massimo)"
+    prossima_edizione: da confermare
+
+  - id: leopolda
+    nome: Leopolda
+    partito: Italia Viva
+    luogo: Firenze, Stazione Leopolda
+    periodo_usuale: autunno (ottobre-novembre), tre giorni
+    programma: "https://www.italiaviva.it/leopolda_14"
+    ultima_edizione: "2026, dal 2 ottobre, tre giorni (14ª edizione)"
+    fonte_data: "https://www.quotidiano.net/politica/leopolda-26-matteo-renzi-a079jfmc"
+    prossima_edizione: da confermare
+
+  - id: pontida
+    nome: Raduno di Pontida
+    partito: Lega
+    luogo: Pontida (Bergamo)
+    periodo_usuale: settembre (da confermare ogni anno)
+    programma: da trovare (sito della Lega)
+    prossima_edizione: da confermare
+
+  - id: festa-unita
+    nome: Festa nazionale dell'Unità
+    partito: Partito democratico
+    luogo: cambia ogni anno
+    periodo_usuale: fine agosto - settembre
+    programma: "https://partitodemocratico.it/festa-nazionale-dellunita-2026-il-programma/"
+    ultima_edizione: "2026, settembre (città da confermare)"
+    prossima_edizione: da confermare
+
+  - id: m5s-nazionale
+    nome: Evento nazionale del Movimento 5 Stelle
+    partito: Movimento 5 Stelle
+    luogo: da confermare
+    periodo_usuale: da confermare
+    programma: da trovare (sito del Movimento 5 Stelle)
+    prossima_edizione: da confermare
+
+  - id: forza-italia-nazionale
+    nome: Festa o convention nazionale di Forza Italia
+    partito: Forza Italia
+    luogo: da confermare
+    periodo_usuale: da confermare
+    programma: da trovare (sito di Forza Italia)
+    prossima_edizione: da confermare
+
+  - id: avs-nazionale
+    nome: Festa o assemblea nazionale di Alleanza Verdi e Sinistra
+    partito: Alleanza Verdi e Sinistra (Europa Verde, Sinistra Italiana)
+    luogo: da confermare
+    periodo_usuale: da confermare
+    programma: da trovare
+    prossima_edizione: da confermare
+
+  - id: azione-nazionale
+    nome: Evento o congresso nazionale di Azione
+    partito: Azione
+    luogo: da confermare
+    periodo_usuale: da confermare
+    programma: da trovare
+    prossima_edizione: da confermare
+
+  - id: piu-europa-nazionale
+    nome: Assemblea o congresso di +Europa
+    partito: +Europa
+    luogo: da confermare
+    periodo_usuale: da confermare
+    programma: da trovare
+    prossima_edizione: da confermare
+
+  - id: noi-moderati-nazionale
+    nome: Evento nazionale di Noi Moderati
+    partito: Noi Moderati
+    luogo: da confermare
+    periodo_usuale: da confermare
+    programma: da trovare
+    prossima_edizione: da confermare
+
+  # Eventi non di partito dove parlano molti esponenti di governo e opposizione.
+  - id: meeting-rimini
+    nome: Meeting per l'amicizia fra i popoli
+    partito: nessuno (organizza Comunione e Liberazione)
+    luogo: Rimini
+    periodo_usuale: fine agosto
+    programma: da trovare (sito del Meeting)
+    prossima_edizione: da confermare
+
+  - id: forum-cernobbio
+    nome: Forum The European House - Ambrosetti
+    partito: nessuno
+    luogo: Cernobbio (Como)
+    periodo_usuale: inizio settembre
+    programma: da trovare
+    prossima_edizione: da confermare

@@ -120,6 +120,18 @@ Metodo e regole sono in `notizie/notizie.yaml` (sezione `metodo`), il formato de
 
 Non rifare una notizia che ha già una bozza in `notizie/bozze/` in attesa.
 
+**Eventi di partito** (Atreju, Leopolda, Pontida, Festa dell'Unità e gli altri in `notizie/eventi.yaml`). Ogni giorno, prima di scegliere le verifiche:
+1. **Date.** Per ogni evento con `prossima_edizione: da confermare` il cui `periodo_usuale` cade nei prossimi 60 giorni, cerca il programma ufficiale. Aggiorna `prossima_edizione` e `programma` solo se la data è sul programma ufficiale o in almeno due testate dello stesso anno, e scrivi da dove l'hai presa in `fonte_data`. Non inventare date. Gli altri campi non si toccano. Per gli eventi con `periodo_usuale: da confermare`, cerca una volta al mese (il primo giorno del mese) quando si tengono di solito e scrivilo con la fonte.
+2. **Richieste.** Quando la data di un evento è confermata, crea una richiesta per ogni giornata, `notizie/richieste/<oggi>-<id>-<GG>-<mese>.md`, sul modello delle richieste Atreju del 2026 (in `notizie/richieste/` o in `fatte/`):
+   - titolo «Rassegna <nome> <anno>: le dichiarazioni del <giorno>»;
+   - riga «Non prima del: <giorno dopo la giornata>»;
+   - chi parla quel giorno secondo il programma, con chi è all'opposizione e chi è al governo;
+   - le stesse regole: pari trattamento (se parla l'opposizione o un'altra parte, almeno una frase è sua; conta anche le risposte degli altri partiti nello stesso giorno), al massimo due frasi, id `<id-evento>-<argomento>`, almeno due testate dell'anno in corso più la registrazione integrale quando c'è, attenzione alle edizioni passate, nomi solo se due testate attribuiscono la frase.
+   Non creare due volte le richieste dello stesso evento.
+3. **Dopo l'evento** aggiorna `ultima_edizione` e rimetti `prossima_edizione: da confermare`.
+
+Le richieste degli eventi seguono la stessa coda e lo stesso limite di due verifiche al giorno. Ogni bozza passa dal secondo controllo indipendente e resta bozza finché una persona non la approva.
+
 Per ogni verifica:
 1. **Ricerca.** Lancia un subagente con lo strumento Agent. Deve cercare fonti primarie e scrivere solo `notizie/bozze/<id>.yaml` nel formato del README. Sono vincolanti le regole del metodo:
    - giudizio sulla scala;
