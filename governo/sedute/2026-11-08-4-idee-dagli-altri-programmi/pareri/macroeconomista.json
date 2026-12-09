@@ -1,0 +1,193 @@
+{
+ "esperto": "macroeconomista",
+ "sintesi": "Risposta alla domanda: dal lato macroeconomico il criterio per scegliere tra le idee degli altri programmi è lo stato del ciclo, che è di stagnazione con inflazione da energia (IPCA 5,6% a novembre, PIL +0,1% nel terzo trimestre, debito al 139,9% del PIL, rendimento decennale 4,68% e spread 126,4 punti base nella media di ottobre). In questa fase conviene adottare le idee regolatorie o a costo quasi nullo (conto unico crediti-debiti, tariffa mostrata al paziente, fondi alle ferrovie sulla spesa effettiva, sgravi condizionati al contratto), adattare quelle che introducono indicizzazioni o entrate temporanee (soglia del fondo sanitario, contributo del settore finanziario, 04-P3) e rinviare quelle che creano spesa permanente o sostegno generalizzato alla domanda (tassazione negativa, IRPEF continua a gettito ridotto, congedo paritario di 5 mesi, conto di risparmio per i nati) finché le allerte su spread e debito non rientrano. Due regole tecniche valgono per tutte: un'entrata temporanea finanzia solo spese una tantum o la riserva, e ogni indicizzazione va legata a un indice al netto dell'energia importata e con un tetto in euro, perché l'indice generale oggi è gonfiato dall'energia. Sui punti 2 e 3 (02-C1, 02-C3, 04-P3) la riscrittura è soprattutto giuridica; il rilievo macro è evitare doppi conteggi e automatismi nominali. Sui punti 4, 6 e 7 non ho elementi tecnici della mia materia, salvo ricordare che le procedure d'infrazione aperte hanno un costo di bilancio se arrivano a sanzione (importi da verificare).",
+ "pareri": [
+  {
+   "tema": "Criterio macro per adottare, adattare o scartare le idee: lo stato del ciclo",
+   "parere": "Il quadro è lo stesso delle sedute precedenti: crescita ferma, inflazione alta ma concentrata nell'energia, costo del debito elevato. Uno shock energetico importato riduce il reddito reale del Paese e la politica di bilancio non può annullarlo: può solo decidere chi lo sopporta. Ne derivano tre conseguenze per la domanda del Consiglio. Primo: le idee che aggiungono spesa permanente o riducono in modo generalizzato le imposte sostengono la domanda mentre la BCE ha già alzato i tassi, e con debito al 139,9% del PIL si pagano in rendimenti: per queste il vincolo «senza deficit» posto dalla domanda è necessario ma non sufficiente, perché anche una misura coperta può irrigidire il bilancio se la spesa è permanente e la copertura no. Secondo: le idee regolatorie o di procedura (compensazione crediti-debiti con la PA, trasparenza delle tariffe sanitarie, erogazione dei fondi ferroviari sulla spesa effettiva, condizionalità degli sgravi al contratto di riferimento) non hanno effetti apprezzabili sulla domanda aggregata e si possono valutare nel merito senza vincolo congiunturale; il conto unico crediti-debiti migliora la liquidità delle imprese in una fase di tassi alti, ma anticipa uscite di cassa dello Stato (effetto sul fabbisogno da quantificare). Terzo: le misure mirate ai redditi bassi hanno un effetto sui consumi maggiore per euro speso e un costo minore di quelle generali; se il Consiglio decide di restituire qualcosa, la forma mirata è quella tecnicamente preferibile. L'ordine tra queste esigenze resta una scelta di valori.",
+   "evidenze": [
+    {
+     "fonte": "Cruscotto GovernAI (contesto.json della seduta; fonti Eurostat, ISTAT, BCE)",
+     "dato": "Inflazione IPCA 5,6% a novembre 2026 (provvisorio, +4,5 punti in dodici mesi); PIL +0,1% nel terzo trimestre 2026; disoccupazione 6,5% e giovanile 21,8% a ottobre; rendimento decennale 4,68% e spread 126,4 punti base nella media di ottobre (+37,5 sul mese); debito 139,9% del PIL nel secondo trimestre (provvisorio); fiducia dei consumatori -24,9 a novembre."
+    },
+    {
+     "fonte": "ISTAT, Prezzi al consumo, dati provvisori di ottobre 2026 (già citato nel parere del macroeconomista nella seduta 2026-11-08-1; non riverificato oggi)",
+     "dato": "Energetici regolamentati +59,5% sull'anno, non regolamentati +29,4%; inflazione di fondo +2,0%; inflazione acquisita per il 2026 +3,4%."
+    },
+    {
+     "fonte": "BCE, decisione di politica monetaria del 29 ottobre 2026 (già citata nella seduta 2026-11-08-1; non riverificata oggi)",
+     "dato": "Tasso sui depositi al 2,50% dopo il rialzo di 25 punti base del 10 settembre 2026; riunione successiva il 16-17 dicembre 2026, esito non noto."
+    },
+    {
+     "fonte": "Banca d'Italia, audizione sul Documento programmatico di finanza pubblica, 12 ottobre 2026 (già citata nelle sedute precedenti; non riverificata oggi)",
+     "dato": "Un aumento di 100 punti base dei rendimenti costa circa 0,15 punti di PIL di interessi il primo anno, 0,3 il secondo e 0,5 il terzo."
+    },
+    {
+     "fonte": "UPB, audizione sul DPFP 2026, 12 ottobre 2026 (riportata in benchmark/programmi/fisco_conti.md)",
+     "dato": "Margini di spesa netta «utilizzati per intero»; debito al 137,7% del PIL nel 2029; serve un aggiustamento di 0,45-0,75 punti di PIL l'anno dal 2029."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "I dati di spread e rendimento di novembre e dicembre nella serie del cruscotto non sono ancora disponibili: le chiusure di stampa di inizio dicembre indicavano uno spread intorno a 100 punti base, ma il rientro dell'allerta non è accertato. La durata dello shock energetico dipende da prezzi di gas e petrolio per i quali non ho quotazioni verificate. La letteratura non è concorde sulla dimensione dei moltiplicatori in fase di stagnazione (Auerbach e Gorodnichenko 2012 li trovano più alti, Ramey e Zubairy 2018 no). Non ho una stima dell'effetto sul fabbisogno del conto unico crediti-debiti."
+  },
+  {
+   "tema": "Indicizzazioni: 04-P3 dopo il d.lgs. 147/2026 e soglia del fondo sanitario legata all'inflazione",
+   "parere": "Due idee in esame introducono un aggancio automatico ai prezzi: la riformulazione di 04-P3 come indicizzazione della compartecipazione regionale e la soglia minima reale del fondo sanitario proposta da PD e M5S. Dal lato macro un'indicizzazione protegge il servizio dall'erosione, ma crea spesa che cresce da sola proprio quando il tetto europeo sulla spesa netta (1,9% nominale nel 2027, 1,7% nel 2028, 1,5% nel 2029) è più stretto, e aggiunge un meccanismo di propagazione dell'inflazione. Con l'indice generale al 5,6% e l'inflazione di fondo al 2,0% la scelta dell'indice vale molto: ogni 100 mld di base indicizzata costano 5,6 mld in un anno con l'IPCA generale e 2,0 mld con l'indice di fondo; sui 5,30 mld del fondo TPL sono circa 0,30 contro 0,11 mld (calcoli miei). La soluzione tecnicamente più solida, già indicata nell'esame costituzionale per la compartecipazione, è l'IPCA al netto degli energetici importati con un limite massimo in euro: è l'indice già usato nei rinnovi contrattuali, evita di trasferire al bilancio lo shock energetico e rende la spesa prevedibile. Per il trasporto locale va però detto che una parte dei costi è proprio energia: un indice al netto dell'energia non copre quel rincaro, che andrebbe trattato a parte e in modo temporaneo. Per il fondo sanitario una soglia reale automatica irrigidisce la voce più grande dopo le pensioni: se il Consiglio la vuole, è una scelta di valori; la forma meno rischiosa è una soglia con indice di fondo, tetto e verifica periodica, non un automatismo pieno.",
+   "evidenze": [
+    {
+     "fonte": "Raccomandazione del Consiglio UE del 21 gennaio 2025 sul Piano strutturale di bilancio (giuridico/quadro.md; benchmark/programmi/fisco_conti.md)",
+     "dato": "Crescita massima della spesa netta: 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029, in termini nominali."
+    },
+    {
+     "fonte": "Esame costituzionale costituzione/esami/governai_conti_2027_2029.md, opzione (a) per 04-P3",
+     "dato": "Testo proposto: aliquota di compartecipazione rideterminata dal 2028 per assicurare il gettito dell'anno precedente rivalutato secondo l'IPCA al netto degli energetici importati, entro un limite in milioni di euro."
+    },
+    {
+     "fonte": "Scheda 04-P3 del programma GovernAI, art. 2; benchmark/programmi/ambiente_territori_europa.md",
+     "dato": "Fondo TPL di 5,30 mld nel 2026 (circa 5 mld secondo il benchmark), soppresso dal 2027 dal d.lgs. 147/2026 e sostituito da una compartecipazione regionale all'IRPEF. Calcolo del macroeconomista: 5,30 × 5,6% ≈ 0,30 mld; 5,30 × 2,0% ≈ 0,11 mld."
+    },
+    {
+     "fonte": "ISTAT, previsione dell'IPCA al netto degli energetici importati, giugno 2026 (già citata nella seduta 2026-11-08-1; non riverificata oggi)",
+     "dato": "IPCA al netto dell'energia importata prevista al 2,4% per il 2026."
+    },
+    {
+     "fonte": "benchmark/confronto_programmi.md e benchmark/programmi/servizi_pubblici.md",
+     "dato": "Manovra 2027: +2,4 mld al fondo sanitario nel 2027; PD e M5S propongono un aggancio del fondo a una grandezza macro, le opposizioni chiedono il 7,5-8% del PIL."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Il testo vigente del d.lgs. 147/2026 e l'aliquota di compartecipazione non li ho verificati (mandato M025). Una compartecipazione all'IRPEF cresce già con i redditi nominali: non so di quanto il gettito regionale salirà da solo nel 2027-2028 né come si distribuirà tra Regioni, quindi non so se l'indicizzazione aggiunga risorse o le duplichi. Il livello del fondo sanitario 2027 e il costo esatto di una soglia indicizzata sono da verificare con la Ragioneria. Non conosco la quota di energia nei costi del trasporto locale (da verificare)."
+  },
+  {
+   "tema": "Contributo temporaneo del settore finanziario come copertura",
+   "parere": "Il contributo del settore finanziario è un'entrata discrezionale, quindi vale sul tetto di spesa netta, ma nella manovra è limitato al 2027-2028 e in parte è un anticipo di gettito (rinvio delle deduzioni sulle imposte differite attive), che riduce le entrate degli anni successivi. Dal lato macro valgono tre avvertenze. Primo: un'entrata che finisce non può finanziare spesa che resta; usarla per misure permanenti apre un buco nel 2029, proprio quando l'UPB chiede un aggiustamento aggiuntivo. Se il Consiglio la adotta, l'uso coerente è la riserva al deficit o spese una tantum, come indica il rapporto di benchmark. Secondo: l'incidenza non è certa. La letteratura sui prelievi bancari trova in più casi una traslazione, almeno parziale, su tassi dei prestiti e commissioni, più forte dove la concorrenza è minore; altri studi trovano effetti piccoli. Un divieto legale di traslazione è difficile da verificare. Terzo: con crescita ferma e tassi in salita, un prelievo che riduce il capitale disponibile può frenare il credito alle imprese; la BCE lo ha segnalato nel parere sul contributo italiano del 2023. Sono argomenti di cautela, non di esclusione: la scelta se chiedere il contributo è politica.",
+   "evidenze": [
+    {
+     "fonte": "DDL bilancio 2027, A.C. 3174, come riportato in benchmark/programmi/fisco_conti.md",
+     "dato": "Circa 5 mld dal settore finanziario: addizionale IRES per le banche dal 3,5% al 6,5% e nuova addizionale del 3% per le assicurazioni, solo per il 2027-2028, più il rinvio delle deduzioni DTA. Le cifre di stampa non coincidono con il testo del DDL."
+    },
+    {
+     "fonte": "BCE, parere sul prelievo straordinario sulle banche italiane (DL 104/2023), settembre 2023 (CON/2023/26: numero dell'atto da verificare)",
+     "dato": "La BCE raccomanda di valutare gli effetti del prelievo sulla capacità delle banche di accumulare capitale e di erogare credito, e sconsiglia di usare il gettito di un prelievo straordinario per il risanamento generale del bilancio."
+    },
+    {
+     "fonte": "Capelle-Blancard e Havrylchyk, «Incidence of Bank Levy and Bank Market Power», Review of Finance, 2017 (estremi da verificare)",
+     "dato": "Ungheria: il prelievo sulle banche introdotto nel 2010 è stato trasferito in parte sui clienti con minore possibilità di cambiare banca, in particolare sulle famiglie con mutui in essere."
+    },
+    {
+     "fonte": "UPB, audizione sul DPFP 2026, 12 ottobre 2026 (riportata in benchmark/programmi/fisco_conti.md)",
+     "dato": "Serve un aggiustamento di 0,45-0,75 punti di PIL l'anno dal 2029."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste ancora una stima di terzi (UPB, Banca d'Italia) sull'incidenza del contributo 2027: l'audizione UPB sul DDL non risultava pubblicata alla data del benchmark. Non conosco la ripartizione dei 5 mld tra maggiore imposta effettiva e semplice anticipo di gettito. La letteratura sulla traslazione dei prelievi bancari non è concorde e i casi studiati (Ungheria, Germania, Regno Unito) riguardano prelievi sul passivo, non addizionali sull'utile: il trasferimento all'Italia è incerto. Il testo può cambiare in Parlamento."
+  },
+  {
+   "tema": "Drenaggio fiscale, IRPEF continua e tassazione negativa",
+   "parere": "Con l'inflazione al 5,6% e un'IRPEF non indicizzata il prelievo sale senza alcuna decisione: è un inasprimento automatico che riduce il deficit ma pesa sui redditi reali in una fase di consumi deboli. Il programma tratta già correttamente questo gettito: non è una copertura e non crea spazio sul tetto di spesa netta. Le idee degli altri vanno lette su questo sfondo. La neutralizzazione strutturale del drenaggio (PD) e l'IRPEF a curva continua (AVS) sono due cose diverse: la curva continua toglie gli scalini delle aliquote marginali e migliora gli incentivi al lavoro, ma non elimina il drenaggio se i parametri non sono indicizzati; l'indicizzazione automatica elimina il drenaggio ma toglie al bilancio uno stabilizzatore proprio contro l'inflazione e costa in modo permanente. La tassazione negativa per gli incapienti (Terzo Polo) è una spesa permanente che si sovrappone a 02-C4 e all'Assegno di inclusione: prima del pilota di 02-C4 non ci sono elementi per dimensionarla. La via tecnicamente più prudente è quella già scritta nel mandato M013: misurare il drenaggio per decile e restituirne una parte in forma mirata e non automatica, dentro il tetto 2028. Una restituzione generalizzata nel 2027 sosterrebbe la domanda mentre la BCE stringe. Quanta parte restituire e a chi è una scelta di valori.",
+   "evidenze": [
+    {
+     "fonte": "Mandato M013 del Consiglio (ordine del giorno, sezione 4)",
+     "dato": "Quantificare per decile il drenaggio fiscale 2027 da IRPEF non indicizzata con inflazione al 5,6% e presentare due opzioni di restituzione mirata ai redditi bassi compatibili con il tetto di spesa netta 2028."
+    },
+    {
+     "fonte": "benchmark/programmi/fisco_conti.md (stima di parte, non verificata da terzi)",
+     "dato": "Il PD stima in 35 mld il maggior gettito da drenaggio fiscale nel triennio; FI propone il secondo scaglione al 33% fino a 60.000 € dal 2028, costo 2,7 mld secondo la stampa."
+    },
+    {
+     "fonte": "UPB e ISTAT sulla L. 199/2025, come riportati in benchmark/programmi/fisco_conti.md",
+     "dato": "Riduzione della seconda aliquota al 33%: beneficio medio di 408 € per i dirigenti, 123 per gli impiegati, 23 per gli operai; oltre l'85% delle risorse «ai quinti più ricchi» secondo l'ISTAT (formulazione del benchmark, non riverificata sulla fonte)."
+    },
+    {
+     "fonte": "Scheda 01-P9 del programma GovernAI, come riportata in benchmark/programmi/fisco_conti.md",
+     "dato": "L'aliquota marginale effettiva massima sotto i 50.000 € è di circa il 54% tra 32.000 e 40.000 €; con una sola detrazione per il lavoro scenderebbe al 47-50%, con un costo di 0,5-1,0 mld."
+    },
+    {
+     "fonte": "Cruscotto GovernAI (contesto.json)",
+     "dato": "Fiducia dei consumatori -24,9 a novembre 2026, -8,3 in dodici mesi; inflazione 5,6%."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste una stima ufficiale del drenaggio fiscale 2026-2027: la cifra di 35 mld è di parte e non ne conosco il metodo. Il testo della proposta di IRPEF continua non è stato letto dal benchmark e manca una microsimulazione. L'effetto della restituzione sui consumi dipende dalla propensione al consumo dei beneficiari, per la quale non ho stime italiane aggiornate. Non so se l'inflazione resterà sopra il 3% nel 2027: se rientra, il drenaggio aggiuntivo si riduce da solo."
+  },
+  {
+   "tema": "Difesa finanziata con debito comune UE e clausola nazionale",
+   "parere": "Tra le idee segnalate c'è il finanziamento della difesa europea con debito comune UE. Dal lato macro la distinzione che conta è tra sovvenzioni e prestiti. Un prestito UE allo Stato (come SAFE o la parte a prestito del PNRR) è debito nazionale a tutti gli effetti: costa meno di un BTP solo per la differenza di rendimento e non cambia il rapporto debito/PIL. Una sovvenzione finanziata con emissioni comuni non entra nel debito nazionale, ma viene rimborsata dal bilancio UE, cioè in prospettiva da contributi nazionali o da nuove risorse proprie: è un onere futuro, più diluito e condiviso, non un pasto gratis. L'idea è quindi compatibile con la regola del programma («purché non diventi debito nazionale», come scrive il benchmark) solo nella forma a sovvenzione, e non è nella disponibilità dell'Italia: richiede l'unanimità sulla decisione risorse proprie. Non può essere contata come copertura. Sulla clausola nazionale usata dalla manovra (circa 13 mld in deficit nel 2027) confermo quanto detto nelle sedute precedenti: la clausola sospende il giudizio europeo sulla deviazione, non il giudizio dei mercati; con debito in salita di 1,3 punti in un trimestre e uno spread salito di 37,5 punti in un mese, la scelta del programma di non usarla è coerente con l'allerta. Se e quanto spendere per la difesa resta una scelta politica aperta.",
+   "evidenze": [
+    {
+     "fonte": "MEF, Documento programmatico di bilancio 2027, e DDL A.C. 3174, come riportati in benchmark/programmi/fisco_conti.md e servizi_pubblici.md",
+     "dato": "Clausola nazionale per difesa ed energia: 0,6% del PIL l'anno nel 2027-2028, di cui fino a 0,3 punti l'anno per la difesa; manovra 2027 con 23,5 mld di impieghi, 10,3 mld di coperture e 13,0 mld in deficit. Deficit programmatico 3,4% nel 2027, 3,2% nel 2028, 2,3% nel 2029; debito 138,5% nel 2027."
+    },
+    {
+     "fonte": "Cruscotto GovernAI (contesto.json)",
+     "dato": "Debito 139,9% del PIL nel secondo trimestre 2026 (+1,3 punti sul trimestre); spread 126,4 punti base nella media di ottobre (+37,5 sul mese); spesa per interessi 3,8% del PIL nel 2025."
+    },
+    {
+     "fonte": "Eurostat, orientamenti sul trattamento statistico del dispositivo per la ripresa e la resilienza, 2021 (estremi da verificare)",
+     "dato": "I prestiti UE agli Stati membri sono registrati nel debito pubblico nazionale; le sovvenzioni non lo aumentano e il debito emesso dall'Unione è debito dell'Unione."
+    },
+    {
+     "fonte": "benchmark/programmi/servizi_pubblici.md e ambiente_territori_europa.md",
+     "dato": "Il PD propone di finanziare la difesa europea con debito comune UE; il Governo ha ridotto volontariamente la richiesta di prestiti SAFE nell'agosto 2026 per contenere il debito; Italia al 2,09% del PIL di spesa per la difesa nel 2025 (dati NATO)."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste oggi una proposta UE approvata di sovvenzioni per la difesa finanziate con debito comune: tempi, dimensione e chiave di rimborso sono ignoti. Non conosco il differenziale di rendimento attuale tra titoli UE e BTP. Non so quanto della salita dello spread di ottobre dipenda dalla manovra e quanto da fattori comuni all'area euro: il nesso causale non è dimostrato."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Dopo la soppressione del Fondo nazionale TPL la riformulazione come pilota con risorse aggiuntive o come indicizzazione della compartecipazione è coerente con il quadro macro solo se non introduce un automatismo legato all'indice generale dei prezzi, oggi al 5,6% per effetto dell'energia. Una compartecipazione all'IRPEF cresce già con i redditi nominali: indicizzarla senza verificare la dinamica spontanea rischia di contare due volte l'adeguamento.",
+   "condizione": "Indice di rivalutazione al netto degli energetici importati, con limite massimo in euro per anno; stima preventiva della crescita spontanea del gettito della compartecipazione nel 2027-2029 (da unire ai mandati M005 e M025); il rincaro dell'energia per le aziende di trasporto trattato a parte e in via temporanea; nessun passaggio oltre la PILOTA finché l'allerta sullo spread è attiva."
+  },
+  {
+   "proposta": "02-C1",
+   "giudizio": "favorevole",
+   "motivo": "Riscrivere l'art. 2 come modifica del DL 62/2026 non cambia l'effetto macro della misura. L'aggancio al contratto più rappresentativo, i cui rinnovi usano l'IPCA al netto degli energetici importati (2,4% previsto per il 2026), sostiene i salari bassi senza trasmettere ai costi del lavoro lo shock energetico: il rischio di una spirale salari-prezzi è basso. Lo sarebbe meno con una soglia unica indicizzata all'indice generale. L'idea degli sgravi contributivi condizionati al salario del contratto di riferimento va nella stessa direzione e non aggiunge spesa se si applica a sgravi esistenti.",
+   "condizione": ""
+  },
+  {
+   "proposta": "02-C3",
+   "giudizio": "condizionato",
+   "motivo": "Se l'adesione automatica alla previdenza complementare è già nella L. 199/2025, i suoi effetti (maggiore risparmio previdenziale, minore TFR lasciato in azienda, minore gettito per le deduzioni) sono già nei conti tendenziali: riproporla fa contare due volte costi e risultati. Dal lato macro il trasferimento del TFR ai fondi toglie alle piccole imprese una fonte di finanziamento interno, in una fase di tassi alti; l'effetto è noto dalla riforma del 2007 ma la sua dimensione attuale è da verificare.",
+   "condizione": "Togliere dall'art. 5 ciò che la L. 199/2025 già dispone e rifare la stima di costo e di risultato solo sulla parte aggiuntiva; dichiarare l'effetto sulla liquidità delle imprese sotto i 50 addetti con dati INPS o COVIP."
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "favorevole",
+   "motivo": "Mettere in legge il calendario delle scadenze e i criteri per ciascun gruppo di spese fiscali, come chiede il controllo costituzionale, è anche la soluzione migliore dal lato macro: una scadenza nota in anticipo riduce l'incertezza di imprese e famiglie, mentre scadenze decise anno per anno spostano nel tempo investimenti e acquisti senza aumentarne il livello (House e Shapiro, American Economic Review, 2008, sugli incentivi temporanei). Con 573 misure per 129,7 mld conviene scaglionare le cessazioni per non concentrare un inasprimento nel 2027-2028, a crescita ferma.",
+   "condizione": ""
+  },
+  {
+   "proposta": "01-P27",
+   "giudizio": "condizionato",
+   "motivo": "La parte «drenaggio fiscale in chiaro» risponde alle idee di PD e AVS a costo nullo e migliora la trasparenza. Le varianti con spesa (PIENA 2,45 mld) sono una riduzione permanente del prelievo: con l'allerta sullo spread attiva e il margine di spesa netta esaurito secondo l'UPB, non sono compatibili con il quadro attuale se la copertura non è altrettanto permanente.",
+   "condizione": "Adottare ora solo la pubblicazione annuale del drenaggio per decile; rinviare ogni restituzione all'esito del mandato M013, in forma mirata e non automatica, dentro il tetto di spesa netta 2028."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": "<",
+   "soglia": 120.0,
+   "periodo": "2026-11",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "pil_trimestrale",
+   "condizione": "<",
+   "soglia": 0.3,
+   "periodo": "2026-Q4",
+   "probabilita": 0.75
+  }
+ ]
+}

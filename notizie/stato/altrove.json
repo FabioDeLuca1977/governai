@@ -1,5 +1,19 @@
 [
  {
+  "titolo": "Il falso grafico sui “mercenari Ue” morti per l’Ucraina",
+  "link": "https://www.open.online/2026/12/09/grafico-bbc-statista-mercenari-ue-morti-ucraina-fact-check/",
+  "data": "2026-12-09",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Il falso post Truth di Donald Trump sull’11 settembre",
+  "link": "https://www.open.online/2026/12/09/trump-post-file-11-settembre-truth-social-fact-check/",
+  "data": "2026-12-09",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
   "titolo": "La foto della cantante iraniana Parastoo Ahmadi con la schiena frustata è modificata con l’IA",
   "link": "https://www.open.online/2026/12/04/parastoo-ahmadi-foto-schiena-modificata-ia-fact-check/",
   "data": "2026-12-04",
@@ -73,20 +87,6 @@
   "titolo": "Questo studio non dimostra la presenza di nanobot auto-assemblanti nei vaccini Covid",
   "link": "https://www.open.online/2026/11/30/studio-nanobot-vaccini-mrna-ijvtpr-fact-check/",
   "data": "2026-11-30",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "Il dialogo virale tra Conte e Lisei in Commissione Covid è falso",
-  "link": "https://www.open.online/2026/11/30/dialogo-conte-lisei-commissione-covid-satira-fact-check/",
-  "data": "2026-11-30",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "Le foto falsa dei leader mondiali con il nastro adesivo sui loro telefoni",
-  "link": "https://www.open.online/2026/11/28/leader-nastro-fotocamere-smartphone-collage-ia-fact-check/",
-  "data": "2026-11-28",
   "fonte": "Open Fact-checking",
   "tipo": "verifica"
  },

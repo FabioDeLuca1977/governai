@@ -1,0 +1,125 @@
+{
+  "esperto": "costituzionalista",
+  "sintesi": "Risposta alla domanda. Nessuna delle idee degli altri programmi è vietata in sé dalla Costituzione, ma quattro richiedono una forma precisa: il contributo del settore finanziario (temporaneo, con base coerente e motivata: artt. 3 e 53), la soglia minima indicizzata del fondo sanitario (onere permanente da coprire per anno: art. 81), i poteri sostitutivi sui LEP (art. 120, con LEP determinati e finanziati e leale collaborazione) e la riforma del catasto (delega con criteri specifici: art. 76). I tre rilievi dell'esame costituzionale (01-P2, coperture a gradini, silenzio-assenso paesaggistico di 03-P2) sono dubbi seri e non illegittimità probabili: si chiudono con le riformulazioni già scritte nell'esame, che conservano lo scopo delle misure. 04-P3 va riscritta sul d.lgs. 147/2026: diventa illegittimità probabile solo se attuata come nuovo fondo statale vincolato senza intesa né titolo dell'art. 119, quinto comma. 02-C1 (art. 2) e 02-C3 (art. 5) vanno riscritte come novelle alle norme vigenti, non come norme autonome; la direttiva 2026/1021 e la direttiva 2024/1260 (termine scaduto il 23/11/2026) si recepiscono con delega dai criteri specifici, non con norme penali generiche. Le schede di opzioni senza raccomandazione sui temi istituzionali sono coerenti con l'art. 138: la scelta resta politica e non mi esprimo sul merito.",
+  "pareri": [
+    {
+      "tema": "Punto 5 – 01-P2 PIENA: scadenza delle spese fiscali (artt. 53, 3, 76; affidamento)",
+      "parere": "Dubbio serio, superabile. Argomenti a favore: la cessazione è prevedibile (preavviso, decorrenza dal periodo d'imposta successivo, salvezza delle rate maturate) e il riordino delle agevolazioni rientra nella discrezionalità del legislatore tributario. Argomenti contro: il perimetro delle 573 voci comprende, secondo l'esame, elementi strutturali dell'IRPEF (detrazioni per lavoro e pensione, deduzione dei contributi obbligatori) la cui decadenza automatica sposta il prelievo dal reddito netto al lordo; inoltre la delega fissa il calendario ma non dice che cosa il Governo può fare alla scadenza. Riformulazione: (a) escludere per legge dalla cessazione automatica, ma non dalla valutazione, gli elementi che misurano la capacità contributiva, le agevolazioni per salute, disabilità e non autosufficienza e gli obblighi UE; (b) princìpi e criteri direttivi numerati su decadenza, riduzione o trasformazione, con pareri parlamentari e clausola sugli oneri; (c) salvezza estesa agli investimenti pluriennali già avviati; (d) disegno di legge collegato, mai nella legge di bilancio; (e) il voto separato sui rinnovi va presentato come impegno politico, perché non vincola il Parlamento futuro. Il testo conforme dell'art. 2, commi 3 e 4, è già scritto nell'esame.",
+      "evidenze": [
+        {"fonte": "costituzione/esami/governai_conti_2027_2029.md, sezione 1 (2026)", "dato": "573 spese fiscali erariali per 129,7 mld; esito: dubbio serio sui profili 1 (elementi strutturali) e 2 (delega)"},
+        {"fonte": "Corte costituzionale, sentenza 262/2020 (verificata in costituzione/giurisprudenza_verificata.json)", "dato": "censura dell'indeducibilità dell'IMU sugli immobili strumentali per incoerenza con la tassazione del reddito netto"},
+        {"fonte": "Corte costituzionale, sentenza 192/2024 (verificata)", "dato": "censura di una delega sui LEP per criteri direttivi troppo generici"},
+        {"fonte": "Corte costituzionale, sentenza 16/2017 (verificata)", "dato": "sulla rimodulazione di incentivi: la prevedibilità dell'intervento pesa a favore della legittimità rispetto all'affidamento"},
+        {"fonte": "L. 196/2009, art. 21, c. 1-quinquies (citata nell'esame)", "dato": "deleghe e norme ordinamentali escluse dal contenuto della legge di bilancio; precedente: stralcio dell'A.C. 3174 del 4/11/2026"}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Quali delle 573 voci siano elementi strutturali va verificato voce per voce sul Rapporto sulle spese fiscali (mandato M035, non ancora consegnato). Non esiste un precedente in termini della Corte su una clausola generale di scadenza delle agevolazioni: l'esito dipende da come sarà scritto il perimetro delle esclusioni. Da verificare se gli sgravi contributivi gestiti dall'INPS rientrano nel perimetro."
+    },
+    {
+      "tema": "Punto 5 – Coperture a gradini e salite di variante con atto ricognitivo (art. 81, terzo comma)",
+      "parere": "Dubbio serio trasversale, superabile con la sola tecnica di redazione. Il modello prudente del Consiglio (variante bassa, salita dopo la certificazione della Ragioneria) è legittimo se la legge autorizza fin dall'inizio il limite massimo di spesa con la sua copertura e ne subordina l'efficacia a un accertamento; è illegittimo se l'atto amministrativo autorizza spesa nuova o se la copertura dipende dall'approvazione di un'altra legge. Regola da applicare a ogni idea adottata oggi, in coerenza con il vincolo «copertura certificabile e senza deficit»: norma di entrata e norma di spesa nello stesso atto; importi per anno; decreto del MEF che accerta le maggiori entrate entro una data; riduzione proporzionale del limite se l'accertamento è inferiore. Con lo spread in salita e l'allerta sul debito, nessuna idea nuova può essere adottata con copertura «da certificare dopo» fuori da questa forma. La riformulazione tipo è nella sezione 3 dell'esame.",
+      "evidenze": [
+        {"fonte": "Corte costituzionale, sentenze 1/1966, 70/2012 e 26/2013 (verificate)", "dato": "la copertura deve essere contestuale, credibile e quantificata; non bastano coperture incerte o rinviate"},
+        {"fonte": "costituzione/esami/governai_conti_2027_2029.md, sezione 3 (2026)", "dato": "misure interessate: 02-C2, 05-C1, 05-C2, 07-C1, 09-C3, 01-P2, 02-C5; per 02-C2 la copertura RB03 dipende dall'esito del DDL di bilancio 2027"},
+        {"fonte": "Ordine del giorno, sezione 3 (fondi contesi)", "dato": "RIALLOCAZIONE: spesa 5,93 mld contro 3,42 di capienza; RIORDINO_BONUS: 1,09 contro 0,31; risorse generali: spesa 13,94 pari al gettito minimo 13,94, senza margine"},
+        {"fonte": "Ordine del giorno, sezione 1", "dato": "spread 126,4 pb a ottobre 2026 (+37,5 nel mese); debito 139,9% del PIL nel 2026-Q2 (+1,3)"}
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non conosciamo i profili annuali di gettito e spesa per fondo (mandati M002, M011, M012 aperti): senza di essi non si può dire quali limiti massimi siano effettivamente coperti anno per anno. Non c'è una pronuncia della Corte in termini su clausole di salita condizionata scritte in questa forma; la valutazione si fonda sui princìpi generali e sull'art. 17 della L. 196/2009."
+    },
+    {
+      "tema": "Punto 3 – 04-P3 dopo la soppressione del Fondo TPL (artt. 117, quarto comma, e 119)",
+      "parere": "La scheda presuppone un fondo che dal 2027 non esiste: va riscritta. Due strade conformi: (a) rideterminare l'aliquota della compartecipazione regionale all'IRPEF con il procedimento d'intesa previsto, indicizzandone il gettito entro un tetto in euro; (b) fondo sperimentale ex art. 119, quinto comma, per obiettivi definiti (frequenze e affidabilità sulle linee pendolari), per le sole Regioni che aderiscono, con criteri di riparto in legge e intesa in Conferenza unificata. La variante PILOTA adottata e il mandato M025 vanno già nella direzione (b): l'esito è dubbio serio finché il testo non è depositato, rischio basso con il testo conforme, illegittimità probabile se si ricrea un trasferimento statale vincolato in materia residuale senza intesa né titolo dell'art. 119, quinto comma. La scelta tra (a) e (b) è politica: (a) è strutturale e riguarda tutte le Regioni, (b) è temporanea e selettiva. Lo stesso parametro vale per due idee degli altri programmi: «risorse delle opere non confermate destinate al trasporto pubblico» e «fondi alle ferrovie in base alla spesa effettiva» reggono se non creano vincoli di destinazione di dettaglio sulla spesa regionale.",
+      "evidenze": [
+        {"fonte": "d.lgs. 7 agosto 2026, n. 147, art. 33 (verificato su Normattiva secondo l'esame costituzionale)", "dato": "soppressione dal 2027 del Fondo dell'art. 16-bis del d.l. 95/2012, pari a 5.259,6 mln annui, sostituito da una compartecipazione regionale all'IRPEF con aliquota fissata da DPCM d'intesa entro il 31/12/2026"},
+        {"fonte": "Corte costituzionale, sentenza 222/2005 (verificata)", "dato": "il trasporto pubblico locale è materia regionale residuale; l'intervento finanziario statale richiede l'intesa"},
+        {"fonte": "Corte costituzionale, sentenze 370/2003 e 423/2004 (verificate)", "dato": "illegittimi i fondi statali a destinazione vincolata in materie regionali fuori dai casi dell'art. 119, quinto comma"},
+        {"fonte": "contesto.json, proposta 04-P3", "dato": "variante PIENA già esclusa dalle linee rosse (artt. 117 c. 4, 118, 119; sent. 222/2005); decisa la PILOTA a 0,62 mld"}
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Da verificare se il DPCM sull'aliquota di compartecipazione sarà adottato entro il 31/12/2026 e con quale aliquota: da questo dipende la strada (a). Il testo vigente del d.lgs. 147/2026 va riletto su Normattiva al momento del deposito (M025). Non sappiamo quante e quali Regioni aderirebbero al pilota."
+    },
+    {
+      "tema": "Punti 2, 4 e 6 – Norme già in vigore e obblighi UE: tecnica della novella, riserva di legge penale, veicolo del recepimento",
+      "parere": "02-C1 e 02-C3: una norma che ripete una disposizione vigente non è illegittima, ma crea incertezza su quale testo si applichi e doppio conteggio di oneri e risultati; va scritta come modifica espressa della norma vigente (art. 7 del DL 62/2026 per l'estensione agli appalti privati; la norma della L. 199/2025 e il d.lgs. 252/2005 per l'adesione automatica), lasciando in scheda solo ciò che è aggiuntivo. In 02-C1 il rischio sull'art. 39 resta basso finché il contratto di riferimento è usato come parametro dell'art. 36 e non esteso erga omnes, e finché i criteri di rappresentatività sono oggettivi e fissati in legge; la soglia adottata con DPCM regge se la legge ne fissa indicatori e procedimento. L'art. 5, comma 2, di 02-C3 (relazione dell'UPB su ogni DDL previdenziale) modifica i compiti dell'UPB: va nel disegno di legge unico a maggioranza assoluta (M034). Direttiva 2026/1021: la proposta 07-C7 esiste ed è nel programma del momento; il recepimento è dovuto (art. 117, primo comma) entro l'1/6/2028, ma la fattispecie di esercizio illecito di funzioni pubbliche deve rispettare tassatività e irretroattività (art. 25) e la delega deve indicare condotte, dolo e cornici di pena, senza rinviare genericamente alla direttiva. Direttiva 2024/1260: termine scaduto il 23/11/2026 senza misure notificate; il recepimento va inserito subito in un atto dell'area 07 (M043 lo prevede dentro 07-C4). Un decreto-legge è ammissibile solo se omogeneo e limitato alle norme necessarie a chiudere l'inadempimento; la confisca senza condanna va coordinata con le garanzie degli artt. 24, 27 e 42.",
+      "evidenze": [
+        {"fonte": "benchmark/confronto_programmi.md, sezione «Da correggere nel programma di GovernAI»", "dato": "l'art. 2 di 02-C1 ripete in parte l'art. 7 del DL 62/2026; l'art. 5 di 02-C3 ripete una norma della L. 199/2025, con rischio di doppio conteggio"},
+        {"fonte": "programma/schede/02_lavoro.md, 02-C1, art. 2", "dato": "il testo attuale già richiama l'art. 7 del DL 62/2026 con l'annotazione «verificare la numerazione nel testo coordinato»"},
+        {"fonte": "Corte costituzionale, sentenza 88/2014 (verificata)", "dato": "la L. 243/2012 è legge rinforzata: si modifica solo a maggioranza assoluta"},
+        {"fonte": "benchmark/bozza_proposte_anticorruzione.md (direttiva verificata su EUR-Lex secondo la bozza)", "dato": "direttiva (UE) 2026/1021 del 29/4/2026: recepimento entro l'1/6/2028 (1/6/2029 per art. 20 par. 5 e art. 21); l'art. 7 chiede di punire almeno determinate violazioni gravi e intenzionali"},
+        {"fonte": "europa/scadenze.csv, riga 32024L1260", "dato": "direttiva (UE) 2024/1260 su recupero e confisca: termine 23/11/2026, stato «termine scaduto, nessuna misura italiana notificata»; proposte collegate 07-C2 e 07-C4"},
+        {"fonte": "Corte costituzionale, sentenze 22/2012 e 32/2014 (verificate)", "dato": "il decreto-legge e la legge di conversione devono avere contenuto omogeneo; le norme estranee sono illegittime"}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho verificato su Normattiva il testo coordinato del DL 62/2026 (numerazione dell'art. 7 e legge di conversione) né il comma della L. 199/2025 sull'adesione automatica: da verificare prima della riscrittura. Le sentenze 95/2025 e 185/2025 sull'abrogazione dell'abuso d'ufficio sono citate in benchmark/anticorruzione_diagnosi.md ma non risultano in giurisprudenza_verificata.json: da verificare, non le uso come argomento decisivo. Da verificare se norme italiane vigenti (codice antimafia, art. 240-bis c.p.) coprano già in parte la direttiva 2024/1260 e se sia stata aperta una procedura d'infrazione."
+    },
+    {
+      "tema": "Punti 1 e 7 – Idee degli altri programmi: quali hanno vincoli costituzionali; schede di opzioni sui temi istituzionali",
+      "parere": "Classifico solo i profili di legittimità; costo, copertura e merito spettano alle aree. (1) Contributo temporaneo del settore finanziario: dubbio serio se permanente, con base non collegata allo scopo o con divieto di traslazione non verificabile; rischio basso se temporaneo, motivato con dati di redditività e destinato a spese una tantum. (2) Soglia minima del fondo sanitario indicizzata: legittima, ma è un onere permanente e crescente che va coperto per anno; una soglia in legge ordinaria non vincola le leggi di bilancio future e va presentata come tale. (3) Poteri sostitutivi sui LEP: ammessi dall'art. 120, secondo comma, con LEP determinati e finanziati, procedura graduata (diffida, termine, commissario) e leale collaborazione. (4) Catasto ai valori di mercato con invarianza sulla prima casa: serve una delega con criteri specifici; l'invarianza deve essere definita in legge. (5) IRPEF continua e tassazione negativa: compatibili con l'art. 53; attenzione al coordinamento con le detrazioni strutturali (stesso profilo di 01-P2). (6) Costi della manodopera esclusi dal ribasso e limite al subappalto: rischio basso sul piano interno (artt. 36 e 41); da verificare la compatibilità con le direttive appalti e con la giurisprudenza della Corte di giustizia sui limiti generali al subappalto. (7) Congedo paritario, voucher di cura, tempo pieno mirato, libri digitali: nessun rilievo oltre la copertura e, per i servizi in materie regionali, l'intesa sul riparto. (8) Permesso per ricerca di lavoro e debito comune UE: nessun ostacolo costituzionale interno; il secondo non dipende dal legislatore nazionale. Punto 7: schede di opzioni senza raccomandazione sono la forma corretta per i temi che richiedono revisione costituzionale o scelte di valore; ogni scheda deve indicare il veicolo (legge ordinaria, legge costituzionale ex art. 138, eventuale referendum) e i limiti non superabili.",
+      "evidenze": [
+        {"fonte": "Corte costituzionale, sentenza 10/2015 (verificata)", "dato": "illegittima un'addizionale settoriale permanente con base imponibile non coerente con lo scopo dichiarato"},
+        {"fonte": "Corte costituzionale, sentenza 111/2024 (verificata)", "dato": "contributo straordinario sugli extraprofitti: censurata l'inclusione delle accise nella base imponibile; la temporaneità concorre alla tenuta del prelievo"},
+        {"fonte": "Corte costituzionale, sentenze 192/2024 e 182/2026 (verificate)", "dato": "i LEP vanno determinati con criteri specifici; standard e riparto in materie intrecciate richiedono l'intesa in Conferenza unificata"},
+        {"fonte": "Corte costituzionale, sentenze 275/2016 e 195/2024 (verificate)", "dato": "la spesa che garantisce diritti incomprimibili prevale sull'equilibrio di bilancio; i contributi alla finanza pubblica non possono comprimere sanità e diritti sociali"},
+        {"fonte": "benchmark/confronto_programmi.md, sezione «Idee di altri da valutare»", "dato": "elenco delle idee per attore; per i temi istituzionali si suggerisce la scheda di opzioni già usata per la Difesa"}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Le idee sono descritte in una riga ciascuna: il giudizio riguarda il tipo di misura, non un articolato, e può cambiare sul testo. Non ho i dati di redditività del settore finanziario necessari a motivare un contributo. La giurisprudenza della Corte di giustizia sui limiti al subappalto e la sua applicabilità a un limite usato come indicatore di rischio sono da verificare su EUR-Lex. Sulla stessa materia la dottrina è divisa su quanto un prelievo settoriale temporaneo possa essere reiterato senza diventare di fatto permanente."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "01-P2",
+      "giudizio": "condizionato",
+      "motivo": "Dubbio serio (artt. 53, 3 e 76): la cessazione automatica colpisce anche elementi strutturali dell'IRPEF e la delega non indica che cosa il Governo può fare alla scadenza (sent. 262/2020 e 192/2024).",
+      "condizione": "Adottare l'art. 2, commi 3 e 4, riformulato nell'esame costituzionale (esclusione degli elementi strutturali, di salute e disabilità e degli obblighi UE; salvezza di spese e investimenti già avviati); princìpi e criteri direttivi numerati; disegno di legge collegato separato dalla legge di bilancio; tabella M035 allegata al testo."
+    },
+    {
+      "proposta": "04-P3",
+      "giudizio": "condizionato",
+      "motivo": "Il Fondo TPL è soppresso dal 2027 (d.lgs. 147/2026, art. 33). Dubbio serio sul testo attuale; illegittimità probabile solo se si ricrea un fondo statale vincolato in materia residuale senza intesa né titolo dell'art. 119, quinto comma (sent. 222/2005, 370/2003, 423/2004).",
+      "condizione": "Riscrivere la PILOTA come fondo sperimentale ex art. 119, quinto comma, con obiettivi di servizio, adesione delle Regioni, criteri di riparto in legge e intesa in Conferenza unificata; in alternativa agire sull'aliquota di compartecipazione con il procedimento d'intesa. Nessun riferimento al fondo soppresso."
+    },
+    {
+      "proposta": "03-P2",
+      "giudizio": "condizionato",
+      "motivo": "Il potere sostitutivo sulle aree idonee regge; il silenzio-assenso esteso agli atti di assenso paesaggistico (art. 4, comma 2, della scheda) è un dubbio serio rispetto all'art. 9, secondo giuridico/conformita.csv e l'esame costituzionale.",
+      "condizione": "Eseguire il mandato M003: sostituire il silenzio-assenso con parere paesaggistico obbligatorio a termine perentorio e potere sostitutivo in caso di inerzia, esclusi i beni vincolati; il resto dell'art. 4 resta invariato."
+    },
+    {
+      "proposta": "02-C1",
+      "giudizio": "condizionato",
+      "motivo": "Rischio basso sul merito (il contratto di riferimento è parametro dell'art. 36, non estensione erga omnes ex art. 39), ma l'art. 2 si sovrappone all'art. 7 del DL 62/2026 già in vigore.",
+      "condizione": "Riscrivere l'art. 2 come novella espressa dell'art. 7 del DL 62/2026 (estensione ad appalti e subappalti privati e responsabilità solidale), dopo verifica del testo coordinato su Normattiva; criteri di rappresentatività e indicatori della soglia fissati in legge, non rinviati per intero al decreto."
+    },
+    {
+      "proposta": "02-C3",
+      "giudizio": "condizionato",
+      "motivo": "L'art. 5, comma 1, ripete una norma della L. 199/2025 (doppio conteggio; da verificare sul testo); l'art. 5, comma 2, attribuisce un compito all'UPB e modifica di fatto la L. 243/2012 (sent. 88/2014). Sulla copertura con perequazione al 50% permanente resta il dubbio serio attenuato dell'esame (sent. 70/2015, 250/2017, 234/2020, 19/2025).",
+      "condizione": "Comma 1: sopprimerlo o riscriverlo come modifica della norma vigente, limitata a ciò che è aggiuntivo, con rinuncia espressa e informazione garantite. Comma 2: spostarlo nel disegno di legge unico sull'UPB a maggioranza assoluta (M034). Copertura: fasce graduate e relazione INPS sulla perdita cumulata, se si adotta una variante onerosa."
+    },
+    {
+      "proposta": "07-C7",
+      "giudizio": "condizionato",
+      "motivo": "Il recepimento della direttiva (UE) 2026/1021 è un obbligo (art. 117, primo comma) con termine 1/6/2028; la nuova fattispecie penale deve rispettare tassatività e irretroattività (art. 25) e la delega l'art. 76.",
+      "condizione": "Delega nella legge di delegazione europea con princìpi e criteri direttivi specifici: condotte tipizzate con rinvio a regole previste da legge o atti con forza di legge, solo dolo intenzionale, cornici di pena, nessuna retroattività, coordinamento con le sanzioni ANAC (ne bis in idem). La scelta tra le varianti resta politica."
+    },
+    {
+      "proposta": "07-C4",
+      "giudizio": "condizionato",
+      "motivo": "La direttiva (UE) 2024/1260 è scaduta il 23/11/2026 senza misure notificate: l'inadempimento espone a procedura d'infrazione e va chiuso con norma di rango primario.",
+      "condizione": "Inserire il recepimento in un atto omogeneo (delega specifica o disegno di legge dedicato; decreto-legge solo se limitato alle norme necessarie), con garanzie di difesa e di proporzionalità per la confisca senza condanna (artt. 24, 27 e 42) e ricognizione delle norme vigenti che già attuano la direttiva."
+    },
+    {
+      "proposta": "Idea esterna: contributo temporaneo del settore finanziario",
+      "giudizio": "condizionato",
+      "motivo": "I prelievi settoriali sono ammessi solo se temporanei, con base coerente con lo scopo e motivati con dati (sent. 10/2015 e 111/2024).",
+      "condizione": "Durata determinata, base imponibile legata al maggior margine effettivo, motivazione con dati di redditività, nessun divieto di traslazione non verificabile, destinazione a spese una tantum o a riserva; non usarlo a copertura di spese permanenti."
+    }
+  ],
+  "previsioni_contesto": [
+    {"indicatore": "spread", "condizione": ">", "soglia": 100.0, "periodo": "2026-11", "probabilita": 0.85},
+    {"indicatore": "inflazione", "condizione": ">", "soglia": 4.5, "periodo": "2026-12", "probabilita": 0.85},
+    {"indicatore": "debito_trimestrale", "condizione": ">", "soglia": 138.5, "periodo": "2026-Q3", "probabilita": 0.75}
+  ]
+}

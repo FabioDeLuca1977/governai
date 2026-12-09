@@ -1,0 +1,91 @@
+id: tasse-piu-alte
+tipo: notizia
+titolo: "In Italia le tasse sono le più alte d'Europa"
+tema: Fisco
+data: "2026-12-09"
+riverifica: "2026-12-15"
+giudizio: in_parte
+in_breve: >-
+  Le tasse in Italia sono tra le più alte d'Europa, ma non le più alte: nel 2025 la pressione fiscale è al 43,0%
+  del PIL secondo Eurostat (42,9% secondo ISTAT), quinta su 27 dopo Francia, Belgio, Danimarca e Austria.
+  Sul lavoro il peso è vicino ai valori massimi: secondo nell'UE per aliquota implicita, quinto nell'OCSE per
+  cuneo su uno stipendio medio. La frase coglie un problema reale, ma il superlativo non è corretto.
+fatti:
+  - testo: "Pressione fiscale 2025: Italia 43,0% del PIL, quinta su 27; media UE 40,7%. Davanti: Francia 46,0%, Belgio 44,7% (dato provvisorio), Danimarca 44,3%, Austria 43,9%. Subito dopo: Finlandia 42,5%."
+    fonte: "Eurostat, serie gov_10a_taxag, aggiornata il 5 novembre 2026 (riletta il 9 dicembre 2026)"
+    link: https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table
+  - testo: "Con la definizione nazionale la pressione fiscale 2025 è al 42,9% del PIL, dal 42,2% del 2024. A marzo 2026 ISTAT aveva stimato 43,1% e 42,4%: la revisione di settembre ha alzato il PIL e tolto 0,2 punti a tutti e due gli anni. Entrate fiscali e contributive +4,1%, PIL a prezzi correnti +2,5%."
+    fonte: "ISTAT, Conti economici nazionali, anni 2010-2025 (22 settembre 2026), prospetto 4 e tavola delle revisioni"
+    link: https://www.istat.it/comunicato-stampa/conti-economici-nazionali-anni-2010-2025/
+  - testo: "Con l'indicatore della Commissione europea (tasse e contributi effettivi) nel 2024 l'Italia è al 42,4% del PIL, quinta nell'UE dopo Danimarca 45,2%, Francia 43,5%, Austria 43,4% e Belgio 42,8%; media UE 39,4%."
+    fonte: "Commissione europea, Data on Taxation Trends, edizione 2026, tabella 1 (dati estratti a marzo 2026)"
+    link: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en
+  - testo: "Aliquota implicita sul lavoro 2024: 43,9% in Italia, seconda nell'UE dopo la Grecia (44,8%); media UE 37,1%. Era 44,2% nel 2023; in dieci anni è scesa di 2,9 punti."
+    fonte: "Commissione europea, Data on Taxation Trends, edizione 2026, tabella 82 (dati estratti a marzo 2026)"
+    link: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en
+  - testo: "Cuneo fiscale 2025 per un single senza figli con salario medio: 45,8% del costo del lavoro, quinto tra i 38 paesi OCSE (media 35,1%), in calo di 1,2 punti sul 2024. Più alto in Belgio 52,5%, Germania 49,3%, Francia 47,2%, Austria 47,1%."
+    fonte: "OCSE, Taxing Wages 2026; valori letti nella banca dati OCSE (tabella comparativa della tassazione del lavoro)"
+    link: https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en.html
+  - testo: "Il posto in classifica cambia con il reddito e con la famiglia. Single con il 167% del salario medio: 54,3%, secondo nell'OCSE dopo il Belgio. Single con il 67%: 38,5%, decimo. Coppia con un solo stipendio medio e due figli: 34,3%, decima (media OCSE 26,2%)."
+    fonte: "OCSE, Taxing Wages 2026; valori letti nella banca dati OCSE (tabella comparativa della tassazione del lavoro)"
+    link: https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en.html
+  - testo: "Nel confronto OCSE sul totale delle entrate fiscali l'Italia nel 2024 è al 42,8% del PIL, quarta dopo Danimarca, Francia e Austria tra i 36 paesi su 38 che hanno già il dato 2024 (mancano Australia e Giappone, nel 2023 sotto il 34%); media OCSE 34,1%."
+    fonte: "OCSE, Revenue Statistics, banca dati comparativa (edizione 2025, dati fino al 2024)"
+    link: https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en/full-report.html
+  - testo: "Chi ha deciso: il taglio del cuneo in vigore dal 2025 è nella legge di bilancio per il 2025, proposta dal governo e approvata dal Parlamento. Per i redditi da lavoro dipendente fino a 20.000 euro è un bonus, contato tra le spese per 4,4 miliardi l'anno; sopra, fino a 40.000 euro, è una detrazione."
+    fonte: "Ufficio parlamentare di bilancio, audizione sul disegno di legge di bilancio 2025 (5 novembre 2024), tabelle sugli effetti della manovra"
+    link: https://www.upbilancio.it/wp-content/uploads/2024/11/UPB_Audizione-DDL-bilancio-2025.pdf
+  - testo: "4,4 miliardi di bonus valgono circa 0,2 punti di PIL: se fossero contati come minore tassa, la pressione fiscale 2025 sarebbe più bassa di circa 0,2 punti."
+    fonte: "Calcolo di GovernAI sul dato UPB e sul PIL 2025 ISTAT (2.265 miliardi)"
+    link: https://www.istat.it/comunicato-stampa/conti-economici-nazionali-anni-2010-2025/
+    tipo: stima
+  - testo: "Nel 2025 la spesa per interessi sul debito è circa il 3,9% del PIL: è la differenza tra indebitamento netto (3,1%) e saldo primario (+0,8%)."
+    fonte: "Calcolo di GovernAI sui dati ISTAT, Conti economici nazionali, anni 2010-2025 (22 settembre 2026)"
+    link: https://www.istat.it/comunicato-stampa/conti-economici-nazionali-anni-2010-2025/
+    tipo: stima
+manca:
+  - "Che cosa si misura: la pressione sul PIL è una media su tutta l'economia, il cuneo è il peso su uno stipendio tipo, l'aliquota implicita è il peso medio su tutti i redditi da lavoro."
+  - "Le definizioni non coincidono: per il 2025 Eurostat dà 43,0% e ISTAT 42,9%; per il 2024 la Commissione dà 42,4%. In tutte le classifiche sul totale delle entrate l'Italia è tra il quarto e il quinto posto, mai al primo."
+  - "Le classifiche sul totale si fermano al 2025 (Eurostat) o al 2024 (Commissione e OCSE); i dati del 2025 sono ancora soggetti a revisione, come mostra la correzione ISTAT di settembre."
+  - "Chi decide il livello delle tasse: non un solo governo. Le imposte e i contributi dipendono da leggi dello Stato votate dal Parlamento in molti anni e, per addizionali e tributi locali, da Regioni e Comuni."
+  - "Perché la pressione è salita nel 2025: secondo ISTAT le entrate sono cresciute più del PIL; i contributi sociali sono aumentati del 10% perché è finito l'esonero sulla quota a carico dei dipendenti, sostituito in parte dal bonus contato come spesa."
+  - "Chi paga davvero: il PIL include il sommerso, che non paga; per chi paga tutto il peso è più alto."
+  - "Che cosa si riceve in cambio: in Italia una parte grande delle entrate va a pensioni e interessi sul debito."
+  - "Per le famiglie con figli il cuneo resta sopra la media OCSE, ma la distanza si riduce: da quasi 11 punti per il single a circa 8 per la coppia con un solo stipendio e due figli."
+punti_di_vista:
+  - chi: Meno tasse, meno spesa
+    testo: "Il peso sul lavoro frena occupazione e salari: tagliare il cuneo in modo stabile, pagando con revisione della spesa e meno agevolazioni fiscali."
+  - chi: Spostare il peso
+    testo: "Il totale non è lontano da paesi simili; il problema è chi paga. Meno tasse sul lavoro e più su rendite, patrimoni e consumi dannosi, più recupero dell'evasione, a parità di gettito."
+  - chi: Prima i conti e i servizi
+    testo: "Con debito alto e interessi vicini al 4% del PIL i tagli generalizzati sono rischiosi: difendere il gettito, spendere meglio e ridurre le tasse quando i conti lo permettono."
+valori: [RIS, EQU, INN]
+proposte: [01-P9, 01-P27]
+domande:
+  - "«Le più alte» rispetto a che cosa: tutte le tasse, quelle sul lavoro, o quelle che pago io?"
+da_verificare:
+  - "Effetto del bonus sul cuneo in punti di pressione fiscale: nessuna stima ufficiale, solo il nostro calcolo. I 4,4 miliardi sono la stima fatta prima dell'approvazione (disegno di legge di bilancio 2025): da confrontare con la spesa effettiva del 2025."
+  - "Estremi della legge di bilancio per il 2025 (numero, data, commi sul cuneo): da leggere in Gazzetta Ufficiale; qui la fonte è l'audizione dell'Ufficio parlamentare di bilancio sul disegno di legge."
+  - "Quanto conta l'assegno unico nel cuneo più basso delle famiglie con figli: la scheda Italia di Taxing Wages 2026 non è stata letta nel dettaglio; i numeri vengono dalla banca dati OCSE e dalla sintesi del rapporto."
+  - "OCSE, Revenue Statistics 2026 (con i dati 2025): uscita annunciata per il 10 dicembre 2026, non ancora disponibile al momento della verifica. Il quarto posto OCSE riguarda il 2024."
+  - "Quota delle entrate che va a pensioni: affermazione generale nella sezione «che cosa manca», senza un numero verificato in questa scheda."
+  - "Che cosa è cambiato nella pagina della Commissione europea: i file dei dati portano la data del 31 marzo 2026 e gli stessi numeri; non è stato possibile stabilire quale parte della pagina sia stata modificata."
+fonti:
+  - [https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table, "Eurostat, entrate fiscali in % del PIL"]
+  - [https://www.istat.it/comunicato-stampa/conti-economici-nazionali-anni-2010-2025/, "ISTAT, Conti economici nazionali 2010-2025 (22 settembre 2026)"]
+  - [https://www.istat.it/comunicato-stampa/pil-e-indebitamento-delle-ap-anni-2023-2025/, "ISTAT, PIL e indebitamento delle AP 2023-2025 (2 marzo 2026, stima poi rivista)"]
+  - [https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en, "Commissione europea, Data on Taxation Trends 2026"]
+  - [https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en.html, "OCSE, Taxing Wages 2026"]
+  - ["https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_WAGES_COMP@DF_TW_COMP,2.1/all?startPeriod=2024&endPeriod=2025", "OCSE, banca dati sulla tassazione del lavoro (dati 2024-2025)"]
+  - ["https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,2.0/all?startPeriod=2023&endPeriod=2025", "OCSE, banca dati Revenue Statistics (dati fino al 2024)"]
+  - [https://www.upbilancio.it/wp-content/uploads/2024/11/UPB_Audizione-DDL-bilancio-2025.pdf, "UPB, audizione sul disegno di legge di bilancio 2025"]
+  - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo2.md, "La nostra ricerca completa"]
+correzioni:
+  - "7 dic 2026: confermata sulla fonte della Commissione europea l'aliquota implicita sul lavoro (43,9%, seconda nell'UE)."
+  - "9 dic 2026: riaperte le fonti. Corretta la pressione fiscale ISTAT: 42,9% nel 2025 e 42,2% nel 2024 (revisione del 22 settembre 2026), non 43,1% e 42,4%. Confermati Eurostat (43,0%, quinta su 27), Commissione europea (43,9% sul lavoro, seconda) e OCSE (cuneo 45,8%, quinta). Aggiunti il confronto 2024 della Commissione e dell'OCSE sul totale, il cuneo per altri redditi e per le famiglie, chi ha deciso il taglio del cuneo e la fonte dei 4,4 miliardi di bonus. Tolta l'attribuzione all'assegno unico, non verificata. Giudizio invariato."
+
+# solo nella bozza
+motivo: "Fonte cambiata: la sentinella segnala la pagina «Data on Taxation Trends» della Commissione europea. Alla riapertura del 9 dicembre 2026 l'edizione è la stessa (dati fino al 2024, estratti a marzo 2026; file creati il 31 marzo 2026) e i numeri usati nella scheda non sono cambiati. È invece cambiato un dato ISTAT: la pressione fiscale 2025 è stata rivista da 43,1% a 42,9% il 22 settembre 2026."
+controllo:
+  esito: concorda_con_correzioni
+  note: "Secondo revisore, 9 dic 2026. Aperti tutti i link (tutti rispondono, anche le pagine OCSE). Ricontrollati sui dati: Eurostat gov_10a_taxag via API (aggiornata 5 nov 2026; IT 43,0, UE 40,7, FR 46,0, BE 44,7 provvisorio, DK 44,3, AT 43,9, FI 42,5; quinta su 27); ISTAT 22 set 2026, testo integrale (42,9 e 42,2; entrate +4,1%, PIL +2,5%, PIL 2.265.003 milioni, contributi +10,0%, indebitamento -3,1, primario +0,8; prospetto 12: 43,1 e 42,4 nelle stime precedenti) e comunicato di marzo (43,1 e 42,4); Commissione europea, file Excel del 31 mar 2026, tabelle 1 e 82 (IT 42,4 quinta; DK 45,2, FR 43,5, AT 43,4, BE 42,8, UE 39,4; lavoro IT 43,9 seconda, EL 44,8, UE 37,1, 44,2 nel 2023, -2,9 in dieci anni); OCSE Taxing Wages 2026: la pagina del rapporto conferma 52,5/49,3/47,2/47,1/45,8, media 35,1, Italia -1,21 punti, coppia media 26,2; nella banca dati sdmx confermati 54,3 (seconda), 38,5 (decima), 34,3 (decima); OCSE Revenue Statistics, banca dati (IT 42,8 quarta, media 34,1); UPB 5 nov 2024 (bonus 4.413,6 milioni l'anno tra le uscite; bonus fino a 20.000 euro, detrazione fra 20.000 e 40.000). Calcoli rifatti: 4,4/2.265 = 0,19 punti; 3,1 + 0,8 = 3,9. Correzioni fatte: 1) Revenue Statistics: «quarta su 38» precisato, perché il dato 2024 c'è per 36 paesi su 38 (mancano Australia e Giappone, 29,9% e 33,7% nel 2023: la posizione non cambia); 2) in «manca» precisato che quarto-quinto posto vale per le classifiche sul totale delle entrate (sul lavoro l'Italia è seconda); 3) in «da verificare» tolta la voce sulle pagine OCSE non apribili, perché il rapporto è stato aperto e conferma i valori, e adeguata la voce sull'assegno unico. Giudizio «in parte» condiviso: tasse tra le più alte in tutte le misure, prime in nessuna. Nessun nome di persona, tre punti di vista, chi ha deciso è indicato, stime segnate come tali, nessuna frase copiata. Restano aperti: la scheda Italia di Taxing Wages non letta nel dettaglio; estremi della legge di bilancio 2025 non letti in Gazzetta Ufficiale (l'approvazione del Parlamento non è nell'audizione UPB, che riguarda il disegno di legge); spesa effettiva del bonus nel 2025; la tavola ISTAT delle revisioni confronta settembre con le stime di aprile 2026, uguali a quelle di marzo per la pressione fiscale; riverifica fissata al 15 dic 2026 perché l'OCSE annuncia Revenue Statistics 2026 per il 10 dicembre (data confermata sul sito OCSE)."

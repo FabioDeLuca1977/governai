@@ -1,0 +1,213 @@
+{
+  "esperto": "giurista",
+  "sintesi": "Risposta alla domanda. (2) 02-C1 e 02-C3 vanno riscritte come novelle delle norme vigenti: l'art. 2 di 02-C1 come modifica dell'art. 7 del DL 62/2026 limitata a ciò che la legge non dice (appalti e subappalti privati, criteri di rappresentatività, soglia sussidiaria); l'art. 5, comma 1, di 02-C3 va soppresso o ridotto alle sole differenze rispetto alla L. 199/2025, e il comma 2 va spostato nel disegno di legge unico sull'UPB a maggioranza assoluta. (3) 04-P3 non può rivalutare un fondo che il d.lgs. 147/2026 sopprime dal 2027: le strade conformi sono l'indicizzazione dell'aliquota di compartecipazione oppure, per il PILOTA, risorse aggiuntive ex art. 119, quinto comma, con criteri in legge e intesa; un nuovo fondo statale vincolato senza questo titolo sarebbe esposto alla giurisprudenza delle sentenze 370/2003, 423/2004 e 222/2005. (4) Sulla direttiva 2026/1021 una proposta esiste già (07-C7, termine 1/6/2028): non ne serve un'altra, serve decidere la variante; il perimetro del reato è scelta politica, la tassatività è vincolo giuridico. (5) I tre rilievi costituzionali si risolvono con riformulazioni già individuate: esclusione degli elementi strutturali dell'IRPEF e criteri di delega sostanziali per 01-P2, limite massimo di spesa condizionato con copertura nella stessa legge per le coperture a gradini, parere paesaggistico con termine perentorio al posto del silenzio-assenso per 03-P2. (6) L'obbligo più urgente della mia materia è la direttiva 2024/1260, scaduta il 23/11/2026 senza misure notificate: il recepimento va staccato dalla scelta di variante e di copertura di 07-C4. (1 e 7) Sulle idee degli altri segnalo solo i vincoli giuridici; le schede di opzioni sui temi istituzionali non incontrano ostacoli giuridici, purché indichino per ogni opzione lo strumento (legge ordinaria, maggioranza assoluta, revisione costituzionale).",
+  "pareri": [
+    {
+      "tema": "Riscrittura di 02-C1 (art. 2) e 02-C3 (art. 5) rispetto a DL 62/2026 e L. 199/2025",
+      "parere": "Una disposizione che ripete una norma vigente non è illegittima, ma è cattiva tecnica legislativa: crea due fonti per la stessa regola, incertezza su quale prevalga in caso di modifica e, nel programma, doppio conteggio di costi e risultati. La forma corretta è la novella. Per 02-C1: l'art. 2 diventa una modifica testuale dell'art. 7 del DL 62/2026 (e della legge di conversione), che aggiunge solo l'estensione esplicita ad appalti e subappalti privati con la responsabilità solidale dell'art. 29, comma 2, d.lgs. 276/2003; l'art. 3 diventa la norma che fissa i criteri di rappresentatività ai fini dello stesso art. 7. Il contratto più rappresentativo resta parametro della retribuzione sufficiente ex art. 36 Cost., non estensione erga omnes (art. 39 Cost.): la formulazione non deve mai dire che il contratto «si applica» a tutti. La soglia di garanzia va scritta come sussidiaria (dove manca il contratto di riferimento o dove il suo minimo è sotto soglia), con il valore fissato per legge o con criteri in legge, non rimesso alla sola Commissione. Per 02-C3: l'art. 5, comma 1, va soppresso se la L. 199/2025 disciplina già l'adesione automatica dei neoassunti; se la scheda vuole regole diverse (platea, termine di rinuncia, destinazione del TFR), le scrive come modifiche puntuali a quella legge e conta solo la differenza. Il comma 2 (relazione UPB su ogni DDL previdenziale) modifica i compiti dell'UPB: va nel disegno di legge unico di modifica della L. 243/2012 (mandati M005 e M034), a maggioranza assoluta, non in una legge ordinaria sulle pensioni.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, benchmark/confronto_programmi.md (8/11/2026), sezione «Da correggere nel programma»",
+          "dato": "L'art. 2 di 02-C1 ripete in parte l'art. 7 del DL 62/2026; l'art. 5 di 02-C3 ripete l'adesione automatica della L. 199/2025, con rischio di doppio conteggio."
+        },
+        {
+          "fonte": "GovernAI, benchmark/programmi/lavoro_welfare.md, sezione 3",
+          "dato": "Adesione automatica dei neoassunti alla previdenza complementare, salvo rinuncia: L. 199/2025, dal 1/7/2026 (data indicata come da verificare); 02-C3 art. 5 la prevede dal 1/7/2028."
+        },
+        {
+          "fonte": "GovernAI, programma/schede/02_lavoro.md, 02-C1 (aggiornamento del 30/11/2026)",
+          "dato": "La scheda richiama già l'art. 7 del DL 62/2026, ma avverte che la numerazione va verificata sul testo coordinato in Gazzetta Ufficiale."
+        },
+        {
+          "fonte": "Corte costituzionale, sent. 88/2014 (verificata in costituzione/giurisprudenza_verificata.json); art. 81, sesto comma, Cost.",
+          "dato": "La L. 243/2012 è legge rinforzata: si modifica solo in modo espresso e a maggioranza assoluta."
+        },
+        {
+          "fonte": "giuridico/quadro.md, sezione Diritti",
+          "dato": "Il CCNL è parametro ex art. 36, non estensione erga omnes (art. 39)."
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho verificato su Normattiva il testo coordinato del DL 62/2026 (numerazione dell'art. 7, legge di conversione) né i commi della L. 199/2025 sull'adesione automatica (platea, decorrenza, regime del TFR): sono da verificare prima di scrivere le novelle. Non sappiamo quindi quanta parte dell'art. 5 di 02-C3 sia davvero duplicata e quanta sia diversa. Non è noto se l'art. 7 del DL 62/2026 copra già, in via interpretativa, gli appalti privati."
+    },
+    {
+      "tema": "04-P3 dopo la soppressione del Fondo TPL (d.lgs. 147/2026): artt. 117, quarto comma, e 119 Cost.",
+      "parere": "La decisione vigente (PILOTA: rivalutazione del Fondo con tetto nominale) ha un oggetto che dal 2027 non esiste: va riformulata, non solo aggiornata nei numeri. Il trasporto pubblico locale è materia regionale residuale; dopo la fiscalizzazione, lo Stato non può ricreare un trasferimento ordinario a destinazione vincolata. Le strade conformi sono due e non sono equivalenti. (a) Indicizzare l'aliquota di compartecipazione IRPEF: rispetta l'autonomia finanziaria, ma le risorse diventano libere e lo Stato non può vincolarle a corse aggiuntive né condizionarle a obiettivi; serve a mantenere il valore reale, non a orientare il servizio. (b) Risorse aggiuntive ex art. 119, quinto comma: ammettono la destinazione a scopi definiti e a territori determinati (non alla generalità delle Regioni per le funzioni ordinarie), con criteri di riparto in legge e intesa in Conferenza unificata. Il PILOTA in tre Regioni con obiettivi di servizio rientra in (b), ed è la forma che il mandato M025 già indica. Tre attenzioni: la quota di «mantenimento» non può stare nel fondo del quinto comma, perché finanzierebbe funzioni ordinarie: va nella compartecipazione (a); l'abbonamento unico a prezzo massimo fissato con decreto resta un comando di dettaglio in materia regionale e regge solo come condizione di accesso alle risorse aggiuntive accettata con l'intesa; le compensazioni tariffarie agli operatori devono rispettare il Reg. (CE) 1370/2007 (parametri definiti in anticipo, nessuna sovracompensazione) e la tariffa sociale non può essere riservata ai residenti in modo che discrimini cittadine e cittadini di altri Stati membri.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, costituzione/esami/governai_conti_2027_2029.md, sezione 2 (testo verificato su Normattiva secondo l'esame)",
+          "dato": "L'art. 33 del d.lgs. 7 agosto 2026, n. 147 sopprime dal 2027 il Fondo dell'art. 16-bis d.l. 95/2012 (5.259,6 mln annui) e lo sostituisce con una compartecipazione regionale all'IRPEF, con aliquota fissata da DPCM d'intesa entro il 31/12/2026."
+        },
+        {
+          "fonte": "Corte costituzionale, sent. 222/2005 (verificata)",
+          "dato": "Il trasporto pubblico locale è materia regionale residuale; i fondi statali vincolati in questa materia richiedono il coinvolgimento delle Regioni."
+        },
+        {
+          "fonte": "Corte costituzionale, sentt. 370/2003 e 423/2004 (verificate)",
+          "dato": "Dopo la riforma del Titolo V non sono ammessi fondi statali a destinazione vincolata in materie regionali, salvo gli interventi speciali dell'art. 119, quinto comma."
+        },
+        {
+          "fonte": "contesto.json, proposte_per_area, 04-P3",
+          "dato": "La variante PIENA è già esclusa dalle linee rosse: «incompatibile (COS): artt. 117 c.4, 118, 119 Cost.; Corte cost. 222/2005». Variante decisa: PILOTA (0,62 mld a regime)."
+        },
+        {
+          "fonte": "giuridico/quadro.md, sezioni Aiuti di Stato e Mercato interno",
+          "dato": "Trasporto pubblico: Reg. 1370/2007, compensazioni definite in anticipo e senza sovracompensazione; nessuna distinzione per residenza nelle tariffe (CGUE, C-388/01)."
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non ho letto direttamente il testo vigente del d.lgs. 147/2026 (mi baso sull'esame interno, che lo dichiara verificato; il mandato M025 chiede la verifica). Non sappiamo se il DPCM sull'aliquota sia stato adottato né se preveda già un meccanismo di adeguamento nel tempo; non sappiamo se il decreto contenga una clausola per le Regioni a statuto speciale. La Corte non si è ancora pronunciata sul nuovo assetto: l'applicazione della giurisprudenza 2003-2005 al regime fiscalizzato è una deduzione solida ma non una pronuncia specifica."
+    },
+    {
+      "tema": "Rilievi del controllo costituzionale: 01-P2 (artt. 53 e 76), coperture a gradini (art. 81), silenzio-assenso paesaggistico di 03-P2 (art. 9)",
+      "parere": "I tre rilievi sono fondati e superabili con riformulazione; nessuno, nelle varianti adottate, raggiunge la soglia dell'illegittimità probabile. 01-P2: la delega deve escludere dalla cessazione automatica gli elementi che misurano la capacità contributiva (detrazioni per lavoro e pensione, deduzione dei contributi obbligatori, carichi di famiglia), perché la loro decadenza sposterebbe il prelievo dal reddito netto al lordo; deve inoltre indicare che cosa il Governo può fare alla scadenza (lasciar decadere, ridurre, trasformare) e con quali criteri, non solo il calendario; va in un disegno di legge collegato, non nella legge di bilancio; il «voto separato sul rinnovo» va presentato come regola dei regolamenti parlamentari (M038), non come vincolo di legge sul legislatore futuro. Coperture a gradini: il modello è legittimo se la legge autorizza il limite massimo di spesa e lo subordina all'accertamento, con decreto, di entrate previste nella stessa legge, con riduzione proporzionale in caso di accertamento inferiore; è illegittimo se l'atto ricognitivo aumenta la spesa o se la copertura dipende dall'approvazione di un'altra legge. 03-P2: il silenzio-assenso sugli atti di assenso paesaggistico va eliminato (mandato M003, scadenza 31/12/2026, ancora aperto); la sostituzione conforme è un parere con termine perentorio, decorso il quale l'amministrazione procedente decide, con potere sostitutivo, esclusi i beni vincolati. Segnalo che l'ordine del giorno riporta 03-P2 come decisa nella variante PIENA mentre l'esame costituzionale la cita come ESSENZIALE: l'art. 4, comma 2, è comune e il rilievo vale in entrambi i casi.",
+      "evidenze": [
+        {
+          "fonte": "Corte costituzionale, sent. 262/2020 (verificata)",
+          "dato": "Illegittima l'indeducibilità dell'IMU sugli immobili strumentali: il legislatore non può discostarsi senza ragione dal principio della tassazione del reddito netto."
+        },
+        {
+          "fonte": "Corte costituzionale, sent. 192/2024 (verificata)",
+          "dato": "Illegittima una delega con princìpi e criteri direttivi generici (LEP nella L. 86/2024): la delega deve orientare nel merito le scelte del Governo."
+        },
+        {
+          "fonte": "Corte costituzionale, sentt. 1/1966, 70/2012 e 26/2013 (verificate); art. 17 L. 196/2009",
+          "dato": "La copertura deve essere credibile, contestuale e quantificata per anno; non sono ammesse coperture incerte o rinviate a entrate future non previste dallo stesso atto."
+        },
+        {
+          "fonte": "Corte costituzionale, sent. 16/2017 (verificata)",
+          "dato": "La modifica sfavorevole di un regime di favore non lede l'affidamento se è prevedibile e proporzionata: il preavviso e la salvezza delle quote maturate pesano a favore della legittimità."
+        },
+        {
+          "fonte": "GovernAI, costituzione/esami/governai_conti_2027_2029.md, sezioni 1, 3 e 4; giuridico/quadro.md («Paesaggio (art. 9): niente silenzio-assenso»)",
+          "dato": "Esito dell'esame: tre dubbi seri (01-P2, 04-P3, coperture a gradini) e dubbio serio sul silenzio-assenso di 03-P2; nessuna illegittimità probabile nelle varianti adottate."
+        },
+        {
+          "fonte": "L. 196/2009, art. 21, comma 1-quinquies",
+          "dato": "La legge di bilancio non può contenere norme di delega né norme ordinamentali: la delega di 01-P2 va in un collegato."
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non sappiamo quali delle 573 voci del Rapporto sulle spese fiscali siano elementi strutturali: la classificazione voce per voce è l'oggetto del mandato M035 e senza di essa l'esclusione resta una clausola generale. Sul silenzio-assenso paesaggistico non cito una sentenza specifica: le pronunce richiamate dall'esame interno (28/2025 e 184/2025) non sono nell'elenco verificato e restano da verificare; per questo non uso il giudizio di illegittimità probabile. Non è noto come la Ragioneria accoglierà, in concreto, la formula del limite massimo condizionato per ciascuna misura."
+    },
+    {
+      "tema": "Obblighi UE della giustizia: direttiva 2024/1260 (confisca, scaduta) e direttiva 2026/1021 (corruzione, in termine)",
+      "parere": "Le due direttive hanno urgenza molto diversa. La 2024/1260 è scaduta il 23/11/2026 senza misure italiane notificate: l'inadempimento è già in atto e la messa in mora per mancata comunicazione è il seguito ordinario. Il recepimento è un obbligo e non dipende dalla variante né dalla copertura di 07-C4, che il Consiglio non ha ancora adottato: conviene separare in un atto proprio la parte obbligatoria (notifica delle norme vigenti che già attuano la direttiva, a partire dal d.lgs. 159/2011 e dalla disciplina della confisca; delega o norme per le parti mancanti) dalla parte di spesa (personale ANBSC, fondo rotativo), che resta scelta del Consiglio. La via ordinaria è la legge di delegazione europea (L. 234/2012) con criteri specifici; il mandato M043 chiede già di inserire il recepimento nell'atto di 07-C4, ma con scadenza 30/4/2027: suggerisco di anticipare almeno la ricognizione e la notifica delle misure esistenti. Il fondo rotativo di 07-C4, quando presta ad aziende confiscate, è aiuto di Stato: serve una base (de minimis o regime notificato). Sulla 2026/1021 (termine 1/6/2028) il programma ha già la proposta 07-C7: non serve una proposta nuova, serve che il Consiglio scelga la variante. Sul piano giuridico: la variante ZERO (nessuna nuova fattispecie) espone a un rischio di infrazione sull'art. 7 della direttiva; ESSENZIALE e PIENA sono entrambe compatibili, perché la direttiva lascia allo Stato la scelta delle categorie di funzionari e richiede «almeno determinate violazioni gravi» intenzionali. La scelta tra le due è politica. La formulazione stretta (dolo intenzionale, regole specifiche di fonte legislativa, nessun margine di discrezionalità) è coerente con tassatività e determinatezza dell'art. 25 Cost.; l'esclusione della punibilità per chi segue un parere scritto preventivo va delimitata (parere di organo terzo, fatti rappresentati in modo completo), altrimenti rischia di svuotare la fattispecie e l'attuazione effettiva della direttiva.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, europa/scadenze.csv (aggiornato all'8/12/2026), riga 32024L1260",
+          "dato": "Direttiva (UE) 2024/1260 su recupero e confisca dei beni: termine di recepimento 23/11/2026 (art. 33, par. 1); stato «termine scaduto, nessuna misura italiana notificata»; priorità critica; proposte collegate 07-C2 e 07-C4."
+        },
+        {
+          "fonte": "GovernAI, europa/scadenze.csv, riga 32026L1021",
+          "dato": "Direttiva (UE) 2026/1021 sulla lotta contro la corruzione: termine 1/6/2028 (1/6/2029 per alcune disposizioni, art. 37); 541 giorni al termine; nessuna misura notificata; priorità bassa; proposte collegate 07-C2, 07-C7, 08-P9."
+        },
+        {
+          "fonte": "GovernAI, programma/schede (07-C7), che dichiara la direttiva verificata su EUR-Lex",
+          "dato": "L'art. 7 chiede di punire l'esercizio illecito di funzioni pubbliche per «almeno determinate violazioni gravi della legge», se intenzionali; l'art. 6 un traffico di influenze più ampio di quello della L. 114/2024; la direttiva permette di limitare il reato a categorie di funzionari scelte dal legislatore nazionale."
+        },
+        {
+          "fonte": "contesto.json, proposte_per_area, 07-C4 e 07-C7; mandato M043",
+          "dato": "07-C4 e 07-C7 risultano non ancora decise dal Consiglio («deciso_dal_consiglio»: no); M043 (scadenza 30/4/2027) chiede il testo di 07-C7 e il recepimento della 2024/1260 nell'atto di 07-C4."
+        },
+        {
+          "fonte": "apprendimento/lezioni.md, 7/12/2026",
+          "dato": "La direttiva 2024/1260 è scaduta il 23/11 senza misure notificate ed è collegata a proposte del programma."
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho confrontato articolo per articolo la direttiva 2024/1260 con il d.lgs. 159/2011 e con il codice penale e di procedura penale: quanta parte sia già attuata dal diritto vigente (confisca estesa, confisca senza condanna, uffici per il recupero e per la gestione dei beni) è da verificare, e da questo dipende se basta una notifica o servono norme nuove. Non risulta nel contesto una procedura d'infrazione già aperta sulla 2024/1260. Sulla 2026/1021 la dottrina è divisa sulla portata dell'art. 7 (obbligo di una fattispecie vicina all'abuso d'ufficio oppure no), come dichiara la scheda; la sentenza della Corte costituzionale sull'abrogazione dell'abuso d'ufficio (indicata nella scheda come 95/2025) non è nell'elenco verificato ed è da verificare."
+    },
+    {
+      "tema": "Idee degli altri programmi: vincoli giuridici da considerare prima di adottarle o adattarle; schede di opzioni",
+      "parere": "Mi esprimo solo sui profili giuridici; costo e copertura spettano ad altri. Limite al subappalto a cascata: come divieto o tetto generale è in contrasto con il diritto UE degli appalti; come indicatore di rischio per i controlli (la forma riportata nel confronto) è compatibile. Costi della manodopera esclusi dal ribasso: ammissibile se resta la possibilità per l'operatore di dimostrare una più efficiente organizzazione; un'esclusione assoluta va verificata con le direttive 2014/24 e 2014/25 e con il codice dei contratti. Contributo temporaneo del settore finanziario: un prelievo settoriale regge solo se temporaneo, ancorato a un indice di maggiore capacità contributiva e proporzionato; destinarlo a spese una tantum o alla riserva è coerente con la temporaneità. Soglia minima del fondo sanitario indicizzata: una legge ordinaria non vincola i bilanci futuri; vale come impegno politico e ogni anno richiede copertura. Catasto ai valori di mercato: richiede legge o delega con criteri specifici (art. 23 Cost.); è coerente con le raccomandazioni UE 2026. Acquirente unico pubblico per le famiglie vulnerabili e comunità energetiche per i redditi bassi: compatibilità con la disciplina UE del mercato elettrico e con gli aiuti di Stato da verificare. Fondi alle ferrovie in base alla spesa effettiva e poteri sostitutivi sui LEP: compatibili; il potere sostitutivo richiede diffida e procedura dell'art. 8 L. 131/2003. Permesso di soggiorno per ricerca di lavoro: competenza statale esclusiva, sperimentazione solo con base legislativa. Congedo paritario: la direttiva (UE) 2019/1158 fissa solo minimi. Conto unico di compensazione con la PA: nessun ostacolo costituzionale; regole di contabilità pubblica da verificare. Schede di opzioni senza raccomandazione: nessun ostacolo; per i temi istituzionali ogni opzione deve indicare lo strumento e la maggioranza richiesti e, dove c'è stato un referendum (separazione delle carriere, respinta a marzo 2026 secondo il confronto), lo dichiara come fatto.",
+      "evidenze": [
+        {
+          "fonte": "Corte di giustizia UE, sentenze C-63/18 (Vitali, 26/9/2019) e C-402/18 (Tedeschi, 27/11/2019)",
+          "dato": "Il limite quantitativo generale e astratto al subappalto previsto dalla normativa italiana è incompatibile con la direttiva 2014/24/UE."
+        },
+        {
+          "fonte": "Corte costituzionale, sent. 10/2015 (verificata)",
+          "dato": "Illegittima l'addizionale IRES sul settore energetico («Robin tax»): un prelievo settoriale deve essere ancorato a un indice di capacità contributiva, proporzionato e temporalmente delimitato."
+        },
+        {
+          "fonte": "giuridico/quadro.md, sezioni Competenze, Leale collaborazione, Strumento",
+          "dato": "Immigrazione: competenza esclusiva statale; poteri sostitutivi: diffida e art. 8 L. 131/2003; sperimentazioni solo con base legislativa; vincoli a maggioranze future solo con legge costituzionale."
+        },
+        {
+          "fonte": "GovernAI, benchmark/confronto_programmi.md, sezioni «Idee di altri da valutare» e «Dove GovernAI non ha (ancora) una posizione»",
+          "dato": "Elenco delle idee esaminate e proposta del formato «scheda di opzioni» già usato per la Difesa."
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Le idee sono descritte nel confronto in una riga ciascuna: senza i testi (emendamenti, proposte di legge) il giudizio riguarda il tipo di misura, non la sua formulazione. Sono da verificare sulle fonti: la disciplina vigente dei costi della manodopera nel d.lgs. 36/2023, le norme UE sul mercato elettrico applicabili all'acquirente unico, il testo dell'A.C. 2228 sul congedo e quello della manovra 2027 sul contributo del settore finanziario. Non ho esaminato i rapporti di dettaglio in benchmark/programmi/ per ogni singola idea."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "02-C1",
+      "giudizio": "condizionato",
+      "motivo": "Il contenuto è compatibile con gli artt. 36 e 39 Cost. se il contratto di riferimento resta parametro e non estensione erga omnes; la scheda però affianca una legge nuova al DL 62/2026 invece di modificarlo, con il rischio di due discipline parallele.",
+      "condizione": "Riscrivere gli artt. 2 e 3 come novelle dell'art. 7 del DL 62/2026 dopo averne verificato il testo coordinato su Normattiva; fissare in legge i criteri di rappresentatività e i criteri della soglia di garanzia; contare nel programma solo gli effetti aggiuntivi rispetto alla legge vigente."
+    },
+    {
+      "proposta": "02-C3",
+      "giudizio": "condizionato",
+      "motivo": "L'art. 5, comma 1, duplica una norma che il confronto indica già in vigore (L. 199/2025); il comma 2 attribuisce un compito all'UPB con legge ordinaria; la copertura con perequazione al 50% permanente va graduata per evitare una perdita cumulata sproporzionata (sentt. 70/2015, 250/2017, 234/2020, verificate).",
+      "condizione": "Sopprimere l'art. 5, comma 1, o ridurlo a modifiche puntuali della L. 199/2025 verificata sul testo; spostare il comma 2 nel disegno di legge unico sull'UPB a maggioranza assoluta; fasce graduate di perequazione e relazione INPS sulla perdita cumulata."
+    },
+    {
+      "proposta": "04-P3",
+      "giudizio": "condizionato",
+      "motivo": "La variante decisa (PILOTA) rivaluta un fondo soppresso dal 2027 dal d.lgs. 147/2026. Riscritta come nuovo fondo statale vincolato al TPL senza il titolo dell'art. 119, quinto comma, e senza intesa sarebbe esposta alla giurisprudenza delle sentt. 370/2003, 423/2004 e 222/2005. Non uso il giudizio di illegittimità probabile perché il mandato M025 indica già la forma conforme e nessun testo difforme è stato depositato.",
+      "condizione": "Fondo sperimentale ex art. 119, quinto comma, per le sole Regioni aderenti, con obiettivi di servizio e criteri di riparto in legge e intesa in Conferenza unificata; quota di mantenimento del valore reale separata e collocata sull'aliquota di compartecipazione; abbonamento unico solo come condizione di accesso concordata; compensazioni conformi al Reg. 1370/2007; nessun requisito di residenza discriminatorio nella tariffa sociale."
+    },
+    {
+      "proposta": "01-P2",
+      "giudizio": "condizionato",
+      "motivo": "La scadenza generalizzata delle 573 spese fiscali comprende elementi strutturali dell'IRPEF (art. 53; sent. 262/2020) e la delega ha criteri soprattutto procedurali (art. 76; sent. 192/2024).",
+      "condizione": "Esclusione per legge, dalla cessazione automatica ma non dalla valutazione, di detrazioni per lavoro e pensione, deduzione dei contributi obbligatori, carichi di famiglia, salute e disabilità, obblighi UE; criteri sostanziali su cosa il Governo può fare alla scadenza; salvezza delle quote relative a spese sostenute e investimenti avviati; disegno di legge collegato, fuori dalla legge di bilancio; elenco delle voci (M035) allegato alla delega."
+    },
+    {
+      "proposta": "03-P2",
+      "giudizio": "condizionato",
+      "motivo": "L'art. 4, comma 2, estende il silenzio-assenso agli atti di assenso paesaggistico, in contrasto con la tutela dell'art. 9 Cost. secondo il quadro giuridico del programma; il resto della misura (aree idonee con potere sostitutivo, contratti per differenza) non presenta rilievi, salvo l'obbligo dei CfD bidirezionali dal 17/7/2027 (Reg. 2024/1747).",
+      "condizione": "Chiudere il mandato M003 prima di ogni deposito: parere paesaggistico con termine perentorio e decisione dell'amministrazione procedente alla scadenza, potere sostitutivo con diffida, esclusione dei beni vincolati; verifica delle sentenze richiamate dall'esame interno."
+    },
+    {
+      "proposta": "07-C4",
+      "giudizio": "condizionato",
+      "motivo": "La misura è coerente con la direttiva (UE) 2024/1260, il cui termine è scaduto il 23/11/2026 senza misure notificate. Il recepimento è obbligo e non può attendere la scelta di variante e copertura; il fondo rotativo a favore di aziende è aiuto di Stato.",
+      "condizione": "Separare l'atto di recepimento (ricognizione e notifica delle norme vigenti, delega per le parti mancanti) dalla parte di spesa e anticiparlo rispetto alla scadenza di M043; base giuridica di aiuti di Stato per prestiti e garanzie alle aziende confiscate (de minimis, Reg. 2023/2831, o regime notificato)."
+    },
+    {
+      "proposta": "07-C7",
+      "giudizio": "condizionato",
+      "motivo": "Risponde al punto 4 della domanda: la proposta di recepimento della direttiva 2026/1021 esiste già. Le varianti PIENA ed ESSENZIALE sono compatibili con la direttiva e con l'art. 25 Cost.; la variante ZERO espone a rischio di infrazione sull'art. 7. La scelta tra PIENA ed ESSENZIALE (ampiezza del reato, premio a chi segnala) è politica.",
+      "condizione": "Legge di delegazione europea con princìpi e criteri direttivi specifici; delimitare l'esimente del parere scritto preventivo (organo terzo, rappresentazione completa dei fatti); coordinamento tra sanzione penale, ANAC e disciplinare nel rispetto del ne bis in idem; verifica della sentenza della Corte sull'abrogazione dell'abuso d'ufficio prima di citarla nella relazione."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "spread",
+      "condizione": "<",
+      "soglia": 160.0,
+      "periodo": "2027-01",
+      "probabilita": 0.75
+    },
+    {
+      "indicatore": "inflazione",
+      "condizione": ">",
+      "soglia": 4.0,
+      "periodo": "2027-02",
+      "probabilita": 0.8
+    },
+    {
+      "indicatore": "rendimento_btp",
+      "condizione": ">",
+      "soglia": 4.3,
+      "periodo": "2027-01",
+      "probabilita": 0.7
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "esperto": "territorio_trasporti",
+  "sintesi": "Risposta alla domanda, per la mia materia. Punto 3: 04-P3 non può più «rivalutare il Fondo TPL», perché l'art. 33 del d.lgs. 147/2026 lo sopprime dal 2027 e lo sostituisce con una compartecipazione regionale all'IRPEF; sul piano tecnico la strada più solida è il pilota con risorse aggiuntive (art. 119, quinto comma) pagato su corse-km effettivamente prodotte in più, mentre l'indicizzazione della compartecipazione va prima verificata, perché il gettito IRPEF cresce già con i redditi nominali e l'effetto tra Regioni non è noto. Lo stesso aggiornamento serve per la parte «il Fondo dove serve» di 04-P12, che presuppone anch'essa il Fondo soppresso. Punto 1: delle due idee di altri sul territorio, l'erogazione legata alla spesa effettiva (DDL 2027, art. 77) è adattabile a costo zero, ma per il TPL il parametro deve essere il servizio reso e non la spesa; il riuso per il trasporto pubblico delle risorse di opere non confermate (AVS) è adattabile solo come regola generale di 04-P4 e solo per investimenti, perché risorse in conto capitale e una tantum non coprono corse ricorrenti. Punto 6: per l'area 04 l'obbligo critico è la direttiva (UE) 2022/362 sui pedaggi (procedura 2024_0161), già affidata al mandato M026: non serve una misura nuova, serve rispettare la scadenza. Sugli altri punti (02-C1, 02-C3, corruzione, spese fiscali, temi istituzionali) non ho elementi tecnici della mia materia.",
+  "pareri": [
+    {
+      "tema": "Riformulazione di 04-P3 dopo la soppressione del Fondo TPL (punto 3 della domanda)",
+      "parere": "La scheda va riscritta: l'oggetto dell'art. 2 (rivalutare la dotazione del Fondo e cambiarne il riparto) non esiste più dal 2027. Tra le due strade indicate dall'esame costituzionale, per la variante PILOTA in vigore è tecnicamente preferibile la (b): fondo sperimentale ex art. 119, quinto comma, per le sole Regioni che aderiscono, con intesa e criteri in legge. Tre accorgimenti tecnici: 1) separare in euro la quota di mantenimento dalla quota di servizio aggiuntivo (già chiesto da M025), perché solo la seconda è una «risorsa aggiuntiva per scopi specifici»; 2) pagare a consuntivo sulle corse-km o sui treni-km effettivamente prodotti in più rispetto a una base certificata dei contratti di servizio, non sulla spesa; 3) inserire una clausola di non sostituzione, perché la Regione può ridurre di pari importo le proprie risorse e l'offerta totale resta ferma. La strada (a), indicizzare la compartecipazione, è una scelta diversa: tocca tutte le Regioni, non è un pilota e il suo costo non è stimabile finché non sono noti aliquota e meccanismo del DPCM.",
+      "evidenze": [
+        {"fonte": "Esame di costituzionalità GovernAI conti 2027-2029 (costituzione/esami/governai_conti_2027_2029.md), sezione 2, novembre 2026", "dato": "L'art. 33 del d.lgs. 7 agosto 2026, n. 147 sopprime dal 2027 il Fondo dell'art. 16-bis del d.l. 95/2012, pari a 5.259,6 mln annui, e lo sostituisce con una compartecipazione regionale all'IRPEF con aliquota da DPCM d'intesa entro il 31/12/2026; il DDL di bilancio 2027 registra -5 mld sul programma 13.6"},
+        {"fonte": "Corte costituzionale, sentenze 222/2005, 370/2003, 423/2004, come citate nell'esame di costituzionalità", "dato": "Il TPL è materia regionale residuale; un trasferimento statale vincolato è ammesso solo come risorsa aggiuntiva per scopi specifici (art. 119, quinto comma) con il coinvolgimento delle Regioni"},
+        {"fonte": "Scheda 04-P3 (programma/schede/04_infrastrutture.md)", "dato": "Variante PILOTA: 0,36 / 0,51 / 0,62 mld nel 2027-2029, con indicizzazione, abbonamento unico sperimentale in 3 Regioni e rotabile mirato; coperture a regime SAD 0,42 e COESIONE 0,20"},
+        {"fonte": "contesto.json, mandati M005 e M025 (scadenza 28/02/2027)", "dato": "Il Consiglio ha già chiesto la stima di costo indicizzata, le 3 Regioni, lo schema di intesa e il testo riscritto come fondo sperimentale con la quota di mantenimento separata e le corse-km attese"}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho letto il testo del d.lgs. 147/2026 su Normattiva: mi baso sull'esame di costituzionalità interno, che lo dichiara verificato. Non sono noti l'aliquota di compartecipazione, il contenuto del DPCM (che al 9/12/2026 potrebbe non essere stato adottato: da verificare) e se restano vincoli di destinazione al TPL sul gettito compartecipato. Non conosco la base di corse-km delle tre Regioni, senza la quale il servizio aggiuntivo non si misura. L'efficacia della clausola di non sostituzione dipende da dati di bilancio regionali confrontabili, oggi non disponibili in forma aperta."
+    },
+    {
+      "tema": "Indicizzare la compartecipazione IRPEF: possibile doppia indicizzazione ed effetto tra Regioni",
+      "parere": "Prima di adottare la strada (a) servono due verifiche. Primo: una compartecipazione ad aliquota fissa cresce da sola con il gettito IRPEF, che con inflazione al 5,6% e scaglioni non indicizzati tende a crescere più dei prezzi; se il DPCM fissa l'aliquota una volta, aggiungere una rivalutazione all'IPCA può pagare due volte lo stesso adeguamento; se invece il DPCM ridetermina l'aliquota ogni anno per garantire un importo fisso, la perdita reale continua e l'indicizzazione ha senso. Secondo: il gettito IRPEF per abitante è molto diverso tra Regioni, quindi senza perequazione la fiscalizzazione sposta risorse verso i territori con più base imponibile, cioè in direzione opposta all'obiettivo di 04-P3 e 04-P12 di portare servizio dove manca. La scelta tra garantire l'importo storico e seguire il gettito è una scelta di valori (equità territoriale contro responsabilità fiscale delle Regioni) e spetta al Consiglio.",
+      "evidenze": [
+        {"fonte": "contesto.json, indicatori (HICP, novembre 2026, provvisorio) e mandato M013", "dato": "Inflazione al 5,6% annuo; il Consiglio ha già chiesto di quantificare il drenaggio fiscale 2027 da IRPEF non indicizzata"},
+        {"fonte": "Scheda 04-P12 (decreto MIT-MEF 337/2025 e Legambiente, fonte di settore)", "dato": "Fondo TPL 5,34 mld nel 2025 per le 15 Regioni ordinarie, circa il 35% in meno in termini reali rispetto al 2009; il 91% ripartito sulla spesa storica; il riparto integrale a costi standard toglierebbe circa 300 mln l'anno al Mezzogiorno"},
+        {"fonte": "Rapporto benchmark ambiente_territori_europa.md, sezione 3, novembre 2026", "dato": "Il riparto rinvia a capacità fiscale, costi standard e livelli di servizio; fondo di regolazione portato a 150 mln; l'effetto distributivo tra Regioni della compartecipazione è dichiarato «da verificare»"}
+      ],
+      "certezza": "bassa",
+      "cosa_non_sappiamo": "Il meccanismo effettivo (aliquota fissa o rideterminata, perequazione, ruolo del fondo di regolazione da 150 mln) non è nei documenti che ho potuto leggere: l'intero parere è condizionato a quella verifica. Non esiste nel contesto una simulazione Regione per Regione. Il dato sulla perdita reale del Fondo viene da una fonte di settore (Legambiente) e nei documenti compare con due valori diversi (35% sul 2025, 38% sul 2026): da verificare su fonte MIT o Ragioneria."
+    },
+    {
+      "tema": "Idea dal DDL 2027 (art. 77, cc. 4-5): fondi erogati in base alla spesa effettiva, come modello per i trasferimenti",
+      "parere": "Adattare, non copiare. Per gli investimenti ferroviari legare l'erogazione all'avanzamento effettivo è buona pratica: riduce le giacenze e rende visibili i ritardi, e non costa. Per i servizi di trasporto il parametro giusto non è la spesa ma il servizio reso: pagare sulla spesa premia chi spende, non chi fa circolare più treni puntuali. Il trasferimento del pilota 04-P3 va quindi erogato a rate su corse-km prodotte e, dove i dati ci sono, su puntualità e soppressioni rilevate dall'Osservatorio nazionale TPL. Costo aggiuntivo nullo, nessuna copertura necessaria, area competente 04 con la Ragioneria; coerente con il valore Fiducia e trasparenza.",
+      "evidenze": [
+        {"fonte": "Rapporto benchmark ambiente_territori_europa.md, sezione 3 (DDL bilancio 2027, A.C. 3174, art. 77)", "dato": "Manutenzione straordinaria ferroviaria 0,6 mld nel 2027 e 0,97 nel 2028; investimenti 2,19 mld nel 2027 e 1,67 nel 2028; erogazione semestrale a RFI legata alla spesa effettiva e al monitoraggio RGS"},
+        {"fonte": "Corte dei conti, Relazione PNRR, Doc. XIII-bis n. 7, maggio 2026 (dossier area 04)", "dato": "24,2 mld di spesa PNRR da sostenere oltre il 2026 su circa 66 misure, quasi tutta la Missione 3 Infrastrutture: lo scarto tra stanziamento e spesa effettiva nelle opere è un fatto documentato"},
+        {"fonte": "Scheda 04-P12 (ISTAT, capoluoghi)", "dato": "Offerta di trasporto pubblico: 2.240 posti-km per abitante nei capoluoghi del Mezzogiorno contro 5.979 al Nord: l'indicatore di servizio esiste ed è misurato"}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Il testo dell'art. 77 è in discussione e può cambiare; non l'ho letto direttamente. Non so se l'Osservatorio TPL disponga di dati di corse-km e puntualità tempestivi e certificati per tutte le Regioni candidate: se arrivano con oltre un anno di ritardo, il pagamento a risultato non funziona. Il pagamento a consuntivo crea un fabbisogno di cassa per le aziende, da quantificare."
+    },
+    {
+      "tema": "Idea di AVS: risorse delle opere non confermate dalla valutazione destinate al trasporto pubblico",
+      "parere": "Adattabile solo in forma ristretta. Come regola generale dentro 04-P4 (non legata a una singola opera) è coerente con il metodo del programma, ma ha tre limiti tecnici. 1) Natura della spesa: le risorse di una grande opera sono in conto capitale e pluriennali; possono finanziare treni, elettrificazioni, depositi, non corse e personale, che sono spesa corrente ricorrente. 2) Vincoli di fonte: se l'opera è finanziata con Fondo sviluppo e coesione o con risorse regionali, la riassegnazione segue le regole di quel fondo (quota territoriale, delibera CIPESS). 3) Non è una copertura certificabile oggi: 04-P4 è «comply or explain», il Governo può confermare l'opera, e i costi già sostenuti e le penali riducono il recuperabile. Quindi non va iscritta tra le coperture di alcuna misura; può valere solo come criterio di destinazione prioritaria delle risorse che si liberano davvero. Se la priorità debba andare al trasporto pubblico o ad altro è una scelta di valori.",
+      "evidenze": [
+        {"fonte": "Rapporto benchmark ambiente_territori_europa.md, sezione 3", "dato": "AVS: definanziare il Ponte sullo Stretto e destinare circa 15 mld a trasporto pubblico, sanità e pensioni (emendamento); costo stimato dell'opera circa 13,5 mld, «da verificare dopo le rimodulazioni»"},
+        {"fonte": "Scheda 04-P4", "dato": "Valutazione indipendente per le opere oltre 500 mln, anche in istruttoria; il Governo decide comunque e motiva in pubblico se l'esito è negativo; la valutazione non sospende i procedimenti già autorizzati"},
+        {"fonte": "Scheda 04-P3, rischi e cronoprogramma", "dato": "Tempi di consegna dei treni 2-4 anni: le risorse in conto capitale liberate producono servizio solo a distanza di anni"},
+        {"fonte": "Ordine del giorno, vincoli della domanda", "dato": "Si adottano idee solo con copertura certificabile e senza deficit"}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non conosco la composizione per fonte (bilancio statale, FSC, Regioni) e per anno delle risorse del Ponte dopo le rimodulazioni, né l'entità di penali e costi non recuperabili: senza questi dati l'importo effettivamente riutilizzabile non è stimabile. Non esiste ancora alcuna valutazione di 04-P4 conclusa, quindi nessun caso reale di opera «non confermata»."
+    },
+    {
+      "tema": "Allineamento alla legislazione vigente delle proposte su casa e degli obblighi UE dell'area 04",
+      "parere": "Due controlli di allineamento che la domanda non elenca ma che seguono la stessa logica dei punti 2 e 3. Casa: 04-P2 (ESSENZIALE in vigore) prevede il recupero di alloggi ERP vuoti, lo stesso oggetto dell'art. 2 del DL 66/2026 (Piano Casa Italia); va riscritta come integrazione della norma vigente, dichiarando quanti alloggi sono già finanziati, per evitare il doppio conteggio di costi e risultati. Trasporti: 04-P12 (non adottata, ESSENZIALE nel programma del momento) contiene un intervento sul riparto del Fondo TPL che dal 2027 non ha più oggetto. Obblighi UE: la direttiva (UE) 2022/362 sui pedaggi ha il termine scaduto dal 25/03/2024 e una procedura aperta; il recepimento modifica i costi dell'autotrasporto e va coordinato con 04-P8 e 04-P9, ma è già coperto dal mandato M026.",
+      "evidenze": [
+        {"fonte": "Dossier area 04 (ministeri/04_infrastrutture_territori.md), sezione B4, su DL 66/2026 e Federcasa-Nomisma", "dato": "Circa 60.000 alloggi ERP non assegnabili per carenze di manutenzione (dato associativo); il Piano Casa Italia stanzia 970 mln per il 2026-2030 per il loro recupero e punta a 100.000 alloggi accessibili in dieci anni (obiettivo «da verificare sul testo del decreto»)"},
+        {"fonte": "Scheda 04-P2", "dato": "ESSENZIALE: 30.000 alloggi recuperati e 50.000 contratti di agenzia sociale per l'affitto, 0,25 / 0,38 / 0,48 mld nel 2027-2029"},
+        {"fonte": "Eurostat EU-SILC, ilc_lvho07c, 2026 (dossier area 04)", "dato": "Il 22,3% di chi è in affitto a prezzo di mercato spende oltre il 40% del reddito per la casa nel 2025 (19,4% nel 2024; UE27 18,5%)"},
+        {"fonte": "Ordine del giorno, Osservatorio UE (europa/scadenze.csv) e mandato M026", "dato": "Direttiva (UE) 2022/362: termine 25/03/2024, procedura d'infrazione 2024_0161, proposte collegate 04-P6, 04-P8, 04-P9; schema di recepimento atteso entro il 31/03/2027"}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho verificato su Normattiva il testo del DL 66/2026 né lo stato della sua attuazione (alloggi già finanziati, riparto tra Regioni): la sovrapposizione con 04-P2 è probabile ma non quantificata. Il numero degli alloggi ERP vuoti e delle famiglie in graduatoria viene da una fonte associativa (Federcasa-Nomisma), non da una statistica ufficiale. Non so se l'Italia abbia nel frattempo notificato misure di recepimento della direttiva 2022/362."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "04-P3",
+      "giudizio": "condizionato",
+      "motivo": "La variante PILOTA in vigore resta sensata nel merito (prima l'offerta, poi la tariffa; i dati indicano che il freno è il servizio e non il prezzo), ma il testo è costruito su un fondo soppresso dal 2027 e, se attuato come nuovo trasferimento vincolato senza titolo, l'esame costituzionale lo indica a rischio di illegittimità.",
+      "condizione": "Riscrivere come fondo sperimentale ex art. 119, quinto comma, per le Regioni che aderiscono, con intesa e criteri di riparto in legge; quota di mantenimento separata in euro dalla quota di corse aggiuntive; erogazione a consuntivo su corse-km prodotte in più rispetto a una base certificata; clausola di non sostituzione delle risorse regionali; nessuna indicizzazione della compartecipazione finché non sono verificati aliquota e meccanismo del DPCM. La compensazione tariffaria dell'abbonamento unico resta subordinata al raggiungimento degli obiettivi di offerta (art. 4 della scheda)."
+    },
+    {
+      "proposta": "04-P12",
+      "giudizio": "condizionato",
+      "motivo": "Servizio minimo nei comuni lontani e treni nuovi sulle ferrovie ex concesse poggiano su evidenze solide e non dipendono dal Fondo. L'intervento «il Fondo dove serve» (riparto per costi standard e bisogno, con perdita massima del 2% l'anno) presuppone invece il Fondo nazionale soppresso dal d.lgs. 147/2026.",
+      "condizione": "Aggiornare la scheda al d.lgs. 147/2026: togliere o riscrivere la parte sul riparto del Fondo, spostando l'obiettivo di equità territoriale sui criteri della compartecipazione e del fondo di regolazione, d'intesa con le Regioni; coordinare con 04-P3 per non finanziare due volte lo stesso servizio aggiuntivo."
+    },
+    {
+      "proposta": "04-P4",
+      "giudizio": "favorevole",
+      "motivo": "La valutazione indipendente ex ante delle opere oltre 500 mln è coerente con quanto documenta la Corte dei conti sugli slittamenti di spesa della Missione 3. L'idea di destinare al trasporto pubblico le risorse delle opere non confermate può essere aggiunta solo come criterio di destinazione per investimenti (rotabile, elettrificazioni), nel rispetto dei vincoli della fonte, e senza iscriverla come copertura: sulla priorità di destinazione decide il Consiglio."
+    },
+    {
+      "proposta": "04-P2",
+      "giudizio": "condizionato",
+      "motivo": "Il recupero degli alloggi ERP vuoti coincide in parte con l'art. 2 del DL 66/2026 (970 mln nel 2026-2030): senza coordinamento si contano due volte costi e alloggi recuperati, lo stesso difetto segnalato per 02-C1 e 02-C3.",
+      "condizione": "Riscrivere la parte ERP come integrazione del Piano Casa vigente, indicando gli alloggi già finanziati dal DL 66/2026 e quelli aggiuntivi a carico di 04-P2, dopo verifica del testo su Normattiva; la parte sulle agenzie sociali per l'affitto non risulta sovrapposta (da verificare)."
+    }
+  ],
+  "previsioni_contesto": [
+    {"indicatore": "inflazione", "condizione": ">", "soglia": 5.0, "periodo": "2026-12", "probabilita": 0.8},
+    {"indicatore": "fiducia_consumatori", "condizione": "<", "soglia": -22.0, "periodo": "2026-12", "probabilita": 0.75},
+    {"indicatore": "spread", "condizione": ">", "soglia": 110.0, "periodo": "2026-11", "probabilita": 0.75}
+  ]
+}

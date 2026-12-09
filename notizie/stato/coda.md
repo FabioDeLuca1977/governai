@@ -1,4 +1,4 @@
-# Coda della verifica delle notizie, 2026-12-08
+# Coda della verifica delle notizie, 2026-12-09
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
@@ -32,6 +32,8 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 ## Verificate di recente da altri (possibili candidate, da scegliere per diffusione e rilevanza pubblica)
 
+- 2026-12-09 · Open Fact-checking · Il falso grafico sui “mercenari Ue” morti per l’Ucraina — https://www.open.online/2026/12/09/grafico-bbc-statista-mercenari-ue-morti-ucraina-fact-check/
+- 2026-12-09 · Open Fact-checking · Il falso post Truth di Donald Trump sull’11 settembre — https://www.open.online/2026/12/09/trump-post-file-11-settembre-truth-social-fact-check/
 - 2026-12-04 · Open Fact-checking · La foto della cantante iraniana Parastoo Ahmadi con la schiena frustata è modificata con l’IA — https://www.open.online/2026/12/04/parastoo-ahmadi-foto-schiena-modificata-ia-fact-check/
 - 2026-12-04 · Open Fact-checking · La foto delle donne incatenate è alterata e non riguarda l’Afghanistan — https://www.open.online/2026/12/04/donne-incatenate-afghanistan-foto-iraq-ia-fact-check/
 - 2026-12-04 · Open Fact-checking · Il video del sisma in Kamchatka è generato con l’IA — https://www.open.online/2026/12/04/terremoto-kamchatka-video-ia-fact-check/
@@ -43,6 +45,4 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - 2026-11-30 · Open Fact-checking · Un brevetto sull’optogenetica non dimostra il controllo del cervello a distanza — https://www.open.online/2026/11/30/brevetto-optogenetica-controllo-cervello-distanza-fact-check/
 - 2026-11-30 · Open Fact-checking · No, Hulk Hogan non stava per smascherare una «industria dell’adrenocromo» a Hollywood prima di morire — https://www.open.online/2026/11/30/hulk-hogan-industria-adrenocromo-hollywood-fact-check/
 - 2026-11-30 · Open Fact-checking · Questo studio non dimostra la presenza di nanobot auto-assemblanti nei vaccini Covid — https://www.open.online/2026/11/30/studio-nanobot-vaccini-mrna-ijvtpr-fact-check/
-- 2026-11-30 · Open Fact-checking · Il dialogo virale tra Conte e Lisei in Commissione Covid è falso — https://www.open.online/2026/11/30/dialogo-conte-lisei-commissione-covid-satira-fact-check/
-- 2026-11-28 · Open Fact-checking · Le foto falsa dei leader mondiali con il nastro adesivo sui loro telefoni — https://www.open.online/2026/11/28/leader-nastro-fotocamere-smartphone-collage-ia-fact-check/
 - 2026-11-24 · IDMO, Osservatorio italiano sui media digitali · Chi racconta l’intelligenza artificiale? Robot, potere e un dibattito guidato dall’industria — https://www.idmo.it/2026/11/24/chi-racconta-lintelligenza-artificiale-robot-potere-e-un-dibattito-guidato-dallindustria/

@@ -1,0 +1,3162 @@
+{
+ "seduta": "2026-11-08-4-idee-dagli-altri-programmi",
+ "motivo": "Richiesta: Idee dagli altri programmi e aggiornamento alla legislazione vigente",
+ "domanda": "# Idee dagli altri programmi e aggiornamento alla legislazione vigente\n\n**Domanda:** Il confronto con il governo in carica e con i partiti (`benchmark/confronto_programmi.md` e i rapporti in `benchmark/programmi/`) ha segnalato idee di altri che potrebbero migliorare il programma, e alcuni punti in cui le nostre proposte non sono più allineate alla legislazione vigente.\n1. Quali idee degli altri programmi conviene adottare, adattare o scartare? Per ognuna servono costo, copertura, coerenza con la Carta, effetto sui conti e area competente.\n2. Come vanno riscritte 02-C1 (art. 2) e 02-C3 (art. 5), che ripetono norme già in vigore (DL 62/2026, L. 199/2025)?\n3. Come va riformulata 04-P3, visto che il d.lgs. 147/2026 sopprime il Fondo nazionale TPL dal 2027? Vedi l'esame in `costituzione/esami/governai_conti_2027_2029.md`.\n4. Serve una proposta sul recepimento della direttiva UE 2026/1021 sulla corruzione?\n5. Come rispondere ai rilievi del controllo costituzionale sulle nostre misure (`costituzione/esami/governai_conti_2027_2029.md`): la scadenza delle spese fiscali di 01-P2 (artt. 53 e 76), le coperture \"a gradini\" (art. 81), il silenzio-assenso paesaggistico di 03-P2 (art. 9)?\n6. Quali obblighi UE critici delle nostre aree richiedono una misura subito (`europa/scadenze.csv`)? Per esempio la direttiva 2024/1260 su recupero e confisca dei beni, con termine il 23/11/2026, collegata a 07-C4.\n7. Sui temi dove GovernAI non ha posizione (istituzioni, nucleare, migrazioni, cultura), conviene preparare schede di opzioni senza raccomandazione?\n\n**Perché ora:** la manovra 2027 è in discussione in Parlamento e alcune nostre proposte vanno aggiornate prima di poter essere presentate.\n\n**Vincoli o attenzioni:**\n- si adottano idee solo con copertura certificabile e senza deficit;\n- nessuna preferenza per l'attore che le ha proposte: conta solo il merito;\n- i temi istituzionali si presentano come opzioni, la scelta resta alle persone.\n\nMinistri: 01, 02, 03, 04, 05, 06, 07, 08, 09",
+ "ministri": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09"
+ ],
+ "riesame_di": "",
+ "motivi_riesame": [],
+ "esperti": [
+  "finanza_pubblica",
+  "giurista",
+  "costituzionalista",
+  "macroeconomista",
+  "lavoro_welfare",
+  "territorio_trasporti",
+  "europa_esteri"
+ ],
+ "indicatori": [
+  {
+   "id": "inflazione",
+   "nome": "Inflazione (HICP, % annua)",
+   "unita": "%",
+   "meglio": "giu",
+   "valori": [
+    "BEN",
+    "FUT"
+   ],
+   "periodo": "2026-11",
+   "valore": 5.6,
+   "delta": 0.0,
+   "delta12": 4.5,
+   "provvisorio": true,
+   "stato": "ok"
+  },
+  {
+   "id": "disoccupazione",
+   "nome": "Disoccupazione (%)",
+   "unita": "%",
+   "meglio": "giu",
+   "valori": [
+    "BEN",
+    "RIS"
+   ],
+   "periodo": "2026-10",
+   "valore": 6.5,
+   "delta": 0.1,
+   "delta12": 0.8,
+   "provvisorio": false,
+   "stato": "ok"
+  },
+  {
+   "id": "disoccupazione_giovani",
+   "nome": "Disoccupazione under 25 (%)",
+   "unita": "%",
+   "meglio": "giu",
+   "valori": [
+    "APC",
+    "FUT"
+   ],
+   "periodo": "2026-10",
+   "valore": 21.8,
+   "delta": 0.8,
+   "delta12": 2.7,
+   "provvisorio": false,
+   "stato": "ok"
+  },
+  {
+   "id": "rendimento_btp",
+   "nome": "Rendimento titoli decennali IT (%)",
+   "unita": "%",
+   "meglio": "giu",
+   "valori": [
+    "FUT"
+   ],
+   "periodo": "2026-10",
+   "valore": 4.68,
+   "delta": 0.318,
+   "delta12": 1.238,
+   "provvisorio": false,
+   "stato": "ok"
+  },
+  {
+   "id": "spread",
+   "nome": "Spread IT-DE (punti base)",
+   "unita": "pb",
+   "meglio": "giu",
+   "valori": [
+    "FUT",
+    "FID"
+   ],
+   "periodo": "2026-10",
+   "valore": 126.4,
+   "delta": 37.5,
+   "delta12": 43.9,
+   "provvisorio": false,
+   "stato": "ok"
+  },
+  {
+   "id": "pil_trimestrale",
+   "nome": "PIL reale (% sul trimestre prec.)",
+   "unita": "%",
+   "meglio": "su",
+   "valori": [
+    "BEN",
+    "INN"
+   ],
+   "periodo": "2026-Q3",
+   "valore": 0.1,
+   "delta": -0.1,
+   "delta12": -0.1,
+   "provvisorio": false,
+   "stato": "ok"
+  },
+  {
+   "id": "debito_trimestrale",
+   "nome": "Debito pubblico (% PIL, trimestrale)",
+   "unita": "% PIL",
+   "meglio": "giu",
+   "valori": [
+    "FUT"
+   ],
+   "periodo": "2026-Q2",
+   "valore": 139.9,
+   "delta": 1.3,
+   "delta12": 2.3,
+   "provvisorio": true,
+   "stato": "ok"
+  },
+  {
+   "id": "produzione_industriale",
+   "nome": "Produzione industriale (2021=100)",
+   "unita": "indice",
+   "meglio": "su",
+   "valori": [
+    "INN",
+    "BEN"
+   ],
+   "periodo": "2026-09",
+   "valore": 94.1,
+   "delta": 1.1,
+   "delta12": -0.1,
+   "provvisorio": false,
+   "stato": "ok"
+  },
+  {
+   "id": "fiducia_consumatori",
+   "nome": "Fiducia dei consumatori (saldo)",
+   "unita": "saldo",
+   "meglio": "su",
+   "valori": [
+    "FID",
+    "BEN"
+   ],
+   "periodo": "2026-11",
+   "valore": -24.9,
+   "delta": -1.7,
+   "delta12": -8.3,
+   "provvisorio": false,
+   "stato": "ok"
+  },
+  {
+   "id": "debito_annuo",
+   "nome": "Debito pubblico (% PIL, annuo)",
+   "unita": "% PIL",
+   "meglio": "giu",
+   "valori": [
+    "FUT"
+   ],
+   "periodo": "2025",
+   "valore": 136.7,
+   "delta": 2.4,
+   "delta12": 2.4,
+   "provvisorio": false,
+   "stato": "ok"
+  },
+  {
+   "id": "deficit_annuo",
+   "nome": "Saldo di bilancio (% PIL)",
+   "unita": "% PIL",
+   "meglio": "su",
+   "valori": [
+    "FUT"
+   ],
+   "periodo": "2025",
+   "valore": -3.1,
+   "delta": 0.3,
+   "delta12": 0.3,
+   "provvisorio": false,
+   "stato": "ok"
+  },
+  {
+   "id": "interessi",
+   "nome": "Spesa per interessi (% PIL)",
+   "unita": "% PIL",
+   "meglio": "giu",
+   "valori": [
+    "FUT"
+   ],
+   "periodo": "2025",
+   "valore": 3.8,
+   "delta": -0.1,
+   "delta12": -0.1,
+   "provvisorio": false,
+   "stato": "ok"
+  },
+  {
+   "id": "neet",
+   "nome": "NEET 15-29 (%)",
+   "unita": "%",
+   "meglio": "giu",
+   "valori": [
+    "APC",
+    "FUT"
+   ],
+   "periodo": "2025",
+   "valore": 13.3,
+   "delta": -1.9,
+   "delta12": -1.9,
+   "provvisorio": false,
+   "stato": "ok"
+  },
+  {
+   "id": "fecondita",
+   "nome": "Fecondità (figli per donna)",
+   "unita": "",
+   "meglio": "su",
+   "valori": [
+    "FUT"
+   ],
+   "periodo": "2024",
+   "valore": 1.18,
+   "delta": -0.03,
+   "delta12": -0.03,
+   "provvisorio": false,
+   "stato": "ok"
+  }
+ ],
+ "allerte": [
+  {
+   "id": "inflazione_alta",
+   "messaggio": "Inflazione sopra il 3%: i redditi reali scendono e i costi delle misure in euro nominali salgono.",
+   "azione": "Rivalutare le varianti a sostegno dei redditi (salario minimo, inclusione, casa, trasporti) e indicizzare i costi del programma.",
+   "priorita": [
+    "02-C1",
+    "02-C4",
+    "04-P2",
+    "04-P3"
+   ],
+   "sospendi": []
+  },
+  {
+   "id": "inflazione_in_salita",
+   "messaggio": "Inflazione in forte aumento sull'anno precedente.",
+   "azione": "Verificare l'origine (energia, alimentari) e le misure su prezzo dell'energia.",
+   "priorita": [
+    "02-C1",
+    "03-P2",
+    "01-P5"
+   ],
+   "sospendi": []
+  },
+  {
+   "id": "spread_in_salita",
+   "messaggio": "Spread in aumento di oltre 30 punti base in un mese.",
+   "azione": "Monitoraggio rafforzato; nessuna nuova spesa permanente finché non rientra.",
+   "priorita": [],
+   "sospendi": []
+  },
+  {
+   "id": "debito_in_salita",
+   "messaggio": "Debito/PIL in aumento di oltre 1 punto in un trimestre.",
+   "azione": "Applicare la regola FUT: nessuna variante finanziata a debito; rivedere la traiettoria della Difesa.",
+   "priorita": [],
+   "sospendi": [
+    "07-C5"
+   ]
+  },
+  {
+   "id": "disoccupazione_giovani_alta",
+   "messaggio": "Disoccupazione giovanile sopra il 20%.",
+   "azione": "Dare priorità alle varianti piene su ITS, competenze e dispersione.",
+   "priorita": [
+    "05-C4",
+    "05-C2",
+    "05-C1"
+   ],
+   "sospendi": []
+  },
+  {
+   "id": "fiducia_in_calo",
+   "messaggio": "Fiducia dei consumatori in netto calo sull'anno.",
+   "azione": "Segnale di rischio per i consumi; valutare la tempistica delle coperture che pesano sui consumatori (IVA, accise).",
+   "priorita": [],
+   "sospendi": []
+  }
+ ],
+ "proposte_per_area": {
+  "05": [
+   {
+    "id": "05-C11",
+    "titolo": "Sostegno che resta: insegnanti di sostegno stabili e specializzati, lo stesso insegnante ogni anno, assistenti garantiti",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.35,
+    "valori_trainanti": "Apprendimento e cultura, Rispetto e diversità",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.65,
+     "ESSENZIALE": 0.3,
+     "PILOTA": 0.05
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C13",
+    "titolo": "Insegnanti dove servono: indennità nelle scuole difficili anche per i supplenti, casa per chi insegna lontano, posti vacanti al ruolo, un mentore per chi comincia",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.605,
+    "valori_trainanti": "Apprendimento e cultura, Equità",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 1.2,
+     "ESSENZIALE": 0.7,
+     "ZERO": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C8",
+    "titolo": "Biblioteche di comunita'",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.33,
+    "valori_trainanti": "Apprendimento e cultura, Bellezza, patrimonio e accoglienza",
+    "nel_programma_del_momento": "PILOTA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.33,
+     "ESSENZIALE": 0.14,
+     "PILOTA": 0.03
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C6",
+    "titolo": "AI a scuola",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.225,
+    "valori_trainanti": "Cittadinanza responsabile, Sicurezza senza controllo assoluto",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.22,
+     "ESSENZIALE": 0.08,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C9",
+    "titolo": "Zaino culturale a scuola e tariffa sociale della cultura",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.2,
+    "valori_trainanti": "Apprendimento e cultura, Bellezza, patrimonio e accoglienza",
+    "nel_programma_del_momento": "PILOTA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.2,
+     "ESSENZIALE": 0.1,
+     "PILOTA": 0.02
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C3",
+    "titolo": "Carriere della ricerca",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 3.1,
+    "valori_trainanti": "Innovazione, Apprendimento e cultura",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 3.2,
+     "ESSENZIALE": 1.5,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C10",
+    "titolo": "Rete nazionale per la ricerca applicata sul modello Fraunhofer",
+    "classe": "in coda",
+    "costo_medio_mld": 0.4,
+    "valori_trainanti": "Innovazione, Apprendimento e cultura",
+    "nel_programma_del_momento": "PILOTA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.4,
+     "ESSENZIALE": 0.2,
+     "PILOTA": 0.05
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C14",
+    "titolo": "Studiare sicuri a ogni età: scuole a prova di terremoto in ordine di rischio, casa per i borsisti fuori sede, seconda occasione per gli adulti",
+    "classe": "robusta",
+    "costo_medio_mld": 0.555,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 1.1,
+     "ESSENZIALE": 0.6,
+     "ZERO": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C1",
+    "titolo": "Nessuna esclusione: squadre di prossimita' contro la dispersione",
+    "classe": "robusta",
+    "costo_medio_mld": 0.25,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.25,
+     "ESSENZIALE": 0.13,
+     "PILOTA": 0.03
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C12",
+    "titolo": "Scuola alla pari: tempo pieno almeno al 40% ovunque, classi miste, orientamento senza pregiudizi, italiano per chi arriva, libri e mensa per chi ha poco",
+    "classe": "robusta",
+    "costo_medio_mld": 0.455,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.85,
+     "ESSENZIALE": 0.5,
+     "PILOTA": 0.06
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C4",
+    "titolo": "Piu' persone con laurea o diploma terziario: ITS, lauree professionalizzanti, residenze",
+    "classe": "robusta",
+    "costo_medio_mld": 0.65,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.85,
+     "ESSENZIALE": 0.45,
+     "PILOTA": 0.2
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C5",
+    "titolo": "Scuole aperte come presidi di comunita'",
+    "classe": "robusta",
+    "costo_medio_mld": 0.4,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.4,
+     "ESSENZIALE": 0.2,
+     "PILOTA": 0.04
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C2",
+    "titolo": "Conto personale di competenze",
+    "classe": "robusta",
+    "costo_medio_mld": 1.25,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 1.2,
+     "ESSENZIALE": 0.45,
+     "PILOTA": 0.05
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "05-C7",
+    "titolo": "Quota svantaggio nel finanziamento delle scuole",
+    "classe": "robusta",
+    "costo_medio_mld": 0.43,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.43,
+     "ESSENZIALE": 0.19,
+     "PILOTA": 0.03
+    },
+    "varianti_escluse_linee_rosse": {}
+   }
+  ],
+  "03": [
+   {
+    "id": "03-P3",
+    "titolo": "Ogni goccia conta: reti idriche e riuso",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.75,
+    "valori_trainanti": "Sicurezza senza controllo assoluto, Responsabilità verso il futuro",
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 1.15,
+     "ESSENZIALE": 0.6,
+     "PILOTA": 0.12
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "03-P2",
+    "titolo": "Elettricita' rinnovabile a prezzo rinnovabile (CfD)",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.15,
+    "valori_trainanti": "Sicurezza senza controllo assoluto, Responsabilità verso il futuro",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.15,
+     "ESSENZIALE": 0.07,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "03-P5",
+    "titolo": "Contratto agro-climatico",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.4,
+    "valori_trainanti": "Bellezza, patrimonio e accoglienza, Sicurezza senza controllo assoluto",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "PILOTA",
+    "varianti": {
+     "PIENA": 0.5,
+     "ESSENZIALE": 0.25,
+     "PILOTA": 0.05
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "03-P1",
+    "titolo": "Dividendo climatico: riforma SAD restituita alla cittadinanza",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 5.0,
+    "valori_trainanti": "Responsabilità verso il futuro, Sicurezza senza controllo assoluto",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 5.0,
+     "ESSENZIALE": 1.2,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "03-P8",
+    "titolo": "Aria, rifiuti e terre pulite dove si vive: stufe sostituite, riciclo prima, depuratori finiti, bonifiche pagate da chi ha inquinato, salute prima negli impianti",
+    "classe": "robusta",
+    "costo_medio_mld": 0.47,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.9,
+     "ESSENZIALE": 0.55,
+     "ZERO": 0.04
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "03-P9",
+    "titolo": "Proteggere chi è più esposto: caldo al lavoro, bambini, stanze fresche, verde e ombra pagati dai lussi che inquinano",
+    "classe": "robusta",
+    "costo_medio_mld": 0.23,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.45,
+     "ESSENZIALE": 0.25,
+     "ZERO": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "03-P10",
+    "titolo": "Terra giusta: aiuti europei a chi lavora davvero, lavoro pulito, prezzo che copre i costi, terra ai giovani, assicurazioni anche al Sud",
+    "classe": "robusta",
+    "costo_medio_mld": 0.205,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.4,
+     "ESSENZIALE": 0.12,
+     "ZERO": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "03-P7",
+    "titolo": "Case che consumano meno, bollette giuste: lavori gratuiti per chi ha poco, case popolari efficienti, affitti efficienti, sconti all'industria solo a chi investe",
+    "classe": "robusta",
+    "costo_medio_mld": 0.253,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.5,
+     "ESSENZIALE": 0.2,
+     "ZERO": 0.005
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "03-P4",
+    "titolo": "Prevenire costa meno: fondo prevenzione e assicurazione catastrofale",
+    "classe": "robusta",
+    "costo_medio_mld": 1.25,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 1.5,
+     "ESSENZIALE": 0.8,
+     "PILOTA": 0.2
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "03-P6",
+    "titolo": "Energia che si può pagare: buono unico che segue il freddo e il caldo, aiuti mirati nelle crisi, niente buio d'inverno",
+    "classe": "robusta",
+    "costo_medio_mld": 0.188,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.33,
+     "ESSENZIALE": 0.17,
+     "ZERO": 0.045
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "03-P11",
+    "titolo": "Cibo buono per chi ha poco: carta mensile con più frutta e verdura, mense con i piccoli produttori, fame misurata, eccedenze recuperate",
+    "classe": "robusta",
+    "costo_medio_mld": 0.278,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.55,
+     "ESSENZIALE": 0.15,
+     "ZERO": 0.005
+    },
+    "varianti_escluse_linee_rosse": {}
+   }
+  ],
+  "07": [
+   {
+    "id": "07-C6",
+    "titolo": "Scudo cyber territoriale",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.3,
+    "valori_trainanti": "Sicurezza senza controllo assoluto, Innovazione",
+    "nel_programma_del_momento": "PILOTA",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.35,
+     "ESSENZIALE": 0.18,
+     "PILOTA": 0.03
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "07-C7",
+    "titolo": "Direttiva anticorruzione recepita bene, con un reato stretto e tutele contro la paura della firma, e sostegno a chi segnala",
+    "classe": "in coda",
+    "costo_medio_mld": 0.003,
+    "valori_trainanti": "Sicurezza senza controllo assoluto, Cittadinanza responsabile",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.006,
+     "ESSENZIALE": 0.002,
+     "ZERO": 0.001
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "07-C2",
+    "titolo": "Pena utile: misure di comunita' contro il sovraffollamento",
+    "classe": "robusta",
+    "costo_medio_mld": 0.4,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.45,
+     "ESSENZIALE": 0.25,
+     "PILOTA": 0.06
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "07-C9",
+    "titolo": "Carta dei tempi della giustizia: tempi garantiti per ogni tribunale, aiuto automatico a chi resta indietro, decisioni più prevedibili",
+    "classe": "robusta",
+    "costo_medio_mld": 0.01,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.012,
+     "ESSENZIALE": 0.005,
+     "PILOTA": 0.004
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "07-C1",
+    "titolo": "Giustizia a regime: Ufficio per il processo e triage digitale",
+    "classe": "robusta",
+    "costo_medio_mld": 0.55,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.55,
+     "ESSENZIALE": 0.32,
+     "PILOTA": 0.1
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "07-C4",
+    "titolo": "Dal bene confiscato al bene comune",
+    "classe": "robusta",
+    "costo_medio_mld": 0.15,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.15,
+     "ESSENZIALE": 0.07,
+     "PILOTA": 0.02
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "07-C3",
+    "titolo": "Governance dei flussi migratori fondata sui dati",
+    "classe": "robusta",
+    "costo_medio_mld": 0.45,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.55,
+     "ESSENZIALE": 0.25,
+     "PILOTA": 0.04
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "07-C8",
+    "titolo": "Giustizia alla pari: aiuto legale per famiglie e ceto medio, tempi uguali tra territori, carcere solo quando serve",
+    "classe": "robusta",
+    "costo_medio_mld": 0.085,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.14,
+     "ESSENZIALE": 0.08,
+     "PILOTA": 0.03
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "07-C5",
+    "titolo": "Difesa: percorso NATO 3,5% vincolato a efficienza europea",
+    "classe": "sfavorevole",
+    "costo_medio_mld": 32.0,
+    "valori_trainanti": "Sicurezza senza controllo assoluto, Innovazione",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 32.0,
+     "ESSENZIALE": 9.1,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {
+     "PIENA": "linea rossa segnalata dalla maggioranza del panel",
+     "ESSENZIALE": "linea rossa segnalata dalla maggioranza del panel"
+    }
+   }
+  ],
+  "04": [
+   {
+    "id": "04-P2",
+    "titolo": "Casa a canone giusto",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 1.15,
+    "valori_trainanti": "Benessere, Rispetto e diversità",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.95,
+     "ESSENZIALE": 0.48,
+     "PILOTA": 0.14
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P3",
+    "titolo": "Prima il treno di chi viaggia ogni giorno: fondo TPL e abbonamento unico",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 2.25,
+    "valori_trainanti": "Benessere, Bellezza, patrimonio e accoglienza",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "PILOTA",
+    "varianti": {
+     "PIENA": 2.32,
+     "ESSENZIALE": 1.17,
+     "PILOTA": 0.62
+    },
+    "varianti_escluse_linee_rosse": {
+     "PIENA": "incompatibile (COS): artt. 117 c.4, 118, 119 Cost.; Corte cost. 222/2005"
+    }
+   },
+   {
+    "id": "04-P4",
+    "titolo": "Nessuna grande opera senza prova dei numeri",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.03,
+    "valori_trainanti": "Fiducia e trasparenza, Responsabilità verso il futuro",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.025,
+     "ESSENZIALE": 0.012,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P14",
+    "titolo": "Case che restano: un fondo che presta per costruire affitti a costo, il 30% alle famiglie in graduatoria, terreni pubblici gratis e una quota del 20% nei grandi cantieri",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.152,
+    "valori_trainanti": "Bellezza, patrimonio e accoglienza, Benessere",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.3,
+     "ESSENZIALE": 0.15,
+     "PILOTA": 0.045,
+     "ZERO": 0.005
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P5",
+    "titolo": "LEP prima: autonomia differenziata reversibile",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.0,
+    "valori_trainanti": "Equità, Fiducia e trasparenza",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 1.0,
+     "ESSENZIALE": 0.5,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P1",
+    "titolo": "Patto di continuita' post-PNRR",
+    "classe": "in coda",
+    "costo_medio_mld": 1.5,
+    "valori_trainanti": "Apprendimento e cultura, Bellezza, patrimonio e accoglienza",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.73,
+     "ESSENZIALE": 0.28,
+     "PILOTA": 0.09
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P7",
+    "titolo": "Dal porto al treno: piu' merci sul ferro",
+    "classe": "in coda",
+    "costo_medio_mld": 0.27,
+    "valori_trainanti": "Bellezza, patrimonio e accoglienza, Sicurezza senza controllo assoluto",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.27,
+     "ESSENZIALE": 0.16,
+     "PILOTA": 0.06
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P9",
+    "titolo": "Consegne pulite in citta': zone a emissioni zero per le merci",
+    "classe": "in coda",
+    "costo_medio_mld": 0.07,
+    "valori_trainanti": "Bellezza, patrimonio e accoglienza, Responsabilità verso il futuro",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.07,
+     "ESSENZIALE": 0.04,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P8",
+    "titolo": "Camion a zero emissioni: patto per la transizione dell'autotrasporto",
+    "classe": "in coda",
+    "costo_medio_mld": 0.15,
+    "valori_trainanti": "Responsabilità verso il futuro, Innovazione",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.15,
+     "ESSENZIALE": 0.08,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P13",
+    "titolo": "Strade che non uccidono e mezzi per tutti: 30 all'ora dove si vive, multe giuste, anziani e persone con disabilità che escono, sera sicura",
+    "classe": "robusta",
+    "costo_medio_mld": 0.207,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.4,
+     "ESSENZIALE": 0.17,
+     "ZERO": 0.015
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P11",
+    "titolo": "Casa alla pari: test contro la discriminazione, dalla casa rifugio a una casa propria, fine dei ghetti, case accessibili, alloggi per chi lavora e studia in città",
+    "classe": "robusta",
+    "costo_medio_mld": 0.128,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.25,
+     "ESSENZIALE": 0.15,
+     "ZERO": 0.005
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P6",
+    "titolo": "Restare e' possibile: servizi essenziali aree interne",
+    "classe": "robusta",
+    "costo_medio_mld": 0.75,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.8,
+     "ESSENZIALE": 0.42,
+     "PILOTA": 0.1
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P12",
+    "titolo": "Trasporto che arriva: servizio minimo nei comuni lontani, treni nuovi dove sono più vecchi, Fondo TPL dove serve, sconto dove il servizio c'è",
+    "classe": "robusta",
+    "costo_medio_mld": 0.228,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.45,
+     "ESSENZIALE": 0.18,
+     "ZERO": 0.005
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "04-P10",
+    "titolo": "Affitto che si può pagare: contributo INPS a chi è in affitto e ha poco, garanzia pubblica per chi non ha garanti, affitti brevi con un limite dove svuotano i quartieri",
+    "classe": "robusta",
+    "costo_medio_mld": 0.726,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 1.45,
+     "ESSENZIALE": 1.05,
+     "PILOTA": 0.2,
+     "ZERO": 0.003
+    },
+    "varianti_escluse_linee_rosse": {}
+   }
+  ],
+  "09": [
+   {
+    "id": "09-C1",
+    "titolo": "Stato a vetro: infrastruttura aperta per l'analisi delle politiche",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.075,
+    "valori_trainanti": "Fiducia e trasparenza, Cittadinanza responsabile",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.07,
+     "ESSENZIALE": 0.035,
+     "PILOTA": 0.012
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C2",
+    "titolo": "Chiedilo una volta sola: once-only con rimborso automatico",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.3,
+    "valori_trainanti": "Innovazione, Fiducia e trasparenza",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.35,
+     "ESSENZIALE": 0.14,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C9",
+    "titolo": "Squadra per la produttività pubblica con l'AI: meno lavoro ripetitivo, più servizi alle persone",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.09,
+    "valori_trainanti": "Innovazione, Apprendimento e cultura",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.09,
+     "ESSENZIALE": 0.045,
+     "PILOTA": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C6",
+    "titolo": "Lavoro pubblico misurato e giusto: organizzazione, valutazione vera e responsabilità",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.03,
+    "valori_trainanti": "Cittadinanza responsabile, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.03,
+     "ESSENZIALE": 0.012,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C7",
+    "titolo": "Automazione dei processi ripetitivi con riallocazione garantita",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.2,
+    "valori_trainanti": "Innovazione, Apprendimento e cultura",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.2,
+     "ESSENZIALE": 0.07,
+     "PILOTA": 0.02
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C12",
+    "titolo": "Riesame delle funzioni con l'AI: chiudere quello che una macchina fa bene, spostare le persone dove servono",
+    "classe": "in coda",
+    "costo_medio_mld": 0.028,
+    "valori_trainanti": "Innovazione, Apprendimento e cultura",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.02,
+     "ESSENZIALE": 0.015,
+     "PILOTA": 0.005
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C11",
+    "titolo": "Dividendo dell'automazione: meno posti nelle attività ripetitive, meno tasse, regole contro l'elusione",
+    "classe": "in coda",
+    "costo_medio_mld": 0.009,
+    "valori_trainanti": "Fiducia e trasparenza, Apprendimento e cultura",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.015,
+     "ESSENZIALE": 0.008,
+     "PILOTA": 0.003
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C13",
+    "titolo": "Comuni sopra lo standard: un piano per spendere meglio, con aiuto tecnico, e il risparmio resta al Comune",
+    "classe": "in coda",
+    "costo_medio_mld": 0.005,
+    "valori_trainanti": "Fiducia e trasparenza, Innovazione",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.003,
+     "ESSENZIALE": 0.001,
+     "PILOTA": 0.001
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C4",
+    "titolo": "Cloud pubblico sostenibile e Patto per la manutenzione digitale",
+    "classe": "in coda",
+    "costo_medio_mld": 0.4,
+    "valori_trainanti": "Sicurezza senza controllo assoluto, Innovazione",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.4,
+     "ESSENZIALE": 0.12,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C5",
+    "titolo": "AI nella PA con le mani sul volante",
+    "classe": "robusta",
+    "costo_medio_mld": 0.225,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.22,
+     "ESSENZIALE": 0.08,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C3",
+    "titolo": "Squadre tecniche della Repubblica: pool di competenze per i piccoli enti",
+    "classe": "robusta",
+    "costo_medio_mld": 0.55,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.55,
+     "ESSENZIALE": 0.22,
+     "PILOTA": 0.04
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C14",
+    "titolo": "Lo Stato che arriva da solo: aiuti proposti in automatico, sportello per chi non va online, lettere chiare, invalidità in 90 giorni",
+    "classe": "robusta",
+    "costo_medio_mld": 0.23,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.45,
+     "ESSENZIALE": 0.25,
+     "ZERO": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C15",
+    "titolo": "La PA alla pari, ovunque: chi firma e chi progetta in ogni comune, pagamenti in tempo, permessi di soggiorno online, donne ai vertici",
+    "classe": "robusta",
+    "costo_medio_mld": 0.13,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.25,
+     "ESSENZIALE": 0.12,
+     "ZERO": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C8",
+    "titolo": "Staffetta delle competenze: il ricambio generazionale come occasione di riqualificazione",
+    "classe": "robusta",
+    "costo_medio_mld": 0.23,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.23,
+     "ESSENZIALE": 0.08,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "09-C10",
+    "titolo": "Bandi pubblici con istruttoria assistita: domande compilate una volta, controlli in giorni invece che in mesi",
+    "classe": "robusta",
+    "costo_medio_mld": 0.04,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.04,
+     "ESSENZIALE": 0.02,
+     "PILOTA": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   }
+  ],
+  "02": [
+   {
+    "id": "02-C4",
+    "titolo": "Reddito di inclusione universale",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 2.5,
+    "valori_trainanti": "Equità, Rispetto e diversità",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "PILOTA",
+    "varianti": {
+     "PIENA": 3.0,
+     "ESSENZIALE": 1.5,
+     "PILOTA": 0.1
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C11",
+    "titolo": "Nessun giovane perso: andare a cercare chi ha smesso, giovani madri, servizio civile",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.25,
+    "valori_trainanti": "Cittadinanza responsabile, Apprendimento e cultura",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.45,
+     "ESSENZIALE": 0.22,
+     "PILOTA": 0.05
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C12",
+    "titolo": "Contratti in tempo, appalti che pagano il contratto, tirocini che formano",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.056,
+    "valori_trainanti": "Benessere, Apprendimento e cultura",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.11,
+     "ESSENZIALE": 0.07,
+     "ZERO": 0.002
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C3",
+    "titolo": "Patto previdenziale tra generazioni",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.0,
+    "valori_trainanti": "Responsabilità verso il futuro, Cittadinanza responsabile",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.6,
+     "ESSENZIALE": 0.35,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C9",
+    "titolo": "Politiche attive dopo il PNRR: nucleo minimo di GOL",
+    "classe": "in coda",
+    "costo_medio_mld": 0.24,
+    "valori_trainanti": "Apprendimento e cultura, Rispetto e diversità",
+    "nel_programma_del_momento": "PILOTA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.45,
+     "ESSENZIALE": 0.2,
+     "PILOTA": 0.03
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C1",
+    "titolo": "Salario minimo contrattuale garantito",
+    "classe": "in coda",
+    "costo_medio_mld": 0.4,
+    "valori_trainanti": "Rispetto e diversità, Equità",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.35,
+     "ESSENZIALE": 0.2,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C6",
+    "titolo": "Bilancio generazionale e strategia demografica",
+    "classe": "in coda",
+    "costo_medio_mld": 0.35,
+    "valori_trainanti": "Responsabilità verso il futuro, Apprendimento e cultura",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.4,
+     "ESSENZIALE": 0.1,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C8",
+    "titolo": "Aggancio protetto e correttore automatico e temporaneo sulla spesa pensionistica",
+    "classe": "in coda",
+    "costo_medio_mld": 0.0,
+    "valori_trainanti": "Responsabilità verso il futuro, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.0,
+     "ESSENZIALE": 0.0,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C13",
+    "titolo": "Lavoro alla pari: madri che non devono lasciare, controlli dove serve, sicurezza che morde, stranieri al loro livello",
+    "classe": "robusta",
+    "costo_medio_mld": 0.026,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.05,
+     "ESSENZIALE": 0.03,
+     "ZERO": 0.003
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C2",
+    "titolo": "Nido esigibile + congedo paterno",
+    "classe": "robusta",
+    "costo_medio_mld": 3.75,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 4.5,
+     "ESSENZIALE": 2.0,
+     "PILOTA": 0.4
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C10",
+    "titolo": "Gavetta garantita: apprendistato vero, primo lavoro con formazione, incentivi solo dove servono",
+    "classe": "robusta",
+    "costo_medio_mld": 0.415,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.75,
+     "ESSENZIALE": 0.37,
+     "PILOTA": 0.08
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C5",
+    "titolo": "Progetto di vita esigibile e lavoro per le persone con disabilita'",
+    "classe": "robusta",
+    "costo_medio_mld": 1.25,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 1.5,
+     "ESSENZIALE": 0.8,
+     "PILOTA": 0.15,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "02-C7",
+    "titolo": "Housing First dopo il PNRR",
+    "classe": "robusta",
+    "costo_medio_mld": 0.15,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.15,
+     "ESSENZIALE": 0.09,
+     "PILOTA": 0.03
+    },
+    "varianti_escluse_linee_rosse": {}
+   }
+  ],
+  "01": [
+   {
+    "id": "01-P28",
+    "titolo": "Fisco che risponde, uguale ovunque: tempi garantiti, liti alla pari, squadre di giudici dove l'arretrato è più vecchio, catasto corretto dove sbaglia di più",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.057,
+    "valori_trainanti": "Fiducia e trasparenza, Equità",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.11,
+     "ESSENZIALE": 0.07,
+     "ZERO": 0.003
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P10",
+    "titolo": "Controlli mirati con garanzie: usare meglio i dati che il fisco ha già, senza sorvegliare tutti",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.1,
+    "valori_trainanti": "Cittadinanza responsabile, Responsabilità verso il futuro",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.1,
+     "ESSENZIALE": 0.06,
+     "PILOTA": 0.02
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P2",
+    "titolo": "Spese fiscali a scadenza (sunset 5 anni)",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.0,
+    "valori_trainanti": "Responsabilità verso il futuro, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.01,
+     "ESSENZIALE": 0.01,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P18",
+    "titolo": "Registro mensile dei redditi Entrate-INPS per conto fiscale e prestazioni",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.022,
+    "valori_trainanti": "Innovazione, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.04,
+     "ESSENZIALE": 0.025,
+     "PILOTA": 0.005
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P6",
+    "titolo": "Turismo che ripaga i territori: tassa di soggiorno intelligente",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.15,
+    "valori_trainanti": "Bellezza, patrimonio e accoglienza, Rispetto e diversità",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.15,
+     "ESSENZIALE": 0.05,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P27",
+    "titolo": "Fisco senza scalini: addizionali, coniuge a carico e Assegno di inclusione con uscita graduale, detrazioni sanitarie anche per chi non paga IRPEF, drenaggio fiscale in chiaro",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 1.225,
+    "valori_trainanti": "Benessere, Equità",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 2.45,
+     "ESSENZIALE": 0.45,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P23",
+    "titolo": "Sapere chi paga quanto: statistica ufficiale delle aliquote effettive e unità per i grandi patrimoni con adempimento collaborativo",
+    "classe": "in coda",
+    "costo_medio_mld": 0.009,
+    "valori_trainanti": "Fiducia e trasparenza, Cittadinanza responsabile",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.015,
+     "ESSENZIALE": 0.006,
+     "PILOTA": 0.002
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P17",
+    "titolo": "UPB più forte: revisioni della spesa indipendenti, rispetta o spiega, analisi volontaria dei programmi elettorali",
+    "classe": "in coda",
+    "costo_medio_mld": 0.003,
+    "valori_trainanti": "Fiducia e trasparenza, Responsabilità verso il futuro",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.006,
+     "ESSENZIALE": 0.003,
+     "PILOTA": 0.001,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P26",
+    "titolo": "AI nelle piccole imprese: una sola porta, soluzioni per settore, pagamento a risultato",
+    "classe": "in coda",
+    "costo_medio_mld": 0.045,
+    "valori_trainanti": "Innovazione, Apprendimento e cultura",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.08,
+     "ESSENZIALE": 0.035,
+     "PILOTA": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P1",
+    "titolo": "Bilancio generazionale: ogni legge dichiara chi paga e quando",
+    "classe": "in coda",
+    "costo_medio_mld": 0.015,
+    "valori_trainanti": "Responsabilità verso il futuro, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.02,
+     "ESSENZIALE": 0.01,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P21",
+    "titolo": "Fine dei contenitori: polizze vita senza rischio assicurativo e trust esteri opachi tassati come investimenti",
+    "classe": "in coda",
+    "costo_medio_mld": 0.003,
+    "valori_trainanti": "Fiducia e trasparenza, Equità",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.004,
+     "ESSENZIALE": 0.002,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P19",
+    "titolo": "Holding personali: sugli utili parcheggiati la stessa imposta che possedendo direttamente, con le imprese operative e chi reinveste esclusi",
+    "classe": "in coda",
+    "costo_medio_mld": 0.013,
+    "valori_trainanti": "Equità, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.016,
+     "ESSENZIALE": 0.011,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P5",
+    "titolo": "Energia a prezzo stabile per le PMI (PPA rinnovabili)",
+    "classe": "in coda",
+    "costo_medio_mld": 0.75,
+    "valori_trainanti": "Sicurezza senza controllo assoluto, Responsabilità verso il futuro",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.35,
+     "ESSENZIALE": 0.15,
+     "PILOTA": 0.05
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P13",
+    "titolo": "Un solo credito per la ricerca: stabile, piu' forte per le piccole imprese, certificato prima di spendere",
+    "classe": "in coda",
+    "costo_medio_mld": 0.3,
+    "valori_trainanti": "Innovazione, Fiducia e trasparenza",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.3,
+     "ESSENZIALE": 0.16,
+     "ZERO": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P16",
+    "titolo": "Tetti di spesa triennali per ministero, con riserva e regola sulle entrate inattese",
+    "classe": "in coda",
+    "costo_medio_mld": 0.002,
+    "valori_trainanti": "Responsabilità verso il futuro, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.003,
+     "ESSENZIALE": 0.002,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P4",
+    "titolo": "Crescere conviene: eliminare i gradini dimensionali",
+    "classe": "in coda",
+    "costo_medio_mld": 2.5,
+    "valori_trainanti": "Innovazione, Apprendimento e cultura",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 2.5,
+     "ESSENZIALE": 0.6,
+     "ZERO": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P24",
+    "titolo": "Grandi patrimoni: un'imposta minima solo sopra 50 milioni, meno le imposte sul reddito già pagate, con exit tax e valutazione uguale per tutti i beni; prima si misura",
+    "classe": "in coda",
+    "costo_medio_mld": 0.013,
+    "valori_trainanti": "Equità, Cittadinanza responsabile",
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "ESSENZIALE": 0.02,
+     "ZERO": 0.005
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P22",
+    "titolo": "Eredità: l'impresa che lavora resta esente, il patrimonio passivo no; gli eredi mantengono il costo fiscale oltre 1 mln",
+    "classe": "in coda",
+    "costo_medio_mld": 0.003,
+    "valori_trainanti": "Equità, Responsabilità verso il futuro",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.003,
+     "ESSENZIALE": 0.002,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P15",
+    "titolo": "Dalla scoperta all'impresa: prove di fattibilita', regole per gli spin-off, fondo di fondi deep tech",
+    "classe": "in coda",
+    "costo_medio_mld": 0.1,
+    "valori_trainanti": "Innovazione, Apprendimento e cultura",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.1,
+     "ESSENZIALE": 0.05,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P14",
+    "titolo": "Sfide Italia: la pubblica amministrazione compra innovazione in tre fasi",
+    "classe": "in coda",
+    "costo_medio_mld": 0.2,
+    "valori_trainanti": "Innovazione, Sicurezza senza controllo assoluto",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.2,
+     "ESSENZIALE": 0.08,
+     "PILOTA": 0.03
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P25",
+    "titolo": "Imprese di persone come le SRL: 24% sugli utili lasciati in azienda da ditte, SNC e SAS in contabilità ordinaria, IRPEF solo su ciò che si preleva; pagata dalla patrimoniale minima",
+    "classe": "in coda",
+    "costo_medio_mld": 0.63,
+    "valori_trainanti": "Innovazione, Benessere",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "ESSENZIALE": 0.63,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P9",
+    "titolo": "Una sola detrazione per il lavoro, senza scalini",
+    "classe": "in coda",
+    "costo_medio_mld": 1.0,
+    "valori_trainanti": "Benessere, Fiducia e trasparenza",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 1.0,
+     "ESSENZIALE": 0.5,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P11",
+    "titolo": "Lo scontrino che conviene: un incentivo mirato al posto di lotterie e cashback",
+    "classe": "in coda",
+    "costo_medio_mld": 0.5,
+    "valori_trainanti": "Cittadinanza responsabile, Innovazione",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.5,
+     "ESSENZIALE": 0.2,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P8",
+    "titolo": "Meno scontrini: riordino delle detrazioni del 19%",
+    "classe": "in coda",
+    "costo_medio_mld": 0.35,
+    "valori_trainanti": "Equità, Responsabilità verso il futuro",
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.35,
+     "ESSENZIALE": 0.2,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P7",
+    "titolo": "Dichiarazione zero: lo Stato fa il conto, chi dichiara controlla",
+    "classe": "robusta",
+    "costo_medio_mld": 0.3,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.3,
+     "ESSENZIALE": 0.15,
+     "PILOTA": 0.04
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P12",
+    "titolo": "Pagare è semplice, condonare no: semplificazione, riscossione efficace, sanzioni proporzionate",
+    "classe": "robusta",
+    "costo_medio_mld": 0.06,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.06,
+     "ESSENZIALE": 0.04,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "01-P3",
+    "titolo": "IVA in tempo reale",
+    "classe": "robusta",
+    "costo_medio_mld": 0.0,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.15,
+     "ESSENZIALE": 0.08,
+     "PILOTA": 0.04
+    },
+    "varianti_escluse_linee_rosse": {}
+   }
+  ],
+  "08": [
+   {
+    "id": "08-P7",
+    "titolo": "Appalti a vetro: cruscotto pubblico dei rischi e dati aperti completi",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.008,
+    "valori_trainanti": "Cittadinanza responsabile, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.008,
+     "ESSENZIALE": 0.003,
+     "PILOTA": 0.001
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "08-P1",
+    "titolo": "Legge sulla consulenza algoritmica pubblica",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.045,
+    "valori_trainanti": "Cittadinanza responsabile, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.035,
+     "ESSENZIALE": 0.015,
+     "PILOTA": 0.006
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "08-P3",
+    "titolo": "Regole del gioco stabili (legge elettorale, voto fuorisede)",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.02,
+    "valori_trainanti": "Cittadinanza responsabile, Fiducia e trasparenza",
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "ESSENZIALE",
+    "varianti": {
+     "PIENA": 0.025,
+     "ESSENZIALE": 0.015,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {
+     "PIENA": "incompatibile (COS): artt. 64 c.3, 70, 138 Cost."
+    }
+   },
+   {
+    "id": "08-P11",
+    "titolo": "Verifiche a sorte: audit casuali sorteggiati sugli enti che spendono fondi pubblici",
+    "classe": "in coda",
+    "costo_medio_mld": 0.006,
+    "valori_trainanti": "Cittadinanza responsabile, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.01,
+     "ESSENZIALE": 0.005,
+     "PILOTA": 0.002
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "08-P8",
+    "titolo": "Influenza alla luce del sole: registro obbligatorio delle lobby per tutti, parti sociali comprese, agenda pubblica e impronta legislativa",
+    "classe": "in coda",
+    "costo_medio_mld": 0.002,
+    "valori_trainanti": "Cittadinanza responsabile, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.004,
+     "ESSENZIALE": 0.002,
+     "ZERO": 0.001
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "08-P5",
+    "titolo": "Cooperazione che si misura: traiettoria APS",
+    "classe": "in coda",
+    "costo_medio_mld": 4.5,
+    "valori_trainanti": "Rispetto e diversità, Sicurezza senza controllo assoluto",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 4.5,
+     "ESSENZIALE": 1.13,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "08-P10",
+    "titolo": "Chi c'è dietro: titolare effettivo verificato per gare e fondi pubblici",
+    "classe": "in coda",
+    "costo_medio_mld": 0.002,
+    "valori_trainanti": "Sicurezza senza controllo assoluto, Fiducia e trasparenza",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.004,
+     "ESSENZIALE": 0.002,
+     "ZERO": 0.001
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "08-P4",
+    "titolo": "Beni pubblici europei: capacita' fiscale UE",
+    "classe": "in coda",
+    "costo_medio_mld": 0.0,
+    "valori_trainanti": "Sicurezza senza controllo assoluto, Responsabilità verso il futuro",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "PIENA",
+    "varianti": {
+     "PIENA": 0.0,
+     "ESSENZIALE": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "08-P6",
+    "titolo": "Export resiliente",
+    "classe": "in coda",
+    "costo_medio_mld": 0.3,
+    "valori_trainanti": "Sicurezza senza controllo assoluto, Bellezza, patrimonio e accoglienza",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.4,
+     "ESSENZIALE": 0.15,
+     "PILOTA": 0.03
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "08-P2",
+    "titolo": "Patto per la buona legge",
+    "classe": "in coda",
+    "costo_medio_mld": 0.007,
+    "valori_trainanti": "Fiducia e trasparenza, Responsabilità verso il futuro",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.008,
+     "ESSENZIALE": 0.002,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "08-P9",
+    "titolo": "Integrità di chi decide: dichiarazioni verificate, conflitti di interessi e porte girevoli",
+    "classe": "in coda",
+    "costo_medio_mld": 0.005,
+    "valori_trainanti": "Fiducia e trasparenza, Cittadinanza responsabile",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.01,
+     "ESSENZIALE": 0.005,
+     "PILOTA": 0.002,
+     "ZERO": 0.001
+    },
+    "varianti_escluse_linee_rosse": {}
+   }
+  ],
+  "06": [
+   {
+    "id": "06-C2",
+    "titolo": "Patto per il personale infermieristico e la medicina generale",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 2.0,
+    "valori_trainanti": "Benessere, Apprendimento e cultura",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "PILOTA",
+    "varianti": {
+     "PIENA": 2.5,
+     "ESSENZIALE": 1.4,
+     "PILOTA": 0.35
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C1",
+    "titolo": "Tempo garantito o rimborso",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.75,
+    "valori_trainanti": "Fiducia e trasparenza, Equità",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "ZERO",
+    "varianti": {
+     "PIENA": 1.0,
+     "ESSENZIALE": 0.5,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C5",
+    "titolo": "Salute mentale al 5%",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 3.15,
+    "valori_trainanti": "Rispetto e diversità, Benessere",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 3.4,
+     "ESSENZIALE": 1.7,
+     "PILOTA": 0.3
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C4",
+    "titolo": "Budget di cura per la non autosufficienza",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 2.0,
+    "valori_trainanti": "Benessere, Rispetto e diversità",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 3.0,
+     "ESSENZIALE": 1.2,
+     "PILOTA": 0.1
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C11",
+    "titolo": "Sanità alla pari: dentista di base e ticket giusti per chi ha meno, e il servizio va a cercare chi non viene",
+    "classe": "dipendente dai valori",
+    "costo_medio_mld": 0.625,
+    "valori_trainanti": "Rispetto e diversità, Benessere",
+    "nel_programma_del_momento": "no",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 1.15,
+     "ESSENZIALE": 0.5,
+     "PILOTA": 0.1
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C8",
+    "titolo": "Squadre infermieristiche autonome di quartiere per l'ADI",
+    "classe": "in coda",
+    "costo_medio_mld": 0.25,
+    "valori_trainanti": "Rispetto e diversità, Benessere",
+    "nel_programma_del_momento": "PILOTA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.25,
+     "ESSENZIALE": 0.1,
+     "PILOTA": 0.02
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C6",
+    "titolo": "Dividendo della prevenzione e budget unico del farmaco",
+    "classe": "in coda",
+    "costo_medio_mld": 0.0,
+    "valori_trainanti": "Responsabilità verso il futuro, Benessere",
+    "nel_programma_del_momento": "ZERO",
+    "deciso_dal_consiglio": "ZERO",
+    "varianti": {
+     "PIENA": 0.3,
+     "ZERO": 0.0
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C10",
+    "titolo": "Meno burocrazia, più cura: automazione degli uffici sanitari e riqualificazione del personale amministrativo",
+    "classe": "in coda",
+    "costo_medio_mld": 0.04,
+    "valori_trainanti": "Innovazione, Apprendimento e cultura",
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.04,
+     "ESSENZIALE": 0.02,
+     "PILOTA": 0.015
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C9",
+    "titolo": "Equipe di benessere scolastico in rete con la Casa della Comunita'",
+    "classe": "in coda",
+    "costo_medio_mld": 0.2,
+    "valori_trainanti": "Rispetto e diversità, Apprendimento e cultura",
+    "nel_programma_del_momento": "PILOTA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.2,
+     "ESSENZIALE": 0.08,
+     "PILOTA": 0.03
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C14",
+    "titolo": "Mente, dipendenze e cura: psicoterapia come diritto, rete per i ragazzi in crisi, il gioco che paga le cure, sollievo per chi assiste",
+    "classe": "robusta",
+    "costo_medio_mld": 0.405,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.8,
+     "ESSENZIALE": 0.45,
+     "ZERO": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C13",
+    "titolo": "Prevenzione che arriva a casa e farmaci che costano meno: screening e vaccini con chiamata attiva, colloquio di prevenzione, generico di base, ticket per reddito",
+    "classe": "robusta",
+    "costo_medio_mld": 0.305,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.6,
+     "ESSENZIALE": 0.25,
+     "ZERO": 0.01
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C12",
+    "titolo": "Carta della qualità della sanità: livelli essenziali garantiti in ogni Regione, tumori operati dove si fa bene, cure semplici vicino a casa",
+    "classe": "robusta",
+    "costo_medio_mld": 0.033,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "PIENA",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 0.05,
+     "ESSENZIALE": 0.035,
+     "PILOTA": 0.015
+    },
+    "varianti_escluse_linee_rosse": {}
+   },
+   {
+    "id": "06-C3",
+    "titolo": "Case della Comunita' vive",
+    "classe": "robusta",
+    "costo_medio_mld": 1.5,
+    "valori_trainanti": NaN,
+    "nel_programma_del_momento": "ESSENZIALE",
+    "deciso_dal_consiglio": "no",
+    "varianti": {
+     "PIENA": 1.5,
+     "ESSENZIALE": 0.8,
+     "PILOTA": 0.15
+    },
+    "varianti_escluse_linee_rosse": {}
+   }
+  ]
+ },
+ "coperture_escluse_linee_rosse": {
+  "SAD11": "incompatibile (UE): art. 56 TFUE; Reg. (CE) 1008/2008 art. 15; CGUE C-70/99 Commissione/Portogallo (",
+  "SF15": "incompatibile (FIS): Dir. 2006/112/CE art. 98 par. 1-2 e art. 105 bis (Dir. 2022/542); DPR 633/1972 t",
+  "AS05": "copertura regressiva senza compensazione (Equità ≤ −2)",
+  "RB05": "copertura regressiva senza compensazione (Equità ≤ −2)"
+ },
+ "decisioni_vigenti": {
+  "seduta": "2026-11-08",
+  "varianti": {
+   "02-C2": "ESSENZIALE",
+   "03-P4": "ESSENZIALE",
+   "04-P6": "ESSENZIALE",
+   "05-C1": "PIENA",
+   "05-C4": "ESSENZIALE",
+   "05-C2": "ESSENZIALE",
+   "07-C1": "PIENA",
+   "07-C2": "PIENA",
+   "09-C3": "PIENA",
+   "09-C5": "PIENA",
+   "01-P3": "PIENA",
+   "01-P7": "ESSENZIALE",
+   "09-C8": "ESSENZIALE",
+   "02-C6": "ESSENZIALE",
+   "03-P5": "PILOTA",
+   "05-C5": "ESSENZIALE",
+   "05-C6": "ESSENZIALE",
+   "07-C3": "ESSENZIALE",
+   "07-C6": "ESSENZIALE",
+   "09-C2": "ESSENZIALE",
+   "09-C7": "ESSENZIALE",
+   "01-P6": "ESSENZIALE",
+   "08-P1": "ESSENZIALE",
+   "02-C1": "ESSENZIALE",
+   "03-P2": "PIENA",
+   "01-P5": "PIENA",
+   "04-P2": "ESSENZIALE",
+   "03-P1": "ESSENZIALE",
+   "02-C4": "PILOTA",
+   "01-P2": "PIENA",
+   "04-P4": "PIENA",
+   "08-P3": "ESSENZIALE",
+   "08-P7": "PIENA",
+   "08-P4": "PIENA",
+   "06-C6": "ZERO",
+   "06-C1": "ZERO",
+   "09-C4": "ESSENZIALE",
+   "01-P8": "ESSENZIALE",
+   "04-P3": "PILOTA",
+   "06-C2": "PILOTA"
+  }
+ },
+ "europa": {
+  "aggiornato": "2026-12-08",
+  "aree": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "09"
+  ],
+  "obblighi_in_scadenza": [
+   {
+    "priorita": "critica",
+    "celex": "32015L0849",
+    "titolo": "Direttiva (UE) 2015/849 del Parlamento europeo e del Consiglio, del 20 maggio 2015, relativa alla prevenzione dell'uso del sistema finanziario a fini di riciclaggio o finanziamento del terrorismo, che modifica il regolamento (UE) n. 648/2012 del Parlamento europeo e del Consiglio e che abroga la direttiva 2005/60/CE del Parlamento europeo e del Consiglio e la direttiva 2006/70/CE della Commissione (Testo rilevante ai fini del SEE)",
+    "termine_recepimento": "2024-12-30",
+    "stato": "procedura d'infrazione aperta",
+    "infrazione": "2025_0276 2022_2150",
+    "aree": "01,07",
+    "proposte": "",
+    "url_eurlex": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32015L0849"
+   },
+   {
+    "priorita": "critica",
+    "celex": "32019L0904",
+    "titolo": "Direttiva (UE) 2019/904 del Parlamento europeo e del Consiglio, del 5 giugno 2019, sulla riduzione dell’incidenza di determinati prodotti di plastica sull’ambiente (Testo rilevante ai fini del SEE)",
+    "termine_recepimento": "2024-07-03",
+    "stato": "procedura d'infrazione aperta",
+    "infrazione": "2024_2053",
+    "aree": "01,03,08",
+    "proposte": "03-P3",
+    "url_eurlex": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32019L0904"
+   },
+   {
+    "priorita": "critica",
+    "celex": "32019L1937",
+    "titolo": "Direttiva (UE) 2019/1937 del Parlamento europeo e del Consiglio, del 23 ottobre 2019, riguardante la protezione delle persone che segnalano violazioni del diritto dell’Unione",
+    "termine_recepimento": "2023-12-17",
+    "stato": "procedura d'infrazione aperta",
+    "infrazione": "2025_0276",
+    "aree": "07,08",
+    "proposte": "",
+    "url_eurlex": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32019L1937"
+   },
+   {
+    "priorita": "critica",
+    "celex": "32020L2184",
+    "titolo": "Direttiva (UE) 2020/2184 del Parlamento europeo e del Consiglio del 16 dicembre 2020 concernente la qualità delle acque destinate al consumo umano (rifusione) (Testo rilevante ai fini del SEE)",
+    "termine_recepimento": "2026-01-12",
+    "stato": "procedura d'infrazione aperta",
+    "infrazione": "2026_2038",
+    "aree": "01,03,06",
+    "proposte": "03-P3",
+    "url_eurlex": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32020L2184"
+   },
+   {
+    "priorita": "critica",
+    "celex": "32022L0362",
+    "titolo": "Direttiva (UE) 2022/362 del Parlamento europeo e del Consiglio del 24 febbraio 2022 che modifica le direttive 1999/62/CE, 1999/37/CE e (UE) 2019/520 per quanto riguarda la tassazione a carico di veicoli per l’uso di alcune infrastrutture",
+    "termine_recepimento": "2024-03-25",
+    "stato": "procedura d'infrazione aperta",
+    "infrazione": "2024_0161",
+    "aree": "03,04",
+    "proposte": "04-P6,04-P8,04-P9",
+    "url_eurlex": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022L0362"
+   },
+   {
+    "priorita": "critica",
+    "celex": "32023L1791",
+    "titolo": "Direttiva (UE) 2023/1791 del Parlamento europeo e del Consiglio del 13 settembre 2023 sull'efficienza energetica e che modifica il regolamento (UE) 2023/955 (rifusione) (Testo rilevante ai fini del SEE)",
+    "termine_recepimento": "2024-01-11",
+    "stato": "procedura d'infrazione aperta",
+    "infrazione": "2025_0334",
+    "aree": "03",
+    "proposte": "03-P4,03-P6,03-P7",
+    "url_eurlex": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32023L1791"
+   },
+   {
+    "priorita": "critica",
+    "celex": "32023L2413",
+    "titolo": "Direttiva (UE) 2023/2413 del Parlamento europeo e del Consiglio, del 18 ottobre 2023, che modifica la direttiva (UE) 2018/2001, il regolamento (UE) 2018/1999 e la direttiva n. 98/70/CE per quanto riguarda la promozione dell’energia da fonti rinnovabili e che abroga la direttiva (UE) 2015/652 del Consiglio",
+    "termine_recepimento": "2024-07-01",
+    "stato": "procedura d'infrazione aperta",
+    "infrazione": "2025_0228 2024_0232",
+    "aree": "03",
+    "proposte": "03-P2",
+    "url_eurlex": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32023L2413"
+   },
+   {
+    "priorita": "critica",
+    "celex": "32023L2661",
+    "titolo": "Direttiva (UE) 2023/2661 del Parlamento europeo e del Consiglio, del 22 novembre 2023, che modifica la direttiva 2010/40/UE sul quadro generale per la diffusione dei sistemi di trasporto intelligenti nel settore del trasporto stradale e nelle interfacce con altri modi di trasporto (Testo rilevante ai fini del SEE)",
+    "termine_recepimento": "2025-03-21",
+    "stato": "procedura d'infrazione aperta",
+    "infrazione": "2026_0084",
+    "aree": "04,09",
+    "proposte": "",
+    "url_eurlex": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32023L2661"
+   }
+  ],
+  "obblighi_totali": 131,
+  "infrazioni": [
+   {
+    "numero": "2026_4015",
+    "oggetto": "Normativa in materia di imposta sostitutiva sugli interessi e altri proventi delle obbligazioni e titoli similari corrisposti a soggetti non residenti - decreto legislativo n. 239/1996",
+    "fase": "Messa in mora Art. 258 TFUE",
+    "aree": "01",
+    "proposte": "",
+    "novita": ""
+   },
+   {
+    "numero": "2026_4004",
+    "oggetto": "Condizioni di lavoro dei giudici tributari onorari in Italia",
+    "fase": "Messa in mora Art. 258 TFUE",
+    "aree": "02",
+    "proposte": "",
+    "novita": ""
+   },
+   {
+    "numero": "2026_2261",
+    "oggetto": "Inadempimento degli obblighi di vigilanza del mercato imposti dal Regolamento UE 2019/1020 sulla progettazione ecocompatibile e Regolamento 2017/1369 sulletichettatura energetica.",
+    "fase": "Messa in mora Art. 258 TFUE",
+    "aree": "01,03",
+    "proposte": "",
+    "novita": "nuova"
+   },
+   {
+    "numero": "2026_2176",
+    "oggetto": "Diverso trattamento fiscale della deducibilità delle riserve tecniche per le compagnie di assicurazione sulla vita estere in Italia",
+    "fase": "Messa in mora Art. 258 TFUE",
+    "aree": "01",
+    "proposte": "",
+    "novita": "nuova"
+   },
+   {
+    "numero": "2026_2170",
+    "oggetto": "Presunta incompatibilità della normativa italiana sui Piani Individuali di Risparmio a lungo termine \"PIR\" con art. 63 del TFUE",
+    "fase": "Messa in mora Art. 258 TFUE",
+    "aree": "01",
+    "proposte": "",
+    "novita": ""
+   },
+   {
+    "numero": "2026_2152",
+    "oggetto": "Attuazione del piano di azione sulle carenze del sistema italiano di controllo della pesca",
+    "fase": "Messa in mora Art. 258 TFUE",
+    "aree": "03,08",
+    "proposte": "",
+    "novita": ""
+   },
+   {
+    "numero": "2026_2088",
+    "oggetto": "presunta incompatibilità della normativa italiana con la direttiva 2011/96/UE madre-figlia",
+    "fase": "Messa in mora Art. 258 TFUE",
+    "aree": "01",
+    "proposte": "01-P19",
+    "novita": ""
+   },
+   {
+    "numero": "2026_2038",
+    "oggetto": "Non corretto recepimento della direttiva UE 2020/2184 del Parlamento europeo e del Consiglio, del 16 dicembre 2020, concernente la qualità delle acque destinate al consumo umano",
+    "fase": "Messa in mora Art. 258 TFUE",
+    "aree": "03,06",
+    "proposte": "03-P3",
+    "novita": ""
+   }
+  ],
+  "infrazioni_totali": 85,
+  "novita_30_giorni": [
+   {
+    "celex": "32026R2707",
+    "tipo": "Regolamento",
+    "titolo": "Che fissa le possibilità di pesca per alcuni stock e gruppi di stock ittici applicabili nel Mar Baltico per il 2027 e che modifica il regolamento (UE) 2026/249 per quanto riguarda determinate …",
+    "impatto": "obbligo",
+    "aree": "03,04,08",
+    "proposte": "",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2707"
+   },
+   {
+    "celex": "32026R2669",
+    "tipo": "Regolamento",
+    "titolo": "Che modifica il regolamento (UE) n. 472/2013, sul rafforzamento della sorveglianza economica e di bilancio degli Stati membri nella zona euro che si trovano o rischiano di trovarsi in gravi …",
+    "impatto": "vincolo di bilancio",
+    "aree": "01",
+    "proposte": "",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2669"
+   },
+   {
+    "celex": "32026R2668",
+    "tipo": "Regolamento",
+    "titolo": "Che modifica i regolamenti (UE) n. 1173/2011 e (UE) n. 473/2013 per quanto riguarda il loro allineamento al quadro di governance economica dell’Unione e l’ulteriore semplificazione di tale quadro",
+    "impatto": "vincolo di bilancio",
+    "aree": "01,08",
+    "proposte": "08-P2",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2668"
+   },
+   {
+    "celex": "32026L2671",
+    "tipo": "Direttiva di esecuzione",
+    "titolo": "Recante modifica delle direttive 2003/90/CE e 2003/91/CE per quanto riguarda i protocolli per l’esame delle varietà di canapa, semi di soia, girasole, agrostide, festulolium, cavolfiore, broccoli, …",
+    "impatto": "obbligo",
+    "aree": "03",
+    "proposte": "",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2671"
+   },
+   {
+    "celex": "32026L2154",
+    "tipo": "Direttiva delegata",
+    "titolo": "Che modifica gli allegati della direttiva 2008/68/CE del Parlamento europeo e del Consiglio per tenere conto del progresso scientifico e tecnico",
+    "impatto": "obbligo",
+    "aree": "04",
+    "proposte": "",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2154"
+   },
+   {
+    "celex": "32026B2675",
+    "tipo": "Decisione",
+    "titolo": "Sul discarico per l’esecuzione del bilancio generale dell’Unione europea per l’esercizio 2024, sezione II – Consiglio europeo e Consiglio",
+    "impatto": "obbligo",
+    "aree": "08",
+    "proposte": "08-P4",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026B2675"
+   },
+   {
+    "celex": "32026D2700",
+    "tipo": "Decisione",
+    "titolo": "Che modifica la decisione 2010/452/PESC, sulla missione di vigilanza dell’Unione europea in Georgia, EUMM Georgia",
+    "impatto": "obbligo",
+    "aree": "08",
+    "proposte": "",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2700"
+   },
+   {
+    "celex": "32026D2687",
+    "tipo": "Decisione",
+    "titolo": "Che modifica la decisione (PESC) 2024/3116 relativa all'Accademia europea per la sicurezza e la difesa",
+    "impatto": "obbligo",
+    "aree": "05,07,08",
+    "proposte": "05-C1,05-C4,05-C5,07-C5",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2687"
+   }
+  ],
+  "semestre": {
+   "procedura_disavanzo": "procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026)",
+   "raccomandazione": "32026H03925",
+   "anno_raccomandazioni": "2026",
+   "numero_raccomandazioni": 6
+  },
+  "esperto_europa_consigliato": true
+ },
+ "mandati_aperti": [
+  {
+   "id": "M001",
+   "seduta": "2026-11-08",
+   "area": "01",
+   "compito": "Presentare alla Commissione europea la richiesta di deroga ex art. 395 della direttiva 2006/112/CE per inversione contabile e split payment nei settori ad alto rischio di 01-P3, e depositare la clausola di legge che rende disponibile la spesa aggiuntiva della PIENA solo dopo l'autorizzazione.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M002",
+   "seduta": "2026-11-08",
+   "area": "01",
+   "compito": "Consegnare al Consiglio una stima, validata dalla Ragioneria, del gettito SAD effettivamente accertabile nel 2028-2030 fondo per fondo, con il confronto tra gettito e spese adottate su SAD, SPESE_FISCALI e RIALLOCAZIONE.",
+   "scadenza": "2027-01-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M003",
+   "seduta": "2026-11-08",
+   "area": "03",
+   "compito": "Riscrivere l'art. 4, c. 2, della scheda 03-P2 eliminando il silenzio-assenso sugli atti paesaggistici (termini certi e potere sostitutivo) e trasformare la quota settoriale di 03-P1 in contributi agli investimenti di conversione con base giuridica verificata (nuovo regolamento di esenzione, ABER o de minimis).",
+   "scadenza": "2026-12-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M004",
+   "seduta": "2026-11-08",
+   "area": "02",
+   "compito": "Depositare il testo di 02-C4 PILOTA con disegno randomizzato in 12 ambiti, indicatori di take-up e inserimento lavorativo e requisito di residenza che esenta lavoratrici e lavoratori UE e familiari, soggiornanti di lungo periodo e titolari di protezione.",
+   "scadenza": "2027-01-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M005",
+   "seduta": "2026-11-08",
+   "area": "04",
+   "compito": "Presentare la stima di costo 2027-2029 di 04-P3 PILOTA con indicizzazione HICP, le 3 Regioni individuate e lo schema di intesa per la Conferenza unificata; consegnare insieme all'area 08 un testo unico sulla collocazione degli uffici di 04-P4 e 08-P1 fuori dall'UPB o con il parere favorevole del suo Consiglio.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M006",
+   "seduta": "2026-11-08",
+   "area": "06",
+   "compito": "Raccogliere da Agenas e Regioni i dati sul personale effettivamente in servizio (infermieri di famiglia, ore di medicina generale) nelle 1.038 hub delle Case della Comunità e presentarli al Consiglio con il protocollo del pilota 06-C2.",
+   "scadenza": "2027-03-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M007",
+   "seduta": "2026-11-08",
+   "area": "05",
+   "compito": "Predisporre il decreto che finanzia il ponte per le ricercatrici e i ricercatori a tempo determinato PNRR in scadenza dentro i fondi PRIN/FIS esistenti, con il numero di contratti coperti.",
+   "scadenza": "2026-12-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M008",
+   "seduta": "2026-11-08",
+   "area": "08",
+   "compito": "Verificare se la l. 180/2026 disciplina già il voto fuorisede e depositare il DDL di 08-P3 nella forma conseguente, con il cronoprogramma ANPR per le politiche 2027.",
+   "scadenza": "2026-12-15",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M009",
+   "seduta": "2026-11-08",
+   "area": "09",
+   "compito": "Completare il censimento dei canoni cloud degli enti migrati con il PNRR e pubblicare il fabbisogno annuo degli enti fragili coperti da 09-C4 ESSENZIALE.",
+   "scadenza": "2027-02-15",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M010",
+   "seduta": "2026-11-08",
+   "area": "07",
+   "compito": "Pubblicare i bandi dei concorsi per la stabilizzazione del personale dell'Ufficio per il processo (07-C1), con il numero di posti per distretto.",
+   "scadenza": "2027-03-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M011",
+   "seduta": "2026-11-08-1-conti-in-ordine",
+   "area": "01",
+   "compito": "Pubblicare la riconciliazione, voce per voce e validata dalla RGS, tra le misure che compongono i 7,37 mld di riordino delle spese fiscali del Piano strutturale e le coperture SF e FN del programma, con il gettito aggiuntivo certificato al netto della quota che 01-P2 destina al deficit e la verifica della sovrapposizione di SF06 con la L. 207/2024.",
+   "scadenza": "2027-01-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M012",
+   "seduta": "2026-11-08-1-conti-in-ordine",
+   "area": "01",
+   "compito": "Consegnare al Consiglio il profilo annuale 2027-2029, validato dalla RGS, di gettito e spesa per ciascun fondo (SAD, SPESE_FISCALI, ACCISE_SALUTE, RIALLOCAZIONE, RIORDINO_BONUS) con le misure adottate, indicando per ogni anno lo scarto e le misure in fondo alla lista che verrebbero sospese.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M013",
+   "seduta": "2026-11-08-1-conti-in-ordine",
+   "area": "01",
+   "compito": "Quantificare per decile di reddito il drenaggio fiscale 2027 da IRPEF non indicizzata con inflazione al 5,6% e presentare due opzioni di restituzione mirata ai redditi bassi compatibili con il tetto di spesa netta 2028.",
+   "scadenza": "2027-03-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M014",
+   "seduta": "2026-11-08-1-conti-in-ordine",
+   "area": "09",
+   "compito": "Depositare, con l'area 08, la norma unica sulle consulenze e l'assistenza tecnica esterna delle amministrazioni centrali: base di spesa certificata dalla RGS e dalla Funzione pubblica, taglio unico in euro al netto della revisione già nella manovra 2027, ripartizione tra 03-P2, 04-P4, 08-P1, 08-P7, 09-C1 e 09-C3 non oltre il 25% della base, obbligo di pubblicare incarichi e compensi.",
+   "scadenza": "2027-01-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M015",
+   "seduta": "2026-11-08-1-conti-in-ordine",
+   "area": "03",
+   "compito": "Riscrivere il testo di 03-P1 con il calendario in due blocchi e una norma che accantona il gettito accertato del primo blocco, fino a 0,8 mld, per il bonus clima con priorità su ogni altro uso del fondo SAD, e consegnare con la stima M002 il gettito del primo blocco separato per il 2027 e il 2028.",
+   "scadenza": "2027-01-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M016",
+   "seduta": "2026-11-08-1-conti-in-ordine",
+   "area": "02",
+   "compito": "Consegnare l'allegato quantificato dalla RGS della copertura di 02-C2 senza RB05: importi certificati di RB02 e RB03, voci di spesa fiscale abrogate indicate una per una e riconciliate con il Piano strutturale, e il numero di posti nido attivabili nel 2027 per ambito.",
+   "scadenza": "2027-01-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M017",
+   "seduta": "2026-11-08-1-conti-in-ordine",
+   "area": "06",
+   "compito": "Depositare il testo di RA06 con tetto alla sola spesa non sanitaria degli enti SSN, riduzione del FSN solo dopo l'accertamento a consuntivo e clausola di verifica dei LEA d'intesa con le Regioni, con i dati Consip o ANAC sullo scarto dei prezzi pagati rispetto ai prezzi di riferimento.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M018",
+   "seduta": "2026-11-08-1-conti-in-ordine",
+   "area": "07",
+   "compito": "Presentare la relazione tecnica RGS sul contributo unificato maggiorato per i litiganti seriali, con la base misurata dei soggetti oltre 500 cause l'anno, e la quantificazione dell'adeguamento degli stanziamenti CAS alle presenze effettive.",
+   "scadenza": "2027-01-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M019",
+   "seduta": "2026-11-08-1-conti-in-ordine",
+   "area": "04",
+   "compito": "Presentare la relazione tecnica sul gettito annuo 2027-2030 di SF09 confrontato con gli oneri di 04-P2 e indicare l'eventuale seconda copertura nello stesso atto; in mancanza, depositare il testo della PILOTA.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M020",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "06",
+   "compito": "Consegnare, con l'area 01, la distribuzione per decile di reddito di chi perde la detrazione sui farmaci da banco (copertura SF31) al netto dell'abolizione del ticket, e la ricognizione Regione per Regione dei centri di secondo livello per gli screening con i tempi di attesa per la colonscopia dopo test positivo; indicare le Regioni da cui partono gli inviti di 06-C13 nel 2027.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M021",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "06",
+   "compito": "Depositare il testo riscritto di 06-C1 ZERO come modifica del d.lgs. 124/1998 e del d.l. 73/2024, con obiettivi per classe di priorità e per Regione, dopo aver verificato sul testo la sentenza della Corte costituzionale 114/2025; nello stesso documento indicare il termine di recepimento della direttiva 32026L2649 sui medicinali e la coerenza di 06-C6 con il regolamento 32026R2648.",
+   "scadenza": "2027-03-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M022",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "05",
+   "compito": "Consegnare la certificazione della Ragioneria sulla copertura RA60 (riduzione dell'organico per il calo degli alunni): quota non già compresa nei conti tendenziali, profilo annuale 2028-2031 e posti liberati provincia per provincia a confronto con il fabbisogno di tempo pieno e di sostegno; indicare le tre Regioni del pilota 05-C11 e le dieci province del pilota 05-C12 con mensa esistente o finanziata.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M023",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "02",
+   "compito": "Depositare il disegno di valutazione di 02-C10 PILOTA con gruppo di confronto (assegnazione casuale tra imprese o territori, o soglia di ammissione) e indicatore delle assunzioni aggiuntive, con la conferma della Ragioneria sulla capienza di 0,08 mld dopo la riconciliazione M011; avviare per via amministrativa il monitoraggio trimestrale delle assunzioni dei giovani.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M024",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "02",
+   "compito": "Depositare, con le aree 03 e 06, lo schema di decreto legislativo di recepimento della direttiva (UE) 2024/869 su piombo e diisocianati (procedura 2026_0247), e una nota sullo stato della risposta italiana alle procedure 2026_4004 (giudici tributari onorari) e 2025_4022 (capitale pensionistico e regime BCE).",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M025",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "04",
+   "compito": "Verificare su Normattiva il testo vigente del d.lgs. 147/2026 sul Fondo per il trasporto pubblico locale e consegnare, insieme alla stima M005, il testo riscritto di 04-P3 PILOTA come fondo sperimentale ex art. 119, quinto comma, Cost., con la quota di mantenimento separata in euro dalla quota di corse aggiuntive e le corse-km in più attese nelle tre Regioni.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M026",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "04",
+   "compito": "Depositare, con l'area 09, lo schema di recepimento della direttiva (UE) 2023/2661 sui sistemi di trasporto intelligenti (procedura 2026_0084) dentro l'atto di 04-P12 ZERO o in atto separato, e il testo di recepimento della direttiva (UE) 2022/362 sui pedaggi dei veicoli pesanti (procedura 2024_0161) con l'effetto distributivo dichiarato; indicare gli atti nazionali eventualmente già notificati.",
+   "scadenza": "2027-03-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M027",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "04",
+   "compito": "Pubblicare il censimento, su dati ReGiS, delle opere PNRR degli enti locali con costi di gestione ricorrenti, con il fabbisogno annuo per tipo di opera e per Regione, e riscrivere la copertura di 04-P1 su sole risorse nazionali.",
+   "scadenza": "2027-04-30",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M028",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "07",
+   "compito": "Depositare l'elenco dei capitoli di spesa informatica del Ministero della giustizia ridotti per coprire 07-C9, con la dichiarazione che nessuno finanzia il processo telematico o il triage di 07-C1, e la relazione tecnica della Ragioneria sui nuovi ammessi al patrocinio con la soglia familiare e sugli arretrati dovuti ai difensori (07-C8).",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M029",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "07",
+   "compito": "Inserire nell'atto di 07-C1 il recepimento della direttiva (UE) 2024/1069 (procedura 2026_0410) e consegnare, con le aree 01 e 08, lo stato delle misure nazionali notificate e il calendario di recepimento per le direttive (UE) 2019/1937, 2015/849 e 2024/1260.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M030",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "09",
+   "compito": "Depositare il testo di 09-C1 ESSENZIALE integrato con il recepimento della direttiva (UE) 2023/2864 (procedura 2026_0182), indicando con l'area 01 quali disposizioni restano da recepire e a chi spettano, e l'esito della verifica dell'Ufficio legislativo sulla convenzione tra comuni imposta da 09-C15.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M031",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "09",
+   "compito": "Consegnare la stima INPS-Ragioneria, anche a intervallo, della maggiore spesa per prestazioni attesa nel 2027-2029 dagli avvisi di 09-C14 ZERO, con l'indicazione se rientra negli stanziamenti delle singole prestazioni e nel tetto di spesa netta.",
+   "scadenza": "2027-03-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M032",
+   "seduta": "2026-11-08-2-servizi-che-rendono",
+   "area": "09",
+   "compito": "Pubblicare, con i ministri 02, 04, 05, 06 e 07, il confronto europeo per i cinque servizi della seduta: spesa pubblica per funzione (Eurostat COFOG) a fianco degli indicatori di risultato scelti oggi (CEPEJ per la giustizia, Decennio digitale, OCSE per la sanità, PISA 2025 e abbandono per la scuola), con i Paesi che ottengono di più a spesa uguale o inferiore.",
+   "scadenza": "2027-04-30",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M033",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "01",
+   "compito": "Consegnare la prova della Ragioneria, sul consuntivo 2025, della ripartizione per ministero del percorso di spesa netta, con lo scarto dichiarato tra contabilità nazionale e contabilità finanziaria e la quota di spesa statale rimodulabile; pubblicare con atto del Governo i tetti indicativi per ministero 2027-2029 e il calendario del monitoraggio trimestrale degli scostamenti, in euro correnti e a prezzi costanti.",
+   "scadenza": "2027-03-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M034",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "01",
+   "compito": "Depositare, dopo il testo unico del mandato M005 e con l'area 08, il disegno di legge unico di modifica della L. 243/2012 (01-P16 PIENA e 01-P17 ESSENZIALE): numero di persone dell'UPB per funzione, calendario quinquennale delle revisioni con la quota di spesa rimodulabile coperta, clausola di verifica indipendente a cinque anni, costi compensati per capitolo, stima dei programmi elettorali esclusa; allegare la verifica di quali compiti dell'UPB siano già obbligo della direttiva (UE) 2024/1265 e dello stato del recepimento.",
+   "scadenza": "2027-04-30",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M035",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "01",
+   "compito": "Consegnare, insieme alla riconciliazione M011, la tabella del Dipartimento delle finanze con le 573 spese fiscali divise in quattro gruppi (escluse dalla cessazione automatica, rinviate oltre il 2029, a scadenza nel 2027-2029, già abrogate) e il gettito di ciascun gruppo, e la verifica con la Ragioneria se gli sgravi contributivi gestiti dall'INPS rientrano nel perimetro di 01-P2.",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M036",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "01",
+   "compito": "Presentare il piano del carico di lavoro della Ragioneria: elenco delle certificazioni e dei monitoraggi chiesti dalle decisioni e dai mandati aperti, personale dedicato a ciascuno, ordine di precedenza e compiti che non si possono svolgere con le risorse attuali.",
+   "scadenza": "2027-03-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M037",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "01",
+   "compito": "Consegnare, con le aree 03 e 08, lo stato delle misure nazionali notificate e il calendario di recepimento per le direttive (UE) 2019/904 sulla plastica (procedura 2024_2053), 2020/2184 sulle acque potabili (procedura 2026_2038) e 2024/790 sui mercati degli strumenti finanziari (procedura 2025_0335).",
+   "scadenza": "2027-02-28",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M038",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "08",
+   "compito": "Depositare le proposte di modifica dei regolamenti di Camera e Senato su tre punti: voto separato e motivato per superare un tetto di spesa, voto per misura sui rinnovi delle spese fiscali con scheda e copertura, conseguenza procedurale della valutazione mancante per le leggi con oneri sopra 100 milioni l'anno; allegare il conteggio delle leggi sopra soglia approvate negli ultimi tre anni, con il valutatore indicato per ciascuna e il costo della valutazione dentro risorse esistenti.",
+   "scadenza": "2027-03-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M039",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "08",
+   "compito": "Per 08-P11: consegnare la verifica dell'Ufficio legislativo sui poteri che i servizi ispettivi della Ragioneria hanno già presso gli enti che spendono risorse statali ed europee, e il calcolo di potenza, firmato da un valutatore indipendente (ISTAT o università), dell'effetto minimo rilevabile con 80 enti e dell'indicatore usato.",
+   "scadenza": "2027-03-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M040",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "09",
+   "compito": "Pubblicare il metodo AgID-Ragioneria di misura delle ore liberate dall'automazione e il calendario della prima certificazione di 09-C7; depositare la delega di 09-C7 come atto autonomo; consegnare l'elenco delle funzioni candidate al riesame in tre ministeri con i posti vacanti compatibili per provincia (condizione di rientro di 09-C12).",
+   "scadenza": "2027-06-30",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M041",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "09",
+   "compito": "Per 09-C6: depositare l'elenco nazionale degli indicatori di servizio per tipo di ufficio fissato dalla Funzione pubblica, con la soglia minima di aggregazione concordata con il Garante, e l'allegato dei capitoli ridotti per 0,012 mld certificato dalla Ragioneria e distinto dalla base del mandato M014; separare in un testo proprio le norme su valutazione individuale, insufficiente rendimento e uffici disciplinari.",
+   "scadenza": "2027-03-31",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M042",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "09",
+   "compito": "Per 09-C13: indicare le tre Regioni e i criteri di scelta dei 30 Comuni del pilota, il valutatore indipendente, i Comuni simili non aderenti usati come confronto sui dati già pubblici e la data di fine del pilota; verificare la procedura dell'art. 6 del d.lgs. 216/2010 richiamata nella scheda.",
+   "scadenza": "2027-04-30",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M043",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "07",
+   "compito": "Depositare il testo di 07-C7 nella variante scelta da chi guida il progetto, con le due tutele contro la paura della firma, il coordinamento tra sanzione penale e sanzioni dell'ANAC, il monitoraggio annuale di iscrizioni, archiviazioni e condanne e la copertura per capitolo; inserire nell'atto di 07-C4 il recepimento della direttiva (UE) 2024/1260, dopo aver verificato termine e misure notificate.",
+   "scadenza": "2027-04-30",
+   "stato": "aperto",
+   "chiuso_il": ""
+  },
+  {
+   "id": "M044",
+   "seduta": "2026-11-08-3-sprechi-che-non-tornano",
+   "area": "07",
+   "compito": "Consegnare una nota sul perimetro di riservatezza dei contratti della difesa e della sicurezza (d.lgs. 36/2023 e d.lgs. 208/2011) e sui dati di costo per capacità che si possono pubblicare a legislazione vigente con la verifica della Corte dei conti, senza decisioni sulla traiettoria di spesa di 07-C5.",
+   "scadenza": "2027-04-30",
+   "stato": "aperto",
+   "chiuso_il": ""
+  }
+ ],
+ "credibilita": [
+  {
+   "autore": "capo",
+   "verificate": "0",
+   "in_attesa": "15",
+   "brier_medio": ""
+  },
+  {
+   "autore": "esperto_costituzionalista",
+   "verificate": "0",
+   "in_attesa": "5",
+   "brier_medio": ""
+  },
+  {
+   "autore": "esperto_europa_esteri",
+   "verificate": "0",
+   "in_attesa": "6",
+   "brier_medio": ""
+  },
+  {
+   "autore": "esperto_finanza_pubblica",
+   "verificate": "0",
+   "in_attesa": "9",
+   "brier_medio": ""
+  },
+  {
+   "autore": "esperto_fiscalista",
+   "verificate": "0",
+   "in_attesa": "3",
+   "brier_medio": ""
+  },
+  {
+   "autore": "esperto_giurista",
+   "verificate": "0",
+   "in_attesa": "9",
+   "brier_medio": ""
+  },
+  {
+   "autore": "esperto_integrita",
+   "verificate": "0",
+   "in_attesa": "2",
+   "brier_medio": ""
+  },
+  {
+   "autore": "esperto_lavoro_welfare",
+   "verificate": "0",
+   "in_attesa": "6",
+   "brier_medio": ""
+  },
+  {
+   "autore": "esperto_macroeconomista",
+   "verificate": "2",
+   "in_attesa": "7",
+   "brier_medio": "0.042"
+  },
+  {
+   "autore": "esperto_pa_digitale",
+   "verificate": "0",
+   "in_attesa": "6",
+   "brier_medio": ""
+  },
+  {
+   "autore": "esperto_sanita_pubblica",
+   "verificate": "0",
+   "in_attesa": "6",
+   "brier_medio": ""
+  },
+  {
+   "autore": "esperto_valutazione",
+   "verificate": "2",
+   "in_attesa": "1",
+   "brier_medio": "0.312"
+  },
+  {
+   "autore": "ministro_01",
+   "verificate": "0",
+   "in_attesa": "10",
+   "brier_medio": ""
+  },
+  {
+   "autore": "ministro_02",
+   "verificate": "0",
+   "in_attesa": "10",
+   "brier_medio": ""
+  },
+  {
+   "autore": "ministro_03",
+   "verificate": "2",
+   "in_attesa": "4",
+   "brier_medio": "0.076"
+  },
+  {
+   "autore": "ministro_04",
+   "verificate": "3",
+   "in_attesa": "6",
+   "brier_medio": "0.055"
+  },
+  {
+   "autore": "ministro_05",
+   "verificate": "0",
+   "in_attesa": "10",
+   "brier_medio": ""
+  },
+  {
+   "autore": "ministro_06",
+   "verificate": "4",
+   "in_attesa": "5",
+   "brier_medio": "0.055"
+  },
+  {
+   "autore": "ministro_07",
+   "verificate": "5",
+   "in_attesa": "7",
+   "brier_medio": "0.045"
+  },
+  {
+   "autore": "ministro_08",
+   "verificate": "2",
+   "in_attesa": "7",
+   "brier_medio": "0.051"
+  },
+  {
+   "autore": "ministro_09",
+   "verificate": "3",
+   "in_attesa": "9",
+   "brier_medio": "0.275"
+  },
+  {
+   "autore": "opposizione",
+   "verificate": "1",
+   "in_attesa": "11",
+   "brier_medio": "0.09"
+  }
+ ],
+ "suggerimenti_in_attesa": [],
+ "indicatori_per_previsioni": {
+  "inflazione": {
+   "ultimo_periodo": "2026-11",
+   "forma": "mese",
+   "ultimo_valore": 5.6,
+   "unita": "%"
+  },
+  "disoccupazione": {
+   "ultimo_periodo": "2026-10",
+   "forma": "mese",
+   "ultimo_valore": 6.5,
+   "unita": "%"
+  },
+  "disoccupazione_giovani": {
+   "ultimo_periodo": "2026-10",
+   "forma": "mese",
+   "ultimo_valore": 21.8,
+   "unita": "%"
+  },
+  "rendimento_btp": {
+   "ultimo_periodo": "2026-10",
+   "forma": "mese",
+   "ultimo_valore": 4.68,
+   "unita": "%"
+  },
+  "spread": {
+   "ultimo_periodo": "2026-10",
+   "forma": "mese",
+   "ultimo_valore": 126.4,
+   "unita": "pb"
+  },
+  "pil_trimestrale": {
+   "ultimo_periodo": "2026-Q3",
+   "forma": "trimestre",
+   "ultimo_valore": 0.1,
+   "unita": "%"
+  },
+  "debito_trimestrale": {
+   "ultimo_periodo": "2026-Q2",
+   "forma": "trimestre",
+   "ultimo_valore": 139.9,
+   "unita": "% PIL"
+  },
+  "produzione_industriale": {
+   "ultimo_periodo": "2026-09",
+   "forma": "mese",
+   "ultimo_valore": 94.1,
+   "unita": "indice"
+  },
+  "fiducia_consumatori": {
+   "ultimo_periodo": "2026-11",
+   "forma": "mese",
+   "ultimo_valore": -24.9,
+   "unita": "saldo"
+  },
+  "debito_annuo": {
+   "ultimo_periodo": "2025",
+   "forma": "anno",
+   "ultimo_valore": 136.7,
+   "unita": "% PIL"
+  },
+  "deficit_annuo": {
+   "ultimo_periodo": "2025",
+   "forma": "anno",
+   "ultimo_valore": -3.1,
+   "unita": "% PIL"
+  },
+  "interessi": {
+   "ultimo_periodo": "2025",
+   "forma": "anno",
+   "ultimo_valore": 3.8,
+   "unita": "% PIL"
+  },
+  "neet": {
+   "ultimo_periodo": "2025",
+   "forma": "anno",
+   "ultimo_valore": 13.3,
+   "unita": "%"
+  },
+  "fecondita": {
+   "ultimo_periodo": "2024",
+   "forma": "anno",
+   "ultimo_valore": 1.18,
+   "unita": ""
+  }
+ }
+}

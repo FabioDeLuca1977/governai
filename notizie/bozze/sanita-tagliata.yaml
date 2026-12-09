@@ -1,0 +1,143 @@
+id: sanita-tagliata
+tipo: notizia
+titolo: "Il governo ha tagliato la sanità"
+tema: Salute
+data: "2026-12-09"
+riverifica: "2027-03-09"
+giudizio: fuorviante
+in_breve: >-
+  In euro la spesa sanitaria pubblica non è stata tagliata: da 114,9 miliardi nel 2019 a 141,5 nel 2025.
+  Ma in rapporto al PIL è al 6,2%, poco sotto il 2019 (6,4%) e sotto la media europea, e al netto
+  dell'inflazione è cresciuta poco: tra il 2% e il 6% in sei anni, secondo l'indice dei prezzi usato.
+  Il fondo che lo Stato assegna ogni anno con la legge di bilancio cresce in euro ma scende rispetto al PIL.
+  Chi dice «taglio» guarda il PIL o il picco della pandemia; chi dice «record» guarda solo gli euro.
+tabella_titolo: "Spesa sanitaria pubblica"
+tabella:
+  - ["Anno", "Miliardi di euro", "% del PIL"]
+  - ["2019", "114,9", "6,4%"]
+  - ["2020", "122,5", "7,4%"]
+  - ["2021", "128,4", "7,0%"]
+  - ["2022", "131,3", "6,6%"]
+  - ["2023", "131,9", "6,2%"]
+  - ["2024", "138,1", "6,2%"]
+  - ["2025", "141,5", "6,2%"]
+  - ["2026 (previsione)", "148,8", "6,4%"]
+  - ["2027 (previsione)", "151,7", "6,3%"]
+tabella_fonte: "Euro 2019-2025: Ragioneria generale dello Stato, Il monitoraggio della spesa sanitaria, rapporto n. 13 (settembre 2026), tabella 1.1. Previsioni 2026-2027 e quota 2025: Documento programmatico di finanza pubblica 2026 (ottobre 2026), conto a legislazione vigente. Quote 2019-2024 ricalcolate da GovernAI sul PIL rivisto dall'ISTAT il 22 settembre 2026 (dati Eurostat): per questo il 2020 passa da 7,3% a 7,4% e il 2024 da 6,3% a 6,2%."
+fatti:
+  - testo: "Chi decide: il livello del finanziamento del Servizio sanitario nazionale è fissato ogni anno da norme dello Stato, in pratica dalla legge di bilancio proposta dal governo e approvata dal Parlamento, e dalle intese tra Stato e Regioni. La spesa la gestiscono le Regioni."
+    fonte: "Ragioneria generale dello Stato, Il monitoraggio della spesa sanitaria, rapporto n. 13 (settembre 2026), tabella 1.1; Ufficio parlamentare di bilancio, comunicato del 12 novembre 2026"
+    link: https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Attivit--i/Spesa-soci/Attivit-monitoraggio-RGS/2026/IMDSS-RS2026.pdf
+  - testo: "Spesa sanitaria pubblica 2025: 141,5 miliardi, il 2,5% in più del 2024 e meno di quanto previsto nell'autunno 2025. È il 6,2% del PIL: era il 6,3% prima che l'ISTAT, il 22 settembre 2026, rivedesse il PIL verso l'alto."
+    fonte: "Documento programmatico di finanza pubblica 2026 (Camera, Doc. CCXLIV n. 2), tavole II.1.1A e II.1.1B; Ragioneria generale dello Stato, rapporto n. 13"
+    link: https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/IndiceETesti/244/002/INTERO.pdf
+  - testo: "Previsioni a leggi invariate, cioè prima della legge di bilancio 2027: 148,8 miliardi nel 2026 (6,4% del PIL), 151,7 nel 2027 e 160,0 nel 2029 (6,3%)."
+    fonte: "Documento programmatico di finanza pubblica 2026, tavole II.1.1A e II.1.1B"
+    link: https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/IndiceETesti/244/002/INTERO.pdf
+  - testo: "Dal 2019 al 2025 la spesa è salita del 23,1% in euro; al netto dei prezzi al consumo l'aumento è del 2,2%, al netto dei prezzi dei servizi pubblici del 5,6%. Dal 2022 al 2025: +7,8% in euro, cioè tra -0,9% e +0,6% al netto dei prezzi."
+    tipo: stima
+    fonte: "Calcolo GovernAI su Ragioneria generale dello Stato e Eurostat (prezzi al consumo armonizzati; deflatore dei consumi individuali delle amministrazioni pubbliche)"
+    link: https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Attivit--i/Spesa-soci/Attivit-monitoraggio-RGS/2026/IMDSS-RS2026.pdf
+  - testo: "Il finanziamento ordinario, cioè i soldi che lo Stato assegna al Servizio sanitario, è passato da 114,5 miliardi nel 2019 a 136,5 nel 2025: dal 6,4% al 6,0% del PIL rivisto dall'ISTAT a settembre 2026 (6,3% e 6,0% nella tabella della Ragioneria, calcolata sul PIL di aprile 2026)."
+    fonte: "Ragioneria generale dello Stato, rapporto n. 13, tabella 1.1; quota 2019 ricalcolata da GovernAI sul PIL rivisto (Eurostat)"
+    link: https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Attivit--i/Spesa-soci/Attivit-monitoraggio-RGS/2026/IMDSS-RS2026.pdf
+  - testo: "In euro il finanziamento ordinario è cresciuto del 19,3% tra il 2019 e il 2025: al netto dei prezzi al consumo è circa l'1% in meno, al netto dei prezzi dei servizi pubblici circa il 2% in più."
+    tipo: stima
+    fonte: "Calcolo GovernAI su Ragioneria generale dello Stato (tabella 1.1) e Eurostat"
+    link: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?geo=IT&unit=INX_A_AVG&coicop=CP00&sinceTimePeriod=2019
+  - testo: "Con il disegno di legge di bilancio 2027 il finanziamento sale da 142,9 miliardi nel 2026 a 146,3 nel 2027 (+2,4%), ma rispetto al PIL scende dal 6,1% del 2027 al 5,8% del 2029, mentre la spesa resta al 6,4%. Quasi il 40% delle risorse per la sanità va a una Carta da 300 euro per anziani con pensioni basse (1,645 miliardi nel 2027), spendibile soprattutto nel privato."
+    fonte: "Ufficio parlamentare di bilancio, comunicato sull'audizione sul disegno di legge di bilancio 2027 (12 novembre 2026)"
+    link: https://www.upbilancio.it/wp-content/uploads/2026/11/CS_Audizione-DDLB-2027.pdf
+  - testo: "Il calo rispetto al PIL viene da lontano: la spesa pubblica per la sanità è scesa dal 6,6% del PIL nel 2012 al 6,3% nel 2019, è salita al 7,3% nel 2020 con la pandemia ed è tornata al 6,3% nel 2024 (dati precedenti la revisione del PIL). I dipendenti del Servizio sanitario sono diminuiti di circa 46.500 tra il 2009 e il 2017 e aumentati di 64.800 tra il 2018 e il 2024."
+    fonte: "Ufficio parlamentare di bilancio, Focus tematico n. 3 del 31 marzo 2026, «Pubblico e privato in sanità»"
+    link: https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf
+  - testo: "Confronto europeo: nel 2024 la spesa sanitaria pubblica è il 6,2% del PIL in Italia e l'8,2% nell'insieme dell'Unione europea; Germania 10,5%, Francia 9,4%, Spagna 6,7%."
+    fonte: "Eurostat, conti della sanità per regime di finanziamento (hlth_sha11_hf), aggiornamento del 4 novembre 2026"
+    link: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hf?geo=IT&geo=EU27_2020&geo=DE&geo=FR&geo=ES&unit=PC_GDP&icha11_hf=HF1&sinceTimePeriod=2019
+  - testo: "Nei dati OCSE l'Italia è al 6,2% del PIL nel 2025 (dato provvisorio), contro una media semplice del 7,1% nei 38 paesi OCSE e nei 22 paesi OCSE dell'Unione europea: ultima nel G7."
+    fonte: "OCSE, Health expenditure and financing (System of Health Accounts), dati scaricati il 9 dicembre 2026; medie calcolate da GovernAI"
+    link: "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,/.A.EXP_HEALTH.PT_B1GQ......._Z.?startPeriod=2023&dimensionAtObservation=AllDimensions"
+  - testo: "Nel 2025 la spesa sanitaria totale è 190,1 miliardi (8,4% del PIL): 140,8 pubblici (74,1%), 42,4 pagati direttamente dalle famiglie e 7,0 da assicurazioni, fondi e altri regimi volontari. Le spese private registrate dal Sistema tessera sanitaria sono 46,4 miliardi nel 2024 e 49,2 nel 2025."
+    fonte: "ISTAT, audizione del 7 luglio 2026 alla Commissione Affari sociali; Ragioneria generale dello Stato, rapporto n. 13, capitolo 4"
+    link: https://www.istat.it/wp-content/uploads/2026/07/Istat-Audizione-Commissione-Affari-Sociali_07-luglio-2026.pdf
+  - testo: "In Italia le famiglie pagano di tasca propria il 23,6% della spesa sanitaria totale, contro meno del 15% nell'Unione europea (2023)."
+    fonte: "Ufficio parlamentare di bilancio, Focus tematico n. 3 del 31 marzo 2026, su dati Eurostat e OCSE"
+    link: https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf
+  - testo: "Nel 2024 il 9,9% delle persone ha rinunciato ad almeno una visita o a un esame di cui aveva bisogno: erano il 6,4% nel 2019. I motivi principali sono le liste d'attesa e il costo."
+    fonte: "ISTAT, audizione del 7 luglio 2026 alla Commissione Affari sociali"
+    link: https://www.istat.it/wp-content/uploads/2026/07/Istat-Audizione-Commissione-Affari-Sociali_07-luglio-2026.pdf
+  - testo: "Avere più soldi non basta: a fine 2025, su 1.715 case della comunità programmate, 781 avevano almeno un servizio attivo e solo 66 tutti i servizi obbligatori con medici e infermieri. Nel bilancio del Ministero della salute la quota di fondi effettivamente pagata per la tutela della salute è scesa dal 45,3% al 39,6%."
+    fonte: "Corte dei conti, Relazione sul rendiconto generale dello Stato 2025, sintesi (24 giugno 2026), che riporta il monitoraggio Agenas"
+    link: https://www.corteconti.it/Download?id=081b4029-ada4-401b-9464-50718af50cdf
+manca:
+  - "L'anno di partenza: rispetto al 2020-2021, con le spese per il Covid, c'è un calo; rispetto al 2019 la quota sul PIL è poco più bassa; rispetto al 2022 la spesa al netto dei prezzi è quasi ferma."
+  - "Euro o euro al netto dell'inflazione: con i prezzi saliti nel 2022-2023 un aumento in euro vale poco."
+  - "Spesa o finanziamento: la spesa effettiva è più alta del fondo assegnato dallo Stato. La differenza crescente pesa sui bilanci delle Regioni."
+  - "Quale governo: la quota sul PIL scendeva già tra il 2012 e il 2019, con governi di colore diverso; il personale è stato ridotto soprattutto tra il 2009 e il 2017."
+  - "Le revisioni dei dati: il PIL è stato rivisto verso l'alto a settembre 2026, e questo abbassa le percentuali senza che sia cambiato un euro di spesa."
+  - "La popolazione invecchia: a parità di spesa i bisogni crescono."
+  - "Chi decide: governo e Parlamento fissano il fondo nazionale, ma la spesa la gestiscono le Regioni."
+punti_di_vista:
+  - chi: Dell'efficienza
+    testo: "Conta come si spende più di quanto: finanziare le strutture sui risultati e sui costi standard, collaborare con il privato accreditato e i fondi integrativi."
+  - chi: Sociale, keynesiano
+    testo: "La sanità pubblica va riportata almeno alla media europea in rapporto al PIL, con un piano di assunzioni e stipendi; la spesa privata che cresce è un segno di disuguaglianza."
+  - chi: Istituzionale
+    testo: "Servono regole stabili: un finanziamento minimo fissato per più anni, dati pubblici su spesa e liste d'attesa per Regione, poteri sostitutivi verso le Regioni che non garantiscono i livelli essenziali."
+valori: [BEN, EQU, RIS]
+proposte: [06-C1, 06-C2, 06-C12]
+domande:
+  - "Quando senti «record» o «taglio», chiediti: in euro, al netto dei prezzi o in rapporto al PIL? E rispetto a quale anno?"
+da_verificare:
+  - "Il dato OCSE del 2025 è provvisorio per l'Italia e stimato per Stati Uniti e Giappone; anche il dato Eurostat 2025 dell'Italia (6,2%) è provvisorio."
+  - "Spesa 2019-2024 dopo la revisione dei conti ISTAT del 22 settembre 2026: gli importi in euro sono quelli della Ragioneria (conti di aprile 2026) e non sono stati ricontrollati sulla banca dati ISTAT; le quote sul PIL rivisto sono un nostro calcolo."
+  - "La previsione per il 2025 fatta nell'autunno 2025 («circa 144 miliardi») è letta solo sulla stampa: la Ragioneria conferma che il consuntivo è più basso, non la cifra. Per questo la cifra è stata tolta dai fatti."
+  - "Legge di bilancio 2027: i numeri vengono dal comunicato dell'Ufficio parlamentare di bilancio sul disegno di legge. Il testo finale approvato dal Parlamento e pubblicato in Gazzetta Ufficiale è da controllare."
+  - "Il Documento di finanza pubblica di aprile 2026 (148,5 miliardi previsti per il 2026) non è stato riletto sull'originale: è sostituito dal documento di ottobre."
+  - "Manca un indice ufficiale dei prezzi specifico della sanità (contratti, farmaci, energia): con un indice diverso la crescita al netto dei prezzi può cambiare."
+fonti:
+  - [https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf, "Ufficio parlamentare di bilancio, Focus sulla sanità 3/2026"]
+  - [https://www.upbilancio.it/wp-content/uploads/2026/11/CS_Audizione-DDLB-2027.pdf, "Ufficio parlamentare di bilancio, comunicato sull'audizione sul disegno di legge di bilancio 2027"]
+  - [https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/IndiceETesti/244/002/INTERO.pdf, "Documento programmatico di finanza pubblica 2026 (Camera, Doc. CCXLIV n. 2)"]
+  - [https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Attivit--i/Spesa-soci/Attivit-monitoraggio-RGS/2026/IMDSS-RS2026.pdf, "Ragioneria generale dello Stato, Il monitoraggio della spesa sanitaria, rapporto n. 13"]
+  - [https://www.istat.it/wp-content/uploads/2026/07/Istat-Audizione-Commissione-Affari-Sociali_07-luglio-2026.pdf, "ISTAT, audizione del 7 luglio 2026"]
+  - ["https://www.corteconti.it/Download?id=081b4029-ada4-401b-9464-50718af50cdf", "Corte dei conti, Relazione sul rendiconto 2025, sintesi"]
+  - ["https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hf?geo=IT&geo=EU27_2020&geo=DE&geo=FR&geo=ES&unit=PC_GDP&icha11_hf=HF1&sinceTimePeriod=2019", "Eurostat, spesa sanitaria pubblica in % del PIL"]
+  - ["https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=IT&unit=CP_MEUR&na_item=B1GQ&sinceTimePeriod=2012", "Eurostat, PIL dell'Italia a prezzi correnti"]
+  - ["https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,/.A.EXP_HEALTH.PT_B1GQ......._Z.?startPeriod=2023&dimensionAtObservation=AllDimensions", "OCSE, conti della sanità (dati scaricabili)"]
+  - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo1.md, "La nostra ricerca completa"]
+correzioni:
+  - "7 dic 2026: spesa 2019-2023 verificata sulla Ragioneria (2019: 114,9 miliardi, non circa 116); corretto l'aumento al netto dell'inflazione (+2,2% o +5,6%, non +1,5%); confermati i dati OCSE e precisata la spesa privata."
+  - "9 dic 2026: riaperte tutte le fonti. Il Focus dell'Ufficio parlamentare di bilancio non è cambiato. Aggiornati i dati con i documenti usciti dopo: il PIL rivisto dall'ISTAT porta la quota 2025 dal 6,3% al 6,2% (e il 2024 dal 6,3% al 6,2%, il 2020 dal 7,3% al 7,4%); le previsioni sono quelle di ottobre 2026 (148,8 miliardi nel 2026, non 148,5; 6,3% dal 2027, non 6,4%). Aggiunti il finanziamento ordinario, il disegno di legge di bilancio 2027, il confronto Eurostat, la rinuncia alle cure e il periodo 2012-2019. Le fonti di stampa sono sostituite dai documenti originali. Giudizio confermato."
+
+# solo nella bozza
+motivo: "Fonte cambiata: la sentinella segnala il Focus n. 3/2026 dell'Ufficio parlamentare di bilancio. Alla riapertura il file ha data di ultima modifica 31 marzo 2026 e lo stesso contenuto del Focus pubblicato quel giorno: il cambiamento sembra solo tecnico (forma dell'etichetta ETag restituita dal sito). Nel frattempo però sono usciti dati più recenti: revisione ISTAT del PIL (22 settembre 2026), Documento programmatico di finanza pubblica (ottobre 2026), audizione dell'Ufficio parlamentare di bilancio sul disegno di legge di bilancio 2027 (12 novembre 2026)."
+controllo:
+  esito: concorda_con_correzioni
+  note: >-
+    Secondo revisore, 9 dic 2026. Riaperti tutti i link: i sei PDF (Ragioneria, Documento programmatico, due
+    documenti dell'Ufficio parlamentare di bilancio, ISTAT, Corte dei conti) letti con PyMuPDF, le tre serie
+    Eurostat e il file OCSE riscaricati; nessuna fonte inaccessibile. Numeri e date coincidono con le fonti:
+    tabella 1.1 della Ragioneria (spesa, finanziamento, quote sul PIL di aprile), tavole II.1.1A e B (141.539,
+    148.836, 151.668, 160.035 milioni; 6,2-6,4-6,3-6,3%), comunicato del 12 novembre, Focus del 31 marzo,
+    audizione ISTAT del 7 luglio, sintesi della Corte dei conti, Eurostat (aggiornamento 4 novembre) e OCSE
+    (media semplice 7,1 su 38 paesi e sui 22 dell'Unione, Italia ultima nel G7: ricalcolate). Quote 2019-2024
+    ricalcolate sul PIL Eurostat aggiornato il 7 dicembre 2026 (2025 uguale al PIL del Documento programmatico:
+    2.265.002 milioni): 6,38 - 7,35 - 6,98 - 6,57 - 6,16 - 6,25, cioè i valori della tabella; la scelta è
+    dichiarata con chiarezza in tabella_fonte, manca, da_verificare e correzioni. Ricalcolate anche le stime al
+    netto dei prezzi (indice armonizzato 103,2-124,3; deflatore dei consumi individuali pubblici
+    102,951-120,099): confermate. Correzioni fatte: 1) finanziamento ordinario 2019 dal 6,3% al 6,4% del PIL,
+    perché il 6,3% era la quota sul PIL non rivisto mentre il resto della scheda usa il PIL rivisto
+    (114.474/1.800.282 = 6,36%); ora il fatto riporta entrambi i valori e la fonte dichiara il ricalcolo;
+    2) aumento della spesa 2019-2025 da +23,2% a +23,1% (141.539/114.936 = +23,15%; il 23,2 veniva dai miliardi
+    arrotondati). Punti aperti, non corretti: a) il 7,4% del 2020 regge per un soffio (7,351%): una minima
+    revisione lo riporta a 7,3%; b) il 2027 compare al 6,3% (tabella, leggi invariate) e al 6,4% (Ufficio
+    parlamentare di bilancio, dopo la manovra): è coerente ma il lettore può confondersi; c) nel fatto «Chi
+    decide» la fonte indicata (tabella 1.1) non è il punto del rapporto che descrive chi fissa il finanziamento
+    (è il testo del capitolo 1); d) il Focus dà il 2019 al 6,3% e la tabella al 6,4%: aggregati e PIL diversi,
+    già segnalato nel testo; e) Eurostat e OCSE contano come pubblica anche l'assicurazione obbligatoria;
+    f) il PIL rivisto è letto su Eurostat, non sulla banca dati ISTAT. Metodo: giudizio «fuorviante» coerente
+    con la scala (fatto reale: quota sul PIL in calo e spesa reale quasi ferma; conclusione sbagliata: non c'è
+    taglio in euro e il calo comincia nel 2012 con governi diversi); chi decide è detto; nessun nome di persona;
+    tre punti di vista; i dati senza fonte primaria sono in da_verificare e non reggono il giudizio; nessuna
+    frase copiata oltre 15 parole.

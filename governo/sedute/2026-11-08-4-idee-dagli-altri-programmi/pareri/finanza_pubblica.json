@@ -1,0 +1,100 @@
+{
+  "esperto": "finanza_pubblica",
+  "sintesi": "Risposta alla domanda: nessuna idea degli altri programmi che comporti spesa netta può essere adottata oggi senza togliere qualcosa dal programma, perché le risorse generali sono impegnate per intero (spesa 13,94 mld contro gettito minimo 13,94 mld), il margine sul tetto UE di spesa netta è zero (circa -2,4 mld contando la deviazione cumulata) e sono attive le allerte su spread (+37,5 pb in un mese) e debito (139,9% del PIL nel secondo trimestre 2026). Si possono adottare subito le idee regolatorie o a costo zero (conto unico crediti-debiti con salvaguardie, accordo preventivo per le piccole imprese, fondi alle ferrovie in base alla spesa effettiva, documento con la tariffa della prestazione); vanno solo studiate, con microsimulazione, quelle che spostano gettito (IRPEF continua, tassazione negativa, catasto); vanno scartate come coperture di spesa permanente le entrate temporanee (contributo del settore finanziario) e le soglie di spesa indicizzate in automatico (fondo sanitario), che irrigidiscono la spesa netta proprio quando l'inflazione è al 5,6%. Le riscritture di 02-C1 e 02-C3 devono eliminare il doppio conteggio con le norme vigenti, già comprese nei conti tendenziali; 04-P3 va rifatta come risorsa aggiuntiva ex art. 119, quinto comma, con tetto nominale in euro, non come indicizzazione automatica della compartecipazione. Sui rilievi costituzionali, la forma «limite massimo di spesa condizionato, con copertura nella stessa legge» è anche la soluzione corretta per l'art. 17 della L. 196/2009 e non costa nulla; l'esclusione degli elementi strutturali dell'IRPEF da 01-P2 riduce però la base su cui poggiano le coperture SPESE_FISCALI e va quantificata prima di contare quel gettito.",
+  "pareri": [
+    {
+      "tema": "Spazio di bilancio per adottare idee di altri programmi",
+      "parere": "Lo spazio è nullo. Ogni idea con costo va coperta con una misura discrezionale di entrata o con un taglio di spesa scritti nella stessa legge, oppure sostituisce una misura già adottata. Con le allerte spread_in_salita e debito_in_salita attive, la regola del cruscotto è: nessuna nuova spesa permanente finché non rientrano. Inoltre due fondi sono già sbilanciati (RIALLOCAZIONE e RIORDINO_BONUS), quindi prima di aggiungere spesa su quei fondi va chiuso il mandato M012. L'ordine tecnico che suggerisco per le idee esterne è: (1) regolatorie a costo zero, adottabili; (2) a costo limitato e pilota, solo in sostituzione; (3) riforme di sistema a parità di gettito, solo dopo microsimulazione ufficiale. La scelta di quali misure cedere per fare posto è politica e resta al Consiglio.",
+      "evidenze": [
+        {"fonte": "GovernAI, ordine del giorno della seduta, sezione 2 e 3 (motore, 2026)", "dato": "Risorse generali: spesa 13,94 mld, gettito minimo delle coperture attivate 13,94 mld; fondo RIALLOCAZIONE spesa 5,93 contro capienza 3,42; RIORDINO_BONUS spesa 1,09 contro 0,31"},
+        {"fonte": "UPB, Audizione sul DPFP 2026, 12/10/2026 (ripresa in dati/verifiche/00_vincolo_bilancio.md)", "dato": "Margini del percorso di spesa netta «utilizzati per intero»; deviazione cumulata 0,1% del PIL, circa 2,4 mld; aggiustamento di 0,45-0,75 punti di PIL l'anno dal 2029"},
+        {"fonte": "Raccomandazione del Consiglio UE del 21/1/2025 sul PSB; MEF, DPB 2027, Tab. III.1-1", "dato": "Tetto di crescita della spesa netta 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029; programmato al netto della clausola nazionale uguale al tetto in ogni anno"},
+        {"fonte": "Cruscotto GovernAI, contesto.json (dati 2026)", "dato": "Spread 126,4 pb a ottobre 2026 (+37,5 nel mese); rendimento decennale 4,68%; debito 139,9% del PIL nel secondo trimestre 2026 (+1,3); interessi 3,8% del PIL nel 2025; saldo -3,1% del PIL nel 2025"}
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "L'audizione UPB sul DDL di bilancio 2027 e le stime a politiche invariate non risultano nei documenti del contesto: il margine potrebbe essere anche più negativo. Il gettito effettivo dei fondi SAD, SPESE_FISCALI e RIALLOCAZIONE non è ancora certificato dalla Ragioneria (mandati M002, M011, M012 aperti). Non so se le allerte su spread e debito rientreranno nei prossimi mesi."
+    },
+    {
+      "tema": "Entrate temporanee e maggior gettito non discrezionale come copertura (contributo del settore finanziario, giochi, recupero di evasione)",
+      "parere": "Il contributo temporaneo del settore finanziario è una misura discrezionale di entrata e quindi vale sul tetto di spesa netta, ma solo per gli anni in cui è in vigore (nel DDL 2027: 2027-2028). Usarlo per spesa permanente crea un buco dal 2029, l'anno in cui l'UPB chiede già un aggiustamento aggiuntivo. Può finanziare solo spese una tantum o la riserva per il deficit; in quella forma è compatibile con la regola del programma. Una parte della misura del Governo (rinvio delle deduzioni DTA) è un anticipo di cassa che si restituisce negli anni successivi: non è gettito netto. L'aumento del prelievo sui giochi è un'entrata discrezionale permanente ma con base che si restringe e incidenza regressiva: la valutazione distributiva è di competenza del Consiglio. Confermo la regola vigente: recupero di evasione e maggior gettito da inflazione non sono coperture.",
+      "evidenze": [
+        {"fonte": "MEF, DPB 2027, Tab. I.6-1 e Relazione illustrativa A.C. 3174 (ripresi in dati/verifiche/00_vincolo_bilancio.md e benchmark/programmi/fisco_conti.md)", "dato": "Coperture 2027 dal settore finanziario circa 5,0 mld: addizionale IRES banche dal 3,5% al 6,5% e addizionale del 3% per le assicurazioni solo 2027-2028, più rinvio delle deduzioni DTA; giochi 0,7 mld"},
+        {"fonte": "Regolamento (UE) 2024/1263, definizione di spesa netta (come descritta in dati/verifiche/00_vincolo_bilancio.md)", "dato": "La spesa netta si calcola al netto delle misure discrezionali di entrata; il maggior gettito da adempimento spontaneo di norma non crea spazio sotto il tetto"},
+        {"fonte": "UPB, Audizione sul DPFP 2026, 12/10/2026", "dato": "Dal 2029 serve un aggiustamento di 0,45-0,75 punti di PIL l'anno; debito al 137,7% nel 2029"}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "L'incidenza effettiva del contributo (quanto viene traslato su clienti e credito) non è stimata: servono dati Banca d'Italia, da verificare. Non è chiaro come la Commissione classificherà la misura (una tantum o discrezionale ordinaria): se una tantum, non vale sul tetto. Sul gettito dei giochi la letteratura è divisa sull'elasticità della raccolta legale e sullo spostamento verso il gioco illegale."
+    },
+    {
+      "tema": "04-P3 dopo il d.lgs. 147/2026: effetto sui conti delle due strade conformi",
+      "parere": "Le due riformulazioni indicate dal controllo costituzionale non sono equivalenti per i conti. La strada (a), indicizzare l'aliquota di compartecipazione IRPEF all'IPCA, crea un onere permanente e automatico per il bilancio dello Stato: è minor gettito erariale ceduto alle Regioni che cresce con i prezzi, senza tetto se non lo si scrive, e sottrae quella quota alla manovrabilità futura. Con l'inflazione al 5,6% su una base di 5.259,6 mln, un solo anno di piena indicizzazione vale circa 0,29 mld (calcolo mio: 5.259,6 x 5,6%), e si cumula. La strada (b), fondo sperimentale ex art. 119, quinto comma, per le Regioni che aderiscono, è spesa a termine, con limite in euro e valutabile: è l'unica coerente con la variante PILOTA adottata (0,62 mld) e con l'allerta che vieta nuova spesa permanente. Raccomando sul piano tecnico la (b), con il tetto nominale annuo già deciso (0,36 / 0,51 / 0,62 mld) scritto come limite massimo di spesa. Segnalo inoltre un punto nuovo: la compartecipazione IRPEF ha una dinamica propria (cresce con il gettito IRPEF, anche per drenaggio fiscale), quindi il bisogno di indicizzazione va ricalcolato rispetto al vecchio fondo fisso.",
+      "evidenze": [
+        {"fonte": "costituzione/esami/governai_conti_2027_2029.md (verifica su Normattiva dell'art. 33 del d.lgs. 147/2026)", "dato": "Fondo TPL dell'art. 16-bis d.l. 95/2012, 5.259,6 mln annui, soppresso dal 2027 e sostituito da compartecipazione regionale IRPEF con aliquota fissata da DPCM d'intesa entro il 31/12/2026; il DDL di bilancio 2027 registra -5 mld sul programma 13.6"},
+        {"fonte": "Verbale del Consiglio 2026-11-08 (decisione su 04-P3 PILOTA) e contesto.json", "dato": "Tetto nominale annuo 0,36 / 0,51 / 0,62 mld; costo PILOTA 0,62 mld; fondo TARIFFE con spesa 0,70 e capienza non indicata"},
+        {"fonte": "Cruscotto GovernAI (Eurostat HICP, novembre 2026, dato provvisorio)", "dato": "Inflazione 5,6% annua"}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "L'aliquota di compartecipazione non è ancora nota (DPCM atteso entro il 31/12/2026) e non so se il decreto prevede già una clausola di adeguamento o di salvaguardia per le Regioni con base IRPEF debole. La copertura del fondo TARIFFE non ha capienza indicata nel contesto: va chiarita con la stima M005. La distribuzione territoriale del gettito IRPEF rispetto al vecchio riparto del fondo è da verificare."
+    },
+    {
+      "tema": "Coperture «a gradini» e spese fiscali a scadenza: come rispondere ai rilievi su art. 81 e artt. 53 e 76",
+      "parere": "Sul rilievo dell'art. 81 la risposta tecnicamente corretta coincide con la riformulazione proposta dal controllo: la legge autorizza il limite massimo di spesa (variante PIENA), con la norma di entrata nella stessa legge, e subordina la quota sopra l'ESSENZIALE all'accertamento con decreto MEF delle maggiori entrate; se l'accertamento è inferiore il limite si riduce in proporzione. Tre avvertenze di finanza pubblica: (1) nei saldi e nelle relazioni tecniche va contata la PIENA con la sua copertura per intero e per anno, altrimenti la quota condizionata resta scoperta; (2) i tetti di spesa funzionano solo per spese rimodulabili (fondi, trasferimenti a domanda chiusa), non per diritti soggettivi, dove servono il monitoraggio e la procedura dell'art. 17, commi 12 e seguenti, della L. 196/2009; (3) le coperture che dipendono dal DDL 2027 (RB03 per 02-C2) non sono contestuali e vanno sostituite o scritte come emendamento a quel DDL. Su 01-P2, escludere dalla cessazione automatica le detrazioni per lavoro e pensione, i carichi di famiglia e la deduzione dei contributi obbligatori è corretto anche contabilmente (non sono agevolazioni), ma restringe molto il perimetro: il gettito contato nel fondo SPESE_FISCALI (6,33 mld di capienza contro 5,10 di spesa) va verificato voce per voce sul perimetro ridotto, insieme alla sovrapposizione con i 7,37 mld di riordino già nel Piano strutturale.",
+      "evidenze": [
+        {"fonte": "L. 196/2009, art. 17 (copertura finanziaria delle leggi, clausole e monitoraggio), come richiamato in costituzione/esami/governai_conti_2027_2029.md", "dato": "Copertura contestuale, quantificata per anno; limite massimo di spesa con accertamento e riduzione proporzionale come forma ammessa"},
+        {"fonte": "MEF, Rapporto annuale sulle spese fiscali 2025 (ripreso in benchmark/programmi/fisco_conti.md)", "dato": "573 spese fiscali erariali per 129,7 mld; 48 regimi sostitutivi per 12,3 mld"},
+        {"fonte": "GovernAI, ordine del giorno, sezione 3 e mandati M011 e M035", "dato": "Fondo SPESE_FISCALI: spesa 5,10 mld, capienza 6,33 mld; riconciliazione con i 7,37 mld di riordino del Piano strutturale ancora da consegnare"}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "La quota dei 129,7 mld che corrisponde a elementi strutturali dell'IRPEF non è nel contesto: da verificare sul Rapporto voce per voce (mandato M035). Non so quante coperture SF del programma ricadano nel perimetro escluso. La capacità della Ragioneria di fare gli accertamenti annuali entro il 31 marzo per tutte le misure condizionate è l'oggetto del mandato M036, ancora aperto."
+    },
+    {
+      "tema": "Riscritture di 02-C1 e 02-C3 e soglie di spesa indicizzate proposte da altri (fondo sanitario)",
+      "parere": "Per 02-C1 e 02-C3 il rischio contabile è il doppio conteggio: gli effetti del DL 62/2026 e della L. 199/2025 sono già nei conti tendenziali, quindi le schede riscritte devono contare solo costi e risultati aggiuntivi rispetto alla norma vigente, e la parte che ripete la legge va a costo zero e senza KPI propri. Per 02-C3, l'adesione automatica alla previdenza complementare ha un costo di minor gettito (deducibilità dei contributi) che dipende dal tasso di adesione: se la L. 199/2025 lo ha già quantificato, la scheda non deve ricontarlo; se 02-C3 allarga la platea, serve una relazione tecnica propria. La copertura con perequazione ridotta dal 2030, anche graduata come chiede il controllo costituzionale, cade fuori dall'orizzonte del Piano e non copre oneri 2027-2029. Sulla soglia minima del fondo sanitario indicizzata all'inflazione: è una regola automatica di spesa che, con il tetto di spesa netta nominale, obbliga a tagli equivalenti altrove ogni anno in cui l'inflazione supera la crescita ammessa; sul piano tecnico è incompatibile con la scelta del programma di non avere aumenti automatici. Quanto finanziare la sanità resta una scelta di valori del Consiglio.",
+      "evidenze": [
+        {"fonte": "benchmark/confronto_programmi.md, sezione «Da correggere nel programma» (GovernAI, 8/11/2026)", "dato": "L'art. 2 di 02-C1 ripete in parte l'art. 7 del DL 62/2026; l'art. 5 di 02-C3 ripete una norma della L. 199/2025, con rischio di doppio conteggio di costi e risultati"},
+        {"fonte": "contesto.json, proposte_per_area", "dato": "02-C1: ESSENZIALE 0,20 mld, PIENA 0,35, ZERO 0; 02-C3: ESSENZIALE 0,35 mld, PIENA 0,6, ZERO 0 (non adottata dal Consiglio)"},
+        {"fonte": "Raccomandazione del Consiglio UE del 21/1/2025 sul PSB; cruscotto GovernAI", "dato": "Crescita ammessa della spesa netta nominale 1,9% nel 2027 e 1,7% nel 2028 contro inflazione al 5,6% a novembre 2026"},
+        {"fonte": "benchmark/confronto_programmi.md (manovra 2027)", "dato": "Il Governo aumenta il fondo sanitario di 2,4 mld nel 2027; le opposizioni chiedono il 7,5-8% del PIL"}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho verificato sul testo delle relazioni tecniche quanto il DL 62/2026 e la L. 199/2025 quantifichino gli oneri delle norme ripetute: da verificare. Il tasso di adesione atteso alla previdenza complementare con l'adesione automatica è incerto (le esperienze estere, come il Regno Unito, mostrano adesioni alte ma con contribuzioni minime; trasferibilità all'Italia da verificare). La durata dell'inflazione al 5,6% è incerta e cambia molto il costo di ogni indicizzazione."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "04-P3",
+      "giudizio": "condizionato",
+      "motivo": "La variante PILOTA resta finanziabile solo se riscritta come risorsa aggiuntiva a termine con limite in euro. L'indicizzazione dell'aliquota di compartecipazione IRPEF sarebbe una spesa permanente e automatica (circa 0,29 mld per ogni anno di inflazione al 5,6% sulla base di 5.259,6 mln, secondo il mio calcolo), vietata dall'allerta spread_in_salita e non coperta.",
+      "condizione": "Fondo sperimentale ex art. 119, quinto comma, Cost., per le sole Regioni aderenti, con limite massimo di spesa annuo 0,36 / 0,51 / 0,62 mld, durata definita, copertura nella stessa legge con capienza certificata (il fondo TARIFFE non ha capienza indicata) e valutazione prima di qualsiasi estensione; nessuna clausola di indicizzazione automatica della compartecipazione."
+    },
+    {
+      "proposta": "01-P2",
+      "giudizio": "condizionato",
+      "motivo": "L'esclusione degli elementi strutturali dell'IRPEF dalla cessazione automatica è corretta e non ha costo diretto, ma riduce il perimetro da cui il programma trae le coperture SPESE_FISCALI (capienza 6,33 mld) e si sovrappone ai 7,37 mld di riordino già contati nel Piano strutturale.",
+      "condizione": "Prima di contare gettito dal fondo SPESE_FISCALI, chiudere M011 e M035 sul perimetro ridotto; la delega resta fuori dalla legge di bilancio e con clausola di neutralità finanziaria (art. 17, comma 2, L. 196/2009); il gettito delle cessazioni non riallocate va al deficit."
+    },
+    {
+      "proposta": "02-C3",
+      "giudizio": "condizionato",
+      "motivo": "L'art. 5 ripete una norma della L. 199/2025 i cui effetti sono già nei tendenziali: contarla di nuovo raddoppia costi e risultati. La copertura con perequazione ridotta dal 2030 non copre oneri 2027-2029 e sta fuori dall'orizzonte del Piano.",
+      "condizione": "Riscrivere l'art. 5 come sola integrazione della norma vigente, con costo e KPI limitati alla parte aggiuntiva e relazione tecnica sul minor gettito da deducibilità; la variante resta ZERO finché non c'è una copertura contestuale entro il 2029; se si usa la perequazione, fasce graduate e relazione INPS sulla perdita cumulata."
+    },
+    {
+      "proposta": "02-C1",
+      "giudizio": "condizionato",
+      "motivo": "L'art. 2 ripete in parte l'art. 7 del DL 62/2026, già in vigore. Il costo della variante ESSENZIALE adottata (0,20 mld) era stimato prima di quella norma e può comprendere oneri già a legislazione vigente.",
+      "condizione": "Riscrivere l'art. 2 come modifica del DL 62/2026 e ricalcolare il costo dell'ESSENZIALE al netto di ciò che il decreto già finanzia; la differenza eventualmente liberata torna alle risorse generali e non si rialloca senza certificazione."
+    },
+    {
+      "proposta": "07-C4",
+      "giudizio": "condizionato",
+      "motivo": "Il recepimento della direttiva (UE) 2024/1260, scaduta il 23/11/2026, è un obbligo e la parte normativa non ha oneri rilevanti; la variante ESSENZIALE costa 0,07 mld e il programma del momento la include, ma le risorse generali sono a margine zero.",
+      "condizione": "Separare nell'atto il recepimento (a invarianza di spesa, con clausola di neutralità) dalla parte di spesa sulla gestione dei beni confiscati; quest'ultima entra solo con copertura indicata per capitolo nella stessa legge. Le entrate da confisca non si contano come copertura: sono incerte e non discrezionali."
+    }
+  ],
+  "previsioni_contesto": [
+    {"indicatore": "interessi", "condizione": ">", "soglia": 3.9, "periodo": "2026", "probabilita": 0.85},
+    {"indicatore": "spread", "condizione": ">", "soglia": 100.0, "periodo": "2026-12", "probabilita": 0.8},
+    {"indicatore": "debito_trimestrale", "condizione": "<", "soglia": 139.9, "periodo": "2026-Q3", "probabilita": 0.65}
+  ]
+}
