@@ -1,12 +1,11 @@
 {
  "seduta": "2026-11-08-2-servizi-che-rendono",
- "verificata": "2026-12-08",
- "eta_giorni": 30,
+ "verificata": "2026-12-09",
+ "eta_giorni": 31,
  "esito": "da riesaminare",
  "motivi": [
   "le regole del sistema sono cambiate dalla seduta (vedi catena di integrità)"
  ],
  "note": [],
- "titolo": "Servizi che rendono: dove investire ogni euro liberato",
- "riesame_accodato": "2026-12-08-riesame-2026-11-08-2-servizi-che-rendono.md"
+ "titolo": "Servizi che rendono: dove investire ogni euro liberato"
 }

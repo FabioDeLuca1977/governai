@@ -18,7 +18,7 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `tasse-piu-alte`: fonte cambiata, fonti cambiate: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en (scadenza 2027-03-07)
 - `superbonus`: fonte cambiata, fonti cambiate: https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)
 
-## Bozze in attesa di approvazione (9)
+## Bozze in attesa di approvazione (11)
 
 - `atreju-101-miliardi-evasione`: ««101 miliardi frutto della lotta all'evasione» in quattro anni» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-albania-800-milioni`: ««In Albania il governo ha buttato 800 milioni di soldi pubblici»» (2026-12-08, controllo: concorda_con_correzioni)
@@ -28,10 +28,14 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `atreju-sbarchi-rimpatri`: ««Sbarchi ridotti del 70%, rimpatri quasi raddoppiati»» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-tasse-diminuite`: ««Le tasse le abbiamo diminuite per tutti»: e «una maggiore pressione fiscale non significa un aumento delle tasse»» (2026-12-08, controllo: concorda_con_correzioni)
 - `giovani-svogliati`: «Le nuove generazioni sono svogliate, ed è per questo che l'Italia va così» (2026-12-08, controllo: concorda_con_correzioni)
+- `sanita-tagliata`: «Il governo ha tagliato la sanità» (2026-12-09, controllo: concorda_con_correzioni)
 - `superbonus`: «Il Superbonus ha fatto crescere l'Italia» / «Il Superbonus ha rovinato i conti pubblici» (2026-12-08, controllo: concorda_con_correzioni)
+- `tasse-piu-alte`: «In Italia le tasse sono le più alte d'Europa» (2026-12-09, controllo: concorda_con_correzioni)
 
 ## Verificate di recente da altri (possibili candidate, da scegliere per diffusione e rilevanza pubblica)
 
+- 2026-12-09 · Open Fact-checking · La foto dei prigionieri ucraini pieni di tatuaggi nazisti è generata con l’IA — https://www.open.online/2026/12/09/prigionieri-ucraini-tatuaggi-nazisti-foto-ia-fact-check/
+- 2026-12-09 · Open Fact-checking · Nessun divieto della parola “Natale” nei mercatini di Londra — https://www.open.online/2026/12/09/natale-londra-video-gb-news-mercatino-fact-check/
 - 2026-12-09 · Open Fact-checking · Il falso grafico sui “mercenari Ue” morti per l’Ucraina — https://www.open.online/2026/12/09/grafico-bbc-statista-mercenari-ue-morti-ucraina-fact-check/
 - 2026-12-09 · Open Fact-checking · Il falso post Truth di Donald Trump sull’11 settembre — https://www.open.online/2026/12/09/trump-post-file-11-settembre-truth-social-fact-check/
 - 2026-12-04 · Open Fact-checking · La foto della cantante iraniana Parastoo Ahmadi con la schiena frustata è modificata con l’IA — https://www.open.online/2026/12/04/parastoo-ahmadi-foto-schiena-modificata-ia-fact-check/
@@ -43,6 +47,4 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - 2026-11-30 · Open Fact-checking · Il video del crollo del Burj Khalifa a Dubai è generato con l’IA — https://www.open.online/2026/11/30/burj-khalifa-crollo-dubai-video-fact-check/
 - 2026-11-30 · Open Fact-checking · La falsa narrazione sulla famiglia Rockefeller contro l’argento colloidale — https://www.open.online/2026/11/30/argento-colloidale-bando-rockefeller-fact-check/
 - 2026-11-30 · Open Fact-checking · Un brevetto sull’optogenetica non dimostra il controllo del cervello a distanza — https://www.open.online/2026/11/30/brevetto-optogenetica-controllo-cervello-distanza-fact-check/
-- 2026-11-30 · Open Fact-checking · No, Hulk Hogan non stava per smascherare una «industria dell’adrenocromo» a Hollywood prima di morire — https://www.open.online/2026/11/30/hulk-hogan-industria-adrenocromo-hollywood-fact-check/
-- 2026-11-30 · Open Fact-checking · Questo studio non dimostra la presenza di nanobot auto-assemblanti nei vaccini Covid — https://www.open.online/2026/11/30/studio-nanobot-vaccini-mrna-ijvtpr-fact-check/
 - 2026-11-24 · IDMO, Osservatorio italiano sui media digitali · Chi racconta l’intelligenza artificiale? Robot, potere e un dibattito guidato dall’industria — https://www.idmo.it/2026/11/24/chi-racconta-lintelligenza-artificiale-robot-potere-e-un-dibattito-guidato-dallindustria/

@@ -1,14 +1,25 @@
-# Bollettino GovernAI — 2026-12-08
+# Bollettino GovernAI — 2026-12-09
 
-*Generato automaticamente da `sistema/pipeline.py` alle 18:19. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 20:49. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: irt_lt_mcby_m, rail_pa_total, rd_e_gerdfund, rd_e_gerdtot, sts_inpr_m
-- File ufficiali aggiornati: 5
-- Serie cambiate e archiviate in `dati/storico/`: 00c_debito_trimestrale, 00c_disoccupazione_mensile, 00c_fiducia_consumatori, 00c_inflazione_annua, 00c_pil_trimestrale, 00c_produzione_industriale, 04c_tassi_mutui, 04h_cifre_trascritte, 04h_incrocio_puntualita, 04h_investimenti_ferrovia_strada_it, 04h_investimenti_trasporti_ue, 04h_passeggeri_treno_ue, 04h_ponte_spostamento_fondi, 04h_puntualita_rfi, 05_controllo_documenti, 05_riepilogo_verifiche, 05_rs_gerd_finanziata_pa, 05_rs_gerd_settore, 10e_addizionali_capoluoghi, 10e_assegno_unico_2026, 10e_costo_rifiuti_capoluoghi, 10e_imu_capoluoghi, 10e_irap_regioni_2026, 10e_ocse_taxing_wages, 10e_premio_rcauto_province, 10e_rcauto_province
-- Documenti nuovi sulle pagine osservate: 0
+- Dataset Eurostat aggiornati: ilc_iw01, ilc_iw05, ilc_iw07, ilc_iw15, ilc_li45, ilc_lvho05a, ilc_lvho05b, ilc_lvho05c, ilc_lvho05q, ilc_lvho07a, ilc_lvho07b, ilc_lvho07c, ilc_lvho07d, ilc_lvho15, ilc_lvho25, ilc_lvho50a, ilc_mdho06a, migr_eiord, migr_eirtn, sts_inpr_m
+- File ufficiali aggiornati: 10
+- Serie cambiate e archiviate in `dati/storico/`: 04h_cifre_trascritte, 06c_detrazione_sanitaria_fasce, 07_ordini_allontanamento_eurostat, 07_rimpatri_eurostat, 10f_bollo_auto_regioni_2026, bm_04_sovraccarico_abitativo
+- Documenti nuovi sulle pagine osservate: 10
+  - ISTAT - Home e comunicati: https://www.istat.it/bando-di-gara/cig-bd74203d05-servizi-congressuali-integrati-per-la-realizzazione-della-xvi-conferenza-nazionale-di-statistica/
+  - ISTAT - Home e comunicati: https://www.istat.it/documenti/newsletter/
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=86e852a4-a825-4ad6-88a2-b9cb87e688f8
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=8e649bb6-7e9d-49c3-ba5c-62abfc6e0bdd
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=9021b8fb-f983-47cb-89a7-5d02fe5878b2
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=f4969f6d-9d3c-4b5f-8c13-a4487c0c7fab
+  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/07/26G00245/sg
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-09&numeroGazzetta=141
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/corte_costituzionale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-09&numeroGazzetta=49
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-09&numeroGazzetta=286
+- Problemi: 04_infrastrutture.py ERRORE: ModuleNotFoundError: No module named 'pymupdf'; 04b_casa_territori.py ERRORE: ModuleNotFoundError: No module named 'pymupdf'; 07c_giustizia_accesso.py ERRORE: requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='bdap-opendata.rgs.mef.gov.it', port=443): Max retries exceeded with url: /SpodCkanApi/api/3/action/package_search?q=rendiconto%20pubblicat
 
 ## 2. Cruscotto
 
@@ -74,19 +85,33 @@ Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-Nessuna revisione necessaria.
+**10 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/bando-di-gara/cig-bd74203d05-servizi-congressuali-integrati-per-la-realizzazione-della-xvi-conferenza-nazionale-di-statistica/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/documenti/newsletter/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=86e852a4-a825-4ad6-88a2-b9cb87e688f8 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=8e649bb6-7e9d-49c3-ba5c-62abfc6e0bdd → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=9021b8fb-f983-47cb-89a7-5d02fe5878b2 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=f4969f6d-9d3c-4b5f-8c13-a4487c0c7fab → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/07/26G00245/sg → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-09&numeroGazzetta=141 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/corte_costituzionale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-09&numeroGazzetta=49 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-09&numeroGazzetta=286 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 5, file 5, documenti nuovi 0, serie cambiate 26, errori 0
-- doppio controllo: {'confermato': 6, 'non_raggiungibile': 1}; revisioni registrate: 54
+- sentinella: sentinella: mirato; Eurostat aggiornati 20, file 10, documenti nuovi 10, serie cambiate 6, errori 0
+- doppio controllo: {'confermato': 7}; revisioni registrate: 54
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1166 atti, 1166 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- europa: europa: 1122 atti GU L in archivio, 349 negli ultimi 30 giorni; 148 direttive con termine (24 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 26
-- costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 178 previsioni, 0 verificate oggi, 24 verificate in totale
-- verifica sedute: 4 attive, 0 confermate, 4 da riesaminare; riesame accodato: 2026-12-08-riesame-2026-11-08-2-servizi-che-rendono.md
+- legislazione: archivio GU: 1194 atti, 1194 con testo; nuovi 28; testi scaricati 28; richieste 131; errori 0
+- europa: europa: 1138 atti GU L in archivio, 365 negli ultimi 30 giorni; 146 direttive con termine (24 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
+- costituzione: 1 atti con forza di legge esaminati; con segnali alti 1: legge n. 228/2026 (artt. 2, 20, 27, 31)
+- consiglio: 232 previsioni, 0 verificate oggi, 24 verificate in totale
+- verifica sedute: 5 attive, 1 confermate, 4 da riesaminare; riesame accodato: 2026-12-09-riesame-2026-11-08-3-sprechi-che-non-tornano.md
 - controlla.py: avvisi: 0  ->  bilancio.md
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
 - ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
+
+## 6. Nota del livello AI
+
+Livello AI non eseguito: credenziali dell'API di Claude assenti (impostare la variabile d'ambiente ANTHROPIC_API_KEY).

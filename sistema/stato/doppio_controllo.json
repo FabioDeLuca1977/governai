@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-09",
  "indicatori": {
   "inflazione": {
    "registro": {
@@ -25,7 +25,7 @@
     "periodo_fonte": "2026-11",
     "valore_fonte": 5.6,
     "differenza": 0.0,
-    "data": "2026-12-08"
+    "data": "2026-12-09"
    }
   },
   "disoccupazione": {
@@ -150,7 +150,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 6.452,
     "differenza": -0.048,
-    "data": "2026-12-08"
+    "data": "2026-12-09"
    }
   },
   "disoccupazione_giovani": {
@@ -359,7 +359,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 21.806,
     "differenza": 0.006,
-    "data": "2026-12-08"
+    "data": "2026-12-09"
    }
   },
   "rendimento_btp": {
@@ -385,7 +385,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 4.68,
     "differenza": 0.0,
-    "data": "2026-12-08"
+    "data": "2026-12-09"
    }
   },
   "spread": {
@@ -407,9 +407,11 @@
     "ente": "Banca centrale europea",
     "nome": "Differenza tra i rendimenti a lungo termine di Italia e Germania",
     "pagina": "https://data.ecb.europa.eu/data/datasets/IRS",
-    "esito": "non_raggiungibile",
-    "dettaglio": "503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/IRS/M.DE.L.L40.CI.0000.EUR.N.Z?format=csvdata&lastNObservations=36",
-    "data": "2026-12-08"
+    "esito": "confermato",
+    "periodo_fonte": "2026-10",
+    "valore_fonte": 126.4,
+    "differenza": -0.0,
+    "data": "2026-12-09"
    }
   },
   "pil_trimestrale": {
@@ -510,7 +512,7 @@
     "periodo_fonte": "2026-Q3",
     "valore_fonte": 0.068,
     "differenza": -0.032,
-    "data": "2026-12-08"
+    "data": "2026-12-09"
    }
   },
   "debito_trimestrale": {
@@ -644,7 +646,7 @@
     "periodo_fonte": "2026-09",
     "valore_fonte": 94.1,
     "differenza": 0.0,
-    "data": "2026-12-08"
+    "data": "2026-12-09"
    }
   },
   "fiducia_consumatori": {
@@ -772,8 +774,7 @@
   }
  },
  "riepilogo": {
-  "confermato": 6,
-  "non_raggiungibile": 1
+  "confermato": 7
  },
  "revisioni_totali": 54
 }

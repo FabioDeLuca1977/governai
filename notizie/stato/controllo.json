@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-09T12:22",
+ "generato": "2026-12-09T20:51",
  "schede": {
   "vitalizi-meloni": {
    "stato": "aggiornata",
@@ -127,10 +127,26 @@
    "controllo": "concorda_con_correzioni"
   },
   {
+   "id": "sanita-tagliata",
+   "titolo": "Il governo ha tagliato la sanità",
+   "data": "2026-12-09",
+   "motivo": "Fonte cambiata: la sentinella segnala il Focus n. 3/2026 dell'Ufficio parlamentare di bilancio. Alla riapertura il file ha data di ultima modifica 31 marzo 2026 e lo stesso contenuto del Focus pubblicato quel giorno: il cambiamento sembra solo tecnico (forma dell'etichetta ETag restituita dal sito). Nel frattempo però sono usciti dati più recenti: revisione ISTAT del PIL (22 settembre 2026), Documento programmatico di finanza pubblica (ottobre 2026), audizione dell'Ufficio parlamentare di bilancio sul disegno di legge di bilancio 2027 (12 novembre 2026).",
+   "aggiorna": true,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
    "id": "superbonus",
    "titolo": "Il Superbonus ha fatto crescere l'Italia» / «Il Superbonus ha rovinato i conti pubblici",
    "data": "2026-12-08",
    "motivo": "Fonte cambiata: la sentinella segnala i due comunicati dell'Ufficio parlamentare di bilancio (Rapporto 2025 e audizione sul DFP 2026). Alla riapertura i file hanno la stessa data di ultima modifica (11 giugno 2025 e 28 aprile 2026) e lo stesso contenuto: è cambiata solo la forma dell'etichetta tecnica (ETag) restituita dal sito.",
+   "aggiorna": true,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "tasse-piu-alte",
+   "titolo": "In Italia le tasse sono le più alte d'Europa",
+   "data": "2026-12-09",
+   "motivo": "Fonte cambiata: la sentinella segnala la pagina «Data on Taxation Trends» della Commissione europea. Alla riapertura del 9 dicembre 2026 l'edizione è la stessa (dati fino al 2024, estratti a marzo 2026; file creati il 31 marzo 2026) e i numeri usati nella scheda non sono cambiati. È invece cambiato un dato ISTAT: la pressione fiscale 2025 è stata rivista da 43,1% a 42,9% il 22 settembre 2026.",
    "aggiorna": true,
    "controllo": "concorda_con_correzioni"
   }
