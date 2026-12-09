@@ -1421,3 +1421,19 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .tp-elenco .tp-tag{ display:block; width:fit-content; margin-bottom:2px; }
 .tp-lista summary{ cursor:pointer; }
 .tp-domande{ padding-left:1.4em; display:grid; gap:10px; margin-top:12px; }
+
+/* «Chiedi» nell'intestazione: la domanda sul governo di oggi raggiungibile da ogni pagina, anche dal telefono */
+.chiedi{ display:inline-flex; align-items:center; gap:6px; height:44px; padding:0 12px; border:1px solid var(--c-bordo-forte); border-radius:var(--r-m); background:var(--c-superficie); color:var(--c-testo); font-weight:600; text-decoration:none; white-space:nowrap; }
+.chiedi svg{ width:18px; height:18px; color:var(--c-firma); }
+.chiedi:hover{ border-color:var(--c-firma); }
+.chiedi[aria-current="page"]{ border-color:var(--c-accento); box-shadow:inset 0 -3px 0 var(--c-accento); }
+@media (max-width:420px){ .accesso span{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; } .accesso{ min-width:44px; justify-content:center; } .chiedi{ padding:0 10px; } }
+/* risposta in breve per le domande sullo stato di una misura */
+.parere-stato .parere-atto + .parere-atto{ margin-top:16px; padding-top:16px; border-top:1px solid var(--c-bordo); }
+.parere-stato h2{ font:600 var(--t-h3, 20px)/1.3 var(--f-serif); margin:4px 0 8px; }
+.parere-stato h2 a{ color:inherit; }
+.parere-stato .etichetta{ display:flex; align-items:center; gap:6px; }
+.parere-altri{ margin:4px 0 16px; }
+.parere-altri summary{ cursor:pointer; min-height:44px; display:flex; align-items:center; font-weight:600; color:var(--c-testo-2); }
+.parere-altri .parere-chip{ margin-top:4px; }
+@media (max-width:360px){ .servizi{ gap:6px; } .chiedi{ padding:0 8px; gap:4px; } .testata-in{ gap:8px; } }
