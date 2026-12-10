@@ -1,11 +1,10 @@
-# Coda della verifica delle notizie, 2026-12-09
+# Coda della verifica delle notizie, 2026-12-10
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
 
-## Richieste delle persone (5)
+## Richieste delle persone (4)
 
-- `notizie/richieste/2026-12-08-atreju-09-dicembre.md`
 - `notizie/richieste/2026-12-08-atreju-10-dicembre.md`
 - `notizie/richieste/2026-12-08-atreju-11-dicembre.md`
 - `notizie/richieste/2026-12-08-atreju-12-dicembre.md`
@@ -18,11 +17,13 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `tasse-piu-alte`: fonte cambiata, fonti cambiate: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en (scadenza 2027-03-07)
 - `superbonus`: fonte cambiata, fonti cambiate: https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)
 
-## Bozze in attesa di approvazione (11)
+## Bozze in attesa di approvazione (13)
 
 - `atreju-101-miliardi-evasione`: ««101 miliardi frutto della lotta all'evasione» in quattro anni» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-albania-800-milioni`: ««In Albania il governo ha buttato 800 milioni di soldi pubblici»» (2026-12-08, controllo: concorda_con_correzioni)
+- `atreju-cedu-onere-prova`: «La sentenza della Corte europea dei diritti dell'uomo «rivoluziona completamente» l'approccio all'immigrazione: la prova spetta a chi chiede protezione» (2026-12-10, controllo: concorda_con_correzioni)
 - `atreju-crescita-zero-tasse-su`: «Il governo ha portato l'Italia alla crescita zero e la pressione fiscale a livelli record» (2026-12-08, controllo: concorda_con_correzioni)
+- `atreju-flussi-ingressi-contratti`: «Decreti flussi: solo «una percentuale minima» degli ingressi previsti diventa contratto di lavoro e permesso di soggiorno» (2026-12-10, controllo: concorda)
 - `atreju-interessi-14-miliardi`: «Per l'aumento dei tassi pagheremo 14 miliardi in più di interessi» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-nessun-nuovo-debito`: «Il governo non lascerà un euro di debito creato da noi alle future generazioni» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-sbarchi-rimpatri`: ««Sbarchi ridotti del 70%, rimpatri quasi raddoppiati»» (2026-12-08, controllo: concorda_con_correzioni)

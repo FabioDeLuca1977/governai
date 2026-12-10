@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-09T20:51",
+ "generato": "2026-12-10T10:33",
  "schede": {
   "vitalizi-meloni": {
    "stato": "aggiornata",
@@ -79,12 +79,28 @@
    "controllo": "concorda_con_correzioni"
   },
   {
+   "id": "atreju-cedu-onere-prova",
+   "titolo": "La sentenza della Corte europea dei diritti dell'uomo «rivoluziona completamente» l'approccio all'immigrazione: la prova spetta a chi chiede protezione",
+   "data": "2026-12-10",
+   "motivo": "Rassegna Atreju 2026, 9 dicembre: la frase fattuale più ripresa della giornata (quattro testate), detta da un ministro",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
    "id": "atreju-crescita-zero-tasse-su",
    "titolo": "Il governo ha portato l'Italia alla crescita zero e la pressione fiscale a livelli record",
    "data": "2026-12-08",
    "motivo": "Rassegna Atreju 2026: risposta delle opposizioni molto ripresa, con le stesse regole delle frasi dal palco",
    "aggiorna": false,
    "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "atreju-flussi-ingressi-contratti",
+   "titolo": "Decreti flussi: solo «una percentuale minima» degli ingressi previsti diventa contratto di lavoro e permesso di soggiorno",
+   "data": "2026-12-10",
+   "motivo": "Rassegna Atreju 2026, 9 dicembre: frase fattuale dell'esponente di opposizione ospite del dibattito sull'immigrazione, ripresa da due testate",
+   "aggiorna": false,
+   "controllo": "concorda"
   },
   {
    "id": "atreju-interessi-14-miliardi",
@@ -151,5 +167,5 @@
    "controllo": "concorda_con_correzioni"
   }
  ],
- "richieste": 5
+ "richieste": 4
 }

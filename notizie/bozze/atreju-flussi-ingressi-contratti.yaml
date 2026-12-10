@@ -1,0 +1,120 @@
+id: atreju-flussi-ingressi-contratti
+tipo: notizia
+titolo: "Decreti flussi: solo «una percentuale minima» degli ingressi previsti diventa contratto di lavoro e permesso di soggiorno"
+tema: Immigrazione e lavoro
+data: "2026-12-10"
+riverifica: "2027-03-10"
+giudizio: in_parte
+in_breve: >-
+  Lo ha detto il segretario di +Europa Riccardo Magi il 9 dicembre 2026 ad Atreju, nel dibattito sull'immigrazione con il
+  ministro della Giustizia (riportato da Affaritaliani e Il Politico Web). Il cuore regge: il governo ha programmato quasi
+  950 mila ingressi per lavoro in sei anni, e secondo i dati raccolti dalla campagna Ero straniero con accessi civici ai
+  ministeri solo il 16,9% delle quote del 2024 e il 7,9% di quelle del 2025 (dato provvisorio) è arrivato a contratto e
+  richiesta di permesso. Lo scarto lo ha riconosciuto lo stesso governo nel 2024. Mancano però tre cose: un dato ufficiale
+  nazionale pubblicato dai ministeri, i numeri dopo la riforma del 2024, e il fatto che «minima» non è una misura. Che la
+  causa sia la legge Bossi-Fini è una lettura, non un fatto: il governo indica le truffe e le procedure.
+fatti:
+  - testo: "La frase riportata: la legge Bossi-Fini oggi non funziona perché, anche se il governo ha previsto l'ingresso regolare di centinaia di migliaia di lavoratori stranieri, solo «una percentuale minima» di quegli ingressi è diventata contratto di lavoro e permesso di soggiorno. Detta il 9 dicembre 2026 ad Atreju, nel dibattito «Il primato del diritto: difendere i confini dall'immigrazione clandestina»."
+    fonte: "Affaritaliani, 9 dicembre 2026; Il Politico Web, 9 dicembre 2026"
+    link: https://www.affaritaliani.it/politica/immigrazione-ad-atreju-e-scontro-nordio-magi-il-ministro-litalia-non-e-piu-sola-il-leader-di-europa-cambiare-la-bossi-fini.html
+  - testo: "Chi decide le quote: il governo, con un decreto del Presidente del Consiglio. Il decreto del 27 settembre 2023 ha previsto 452 mila ingressi per lavoro nel triennio 2023-2025: 136.000 nel 2023, 151.000 nel 2024, 165.000 nel 2025."
+    fonte: "Ministero del Lavoro e delle Politiche sociali, pagina sul decreto flussi 2023-2025"
+    link: https://lavoro.gov.it/node/16047
+  - testo: "Il decreto del Presidente del Consiglio del 2 ottobre 2025 (Gazzetta Ufficiale n. 240 del 15 ottobre 2025) prevede per il triennio 2026-2028: 164.850 ingressi nel 2026, 165.850 nel 2027, 166.850 nel 2028."
+    fonte: "Gazzetta Ufficiale, atto 25A05656; quote per anno dalla Prefettura di Macerata (Ministero dell'Interno)"
+    link: https://prefettura.interno.gov.it/it/prefetture/macerata/comunicazioni/dpcm-2-ottobre-2025-programmazione-dei-flussi-dingresso-2026-2028
+  - testo: "Somma: 497.550 ingressi programmati per il 2026-2028 e 452.000 per il 2023-2025, cioè 949.550 in sei anni. «Centinaia di migliaia» è quindi corretto per gli ingressi programmati."
+    fonte: "Calcolo di GovernAI sulle quote dei due decreti"
+    tipo: stima
+  - testo: "Flussi 2024: 146.850 quote, 720.848 domande, 72.704 nulla osta, 35.287 visti, 24.858 contratti di soggiorno firmati e permessi richiesti: il 16,9% delle quote. Flussi 2025 (dato provvisorio a dicembre 2025): 181.450 quote, 222.617 domande, 49.762 nulla osta, 32.968 visti, 14.349 contratti e permessi richiesti: il 7,9% delle quote."
+    fonte: "Campagna Ero straniero, dossier flussi 2026 (19 febbraio 2026), su dati ottenuti con accesso civico dai ministeri dell'Interno, del Lavoro, degli Esteri e dalla Presidenza del Consiglio"
+    link: https://erostraniero.it/dossier2026flussi/
+    tipo: verificare
+  - testo: "Lo scarto lo ha riconosciuto il governo. Nell'informativa al Consiglio dei ministri del 4 giugno 2024 la Presidente del Consiglio ha detto che in Campania meno del 3% di chi entra con un nulla osta firma poi un contratto di lavoro, e che uno scarto significativo, con numeri meno gravi, c'è in quasi tutte le regioni. Per il lavoro stagionale del 2023, su 282.000 domande 157.000 venivano dalla Campania. Il governo ha presentato un esposto al Procuratore nazionale antimafia. Una percentuale nazionale non è indicata."
+    fonte: "Governo, comunicato stampa del Consiglio dei ministri n. 84 del 4 giugno 2024"
+    link: https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-84/25940
+  - testo: "Che cosa ha fatto il governo dopo: il 2 ottobre 2024 il Consiglio dei ministri ha approvato un decreto-legge, motivato da irregolarità emerse in un monitoraggio della Presidenza del Consiglio. Tra le misure: domande precompilate prima del click day, controlli incrociati con le banche dati, conferma dell'assunzione da parte del datore prima del visto, tre anni di esclusione per i datori che non firmano il contratto, limite al numero di domande per datore."
+    fonte: "Governo, comunicato stampa del Consiglio dei ministri n. 98 del 2 ottobre 2024"
+    link: https://www.governo.it/sites/governo.it/files/Cdm_98.pdf
+  - testo: "Il decreto è il decreto-legge 11 ottobre 2024, n. 145 (Gazzetta Ufficiale n. 239 dell'11 ottobre 2024); il Parlamento lo ha convertito con la legge 9 dicembre 2024, n. 187."
+    fonte: "Normattiva, decreto-legge 145 del 2024"
+    link: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-10-11;145"
+  - testo: "Secondo lo stesso dossier, non tutte le quote arrivano alle prefetture: quelle davvero assegnate sono l'81,6% per il 2024 e il 63,7% per il 2025. E per i flussi 2024 gli esiti negativi (domande respinte, revocate, archiviate o ritirate) sono 127.783."
+    fonte: "Campagna Ero straniero, dossier flussi 2026"
+    link: https://erostraniero.it/dossier2026flussi/
+    tipo: verificare
+manca:
+  - "Un dato ufficiale nazionale: i ministeri non pubblicano ogni anno quanti ingressi programmati diventano contratto e permesso di soggiorno. Le percentuali vengono da accessi civici di un'associazione."
+  - "«Minima» non è un numero: 16,9% e 7,9% sono quote basse, ma il secondo dato è provvisorio e può salire, perché le pratiche durano molti mesi."
+  - "La percentuale è calcolata sulle quote programmate, non sulle persone entrate: molti posti si perdono prima, tra domande respinte, nulla osta e visti non rilasciati."
+  - "I numeri dopo la riforma del 2024: i flussi 2025 e 2026 sono i primi con le nuove regole, e non c'è ancora un bilancio ufficiale."
+  - "La causa: la frase la attribuisce alla legge Bossi-Fini (la legge 189 del 2002, che lega l'ingresso a un contratto firmato a distanza). Il governo indica invece truffe, domande false e procedure lente. Sono due letture dello stesso scarto."
+  - "Il sistema delle quote e del click day esiste da più di vent'anni ed è stato usato da governi di ogni colore: lo scarto non nasce con questo governo."
+punti_di_vista:
+  - chi: Chi vuole cambiare la legge
+    testo: "Assumere a distanza una persona mai vista non funziona. Servono un permesso per cercare lavoro, la figura di chi garantisce per il lavoratore e la regolarizzazione di chi ha già un impiego: così domanda e offerta si incontrano."
+  - chi: Governo e chi difende l'impianto
+    testo: "Il principio resta giusto: si entra solo con un lavoro. Il problema erano le truffe e i controlli deboli. Con la riforma del 2024, le banche dati collegate e le sanzioni ai datori, le quote diventeranno contratti veri."
+  - chi: Imprese e famiglie che assumono
+    testo: "Il fabbisogno c'è, ma tempi e burocrazia fanno arrivare i lavoratori quando la stagione è finita. Prima della legge contano gli uffici: personale nelle prefetture e nei consolati, e risposte in poche settimane."
+valori: [FID, EQU, SIC]
+domande:
+  - "Quando senti «ingressi previsti», si parla di quote decise, di domande, di visti o di persone che lavorano davvero?"
+  - "Se un canale regolare funziona poco, la colpa è della legge, di chi la applica o di chi la aggira? Con quali dati si può distinguere?"
+da_verificare:
+  - "Le parole esatte di Magi nella registrazione integrale di Radio Radicale (sesta giornata, 9 dicembre 2026): la pagina chiede una verifica anti-robot e non è stata aperta."
+  - "Dato ufficiale nazionale, per anno, di nulla osta, visti, contratti di soggiorno e permessi rilasciati: va chiesto ai ministeri dell'Interno e del Lavoro o cercato nelle relazioni al Parlamento."
+  - "Perché le quote usate da Ero straniero (146.850 per il 2024, 181.450 per il 2025) sono diverse da quelle del decreto del 2023 (151.000 e 165.000): quali quote aggiuntive o escluse sono contate."
+  - "Se i 24.858 e i 14.349 sono permessi rilasciati o solo richiesti: il dossier parla di contratti firmati e permessi richiesti."
+  - "Il testo del decreto del 2 ottobre 2025 in Gazzetta Ufficiale: la pagina aperta mostra solo titolo ed estremi; le quote per anno sono prese dalla pagina della Prefettura."
+  - "Le tabelle allegate all'informativa del 4 giugno 2024 (sono immagini): contengono i dati regione per regione."
+  - "Dati aggiornati sui flussi 2025 e 2026 dopo dicembre 2025."
+fonti:
+  - [https://www.affaritaliani.it/politica/immigrazione-ad-atreju-e-scontro-nordio-magi-il-ministro-litalia-non-e-piu-sola-il-leader-di-europa-cambiare-la-bossi-fini.html, "Affaritaliani, 9 dicembre 2026"]
+  - [https://www.ilpoliticoweb.it/nordio-atreju-immigrazione-cedu-magi-bossi-fini/, "Il Politico Web, 9 dicembre 2026"]
+  - [https://www.giovannidonzelli.it/fratelli-italia/atreju-2026-lagenda-di-mercoledi-9-dicembre.html, "Fratelli d'Italia, agenda di Atreju del 9 dicembre 2026"]
+  - [https://www.radioradicale.it/scheda/805958/atreju-2026-il-futuro-ci-chiama-ancora-sesta-giornata, "Radio Radicale, Atreju 2026, sesta giornata (registrazione, non aperta)"]
+  - [https://lavoro.gov.it/node/16047, "Ministero del Lavoro, decreto flussi 2023-2025"]
+  - [https://www.gazzettaufficiale.it/eli/id/2025/10/15/25A05656/sg, "Gazzetta Ufficiale, decreto del 2 ottobre 2025 (flussi 2026-2028)"]
+  - [https://prefettura.interno.gov.it/it/prefetture/macerata/comunicazioni/dpcm-2-ottobre-2025-programmazione-dei-flussi-dingresso-2026-2028, "Prefettura di Macerata, quote 2026-2028"]
+  - [https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-84/25940, "Governo, Consiglio dei ministri n. 84 del 4 giugno 2024"]
+  - [https://www.governo.it/sites/governo.it/files/Cdm_98.pdf, "Governo, Consiglio dei ministri n. 98 del 2 ottobre 2024"]
+  - ["https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-10-11;145", "Normattiva, decreto-legge 145 del 2024"]
+  - [https://erostraniero.it/dossier2026flussi/, "Ero straniero, dossier flussi 2026"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026, 9 dicembre: frase fattuale dell'esponente di opposizione ospite del dibattito sull'immigrazione, ripresa da due testate"
+richiesta: "notizie/richieste/2026-12-08-atreju-09-dicembre.md"
+controllo:
+  esito: concorda
+  note: >
+    Controllo indipendente del 10 dicembre 2026. Aperti tutti gli undici link; nessuna correzione al testo.
+    Frase e nome: Affaritaliani (9 dicembre 2026, ore 18:45) e Il Politico Web (9 dicembre 2026) sono entrambi
+    dell'edizione 2026 (sesta giornata), riportano lo stesso titolo del dibattito e attribuiscono a Magi «percentuale
+    minima», contratto e permesso di soggiorno, «Cambiamola, la Bossi-Fini». Nessuna delle due testate gli fa dire
+    «decreti flussi»: è il contesto messo dal titolo della bozza; in Il Politico Web la cifra 497.550 è del
+    giornalista, non di Magi (la bozza non gliela attribuisce). Cifre controllate: Ministero del Lavoro, decreto del
+    27 settembre 2023, 452 mila = 136.000 + 151.000 + 165.000; Gazzetta Ufficiale n. 240 del 15 ottobre 2025, atto
+    25A05656 (solo titolo ed estremi); Prefettura di Macerata 164.850, 165.850, 166.850; somme ricalcolate 497.550 e
+    949.550, giuste; Ero straniero (pagina del 19 febbraio 2026, dati a dicembre 2025): 146.850, 720.848, 72.704,
+    35.287, 24.858 e 181.450, 222.617, 49.762, 32.968, 14.349; percentuali ricalcolate 16,9% e 7,9%; 81,6%, 63,7% e
+    127.783 presenti; Consiglio dei ministri n. 84 del 4 giugno 2024: meno del 3% in Campania, 282.000 e 157.000
+    domande stagionali 2023, esposto al Procuratore nazionale antimafia, nessuna percentuale nazionale; Consiglio dei
+    ministri n. 98 del 2 ottobre 2024 (PDF letto per intero): monitoraggio della Presidenza del Consiglio e le cinque
+    misure citate, lettere a, b, d, f, g; Normattiva: decreto-legge 145 dell'11 ottobre 2024, Gazzetta n. 239, legge
+    di conversione 187 del 2024 (la data 9 dicembre 2024 non compare nella parte di pagina letta). Riverifica a 90
+    giorni giusta. Link non raggiungibile: Radio Radicale (verifica anti-robot), già dichiarato nella bozza; le
+    parole esatte restano da ascoltare. Giudizio: concordo con in_parte. Lo scarto tra quote e contratti è
+    riconosciuto da una fonte primaria (informativa del 4 giugno 2024); le percentuali nazionali vengono solo da Ero
+    straniero e sono marcate «da verificare», come vuole il metodo; manca il dato ufficiale nazionale e la causa è
+    presentata come lettura. Regole: decide il governo con decreto del Presidente del Consiglio, detto; nessun nome
+    oltre a quello nella frase; tre punti di vista; nessuna frase copiata oltre 15 parole; la frase è
+    dell'opposizione, come chiede la richiesta. Dubbi per chi approva: 1) Il Politico Web si presenta come blog
+    indipendente: se non vale come testata, la seconda attribuzione del nome manca e va cercata un'altra testata o
+    tolto il nome. 2) L'agenda sul sito giovannidonzelli.it è il sito personale di un esponente di Fratelli d'Italia,
+    non il sito del partito, e per il dibattito delle 16 non nomina Magi: conferma data e tema, non la presenza. 3)
+    Il «meno del 3%» della Campania è calcolato sui nulla osta, le percentuali di Ero straniero sulle quote: non
+    sono confrontabili tra loro. 4) In «manca», la legge 189 del 2002 e «click day da più di vent'anni» non hanno
+    fonte: le quote esistono dal 1998, ma il click day telematico è più recente (circa 2007), quindi «più di
+    vent'anni» vale per le quote, non per il click day; da precisare. 5) Nella pagina di Ero straniero la tabella
+    dei visti non è coerente con il testo: la bozza usa i valori del testo.
