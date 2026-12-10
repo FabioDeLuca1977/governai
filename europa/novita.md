@@ -1,8 +1,8 @@
 # Novità dall'Unione europea — ultimi 30 giorni
 
-*Aggiornato al 09/12/2026. Atti pubblicati nella Gazzetta ufficiale dell'UE, serie L, dal 09/11/2026; fonte: CELLAR (Ufficio delle pubblicazioni dell'UE). Generato da `europa/scarica_ue.py`: non modificare a mano.*
+*Aggiornato al 10/12/2026. Atti pubblicati nella Gazzetta ufficiale dell'UE, serie L, dal 10/11/2026; fonte: CELLAR (Ufficio delle pubblicazioni dell'UE). Generato da `europa/scarica_ue.py`: non modificare a mano.*
 
-In 30 giorni l'UE ha pubblicato **365 atti** nella serie L: 250 con impatto *informativo*, 102 con impatto *obbligo*, 11 con impatto *opportunità*, 2 con impatto *vincolo di bilancio*.
+In 30 giorni l'UE ha pubblicato **361 atti** nella serie L: 240 con impatto *informativo*, 108 con impatto *obbligo*, 11 con impatto *opportunità*, 2 con impatto *vincolo di bilancio*.
 
 Come leggere questa pagina:
 - **obbligo**: una direttiva da recepire con una legge o un decreto, oppure un regolamento o una decisione che si applica direttamente;
@@ -27,7 +27,7 @@ Elenco completo con stato e priorità in `europa/scadenze.csv`.
 
 ## 01 — Economia e imprese
 
-107 atti: 9 di rilevanza alta, 28 media, 70 bassa.
+104 atti: 9 di rilevanza alta, 27 media, 68 bassa.
 
 - **Regolamento 2026/2669** (25/11/2026, GU L del 08/12/2026) — Che modifica il regolamento (UE) n. 472/2013, sul rafforzamento della sorveglianza economica e di bilancio degli Stati membri nella zona euro che si trovano o rischiano di trovarsi in gravi difficoltà per quanto riguarda la loro stabilità … · impatto: *vincolo di bilancio* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2669)
 - **Regolamento 2026/2668** (25/11/2026, GU L del 08/12/2026) — Che modifica i regolamenti (UE) n. 1173/2011 e (UE) n. 473/2013 per quanto riguarda il loro allineamento al quadro di governance economica dell’Unione e l’ulteriore semplificazione di tale quadro · impatto: *vincolo di bilancio*; proposte collegate: 08-P2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2668)
@@ -40,9 +40,9 @@ Elenco completo con stato e priorità in `europa/scadenze.csv`.
 - **Decisione 2026/2508** (09/11/2026, GU L del 11/11/2026) — Che modifica la decisione (PESC) 2022/1968 relativa a una missione di assistenza militare dell’Unione europea a sostegno dell’Ucraina (EUMAM Ucraina) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2508)
 
 Rilevanza media:
-- **Regolamento di esecuzione 2026/2684** (08/12/2026, GU L del 09/12/2026) — Che designa i laboratori di riferimento dell’Unione europea per la sanità pubblica in materia di Clostridioides difficile, micobatteri e batteri invasivi · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2684)
-- **Regolamento 2026/2677** (08/12/2026, GU L del 09/12/2026) — Che modifica l’allegato III del regolamento (CE) n. 1925/2006 del Parlamento europeo e del Consiglio per quanto riguarda le monacoline da riso rosso fermentato · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2677)
-- **Decisione di esecuzione 2026/2692** (08/12/2026, GU L del 09/12/2026) — Relativa alla pubblicazione dei riferimenti della norma europea sulla fatturazione elettronica e dell’elenco delle sintassi a sostegno della direttiva 2014/55/UE del Parlamento europeo e del Consiglio e che abroga la decisione di … · impatto: *obbligo*; proposte collegate: 01-P3, 08-P7 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2692)
+- **Regolamento di esecuzione 2026/2684** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2684)
+- **Regolamento 2026/2677** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2677)
+- **Decisione di esecuzione 2026/2692** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo*; proposte collegate: 01-P3, 08-P7 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2692)
 - **Regolamento 2026/2694** (07/12/2026, GU L del 08/12/2026) — Che modifica il regolamento (UE) 2023/1803 per quanto riguarda l’International Financial Reporting Standard 19 · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2694)
 - **Decisione di esecuzione 2026/2688** (09/07/2026, GU L del 08/12/2026) — Recante modalità di applicazione del regolamento (UE) 2017/852 del Parlamento europeo e del Consiglio per quanto riguarda l’istituzione dei questionari e il formato e la frequenza delle relazioni · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2688)
 - **Decisione di esecuzione 2026/2705** (03/12/2026, GU L del 04/12/2026) — Che approva deroghe al regolamento (UE) 2026/467 del Parlamento europeo e del Consiglio per quanto riguarda le condizioni di ammissibilità di determinati prodotti per la difesa all'assistenza finanziaria all'Ucraina · impatto: *opportunità*; proposte collegate: 07-C5 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2705)
@@ -52,11 +52,11 @@ Rilevanza media:
 - **Regolamento di esecuzione 2026/2625** (30/11/2026, GU L del 01/12/2026) — Recante modalità di applicazione della direttiva 2009/138/CE del Parlamento europeo e del Consiglio per quanto riguarda le informazioni tecniche per il calcolo delle riserve tecniche e dei fondi propri di base per le segnalazioni aventi … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2625)
 - **Regolamento delegato 2026/2092** (18/09/2026, GU L del 27/11/2026) — Recante modifica del regolamento delegato (UE) 2022/1644 per quanto riguarda determinati criteri per la selezione dei campioni · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2092)
 - **Regolamento 2026/2593** (25/11/2026, GU L del 26/11/2026) — Che modifica l’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio per quanto riguarda il creosoto e le sostanze correlate al creosoto · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2593)
-- … e altri 16 atti di rilevanza media (vedi l'archivio).
+- … e altri 15 atti di rilevanza media (vedi l'archivio).
 
 ## 02 — Lavoro, welfare e famiglia
 
-22 atti: 2 di rilevanza alta, 9 media, 11 bassa.
+20 atti: 2 di rilevanza alta, 8 media, 10 bassa.
 
 - **Direttiva delegata 2026/2055** (15/09/2026, GU L del 26/11/2026) — Che integra la direttiva 2005/36/CE del Parlamento europeo e del Consiglio istituendo un quadro comune di formazione per i fisioterapisti · impatto: *obbligo*; recepimento entro il **26/05/2028**; proposte collegate: 05-C4 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2055)
 - **Decisione 2026/2607** (23/11/2026, GU L del 24/11/2026) — Recante modifica del suo regolamento interno · impatto: *obbligo*; proposte collegate: 02-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2607)
@@ -70,11 +70,10 @@ Rilevanza media:
 - **Regolamento delegato 2026/1979** (08/09/2026, GU L del 13/11/2026) — Che modifica il regolamento (UE) n. 965/2012 per quanto riguarda i limiti dei tempi di volo e di servizio e i requisiti relativi ai tempi di riposo per le operazioni di aerotaxi, servizio medico di emergenza e con un solo pilota · impatto: *obbligo*; proposte collegate: 06-C2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R1979)
 - **Regolamento delegato 2026/1436** (01/07/2026, GU L del 12/11/2026) — Che integra la direttiva (UE) 2024/2841 del Parlamento europeo e del Consiglio per quanto riguarda la definizione del codice QR sulla versione fisica della carta europea della disabilità, la definizione del codice QR e delle specifiche … · impatto: *obbligo*; proposte collegate: 02-C5, 04-P13, 09-C1 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R1436)
 - **Regolamento di esecuzione 2026/2487** (10/11/2026, GU L del 11/11/2026) — Recante modalità di applicazione del regolamento (UE) 2024/1689 del Parlamento europeo e del Consiglio per quanto riguarda l’istituzione, lo sviluppo, l’attuazione, il funzionamento e la supervisione degli spazi di sperimentazione … · impatto: *obbligo*; proposte collegate: 01-P3, 01-P26, 02-C4, 02-C10, 05-C1, 05-C6, 06-C10, 07-C1, 07-C9, 08-P1, 08-P7, 09-C5, 09-C6, 09-C7, 09-C9, 09-C10, 09-C12 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2487)
-- **Decisione delegata 2026/1814** (24/07/2026, GU L del 09/11/2026) — Che modifica e rettifica la direttiva 2005/36/CE del Parlamento europeo e del Consiglio per quanto riguarda i titoli di formazione e le denominazioni delle formazioni [notificata con il numero C(2026) 5051] · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D1814)
 
 ## 03 — Ambiente, energia e agricoltura
 
-162 atti: 7 di rilevanza alta, 50 media, 105 bassa.
+159 atti: 7 di rilevanza alta, 57 media, 95 bassa.
 
 - **Regolamento 2026/2707** (30/11/2026, GU L del 08/12/2026) — Che fissa le possibilità di pesca per alcuni stock e gruppi di stock ittici applicabili nel Mar Baltico per il 2027 e che modifica il regolamento (UE) 2026/249 per quanto riguarda determinate possibilità di pesca in altre acque · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2707)
 - **Direttiva di esecuzione 2026/2671** (07/12/2026, GU L del 08/12/2026) — Recante modifica delle direttive 2003/90/CE e 2003/91/CE per quanto riguarda i protocolli per l’esame delle varietà di canapa, semi di soia, girasole, agrostide, festulolium, cavolfiore, broccoli, cavoletti di Bruxelles, cavolo rapa, … · impatto: *obbligo*; recepimento entro il **30/06/2027** · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2671)
@@ -85,23 +84,23 @@ Rilevanza media:
 - **Decisione 2026/2549** (09/11/2026, GU L del 13/11/2026) — Che autorizza la partecipazione ai negoziati per un accordo internazionale destinato a sostituire l’accordo internazionale sui legni tropicali · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2549)
 
 Rilevanza media:
-- **Regolamento di esecuzione 2026/2696** (08/12/2026, GU L del 09/12/2026) — Che modifica il regolamento (CE) n. 333/2007 per quanto riguarda i metodi di campionamento e di analisi per il controllo dei tenori di idrocarburi degli oli minerali nei prodotti alimentari · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2696)
-- **Regolamento 2026/2695** (08/12/2026, GU L del 09/12/2026) — Che modifica il regolamento (UE) 2023/915 per quanto riguarda i tenori massimi di idrocarburi aromatici degli oli minerali negli alimenti · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2695)
-- **Regolamento 2026/2677** (08/12/2026, GU L del 09/12/2026) — Che modifica l’allegato III del regolamento (CE) n. 1925/2006 del Parlamento europeo e del Consiglio per quanto riguarda le monacoline da riso rosso fermentato · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2677)
+- **Regolamento di esecuzione 2026/2711** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo*; proposte collegate: 03-P3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2711)
+- **Regolamento di esecuzione 2026/2696** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2696)
+- **Regolamento 2026/2695** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2695)
+- **Regolamento di esecuzione 2026/2685** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2685)
+- **Regolamento di esecuzione 2026/2683** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2683)
+- **Regolamento di esecuzione 2026/2682** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2682)
+- **Regolamento 2026/2677** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2677)
+- **Regolamento di esecuzione 2026/2672** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2672)
+- **Regolamento di esecuzione 2026/2666** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2666)
+- **Decisione di esecuzione 2026/2717** (07/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2717)
 - **Decisione di esecuzione 2026/2688** (09/07/2026, GU L del 08/12/2026) — Recante modalità di applicazione del regolamento (UE) 2017/852 del Parlamento europeo e del Consiglio per quanto riguarda l’istituzione dei questionari e il formato e la frequenza delle relazioni · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2688)
 - **Regolamento di esecuzione 2026/2663** (04/12/2026, GU L del 07/12/2026) — Sulle piante, i prodotti vegetali e gli altri oggetti che possono essere spostati all’interno dell’Unione con un passaporto delle piante ad essi associato tramite una modalità diversa dall’apposizione fisica · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2663)
-- **Regolamento di esecuzione 2026/2657** (03/12/2026, GU L del 04/12/2026) — Che applica detrazioni dai contingenti di pesca disponibili per alcuni stock nel 2026 a motivo dell’eccessiva pressione di pesca esercitata negli anni precedenti · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2657)
-- **Decisione 2026/2660** (24/11/2026, GU L del 02/12/2026) — Che modifica la decisione (UE) 2025/2419 relativa all’approvazione del volume di emissione delle monete metalliche per il 2026 (BCE/2025/37) (BCE/2026/32) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2660)
-- **Decisione 2026/2659** (24/11/2026, GU L del 02/12/2026) — Relativa all’approvazione del volume di emissione delle monete metalliche per il 2027 (BCE/2026/31) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2659)
-- **Decisione di esecuzione 2026/2639** (30/11/2026, GU L del 02/12/2026) — Relativa all’istituzione di un programma di lavoro per la valutazione delle domande di rinnovo delle approvazioni di sostanze attive a basso rischio che scadono nel 2030 e 2031 in conformità al regolamento (CE) n. 1107/2009 del Parlamento … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2639)
-- **Regolamento di esecuzione 2026/2658** (30/11/2026, GU L del 01/12/2026) — Che modifica gli allegati V e XIV del regolamento di esecuzione (UE) 2021/404 per quanto riguarda le voci relative al Canada, al Regno Unito e agli Stati Uniti negli elenchi di paesi terzi, territori o loro zone da cui è autorizzato … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2658)
-- **Regolamento di esecuzione 2026/2634** (30/11/2026, GU L del 01/12/2026) — Che modifica il regolamento di esecuzione (UE) 2022/1646 per quanto riguarda il calcolo delle frequenze minime di campionamento · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2634)
-- **Regolamento di esecuzione 2026/2629** (30/11/2026, GU L del 01/12/2026) — Che modifica gli allegati I e XVIII del regolamento di esecuzione (UE) 2021/404 per quanto riguarda la voce relativa a Ceuta e Melilla nell'elenco di paesi terzi o territori o loro zone da cui è autorizzato l'ingresso nell'Unione di … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2629)
-- … e altri 38 atti di rilevanza media (vedi l'archivio).
+- … e altri 45 atti di rilevanza media (vedi l'archivio).
 
 ## 04 — Infrastrutture e territori
 
-61 atti: 6 di rilevanza alta, 13 media, 42 bassa.
+60 atti: 6 di rilevanza alta, 12 media, 42 bassa.
 
 - **Regolamento 2026/2707** (30/11/2026, GU L del 08/12/2026) — Che fissa le possibilità di pesca per alcuni stock e gruppi di stock ittici applicabili nel Mar Baltico per il 2027 e che modifica il regolamento (UE) 2026/249 per quanto riguarda determinate possibilità di pesca in altre acque · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2707)
 - **Direttiva delegata 2026/2154** (25/09/2026, GU L del 07/12/2026) — Che modifica gli allegati della direttiva 2008/68/CE del Parlamento europeo e del Consiglio per tenere conto del progresso scientifico e tecnico · impatto: *obbligo*; recepimento entro il **30/06/2027** · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2154)
@@ -123,7 +122,6 @@ Rilevanza media:
 - **Regolamento delegato 2026/1979** (08/09/2026, GU L del 13/11/2026) — Che modifica il regolamento (UE) n. 965/2012 per quanto riguarda i limiti dei tempi di volo e di servizio e i requisiti relativi ai tempi di riposo per le operazioni di aerotaxi, servizio medico di emergenza e con un solo pilota · impatto: *obbligo*; proposte collegate: 06-C2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R1979)
 - **Regolamento delegato 2026/1436** (01/07/2026, GU L del 12/11/2026) — Che integra la direttiva (UE) 2024/2841 del Parlamento europeo e del Consiglio per quanto riguarda la definizione del codice QR sulla versione fisica della carta europea della disabilità, la definizione del codice QR e delle specifiche … · impatto: *obbligo*; proposte collegate: 02-C5, 04-P13, 09-C1 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R1436)
 - **Regolamento di esecuzione 2026/2489** (10/11/2026, GU L del 11/11/2026) — Relativo alla concessione di una deroga temporanea, a norma dell’articolo 9, paragrafo 4, del regolamento (UE) 2024/590 del Parlamento europeo e del Consiglio sulle sostanze che riducono lo strato di ozono, a decorrere dalla data limite … · impatto: *obbligo*; proposte collegate: 08-P6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2489)
-- … e altri 1 atti di rilevanza media (vedi l'archivio).
 
 ## 05 — Istruzione, ricerca e cultura
 
@@ -147,25 +145,25 @@ Rilevanza media:
 
 ## 06 — Salute
 
-88 atti: 2 di rilevanza alta, 25 media, 61 bassa.
+87 atti: 2 di rilevanza alta, 32 media, 53 bassa.
 
 - **Regolamento 2026/2648** (25/11/2026, GU L del 03/12/2026) — Che stabilisce le procedure dell’Unione per l’autorizzazione e la sorveglianza dei medicinali per uso umano, definisce le norme che disciplinano l’Agenzia europea per i medicinali, modifica i regolamenti (CE) n. 1394/2007 e (UE) n. … · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2648)
 - **Direttiva 2026/2649** (25/11/2026, GU L del 03/12/2026) — Recante un codice dell’Unione relativo ai medicinali per uso umano e che abroga le direttive 2001/83/CE e 2009/35/CE (Testo rilevante ai fini del SEE) · impatto: *obbligo*; recepimento entro il **24/12/2028**; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2649)
 
 Rilevanza media:
-- **Regolamento di esecuzione 2026/2696** (08/12/2026, GU L del 09/12/2026) — Che modifica il regolamento (CE) n. 333/2007 per quanto riguarda i metodi di campionamento e di analisi per il controllo dei tenori di idrocarburi degli oli minerali nei prodotti alimentari · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2696)
-- **Regolamento 2026/2695** (08/12/2026, GU L del 09/12/2026) — Che modifica il regolamento (UE) 2023/915 per quanto riguarda i tenori massimi di idrocarburi aromatici degli oli minerali negli alimenti · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2695)
-- **Regolamento di esecuzione 2026/2684** (08/12/2026, GU L del 09/12/2026) — Che designa i laboratori di riferimento dell’Unione europea per la sanità pubblica in materia di Clostridioides difficile, micobatteri e batteri invasivi · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2684)
-- **Regolamento 2026/2677** (08/12/2026, GU L del 09/12/2026) — Che modifica l’allegato III del regolamento (CE) n. 1925/2006 del Parlamento europeo e del Consiglio per quanto riguarda le monacoline da riso rosso fermentato · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2677)
+- **Regolamento di esecuzione 2026/2711** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo*; proposte collegate: 03-P3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2711)
+- **Regolamento di esecuzione 2026/2696** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2696)
+- **Regolamento 2026/2695** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2695)
+- **Regolamento di esecuzione 2026/2685** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2685)
+- **Regolamento di esecuzione 2026/2684** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2684)
+- **Regolamento di esecuzione 2026/2683** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2683)
+- **Regolamento di esecuzione 2026/2682** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2682)
+- **Regolamento 2026/2677** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2677)
+- **Regolamento di esecuzione 2026/2672** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2672)
+- **Regolamento di esecuzione 2026/2666** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2666)
+- **Decisione di esecuzione 2026/2717** (07/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2717)
 - **Regolamento di esecuzione 2026/2663** (04/12/2026, GU L del 07/12/2026) — Sulle piante, i prodotti vegetali e gli altri oggetti che possono essere spostati all’interno dell’Unione con un passaporto delle piante ad essi associato tramite una modalità diversa dall’apposizione fisica · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2663)
-- **Regolamento delegato 2026/2068** (18/09/2026, GU L del 07/12/2026) — Che integra il regolamento (UE) 2022/2371 del Parlamento europeo e del Consiglio per quanto riguarda la concessione a organizzazioni internazionali e paesi terzi di un accesso parziale alle funzioni della piattaforma digitale di … · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2068)
-- **Decisione di esecuzione 2026/2639** (30/11/2026, GU L del 02/12/2026) — Relativa all’istituzione di un programma di lavoro per la valutazione delle domande di rinnovo delle approvazioni di sostanze attive a basso rischio che scadono nel 2030 e 2031 in conformità al regolamento (CE) n. 1107/2009 del Parlamento … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2639)
-- **Regolamento di esecuzione 2026/2658** (30/11/2026, GU L del 01/12/2026) — Che modifica gli allegati V e XIV del regolamento di esecuzione (UE) 2021/404 per quanto riguarda le voci relative al Canada, al Regno Unito e agli Stati Uniti negli elenchi di paesi terzi, territori o loro zone da cui è autorizzato … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2658)
-- **Regolamento di esecuzione 2026/2651** (25/11/2026, GU L del 01/12/2026) — Recante modalità di applicazione del regolamento (UE) 2024/1938 del Parlamento europeo e del Consiglio per quanto riguarda le informazioni da fornire nella domanda di autorizzazione come centro importatore di sostanze di origine umana · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2651)
-- **Regolamento di esecuzione 2026/2634** (30/11/2026, GU L del 01/12/2026) — Che modifica il regolamento di esecuzione (UE) 2022/1646 per quanto riguarda il calcolo delle frequenze minime di campionamento · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2634)
-- **Regolamento di esecuzione 2026/2629** (30/11/2026, GU L del 01/12/2026) — Che modifica gli allegati I e XVIII del regolamento di esecuzione (UE) 2021/404 per quanto riguarda la voce relativa a Ceuta e Melilla nell'elenco di paesi terzi o territori o loro zone da cui è autorizzato l'ingresso nell'Unione di … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2629)
-- **Regolamento delegato 2026/2092** (18/09/2026, GU L del 27/11/2026) — Recante modifica del regolamento delegato (UE) 2022/1644 per quanto riguarda determinati criteri per la selezione dei campioni · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2092)
-- … e altri 13 atti di rilevanza media (vedi l'archivio).
+- … e altri 20 atti di rilevanza media (vedi l'archivio).
 
 ## 07 — Giustizia, interno e difesa
 
@@ -186,7 +184,7 @@ Rilevanza media:
 - **Decisione 2026/2507** (09/11/2026, GU L del 11/11/2026) — Che modifica la decisione (PESC) 2024/2840 relativa a una misura di assistenza nell’ambito dello strumento europeo per la pace per rafforzare le capacità della marina della Repubblica del Congo nel quadro dell’architettura di Yaoundé · impatto: *obbligo*; proposte collegate: 07-C5 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2507)
 
 Rilevanza media:
-- **Decisione di esecuzione 2026/2680** (08/12/2026, GU L del 09/12/2026) — Che stabilisce la data di entrata in funzione dell’archivio centrale per le relazioni e le statistiche a norma dei regolamenti (UE) 2019/817 e (UE) 2019/818 del Parlamento europeo e del Consiglio · impatto: *obbligo*; proposte collegate: 07-C3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2680)
+- **Decisione di esecuzione 2026/2680** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo*; proposte collegate: 07-C3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2680)
 - **Decisione di esecuzione 2026/2701** (07/12/2026, GU L del 08/12/2026) — Che fissa la data a decorrere dalla quale gli Stati membri ed Europol devono iniziare a utilizzare l’indice europeo dei casellari giudiziali a norma del regolamento (UE) 2024/982 del Parlamento europeo e del Consiglio · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2701)
 - **Decisione di esecuzione 2026/2705** (03/12/2026, GU L del 04/12/2026) — Che approva deroghe al regolamento (UE) 2026/467 del Parlamento europeo e del Consiglio per quanto riguarda le condizioni di ammissibilità di determinati prodotti per la difesa all'assistenza finanziaria all'Ucraina · impatto: *opportunità*; proposte collegate: 07-C5 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2705)
 - **Decisione 2026/2200** (25/11/2026, GU L del 01/12/2026) — Che proroga il mandato del capo della missione dell’Unione europea di assistenza alla gestione integrata delle frontiere in Libia (EUBAM Libia) (EUBAM Libia/1/2026) · impatto: *obbligo*; proposte collegate: 07-C3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2200)
@@ -200,7 +198,7 @@ Rilevanza media:
 
 ## 08 — Esteri, Europa e istituzioni
 
-175 atti: 25 di rilevanza alta, 28 media, 122 bassa.
+175 atti: 25 di rilevanza alta, 29 media, 121 bassa.
 
 - **Regolamento 2026/2707** (30/11/2026, GU L del 08/12/2026) — Che fissa le possibilità di pesca per alcuni stock e gruppi di stock ittici applicabili nel Mar Baltico per il 2027 e che modifica il regolamento (UE) 2026/249 per quanto riguarda determinate possibilità di pesca in altre acque · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2707)
 - **Regolamento 2026/2668** (25/11/2026, GU L del 08/12/2026) — Che modifica i regolamenti (UE) n. 1173/2011 e (UE) n. 473/2013 per quanto riguarda il loro allineamento al quadro di governance economica dell’Unione e l’ulteriore semplificazione di tale quadro · impatto: *vincolo di bilancio*; proposte collegate: 08-P2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2668)
@@ -229,7 +227,8 @@ Rilevanza media:
 - **Decisione 2026/2507** (09/11/2026, GU L del 11/11/2026) — Che modifica la decisione (PESC) 2024/2840 relativa a una misura di assistenza nell’ambito dello strumento europeo per la pace per rafforzare le capacità della marina della Repubblica del Congo nel quadro dell’architettura di Yaoundé · impatto: *obbligo*; proposte collegate: 07-C5 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2507)
 
 Rilevanza media:
-- **Decisione di esecuzione 2026/2692** (08/12/2026, GU L del 09/12/2026) — Relativa alla pubblicazione dei riferimenti della norma europea sulla fatturazione elettronica e dell’elenco delle sintassi a sostegno della direttiva 2014/55/UE del Parlamento europeo e del Consiglio e che abroga la decisione di … · impatto: *obbligo*; proposte collegate: 01-P3, 08-P7 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2692)
+- **Regolamento di esecuzione 2026/2685** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2685)
+- **Decisione di esecuzione 2026/2692** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo*; proposte collegate: 01-P3, 08-P7 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2692)
 - **Regolamento di esecuzione 2026/2657** (03/12/2026, GU L del 04/12/2026) — Che applica detrazioni dai contingenti di pesca disponibili per alcuni stock nel 2026 a motivo dell’eccessiva pressione di pesca esercitata negli anni precedenti · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2657)
 - **Decisione di esecuzione 2026/2705** (03/12/2026, GU L del 04/12/2026) — Che approva deroghe al regolamento (UE) 2026/467 del Parlamento europeo e del Consiglio per quanto riguarda le condizioni di ammissibilità di determinati prodotti per la difesa all'assistenza finanziaria all'Ucraina · impatto: *opportunità*; proposte collegate: 07-C5 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2705)
 - **Decisione 2026/2681** (30/11/2026, GU L del 04/12/2026) — Relativa alla nomina di un membro e di un supplente del Comitato delle regioni, proposti dalla Repubblica italiana · impatto: *informativo*; **riguarda l'Italia** · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2681)
@@ -240,8 +239,7 @@ Rilevanza media:
 - **Decisione 2026/2642** (24/11/2026, GU L del 27/11/2026) — Relativa alla riconferma dell’autorizzazione dell’operazione militare dell’Unione europea nel Mediterraneo (EUNAVFOR MED IRINI) (EUNAVFOR MED IRINI/5/2026) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2642)
 - **Regolamento di esecuzione 2026/2636** (25/11/2026, GU L del 26/11/2026) — Che rettifica il regolamento di esecuzione (UE) 2025/2347 relativo ai diritti e agli oneri riscossi dall’Agenzia dell’Unione europea per la sicurezza aerea · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2636)
 - **Decisione 2026/2638** (19/11/2026, GU L del 26/11/2026) — Relativa all’autorizzazione alla firma di strumenti giuridici in caso di indisponibilità del presidente (BCE/2026/30) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2638)
-- **Decisione di esecuzione 2026/2623** (23/11/2026, GU L del 25/11/2026) — Recante modifica della decisione di esecuzione (UE) 2026/919 che approva l’assistenza all’Ucraina nell’attuazione della strategia di finanziamento dell’Ucraina · impatto: *opportunità*; proposte collegate: 07-C5 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2623)
-- … e altri 16 atti di rilevanza media (vedi l'archivio).
+- … e altri 17 atti di rilevanza media (vedi l'archivio).
 
 ## 09 — PA e digitale
 
@@ -250,8 +248,8 @@ Rilevanza media:
 - **Decisione 2026/569** (19/11/2026, GU L del 02/12/2026) — Sulle norme di sicurezza per proteggere le informazioni classificate UE e che abroga la decisione 2013/488/UE · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D0569)
 
 Rilevanza media:
-- **Decisione di esecuzione 2026/2692** (08/12/2026, GU L del 09/12/2026) — Relativa alla pubblicazione dei riferimenti della norma europea sulla fatturazione elettronica e dell’elenco delle sintassi a sostegno della direttiva 2014/55/UE del Parlamento europeo e del Consiglio e che abroga la decisione di … · impatto: *obbligo*; proposte collegate: 01-P3, 08-P7 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2692)
-- **Decisione di esecuzione 2026/2680** (08/12/2026, GU L del 09/12/2026) — Che stabilisce la data di entrata in funzione dell’archivio centrale per le relazioni e le statistiche a norma dei regolamenti (UE) 2019/817 e (UE) 2019/818 del Parlamento europeo e del Consiglio · impatto: *obbligo*; proposte collegate: 07-C3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2680)
+- **Decisione di esecuzione 2026/2692** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo*; proposte collegate: 01-P3, 08-P7 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2692)
+- **Decisione di esecuzione 2026/2680** (08/12/2026, GU L del 09/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo*; proposte collegate: 07-C3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2680)
 - **Regolamento delegato 2026/2068** (18/09/2026, GU L del 07/12/2026) — Che integra il regolamento (UE) 2022/2371 del Parlamento europeo e del Consiglio per quanto riguarda la concessione a organizzazioni internazionali e paesi terzi di un accesso parziale alle funzioni della piattaforma digitale di … · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2068)
 - **Decisione 2026/2577** (13/11/2026, GU L del 30/11/2026) — Sulle norme di sicurezza per proteggere le informazioni classificate UE e che abroga la decisione (UE, Euratom) 2015/444 · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2577)
 - **Regolamento delegato 2026/1452** (02/07/2026, GU L del 24/11/2026) — Che integra il regolamento (UE) 2019/1700 del Parlamento europeo e del Consiglio specificando il numero e i titoli delle variabili del dominio utilizzo delle tecnologie dell’informazione e della comunicazione per l’anno di riferimento 2027 · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R1452)
@@ -283,7 +281,7 @@ Sono proposte in discussione: non obbligano ancora, ma anticipano obblighi futur
 - **Proposta di decisione** COM(2026) 621 (16/11/2026) — Proposta di DECISIONE DEL CONSIGLIO che modifica otto decisioni relative alla conclusione di accordi quadro tra l'Unione europea e taluni paesi candidati e paesi della politica europea di vicinato sui principi generali … · aree 08 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0621)
 - **Proposta di decisione** COM(2026) 611 (16/11/2026) — Proposta di DECISIONE DEL CONSIGLIO relativa alla posizione da adottare, a nome dell'Unione, per quanto riguarda l'adozione del regolamento interno del comitato misto istituito dall'accordo tra l'Unione europea e la … · aree 03,08 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0611)
 - **Proposta di decisione** COM(2026) 699 (01/12/2026) — [solo in inglese] Proposal for a COUNCIL DECISION on establishing the equivalence with relevant standards of the Schengen acquis of controls at the line defined in Regulation (EC) No 866/2004 · aree 07,08 · proposte collegate: 07-C3 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0699)
-- … e 7 proposte di rilevanza bassa (decisioni su posizioni in organismi internazionali, ecc.), in `europa/archivio/proposte_ue.csv`.
+- … e 6 proposte di rilevanza bassa (decisioni su posizioni in organismi internazionali, ecc.), in `europa/archivio/proposte_ue.csv`.
 
 ## Procedure d'infrazione
 
