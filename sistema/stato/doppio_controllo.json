@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-11",
  "indicatori": {
   "inflazione": {
    "registro": {
@@ -20,9 +20,12 @@
     "ente": "Istat",
     "nome": "Indice armonizzato dei prezzi al consumo (IPCA), variazione annua",
     "pagina": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0400PRI,1.0/PRI_CONSUMER/DCSP_IPCA1B2025",
-    "esito": "non_raggiungibile",
-    "dettaglio": "HTTPSConnectionPool(host='esploradati.istat.it', port=443): Read timed out. (read timeout=180)",
-    "data": "2026-12-10"
+    "edizioni": {},
+    "esito": "confermato",
+    "periodo_fonte": "2026-11",
+    "valore_fonte": 5.6,
+    "differenza": 0.0,
+    "data": "2026-12-11"
    }
   },
   "disoccupazione": {
@@ -147,7 +150,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 6.452,
     "differenza": -0.048,
-    "data": "2026-12-10"
+    "data": "2026-12-11"
    }
   },
   "disoccupazione_giovani": {
@@ -356,7 +359,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 21.806,
     "differenza": 0.006,
-    "data": "2026-12-10"
+    "data": "2026-12-11"
    }
   },
   "rendimento_btp": {
@@ -382,7 +385,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 4.68,
     "differenza": 0.0,
-    "data": "2026-12-10"
+    "data": "2026-12-11"
    }
   },
   "spread": {
@@ -408,7 +411,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 126.4,
     "differenza": -0.0,
-    "data": "2026-12-10"
+    "data": "2026-12-11"
    }
   },
   "pil_trimestrale": {
@@ -509,7 +512,7 @@
     "periodo_fonte": "2026-Q3",
     "valore_fonte": 0.068,
     "differenza": -0.032,
-    "data": "2026-12-10"
+    "data": "2026-12-11"
    }
   },
   "debito_trimestrale": {
@@ -643,7 +646,7 @@
     "periodo_fonte": "2026-09",
     "valore_fonte": 94.1,
     "differenza": 0.0,
-    "data": "2026-12-10"
+    "data": "2026-12-11"
    }
   },
   "fiducia_consumatori": {
@@ -742,7 +745,7 @@
   "neet": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 1,
+    "versioni": 2,
     "revisioni": [],
     "n": 0,
     "al_rialzo": 0,
@@ -771,8 +774,7 @@
   }
  },
  "riepilogo": {
-  "confermato": 6,
-  "non_raggiungibile": 1
+  "confermato": 7
  },
  "revisioni_totali": 54
 }
