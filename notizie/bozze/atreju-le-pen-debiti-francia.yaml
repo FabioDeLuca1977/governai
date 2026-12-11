@@ -1,0 +1,146 @@
+id: atreju-le-pen-debiti-francia
+tipo: notizia
+titolo: "Le Pen, il giorno dopo Atreju: «Meloni si è legata all'Europa perché l'Italia ha molti debiti; la Francia no»"
+tema: Conti pubblici ed Europa
+data: "2026-12-11"
+riverifica: "2027-03-11"
+giudizio: in_parte
+in_breve: >-
+  Lo ha detto il segretario di Azione Carlo Calenda il 10 dicembre 2026 ad Atreju, nel dibattito sugli attacchi ibridi
+  (riportato da Il Fatto Quotidiano e La Sicilia). Il cuore regge: nell'intervista a Le Grand Continent uscita il
+  9 dicembre Marine Le Pen spiega davvero l'accettazione dei vincoli europei da parte di Giorgia Meloni con i conti
+  italiani, che definisce in una situazione estremamente grave. Due dettagli però non tornano. L'intervista è uscita
+  tre giorni dopo il suo intervento ad Atreju, non il giorno dopo. E Le Pen non dice che la Francia è senza debiti:
+  ammette la «sfortuna di bilancio» francese e fonda la maggiore libertà di Parigi su altro, cioè sull'essere
+  contributore netto e sull'avere avuto molto meno dal piano di ripresa. I dati Eurostat dicono che la Francia ha il
+  terzo debito dell'Unione in rapporto al PIL e un deficit più alto di quello italiano.
+fatti:
+  - testo: "La frase riportata: ad Atreju è stata ospitata Marine Le Pen, che il giorno dopo in un'intervista ha detto che Meloni si è legata all'Europa perché aveva molti debiti, mentre lei, non avendone, può fare come vuole. Detta il 10 dicembre 2026 nel dibattito sugli attacchi ibridi e la guerra cognitiva, con il ministro della Difesa e il presidente del Copasir."
+    fonte: "Il Fatto Quotidiano, 10 dicembre 2026 (parole tra virgolette); La Sicilia, 10 dicembre 2026 (riassunto, senza le parole esatte)"
+    link: https://www.ilfattoquotidiano.it/2026/12/10/calenda-contro-tutti-strappa-applausi-ad-atreju-io-non-mi-metto-con-il-campo-largo-perche-i-5-stelle-sono-la-peggiore-iattura-della-storia-di-questo-paese/8599172/
+  - testo: "Che cosa ha detto Le Pen. Nell'intervista a Le Grand Continent pubblicata il 9 dicembre 2026, alla domanda sui vincoli europei accettati da Meloni risponde che l'Italia è in una situazione di bilancio «estremamente grave». L'intervistatore le fa notare che quella francese non è migliore. Lei lo ammette («certo») e parla di «sfortuna di bilancio» della Francia, ma aggiunge: alla Francia non sono stati promessi 194 miliardi, è contributore netto dell'Unione e dal piano di ripresa ha avuto una somma non paragonabile a quella italiana, quindi non è nella stessa «dipendenza»."
+    fonte: "Le Grand Continent, intervista a Marine Le Pen, 9 dicembre 2026 (testo francese; versione italiana del 10 dicembre)"
+    link: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+  - testo: "Quindi Le Pen non dice che la Francia non ha debiti: dice che ha più libertà verso la Commissione europea perché riceve meno soldi dall'Unione. La parte «lei non ha debiti» è una sintesi di chi la critica, non una sua frase."
+    fonte: "Confronto di GovernAI tra la frase riportata dalle due testate e il testo dell'intervista"
+    tipo: stima
+  - testo: "I tempi: Le Pen ha parlato ad Atreju il 6 dicembre 2026; l'intervista è stata pubblicata il 9 dicembre in francese e il 10 in italiano. Sono tre giorni dopo, non «il giorno dopo». Quando l'intervista sia stata registrata la rivista non lo dice."
+    fonte: "Le Grand Continent (date di pubblicazione); La Sicilia, 10 dicembre 2026 (data dell'intervento ad Atreju)"
+    link: https://legrandcontinent.eu/it/2026/12/10/come-marine-le-pen-intende-guidare-la-francia-intervista-esclusiva/
+  - testo: "Debito pubblico nel 2025 in rapporto al PIL: Grecia 145,4%, Italia 136,7%, Francia 115,7%, Belgio 108,1%, Spagna 100,5%; media dell'Unione 81,5%. La Francia ha il terzo debito più alto dell'Unione. Dal 2019 il rapporto è salito di 17,5 punti in Francia (da 98,2%) e di 2,5 punti in Italia (da 134,2%)."
+    fonte: "Eurostat, tavola gov_10dd_edpt1 (notifica sui disavanzi eccessivi), aggiornata il 21 ottobre 2026"
+    link: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+  - testo: "In euro il debito francese è più grande di quello italiano: 3.460 miliardi contro 3.097 miliardi a fine 2025."
+    fonte: "Eurostat, tavola gov_10dd_edpt1, aggiornata il 21 ottobre 2026"
+    link: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+  - testo: "Deficit nel 2025: Francia 5,1% del PIL, Italia 3,1%; media dell'Unione 3,1%. Nel 2023 era il contrario: Italia 7,1%, Francia 5,4%."
+    fonte: "Eurostat, tavola gov_10dd_edpt1, aggiornata il 21 ottobre 2026"
+    link: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+  - testo: "Dove l'Italia sta peggio: gli interessi sul debito. Nel 2025 l'Italia ha pagato interessi pari al 3,8% del PIL, la Francia il 2,2%; media dell'Unione 1,9%. Nell'Unione solo l'Ungheria è allo stesso livello (3,8%); poi viene la Grecia (3,1%)."
+    fonte: "Eurostat, tavola gov_10dd_edpt1, aggiornata il 21 ottobre 2026"
+    link: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+  - testo: "Tutti e due i Paesi sono sotto procedura europea per deficit eccessivo, aperta dal Consiglio dell'Unione lo stesso giorno, il 26 luglio 2024. Il 21 gennaio 2025 il Consiglio ha chiesto all'Italia di rientrare entro il 2026 e alla Francia entro il 2029."
+    fonte: "Consiglio dell'Unione europea, pagina sulla procedura per i disavanzi eccessivi (ultima modifica 8 dicembre 2026)"
+    link: https://www.consilium.europa.eu/it/policies/excessive-deficit-procedure/
+  - testo: "Il piano di ripresa italiano vale 194,4 miliardi: 71,8 di sovvenzioni e 122,6 di prestiti, che vanno restituiti. Non sono quindi 194 miliardi di sussidi, come dice Le Pen nell'intervista. Il Consiglio dell'Unione ha approvato il piano il 13 luglio 2021, su richiesta del governo italiano di allora; il piano è stato modificato nel 2023."
+    fonte: "Commissione europea, pagina sul piano di ripresa e resilienza dell'Italia"
+    link: https://reforms-investments.ec.europa.eu/italys-recovery-and-resilience-plan
+  - testo: "Il piano francese vale 40,3 miliardi, tutti di sovvenzioni e nessun prestito."
+    fonte: "Commissione europea, pagina sul piano di ripresa e resilienza della Francia"
+    link: https://reforms-investments.ec.europa.eu/frances-recovery-and-resilience-plan
+  - testo: "Nel 2025 l'Italia ha versato al bilancio dell'Unione 19.871 milioni e ha ricevuto 44.393 milioni: saldo positivo di 24.522 milioni, dovuto soprattutto ai 31.068 milioni del piano di ripresa. Dal 2008 al 2020 il saldo era stato negativo; la Ragioneria prevede che, finiti gli effetti del piano, l'Italia torni contributore netto."
+    fonte: "Ragioneria generale dello Stato, Annuario statistico 2026, pagine 13, 128 e 129"
+    link: https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Pubblicazioni/Studi-e-do/annuario_statistico_della_ragioneria_generale_dello_stato/2026/Annuario_statistico_della_RGS_2026.pdf
+manca:
+  - "Le parole precise. Le Pen parla di «situazione di bilancio», non di «debiti», e riconosce che i conti francesi vanno male. La frase «lei non ha debiti» non è nell'intervista."
+  - "La base del confronto. In rapporto al PIL il debito italiano è 21 punti sopra quello francese; in euro è più grande quello francese; per deficit oggi sta peggio la Francia; per interessi sta peggio l'Italia. Dire chi ha «più debiti» dipende da quale misura si sceglie."
+  - "Il rumore statistico non cambia il quadro: le revisioni di Eurostat spostano questi rapporti di decimi di punto, le distanze tra Italia e Francia sono di più punti."
+  - "Chi ha deciso. I vincoli valgono per tutti: la procedura per deficit è stata aperta dal Consiglio dell'Unione per l'Italia e per la Francia nello stesso giorno. Il piano di ripresa italiano è stato chiesto e approvato nel 2021, prima dell'attuale governo, che lo ha modificato nel 2023."
+  - "Prima e dopo non vuol dire a causa. Che il governo italiano rispetti le regole europee «perché» ha i conti in difficoltà o riceve i fondi è una lettura di Le Pen: non è un fatto che si possa misurare. Lo stesso vale per l'idea che la Francia sarebbe più libera."
+  - "Il confronto con Paesi simili: anche Grecia, Belgio e Spagna hanno un debito sopra il 100% del PIL; Grecia e Spagna lo stanno riducendo, Francia, Belgio e Italia nel 2025 lo hanno visto salire."
+  - "«Contributore netto» va precisato: l'Italia lo è stata dal 2008 al 2020 e oggi non lo è solo per i fondi del piano di ripresa, in gran parte prestiti."
+punti_di_vista:
+  - chi: Chi difende i vincoli europei
+    testo: "Un Paese con un debito alto paga meno interessi se resta dentro le regole comuni e ha la Banca centrale europea alle spalle. Rispettare i patti non è debolezza: è ciò che tiene bassi i tassi. E la Francia, con il deficit al 5%, non è in posizione di dare lezioni."
+  - chi: Chi vuole più sovranità nazionale
+    testo: "Chi riceve fondi e prestiti da Bruxelles ha meno margine per dire di no. Un Paese dovrebbe poter decidere il proprio bilancio e far prevalere la propria Costituzione, anche a costo di uno scontro con la Commissione. È la tesi di Le Pen, e in Italia l'hanno sostenuta partiti diversi."
+  - chi: Chi guarda ai mercati
+    testo: "Conta poco chi versa di più a Bruxelles: conta se chi presta denaro si fida. Dal 2023 l'Italia ha più che dimezzato il deficit; la Francia lo ha ridotto di pochi decimi. La libertà di manovra di un governo dipende dai conti e dalla crescita, non dalle dichiarazioni."
+valori: [RIS, FUT, FID]
+domande:
+  - "Quando senti «ha tanti debiti», si parla del debito in rapporto al PIL, del debito in euro, del deficit dell'anno o degli interessi?"
+  - "Chi riferisce le parole di un altro le riporta com'erano? Dov'è l'intervista originale?"
+  - "Un Paese che riceve fondi europei è meno libero, o è più libero perché paga meno interessi? Con quali dati si può decidere?"
+da_verificare:
+  - "Le parole esatte di Calenda nella registrazione integrale di Radio Radicale (settima giornata, 10 dicembre 2026): la pagina chiede una verifica anti-robot e non è stata aperta. La frase è presa da Il Fatto Quotidiano (virgolettato) e da La Sicilia (riassunto)."
+  - "Se «il giorno dopo» si riferisce ad altre dichiarazioni di Le Pen del 7 dicembre: non ne abbiamo trovate; l'unica intervista con questo contenuto è quella di Le Grand Continent del 9 dicembre."
+  - "La data in cui l'intervista a Le Grand Continent è stata registrata (prima o dopo il 6 dicembre): la rivista non la indica."
+  - "Il saldo della Francia verso il bilancio dell'Unione («contributore netto»): non abbiamo aperto una fonte primaria (Commissione europea, spese e entrate dell'Unione per Stato membro). Va scaricato e confrontato con quello italiano al netto del piano di ripresa."
+  - "La versione italiana dell'intervista traduce «sans commune mesure» con «di gran lunga superiore», che rovescia il senso: abbiamo usato il testo francese."
+  - "La pagina della Commissione sul piano italiano dice che il totale di 194,4 miliardi comprende anche una parte finanziata con risorse nazionali: da chiarire, perché 71,8 + 122,6 fa già 194,4."
+  - "Il deficit del 2023: Eurostat oggi dà 7,1% per l'Italia e 5,4% per la Francia; il Consiglio, nella decisione del 2024, citava 7,4% e 5,5% (dati poi rivisti)."
+  - "Lo stato della procedura per deficit dell'Italia: secondo la stampa di novembre 2026 la Commissione valuta la chiusura nella primavera 2027; nessun atto del Consiglio l'ha ancora chiusa."
+  - "Rendimenti dei titoli di Stato italiani e francesi a dicembre 2026 (Banca d'Italia, Banque de France, BCE): servono per il punto di vista «mercati»."
+fonti:
+  - [https://www.ilfattoquotidiano.it/2026/12/10/calenda-contro-tutti-strappa-applausi-ad-atreju-io-non-mi-metto-con-il-campo-largo-perche-i-5-stelle-sono-la-peggiore-iattura-della-storia-di-questo-paese/8599172/, "Il Fatto Quotidiano, 10 dicembre 2026"]
+  - [https://www.lasicilia.it/news/politica/3097148/calenda-ad-atreju-no-al-campo-largo-applausi-a-chi-loda-putin-sotto-accusa-e-le-pen-nel-mirino.html, "La Sicilia, 10 dicembre 2026"]
+  - [https://www.freedom24news.eu/archives/51628, "Freedom24news, dicembre 2026 (terza ripresa, senza data esplicita)"]
+  - [https://gazzettadimalta.com/italia/atreju-2026-lagenda-di-giovedi-10-dicembre-dibattiti-panel-e-interviste/, "Gazzetta di Malta, agenda di Atreju del 10 dicembre 2026"]
+  - [https://www.radioradicale.it/scheda/806148/atreju-2026-il-futuro-ci-chiama-ancora-settima-giornata, "Radio Radicale, Atreju 2026, settima giornata (registrazione, non aperta)"]
+  - [https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/, "Le Grand Continent, intervista a Marine Le Pen, 9 dicembre 2026 (francese)"]
+  - [https://legrandcontinent.eu/it/2026/12/10/come-marine-le-pen-intende-guidare-la-francia-intervista-esclusiva/, "Le Grand Continent, intervista a Marine Le Pen, 10 dicembre 2026 (italiano)"]
+  - ["https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en", "Eurostat, debito, deficit e interessi delle amministrazioni pubbliche (gov_10dd_edpt1)"]
+  - [https://www.consilium.europa.eu/it/policies/excessive-deficit-procedure/, "Consiglio dell'Unione europea, procedura per i disavanzi eccessivi"]
+  - [https://reforms-investments.ec.europa.eu/italys-recovery-and-resilience-plan, "Commissione europea, piano di ripresa e resilienza dell'Italia"]
+  - [https://reforms-investments.ec.europa.eu/frances-recovery-and-resilience-plan, "Commissione europea, piano di ripresa e resilienza della Francia"]
+  - [https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Pubblicazioni/Studi-e-do/annuario_statistico_della_ragioneria_generale_dello_stato/2026/Annuario_statistico_della_RGS_2026.pdf, "Ragioneria generale dello Stato, Annuario statistico 2026"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026, 10 dicembre: l'unica frase fattuale e verificabile dell'esponente di opposizione ospite della giornata, ripresa da due testate; le altre sue frasi più riprese sono giudizi politici"
+richiesta: "notizie/richieste/2026-12-08-atreju-10-dicembre.md"
+controllo:
+  esito: concorda_con_correzioni
+  note: >
+    Controllo indipendente dell'11 dicembre 2026, fatto da chi non ha scritto la bozza. LINK: aperti tutti e dodici.
+    Rispondono tutti (codice 200). Il Fatto Quotidiano (pubblicato il 10 dicembre 2026 alle 22:35) riporta tra
+    virgolette la frase di Calenda con «il giorno dopo», i «molti debiti» e Le Pen che «non aveva debito», e il
+    dibattito con il ministro della Difesa e il presidente del Copasir. La Sicilia (10 dicembre, 23:54) attribuisce a
+    Calenda l'attacco a Le Pen per le dichiarazioni su Meloni e sui conti italiani, dà il 6 dicembre come data di Le
+    Pen ad Atreju e cita l'intervista del 9 dicembre, ma non riporta le parole esatte. Freedom24news (11 dicembre)
+    conferma l'attribuzione in forma generica. Gazzetta di Malta (9 dicembre) conferma il dibattito delle 19.30 del
+    10 dicembre. Radio Radicale mostra solo la verifica anti-robot: non l'ho superata, quindi le parole esatte restano
+    appoggiate a una sola testata (già scritto in da_verificare). Le Grand Continent: testo francese del 9 dicembre e
+    versione italiana del 10 dicembre confermati; ci sono la «situation budgétaire extrêmement grave», il «Certes»,
+    il «malheur budgétaire», i 194 miliardi «de subventions», il contributore netto, la «dépendance»; confermato anche
+    l'errore della traduzione italiana («di gran lunga superiore» per «sans commune mesure»). Nella stessa intervista
+    Le Pen definisce i conti francesi in una situazione molto pericolosa: rafforza il punto che non dice «la Francia
+    non ha debiti». La pagina Eurostat si apre solo con il browser (JavaScript); ho ricontrollato i numeri con l'API
+    pubblica della tavola gov_10dd_edpt1 (aggiornamento 21 ottobre 2026). Consiglio dell'Unione: 26 luglio 2024,
+    21 gennaio 2025, rientro entro il 2026 (Italia) e 2029 (Francia), ultima modifica 8 dicembre 2026, deficit 2023
+    citati 7,4% e 5,5%: tutto confermato. Commissione: 194,4 = 71,8 + 122,6 miliardi, approvazione 13 luglio 2021,
+    modifiche 2023, nota sulle risorse nazionali; Francia 40,3 miliardi, zero prestiti: confermato. Annuario RGS 2026
+    (PDF): 19.871, 44.393, 24.522 e 31.068 milioni, saldo negativo 2008-2020, ritorno previsto a contributore netto:
+    confermato. NUMERI EUROSTAT: debito 2025 Grecia 145,4, Italia 136,7, Francia 115,7, Belgio 108,1, Spagna 100,5,
+    UE 81,5; 2019 Francia 98,2 e Italia 134,2 (+17,5 e +2,5); debito in euro 3.460 e 3.097 miliardi; deficit 2025
+    5,1 e 3,1 (UE 3,1), 2023 7,1 e 5,4; interessi 3,8, 2,2, UE 1,9, Grecia 3,1; differenza di 21 punti; debito in calo
+    in Grecia e Spagna e in salita in Francia, Belgio e Italia: tutto corrisponde. CORREZIONI FATTE: (1) interessi:
+    la bozza diceva che solo la Grecia si avvicina all'Italia, ma per Eurostat l'Ungheria nel 2025 è al 3,8% come
+    l'Italia (prima dell'arrotondamento circa 3,7 contro 3,85); ho corretto la frase. (2) Punto di vista «mercati»:
+    «l'Italia ha ridotto il deficit e la Francia no» contraddiceva i fatti della bozza (Francia 5,4 nel 2023, 5,8 nel
+    2024, 5,1 nel 2025); ora dice che l'Italia lo ha più che dimezzato dal 2023 e la Francia lo ha ridotto di pochi
+    decimi. (3) Fonte del primo fatto: precisato che le virgolette sono del Fatto Quotidiano e che La Sicilia
+    riassume. (4) Annuario RGS: i versamenti di 19.871 milioni sono a pagina 128 oltre che a pagina 13; aggiunta la
+    pagina. REGOLE: attribuzione a Calenda da tre testate di dicembre 2026 (le parole esatte da una sola); nomi solo
+    di chi è nella notizia (Calenda, Le Pen, Meloni), ministro e presidente del Copasir indicati per ruolo; nessuna
+    frase copiata oltre 15 parole (controllo automatico sui testi delle fonti: le sole coincidenze lunghe sono gli
+    indirizzi dei link); tre punti di vista seri; il saldo francese verso l'Unione, senza fonte primaria, è in
+    da_verificare e non è dato come fatto. TRAPPOLE DEI NUMERI: rumore (distanze di più punti contro revisioni di
+    decimi: regge; solo il confronto Italia-Ungheria sugli interessi è dentro l'arrotondamento); base di confronto
+    (quattro misure distinte, 2019 come anno prima della pandemia; il 7,1% italiano del 2023 risente del Superbonus e
+    non va letto come tendenza); rotture di serie (nessuna segnalata da Eurostat su questi valori); Paesi simili
+    (Grecia, Belgio, Spagna, e ora Ungheria per gli interessi); prima e dopo non è causa (già in «manca»). GIUDIZIO:
+    concordo con in_parte. Il cuore della frase regge, due dettagli no («il giorno dopo», «non ha debiti»), e la bozza
+    applica lo stesso metro a Le Pen (i 194 miliardi non sono tutti sovvenzioni). RISERVE per chi approva, non
+    corrette: i due dettagli che abbassano il giudizio vengono dal virgolettato di una sola testata, e la
+    registrazione di Radio Radicale non è stata ascoltata; il titolo mette tra virgolette una sintesi, non le parole
+    esatte, e non dice che la frase è di Calenda (lo dice in_breve).

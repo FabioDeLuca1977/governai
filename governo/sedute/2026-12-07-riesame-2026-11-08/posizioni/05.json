@@ -1,0 +1,76 @@
+{
+ "area": "05",
+ "risposta_alla_domanda": "Parto dalla mia posizione dell'8 novembre e la confermo nell'impianto, con tre cambiamenti dichiarati. Che cosa è cambiato nei dati: la disoccupazione sotto i 25 anni è passata dal 19,9% di settembre al 21,8% di ottobre (+2,7 punti sull'anno, sopra il 20% da giugno) e ha fatto scattare un'allerta che indica le varianti piene di 05-C4, 05-C2 e 05-C1; lo spread è salito da 88,9 a 126,4 punti base e l'allerta corrispondente chiede di non aprire nuova spesa permanente. Le due allerte chiedono cose opposte. Per la mia area scelgo così: non chiedo le varianti piene di 05-C4 e 05-C2 (1,15 mld di spesa permanente in più senza copertura certificata) e rispondo all'allerta sui giovani dentro le varianti in vigore, con spesa a termine su FSE+ e con un ordine interno di priorità. Primo cambiamento: ritiro la richiesta di 05-C3 ESSENZIALE e confermo la ZERO, perché le coperture su SPESE_FISCALI e SAD non sono certificate e la rinuncia che offrivo in cambio (05-C2 a PILOTA) contrastava con la regola che protegge il nucleo robusto; ritiro quindi anche quell'offerta. Secondo: accolgo il rilievo del costituzionalista e del giurista su 05-C4, cioè la borsa alle persone idonee è un livello essenziale e va coperta per intero nella stessa legge, separata da ITS e residenze che restano graduabili. Terzo: non presento più ITS, competenze e dispersione come risposta al dato di ottobre; agiscono in anni, come dicono gli esperti di finanza pubblica, lavoro e macroeconomia, e abbasso di conseguenza la soglia della mia scommessa sui NEET. Confermo 05-C1 PIENA, 05-C5, 05-C6 e 05-C7 ESSENZIALE, i piloti 05-C11 e 05-C12, 05-C13 e 05-C14 ZERO. Nessun obbligo UE critico in scadenza tocca le proposte dell'area 05 tra quelli elencati nell'ordine del giorno. Il mandato M007 (ponte per chi fa ricerca con contratti PNRR, dentro i fondi PRIN/FIS) scade il 31 dicembre 2026, lo stesso giorno degli ultimi pagamenti del PNRR, ed è l'atto più urgente dell'area.",
+ "situazione": "Il dato nuovo dell'area è la disoccupazione sotto i 25 anni al 21,8% a ottobre 2026 (+0,8 sul mese, +2,7 sull'anno; era al 19,9% a settembre nella seduta dell'8 novembre): il salto di un mese sta dentro il rumore della serie, ma la tendenza da giugno e la disoccupazione totale al 6,5% (+0,8 sull'anno) indicano un indebolimento reale, più forte in Italia che nell'area dell'euro (21,8% contro 15,7%). I NEET 15-29 restano al 13,3% (2025, -1,9 punti): è un dato annuale che non vede ancora il secondo semestre 2026. Il quadro dei conti è più stretto dell'8 novembre: spread a 126,4 punti base (+37,5), rendimento decennale al 4,68%, inflazione ferma al 5,6%, debito trimestrale al 139,9% del PIL, risorse generali a margine zero (13,94 contro 13,94 mld), RIALLOCAZIONE a 5,93 contro 3,42, RIORDINO_BONUS a 1,09 contro 0,31 e COESIONE_2127 piena (2,00 su 2,00). La spesa in ricerca e sviluppo resta all'1,37% del PIL nel 2025 contro la base 1,41%, e il 31 dicembre 2026 finiscono i pagamenti del PNRR che reggono una parte delle borse di studio e dei contratti di ricerca a tempo determinato. La fecondità a 1,18 (2024) conferma il calo degli alunni, ma il risparmio sugli organici vale come copertura solo dopo la certificazione del mandato M022.",
+ "richieste": [
+  {
+   "azione": "modificare",
+   "proposta": "05-C4",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la ESSENZIALE dell'8 novembre (0,30 / 0,40 / 0,45 mld) e non chiedo la PIENA (0,85 mld) che l'allerta sulla disoccupazione giovanile indicherebbe: sarebbero 0,40 mld di spesa permanente in più su spese fiscali non ancora riconciliate (M011), con lo spread a 126,4 punti base. Su questo seguo gli esperti di finanza pubblica e di macroeconomia. Chiedo invece una modifica di testo, che accoglie il parere del costituzionalista e del giurista: la borsa a tutte le persone idonee è un livello essenziale (art. 34 Cost.; d.lgs. 68/2012) e non può stare sotto la formula «nel limite delle coperture certificate». La legge va divisa in due: le borse, con onere valutato e coperto per intero e per anno nello stesso atto, senza entrate da un riordino futuro; ITS Academy e residenze, con limite massimo di spesa graduabile. Ordine interno confermato: prima le borse, poi i posti ITS (iscritti circa 33.400, dato di stampa da verificare; 84% con un lavoro a un anno secondo INDIRE), per ultime le residenze. I riparti del Fondo integrativo e del Fondo ITS, compresa la quota del 30% legata agli esiti, passano per l'intesa in Conferenza. Persone laureate 25-34 al 31,1% contro il 44,8% UE: la misura serve Apprendimento e cultura, Equità e Futuro, ma agisce in anni e non la presento come risposta al dato di ottobre.",
+   "pre_mortem": "La Ragioneria non trova nella legge di bilancio 2027 una copertura certa per la quota di borse finora pagata dal PNRR (circa 150 mln su 708, fonte di stampa, da verificare): le borse 2027/28 vengono pagate in ritardo o tornano le persone idonee senza borsa, mentre ITS e residenze restano fermi in attesa della riconciliazione delle spese fiscali. Secondo rischio: l'intesa in Conferenza sul criterio degli esiti occupazionali allunga i tempi oltre l'anno formativo 2027/28.",
+   "effetti_altri": [
+    {"area": "01", "segno": "-", "effetto": "La copertura piena e certa delle borse nello stesso atto toglie flessibilità al MEF: la parte borse non si può più ridurre in proporzione se il riordino delle spese fiscali rende meno, e va trovata tra voci già quantificate nella relazione tecnica."},
+    {"area": "02", "segno": "+", "effetto": "Più diplomati ITS con alta occupabilità nel medio periodo; nessun effetto atteso sulla disoccupazione giovanile del 2027."},
+    {"area": "04", "segno": "-", "effetto": "Le residenze usano 0,10 mld di COESIONE_2127, fondo pieno (2,00 su 2,00) e valido solo per spese entro il 31/12/2029; l'uso degli immobili pubblici dismessi compete con le dismissioni per ridurre il debito. Lo slittamento che offro attenua l'effetto."},
+    {"area": "08", "segno": "-", "effetto": "Servono due intese in Conferenza Stato-Regioni (Fondo integrativo, Fondo ITS): carico in più per i rapporti con le Regioni e tempi più lunghi."}
+   ],
+   "scommessa": {"indicatore": "neet", "condizione": "<", "soglia": 13.3, "periodo": "2028", "probabilita": 0.6}
+  },
+  {
+   "azione": "adottare",
+   "proposta": "05-C2",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la ESSENZIALE (0,05 / 0,25 / 0,45 mld) e ritiro l'offerta dell'8 novembre di scendere a PILOTA: la proposta è nel nucleo robusto e oggi è una delle tre priorità dell'allerta sui giovani. Non chiedo la PIENA (1,20 mld): l'esperto di finanza pubblica dà parere contrario per 0,75 mld di spesa permanente senza copertura certificata, e non ho dati per discostarmene. La risposta all'allerta resta quella a costo invariato già in vigore: dote maggiorata prima a chi ha meno di 30 anni ed è senza lavoro o senza diploma, con avvio su FSE+ fino al 2029 (spesa a termine, fuori dalla spesa netta). Accolgo le condizioni del costituzionalista e del giurista: la priorità per età va scritta in legge, legata all'indicatore dell'allerta (disoccupazione sotto i 25 anni sopra il 20%) e con un termine finale; la delega va in un disegno di legge collegato, con princìpi numerati, pareri parlamentari e intesa in Conferenza, perché la formazione professionale è materia regionale; l'accreditamento resta aperto agli enti di altri Stati membri. Il coordinamento con la L. 206/2026 sui giovani è da verificare sul testo. La quota permanente (0,30 mld dalla confluenza dei fondi per la formazione) si attiva solo dopo l'accertamento.",
+   "pre_mortem": "La riprogrammazione del FSE+ richiede il consenso delle Regioni che gestiscono i programmi e l'approvazione della Commissione: i conti partono in ritardo e nel 2027 la dote arriva a poche persone, proprio mentre l'allerta è attiva. Secondo rischio: senza orientamento, la dote è usata soprattutto da chi è già istruito e non raggiunge i giovani senza diploma.",
+   "effetti_altri": [
+    {"area": "02", "segno": "+", "effetto": "Formazione mirata ai giovani senza lavoro o senza diploma, complementare al pilota 02-C10 sul primo lavoro con formazione."},
+    {"area": "02", "segno": "-", "effetto": "La confluenza del Fondo Nuove Competenze e dello 0,30% non optato toglie al Ministero del lavoro e ai fondi interprofessionali la gestione di 0,30 mld; la priorità agli under 30 riduce nel breve la dote disponibile per i lavoratori adulti."},
+    {"area": "04", "segno": "-", "effetto": "L'avvio su FSE+ occupa spazio in COESIONE_2127, già pieno: ogni euro va tolto ad altri programmi di coesione, anche regionali."},
+    {"area": "09", "segno": "-", "effetto": "Il conto gestito dall'INPS richiede sviluppo informatico e interoperabilità con le Regioni: carico per le strutture digitali."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "adottare",
+   "proposta": "05-C1",
+   "variante": "PIENA",
+   "motivazione": "Confermo la PIENA: è già la variante che l'allerta sui giovani chiede ed è compatibile con l'allerta sullo spread, perché nel 2027-2028 costa 0,03 e 0,15 mld su FSE+, cioè spesa a termine fuori dalla spesa netta. Il costituzionalista dà parere favorevole. Interviene dove il bisogno è più alto: abbandono precoce al 13,7% nelle Isole e al 10,1% tra i maschi contro l'8,2% nazionale (2025), 44,1% tra chi è arrivato in Italia tra i 16 e i 24 anni. La quota permanente dal 2029 (0,17 mld dall'adeguamento dell'organico al calo degli alunni, solo tramite ricambio) resta scritta come limite massimo e parte solo dopo la certificazione unica del mandato M022, che conta ogni posto una volta sola anche per 05-C11 e 05-C12; se la Ragioneria certifica meno, la platea si ferma alle circa 750 scuole della ESSENZIALE senza coperture sostitutive. Serve Apprendimento e cultura, Equità e Rispetto; l'allerta precoce segnala e non decide (AI Act).",
+   "pre_mortem": "La Ragioneria certifica che il risparmio dal calo degli alunni è in gran parte già nei conti tendenziali (5.660 posti della L. 207/2024 e 4.925 della manovra 2027): dal 2029 la quota permanente non c'è, il FSE+ finisce e le squadre costruite in due anni si sciolgono prima della valutazione al terzo anno.",
+   "effetti_altri": [
+    {"area": "01", "segno": "-", "effetto": "Il risparmio sugli organici resta nella scuola invece di ridurre la spesa, e pesa su RIALLOCAZIONE, fondo oltre la capienza (5,93 contro 3,42)."},
+    {"area": "04", "segno": "-", "effetto": "Usa FSE+ dentro COESIONE_2127, fondo pieno: serve una riprogrammazione che toglie spazio ad altri interventi."},
+    {"area": "02", "segno": "+", "effetto": "Meno abbandono e, negli anni, meno NEET; percorsi ponte con CPIA e formazione professionale per chi arriva tardi."},
+    {"area": "09", "segno": "-", "effetto": "Il sistema di allerta precoce richiede valutazione d'impatto sui dati di studentesse e studenti e conformità all'AI Act."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "adottare",
+   "proposta": "05-C3",
+   "variante": "ZERO",
+   "motivazione": "Cambio posizione rispetto all'8 novembre, quando chiedevo la ESSENZIALE: confermo la ZERO per il 2027-2029 (Agenzia nazionale della ricerca, percorso di carriera unico, calendario fisso dei bandi, senza oneri). Il bisogno non è diminuito: la spesa in ricerca è all'1,37% del PIL contro la base 1,41% e la raccomandazione n. 3 del Semestre europeo 2026 chiede di migliorare il percorso dei ricercatori. Ma le coperture che indicavo (SPESE_FISCALI e SAD) non sono certificate, i mandati M002, M011 e M012 scadono tra gennaio e febbraio 2027 e l'allerta sullo spread esclude nuova spesa permanente; la regola FUT della Carta viene prima. Resta un punto che non si può rinviare: il ponte per chi fa ricerca con contratti PNRR in scadenza, dentro i fondi PRIN/FIS esistenti (mandato M007, scadenza 31 dicembre 2026, lo stesso giorno della fine dei pagamenti PNRR). Chiedo che il decreto indichi il numero di contratti coperti e la selezione per merito; il numero nazionale dei contratti in scadenza non è disponibile da fonte ufficiale e il DM MUR 193/2026 (1.694 contratti) è da verificare sul testo. La ESSENZIALE torna al Consiglio dopo le certificazioni e il rientro dello spread, con incrementi annui coperti nella stessa legge e sospesi in automatico se la copertura manca.",
+   "pre_mortem": "Il ponte dentro PRIN/FIS copre solo una parte dei contratti e toglie risorse ai bandi ordinari: una quota di ricercatrici e ricercatori formati con fondi pubblici lascia l'università o l'Italia nel 2027, e la spesa in ricerca scende ancora prima che la ESSENZIALE possa essere riesaminata.",
+   "effetti_altri": [
+    {"area": "01", "segno": "+", "effetto": "Nessuna nuova spesa permanente nel 2027-2029: si liberano fino a 0,60 mld nel 2029 rispetto alla mia richiesta dell'8 novembre su SPESE_FISCALI e SAD."},
+    {"area": "01", "segno": "-", "effetto": "Meno ricerca pubblica pesa sull'innovazione delle imprese, la cui spesa in ricerca è già scesa allo 0,76% del PIL (base 0,80)."},
+    {"area": "03", "segno": "+", "effetto": "Il fondo SAD non è più conteso dalla ricerca e resta al bonus clima e alle misure ambientali."},
+    {"area": "06", "segno": "-", "effetto": "Il ponte dentro PRIN/FIS riduce i fondi dei bandi ordinari, anche per la ricerca biomedica."}
+   ],
+   "scommessa": null
+  }
+ ],
+ "rinunce": [
+  "Varianti piene di 05-C4 (0,85 mld) e 05-C2 (1,20 mld): non le chiedo, anche se l'allerta sulla disoccupazione giovanile le indica, finché lo spread non torna sotto 100 punti base per due mesi consecutivi e le certificazioni M011 e M012 non sono consegnate.",
+  "05-C3 Carriere della ricerca: rinuncio alla ESSENZIALE chiesta l'8 novembre e resto alla ZERO per il 2027-2029, purché resti il ponte del mandato M007 dentro i fondi PRIN/FIS.",
+  "05-C4, residenze: la quota su COESIONE_2127 (0,10 mld) può slittare di due anni se la coesione serve a una priorità d'allerta. Non rinuncio alla copertura piena delle borse per le persone idonee, che è un livello essenziale.",
+  "05-C5 Scuole aperte: la tranche 2027 (0,10 mld) può slittare all'anno scolastico 2028/29 se la relazione tecnica sulla Carta Valore con ISEE dà meno di 0,09 mld.",
+  "05-C6 AI a scuola: se il vincolo sulla Carta del docente non è approvato resta la ZERO (curricolo e regola della decisione umana), senza copertura sostitutiva.",
+  "05-C12 e 05-C14 restano a PILOTA e ZERO, e 05-C8, 05-C9 e 05-C10 restano rinviate, anche se il programma del momento le indica in varianti più alte o le include: poggiano su coperture entrate nel menu dopo l'8 novembre e non ancora ricostruite (M055)."
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "disoccupazione_giovani", "condizione": ">", "soglia": 20.0, "periodo": "2026-11", "probabilita": 0.8},
+  {"indicatore": "inflazione", "condizione": ">", "soglia": 4.5, "periodo": "2026-12", "probabilita": 0.85},
+  {"indicatore": "fecondita", "condizione": "<", "soglia": 1.16, "periodo": "2025", "probabilita": 0.8}
+ ]
+}

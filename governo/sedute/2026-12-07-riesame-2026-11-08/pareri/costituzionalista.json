@@ -1,0 +1,237 @@
+{
+ "esperto": "costituzionalista",
+ "sintesi": "Risposta alla domanda del riesame. L'8 novembre il Consiglio si riunì senza esperti, quindi non esiste un mio parere di allora: parto dall'esame costituzionale delle decisioni sui conti (costituzione/esami/governai_conti_2027_2029.md, 8/11/2026) e dai pareri che ho dato nelle sedute successive. I fatti nuovi (spread a 126,4 punti base, disoccupazione giovanile al 21,8%) non cambiano alcun parametro costituzionale e non rendono illegittima nessuna delle 86 misure in vigore: finché il Consiglio non spende a debito, l'art. 81, secondo comma, non entra in gioco. Cambiano però due cose pratiche. Primo: la regola «nessuna nuova spesa permanente finché lo spread non rientra» è una scelta prudenziale legittima, ma se condiziona l'avvio di una spesa va scritta in legge con soglia, fonte del dato e atto di accertamento, e non può sospendere prestazioni che la legge qualifica come livello essenziale o diritto (borse di studio alle persone idonee, art. 34). Secondo: la nuova allerta sui giovani indica le varianti piene di 05-C4, 05-C2 e 05-C1, ma la Costituzione non impone di salire: impone solo che ciò che si adotta abbia copertura nella stessa legge, intesa con le Regioni dove la materia è regionale (formazione professionale, diritto allo studio) e criteri oggettivi per ogni priorità per età. Non rilevo illegittimità probabili. Restano aperti i tre dubbi seri già noti (01-P2, coperture a gradini, 04-P3 dopo il d.lgs. 147/2026) e il silenzio-assenso di 03-P2, con due scadenze al 31 dicembre 2026 (mandato M003 e DPCM sulla compartecipazione per il trasporto locale). Dall'8 novembre il quadro normativo è cambiato (clausola nazionale adottata dal Consiglio UE il 9/11/2026, DL 207/2026 sull'energia, L. 206/2026 sui giovani): alcune schede vanno rilette su questi atti prima del deposito.",
+ "pareri": [
+  {
+   "tema": "Spread in salita e regola «nessuna nuova spesa permanente»: che cosa dice l'art. 81 e come si scrive una spesa condizionata",
+   "parere": "Lo spread non è un parametro costituzionale: nessuna norma vieta di spendere quando sale. Il vincolo giuridico resta quello di sempre: ogni legge che comporta oneri indica i mezzi per farvi fronte, per ciascun anno e nello stesso atto (art. 81, terzo comma), e il ricorso al debito è ammesso solo per il ciclo o per eventi eccezionali, con voto delle Camere a maggioranza assoluta (art. 81, secondo comma; art. 6 L. 243/2012). La linea del Consiglio (nessuna variante a debito) resta dentro questi limiti. Tre conseguenze. (1) La regola dell'allerta è un autovincolo prudenziale: è legittima e coerente con l'equilibrio di bilancio e con la responsabilità verso le generazioni future, ma non ha forza di legge finché non è scritta in una legge. (2) Se l'avvio di una spesa viene subordinato al «rientro dello spread» (così la decisione del 12/11/2026 sulla quota di mantenimento di 04-P3 e la regola del mandato M056: sotto 100 punti base per due mesi consecutivi), la condizione deve stare nella legge che autorizza la spesa, con soglia, serie statistica di riferimento e decreto del Ministro dell'economia che accerta l'avveramento; l'«atto ricognitivo» può accertare, non autorizzare spesa nuova. È lo stesso dubbio serio trasversale sulle coperture a gradini, non ancora chiuso. (3) La condizione non può valere per prestazioni che la legge qualifica come livello essenziale o che attuano un diritto incomprimibile: quelle si finanziano comunque, e una clausola «nel limite delle coperture certificate» è in contraddizione con la qualifica di LEP. Argomento contrario, da dichiarare: la Corte ammette la gradualità nell'attuazione dei diritti sociali e lascia al legislatore un margine ampio sulla tempistica; il confine con il nucleo incomprimibile si decide caso per caso. Sul piano dei conti, il margine zero tra spesa e gettito minimo sulle risorse generali (13,94 contro 13,94 mld) significa che ogni copertura non accertata rende scoperta, in senso giuridico, la spesa che vi si appoggia.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenze 1/1966, 70/2012 e 26/2013 (registro verificato costituzione/giurisprudenza_verificata.json)",
+     "dato": "1/1966: anche gli oneri degli esercizi futuri richiedono una copertura credibile. 70/2012: illegittima la copertura con entrate solo presunte. 26/2013: illegittime le spese continuative senza copertura per gli esercizi successivi."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 18/2019 (registro verificato)",
+     "dato": "Illegittima una norma che allungava nel tempo il ripiano del disavanzo di un ente: l'equilibrio di bilancio tutela anche l'equità tra le generazioni."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 275/2016 (registro verificato)",
+     "dato": "La garanzia del nucleo incomprimibile di un diritto (trasporto degli alunni con disabilità) non può dipendere dalle disponibilità di bilancio."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, sezioni 1, 2 e 3 (2026)",
+     "dato": "Spread 126,4 pb a ottobre 2026 (+37,5 nel mese); rendimento decennale 4,68%; debito 139,9% del PIL nel 2026-Q2 (+1,3). Risorse generali: spesa 13,94 mld pari al gettito minimo 13,94. Fondo RIALLOCAZIONE: spesa 5,93 contro 3,42; RIORDINO_BONUS: 1,09 contro 0,31."
+    },
+    {
+     "fonte": "Verbale 2026-11-12-riesame-2026-11-08-1-conti-in-ordine, decisione 04-P3; mandato M056",
+     "dato": "La quota di mantenimento di 04-P3 (0,42 mld a regime) «si attiva con atto ricognitivo» dopo stima validata, gettito SAD certificato e rientro dello spread; regola di rientro: sotto 100 punti base per due mesi consecutivi."
+    },
+    {
+     "fonte": "costituzione/esami/governai_conti_2027_2029.md, sezione 3 (8/11/2026)",
+     "dato": "Esito «dubbio serio, trasversale» sulle salite di variante con atto ricognitivo; riformulazione tipo: limite massimo di spesa autorizzato in legge, subordinato all'accertamento con decreto del MEF, ridotto in proporzione se l'accertamento è inferiore."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non esiste una pronuncia della Corte su una spesa la cui efficacia dipende da un indicatore di mercato come lo spread: la conclusione applica i principi generali sulla copertura e sulla riserva di legge. Non conosco i profili annuali di gettito e spesa per fondo (mandati M002, M011, M012, M055 aperti): senza di essi non si può dire quali limiti massimi siano coperti anno per anno. Lo sbilancio dei fondi RIALLOCAZIONE e RIORDINO_BONUS nella tabella potrebbe dipendere dal modo in cui il motore conta le coperture: da chiarire con la Ragioneria. Il testo vigente degli artt. 17 e 21 della L. 196/2009 e dell'art. 6 della L. 243/2012 non è stato riletto oggi su Normattiva."
+  },
+  {
+   "tema": "Nuova allerta sulla disoccupazione giovanile: competenze, livelli essenziali e criteri per età (05-C4, 05-C2, 05-C1, 02-C10)",
+   "parere": "L'allerta indica le varianti piene su ITS, competenze e dispersione; l'allerta sullo spread dice di non aggiungere spesa permanente. Scegliere tra le due è una decisione politica, che spetta al Consiglio. La mia materia fissa quattro punti. (1) Che cosa non si può rinviare: la borsa di studio alle persone idonee attua l'art. 34, terzo e quarto comma, e la scheda 05-C4 la qualifica come livello essenziale; se è LEP va finanziata per intero, e la formula «spesa autorizzata nel limite delle coperture certificate» della decisione del 12/11/2026 non può applicarsi a questa parte. ITS e residenze sono invece spesa discrezionale e possono essere graduati. (2) Chi decide: la formazione professionale è materia regionale residuale e il diritto allo studio è gestito dalle Regioni; i fondi statali (Fondo integrativo, Fondo ITS, concorso all'offerta formativa dell'apprendistato) si ripartiscono previa intesa, e la quota del 30% del Fondo ITS legata agli esiti occupazionali è un criterio di riparto che va scritto in legge e definito d'intesa. (3) Delega di 05-C2: i quattro principi dell'art. 2 sono un inizio, ma mancano i pareri parlamentari, la disciplina degli oneri e l'intesa sugli schemi di decreto; una delega non può stare nella legge di bilancio. (4) Priorità per età: la modifica decisa il 12/11/2026 (dote maggiorata prima a chi ha meno di 30 anni ed è senza lavoro o senza diploma, finché dura l'allerta) introduce una differenza di trattamento per età. Regge se è scritta in legge, legata a un indicatore oggettivo e pubblico, temporanea e senza togliere ad altri un diritto già maturato; non regge se resta una prassi di gestione decisa volta per volta (art. 3). Stesso criterio per i piloti in poche Regioni (02-C10 PILOTA): base legislativa, criteri di scelta dei territori e durata in legge, adesione con accordo.",
+   "evidenze": [
+    {
+     "fonte": "Cruscotto (contesto.json), ISTAT via serie del progetto",
+     "dato": "Disoccupazione under 25 al 21,8% a ottobre 2026 (+0,8 sul mese, +2,7 sull'anno); soglia dell'allerta 20%."
+    },
+    {
+     "fonte": "Scheda 05-C4, artt. 2, 3 e 5 (programma/schede/05_istruzione.md)",
+     "dato": "Art. 2: la borsa a tutte le persone idonee «costituisce livello essenziale delle prestazioni»; art. 3: quota del 30% del Fondo ITS ripartita in base agli esiti occupazionali; art. 5: copertura in parte con «maggiori entrate derivanti dal riordino delle spese fiscali»."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 370/2003 e 423/2004 (registro verificato)",
+     "dato": "Illegittimi i fondi statali a destinazione vincolata in materie regionali senza il coinvolgimento delle Regioni e fuori dall'art. 119, quinto comma."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 251/2016 e 192/2024 (registro verificato)",
+     "dato": "251/2016: sulle materie intrecciate con competenze regionali serve l'intesa sugli schemi di decreto legislativo, non il parere. 192/2024: illegittima una delega con criteri direttivi troppo generici."
+    },
+    {
+     "fonte": "giuridico/conformita.csv, righe 05-C4, 05-C2, 05-C1 e 02-C10 (ambito COS)",
+     "dato": "Esito «richiede_notifica» per tutte: intesa sui riparti (05-C4), intesa sugli schemi di decreto (05-C2), accordo in Conferenza sui percorsi ponte (05-C1), intesa sul fondo per l'offerta formativa (02-C10); per 02-C10 PILOTA accordo con cinque Regioni e criteri di scelta in legge."
+    },
+    {
+     "fonte": "Screening automatico costituzione/esami/gu/26G00221.md sulla L. 29 ottobre 2026, n. 206 (giovani e servizio civile universale)",
+     "dato": "Legge entrata nell'archivio dopo l'8 novembre, con due deleghe al Governo sul riordino delle politiche per i giovani e sul servizio civile; segnale alto «delega senza criteri» sull'art. 2. Testo non letto per intero."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non so quanta parte delle borse 2027/28 resti scoperta alla fine del PNRR: la scheda cita fonti di stampa «da verificare». Non ho riletto su Normattiva il d.lgs. 68/2012 (LEP del diritto allo studio) né la legge sugli ITS Academy: da verificare prima del testo. Non ho letto per intero la L. 206/2026: va verificato se le sue deleghe si sovrappongono a 02-C10 e 05-C2. Sulla priorità per età non ho trovato nel registro una pronuncia in termini; la compatibilità con la direttiva 2000/78/CE sulle differenze di trattamento per età nelle politiche del lavoro è da verificare su EUR-Lex. Il dato di ottobre è di un solo mese su una serie volatile."
+  },
+  {
+   "tema": "Inflazione al 5,6%: pensioni, redditi bassi e drenaggio fiscale (02-C8, 02-C3, M013, 02-C1)",
+   "parere": "Con l'inflazione alta ogni norma che riduce la rivalutazione pesa di più, e il giudizio di proporzionalità si fa più stretto. (1) Correttore di 02-C8: la decisione in vigore (ESSENZIALE) lo tiene fuori dal testo fino alla verifica delle sentenze, ed è la scelta corretta. Il disegno della scheda contiene già gli elementi che la Corte ha valorizzato: nessun blocco totale, sola quota oltre sei volte il minimo, durata massima di tre anni, relazione INPS sulla perdita cumulata, rivalutazione al 75% quando l'inflazione supera il 4%. Il punto debole è il cumulo nel tempo: i raffreddamenti 2023-2024, quello previsto per il 2027 dalla manovra e un eventuale correttore colpirebbero le stesse persone in anni di inflazione alta; la Corte ha avvertito che la ripetizione rende il controllo più severo. Esito: rischio basso per l'aggancio protetto; dubbio serio attenuato per il correttore, se mai entrerà nel testo. (2) Aggancio protetto: l'obbligo di coprire «per tutti gli anni di effetto» e «dentro il sistema previdenziale», scritto in legge ordinaria, non vincola le leggi successive; è un autovincolo, più stabile solo se portato nella L. 243/2012 a maggioranza assoluta. (3) Drenaggio fiscale (mandato M013): la Costituzione non impone l'indicizzazione automatica dell'IRPEF, e restituire in modo mirato ai redditi bassi è coerente con la progressività (art. 53, secondo comma); la restituzione è una minore entrata permanente e va coperta per anno. (4) Salari (02-C1): nessun cambiamento; il contratto di riferimento resta parametro dell'art. 36 e non estensione erga omnes. La scelta di quanto proteggere e chi, tra pensionati, lavoratori e contribuenti, è politica.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenze 70/2015, 250/2017 e 234/2020 (registro verificato)",
+     "dato": "70/2015: illegittimo il blocco biennale della perequazione oltre tre volte il minimo, senza gradualità né motivazione. 250/2017: legittimo il bilanciamento motivato del DL 65/2015. 234/2020: legittimo il raffreddamento 2019-2021; contributo di solidarietà ridotto da cinque a tre anni."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 19/2025 e 52/2026 (registro verificato)",
+     "dato": "Questioni sulla perequazione 2023-2024 (art. 1, comma 309, L. 197/2022) dichiarate non fondate."
+    },
+    {
+     "fonte": "Scheda 02-C8, art. 3 (programma/schede/02_lavoro.md)",
+     "dato": "Rivalutazione al 50% della sola quota oltre sei volte il minimo, per non più di tre anni; al 75% negli anni con inflazione sopra il 4%; nessun cumulo con altre riduzioni sulla stessa quota; relazione INPS preventiva."
+    },
+    {
+     "fonte": "Cruscotto (contesto.json), Eurostat HICP",
+     "dato": "Inflazione al 5,6% a novembre 2026 (dato provvisorio), +4,5 punti sull'anno."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 88/2014 (registro verificato)",
+     "dato": "La L. 243/2012 è legge rinforzata, modificabile solo a maggioranza assoluta."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho riletto oggi le motivazioni integrali delle cinque sentenze sulla perequazione: il mandato M058 affida la verifica all'Ufficio legislativo e va chiuso prima di ogni testo sul correttore. Manca la relazione INPS sulla perdita cumulata per fascia dopo i raffreddamenti 2023-2024 e 2027: senza quel dato la proporzionalità non si può misurare. Sull'indicizzazione dell'IRPEF non ho trovato nel registro una pronuncia in termini: l'affermazione che non sia dovuta è un'applicazione della discrezionalità del legislatore tributario, da verificare. In dottrina c'è disaccordo su quante volte un raffreddamento «temporaneo» possa ripetersi prima di diventare di fatto permanente."
+  },
+  {
+   "tema": "Rilievi dell'esame dell'8 novembre ancora aperti: stato e scadenze (01-P2, 04-P3, 03-P2, 06-C1, legge sull'UPB)",
+   "parere": "Nessuno dei rilievi dell'esame è diventato illegittimità probabile, ma nessuno è chiuso: i testi riformulati non sono stati depositati. (1) 01-P2 PIENA: dubbio serio confermato. La scadenza automatica non deve travolgere gli elementi strutturali dell'IRPEF (detrazioni per lavoro e pensione, deduzione dei contributi obbligatori) e la delega deve dire che cosa il Governo può fare alla scadenza. La decisione del 12/11/2026 ha aggiunto condizioni sui conti, non queste due. (2) 04-P3 PILOTA: dubbio serio confermato. La decisione del 12/11/2026 parla ancora di «rivalutazione annuale del Fondo per il trasporto locale» e di «dotazione base del Fondo (5,30 mld)», ma secondo l'esame il Fondo è soppresso dal 2027 e sostituito da una compartecipazione all'IRPEF, con aliquota da fissare con DPCM d'intesa entro il 31/12/2026. La quota sperimentale regge come fondo aggiuntivo ex art. 119, quinto comma, con intesa (mandato M025); la quota di mantenimento, dopo la fiscalizzazione, si può fare solo agendo sull'aliquota di compartecipazione. Diventa illegittimità probabile se scritta come nuovo trasferimento vincolato senza intesa. (3) 03-P2: il silenzio-assenso sugli atti paesaggistici va tolto entro il 31/12/2026 (mandato M003); fino al deposito resta dubbio serio. (4) 06-C1 ZERO: dubbio serio sullo strumento; il mandato M021 chiede di riscriverla come modifica di norme vigenti dopo la verifica della sentenza 114/2025. (5) Le misure che toccano l'UPB (01-P16, 01-P17, 08-P1, 04-P4, parti di 02-C3 e 02-C8) vanno in un solo disegno di legge a maggioranza assoluta, fuori dalla legge di bilancio (M034). (6) 08-P3: il mandato M008 scade il 15/12/2026; la clausola di stabilità della legge elettorale vale solo come impegno politico, e la variante PIENA resta esclusa.",
+   "evidenze": [
+    {
+     "fonte": "costituzione/esami/governai_conti_2027_2029.md, sintesi e sezioni 1-4 (8/11/2026)",
+     "dato": "Nessuna illegittimità probabile nelle varianti adottate; tre dubbi seri (01-P2, 04-P3, coperture a gradini) e rilievi minori su 09-C8, UPB, 02-C3, 06-C1, 03-P2."
+    },
+    {
+     "fonte": "d.lgs. 7 agosto 2026, n. 147, art. 33 (verificato su Normattiva secondo l'esame dell'8/11/2026; non riletto oggi)",
+     "dato": "Dal 2027 è soppresso il Fondo dell'art. 16-bis del d.l. 95/2012 (5.259,6 mln annui), sostituito da una compartecipazione regionale all'IRPEF con aliquota fissata da DPCM d'intesa entro il 31/12/2026."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 222/2005 (registro verificato)",
+     "dato": "Trasporto pubblico locale, materia regionale: illegittimo il riparto di risorse statali senza intesa con le Regioni."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 262/2020 e 16/2017 (registro verificato)",
+     "dato": "262/2020: censurata l'indeducibilità dell'IMU sugli immobili strumentali per incoerenza con la tassazione del reddito netto. 16/2017: la riduzione di incentivi pluriennali regge se prevedibile, graduale e giustificata."
+    },
+    {
+     "fonte": "Ordine del giorno, sezione 4 (mandati aperti)",
+     "dato": "M003 (03, scadenza 31/12/2026), M008 (08, scadenza 15/12/2026), M021 (06, 31/3/2027), M025 (04, 28/2/2027), M034 (01, 30/4/2027), M035 (01, 28/2/2027): tutti aperti."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non so se il DPCM sull'aliquota di compartecipazione sia stato adottato né con quale aliquota: da verificare; da questo dipende la strada per la quota di mantenimento di 04-P3. Quali delle 573 spese fiscali siano elementi strutturali del tributo si saprà con la tabella del mandato M035. La sentenza 114/2025 non è nel registro verificato: la cito come «da verificare» e non la uso come argomento decisivo. Non so se la l. 180/2026 disciplini già il voto fuorisede (M008)."
+  },
+  {
+   "tema": "Quadro normativo cambiato dopo l'8 novembre: clausola nazionale UE, decreto energia, legge sui giovani, nuove regole UE di bilancio",
+   "parere": "Le istruzioni chiedono di confrontare ogni misura con le leggi dell'ultimo trimestre. Quattro novità toccano decisioni in vigore. (1) Clausola nazionale di salvaguardia: il Consiglio UE l'ha adottata per l'Italia il 9/11/2026. Consente di deviare dal percorso di spesa netta, ma non sostituisce l'autorizzazione interna: una spesa per la difesa finanziata a debito richiederebbe comunque il voto delle Camere a maggioranza assoluta, con importi, anni e finalità coincidenti (art. 81, secondo comma; art. 6 L. 243/2012). La decisione su 07-C5 (variante ZERO, nessuna spesa a debito) non pone problemi; l'impegno dell'Aia non è fonte di obblighi di spesa senza una legge. (2) DL 13 novembre 2026, n. 207, sul costo di elettricità e gas: modifica gli artt. 4, 6 e 9 del DL 21/2026. Le schede 03-P2, 03-P6 e 01-P5 intervengono sullo stesso mercato: vanno rilette sul testo coordinato, per non duplicare norme vigenti e per scriverle come modifiche espresse. Il decreto è in conversione: il testo può cambiare entro metà gennaio 2027. (3) L. 29 ottobre 2026, n. 206, su giovani e servizio civile, con due deleghe: da coordinare con 02-C10 e 05-C2. (4) Regolamenti (UE) 2026/2668 e 2026/2669 del 25/11/2026 sulla governance di bilancio: sono direttamente applicabili; va verificato se incidono su calendario e contenuto dei documenti di bilancio a cui rinviano 01-P16, 01-P17 e 08-P2. Nessuna di queste novità crea oggi un'illegittimità; creano un rischio di schede scritte su un quadro superato, come è accaduto per 04-P3.",
+   "evidenze": [
+    {
+     "fonte": "europa/semestre.md, Raccomandazione del Consiglio del 9 novembre 2026 (CELEX 32026H06151)",
+     "dato": "Attivazione della clausola di salvaguardia nazionale: consente all'Italia di deviare dai tassi massimi di crescita della spesa netta fissati a norma del regolamento (UE) 2024/1263."
+    },
+    {
+     "fonte": "Decreto-legge 13 novembre 2026, n. 207 (GU n. 265 del 13/11/2026; legislazione/archivio/testi/2026/26G00227.txt, letto in parte)",
+     "dato": "Modifica gli artt. 4, 6 e 9 del DL 21/2026 (conv. L. 49/2026): abroga i commi 12 e 13 dell'art. 4 e affida all'ARERA linee guida sulle condotte di trattenimento di capacità nel mercato all'ingrosso. Screening automatico: un segnale medio, nessun segnale alto."
+    },
+    {
+     "fonte": "europa/semestre.md, regolamenti (UE) 2026/2668 e 2026/2669 (GU L dell'8/12/2026)",
+     "dato": "Modificano i regolamenti (UE) 1173/2011, 473/2013 e 472/2013 per allinearli al nuovo quadro di governance economica; il progetto collega il 2026/2668 alla proposta 08-P2."
+    },
+    {
+     "fonte": "giuridico/conformita.csv, righe 07-C5 e 07-C5:ZERO (ambito COS)",
+     "dato": "07-C5 ZERO «compatibile» (artt. 11 e 81: nessun nuovo onere); PIENA accettabile solo come tetto programmatico condizionato alla copertura."
+    },
+    {
+     "fonte": "costituzione/esami/gu/stato.json (screening degli atti della Gazzetta, aggiornato al 10/12/2026)",
+     "dato": "25 atti con forza di legge esaminati dal 6/11/2026; tra quelli collegati al programma: DL 207/2026 (energia), L. 206/2026 (giovani), DL 220/2026 (infrastrutture e trasporti, segnale alto sull'art. 1 per incidenza su procedimenti in corso)."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto il testo della raccomandazione del 9/11/2026 (importi, anni, quota energia) né quello dei regolamenti 2026/2668 e 2026/2669: da verificare su EUR-Lex. Del DL 207/2026 ho letto solo le premesse e l'inizio dell'art. 1; del DL 220/2026 e della L. 206/2026 solo lo screening automatico, che può dare falsi positivi. Non so se nel DL 220/2026 ci siano norme sul trasporto locale: una ricerca per parole chiave non ne ha trovate. Lo stato dell'iter del disegno di legge di bilancio 2027 (A.C. 3174) dopo lo stralcio del 4/11/2026 non è stato verificato oggi."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio, confermato. La decisione in vigore rivaluta un Fondo che dal 2027 risulta soppresso (d.lgs. 147/2026, art. 33) e ne attiva la quota permanente «con atto ricognitivo». In materia regionale residuale lo Stato può intervenire solo con risorse aggiuntive per scopi determinati o sulla compartecipazione, sempre con intesa (sent. 222/2005, 370/2003, 423/2004). Diventa illegittimità probabile se scritta come nuovo trasferimento statale vincolato senza intesa né titolo dell'art. 119, quinto comma.",
+   "condizione": "Due articoli, come già deciso, ma con basi diverse: quota sperimentale come fondo ex art. 119, quinto comma, con criteri di scelta delle tre Regioni, riparto, durata e valutazione in legge e intesa in Conferenza unificata; quota di mantenimento come rideterminazione dell'aliquota di compartecipazione con il procedimento d'intesa, entro un limite massimo annuo autorizzato dalla legge e subordinato a un decreto di accertamento del MEF (gettito SAD e condizione sullo spread scritti in legge). Nessun riferimento al Fondo soppresso. Verificare entro gennaio se il DPCM sull'aliquota è stato adottato."
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio, confermato (artt. 53, 3 e 76): la cessazione automatica colpisce anche elementi strutturali dell'IRPEF e la delega non dice che cosa il Governo può fare alla scadenza (sent. 262/2020, 192/2024). Le condizioni aggiunte il 12/11/2026 riguardano i conti, non questi due punti.",
+   "condizione": "Adottare l'art. 2, commi 3 e 4, riformulato nell'esame dell'8/11/2026 (esclusione dalla cessazione automatica, ma non dalla valutazione, degli elementi che misurano la capacità contributiva, delle agevolazioni per salute e disabilità e degli obblighi UE; salvezza di spese sostenute e investimenti avviati); princìpi e criteri direttivi numerati, pareri parlamentari e clausola sugli oneri; disegno di legge collegato, mai nella legge di bilancio; tabella del mandato M035 allegata al testo."
+  },
+  {
+   "proposta": "05-C4",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso nella variante ESSENZIALE in vigore, con una contraddizione da togliere: l'art. 2 qualifica la borsa alle persone idonee come livello essenziale, ma la decisione autorizza la spesa «nel limite delle coperture certificate» e l'art. 5 la copre in parte con entrate da un riordino futuro. Un livello essenziale si finanzia per intero (sent. 275/2016, 220/2021) e con copertura nella stessa legge (sent. 26/2013). I riparti del Fondo integrativo e del Fondo ITS richiedono l'intesa (sent. 370/2003). La salita alla PIENA indicata dall'allerta sui giovani è una scelta politica; richiederebbe una delega o l'uso del decreto previsto dal d.lgs. 68/2012 (da verificare).",
+   "condizione": "Separare in legge le borse (onere valutato, coperto per intero e per anno con una norma di entrata o di riduzione di spesa nello stesso atto, con clausola di monitoraggio) da ITS e residenze (limite massimo di spesa, graduabile); intesa in Conferenza sui riparti e sul criterio del 30% legato agli esiti; nessuna copertura su entrate non ancora accertate."
+  },
+  {
+   "proposta": "05-C2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso sul merito (conto gestito dall'INPS come prestazione statale; dote «nel limite delle risorse», quindi non un diritto incondizionato). Due correzioni: la delega dell'art. 2 non prevede pareri parlamentari, disciplina degli oneri né intesa sugli schemi di decreto, pur toccando la formazione professionale regionale (sent. 251/2016, 192/2024); la priorità per età decisa il 12/11/2026 va scritta in legge con criterio oggettivo e durata (art. 3).",
+   "condizione": "Delega con princìpi e criteri direttivi numerati, termine con decorrenza, pareri parlamentari e intesa in Conferenza Stato-Regioni, in un disegno di legge collegato; priorità agli under 30 senza lavoro o senza diploma come criterio di legge, legato all'indicatore dell'allerta e con termine finale; quota permanente autorizzata come limite massimo subordinato a decreto di accertamento; coordinamento con la L. 206/2026."
+  },
+  {
+   "proposta": "05-C1",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso. Programma statale nelle scuole statali, finanziato fino al 2028 con fondi europei a termine; l'allerta precoce segnala e non decide. Correttivi di testo già noti: accordo in Conferenza Stato-Regioni sui percorsi ponte con la formazione professionale, valutazione d'impatto sui dati di studentesse e studenti, quota permanente dal 2029 scritta come limite massimo subordinato all'accertamento della Ragioneria (mandato M022) e non attivata con atto ricognitivo."
+  },
+  {
+   "proposta": "02-C10",
+   "giudizio": "condizionato",
+   "motivo": "Oggi respinta per ragioni di copertura, non di legittimità. Se il Consiglio la riapre per l'allerta sui giovani, la variante PILOTA è a rischio basso: adesione delle Regioni con accordo, disparità temporanea giustificata dalla valutazione. Le varianti maggiori qualificano la formazione dell'apprendistato come livello essenziale: in quel caso lo Stato deve finanziarla per intero e ripartire il fondo previa intesa (sent. 370/2003, 182/2026).",
+   "condizione": "Base legislativa del pilota con criteri di scelta delle cinque Regioni, durata e valutazione; incentivi su base UE espressa (regolamento di esenzione vigente dal 2027 o de minimis, da verificare); negli enti pubblici solo selezione pubblica; copertura nella stessa legge; coordinamento con le deleghe della L. 206/2026."
+  },
+  {
+   "proposta": "02-C4",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per la PILOTA a termine. Due punti: l'assegnazione casuale tra persone che hanno gli stessi requisiti è una differenza di trattamento che regge solo con base di legge, durata definita, criteri pubblici e nessuna perdita delle prestazioni vigenti per chi resta fuori (art. 3); il requisito di residenza deve esentare le categorie protette dal diritto UE (già nel mandato M004; sent. 31/2025).",
+   "condizione": "Norma primaria che autorizza la sperimentazione con ambiti, durata, metodo di assegnazione e data di fine; nessun effetto sulle prestazioni di inclusione già spettanti; intesa sugli standard dei servizi sociali; spesa come limite massimo di 0,1 mld l'anno con copertura nello stesso atto."
+  },
+  {
+   "proposta": "02-C8",
+   "giudizio": "condizionato",
+   "motivo": "Variante ESSENZIALE in vigore: rischio basso. L'obbligo di copertura pluriennale interna al sistema previdenziale è un autovincolo in legge ordinaria, derogabile da ogni legge successiva; la valutazione dell'UPB per coorte è un compito nuovo dell'Ufficio (sent. 88/2014). Il correttore, se entrerà nel testo, è un dubbio serio attenuato per il cumulo con i raffreddamenti 2023-2024 e 2027 in anni di inflazione alta (sent. 70/2015, 234/2020, 19/2025, 52/2026).",
+   "condizione": "Compito dell'UPB nel disegno di legge unico a maggioranza assoluta (M034); correttore solo dopo la verifica del mandato M058 e la relazione INPS sulla perdita cumulata per fascia, con durata massima triennale, soglia alta, fasce graduate e divieto di cumulo già previsti nella scheda."
+  },
+  {
+   "proposta": "03-P2",
+   "giudizio": "condizionato",
+   "motivo": "Il silenzio-assenso sugli atti paesaggistici (art. 4, comma 2, della scheda) resta un dubbio serio rispetto all'art. 9 fino al deposito del testo corretto; il resto regge. Dopo il DL 207/2026 la parte sul mercato elettrico va riletta sul testo coordinato del DL 21/2026.",
+   "condizione": "Chiudere il mandato M003 entro il 31/12/2026: parere paesaggistico obbligatorio con termine perentorio e potere sostitutivo in caso di inerzia, esclusi i beni vincolati; norme sul mercato scritte come modifiche espresse delle disposizioni vigenti; recepimento della direttiva (UE) 2023/2413 nello stesso atto solo se omogeneo."
+  },
+  {
+   "proposta": "07-C5",
+   "giudizio": "favorevole",
+   "motivo": "Favorevole alla variante ZERO confermata il 12/11/2026: nessun nuovo onere, compatibile con gli artt. 11 e 81. L'adozione della clausola nazionale UE del 9/11/2026 non cambia il giudizio: autorizza la deviazione sul piano europeo, ma una spesa a debito richiederebbe comunque l'autorizzazione delle Camere a maggioranza assoluta (art. 81, secondo comma; art. 6 L. 243/2012). La scelta sul livello di spesa per la difesa è politica e non mi esprimo."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.88
+  },
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-11",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-11",
+   "probabilita": 0.75
+  }
+ ]
+}
