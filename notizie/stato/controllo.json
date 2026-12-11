@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-11T09:16",
+ "generato": "2026-12-11T23:27",
  "schede": {
   "vitalizi-meloni": {
    "stato": "aggiornata",
@@ -104,10 +104,26 @@
    "controllo": "concorda"
   },
   {
+   "id": "atreju-fondi-centri-antiviolenza",
+   "titolo": "«Abbiamo raddoppiato i fondi per i centri antiviolenza e le case rifugio»",
+   "data": "2026-12-11",
+   "motivo": "Rassegna Atreju 2026, 10 dicembre: tra gli interventi di governo e maggioranza del giorno è la sola frase con un confronto numerico verificabile sugli atti, attribuita da due testate; la stessa frase circola dal 2024 con cifre diverse",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
    "id": "atreju-interessi-14-miliardi",
    "titolo": "Per l'aumento dei tassi pagheremo 14 miliardi in più di interessi",
    "data": "2026-12-08",
    "motivo": "Rassegna Atreju 2026: frase dal palco molto ripresa, con il periodo riportato in modi diversi dalle agenzie",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "atreju-le-pen-debiti-francia",
+   "titolo": "Le Pen, il giorno dopo Atreju: «Meloni si è legata all'Europa perché l'Italia ha molti debiti; la Francia no»",
+   "data": "2026-12-11",
+   "motivo": "Rassegna Atreju 2026, 10 dicembre: l'unica frase fattuale e verificabile dell'esponente di opposizione ospite della giornata, ripresa da due testate; le altre sue frasi più riprese sono giudizi politici",
    "aggiorna": false,
    "controllo": "concorda_con_correzioni"
   },
@@ -168,5 +184,5 @@
    "controllo": "concorda_con_correzioni"
   }
  ],
- "richieste": 4
+ "richieste": 3
 }

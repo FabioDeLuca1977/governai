@@ -4,6 +4,7 @@
  "eta_giorni": 33,
  "esito": "da riesaminare",
  "motivi": [
+  "allerta rientrata: spread_in_salita",
   "le regole del sistema sono cambiate dalla seduta (vedi catena di integrità)"
  ],
  "note": [],

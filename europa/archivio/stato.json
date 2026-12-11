@@ -40,16 +40,17 @@
    "url": "https://www.affarieuropei.gov.it/it/attivita/procedure-dinfrazione/stato-delle-infrazioni/infrazioni-30-gennaio-2026/"
   }
  ],
- "ultima_esecuzione": "2026-12-11T09:13:27",
+ "ultima_esecuzione": "2026-12-11T23:24:44",
  "fonti": {
-  "cellar_gu_l": "ok: 9 atti nuovi dal 2026-12-03",
+  "cellar_gu_l": "ok: 17 atti nuovi dal 2026-12-04",
   "cellar_testi": "0/0 testi di direttive",
   "cellar_direttive": "ok: 151 direttive con termine tra 2023-12-11 e 2028-12-11",
-  "cellar_proposte": "ok: 51 proposte dal 2026-10-12",
+  "cellar_proposte": "ok: 53 proposte dal 2026-10-12",
   "cellar_semestre": "ok: 17 documenti",
+  "cellar_testo_csr": "ok (riscaricato)",
   "ecfin_edp": "ok: 9 passaggi",
   "eurinfra": "ok: 85 procedure (il sito dichiara 85)",
   "dpe_aggiornamenti": "ok: 10 aggiornamenti"
  },
- "richieste": 24
+ "richieste": 25
 }

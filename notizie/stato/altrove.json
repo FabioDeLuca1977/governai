@@ -1,5 +1,33 @@
 [
  {
+  "titolo": "L’inesistente avvertimento di Xi Jinping a Rutte sul conflitto in Ucraina",
+  "link": "https://www.open.online/2026/12/11/xi-jinping-ultimatum-rutte-nato-fact-check/",
+  "data": "2026-12-11",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Questo grafico su Zelensky non risulta pubblicato da The Economist",
+  "link": "https://www.open.online/2026/12/11/zelensky-19-giorni-ucraina-grafico-economist-fact-check/",
+  "data": "2026-12-11",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Il video di Susan Dell “rettiliana” e il naso che si allunga è opera dell’IA",
+  "link": "https://www.open.online/2026/12/11/susan-dell-bambina-tira-naso-video-ia-rettiliani-fact-check/",
+  "data": "2026-12-11",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Disney, Google e Yahoo tra i 141 grandi marchi che convogliano risorse pubblicitarie sulle content farm prodotte con l’intelligenza artificiale",
+  "link": "https://www.idmo.it/2026/12/11/disney-google-e-yahoo-tra-i-141-grandi-marchi-che-convogliano-risorse-pubblicitarie-sulle-content-farm-prodotte-con-lintelligenza-artificiale/",
+  "data": "2026-12-11",
+  "fonte": "IDMO, Osservatorio italiano sui media digitali",
+  "tipo": "osservatorio"
+ },
+ {
   "titolo": "Zelensky non ha acquistato la società madre di Pornhub per 670 milioni di dollari",
   "link": "https://www.open.online/2026/12/10/zelensky-pornhub-aylo-vendita-falsa-fact-check/",
   "data": "2026-12-10",
@@ -16,13 +44,6 @@
  {
   "titolo": "La Russia prende di mira i candidati pro-Ucraina alle presidenziali francesi con 230 affermazioni false",
   "link": "https://www.idmo.it/2026/12/10/la-russia-prende-di-mira-i-candidati-pro-ucraina-alle-presidenziali-francesi-con-230-affermazioni-false/",
-  "data": "2026-12-10",
-  "fonte": "IDMO, Osservatorio italiano sui media digitali",
-  "tipo": "osservatorio"
- },
- {
-  "titolo": "Il nuovo generatore di immagini di ChatGPT permette di creare facilmente false prime pagine di testate giornalistiche realmente esistenti, diffondendo bufale su politici europei",
-  "link": "https://www.idmo.it/2026/12/10/il-nuovo-generatore-di-immagini-di-chatgpt-permette-di-creare-facilmente-false-prime-pagine-di-testate-giornalistiche-realmente-esistenti-diffondendo-bufale-su-politici-europei/",
   "data": "2026-12-10",
   "fonte": "IDMO, Osservatorio italiano sui media digitali",
   "tipo": "osservatorio"
@@ -73,27 +94,6 @@
   "titolo": "Il video del sisma in Kamchatka è generato con l’IA",
   "link": "https://www.open.online/2026/12/04/terremoto-kamchatka-video-ia-fact-check/",
   "data": "2026-12-04",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "Il video dei coloni israeliani che rubano banane a Nablus è generato con l’IA",
-  "link": "https://www.open.online/2026/11/30/video-coloni-banane-nablus-ia-fact-check/",
-  "data": "2026-11-30",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "Le foto di Trump, Xi e Putin come a Yalta è generata con l’IA",
-  "link": "https://www.open.online/2026/11/30/foto-trump-xi-putin-yalta-ia-fact-check/",
-  "data": "2026-11-30",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "Il video del crollo del Burj Khalifa a Dubai è generato con l’IA",
-  "link": "https://www.open.online/2026/11/30/burj-khalifa-crollo-dubai-video-fact-check/",
-  "data": "2026-11-30",
   "fonte": "Open Fact-checking",
   "tipo": "verifica"
  }

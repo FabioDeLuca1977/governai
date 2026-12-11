@@ -2,8 +2,11 @@
  "seduta": "2026-11-08-4-idee-dagli-altri-programmi",
  "verificata": "2026-12-11",
  "eta_giorni": 33,
- "esito": "confermata",
- "motivi": [],
+ "esito": "da riesaminare",
+ "motivi": [
+  "allerta rientrata: spread_in_salita"
+ ],
  "note": [],
- "titolo": "Idee dagli altri programmi e aggiornamento alla legislazione vigente"
+ "titolo": "Idee dagli altri programmi e aggiornamento alla legislazione vigente",
+ "riesame_accodato": "2026-12-11-riesame-2026-11-08-4-idee-dagli-altri-programmi.md"
 }

@@ -3,9 +3,8 @@
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
 
-## Richieste delle persone (4)
+## Richieste delle persone (3)
 
-- `notizie/richieste/2026-12-08-atreju-10-dicembre.md`
 - `notizie/richieste/2026-12-08-atreju-11-dicembre.md`
 - `notizie/richieste/2026-12-08-atreju-12-dicembre.md`
 - `notizie/richieste/2026-12-08-atreju-13-dicembre.md`
@@ -17,14 +16,16 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `tasse-piu-alte`: fonte cambiata, fonti cambiate: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en (scadenza 2027-03-07)
 - `superbonus`: fonte cambiata, fonti cambiate: https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)
 
-## Bozze in attesa di approvazione (13)
+## Bozze in attesa di approvazione (15)
 
 - `atreju-101-miliardi-evasione`: ««101 miliardi frutto della lotta all'evasione» in quattro anni» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-albania-800-milioni`: ««In Albania il governo ha buttato 800 milioni di soldi pubblici»» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-cedu-onere-prova`: «La sentenza della Corte europea dei diritti dell'uomo «rivoluziona completamente» l'approccio all'immigrazione: la prova spetta a chi chiede protezione» (2026-12-10, controllo: concorda_con_correzioni)
 - `atreju-crescita-zero-tasse-su`: «Il governo ha portato l'Italia alla crescita zero e la pressione fiscale a livelli record» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-flussi-ingressi-contratti`: «Decreti flussi: solo «una percentuale minima» degli ingressi previsti diventa contratto di lavoro e permesso di soggiorno» (2026-12-10, controllo: concorda)
+- `atreju-fondi-centri-antiviolenza`: ««Abbiamo raddoppiato i fondi per i centri antiviolenza e le case rifugio»» (2026-12-11, controllo: concorda_con_correzioni)
 - `atreju-interessi-14-miliardi`: «Per l'aumento dei tassi pagheremo 14 miliardi in più di interessi» (2026-12-08, controllo: concorda_con_correzioni)
+- `atreju-le-pen-debiti-francia`: «Le Pen, il giorno dopo Atreju: «Meloni si è legata all'Europa perché l'Italia ha molti debiti; la Francia no»» (2026-12-11, controllo: concorda_con_correzioni)
 - `atreju-nessun-nuovo-debito`: «Il governo non lascerà un euro di debito creato da noi alle future generazioni» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-sbarchi-rimpatri`: ««Sbarchi ridotti del 70%, rimpatri quasi raddoppiati»» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-tasse-diminuite`: ««Le tasse le abbiamo diminuite per tutti»: e «una maggiore pressione fiscale non significa un aumento delle tasse»» (2026-12-08, controllo: concorda_con_correzioni)
@@ -35,10 +36,13 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 ## Verificate di recente da altri (possibili candidate, da scegliere per diffusione e rilevanza pubblica)
 
+- 2026-12-11 · Open Fact-checking · L’inesistente avvertimento di Xi Jinping a Rutte sul conflitto in Ucraina — https://www.open.online/2026/12/11/xi-jinping-ultimatum-rutte-nato-fact-check/
+- 2026-12-11 · Open Fact-checking · Questo grafico su Zelensky non risulta pubblicato da The Economist — https://www.open.online/2026/12/11/zelensky-19-giorni-ucraina-grafico-economist-fact-check/
+- 2026-12-11 · Open Fact-checking · Il video di Susan Dell “rettiliana” e il naso che si allunga è opera dell’IA — https://www.open.online/2026/12/11/susan-dell-bambina-tira-naso-video-ia-rettiliani-fact-check/
+- 2026-12-11 · IDMO, Osservatorio italiano sui media digitali · Disney, Google e Yahoo tra i 141 grandi marchi che convogliano risorse pubblicitarie sulle content farm prodotte con l’intelligenza artificiale — https://www.idmo.it/2026/12/11/disney-google-e-yahoo-tra-i-141-grandi-marchi-che-convogliano-risorse-pubblicitarie-sulle-content-farm-prodotte-con-lintelligenza-artificiale/
 - 2026-12-10 · Open Fact-checking · Zelensky non ha acquistato la società madre di Pornhub per 670 milioni di dollari — https://www.open.online/2026/12/10/zelensky-pornhub-aylo-vendita-falsa-fact-check/
 - 2026-12-10 · Open Fact-checking · Un parlamentare scozzese non ha chiesto di eliminare l’alcol dai pub per l’Islam — https://www.open.online/2026/12/10/irshad-ahmed-pub-scozzesi-alcol-fact-check/
 - 2026-12-10 · IDMO, Osservatorio italiano sui media digitali · La Russia prende di mira i candidati pro-Ucraina alle presidenziali francesi con 230 affermazioni false — https://www.idmo.it/2026/12/10/la-russia-prende-di-mira-i-candidati-pro-ucraina-alle-presidenziali-francesi-con-230-affermazioni-false/
-- 2026-12-10 · IDMO, Osservatorio italiano sui media digitali · Il nuovo generatore di immagini di ChatGPT permette di creare facilmente false prime pagine di testate giornalistiche realmente esistenti, diffondendo bufale su politici europei — https://www.idmo.it/2026/12/10/il-nuovo-generatore-di-immagini-di-chatgpt-permette-di-creare-facilmente-false-prime-pagine-di-testate-giornalistiche-realmente-esistenti-diffondendo-bufale-su-politici-europei/
 - 2026-12-09 · Open Fact-checking · La foto dei prigionieri ucraini pieni di tatuaggi nazisti è generata con l’IA — https://www.open.online/2026/12/09/prigionieri-ucraini-tatuaggi-nazisti-foto-ia-fact-check/
 - 2026-12-09 · Open Fact-checking · Nessun divieto della parola “Natale” nei mercatini di Londra — https://www.open.online/2026/12/09/natale-londra-video-gb-news-mercatino-fact-check/
 - 2026-12-09 · Open Fact-checking · Il falso grafico sui “mercenari Ue” morti per l’Ucraina — https://www.open.online/2026/12/09/grafico-bbc-statista-mercenari-ue-morti-ucraina-fact-check/
@@ -46,6 +50,3 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - 2026-12-04 · Open Fact-checking · La foto della cantante iraniana Parastoo Ahmadi con la schiena frustata è modificata con l’IA — https://www.open.online/2026/12/04/parastoo-ahmadi-foto-schiena-modificata-ia-fact-check/
 - 2026-12-04 · Open Fact-checking · La foto delle donne incatenate è alterata e non riguarda l’Afghanistan — https://www.open.online/2026/12/04/donne-incatenate-afghanistan-foto-iraq-ia-fact-check/
 - 2026-12-04 · Open Fact-checking · Il video del sisma in Kamchatka è generato con l’IA — https://www.open.online/2026/12/04/terremoto-kamchatka-video-ia-fact-check/
-- 2026-11-30 · Open Fact-checking · Il video dei coloni israeliani che rubano banane a Nablus è generato con l’IA — https://www.open.online/2026/11/30/video-coloni-banane-nablus-ia-fact-check/
-- 2026-11-30 · Open Fact-checking · Le foto di Trump, Xi e Putin come a Yalta è generata con l’IA — https://www.open.online/2026/11/30/foto-trump-xi-putin-yalta-ia-fact-check/
-- 2026-11-30 · Open Fact-checking · Il video del crollo del Burj Khalifa a Dubai è generato con l’IA — https://www.open.online/2026/11/30/burj-khalifa-crollo-dubai-video-fact-check/

@@ -365,7 +365,7 @@
   "rendimento_btp": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 2,
+    "versioni": 3,
     "revisioni": [],
     "n": 0,
     "al_rialzo": 0,
@@ -382,8 +382,8 @@
     "nome": "Rendimento dei titoli di Stato a lungo termine (criterio di convergenza), Italia",
     "pagina": "https://data.ecb.europa.eu/data/datasets/IRS/IRS.M.IT.L.L40.CI.0000.EUR.N.Z",
     "esito": "confermato",
-    "periodo_fonte": "2026-10",
-    "valore_fonte": 4.68,
+    "periodo_fonte": "2026-11",
+    "valore_fonte": 4.497,
     "differenza": 0.0,
     "data": "2026-12-11"
    }
@@ -391,7 +391,7 @@
   "spread": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 2,
+    "versioni": 3,
     "revisioni": [],
     "n": 0,
     "al_rialzo": 0,
@@ -408,8 +408,8 @@
     "nome": "Differenza tra i rendimenti a lungo termine di Italia e Germania",
     "pagina": "https://data.ecb.europa.eu/data/datasets/IRS",
     "esito": "confermato",
-    "periodo_fonte": "2026-10",
-    "valore_fonte": 126.4,
+    "periodo_fonte": "2026-11",
+    "valore_fonte": 120.4,
     "differenza": -0.0,
     "data": "2026-12-11"
    }
@@ -534,8 +534,98 @@
   "produzione_industriale": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 3,
+    "versioni": 4,
     "revisioni": [
+     {
+      "periodo": "2026-09",
+      "da": 94.1,
+      "a": 94.2,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2026-08",
+      "da": 93.0,
+      "a": 93.1,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2026-07",
+      "da": 94.1,
+      "a": 94.2,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2026-06",
+      "da": 93.4,
+      "a": 93.5,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2026-04",
+      "da": 94.6,
+      "a": 94.7,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2025-12",
+      "da": 94.2,
+      "a": 94.1,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2025-11",
+      "da": 94.7,
+      "a": 94.6,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2025-10",
+      "da": 93.5,
+      "a": 93.4,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2025-09",
+      "da": 94.2,
+      "a": 94.3,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2025-08",
+      "da": 92.6,
+      "a": 92.7,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2024-12",
+      "da": 91.6,
+      "a": 91.5,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2024-10",
+      "da": 93.6,
+      "a": 93.5,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2023-10",
+      "da": 97.8,
+      "a": 97.7,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2022-10",
+      "da": 98.5,
+      "a": 98.4,
+      "versione": "2026-12-11"
+     },
+     {
+      "periodo": "2022-08",
+      "da": 102.4,
+      "a": 102.5,
+      "versione": "2026-12-11"
+     },
      {
       "periodo": "2026-08",
       "da": 92.8,
@@ -627,9 +717,9 @@
       "versione": "2026-11-11"
      }
     ],
-    "n": 15,
-    "al_rialzo": 11,
-    "al_ribasso": 4
+    "n": 30,
+    "al_rialzo": 19,
+    "al_ribasso": 11
    },
    "indipendente": {
     "ente": "Terna",
@@ -643,8 +733,8 @@
     "pagina": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0600IND,1.0/IND_PRODUCTION",
     "edizioni": {},
     "esito": "confermato",
-    "periodo_fonte": "2026-09",
-    "valore_fonte": 94.1,
+    "periodo_fonte": "2026-10",
+    "valore_fonte": 94.4,
     "differenza": 0.0,
     "data": "2026-12-11"
    }
@@ -776,5 +866,5 @@
  "riepilogo": {
   "confermato": 7
  },
- "revisioni_totali": 54
+ "revisioni_totali": 69
 }

@@ -55,10 +55,10 @@
   "valori": [
    "FUT"
   ],
-  "periodo": "2026-10",
-  "valore": 4.68,
-  "delta": 0.318,
-  "delta12": 1.238,
+  "periodo": "2026-11",
+  "valore": 4.497,
+  "delta": -0.183,
+  "delta12": 1.038,
   "provvisorio": false,
   "stato": "ok"
  },
@@ -71,10 +71,10 @@
    "FUT",
    "FID"
   ],
-  "periodo": "2026-10",
-  "valore": 126.4,
-  "delta": 37.5,
-  "delta12": 43.9,
+  "periodo": "2026-11",
+  "valore": 120.4,
+  "delta": -6.0,
+  "delta12": 40.2,
   "provvisorio": false,
   "stato": "ok"
  },
@@ -118,10 +118,10 @@
    "INN",
    "BEN"
   ],
-  "periodo": "2026-09",
-  "valore": 94.1,
-  "delta": 1.1,
-  "delta12": -0.1,
+  "periodo": "2026-10",
+  "valore": 94.4,
+  "delta": 0.2,
+  "delta12": 1.0,
   "provvisorio": false,
   "stato": "ok"
  },

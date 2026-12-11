@@ -1,28 +1,24 @@
 # Bollettino GovernAI — 2026-12-11
 
-*Generato automaticamente da `sistema/pipeline.py` alle 09:14. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 23:25. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: demo_find, demo_pjan, demo_pjanbroad, demo_pjangroup, demo_r_d2jan, demo_r_mlifexp, demo_r_pjanaggr3, edat_lfse_01, edat_lfse_03, edat_lfse_04, edat_lfse_14, edat_lfse_16, edat_lfse_20, edat_lfse_21, edat_lfse_22, edat_lfse_23, edat_lfse_24, edat_lfse_29, edat_lfse_38, lfsa_egais, lfsa_egan, lfsa_egan2, lfsa_eoqgan, lfsa_eppga, lfsa_eppgai, lfsa_ergaed, lfsa_ergan, lfsa_esgan, lfsa_etgar, lfsa_etpgan, lfsa_ewpeve, lfsa_ewpnig, lfsa_igar, lfsi_emp_a, lfst_hheredch, migr_pop1ctz, nama_10_fcs, nama_10_lp_ulc, sts_inpr_m, trng_lfs_14, trng_lfse_01, trng_lfse_02, trng_lfse_03, trng_lfse_04, yth_empl_080, yth_empl_120, yth_empl_130
-- File ufficiali aggiornati: 0
-- Serie cambiate e archiviate in `dati/storico/`: 02_neet_15_29, 02_tasso_occupazione, 02b_contratti_termine, 02b_inattivi_motivo, 02b_neet_cittadinanza, 02b_neet_condizione, 02b_neet_titolo, 02b_neet_urbanizzazione, 02b_occupazione_dopo_titolo, 02b_parttime_involontario, 02b_termine_motivo, 02f_part_time_involontario, 02g_dirigenti_per_sesso, 02g_inattivi_motivo, 02g_occupazione_55_64, 02g_occupazione_genitori, 02g_occupazione_sesso_istruzione, 02g_part_time, 02g_part_time_involontario, 02g_stranieri_occupazione, 02g_stranieri_sovraqualificazione, 02g_stranieri_tempo_determinato, 03j_occupati_agricoltura_sesso, 04g_lavoro_notturno, 04g_lavoro_serale, 05_controllo_documenti, 05_formazione_adulti_25_64, 05_formazione_adulti_degurba, 05_neet_15_29, 05e_laureati_25_34_ue, 05g_adulti_licenza_media_regioni, 05g_formazione_per_condizione, 05g_formazione_per_titolo, 05g_formazione_regioni, 06f_speranza_vita_nuts2_ue, 09j_pa_occupati_eta, bm_02_occupazione_20_64, bm_05_laureati_25_34
-- Documenti nuovi sulle pagine osservate: 13
-  - UPB - Ufficio parlamentare di bilancio: https://www.upbilancio.it/it/attivita/interventi/altri-interventi/la-presidente-dellupb-lilia-cavallari-alla-16a-conferenza-nazionale-di-statistica/
-  - ISTAT - Home e comunicati: https://www.istat.it/bando-di-gara/cig-bdb0e1173e-servizio-di-catering-per-la-quinta-edizione-del-workshop-on-methodologies-for-official-statistics/
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/fragilita-dei-comuni-italiani-anni-2021-2023/
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026-2/
-  - ISTAT - Home e comunicati: https://www.istat.it/produzione-editoriale/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026/
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=985e320a-8ce2-45ff-a1cf-b6f2a79f19b7
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=9f820a90-7c0e-44d6-90d7-2ca223ff1882
-  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/sg
-  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/09/T-260209/s1
-  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/09/T-260211/s1
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-10&numeroGazzetta=142
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-10&numeroGazzetta=287
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-10&numeroGazzetta=97
-- Problemi: 07b_giustizia_territori.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 07d_giustizia_carcere.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+- Dataset Eurostat aggiornati: irt_lt_mcby_m, nama_10_fcs, nrg_ind_ren, sts_inpr_m
+- File ufficiali aggiornati: 1
+- Serie cambiate e archiviate in `dati/storico/`: 00c_produzione_industriale, 00c_rendimenti_decennali, 03_quota_rinnovabili_red, bm_03_rinnovabili_quota
+- Documenti nuovi sulle pagine osservate: 10
+  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/
+  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/le-esportazioni-delle-regioni-italiane-iii-trimestre-2026/
+  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=7f29d202-2aaa-41b4-824b-c6ac86b8fabb
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=7fe08221-937d-46ab-83b6-43db80049557
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c69fb5e6-0610-4b4b-beb4-efedc5036bf0
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=95
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=142
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=288
+  - EUR-Lex - Gazzetta ufficiale UE: https://eur-lex.europa.eu/statistics/statistics.html
 
 ## 2. Cruscotto
 
@@ -31,11 +27,11 @@
 | ⚪ | Inflazione (HICP, % annua) | 2026-11 *(provv.)* | 5,60 % | +0,00 | +4,50 |
 | 🔴 | Disoccupazione (%) | 2026-10 | 6,50 % | +0,10 | +0,80 |
 | 🔴 | Disoccupazione under 25 (%) | 2026-10 | 21,80 % | +0,80 | +2,70 |
-| 🔴 | Rendimento titoli decennali IT (%) | 2026-10 | 4,68 % | +0,32 | +1,24 |
-| 🔴 | Spread IT-DE (punti base) | 2026-10 | 126,40 pb | +37,50 | +43,90 |
+| 🟢 | Rendimento titoli decennali IT (%) | 2026-11 | 4,50 % | -0,18 | +1,04 |
+| 🟢 | Spread IT-DE (punti base) | 2026-11 | 120,40 pb | -6,00 | +40,20 |
 | 🔴 | PIL reale (% sul trimestre prec.) | 2026-Q3 | 0,10 % | -0,10 | -0,10 |
 | 🔴 | Debito pubblico (% PIL, trimestrale) | 2026-Q2 *(provv.)* | 139,90 % PIL | +1,30 | +2,30 |
-| 🟢 | Produzione industriale (2021=100) | 2026-09 | 94,10 indice | +1,10 | -0,10 |
+| 🟢 | Produzione industriale (2021=100) | 2026-10 | 94,40 indice | +0,20 | +1,00 |
 | 🔴 | Fiducia dei consumatori (saldo) | 2026-11 | -24,90 saldo | -1,70 | -8,30 |
 | 🔴 | Debito pubblico (% PIL, annuo) | 2025 | 136,70 % PIL | +2,40 | +2,40 |
 | 🟢 | Saldo di bilancio (% PIL) | 2025 | -3,10 % PIL | +0,30 | +0,30 |
@@ -53,9 +49,6 @@
 - **inflazione_in_salita**: Inflazione in forte aumento sull'anno precedente. (valore 5,60 %, 2026-11)
   - Azione: Verificare l'origine (energia, alimentari) e le misure su prezzo dell'energia.
   - Priorità: 02-C1, 03-P2, 01-P5; sospese: —
-- **spread_in_salita**: Spread in aumento di oltre 30 punti base in un mese. (valore 126,40 pb, 2026-10)
-  - Azione: Monitoraggio rafforzato; nessuna nuova spesa permanente finché non rientra.
-  - Priorità: —; sospese: —
 - **debito_in_salita**: Debito/PIL in aumento di oltre 1 punto in un trimestre. (valore 139,90 % PIL, 2026-Q2)
   - Azione: Applicare la regola FUT: nessuna variante finanziata a debito; rivedere la traiettoria della Difesa.
   - Priorità: —; sospese: 07-C5
@@ -88,32 +81,33 @@ Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-**13 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] UPB - Ufficio parlamentare di bilancio: https://www.upbilancio.it/it/attivita/interventi/altri-interventi/la-presidente-dellupb-lilia-cavallari-alla-16a-conferenza-nazionale-di-statistica/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/bando-di-gara/cig-bdb0e1173e-servizio-di-catering-per-la-quinta-edizione-del-workshop-on-methodologies-for-official-statistics/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/fragilita-dei-comuni-italiani-anni-2021-2023/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026-2/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/produzione-editoriale/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=985e320a-8ce2-45ff-a1cf-b6f2a79f19b7 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=9f820a90-7c0e-44d6-90d7-2ca223ff1882 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/sg → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/09/T-260209/s1 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/09/T-260211/s1 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-10&numeroGazzetta=142 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-10&numeroGazzetta=287 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-10&numeroGazzetta=97 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+**10 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/le-esportazioni-delle-regioni-italiane-iii-trimestre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=7f29d202-2aaa-41b4-824b-c6ac86b8fabb → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=7fe08221-937d-46ab-83b6-43db80049557 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c69fb5e6-0610-4b4b-beb4-efedc5036bf0 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=95 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=142 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=288 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] EUR-Lex - Gazzetta ufficiale UE: https://eur-lex.europa.eu/statistics/statistics.html → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 47, file 0, documenti nuovi 13, serie cambiate 38, errori 0
-- doppio controllo: {'confermato': 7}; revisioni registrate: 54
+- sentinella: sentinella: mirato; Eurostat aggiornati 4, file 1, documenti nuovi 10, serie cambiate 4, errori 0
+- doppio controllo: {'confermato': 7}; revisioni registrate: 69
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1207 atti, 1207 con testo; nuovi 13; testi scaricati 13; richieste 142; errori 0
-- europa: europa: 1147 atti GU L in archivio, 350 negli ultimi 30 giorni; 146 direttive con termine (24 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 24
-- costituzione: 1 atti con forza di legge esaminati; con segnali alti 1: decreto legislativo n. 216/2026 (artt. 29, 89, 92, 93)
-- consiglio: 290 previsioni, 0 verificate oggi, 24 verificate in totale
-- verifica sedute: 5 attive, 2 confermate, 3 da riesaminare
+- legislazione: archivio GU: 1222 atti, 1222 con testo; nuovi 15; testi scaricati 15; richieste 95; errori 0
+- europa: europa: 1164 atti GU L in archivio, 367 negli ultimi 30 giorni; 146 direttive con termine (24 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
+- costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
+- consiglio: 348 previsioni, 18 verificate oggi, 42 verificate in totale
+- verifica sedute: 5 attive, 0 confermate, 5 da riesaminare; riesame accodato: 2026-12-11-riesame-2026-11-08-4-idee-dagli-altri-programmi.md
 - controlla.py: avvisi: 0  ->  bilancio.md
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
 - ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
+
+## 6. Nota del livello AI
+
+Livello AI non eseguito: credenziali dell'API di Claude assenti (impostare la variabile d'ambiente ANTHROPIC_API_KEY).
