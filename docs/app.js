@@ -1346,7 +1346,7 @@
   let TXL = null, TXF = null;
   const txCitta = (c) => c === TX_MEDIA ? "Italia, addizionali medie" : String(c).toLowerCase().replace(/(^|[\s'])\S/g, (m) => m.toUpperCase());
   const txEur = (v) => `${nf(Math.round(+v || 0), 0)} €`;
-  const TX_VISTE = [["lavoro", "Lavoro"], ["famiglie", "Famiglie"], ["governi", "Governo per governo"], ["bollo", "Bollo auto"], ["europa", "Con l'Europa"], ["proposte", "Proposte non ancora legge"], ["fonti", "Fonti e chi decide"]];
+  const TX_VISTE = [["lavoro", "Lavoro"], ["famiglie", "Famiglie"], ["governi", "Governo per governo"], ["bollo", "Bollo auto"], ["carburanti", "Carburanti"], ["europa", "Con l'Europa"], ["proposte", "Proposte non ancora legge"], ["fonti", "Fonti e chi decide"]];
   const TX_LIVELLI = [20000, 30000, 50000, 75000, 100000, 150000, 300000];
   const TX_GRUPPI = [["sola", "Persona sola", (f) => f.startsWith("Persona sola")], ["genitore", "Genitore solo", (f) => f.startsWith("Genitore solo")], ["uno", "Coppia, un reddito", (f) => f.startsWith("Coppia, un solo")], ["due", "Coppia, due redditi", (f) => f.startsWith("Coppia, due")]];
   const txLink = (q) => { const p = new URLSearchParams(location.hash.split("?")[1] || ""); Object.entries(q).forEach(([k, v]) => p.set(k, v)); return "#/programma/tasse?" + p.toString(); };
@@ -1488,11 +1488,69 @@
         <p class="nota">${esc(T.mancano || "")} Programma: ${ext(repo + "/blob/main/dati/script/10f_bollo_auto.py", "dati/script/10f_bollo_auto.py")}.</p>
       </section>`;
   }
+  // prezzi dei carburanti (dati/script/10h_carburanti.py): prodotto, accisa, IVA; storia, Europa, territori
+  function txCarburanti(params) {
+    const C = TX.carburanti || {}, T = TX.testo_carburanti || {};
+    if (!C.oggi || !C.oggi.benzina) return vuoto("Prezzi dei carburanti non ancora disponibili.");
+    const c = params.get("c") === "benzina" ? "benzina" : "gasolio", art = c === "benzina" ? "La benzina" : "Il gasolio", diC = c === "benzina" ? "della benzina" : "del gasolio";
+    const O = C.oggi[c].ora, P = C.oggi[c].anno_fa, tasse = (r) => r.accisa + r.iva, e3 = (v) => `${nf(v, 3)} €`;
+    const cent = (v, d = 1) => `${Math.abs(v * 100) < 0.5 * 10 ** -d ? "" : v > 0 ? "+" : "−"}${nf(Math.abs(v * 100), d)}`;
+    const PAESI_UE = { AT: "Austria", BE: "Belgio", BG: "Bulgaria", CY: "Cipro", CZ: "Cechia", DE: "Germania", DK: "Danimarca", EE: "Estonia", ES: "Spagna", FI: "Finlandia", FR: "Francia", GR: "Grecia", HR: "Croazia", HU: "Ungheria", IE: "Irlanda", IT: "Italia", LT: "Lituania", LU: "Lussemburgo", LV: "Lettonia", MT: "Malta", NL: "Paesi Bassi", PL: "Polonia", PT: "Portogallo", RO: "Romania", SE: "Svezia", SI: "Slovenia", SK: "Slovacchia", EU: "Media UE" };
+    const U = C.europa.filter((r) => r.carburante === c && r.paese !== "EUR"), soli = U.filter((r) => r.paese !== "EU");
+    const posto = (k) => 1 + soli.filter((r) => r[k] > soli.find((x) => x.paese === "IT")[k]).length;
+    const pt = posto("tasse"), pp = posto("prodotto"), ue = U.find((r) => r.paese === "EU"), top = Math.max(...U.map((r) => r.prezzo));
+    const diff = (k) => { const d = (soli.find((r) => r.paese === "IT")[k] - ue[k]) * 100; return Math.abs(d) < 0.5 ? "quasi lo stesso" : `${nf(Math.abs(d), 0)} centesimi in ${d > 0 ? "più" : "meno"}`; };
+    const barra = (r, max, nome, sotto) => `<li><span class="tx-nome">${nome}${sotto ? `<small>${sotto}</small>` : ""}</span><span class="tx-asse" aria-hidden="true"><span class="tx-contr" style="width:${(r.prodotto / max * 100).toFixed(1)}%"></span>${r.accisa != null ? `<span class="tx-stato" style="width:${(r.accisa / max * 100).toFixed(1)}%"></span><span class="tx-locali" style="width:${(r.iva / max * 100).toFixed(1)}%"></span>` : `<span class="tx-stato" style="width:${(r.tasse / max * 100).toFixed(1)}%"></span>`}</span><span class="num"><strong>${e3(r.prezzo)}</strong></span></li>`;
+    const scelti = ["IT", "EU", "DE", "FR", "ES"].map((k) => U.find((r) => r.paese === k)).filter(Boolean).sort((a, b) => b.prezzo - a.prezzo);
+    const M = C.mesi[c], W = 760, H = 280, sx = 46, dx = 14, su = 14, giu = 28, hi = Math.ceil(Math.max(...M.map((m) => Math.max(m[1], m[2]))) * 5) / 5, lo = 0;
+    const x = (i) => sx + i * (W - sx - dx) / (M.length - 1), y = (v) => su + (hi - v) * (H - su - giu) / (hi - lo);
+    const linea = (k, cls) => `<polyline class="st-l ${cls}" points="${M.map((m, i) => `${x(i).toFixed(1)},${y(m[k]).toFixed(1)}`).join(" ")}"/>`;
+    const tacche = []; for (let t = 0; t <= hi + 1e-9; t += 0.5) tacche.push(t);
+    const R = C.regioni.filter((r) => r.carburante === c), reg = R.filter((r) => r.dove !== "Autostrade").sort((a, b) => a.prezzo_self - b.prezzo_self), aut = R.find((r) => r.dove === "Autostrade");
+    const media = reg.reduce((s, r) => s + r.prezzo_self, 0) / reg.length, prov = C.province[c].tipica, r0 = reg[0], r1 = reg[reg.length - 1];
+    const A = C.accise[c], mx = C.massimi[c], delta = O.prezzo - P.prezzo, pieno = 50;
+    const VOCI = [["prodotto", "Prodotto", "petrolio, raffinazione, distribuzione, margini"], ["accisa", "Accisa", "fissa al litro, decisa dallo Stato"], ["iva", "IVA", "22% su prodotto e accisa"]];
+    return `<section class="card blocco"><h2>Che cosa paghi in un litro</h2>
+      <div class="segmenti" role="group" aria-label="Carburante">${[["gasolio", "Gasolio"], ["benzina", "Benzina"]].map(([k, t]) => `<a class="btn s ${k === c ? "primario" : ""}" href="${txLink({ v: "carburanti", c: k })}" ${k === c ? 'aria-current="true"' : ""}>${t}</a>`).join("")}</div>
+      <p style="margin-top:16px">${esc(T.intro || "")}</p>
+      <div class="avviso info"><p>${art} costa <strong>${e3(O.prezzo)}</strong> al litro (media italiana del ${esc(dataBreve(O.data))}). Le tasse sono <strong>${e3(tasse(O))}</strong>, cioè il ${nf(tasse(O) / O.prezzo * 100, 0)}% del prezzo. Un pieno da ${pieno} litri costa ${nf(O.prezzo * pieno, 2)} €: ${nf(tasse(O) * pieno, 2)} € sono tasse.</p></div>
+      <ul class="tx-barre">${barra(O, Math.max(O.prezzo, P.prezzo), "Oggi", esc(dataBreve(O.data)))}${barra(P, Math.max(O.prezzo, P.prezzo), "Un anno fa", esc(dataBreve(P.data)))}</ul>
+      <p class="tx-leg"><span class="tx-contr">Prodotto</span><span class="tx-stato">Accisa</span><span class="tx-locali">IVA</span></p>
+      <div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Parte del prezzo</th><th class="num">Oggi</th><th class="num">Un anno fa</th><th class="num">Differenza, centesimi</th></tr></thead>
+      <tbody>${VOCI.map(([k, t, n]) => `<tr><td class="principale">${t} <span class="nota">${n}</span></td><td class="num" data-etichetta="Oggi">${e3(O[k])}</td><td class="num" data-etichetta="Un anno fa">${e3(P[k])}</td><td class="num" data-etichetta="Differenza, centesimi">${cent(O[k] - P[k])}</td></tr>`).join("")}
+      <tr><td class="principale"><strong>Prezzo alla pompa</strong></td><td class="num" data-etichetta="Oggi"><strong>${e3(O.prezzo)}</strong></td><td class="num" data-etichetta="Un anno fa"><strong>${e3(P.prezzo)}</strong></td><td class="num" data-etichetta="Differenza, centesimi"><strong>${cent(delta)}</strong></td></tr></tbody></table></div>
+      <p class="nota" style="margin-top:12px">${esc(T.accisa || "")}</p></section>
+      <section class="blocco"><h2>Con l'Europa</h2><p>${esc(T.europa || "")}</p>
+      <div class="avviso info"><p>Su 27 paesi l'Italia è al <strong>${pt}° posto per le tasse</strong> su un litro di ${c} e al <strong>${pp}° per il prezzo senza tasse</strong> (1° = più alto). Su ogni litro paghiamo ${diff("tasse")} di tasse rispetto alla media UE, e ${diff("prodotto")} per il prodotto.</p></div>
+      <ul class="tx-barre">${scelti.map((r) => barra(r, top, r.paese === "IT" ? "<strong>Italia</strong>" : esc(PAESI_UE[r.paese]))).join("")}</ul>
+      <p class="tx-leg"><span class="tx-contr">Prodotto</span><span class="tx-stato">Accisa, IVA e altre tasse</span></p>
+      <details class="tx-dettaglio"><summary>Tutti i 27 paesi</summary><div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Paese</th><th class="num">Prezzo</th><th class="num">Tasse</th><th class="num">Senza tasse</th></tr></thead>
+      <tbody>${U.slice().sort((a, b) => b.prezzo - a.prezzo).map((r) => `<tr ${r.paese === "IT" ? 'class="tx-scelta"' : ""}><td class="principale">${esc(PAESI_UE[r.paese] || r.paese)}</td><td class="num" data-etichetta="Prezzo">${e3(r.prezzo)}</td><td class="num" data-etichetta="Tasse">${e3(r.tasse)}</td><td class="num" data-etichetta="Senza tasse">${e3(r.prodotto)}</td></tr>`).join("")}</tbody></table></div></details>
+      <p class="nota">Prezzi in euro, anche per chi ha un'altra moneta. La media UE è pesata sui consumi. Alcuni paesi hanno tagli temporanei delle tasse: la classifica può cambiare in poche settimane.</p></section>
+      <section class="card blocco"><h2>È il prezzo più alto di sempre?</h2><p>${esc(T.storia || "")}</p>
+      <p>Dal 2005 il prezzo più alto scritto alla pompa è ${e3(mx.prezzo.valore)} (${esc(dataBreve(mx.prezzo.data))}). Tolta l'inflazione, il record è del ${esc(dataBreve(mx.reale.data))}: <strong>${e3(mx.reale.valore)}</strong> di oggi.</p>
+      <div class="st-legenda"><span class="st-leg it">Ai prezzi di oggi <strong>${e3(M[M.length - 1][2])}</strong></span><span class="st-leg alt">Prezzo scritto alla pompa</span></div>
+      <div class="sc-scroll" tabindex="0" role="region" aria-label="Grafico del prezzo, scorre in orizzontale"><svg class="st-grafico" viewBox="0 0 ${W} ${H}" role="img" aria-label="Prezzo ${diC} al litro, media mensile dal ${M[0][0].slice(0, 4)}: alla pompa da ${e3(M[0][1])} a ${e3(M[M.length - 1][1])}; ai prezzi di oggi da ${e3(M[0][2])} a ${e3(M[M.length - 1][2])}">
+        ${tacche.map((t) => `<line class="sc-g" x1="${sx}" x2="${W - dx}" y1="${y(t).toFixed(1)}" y2="${y(t).toFixed(1)}"/><text class="sc-a" x="${sx - 6}" y="${(y(t) + 4).toFixed(1)}" text-anchor="end">${nf(t, 1)} €</text>`).join("")}
+        ${M.map((m, i) => /-01$/.test(m[0]) && +m[0].slice(0, 4) % 5 === 0 ? `<text class="sc-a" x="${x(i).toFixed(1)}" y="${H - 8}" text-anchor="${i ? "middle" : "start"}">${m[0].slice(0, 4)}</text>` : "").join("")}
+        ${linea(1, "alt")}${linea(2, "it")}</svg></div>
+      <p class="nota">Medie mensili. Euro di ${esc(periodoBreve(C.mese_prezzi))}, con l'indice dei prezzi al consumo di Eurostat.</p>
+      <details class="tx-dettaglio"><summary>Come è cambiata l'accisa dal 2022</summary><div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Dal</th><th class="num">Accisa al litro</th><th class="num">Differenza, centesimi</th></tr></thead>
+      <tbody>${A.map((r, i) => `<tr><td class="principale">${r[0] ? esc(dataBreve(r[0])) : "Inizio 2022"}</td><td class="num" data-etichetta="Accisa">${e3(r[1])}</td><td class="num" data-etichetta="Differenza, centesimi">${i ? cent(r[1] - A[i - 1][1]) : "—"}</td></tr>`).join("")}</tbody></table></div><p class="nota">${esc(T.accise || "")}</p></details></section>
+      <section class="blocco"><h2>Dove costa meno</h2><p>${esc(T.territori || "")}</p>
+      <div class="st-dati"><div class="card kpi"><p class="etichetta">Tra le regioni</p><p class="st-num">${nf((r1.prezzo_self - r0.prezzo_self) * 100, 1)} cent</p><p class="nota">${esc(r1.dove)} contro ${esc(r0.dove)}: ${nf((r1.prezzo_self - r0.prezzo_self) * pieno, 2)} € su un pieno.</p></div>
+      <div class="card kpi"><p class="etichetta">Nella stessa provincia</p><p class="st-num">${nf(prov * 100, 1)} cent</p><p class="nota">Tra i distributori più cari e i meno cari, nella provincia tipica: ${nf(prov * pieno, 2)} € su un pieno.</p></div>
+      <div class="card kpi"><p class="etichetta">Servito invece di self</p><p class="st-num">${nf(C.servito[c] * 100, 0)} cent</p><p class="nota">Nello stesso distributore, differenza tipica: ${nf(C.servito[c] * pieno, 2)} € su un pieno.</p></div></div>
+      <details class="tx-dettaglio"><summary>Tutte le regioni e le autostrade</summary><div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Regione</th><th class="num">Self, al litro</th><th class="num">Rispetto alla media, centesimi</th></tr></thead>
+      <tbody>${reg.concat(aut ? [aut] : []).map((r) => `<tr><td class="principale">${esc(r.dove === "Bolzano" || r.dove === "Trento" ? "Provincia di " + r.dove : r.dove)}</td><td class="num" data-etichetta="Self, al litro">${e3(r.prezzo_self)}</td><td class="num" data-etichetta="Rispetto alla media">${cent(r.prezzo_self - media)}</td></tr>`).join("")}</tbody></table></div></details>
+      <p class="nota">Medie del ${esc(dataBreve(R[0].data))}. La media qui è quella semplice tra regioni e province autonome. Più cari e meno cari: 10% dei distributori con il prezzo più alto e 10% con il più basso, su ${nf(C.distributori, 0)} distributori di benzina self. ${esc(T.limiti || "")}</p></section>
+      <p class="nota">Fonti: ${ext("https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en", "Commissione europea, Weekly Oil Bulletin")}; ${ext("https://www.mimit.gov.it/it/prezzo-medio-carburanti/regioni", "Ministero delle imprese, prezzi medi")}; ${ext("https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti", "Ministero delle imprese, prezzi dei distributori")}; ${ext("https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table", "Eurostat, prezzi al consumo")}. Programma: ${ext(repo + "/blob/main/dati/script/10h_carburanti.py", "dati/script/10h_carburanti.py")}.</p>`;
+  }
   function tassePagina(params) {
     if (!TX.lavoro) return `${schedeProgramma("tasse")}${vuoto("Osservatorio non ancora disponibile.")}`;
     TXL = TXL || txRighe(TX.lavoro); TXF = TXF || txRighe(TX.famiglie);
     const v = TX_VISTE.some((x) => x[0] === params.get("v")) ? params.get("v") : "lavoro";
-    const corpo = v === "famiglie" ? txFamiglie(params) : v === "governi" ? txGoverni(params) : v === "bollo" ? txBollo() : v === "europa" ? txEuropa() : v === "proposte" ? txProposte() : v === "fonti" ? txFonti() : txLavoro(params);
+    const corpo = v === "famiglie" ? txFamiglie(params) : v === "governi" ? txGoverni(params) : v === "bollo" ? txBollo() : v === "carburanti" ? txCarburanti(params) : v === "europa" ? txEuropa() : v === "proposte" ? txProposte() : v === "fonti" ? txFonti() : txLavoro(params);
     return `${schedeProgramma("tasse")}
       <p class="risposta">${esc(TX.in_breve || "")}</p>
       <p class="nota">${esc(TX.come_leggere || "")}</p>
@@ -2785,7 +2843,7 @@
       ${ind.length ? `<section class="sezione" aria-labelledby="pr-oggi"><h2 id="pr-oggi">I dati di oggi</h2><div class="indicatori">${ind.map(cardIndicatore).join("")}</div></section>` : ""}
       ${cifre && cifre.s ? `<section class="sezione" aria-labelledby="pr-cifre"><h2 id="pr-cifre">I fatti, con le fonti</h2><p class="nota" style="margin-top:-8px">Cifre lette da documenti ufficiali, ognuna con la fonte e con chi la produce: chi governa, il Parlamento, un ente indipendente o internazionale.</p><div class="pr-serie">${serieScheda(cifre.s, "Le cifre principali", "", { aperta: true, filtro: cifre.arg })}</div></section>` : ""}
       ${incroci.length ? `<section class="sezione" aria-labelledby="pr-incroci"><h2 id="pr-incroci">Controlli incrociati</h2><p class="nota" style="margin-top:-8px">La stessa misura data da chi governa e da chi controlla. Se i numeri non tornano, lo diciamo.</p><div class="pr-serie">${incroci.map((x) => serieScheda(x.s, `Controllo incrociato: ${x.cosa}`, `${x.governo} contro ${x.indipendente}`)).join("")}</div></section>` : ""}
-      ${A && A.pagina ? `<p class="sezione"><a class="btn" href="${esc(/bollo|automobilist/.test(normTesto(q)) && A.pagina.bollo ? A.pagina.bollo : A.pagina.href)}">${icona("arrow-right")}${esc(/bollo|automobilist/.test(normTesto(q)) && A.pagina.bollo ? "Il bollo auto regione per regione" : A.pagina.testo)}</a></p>` : ""}
+      ${/carburant|benzin|gasolio|diesel|accis/.test(normTesto(q)) ? `<p class="sezione"><a class="btn" href="#/programma/tasse?v=carburanti">${icona("arrow-right")}Quanto costano benzina e gasolio, e quante tasse ci paghi</a></p>` : A && A.pagina ? `<p class="sezione"><a class="btn" href="${esc(/bollo|automobilist/.test(normTesto(q)) && A.pagina.bollo ? A.pagina.bollo : A.pagina.href)}">${icona("arrow-right")}${esc(/bollo|automobilist/.test(normTesto(q)) && A.pagina.bollo ? "Il bollo auto regione per regione" : A.pagina.testo)}</a></p>` : ""}
       ${serie.length ? `<section class="sezione" aria-labelledby="pr-serie"><div class="sezione-testa"><h2 id="pr-serie">Dati ufficiali scaricati</h2><a href="#/dati/fonti">Tutte le ${CAT.length} serie</a></div><p class="nota" style="margin-top:-8px">Serie che il sistema scarica da solo dalle fonti ufficiali, con la data dell'ultimo scarico. Apri una serie per vedere i numeri.</p><div class="pr-serie">${serie.map((x) => serieScheda(x)).join("")}</div></section>` : ""}
       ${(() => { const giaSu = inBreveAtti ? attiTrovati.slice(0, 2) : []; const altri = atti.filter((a) => !giaSu.includes(a)); return altri.length ? `<section class="sezione" aria-labelledby="pr-atti"><div class="sezione-testa"><h2 id="pr-atti">Che cosa sta facendo il governo</h2><a href="#/osservatorio">Tutti gli atti commentati</a></div><p class="nota" style="margin-top:-8px">Atti del Governo in carica letti con il nostro metro: fatti, chi ci guadagna, chi paga.</p>
         <ul class="nt-lista">${altri.map((a) => `<li><a class="card" href="#/osservatorio/${esc(a.id)}"><span class="nt-ic">${icona("file-text")}</span><span><strong>${esc(a.titolo)}</strong><span class="nota">${esc(a.in_breve || "")}</span></span></a></li>`).join("")}</ul></section>` : ""; })()}

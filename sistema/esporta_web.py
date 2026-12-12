@@ -422,6 +422,45 @@ def chi_paga() -> dict:
             "neutralita": pd.read_csv(neutr).to_dict("records") if neutr.exists() else []}
 
 
+def carburanti() -> dict:
+    """Prezzi dei carburanti (dati/script/10h_carburanti.py): composizione, storia, Europa, territori."""
+    d = RADICE / "dati" / "serie"
+    nomi = ("settimane", "europa", "regioni", "province", "servito")
+    if not all((d / f"10h_carburanti_{n}.csv").exists() for n in nomi) or not (d / "10h_prezzi_consumo_mensili.csv").exists():
+        return {}
+    s, ue, reg, prov, serv = (pd.read_csv(d / f"10h_carburanti_{n}.csv", keep_default_na=False, na_values=[""]) for n in nomi)
+    p = pd.read_csv(d / "10h_prezzi_consumo_mensili.csv")
+    indice = dict(zip(p["time"], p["valore"]))
+    ultimo = max(indice)
+    # prezzo reale: euro dell'ultimo mese con l'indice dei prezzi; i mesi successivi restano invariati
+    s["mese"] = s["data"].str[:7]
+    s["reale"] = s["prezzo"] * indice[ultimo] / s["mese"].map(indice).fillna(indice[ultimo])
+    out = {"mese_prezzi": ultimo, "oggi": {}, "mesi": {}, "massimi": {}, "accise": {}}
+    for c, t in s.groupby("carburante"):
+        t = t.sort_values("data").reset_index(drop=True)
+        quando = pd.to_datetime(t["data"])
+        prima = t.loc[(quando - (quando.iloc[-1] - pd.Timedelta(days=364))).abs().idxmin()]
+        voci = ["data", "prezzo", "prodotto", "accisa", "iva", "ue_prezzo", "ue_prodotto"]
+        out["oggi"][c] = {"ora": {v: pulisci(t.iloc[-1][v]) for v in voci}, "anno_fa": {v: pulisci(prima[v]) for v in voci}}
+        out["mesi"][c] = [[m, round(a, 3), round(b, 3)] for m, a, b in t.groupby("mese")[["prezzo", "reale"]].mean().itertuples()]
+        out["massimi"][c] = {k: {"data": t.loc[t[k].idxmax(), "data"], "valore": round(float(t[k].max()), 3)} for k in ("prezzo", "reale")}
+        # quando cambia l'accisa (più di mezzo centesimo), dal 2022: data della prima rilevazione col nuovo importo
+        cambi, prec = [], None
+        for r in t.itertuples():
+            if prec is None or abs(r.accisa - prec) > 0.005:
+                cambi.append([r.data, round(r.accisa, 4)])
+                prec = r.accisa
+        out["accise"][c] = [x for x in cambi if x[0] >= "2022"]
+        out["accise"][c].insert(0, ["", [x for x in cambi if x[0] < "2022"][-1][1]])
+    prov["differenza"] = prov["alto"] - prov["basso"]
+    out["europa"] = ue.drop(columns="data").to_dict("records")
+    out["regioni"] = reg.drop(columns="ricalcolato").to_dict("records")
+    out["province"] = {c: {"tipica": round(float(t["differenza"].median()), 4), "n": len(t)} for c, t in prov.groupby("carburante")}
+    out["distributori"] = int(prov[prov.carburante == "benzina"]["distributori"].sum())
+    out["servito"] = dict(zip(serv["carburante"], serv["mediana"]))
+    return out
+
+
 def tassazione() -> dict:
     """Osservatorio della tassazione (analisi/chi_paga/osservatorio.py): righe compatte (colonne + valori) per il sito."""
     d = RADICE / "analisi" / "chi_paga"
@@ -432,7 +471,8 @@ def tassazione() -> dict:
         return {"col": colonne, "righe": [[pulisci(v) for v in r] for r in t.itertuples(index=False)]}
     reg = pd.concat([pd.read_csv(f).fillna("") for f in (RADICE / "dati" / "serie" / "_registro_10e.csv",
                                                            RADICE / "dati" / "serie" / "_registro_10f.csv",
-                                                           RADICE / "dati" / "serie" / "_registro_10g.csv") if f.exists()])
+                                                           RADICE / "dati" / "serie" / "_registro_10g.csv",
+                                                           RADICE / "dati" / "serie" / "_registro_10h.csv") if f.exists()])
     fb = RADICE / "dati" / "serie" / "10f_bollo_auto_regioni_2026.csv"
     bollo = pd.read_csv(fb).astype(object).where(lambda x: x.notna(), None).to_dict("records") if fb.exists() else []
     luoghi = pd.read_csv(d / "osservatorio_luoghi.csv").fillna("")
@@ -459,6 +499,7 @@ def tassazione() -> dict:
                     "anni": serie_10g("netto_reale_anni", lambda t: solo_it(t)[["tipo", "anno", "lordo", "netto_reale", "contributi_pct", "irpef_pct"]]),
                     "voci": serie_10g("pressione_fiscale_voci"),
                     "famiglie": serie_10g("reddito_reale_famiglie", lambda t: t[t.geo.isin(["IT", "EU27_2020"])])},
+        "carburanti": carburanti(),
         "atto_proposte": (yaml.safe_load(leggi(d / "parametri.yaml")) or {}).get("proposte_non_legge", {}).get("link", ""),
     }
 

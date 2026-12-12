@@ -29,3 +29,11 @@ testo_governi:
   famiglie: "Il lavoratore tipo non perde mai il lavoro né le ore. Il reddito reale per abitante invece conta tutti: chi ha perso o trovato lavoro, gli autonomi e i pensionati. Per questo i due confronti possono dare risultati diversi."
   contributi: "Dal 2022 al 2024 lo Stato ha ridotto i contributi pagati da una parte dei dipendenti. Dal 2025 quel taglio è stato sostituito da un bonus e da una detrazione fiscale: i contributi tornano alla misura piena, ma per molti in busta cambia poco. Per questo la pressione fiscale può salire senza che tutti i dipendenti prendano meno."
   misure: "Non c'è una sola misura dei salari reali. Le altre fonti ufficiali usano stipendi medi calcolati in modo diverso e danno risultati un po' diversi: le differenze di circa un punto vanno lette come «quasi fermo»."
+testo_carburanti:
+  intro: "Il prezzo alla pompa ha tre parti: il prodotto (petrolio, raffinazione, trasporto e guadagno di chi vende), l'accisa, che è una cifra fissa al litro decisa dallo Stato, e l'IVA al 22%. L'IVA si paga anche sull'accisa."
+  accisa: "L'accisa non segue il prezzo: se il petrolio scende, resta uguale. L'IVA invece è una percentuale: se il prodotto rincara, lo Stato incassa di più senza cambiare nessuna legge."
+  storia: "Un litro di vent'anni fa costava meno, ma anche gli stipendi e tutti gli altri prezzi erano più bassi. Per confrontare anni lontani bisogna togliere l'inflazione: è la linea più spessa."
+  europa: "Se il prodotto costa più o meno come negli altri paesi, la differenza alla pompa la fanno le tasse."
+  territori: "Quanto cambia il prezzo da un posto all'altro, in centesimi al litro."
+  accise: "La data è quella della prima rilevazione settimanale con il nuovo importo: il decreto può essere entrato in vigore qualche giorno prima. I tagli più brevi di una settimana possono non comparire."
+  limiti: "Prezzi self service. I dati settimanali sono medie nazionali del lunedì (Commissione europea); quelli per regione sono le medie del giorno pubblicate dal Ministero. Abbiamo rifatto le medie regionali partendo da ogni distributore: se non tornano entro 3 centesimi, il programma si ferma. Le differenze nella provincia escludono autostrade e prezzi comunicati da più di 8 giorni. A Livigno (Sondrio) le accise non si pagano."

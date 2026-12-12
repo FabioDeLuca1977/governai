@@ -24,7 +24,7 @@ argomenti:
   - id: prezzi
     titolo: Prezzi e inflazione
     icona: shopping-cart
-    parole: [prezz, inflaz, bollett, carovit, costo della vita, carburant]
+    parole: [prezz, inflaz, bollett, carovit, costo della vita, carburant, benzin, gasolio, diesel, accis]
     governi: {nomi: [inflazione]}
     indicatori: [inflazione, fiducia_consumatori]
     tema: prezzi
