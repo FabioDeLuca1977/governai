@@ -1,9 +1,13 @@
 # Promesse e voti: la regola di scelta
 
-*Approvata il 12 dicembre 2026 alle 18:42, prima del sorteggio dei temi. A quel momento nessuna promessa era stata scelta o confrontata con un voto.*
+*Prima versione: 12 dicembre 2026, ore 18:42. Versione attuale: 12 dicembre 2026, ore 19:03.*
+
+**Che cosa è cambiato.** La prima versione prevedeva cinque temi sorteggiati con il Lotto. Ora si usano tutti e dieci i temi: il confronto
+è più completo e non serve nessun sorteggio. La modifica è stata fatta prima dell'estrazione e prima di scegliere qualunque promessa.
+Il resto della regola non è cambiato. La prima versione resta visibile nella cronologia del file.
 
 **Trasparenza.** Chi ha scritto la regola aveva già costruito la pagina «Voti alla Camera» e ha quindi visto alcuni voti.
-Per questo i temi si sorteggiano e le promesse si prendono nell'ordine del testo: nessuno le sceglie.
+Per questo si usano tutti i temi e le promesse si prendono nell'ordine del testo: nessuno le sceglie.
 
 ## 1. Quali programmi
 - Solo i programmi depositati al Ministero dell'Interno per le elezioni del 25 settembre 2022.
@@ -16,20 +20,18 @@ Per questo i temi si sorteggiano e le promesse si prendono nell'ordine del testo
 ## 2. Quali temi
 Dieci temi, uguali per tutti:
 
-0. Lavoro e salari
-1. Tasse
-2. Sanità
-3. Scuola e università
-4. Giustizia e sicurezza
-5. Energia e ambiente
-6. Famiglia e natalità
-7. Casa, trasporti e grandi opere
-8. Immigrazione e cittadinanza
-9. Istituzioni e riforme della Costituzione
+1. Lavoro e salari
+2. Tasse
+3. Sanità
+4. Scuola e università
+5. Giustizia e sicurezza
+6. Energia e ambiente
+7. Famiglia e natalità
+8. Casa, trasporti e grandi opere
+9. Immigrazione e cittadinanza
+10. Istituzioni e riforme della Costituzione
 
-Se ne sorteggiano cinque con la prima estrazione del Lotto successiva all'approvazione di questa regola. Si leggono i numeri
-nell'ordine di uscita, prima sulla ruota Nazionale e poi sulle altre in ordine alfabetico. L'ultima cifra indica il tema.
-I doppioni si saltano. Così chiunque può rifare il sorteggio.
+Si usano tutti e dieci: nessuno può essere escluso perché scomodo per qualcuno.
 
 ## 3. Quale promessa per ogni tema
 Si legge il programma dall'inizio e si prende la **prima** promessa sul tema che supera tutte e tre le prove:
@@ -67,7 +69,7 @@ Si legge il programma dall'inizio e si prende la **prima** promessa sul tema che
 - **La maggioranza decide quali testi arrivano al voto.** Le promesse di chi è all'opposizione finiscono quindi più spesso in
   «mai votato», e non per colpa sua. La pagina lo dice all'inizio. Per tutti i gruppi indica anche se hanno presentato una
   proposta di legge su quella promessa.
-- Cinque promesse non riassumono un programma.
+- Dieci promesse non riassumono un programma.
 - C'è solo la Camera: manca il Senato.
 
 ## 7. Correzioni
