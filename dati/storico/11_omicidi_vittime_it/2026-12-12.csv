@@ -1,0 +1,184 @@
+voce,sesso,anno,valore
+vittime,T,2008,615
+vittime,T,2009,590
+vittime,T,2010,529
+vittime,T,2011,552
+vittime,T,2012,530
+vittime,T,2013,506
+vittime,T,2014,487
+vittime,T,2015,471
+vittime,T,2016,404
+vittime,T,2017,376
+vittime,T,2018,360
+vittime,T,2019,317
+vittime,T,2020,285
+vittime,T,2021,303
+vittime,T,2022,322
+vittime,T,2023,338
+vittime,T,2024,336
+vittime,M,2008,465
+vittime,M,2009,417
+vittime,M,2010,371
+vittime,M,2011,374
+vittime,M,2012,339
+vittime,M,2013,326
+vittime,M,2014,334
+vittime,M,2015,328
+vittime,M,2016,253
+vittime,M,2017,244
+vittime,M,2018,219
+vittime,M,2019,206
+vittime,M,2020,169
+vittime,M,2021,184
+vittime,M,2022,196
+vittime,M,2023,220
+vittime,M,2024,217
+vittime,F,2008,147
+vittime,F,2009,173
+vittime,F,2010,153
+vittime,F,2011,161
+vittime,F,2012,150
+vittime,F,2013,180
+vittime,F,2014,153
+vittime,F,2015,143
+vittime,F,2016,151
+vittime,F,2017,132
+vittime,F,2018,141
+vittime,F,2019,111
+vittime,F,2020,116
+vittime,F,2021,119
+vittime,F,2022,126
+vittime,F,2023,118
+vittime,F,2024,119
+da partner o familiare,T,2015,171
+da partner o familiare,T,2016,150
+da partner o familiare,T,2017,144
+da partner o familiare,T,2018,161
+da partner o familiare,T,2019,153
+da partner o familiare,T,2020,146
+da partner o familiare,T,2021,148
+da partner o familiare,T,2022,142
+da partner o familiare,T,2023,148
+da partner o familiare,T,2024,159
+da partner o familiare,M,2015,59
+da partner o familiare,M,2016,40
+da partner o familiare,M,2017,48
+da partner o familiare,M,2018,50
+da partner o familiare,M,2019,59
+da partner o familiare,M,2020,47
+da partner o familiare,M,2021,45
+da partner o familiare,M,2022,38
+da partner o familiare,M,2023,52
+da partner o familiare,M,2024,57
+da partner o familiare,F,2015,112
+da partner o familiare,F,2016,110
+da partner o familiare,F,2017,96
+da partner o familiare,F,2018,111
+da partner o familiare,F,2019,94
+da partner o familiare,F,2020,99
+da partner o familiare,F,2021,103
+da partner o familiare,F,2022,104
+da partner o familiare,F,2023,96
+da partner o familiare,F,2024,102
+da familiare,T,2008,110
+da familiare,T,2009,107
+da familiare,T,2010,120
+da familiare,T,2011,119
+da familiare,T,2012,89
+da familiare,T,2013,93
+da familiare,T,2014,96
+da familiare,T,2015,88
+da familiare,T,2016,66
+da familiare,T,2017,77
+da familiare,T,2018,80
+da familiare,T,2019,73
+da familiare,T,2020,74
+da familiare,T,2021,70
+da familiare,T,2022,74
+da familiare,T,2023,78
+da familiare,T,2024,87
+da familiare,M,2008,59
+da familiare,M,2009,56
+da familiare,M,2010,58
+da familiare,M,2011,70
+da familiare,M,2012,53
+da familiare,M,2013,44
+da familiare,M,2014,53
+da familiare,M,2015,49
+da familiare,M,2016,33
+da familiare,M,2017,38
+da familiare,M,2018,44
+da familiare,M,2019,47
+da familiare,M,2020,42
+da familiare,M,2021,37
+da familiare,M,2022,31
+da familiare,M,2023,46
+da familiare,M,2024,47
+da familiare,F,2008,51
+da familiare,F,2009,51
+da familiare,F,2010,62
+da familiare,F,2011,49
+da familiare,F,2012,36
+da familiare,F,2013,49
+da familiare,F,2014,33
+da familiare,F,2015,39
+da familiare,F,2016,33
+da familiare,F,2017,39
+da familiare,F,2018,36
+da familiare,F,2019,26
+da familiare,F,2020,32
+da familiare,F,2021,33
+da familiare,F,2022,43
+da familiare,F,2023,32
+da familiare,F,2024,40
+da partner,T,2008,78
+da partner,T,2009,92
+da partner,T,2010,62
+da partner,T,2011,78
+da partner,T,2012,85
+da partner,T,2013,91
+da partner,T,2014,94
+da partner,T,2015,83
+da partner,T,2016,84
+da partner,T,2017,67
+da partner,T,2018,81
+da partner,T,2019,80
+da partner,T,2020,72
+da partner,T,2021,78
+da partner,T,2022,68
+da partner,T,2023,70
+da partner,T,2024,72
+da partner,M,2008,20
+da partner,M,2009,13
+da partner,M,2010,12
+da partner,M,2011,9
+da partner,M,2012,10
+da partner,M,2013,10
+da partner,M,2014,12
+da partner,M,2015,10
+da partner,M,2016,7
+da partner,M,2017,10
+da partner,M,2018,6
+da partner,M,2019,12
+da partner,M,2020,5
+da partner,M,2021,8
+da partner,M,2022,7
+da partner,M,2023,6
+da partner,M,2024,10
+da partner,F,2008,58
+da partner,F,2009,79
+da partner,F,2010,50
+da partner,F,2011,69
+da partner,F,2012,75
+da partner,F,2013,81
+da partner,F,2014,82
+da partner,F,2015,73
+da partner,F,2016,77
+da partner,F,2017,57
+da partner,F,2018,75
+da partner,F,2019,68
+da partner,F,2020,67
+da partner,F,2021,70
+da partner,F,2022,61
+da partner,F,2023,64
+da partner,F,2024,62
