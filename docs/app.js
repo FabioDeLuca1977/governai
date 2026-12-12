@@ -120,6 +120,7 @@
       if (b === "obiettivi") return ["apprendimento/obiettivi.yaml", "apprendimento/esiti.csv"];
       if (b === "storia") return ["storia/decisioni_1977_2026.csv", "storia/periodi.yaml"];
       if (b === "governi" || b === "verifica") return ["storia/governi_confronto.csv", "storia/legislature_confronto.csv", "storia/punti_di_vista.csv", "storia/punti_di_vista_ambiti.csv"];
+      if (b === "sicurezza") return ["sicurezza_bes", "reati_denunciati_it", "reati_europa", "omicidi_vittime_it", "omicidi_dal_1993_it", "reati_province", "quota_denunce"].map((n) => `dati/serie/11_${n}.csv`);
       if (b === "fonti") return ["sistema/stato/fonti.json", "sistema/stato/ultima_sentinella.json"];
       if (b === "controllo") return ["sistema/doppio_controllo.yaml", "sistema/stato/doppio_controllo.json"];
       return [];
@@ -1558,6 +1559,75 @@
       ${corpo}`;
   }
 
+  // ---------- Reati e sicurezza (dati/script/11_sicurezza.py, testi in temi/sicurezza.yaml) ----------
+  const SZ = D.sicurezza || {};
+  function sicurezzaVista(params) {
+    if (!SZ.italia || !SZ.omicidi) return `${schedeDati("sicurezza")}${vuoto("Dati sulla sicurezza non ancora disponibili.")}`;
+    const T = SZ.testi || {}, I = SZ.italia, anni = (o) => Object.keys(o || {}).map(Number).sort((a, b) => a - b), ult = (o) => anni(o).pop();
+    const MISURE = { furti_abitazione: ["Furti in casa", "ogni 1.000 famiglie", 1], borseggi: ["Borseggi", "ogni 1.000 abitanti", 1], rapine: ["Rapine", "ogni 1.000 abitanti", 1], omicidi: ["Omicidi", "ogni 100.000 abitanti", 2] };
+    const sg = (v, d = 0) => `${Math.abs(v) < 0.5 * 10 ** -d ? "" : v > 0 ? "+" : "−"}${nf(Math.abs(v), d)}`;
+    const k = MISURE[params.get("i")] ? params.get("i") : "furti_abitazione", S = I[k], P = I.zona_a_rischio;
+    const a1 = ult(S), v1 = S[a1], picco = anni(S).reduce((m, a) => S[a] > S[m] ? a : m), prima = a1 - 1, MM = MISURE[k];
+    // grafico: numero indice, primo anno comune = 100
+    const comuni = anni(S).filter((a) => P[a] != null), b0 = comuni[0], serie = (o) => comuni.map((a) => 100 * o[a] / o[b0]);
+    const sa = serie(S), sp = serie(P), W = 760, H = 280, sx = 46, dx = 14, su = 14, giu = 28, hi = Math.ceil(Math.max(...sa, ...sp) / 50) * 50;
+    const x = (i) => sx + i * (W - sx - dx) / (comuni.length - 1), y = (v) => su + (hi - v) * (H - su - giu) / hi;
+    const linea = (s, c) => `<polyline class="st-l ${c}" points="${s.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ")}"/>`;
+    const tacche = []; for (let t = 0; t <= hi; t += 50) tacche.push(t);
+    const O = SZ.omicidi, o0 = anni(O)[0], o1 = ult(O), V = SZ.vittime, F = V.vittime.F, M = V.vittime.M, vv = ult(F), v0 = anni(F)[0], PF = V["da partner o familiare"];
+    const E = SZ.europa, EO = E.reati.omicidi, NOMI = { IT: "Italia", DE: "Germania", FR: "Francia", ES: "Spagna" };
+    const barre = [...Object.entries(NOMI).map(([g, n]) => [n, EO.paesi[g], g]), ["Paese UE a metà classifica", EO.mediana, ""]].sort((a, b) => b[1] - a[1]), topO = Math.max(...barre.map((r) => r[1]));
+    const D0 = SZ.denunciati, da = ult(D0.furti), colonne = [2016, 2019, 2022, da].filter((a, i, l) => l.indexOf(a) === i);
+    const RD = [["furti", "Furti, tutti"], ["furti_abitazione", "di cui in casa"], ["furti_veicoli", "di cui di veicoli o loro parti"], ["truffe", "Truffe e frodi"], ["droga", "Reati di droga"], ["rapine", "Rapine"], ["violenza_sessuale", "Violenze sessuali"]];
+    const anniT = [2005, 2014, 2019, 2022, ult(I.furti_abitazione)].filter((a, i, l) => l.indexOf(a) === i);
+    const R = Object.entries(SZ.regioni).sort((a, b) => a[0].localeCompare(b[0], "it")), ar = ult(I.furti_abitazione);
+    const sicuri = I.si_sente_sicuro_al_buio, s1 = ult(sicuri), DONNE = [["violenza_fisica_donne", "Violenza fisica"], ["violenza_sessuale_donne", "Violenza sessuale"], ["violenza_coppia_donne", "Violenza nella coppia <span class=\"nota\">tra chi ha o ha avuto un partner</span>"]], ad = anni(I.violenza_fisica_donne);
+    return `${schedeDati("sicurezza")}
+      <p class="risposta">${esc(T.come_leggere || "")}</p>
+      <section class="blocco"><h2>In breve</h2><div class="st-dati">
+        <div class="card kpi"><p class="etichetta">Omicidi nel ${o1}</p><p class="st-num">${nf(O[o1], 0)}</p><p class="nota">Nel ${o0} erano ${nf(O[o0], 0)}. Il minimo è del ${anni(O).reduce((m, a) => O[a] < O[m] ? a : m)}, con ${nf(Math.min(...Object.values(O)), 0)}.</p></div>
+        <div class="card kpi"><p class="etichetta">Furti in casa nel ${ar}</p><p class="st-num">${nf(I.furti_abitazione[ar], 1)} su 1.000</p><p class="nota">Famiglie colpite in un anno. Nel 2014 erano ${nf(I.furti_abitazione[2014], 1)}, nel 2021 ${nf(I.furti_abitazione[2021], 1)}.</p></div>
+        <div class="card kpi"><p class="etichetta">Si sente sicuro al buio, ${s1}</p><p class="st-num">${nf(sicuri[s1], 0)}%</p><p class="nota">Persone che camminano da sole la sera nella propria zona. Nel 2014 erano il ${nf(sicuri[2014], 0)}%, nel 2023 il ${nf(sicuri[2023], 0)}%.</p></div></div></section>
+      <section class="card blocco"><h2>I reati aumentano?</h2>
+        <div class="segmenti" role="group" aria-label="Reato">${Object.entries(MISURE).map(([q, m]) => `<a class="btn s ${q === k ? "primario" : ""}" href="#/dati/sicurezza?i=${q}" ${q === k ? 'aria-current="true"' : ""}>${m[0]}</a>`).join("")}</div>
+        <div class="avviso info" style="margin-top:16px"><p>${MM[0]} nel ${a1}: <strong>${nf(v1, MM[2])}</strong> ${MM[1]}. Un anno prima ${nf(S[prima], MM[2])}. Il massimo dal ${anni(S)[0]} è del ${picco}: ${nf(S[picco], MM[2])}.</p></div>
+        <div class="st-legenda" style="margin-top:16px"><span class="st-leg it">${MM[0]}</span><span class="st-leg alt">Famiglie che vedono la zona a rischio</span></div>
+        <div class="sc-scroll" tabindex="0" role="region" aria-label="Grafico, scorre in orizzontale"><svg class="st-grafico" viewBox="0 0 ${W} ${H}" role="img" aria-label="${MM[0]} e percezione del rischio, ${b0} uguale a 100: nel ${comuni[comuni.length - 1]} ${nf(sa[sa.length - 1], 0)} e ${nf(sp[sp.length - 1], 0)}">
+          ${tacche.map((t) => `<line class="sc-g" x1="${sx}" x2="${W - dx}" y1="${y(t).toFixed(1)}" y2="${y(t).toFixed(1)}"/><text class="sc-a" x="${sx - 6}" y="${(y(t) + 4).toFixed(1)}" text-anchor="end">${t}</text>`).join("")}
+          ${comuni.map((a, i) => a % 5 === 0 ? `<text class="sc-a" x="${x(i).toFixed(1)}" y="${H - 8}" text-anchor="${i ? "middle" : "start"}">${a}</text>` : "").join("")}${linea(sp, "alt")}${linea(sa, "it")}</svg></div>
+        <p class="nota">Il ${b0} vale 100: una linea a 150 vuol dire metà in più di allora. ${esc(T.paura || "")} ${esc(T.andamento || "")}</p>
+        <div class="tabella-scorre" tabindex="0" role="region" aria-label="Reati e percezione per anno, scorre in orizzontale"><table class="tabella"><thead><tr><th>Misura</th>${anniT.map((a) => `<th class="num">${a}</th>`).join("")}</tr></thead>
+        <tbody>${[...Object.entries(MISURE), ["zona_a_rischio", ["Vede la zona a rischio", "% delle famiglie", 0]], ["si_sente_sicuro_al_buio", ["Si sente sicuro al buio", "% delle persone", 0]]].map(([q, m]) => `<tr><td class="principale">${m[0]} <span class="nota">${m[1]}</span></td>${anniT.map((a) => `<td class="num">${I[q][a] == null ? "—" : nf(I[q][a], m[2])}</td>`).join("")}</tr>`).join("")}</tbody></table></div></section>
+      <section class="blocco"><h2>Denunciati non vuol dire commessi</h2><p>${esc(T.denunce || "")}</p>
+        <ul class="tx-barre">${SZ.quota.map((r) => `<li><span class="tx-nome">${esc(r.reato.charAt(0).toUpperCase() + r.reato.slice(1))}</span><span class="tx-asse" aria-hidden="true"><span class="tx-contr" style="width:${r.denunciati_pct}%"></span></span><span class="num"><strong>${nf(r.denunciati_pct, 0)} su 100</strong></span></li>`).join("")}</ul>
+        <p class="nota">Vittime che hanno denunciato, ogni 100: casi riusciti e tentati, ${esc(SZ.quota[0].periodo)}.</p>
+        <h3>I reati denunciati, anno per anno</h3><div class="tabella-scorre" tabindex="0" role="region" aria-label="Reati denunciati, scorre in orizzontale"><table class="tabella"><thead><tr><th>Reato</th>${colonne.map((a) => `<th class="num">${a}</th>`).join("")}<th class="num">Dal ${colonne[0]}</th></tr></thead>
+        <tbody>${RD.filter(([q]) => D0[q]).map(([q, t]) => `<tr><td class="principale">${t}</td>${colonne.map((a) => `<td class="num">${D0[q][a] == null ? "—" : nf(D0[q][a], 0)}</td>`).join("")}<td class="num"><strong>${D0[q][colonne[0]] && D0[q][da] ? sg(100 * (D0[q][da] / D0[q][colonne[0]] - 1)) + "%" : "—"}</strong></td></tr>`).join("")}</tbody></table></div>
+        <p class="nota">${esc(T.violenza_sessuale || "")}</p></section>
+      <section class="card blocco"><h2>Gli omicidi</h2><p>${esc(T.omicidi || "")}</p>
+        <div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Vittime</th><th class="num">${v0}</th><th class="num">2019</th><th class="num">${vv}</th><th class="num">Dal ${v0}</th></tr></thead>
+        <tbody>${[["Uomini", M], ["Donne", F]].map(([n, o]) => `<tr><td class="principale">${n}</td><td class="num" data-etichetta="${v0}">${o[v0]}</td><td class="num" data-etichetta="2019">${o[2019]}</td><td class="num" data-etichetta="${vv}"><strong>${o[vv]}</strong></td><td class="num" data-etichetta="Dal ${v0}">${sg(100 * (o[vv] / o[v0] - 1))}%</td></tr>`).join("")}</tbody></table></div>
+        <div class="avviso info"><p>Nel ${vv}, su ${F[vv]} donne uccise, <strong>${PF.F[vv]}</strong> sono morte per mano del partner, dell'ex o di un familiare: ${nf(100 * PF.F[vv] / F[vv], 0)} su 100. Tra gli uomini sono ${PF.M[vv]} su ${M[vv]}: ${nf(100 * PF.M[vv] / M[vv], 0)} su 100.</p></div>
+        <p class="nota">${esc(T.omicidi_caso || "")}</p></section>
+      <section class="blocco"><h2>La violenza contro le donne</h2><p>${esc(T.donne || "")}</p>
+        <div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Donne che l'hanno subita, %</th>${ad.map((a) => `<th class="num">${a}</th>`).join("")}</tr></thead>
+        <tbody>${DONNE.map(([q, t]) => `<tr><td class="principale">${t}</td>${ad.map((a) => `<td class="num" data-etichetta="${a}">${I[q][a] == null ? "—" : nf(I[q][a], 1)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+        <div class="avviso"><div class="avviso-titolo">${icona("phone")}Serve aiuto?</div><p>${esc(T.aiuto || "")}</p></div></section>
+      <section class="card blocco"><h2>Con l'Europa</h2><p>${esc(T.europa || "")}</p>
+        <div class="avviso info"><p>Nel ${E.anno} in Italia ci sono stati ${nf(EO.paesi.IT, 2)} omicidi ogni 100.000 abitanti: siamo al <strong>${EO.posto}° posto su ${EO.n}</strong> paesi UE (1° = più omicidi).</p></div>
+        <ul class="tx-barre">${barre.map(([n, v, g]) => `<li><span class="tx-nome">${g === "IT" ? `<strong>${n}</strong>` : n}</span><span class="tx-asse" aria-hidden="true"><span class="${g === "IT" ? "tx-stato" : "tx-contr"}" style="width:${(v / topO * 100).toFixed(1)}%"></span></span><span class="num"><strong>${nf(v, 2)}</strong></span></li>`).join("")}</ul>
+        <details class="tx-dettaglio"><summary>Gli altri reati, da leggere con cautela</summary><div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Denunciati ogni 100.000 abitanti</th><th class="num">Italia</th><th class="num">Germania</th><th class="num">Francia</th><th class="num">Spagna</th><th class="num">Paese UE a metà classifica</th></tr></thead>
+        <tbody>${RD.filter(([q]) => E.reati[q]).map(([q, t]) => `<tr><td class="principale">${t}</td>${["IT", "DE", "FR", "ES"].map((g) => `<td class="num" data-etichetta="${NOMI[g]}">${E.reati[q].paesi[g] == null ? "—" : nf(E.reati[q].paesi[g], 0)}</td>`).join("")}<td class="num" data-etichetta="Metà classifica">${nf(E.reati[q].mediana, 0)}</td></tr>`).join("")}</tbody></table></div><p class="nota">${esc(T.europa_altri || "")}</p></details></section>
+      <section class="blocco"><h2>Regione per regione</h2><p>${esc(T.territori || "")}</p>
+        <details class="tx-dettaglio"><summary>Tutte le regioni, ${ar}</summary><div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Regione</th><th class="num">Furti in casa <span class="nota">su 1.000 famiglie</span></th><th class="num">Borseggi <span class="nota">su 1.000 abitanti</span></th><th class="num">Rapine <span class="nota">su 1.000 abitanti</span></th><th class="num">Si sente sicuro al buio</th></tr></thead>
+        <tbody>${[["Italia", I], ...R].map(([n, r]) => `<tr ${n === "Italia" ? 'class="tx-scelta"' : ""}><td class="principale">${esc(n)}</td>${[["furti_abitazione", "Furti in casa"], ["borseggi", "Borseggi"], ["rapine", "Rapine"]].map(([q, e]) => `<td class="num" data-etichetta="${e}">${(r[q] || {})[ar] == null ? "—" : nf(r[q][ar], 1)}</td>`).join("")}<td class="num" data-etichetta="Si sente sicuro">${(r.si_sente_sicuro_al_buio || {})[ar] == null ? "—" : nf(r.si_sente_sicuro_al_buio[ar], 0) + "%"}</td></tr>`).join("")}</tbody></table></div></details>
+        <details class="tx-dettaglio"><summary>Tutte le province, ${SZ.province.anno}</summary><p class="nota">${esc(T.province || "")} È l'ultimo anno con i dati di tutta Italia.</p><div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Provincia</th><th class="num">Furti, tutti</th><th class="num">Furti in casa</th><th class="num">Rapine</th></tr></thead>
+        <tbody>${SZ.province.righe.map((r) => `<tr><td class="principale">${esc(r[0])}</td><td class="num" data-etichetta="Furti, tutti">${nf(r[1], 0)}</td><td class="num" data-etichetta="Furti in casa">${nf(r[2], 0)}</td><td class="num" data-etichetta="Rapine">${nf(r[3], 0)}</td></tr>`).join("")}</tbody></table></div></details></section>
+      <div class="avviso"><div class="avviso-titolo">${icona("info")}Non è una pagella</div><p>${esc(T.governi || "")}</p></div>
+      <p class="nota" style="margin-top:16px">${esc(T.limiti || "")}</p>
+      <p class="nota">Fonti: ${ext("https://www.istat.it/statistiche-per-temi/focus/benessere-e-sostenibilita/la-misurazione-del-benessere-bes/gli-indicatori-del-bes/", "Istat, indicatori BES")}; ${ext("https://www.istat.it/comunicato-stampa/reati-contro-la-persona-e-contro-la-proprieta-vittime-ed-eventi-2022-2023/", "Istat, vittime dei reati")}; ${ext("https://ec.europa.eu/eurostat/databrowser/view/crim_off_cat/default/table", "Eurostat, reati registrati")}; ${ext("https://ec.europa.eu/eurostat/databrowser/view/crim_hom_vrel/default/table", "Eurostat, vittime di omicidio")}; ${ext("https://ec.europa.eu/eurostat/databrowser/view/crim_gen_reg/default/table", "Eurostat, province")}. Programma: ${ext(repo + "/blob/main/dati/script/11_sicurezza.py", "dati/script/11_sicurezza.py")}.</p>`;
+  }
+
   // ---------- Governi a confronto (storia/governi_confronto.csv) ----------
   const GV = D.governi || { righe: [] };
   const AMBITI_GV = [["conti", "Conti pubblici"], ["crescita", "Crescita"], ["lavoro", "Lavoro"], ["qualità del lavoro", "Qualità del lavoro"], ["prezzi e mercati", "Prezzi e mercati"], ["società", "Società"]];
@@ -2350,7 +2420,7 @@
 
   // ---------- Dati ----------
   const GRUPPI = [["Prezzi e conti pubblici", ["inflazione", "debito_trimestrale", "debito_annuo", "deficit_annuo", "interessi", "spread", "rendimento_btp"]], ["Lavoro e giovani", ["disoccupazione", "disoccupazione_giovani", "neet"]], ["Crescita", ["pil_trimestrale", "produzione_industriale", "fiducia_consumatori"]], ["Società", ["fecondita"]]];
-  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
+  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
   function datiVista() {
     const ok = (D.indicatori || []).filter((i) => i.stato === "ok");
     const salgono = ALLERTE.map((r) => nomeInd(r.ind).split(" (")[0].toLowerCase()).filter((x, i, a) => x && a.indexOf(x) === i);
@@ -3254,6 +3324,7 @@
       else if (b === "diario") { html = diario(c); titolo = "Diario quotidiano"; }
       else if (b === "storia") { html = storiaVista(params); titolo = "50 anni di scelte"; }
       else if (b === "governi") { html = governiVista(params); titolo = "Governi a confronto"; }
+      else if (b === "sicurezza") { html = sicurezzaVista(params); titolo = "Reati e sicurezza"; }
       else if (b === "verifica") { html = verificaVista(params); titolo = "Verifica un confronto"; }
       else if (b === "fonti") { html = fontiVista(params); titolo = "Stato delle fonti"; }
       else if (b === "controllo") { html = controlloVista(); titolo = "Doppio controllo dei dati"; }

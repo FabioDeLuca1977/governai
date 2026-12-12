@@ -98,3 +98,11 @@ argomenti:
     parole: [viadott, controllo dei ponti, ponti, gallerie, ainop, ansfisa, morandi]
     cifre: {serie: 04h_cifre_trascritte, argomento: Ponti e viadotti}
     tema: territori
+
+  - id: sicurezza
+    titolo: Reati e sicurezza
+    icona: shield
+    parole: [" reat", crimin, furt, omicid, rapin, borsegg, scipp, femminicid, violenz, stupr, delinquen, sicurezza, truff]
+    serie: [11_sicurezza_bes, 11_reati_denunciati_it, 11_omicidi_vittime_it, 11_quota_denunce]
+    pagina: {href: "#/dati/sicurezza", testo: "Reati e sicurezza: quanti sono, se aumentano, quanto ci sentiamo sicuri"}
+    tema: giustizia-pa

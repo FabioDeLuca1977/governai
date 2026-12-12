@@ -1,0 +1,17 @@
+# Testi della pagina «Reati e sicurezza» (#/dati/sicurezza). I numeri vengono da dati/script/11_sicurezza.py:
+# qui ci sono solo le parole, senza cifre che invecchiano.
+come_leggere: "Due domande diverse: quanti reati ci sono e quanto ci sentiamo sicuri. Le due risposte non vanno sempre insieme."
+andamento: "Furti in casa, borseggi e rapine sono stime dell'Istat: partono dalle denunce e aggiungono chi non ha denunciato. Per questo sono più affidabili del solo numero di denunce."
+paura: "La linea sottile è la quota di famiglie che considera la propria zona a rischio di criminalità."
+denunce: "Una denuncia in più non è sempre un reato in più: può essere una vittima che prima restava in silenzio. Può succedere, per esempio, con la violenza sessuale e con le truffe."
+violenza_sessuale: "Per la violenza sessuale le denunce crescono da anni. Non possiamo dire dalle sole denunce se crescono i fatti, la fiducia di chi denuncia, o tutt'e due."
+omicidi: "L'omicidio è il reato che si conta meglio, perché quasi nessuno resta nascosto. Quelli di uomini sono diminuiti molto più di quelli di donne."
+omicidi_caso: "I numeri di un anno sono piccoli: qualche caso in più o in meno può essere solo il caso. Conta la tendenza di più anni."
+donne: "Questi dati vengono da interviste a donne tra 16 e 70 anni, non dalle denunce: contano anche le violenze mai raccontate alla polizia. Si riferiscono ai cinque anni prima dell'intervista."
+aiuto: "Se subisci violenza o hai paura per qualcuno, il numero 1522 è gratuito e attivo 24 ore su 24. In pericolo immediato chiama il 112."
+europa: "Tra paesi si confrontano bene solo gli omicidi. Gli altri reati dipendono da come ogni legge li definisce e da quante persone denunciano."
+europa_altri: "Un numero basso può voler dire meno reati oppure meno denunce. Per esempio i paesi del Nord Europa hanno molte più denunce di violenza sessuale: lì contano anche leggi più ampie e un modo diverso di registrare i casi."
+territori: "Le differenze tra regioni sono grandi, e non sempre dove ci sono meno reati ci si sente più sicuri."
+province: "Reati denunciati ogni 100.000 residenti. Attenzione a Milano, Roma, Rimini o Venezia: tra le vittime ci sono turisti e pendolari, ma il conto si fa solo sui residenti, quindi il tasso sembra più alto. Non è una classifica delle città più pericolose."
+limiti: "Furti in casa, borseggi e rapine: dal 2019 l'Istat usa un nuovo fattore di correzione, quindi il confronto con gli anni prima è indicativo. L'ultimo anno è provvisorio. Le rapine denunciate si mostrano solo dal 2014, quando è cambiata la classificazione. Nel 2020 e 2021 ha pesato la pandemia: con le persone in casa i furti sono crollati. Gli omicidi contati dall'Istat e da Eurostat differiscono di pochi casi, perché i dati vengono aggiornati in momenti diversi."
+governi: "Questi dati non dicono se un governo ha fatto bene o male. I reati dipendono da molte cose, come l'età della popolazione, l'economia e le abitudini."

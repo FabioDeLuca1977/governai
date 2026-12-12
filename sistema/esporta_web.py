@@ -461,6 +461,45 @@ def carburanti() -> dict:
     return out
 
 
+def sicurezza() -> dict:
+    """Reati e sicurezza (dati/script/11_sicurezza.py, testi in temi/sicurezza.yaml)."""
+    d = RADICE / "dati" / "serie"
+    nomi = ("sicurezza_bes", "reati_denunciati_it", "reati_europa", "omicidi_vittime_it", "omicidi_dal_1993_it", "reati_province", "quota_denunce")
+    if not all((d / f"11_{n}.csv").exists() for n in nomi):
+        return {}
+    bes, den, ue, vit, lunga, prov, quota = (pd.read_csv(d / f"11_{n}.csv") for n in nomi)
+    bes = bes[bes.sesso == "Totale"]
+    regioni = {}
+    for r in bes[~bes.territorio.isin(["Italia", "Nord", "Nord-ovest", "Nord-est", "Centro", "Mezzogiorno", "Sud", "Isole",
+                                       "Trentino-Alto Adige/Südtirol"])].itertuples():
+        if r.indicatore in ("furti_abitazione", "borseggi", "rapine", "si_sente_sicuro_al_buio"):
+            regioni.setdefault(r.territorio.split("/")[0].replace("Provincia Autonoma di", "Provincia di"), {}).setdefault(r.indicatore, {})[r.anno] = r.valore
+    paesi_ue = "BE BG CZ DK DE EE IE EL ES FR HR IT CY LV LT LU HU MT NL AT PL PT RO SI SK FI SE".split()
+    ue = ue[ue.geo.isin(paesi_ue)]
+    n = ue[ue.reato == "omicidi"].groupby("anno").geo.nunique()
+    anno_ue = int(n[n >= 25].index.max())
+    ue = ue[ue.anno == anno_ue]
+    europa = {"anno": anno_ue, "reati": {}}
+    for reato, t in ue.groupby("reato"):
+        t = t.sort_values("valore", ascending=False)
+        if "IT" in set(t.geo):
+            europa["reati"][reato] = {"paesi": dict(zip(t.geo, t.valore.round(2))), "mediana": round(float(t.valore.median()), 2),
+                                      "posto": int((t.valore > t[t.geo == "IT"].valore.iloc[0]).sum()) + 1, "n": len(t)}
+    ultimo = prov.anno.max()
+    prov = prov[prov.anno == ultimo].pivot(index="provincia", columns="reato", values="valore")
+    return {
+        "testi": yaml.safe_load(leggi(RADICE / "temi" / "sicurezza.yaml")) or {},
+        "italia": {k: dict(zip(t.anno.tolist(), t.valore.tolist())) for k, t in bes[bes.territorio == "Italia"].groupby("indicatore")},
+        "regioni": regioni,
+        "denunciati": {k: {int(a): int(v) for a, v in zip(t.anno, t.valore)} for k, t in den[den.unit == "NR"].groupby("reato")},
+        "vittime": {v: {s: {int(a): int(x) for a, x in zip(q.anno, q.valore)} for s, q in t.groupby("sesso")} for v, t in vit.groupby("voce")},
+        "omicidi": {int(a): int(v) for a, v in zip(lunga.anno, lunga.valore)},
+        "europa": europa,
+        "province": {"anno": int(ultimo), "righe": [[i] + [pulisci(r[c]) for c in ("furti", "furti_abitazione", "rapine")] for i, r in prov.sort_index().iterrows()]},
+        "quota": quota.sort_values("denunciati_pct", ascending=False).to_dict("records"),
+    }
+
+
 def tassazione() -> dict:
     """Osservatorio della tassazione (analisi/chi_paga/osservatorio.py): righe compatte (colonne + valori) per il sito."""
     d = RADICE / "analisi" / "chi_paga"
@@ -739,6 +778,7 @@ def main() -> int:
         "storia": storia(),
         "chi_paga": chi_paga(),
         "tassazione": tassazione(),
+        "sicurezza": sicurezza(),
         "trappole": [{k: t.get(k) for k in ("id", "titolo", "domanda", "rischio", "controllo", "dove")}
                      for t in trappole.leggi_regole()["trappole"]],
         "governi": governi(),
