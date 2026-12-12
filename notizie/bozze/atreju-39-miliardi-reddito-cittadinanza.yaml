@@ -1,0 +1,79 @@
+id: atreju-39-miliardi-reddito-cittadinanza
+tipo: notizia
+titolo: "«Il reddito di cittadinanza, 39 miliardi»"
+tema: Lavoro e welfare
+data: "2026-12-12"
+riverifica: "2027-03-12"
+giudizio: in_parte
+in_breve: >-
+  Lo ha detto il capogruppo di Fratelli d'Italia alla Camera Galeazzo Bignami l'11 dicembre 2026 ad Atreju, nel
+  confronto con Matteo Renzi (lo riportano Tag24 e Askanews). L'ordine di grandezza è giusto, la cifra è più alta di
+  quella che risulta dai dati dell'INPS: da aprile 2019 a dicembre 2023 per reddito e pensione di cittadinanza sono
+  stati pagati 34,5 miliardi, cioè circa 7 miliardi l'anno. Per arrivare a 39 mancano circa 4,5 miliardi: non abbiamo
+  trovato una fonte ufficiale che dia quel totale. La frase non dice che i soldi sono andati in quasi cinque anni a
+  più di un milione di famiglie al mese, né che cosa c'era prima e che cosa c'è dopo.
+fatti:
+  - testo: "La frase riportata. Tag24: «Il Reddito di cittadinanza, 39 miliardi», seguita dalla domanda a Renzi se lo rimetterebbe in caso di vittoria. Askanews: l'invito a farsi ridare i 39 miliardi del reddito di cittadinanza per cancellare le accise. Detta l'11 dicembre 2026 ad Atreju (Roma, Circo Massimo)."
+    fonte: "Tag24, 11 dicembre 2026; Askanews ripresa da Radio Studio 90 Italia, 11 dicembre 2026"
+    link: https://www.tag24.it/1411574-atreju-scintille-renzi-bignami-governo-fdi
+  - testo: "Quanto è stato pagato. L'INPS pubblica gli importi erogati mese per mese a chi riceveva reddito o pensione di cittadinanza, da aprile 2019 a dicembre 2023 (57 mesi). La somma dà 3,9 miliardi nel 2019 (nove mesi), 7,1 nel 2020, 8,8 nel 2021, 8,0 nel 2022, 6,6 nel 2023. Totale: 34,55 miliardi."
+    fonte: "INPS, report sul reddito e la pensione di cittadinanza, aprile 2019 - dicembre 2023 (gennaio 2024), tavola degli importi mensili; somma calcolata da GovernAI"
+    link: https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/Report_trimestrale_RdC_Aprile_2019-Dicembre_2023.pdf
+    tipo: stima
+  - testo: "Lo scarto. 39 miliardi sono circa il 13% in più dei 34,55 pagati secondo l'INPS: una differenza di circa 4,45 miliardi."
+    fonte: "Calcolo di GovernAI sui dati INPS"
+    tipo: stima
+  - testo: "A quante famiglie. Nello stesso periodo le famiglie che hanno ricevuto il sussidio sono state in media 1.121.690 al mese, con un importo medio di 540 euro al mese (574 euro per il reddito, 264 per la pensione di cittadinanza). Da agosto 2023 i numeri scendono per il limite di sette mensilità introdotto per una parte dei beneficiari."
+    fonte: "INPS, report sul reddito e la pensione di cittadinanza, aprile 2019 - dicembre 2023"
+    link: https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/Report_trimestrale_RdC_Aprile_2019-Dicembre_2023.pdf
+  - testo: "Chi ha deciso. Il reddito di cittadinanza è stato introdotto dal decreto-legge 28 gennaio 2019, n. 4, del primo governo Conte, convertito dal Parlamento con la legge 28 marzo 2019, n. 26. È rimasto in vigore, con modifiche, sotto tre governi successivi fino alla fine del 2023."
+    fonte: "Gazzetta Ufficiale, decreto-legge 28 gennaio 2019, n. 4"
+    link: https://www.gazzettaufficiale.it/eli/id/2019/01/28/19G00008/sg
+  - testo: "L'altra cifra detta nello stesso scambio. Secondo Askanews, Bignami ha parlato anche di «200 miliardi buttati nel Superbonus». La riporta una sola agenzia, quindi non la giudichiamo qui. Il dato ufficiale più recente sul solo Superbonus è di 131,6 miliardi di detrazioni a carico dello Stato per i lavori conclusi al 31 ottobre 2026: 200 miliardi è una cifra che si raggiunge solo sommando altri bonus edilizi (vedi la scheda sul Superbonus)."
+    fonte: "ENEA, report SuperEcobonus al 31 ottobre 2026; Askanews ripresa da Radio Studio 90 Italia, 11 dicembre 2026"
+    link: https://www.efficienzaenergetica.enea.it/images/Report_31_10_2026.pdf
+    tipo: verificare
+manca:
+  - "Il periodo: 34,5 miliardi (o 39) sono la somma di quasi cinque anni. Per anno pieno si va da 6,6 a 8,8 miliardi. Una cifra cumulata fa più effetto di una cifra annua: vale per ogni spesa, di ogni governo."
+  - "Che cosa comprende la cifra: i dati INPS contano i soldi pagati alle famiglie. Non contano altre spese legate alla misura, come il personale e i centri per l'impiego. Può darsi che i 39 miliardi le includano, o che siano gli stanziamenti delle leggi di bilancio e non la spesa effettiva: la frase non lo dice."
+  - "Il confronto con prima e dopo: prima c'era il reddito di inclusione, dal 2024 ci sono l'Assegno di inclusione e il Supporto per la formazione e il lavoro. Il costo «in più» della misura è la differenza con ciò che si sarebbe speso comunque contro la povertà, non l'intero importo."
+  - "Gli euro di anni diversi: tra il 2019 e il 2023 i prezzi sono saliti molto. Sommare euro del 2019 e del 2023 senza correggere per l'inflazione sopravvaluta un po' gli anni recenti rispetto ai primi."
+  - "Il confronto con Paesi simili: quasi tutti i Paesi europei hanno un reddito minimo. Non abbiamo qui un dato ufficiale comparabile sulla spesa di Francia, Germania e Spagna."
+  - "Costo non vuol dire spreco né successo: quanto la misura abbia ridotto la povertà e quanto abbia scoraggiato il lavoro è un'altra domanda (vedi la scheda «Il reddito di cittadinanza ha abolito la povertà»)."
+  - "«Farseli ridare»: è una battuta. I soldi sono stati pagati a famiglie che ne avevano diritto per legge; si recuperano solo le somme ottenute senza averne diritto."
+punti_di_vista:
+  - chi: Governo e maggioranza
+    testo: "Decine di miliardi a un sussidio poco legato al lavoro sono stati una scelta sbagliata. Con le stesse risorse si potevano tagliare tasse e accise. Meglio un aiuto più piccolo, riservato a chi non può lavorare, e formazione per gli altri."
+  - chi: Chi difende la misura
+    testo: "Circa sette miliardi l'anno hanno raggiunto oltre un milione di famiglie in difficoltà. Secondo le stime dell'Istat la misura ha tenuto fuori dalla povertà assoluta molte persone, soprattutto nell'anno della pandemia."
+  - chi: Chi guarda ai conti e ai risultati
+    testo: "La cifra totale dice poco. Conta quanto è arrivato a chi era davvero povero, quante persone hanno trovato lavoro, quante somme sono state pagate senza diritto e recuperate. Su questi punti servono dati aperti e una valutazione indipendente."
+valori: [RIS, EQU, FID]
+proposte: [02-C4]
+domande:
+  - "Quando senti una cifra in miliardi, chiedi: in quanti anni? A quante persone? Pagati davvero o solo stanziati?"
+  - "Per giudicare il costo di una misura, la confronti con zero o con quello che si sarebbe speso comunque?"
+da_verificare:
+  - "Le parole esatte di Bignami nella registrazione integrale di Radio Radicale (Atreju 2026, ottava giornata, 11 dicembre 2026): la pagina chiede una verifica anti-robot e non è stata aperta."
+  - "Da dove vengono i 39 miliardi: va cercata una fonte ufficiale (stanziamenti del Fondo per il reddito di cittadinanza nelle leggi di bilancio dal 2019, rendiconti dell'INPS, relazioni della Corte dei conti, Ufficio parlamentare di bilancio) che dia un totale diverso dai 34,5 miliardi pagati."
+  - "La seconda attribuzione viene da un lancio Askanews letto sul sito di una radio locale (Radio Studio 90 Italia): va cercato il lancio originale o un'altra testata nazionale. Il resoconto dell'Ansa letto non riporta la cifra."
+  - "La spesa per il reddito di inclusione prima del 2019 e per Assegno di inclusione e Supporto per la formazione e il lavoro dal 2024 (INPS), per il confronto con prima e dopo."
+  - "Le somme pagate senza diritto e quelle recuperate (INPS, Guardia di finanza, Corte dei conti)."
+  - "La spesa per il reddito minimo in Francia, Germania e Spagna da fonte Eurostat (protezione sociale, funzione esclusione sociale)."
+  - "La spesa in euro costanti e in percentuale del PIL anno per anno (Istat)."
+  - "La cifra di «200 miliardi» sul Superbonus: una sola agenzia la riporta; se un'altra testata la conferma, va confrontata con i dati ENEA e con i dati sugli altri bonus edilizi."
+fonti:
+  - [https://www.tag24.it/1411574-atreju-scintille-renzi-bignami-governo-fdi, "Tag24, 11 dicembre 2026"]
+  - [https://www.radiostudio90italia.it/renzi-ad-atreju-tra-fischi-e-selfie-vieni-a-destra-che-e-la-tua-casa-2/, "Askanews ripresa da Radio Studio 90 Italia, 11 dicembre 2026"]
+  - [https://www.ansa.it/sito/notizie/politica/2026/12/11/botta-e-risposta-renzi-bignami-ad-atreju-sulle-tasse-con-meloni-sono_6496abee-5466-4c79-aded-3fa000d30614.html, "Ansa, 11 dicembre 2026 (il confronto; non riporta la cifra)"]
+  - [https://www.radioradicale.it/scheda/806253/atreju-2026-il-futuro-ci-chiama-ancora-ottava-giornata, "Radio Radicale, Atreju 2026, ottava giornata (registrazione, non aperta)"]
+  - [https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/Report_trimestrale_RdC_Aprile_2019-Dicembre_2023.pdf, "INPS, report sul reddito e la pensione di cittadinanza, aprile 2019 - dicembre 2023"]
+  - [https://www.gazzettaufficiale.it/eli/id/2019/01/28/19G00008/sg, "Gazzetta Ufficiale, decreto-legge 28 gennaio 2019, n. 4"]
+  - [https://www.efficienzaenergetica.enea.it/images/Report_31_10_2026.pdf, "ENEA, report SuperEcobonus al 31 ottobre 2026"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026, 11 dicembre: la cifra detta dall'esponente della maggioranza nello stesso confronto, verificabile sui dati INPS; affianca la scheda sulla frase dell'ospite di opposizione"
+richiesta: "notizie/richieste/2026-12-08-atreju-11-dicembre.md"
+controllo:
+  esito: concorda_con_correzioni
+  note: "Secondo controllo del 12 dicembre 2026. CONTROLLATO. (1) INPS, report aprile 2019 - dicembre 2023 (PDF aperto, tavola 1.4): rifatta la somma dei 57 importi mensili: 2019 3,901 miliardi; 2020 7,143; 2021 8,827; 2022 8,032; 2023 6,647; totale 34,550. Media di 1.121.690 nuclei e importi medi 540,38, 573,96 e 264,02 euro: corrispondono, come la nota sul limite di sette mensilità da agosto 2023. Scarto con 39 miliardi: 4,45 miliardi, 12,9%: giusto. (2) Differenza con la scheda pubblicata «reddito-poverta», che per il 2023 scrive 6,7 miliardi: la somma INPS è 6,647, che arrotondata a un decimale dà 6,6. È giusto il numero della bozza; la scheda pubblicata andrebbe corretta da una persona (non l'ho toccata). (3) Gazzetta Ufficiale: decreto-legge 28 gennaio 2019, n. 4, convertito dalla legge 28 marzo 2019, n. 26: corrisponde. (4) ENEA, report al 31 ottobre 2026 (PDF aperto): detrazioni maturate per i lavori conclusi 131.558.224.035 euro, onere a carico dello Stato: corrisponde a 131,6 miliardi. (5) Frase e attribuzione: Tag24 (11 dicembre 2026, ore 15:35) e il lancio Askanews «Roma, 11 dic.» letto su Radio Studio 90 Italia riportano tutti e due i 39 miliardi e li attribuiscono a Galeazzo Bignami nel confronto con Renzi ad Atreju, con parole diverse: le due testate di dicembre 2026 ci sono, quindi il nome può comparire. Limite: il lancio Askanews è letto su un sito che lo riprende, non sull'originale. Ansa (11 dicembre, ore 21:32), Il Giornale e Lo Speciale (11 dicembre) confermano il confronto e il tema del reddito di cittadinanza ma non riportano la cifra. Nessun articolo di edizioni passate tra le fonti. (6) Proposta 02-C4: esiste in programma/schede/02_lavoro.md (reddito di inclusione universale). Nessuna citazione oltre 15 parole. Tre punti di vista. DA DOVE POSSONO VENIRE I 39 MILIARDI. Non ho trovato una fonte ufficiale (INPS, Corte dei conti, UPB, RGS) che dia 39 miliardi come totale; le testate che citano l'INPS danno 34,5 miliardi. Ipotesi da verificare: gli stanziamenti invece della spesa. Su Normattiva l'articolo 12, comma 1, del decreto-legge 4/2019 convertito autorizza 5.906,8 milioni per il 2019, 7.166,9 per il 2020, 7.391 per il 2021 e 7.245,9 dal 2022; le note di aggiornamento aggiungono per il 2021 196,3 + 1.000 + 10 + 200 milioni, per il 2022 1.065,3, per il 2023 1.064,9 meno 958 (legge 197/2022), più piccoli aumenti nel 2020. La mia somma 2019-2023 dà circa 37,7 miliardi, e sale verso 38,5 con gli aumenti 2022-2023 della legge 178/2020, comma 371, che non sono riuscito a leggere. È una ricostruzione mia, non un totale ufficiale: non l'ho messa tra i fatti. Rafforza quanto la bozza scrive in «manca» e non cambia il giudizio. CORRETTO: 1) nel fatto sul Superbonus aggiunto «tipo: verificare»: il numero ENEA è giusto, ma la frase «200 miliardi si raggiunge solo sommando altri bonus edilizi» non ha fonte primaria (la bozza di riverifica della scheda superbonus ha tolto la cifra «oltre 200 miliardi» proprio per questo). Quel fatto non regge il giudizio. Nessun'altra correzione. NON APERTO: Radio Radicale (pagina di verifica anti-robot): le parole esatte nella registrazione non sono state ascoltate. Fanpage ha risposto 403. Il luogo (Circo Massimo) viene dal calendario notizie/eventi.yaml, gli articoli letti non lo indicano. La data «gennaio 2024» del report INPS non è stata controllata sul documento. GIUDIZIO: concordo con «in_parte»: ordine di grandezza giusto, cifra più alta del 13% della spesa pagata secondo l'INPS, senza periodo né platea. --controlla: prima del controllo segnalava solo il campo controllo mancante; nessun problema di formato."
