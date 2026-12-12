@@ -23,6 +23,8 @@ per cercare, e gli indirizzi interrogati sono fissi in questo file.
 from __future__ import annotations
 
 import csv
+import html
+import io
 import itertools
 import json
 import math
@@ -30,6 +32,7 @@ import os
 import re
 import sys
 import unicodedata
+import zipfile
 from pathlib import Path
 
 import requests
@@ -279,15 +282,42 @@ ORDER BY DESC(?data) LIMIT 8"""
     return [], []
 
 
+# La Camera pubblica gli atti della legislatura anche come file: non dipende dal suo servizio di
+# interrogazione (SPARQL), sospeso per manutenzione dal dicembre 2026. Il file può avere qualche giorno di ritardo.
+CAMERA_FILE = f"https://dati.camera.it/ocd/dump/atto-{LEGISLATURA}.rdf.zip"
+CAMERA_CAMPI = {"http://purl.org/dc/elements/1.1/title": "titolo", "http://purl.org/dc/elements/1.1/identifier": "numero",
+                "http://purl.org/dc/elements/1.1/date": "data"}
+
+
+def atti_camera() -> list[dict]:
+    z = zipfile.ZipFile(io.BytesIO(get(CAMERA_FILE).content))
+    atti: dict[str, dict] = {}
+    with z.open(z.namelist()[0]) as f:
+        for riga in io.TextIOWrapper(f, encoding="utf-8", errors="replace"):
+            m = re.match(r'<([^>]+/attocamera\.rdf/[^>]+)>\s+<([^>]+)>\s+(?:"(.*)"|<([^>]*)>)', riga)
+            if m and m[2] in CAMERA_CAMPI:
+                atti.setdefault(m[1], {})[CAMERA_CAMPI[m[2]]] = m[3] if m[3] is not None else m[4]
+    out = []
+    for a in atti.values():
+        if not (a.get("titolo") and a.get("numero")):
+            continue
+        t = re.sub(r"\\+u([0-9A-Fa-f]{4})", lambda m: chr(int(m[1], 16)), a["titolo"])
+        t = re.sub(r"</?\w+>", "", html.unescape(t.replace("\\", "")))
+        a["titolo"] = re.sub(r"\s*\([^()]*\)\s*$", "", t).replace('"', "").strip()
+        out.append(a)
+    if len(out) < 100:  # formato cambiato: meglio dirlo che rispondere «nessun risultato»
+        raise RuntimeError(f"file della Camera con solo {len(out)} atti leggibili")
+    return sorted(out, key=lambda a: a.get("data", ""), reverse=True)
+
+
 def camera(rr):
+    atti = atti_camera()
     for g in gruppi(rr):
-        q = f"""PREFIX ocd: <http://dati.camera.it/ocd/> PREFIX dc: <http://purl.org/dc/elements/1.1/>
-SELECT DISTINCT ?atto ?num ?tit ?data WHERE {{ ?atto a ocd:atto; ocd:rif_leg <http://dati.camera.it/ocd/legislatura.rdf/repubblica_{LEGISLATURA}>;
- dc:identifier ?num; dc:title ?tit; dc:date ?data . {_filtro('?tit', g)} }} ORDER BY DESC(?data) LIMIT 8"""
-        b = _sparql("https://dati.camera.it/sparql", q)
-        if b:
-            return [{"titolo": x["tit"]["value"], "dove": f"Camera, A.C. {x['num']['value']}",
-                     "link": x["atto"]["value"]} for x in b], g
+        ris = [a for a in atti if punteggio(a["titolo"], g) == len(g)][:8]
+        if ris:
+            data = lambda d: f"{d[:4]}-{d[4:6]}-{d[6:8]}" if re.fullmatch(r"\d{8}", d) else d
+            return [{"titolo": a["titolo"], "dove": f"Camera, A.C. {a['numero']}, presentato il {data(a.get('data', ''))}",
+                     "link": f"https://www.camera.it/leg{LEGISLATURA}/126?leg={LEGISLATURA}&idDocumento={a['numero']}"} for a in ris], g
     return [], []
 
 
@@ -317,8 +347,8 @@ NOMI = {
     "serie": ("Serie già nel sito", "Dati che scarichiamo già: forse la risposta c'è, con altre parole."),
     "atti": ("Atti del governo già commentati", "Schede dell'Osservatorio del sito."),
     "gazzetta": ("Leggi e decreti in Gazzetta Ufficiale", "Dal nostro archivio, aggiornato ogni giorno."),
-    "senato": ("Disegni di legge al Senato", f"Legislatura {LEGISLATURA}, dal più recente: sono proposte, non leggi."),
-    "camera": ("Atti alla Camera", f"Legislatura {LEGISLATURA}, dal più recente: sono proposte, non leggi."),
+    "senato": ("Disegni di legge al Senato", f"Legislatura {LEGISLATURA}, dal più recente: sono testi presentati; alcuni possono essere già diventati legge."),
+    "camera": ("Progetti di legge alla Camera", f"Legislatura {LEGISLATURA}, dal più recente, dal file che la Camera aggiorna ogni pochi giorni: sono testi presentati; alcuni possono essere già diventati legge."),
     "dati_gov": ("Dati aperti delle amministrazioni (dati.gov.it)", "Catalogo nazionale: file scaricabili da ministeri, Regioni e Comuni."),
     "istat": ("Tavole dell'Istat", "Statistiche ufficiali."),
 }
