@@ -1,0 +1,249 @@
+# Promesse scelte con la regola in temi/promesse_regola.md. Elenco fissato il 12 dicembre 2026, prima di cercare leggi e voti.
+# Due letture separate (assistenti AI che non hanno consultato i voti): concordano su 47 caselle su 50.
+# Nelle 3 caselle diverse vale la promessa che nel programma viene prima; l'altra è in `altra_lettura`.
+# `dubbio` è la nota del primo lettore. `pagina` è quella del PDF; per il centrodestra è quella del file di Fratelli d'Italia.
+# Programmi scaricati il 12 dicembre 2026; `impronta` è lo SHA-256 del file.
+# Il tema è quello della cosa che la legge creerebbe o cambierebbe, in qualunque capitolo del programma si trovi.
+programmi:
+  - id: azione
+    nome: "Azione - Italia Viva - Calenda"
+    gruppi: "Azione, Italia Viva"
+    fonti:
+      - partito: "Azione - Italia Viva"
+        indirizzo: "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/Documenti/7/(7_progr_2_)-programma_azione-italia_viva-calenda.pdf"
+        impronta: 94349a906834d6f3a2ca78c537728d23b1c2e93556e256df613b45086746e3de
+    promesse:
+      - tema: "Lavoro e salari"
+        frase: "coprire i costi che le imprese sostengono per organizzare, in collaborazione con ITS e altri istituti di formazione, corsi specialistici per la creazione delle competenze realmente richieste"
+        pagina: 4
+        dubbio: "È nella sezione Produttività, ma la stessa misura torna nella sezione Lavoro (p. 12, punto 3). Se si parte dalla sezione Lavoro la prima è il salario minimo."
+      - tema: "Tasse"
+        frase: "proponiamo di posticipare e rateizzare tutti gli adempimenti fiscali dei primi 3 anni nei periodi successivi per tutti i giovani under 35 che decidono di aprire una nuova attività"
+        pagina: 4
+      - tema: "Sanità"
+        frase: "Ridefinire la disciplina di competenza di Stato e Regioni con riferimento ed oltre al titolo V della Costituzione Italiana. In particolare, è necessario riconoscere allo Stato funzioni di analisi di dati e bisogni, valutazione delle tecnologie sanitarie, indirizzo e coordinamento delle Regioni e il rafforzamento del ruolo di Enti Tecnici"
+        pagina: 19
+        dubbio: "Il MES sanitario è concreto: chi ritiene che serva una legge lo prenderebbe per primo."
+      - tema: "Scuola e università"
+        frase: "potenziare gli ITS investendo 1,5 miliardi di euro, per raddoppiare il numero di iscritti e di laureati"
+        pagina: 4
+        dubbio: "È nella sezione Produttività. Gli ITS sono istruzione dopo il diploma, quindi l'ho considerata sul tema. Se si parte dalla sezione Scuola la prima è l'obbligo a 18 anni."
+        altra_lettura: "portare l'obbligo scolastico da 16 a 18 anni (p. 22)"
+      - tema: "Giustizia e sicurezza"
+        frase: "Approvazione del DDL di iniziativa popolare promosso dalle Camere Penali sulla separazione delle carriere tra giudici e PM, per assicurare la effettiva parità tra accusa e difesa"
+        pagina: 17
+      - tema: "Energia e ambiente"
+        frase: "Estendere il meccanismo industria 4.0 agli investimenti per la transizione ecologica (es: impianti di produzione e accumulo di energia per l’autoconsumo)"
+        pagina: 4
+        dubbio: "È un incentivo alle imprese, nella sezione Produttività. Se si parte dalla sezione Energia la prima è quella sui rigassificatori, che però è in parte un atto amministrativo."
+        altra_lettura: "completare con procedure straordinarie la costruzione di due rigassificatori galleggianti (p. 7)"
+      - tema: "Famiglia e natalità"
+        frase: "assicurare il diritto di affidamento e domicilio presso entrambi i genitori del minore"
+        pagina: 25
+        dubbio: "Riguarda le famiglie separate ed è nella sezione Diritti. Se si guarda solo a sostegni e natalità la prima è l'incentivo post-maternità."
+      - tema: "Casa, trasporti e grandi opere"
+        frase: "attuare una liberalizzazione dei trasporto pubblico non di linea"
+        pagina: 4
+        dubbio: "Taxi e NCC, sezione concorrenza. Non dice in che modo: sulla prova 2 è al limite."
+      - tema: "Immigrazione e cittadinanza"
+        frase: "una proroga di tutti i permessi di soggiorno dei lavoratori extracomunitari attualmente impiegati nel settore agricolo"
+        pagina: 39
+        dubbio: "È nella sezione Agricoltura. Se si parte dalla sezione Immigrazione (p. 45) gli accordi con altri Paesi non superano la prova 3 e la prima è lo sponsor."
+      - tema: "Istituzioni e riforme della Costituzione"
+        frase: "proponiamo che venga consentito l’esercizio del diritto di voto da parte dei cittadini domiciliati, per motivi di studio universitario o di lavoro, fuori della regione di residenza"
+        pagina: 26
+        dubbio: "È nella sezione Diritti. Se si parte dalla sezione Riforme istituzionali la prima è il bicameralismo."
+  - id: avs
+    nome: "Alleanza Verdi e Sinistra"
+    gruppi: "Alleanza Verdi e Sinistra"
+    fonti:
+      - partito: "Alleanza Verdi e Sinistra"
+        indirizzo: "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/Documenti/65/(65_progr_2_)-programma_di_alleanza_verdi_e_sinistra_in_pdfa.pdf"
+        impronta: 2b891b4a05442668faa98069a57291381f4352638c7b1e32981ceb5f017ddc0f
+    promesse:
+      - tema: "Lavoro e salari"
+        frase: "istituendo da subito un fondo per incentivare le imprese a sperimentare giornate e settimane di lavoro più brevi, senza intaccare il reddito dei lavoratori"
+        pagina: 11
+        dubbio: "La Convenzione ILO 190 è al limite: chiede norme nazionali ma non dice quali."
+      - tema: "Tasse"
+        frase: "vanno aboliti i sussidi fossili, dal valore di oltre 20 miliardi l’anno, entro il 2025"
+        pagina: 3
+        dubbio: "Vale anche per Energia. L'ho messa in Tasse perché il programma la intitola «Riforma ambientale del fisco». Altrimenti la prima è la plastic tax (p. 4), anch'essa a metà con l'ambiente; nella sezione Fisco è l'IRPEF (p. 14)."
+      - tema: "Sanità"
+        frase: "è pertanto indispensabile espellere il tema Sanità dalla eventuale attuazione dell’autonomia regionale differenziata"
+        pagina: 29
+        dubbio: "È dentro l'analisi, non nell'elenco delle proposte. La prima scritta come misura è l'aumento del fondo sanitario."
+      - tema: "Scuola e università"
+        frase: "Una legge che preveda all’interno delle scuole progetti e programmi che parlino di educazione all’affettività, alle differenze e al rispetto di tutte e tutti"
+        pagina: 9
+        dubbio: "È nella parte Diritti civili. Se si parte dalla sezione Scuola la prima è il tetto di 15 alunni."
+      - tema: "Giustizia e sicurezza"
+        frase: "Una legge che legalizzi la coltivazione della cannabis per uso personale per dare una risposta concreta a chi ne ha bisogno e una sferzata reale agli interessi della criminalità organizzata"
+        pagina: 9
+        dubbio: "È nella parte Diritti civili, che non è uno dei dieci temi; il testo però la lega alla criminalità organizzata. La legge contro l'omotransfobia (p. 8) l'ho considerata diritti, non giustizia. Se si parte dalla sezione Carceri la prima è sulla legge sulle droghe."
+      - tema: "Energia e ambiente"
+        frase: "rivedere tutti gli incentivi per renderli duraturi almeno fino al 2030, darne accesso a tutte le fasce sociali e garantirne l’accesso prioritario alle fasce sociali più deboli, escludere il supporto alle caldaie a gas"
+        pagina: 2
+        dubbio: "Dentro il piano sulle abitazioni c'è il superamento delle deroghe per il gasolio, che preso da solo potrebbe passare."
+      - tema: "Famiglia e natalità"
+        frase: "Una legge che preveda l’estensione dei diritti e dei doveri delle coppie eterosessuali anche alle coppie dello stesso sesso: matrimonio egualitario, accesso alle adozioni per persone single e per le coppie dello stesso sesso"
+        pagina: 9
+        dubbio: "Famiglia intesa come istituto giuridico. Se il tema è solo sostegno e natalità la prima è il congedo di maternità."
+      - tema: "Casa, trasporti e grandi opere"
+        frase: "Il sistema di incentivi auto va rimodulato a sostegno dell’acquisto di sole auto elettriche e indirizzando progressivamente gli incentivi alle vetture più efficienti e le sole utilitarie, solo per la prima auto e modulati in base al reddito"
+        pagina: 4
+        dubbio: "Si potrebbe leggere come tema Ambiente. La successiva su trasporti è il trasporto gratuito per gli under 30."
+      - tema: "Immigrazione e cittadinanza"
+        frase: "Una nuova legge sulla cittadinanza, che parta dallo ius soli e dallo ius scholae"
+        pagina: 8
+      - tema: "Istituzioni e riforme della Costituzione"
+        frase: "completare la riforma del MITE integrando industria (MISE) e infrastrutture (MIMS)"
+        pagina: 6
+        dubbio: "Accorpa tre ministeri, ma nella parte Clima. Il programma non ha una sezione sulle riforme costituzionali. Se questa non vale, la successiva è il Garante nazionale degli animali o, più vicina al tema, quella sui consiglieri comunali aggiunti."
+  - id: pd
+    nome: "Partito Democratico - Italia Democratica e Progressista"
+    gruppi: "Partito Democratico"
+    fonti:
+      - partito: "Partito Democratico"
+        indirizzo: "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/Documenti/75/(75_progr_2_)-programma_politiche_2022.pdf"
+        impronta: 39486c6dbedbe69b1410505eb05790258358855529509676ced91cb9ad4fd800
+    promesse:
+      - tema: "Lavoro e salari"
+        frase: "Vogliamo applicare al più presto in Italia il salario minimo previsto dalla Direttiva europea"
+        pagina: 6
+        dubbio: "A p. 16 la stessa promessa è più precisa (salario minimo contrattuale nei settori più poveri)."
+      - tema: "Tasse"
+        frase: "una riforma fiscale verde che promuova gli investimenti delle imprese e delle famiglie a difesa del pianeta e del clima e renda economicamente vantaggioso accelerare la transizione ambientale, attraverso la revisione e la stabilizzazione degli incentivi per la rigenerazione energetica e sismica degli edifici e l'estensione del Piano Transizione 4.0 agli investimenti green delle imprese"
+        pagina: 11
+        dubbio: "Vale anche per Energia: l'ho messa in Tasse perché il programma la chiama «riforma fiscale». Se non vale, la successiva è quella sul rating ESG."
+      - tema: "Sanità"
+        frase: "Finanzieremo un nuovo piano di assunzione di Medici di Medicina Generale"
+        pagina: 20
+        dubbio: "Poco prima, nella parte sullo sport, c'è l'attività motoria prescrivibile dal medico e detraibile: l'ho considerata sport. La legge sul fine vita (p. 7) l'ho considerata diritti."
+      - tema: "Scuola e università"
+        frase: "riportando, nei prossimi cinque anni, gli stipendi in linea con la media europea"
+        pagina: 18
+        dubbio: "Stipendi degli insegnanti: li fissa il contratto, ma i soldi li mette la legge; «in linea con la media» si controlla solo con un dato esterno. Se non vale, la successiva è la mensa gratuita. Il computer per gli studenti (pp. 13-14) è parte di un fondo sulla connessione digitale e l'ho lasciato fuori."
+      - tema: "Giustizia e sicurezza"
+        frase: "stabilizzando il personale ancora precario per la messa a regime dell'Ufficio del Processo"
+        pagina: 23
+        dubbio: "Tre promesse precedenti toccano la giustizia ma le ho messe altrove: divieto di riconoscimento biometrico (p. 14, diritti digitali), DDL Zan (p. 21, diritti), legge Severino sui sindaci (p. 22, enti locali). La prima scritta con «proponiamo» nella sezione Giustizia è l'Alta Corte."
+      - tema: "Energia e ambiente"
+        frase: "I territori dove verranno installati dovranno inoltre essere coinvolti nelle decisioni e adeguatamente compensati per l'impatto economico e sociale attraverso l'istituzione di un fondo ad hoc"
+        pagina: 11
+        dubbio: "Riguarda i rigassificatori. Subito dopo lo stesso fondo è chiamato «Fondo Nazionale Compensativo Anti-Nimby» e vale per tutte le infrastrutture. Se non vale, la più chiara è il contratto «luce sociale»."
+      - tema: "Famiglia e natalità"
+        frase: "introdurremo il matrimonio egualitario"
+        pagina: 21
+        dubbio: "Famiglia intesa come istituto giuridico. Prima ci sono la mensa gratuita (p. 19), che ho considerato scuola, e i voucher sportivi per famiglie con molti figli (p. 20), che ho considerato sport. Sulla natalità in senso stretto non ho trovato una promessa."
+      - tema: "Casa, trasporti e grandi opere"
+        frase: "introducendo il trasporto pubblico locale gratuito per giovani e anziani"
+        pagina: 12
+        dubbio: "Il trasporto locale è delle Regioni, ma per renderlo gratuito serve finanziarlo con una legge dello Stato. Il «Fondo Anti-Nimby» per le infrastrutture (p. 11) viene prima: è lo stesso fondo già usato per Energia."
+      - tema: "Immigrazione e cittadinanza"
+        frase: "approvare una nuova legge sulla cittadinanza per le bambine e i bambini che studiano in Italia"
+        pagina: 7
+        dubbio: "A p. 22 la stessa promessa è più precisa."
+      - tema: "Istituzioni e riforme della Costituzione"
+        frase: "dobbiamo normare i meccanismi di democrazia interna e trasparenza dei partiti con una legge sulla rappresentanza, che dia finalmente attuazione all'articolo 49 della Costituzione"
+        pagina: 9
+        dubbio: "La nuova legge elettorale viene prima ed è al limite."
+  - id: m5s
+    nome: "Movimento 5 Stelle"
+    gruppi: "Movimento 5 Stelle"
+    fonti:
+      - partito: "Movimento 5 Stelle"
+        indirizzo: "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/Documenti/74/(74_progr_2_)-programma_m5s_2022-cuore_e_coraggio.pdf"
+        impronta: 0b33413dee2976272e57d1bf6abd5bbc7c8b81bf9d3e204c24e63b3a902afc08
+    promesse:
+      - tema: "Lavoro e salari"
+        frase: "Nove euro lordi l’ora di salario minimo legale per dire stop alle paghe da fame"
+        pagina: 2
+      - tema: "Tasse"
+        frase: "Introduzione di un meccanismo che permetta l’immediato accredito su conto corrente delle spese detraibili sostenute con strumenti elettronici"
+        pagina: 2
+      - tema: "Sanità"
+        frase: "RIFORMA TITOLO V DELLA COSTITUZIONE PER RIPORTARE LA SALUTE ALLA GESTIONE DIRETTA DELLO STATO"
+        pagina: 6
+      - tema: "Scuola e università"
+        frase: "EDUCAZIONE SESSUALE E AFFETTIVA NELLE SCUOLE"
+        pagina: 9
+        dubbio: "Solo titolo, nella sezione Diritti. Prima c'è il riscatto gratuito della laurea (p. 4), che ho considerato pensioni anche se il programma lo chiama «incentivo allo studio universitario». Nella sezione Scuola la prima è sugli stipendi."
+      - tema: "Giustizia e sicurezza"
+        frase: "ISTITUZIONE DI UNA PROCURA NAZIONALE DEL LAVORO"
+        pagina: 3
+        dubbio: "È nella sezione Lavoro, ma quello che si crea è un ufficio giudiziario. Se si parte dalla sezione Legalità (p. 8), la riforma dell'ergastolo ostativo va solo «completata» senza dire come, e la prima chiara è la cannabis."
+        altra_lettura: "Completamento della riforma in tema di ergastolo ostativo (p. 8)"
+      - tema: "Energia e ambiente"
+        frase: "SUPERBONUS E ALTRI BONUS EDILIZI STRUTTURALI"
+        pagina: 5
+        dubbio: "È un incentivo fiscale, ma il programma lo mette nella sezione Ambiente. Prima c'è il fondo ETS per le imprese energivore (p. 4), che ho considerato sostegno alle imprese."
+      - tema: "Famiglia e natalità"
+        frase: "EQUIPARAZIONE DEI TEMPI DI CONGEDO DI PATERNITÀ E MATERNITÀ"
+        pagina: 3
+      - tema: "Casa, trasporti e grandi opere"
+        frase: "STABILIZZAZIONE DEGLI SGRAVI PER L’ACQUISTO DELLA PRIMA CASA DA PARTE DEGLI UNDER 36"
+        pagina: 4
+        dubbio: "È nella sezione Giovani. Nella sezione Casa la prima è il piano di edilizia pubblica."
+      - tema: "Immigrazione e cittadinanza"
+        frase: "IUS SCHOLAE per riconoscere la cittadinanza al minore straniero, che sia nato in Italia o vi abbia fatto ingresso, qualora abbia completato regolarmente uno o più cicli di studi"
+        pagina: 9
+      - tema: "Istituzioni e riforme della Costituzione"
+        frase: "SFIDUCIA COSTRUTTIVA Un Governo non può essere sfiduciato se contestualmente non si vota la fiducia a un altro Esecutivo"
+        pagina: 7
+        dubbio: "Se una promessa potesse valere per due temi, qui ci sarebbe la riforma del Titolo V."
+  - id: centrodestra
+    nome: "Per l'Italia (programma comune)"
+    gruppi: "Fratelli d'Italia, Lega, Forza Italia, Noi Moderati"
+    fonti:
+      - partito: "Fratelli d'Italia"
+        indirizzo: "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/Documenti/68/(68_progr_2_)-programma.pdf"
+        impronta: 389803a0bb2aca3dafffa7f232af103860dfe7c216f913452590abc8fe0222fc
+      - partito: "Lega"
+        indirizzo: "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/Documenti/9/(9_progr_2_)-lega_per_salvini_premier.programma.pdf"
+        impronta: 6ef250d932e43f45ee5254415fe4eec40a11fc2c0e7fa1c77f60fc816e4597d8
+      - partito: "Forza Italia"
+        indirizzo: "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/Documenti/43/(43_progr_2_)-pdfa_-_programma_forza_italia_politiche_2022.pdf"
+        impronta: 3e92373e382abe516216715844010450fef3543864df529d141c86586d0c3d85
+      - partito: "Noi Moderati"
+        indirizzo: "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/Documenti/48/(48_progr_2_)-programma.pdf"
+        impronta: 107b10404e332985125b6f7022f6787822dafe6029787504c070a8f180e5f828
+    promesse:
+      - tema: "Lavoro e salari"
+        frase: "Taglio del cuneo fiscale in favore di imprese e lavoratori"
+        pagina: 10
+        dubbio: "Si potrebbe leggere come tema Tasse; il programma la mette nella sezione Lavoro."
+      - tema: "Tasse"
+        frase: "Abolizione dei micro tributi che comportano eccessivi oneri di gestione per lo Stato"
+        pagina: 6
+        dubbio: "Non dice quali tributi: al limite sulla prova 2. Le successive sono pace fiscale e flat tax fino a 100.000 euro."
+      - tema: "Sanità"
+        frase: "Estensione prestazioni medico sanitarie esenti da ticket"
+        pagina: 9
+        dubbio: "L'aumento di medici e operatori viene prima: chi lo considera concreto lo sceglierebbe."
+      - tema: "Scuola e università"
+        frase: "Riconoscere la libertà di scelta educativa delle famiglie attraverso il buono scuola"
+        pagina: 16
+        dubbio: "Il piano contro il precariato dei docenti è la scelta alternativa più probabile."
+      - tema: "Giustizia e sicurezza"
+        frase: "Riforma della giustizia e dell'ordinamento giudiziario: separazione delle carriere e riforma del CSM"
+        pagina: 5
+      - tema: "Energia e ambiente"
+        frase: "Pieno utilizzo delle risorse nazionali, anche attraverso la riattivazione e nuova realizzazione di pozzi di gas naturale"
+        pagina: 13
+        dubbio: "Il taglio dell'IVA sull'energia (p. 10) viene prima: l'ho considerato Tasse ed economia. Per i pozzi bastano in parte autorizzazioni: al limite sulla prova 3."
+      - tema: "Famiglia e natalità"
+        frase: "Piano di sostegno alla natalità, prevedendo anche asili nido gratuiti, asili nido aziendali, ludoteche"
+        pagina: 7
+        dubbio: "La parte controllabile sono gli asili nido gratuiti. L'allineamento della spesa viene prima ed è al limite."
+      - tema: "Casa, trasporti e grandi opere"
+        frase: "Potenziamento della rete dell'alta velocità per collegare tutto il territorio nazionale dal Nord alla Sicilia, realizzando il ponte sullo Stretto"
+        pagina: 4
+        dubbio: "La parte controllabile è il ponte sullo Stretto."
+      - tema: "Immigrazione e cittadinanza"
+        frase: "Garantire ai Comuni le risorse necessarie per far fronte alle spese per la gestione e la presa in carico dei minori non accompagnati"
+        pagina: 8
+        dubbio: "«Decreti sicurezza» e «blocco degli sbarchi» vengono prima e si riconoscono di più, ma non superano le prove alla lettera."
+      - tema: "Istituzioni e riforme della Costituzione"
+        frase: "Elezione diretta del Presidente della Repubblica"
+        pagina: 5

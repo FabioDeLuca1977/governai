@@ -1,10 +1,13 @@
 # Promesse e voti: la regola di scelta
 
-*Prima versione: 12 dicembre 2026, ore 18:42. Versione attuale: 12 dicembre 2026, ore 19:03.*
+*Prima versione: 12 dicembre 2026, ore 18:42. Versione attuale: 12 dicembre 2026, ore 19:30.*
 
 **Che cosa è cambiato.** La prima versione prevedeva cinque temi sorteggiati con il Lotto. Ora si usano tutti e dieci i temi: il confronto
 è più completo e non serve nessun sorteggio. La modifica è stata fatta prima dell'estrazione e prima di scegliere qualunque promessa.
 Il resto della regola non è cambiato. La prima versione resta visibile nella cronologia del file.
+
+**Aggiunta delle 19:30.** Leggendo i programmi sono emersi quattro casi che la regola non diceva come trattare. I criteri usati sono ora
+scritti nella sezione 3. Sono stati aggiunti **dopo** aver visto le promesse, ma prima di cercare le leggi e i voti su cui confrontarle.
 
 **Trasparenza.** Chi ha scritto la regola aveva già costruito la pagina «Voti alla Camera» e ha quindi visto alcuni voti.
 Per questo si usano tutti i temi e le promesse si prendono nell'ordine del testo: nessuno le sceglie.
@@ -43,6 +46,18 @@ Si legge il programma dall'inizio e si prende la **prima** promessa sul tema che
 - La promessa si riporta con le parole del programma e il numero di pagina.
 - Se nessuna promessa supera le prove, la casella resta vuota: «nessuna promessa chiara su questo tema».
 - Dopo la scelta le promesse non si cambiano più, nemmeno se non trovano nessun voto.
+
+**Criteri aggiunti dopo la lettura dei programmi**
+- Conta tutto il programma, anche la premessa e i capitoli con un altro titolo. Il tema è quello della cosa che la legge creerebbe
+  o cambierebbe; se resta il dubbio, decide il titolo del capitolo.
+- Ogni promessa vale per un solo tema.
+- Fine vita e norme contro l'omofobia non rientrano in nessuno dei dieci temi. Matrimonio, adozioni e affido vanno in «Famiglia».
+- Le promesse sono state scelte da due assistenti AI separati, con l'istruzione di usare solo la regola e i programmi, senza cercare
+  voti, leggi o notizie. Dove non concordano vale la promessa che nel programma viene prima, e l'altra resta indicata.
+
+L'elenco è in `temi/promesse_scelte.yaml`. Le due letture concordano su 47 caselle su 50.
+Limiti: la prima promessa concreta non è sempre la più importante del programma; gli assistenti AI possono ricordare fatti
+politici imparati durante l'addestramento, anche senza cercarli.
 
 ## 4. Quale legge
 - Si cercano tutte le votazioni finali della Camera dal 2022 sul tema della promessa.
