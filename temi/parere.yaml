@@ -106,3 +106,10 @@ argomenti:
     serie: [11_sicurezza_bes, 11_reati_denunciati_it, 11_omicidi_vittime_it, 11_quota_denunce]
     pagina: {href: "#/dati/sicurezza", testo: "Reati e sicurezza: quanti sono, se aumentano, quanto ci sentiamo sicuri"}
     tema: giustizia-pa
+
+  - id: voti
+    titolo: Voti alla Camera
+    icona: vote
+    parole: [votat, votazion, "voti alla camera", "voti in parlamento", "come vota", fiducia, parlament]
+    serie: [12_voti_camera, 12_voti_camera_gruppi]
+    pagina: {href: "#/dati/voti", testo: "Voti alla Camera: chi ha detto sì e chi no, legge per legge"}

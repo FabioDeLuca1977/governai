@@ -1441,3 +1441,7 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .parere-altri summary{ cursor:pointer; min-height:44px; display:flex; align-items:center; font-weight:600; color:var(--c-testo-2); }
 .parere-altri .parere-chip{ margin-top:4px; }
 @media (max-width:360px){ .servizi{ gap:6px; } .chiedi{ padding:0 8px; gap:4px; } .testata-in{ gap:8px; } }
+
+/* Voti alla Camera */
+.vc-elenco{ list-style:none; margin:12px 0; padding:0; display:grid; gap:12px; }
+.vc-elenco h3{ margin:4px 0 8px; overflow-wrap:anywhere; }

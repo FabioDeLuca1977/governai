@@ -120,6 +120,7 @@
       if (b === "obiettivi") return ["apprendimento/obiettivi.yaml", "apprendimento/esiti.csv"];
       if (b === "storia") return ["storia/decisioni_1977_2026.csv", "storia/periodi.yaml"];
       if (b === "governi" || b === "verifica") return ["storia/governi_confronto.csv", "storia/legislature_confronto.csv", "storia/punti_di_vista.csv", "storia/punti_di_vista_ambiti.csv"];
+      if (b === "voti") return ["dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/12_voti_camera_tipi.csv"];
       if (b === "sicurezza") return ["sicurezza_bes", "reati_denunciati_it", "reati_europa", "omicidi_vittime_it", "omicidi_dal_1993_it", "reati_province", "quota_denunce"].map((n) => `dati/serie/11_${n}.csv`);
       if (b === "fonti") return ["sistema/stato/fonti.json", "sistema/stato/ultima_sentinella.json"];
       if (b === "controllo") return ["sistema/doppio_controllo.yaml", "sistema/stato/doppio_controllo.json"];
@@ -1628,6 +1629,71 @@
       <p class="nota">Fonti: ${ext("https://www.istat.it/statistiche-per-temi/focus/benessere-e-sostenibilita/la-misurazione-del-benessere-bes/gli-indicatori-del-bes/", "Istat, indicatori BES")}; ${ext("https://www.istat.it/comunicato-stampa/reati-contro-la-persona-e-contro-la-proprieta-vittime-ed-eventi-2022-2023/", "Istat, vittime dei reati")}; ${ext("https://ec.europa.eu/eurostat/databrowser/view/crim_off_cat/default/table", "Eurostat, reati registrati")}; ${ext("https://ec.europa.eu/eurostat/databrowser/view/crim_hom_vrel/default/table", "Eurostat, vittime di omicidio")}; ${ext("https://ec.europa.eu/eurostat/databrowser/view/crim_gen_reg/default/table", "Eurostat, province")}. Programma: ${ext(repo + "/blob/main/dati/script/11_sicurezza.py", "dati/script/11_sicurezza.py")}.</p>`;
   }
 
+  // ---------- Voti alla Camera (dati/script/12_voti_camera.py, testi in temi/voti.yaml) ----------
+  const VC = D.voti_camera || {};
+  const VC_POS = { f: "Sì", c: "No", a: "Astenuto", d: "Diviso", "": "Non ha votato" };
+  const VC_TIPI = { finale: "Voto finale", fiducia: "Fiducia", sfiducia: "Sfiducia", mozione: "Mozione" };
+  const vcSu = (x) => nf(x, x > 99 && x < 100 ? 1 : 0);
+  const vcTitolo = (v) => { const t = v.titolo.replace(/^\W*S\.\s*[\d\-B.]+\W+/, "").replace(/^Conversione in legge, con modificazioni, del/, "Conversione del").replace(/^Conversione in legge del/, "Conversione del"); return t.charAt(0).toUpperCase() + t.slice(1); };
+  const vcCorto = (t) => t.length > 170 ? t.slice(0, 170).replace(/\s+\S*$/, "") + "…" : t;
+  // singolare e plurale insieme («scuola» trova «scuole» e «scolastico»)
+  const VC_ALTRE = { scuol: ["scolastic"], tass: ["tribut", "fiscal"], pont: ["collegamento stabile"], strett: ["collegamento stabile"] };
+  const vcTrova = (w) => { const r = w.length >= 5 ? w.replace(/[aeiou]$/, "") : w, re = new RegExp(r.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + (r === w ? "" : "[aeiou]?(?![a-zàèéìòù])")); return (t) => re.test(t) || (VC_ALTRE[r] || []).some((x) => t.includes(x)); };
+  function vcFiltrati() {
+    const q = ($("#vc-cerca") ? $("#vc-cerca").value : "").toLowerCase().trim().split(/\s+/).filter((w) => w && !["sul", "sullo", "sulla", "di", "del", "della", "il", "la", "lo"].includes(w)).map(vcTrova), t = $("#vc-tipo") ? $("#vc-tipo").value : "";
+    return VC.voti.filter((v) => (!t || (t === "legge" ? v.legge : t === "divisi" ? Object.values(v.pos).includes("d") : v.tipo === t)) && q.every((f) => f(`${v.titolo} ${v.atto} ${v.data}`.toLowerCase())));
+  }
+  function vcVoce(v) {
+    const t = vcTitolo(v), g = Object.keys(VC.nomi).filter((k) => v.gruppi[k]), per = (p) => g.filter((k) => v.pos[k] === p).map((k) => VC.nomi[k]);
+    const riga = ["f", "c", "a", "d"].map((p) => [VC_POS[p], per(p)]).filter((x) => x[1].length).map(([n, l]) => `<strong>${n}:</strong> ${esc(l.join(", "))}`).join(". ");
+    return `<li class="card"><p class="etichetta">${esc(VC_TIPI[v.tipo])} · ${dataBreve(v.data)}${v.atto ? ` · A.C. ${esc(v.atto)}` : ""}</p>
+      <h3>${esc(vcCorto(t))}</h3>
+      <p>${(v.ok ? "Approvat" : "Respint") + (/^Mozione/.test(t) ? "a" : "o")}: ${nf(v.voti[0], 0)} sì, ${nf(v.voti[1], 0)} no, ${v.voti[2] === 1 ? "1 astenuto" : nf(v.voti[2], 0) + " astenuti"}.${v.legge ? ` ${esc(v.legge)}.` : ""}</p>
+      ${riga ? `<p class="nota">${riga}.</p>` : `<p class="nota">${v.segreto ? "Voto segreto: non si sa come ha votato ogni gruppo." : "Il dettaglio per gruppo non è disponibile."}</p>`}
+      ${g.length ? `<details class="tx-dettaglio"><summary>Numeri per gruppo</summary>${t.length > 170 ? `<p class="nota">${esc(t)}</p>` : ""}<div class="tabella-scorre" tabindex="0" role="region" aria-label="Voti per gruppo, scorre in orizzontale"><table class="tabella"><thead><tr><th>Gruppo</th><th class="num">Sì</th><th class="num">No</th><th class="num">Astenuti</th><th class="num">Non hanno votato</th></tr></thead>
+        <tbody>${g.map((k) => `<tr><td class="principale">${esc(VC.nomi[k])}</td>${v.gruppi[k].map((n) => `<td class="num">${n}</td>`).join("")}</tr>`).join("")}</tbody></table></div></details>` : ""}
+      <p class="nota">${ext(v.link, "Scheda ufficiale della Camera")}</p></li>`;
+  }
+  let vcQuanti = 10;
+  function aggiornaVoti() {
+    const l = vcFiltrati();
+    $("#vc-conto").textContent = l.length === 1 ? "1 votazione" : `${nf(l.length, 0)} votazioni`;
+    $("#vc-elenco").innerHTML = l.length ? l.slice(0, vcQuanti).map(vcVoce).join("") : `<li>${vuoto("Nessun voto con queste parole. Prova con una parola sola, per esempio «scuola».")}</li>`;
+    $("#vc-altri").hidden = l.length <= vcQuanti;
+    icone();
+  }
+  function votiVista(params) {
+    if (!VC.voti || !VC.voti.length) return `${schedeDati("voti")}${vuoto("Voti alla Camera non ancora disponibili.")}`;
+    vcQuanti = 10;
+    const T = VC.testi || {}, F = VC.voti.filter((v) => v.tipo === "finale"), FI = VC.voti.filter((v) => v.tipo === "fiducia"), SF = VC.voti.filter((v) => v.tipo === "sfiducia");
+    const noZero = F.filter((v) => v.voti[1] === 0).length, G = Object.keys(VC.insieme), k = G.includes(params.get("g")) ? params.get("g") : G[0];
+    const R = G.filter((x) => x !== k && VC.insieme[k][x][1] >= 20).map((x) => [x, 100 * VC.insieme[k][x][0] / VC.insieme[k][x][1], VC.insieme[k][x][1]]).sort((a, b) => b[1] - a[1]);
+    const tot = (g) => "fcad".split("").reduce((s, p) => s + VC.scelte[g][p], 0), pc = (g, p) => nf(100 * VC.scelte[g][p] / tot(g), 0);
+    return `${schedeDati("voti")}
+      <p class="risposta">${esc(T.come_leggere || "")}</p>
+      <section class="blocco"><h2>In breve</h2><div class="st-dati">
+        <div class="card kpi"><p class="etichetta">Voti finali</p><p class="st-num">${nf(F.length, 0)}</p><p class="nota">Dal ${dataBreve(VC.voti[VC.voti.length - 1].data)} al ${dataBreve(VC.voti[0].data)}. Tutte le votazioni in Aula, con gli emendamenti, sono ${nf(VC.tutte, 0)}.</p></div>
+        <div class="card kpi"><p class="etichetta">Senza nessun no</p><p class="st-num">${nf(100 * noZero / F.length, 0)} su 100</p><p class="nota">${nf(noZero, 0)} testi approvati senza voti contrari, spesso accordi internazionali.</p></div>
+        <div class="card kpi"><p class="etichetta">Voti di fiducia</p><p class="st-num">${nf(FI.length, 0)}</p><p class="nota">${FI.every((v) => v.ok) ? "Il Governo li ha vinti tutti." : `Vinti ${FI.filter((v) => v.ok).length}.`} Le mozioni di sfiducia votate sono ${SF.length}, ${SF.some((v) => v.ok) ? `approvate ${SF.filter((v) => v.ok).length}` : "tutte respinte"}.</p></div></div></section>
+      <section class="blocco"><h2>Cerca una legge</h2><p>${esc(T.elenco || "")}</p>
+        <div class="filtri-barra"><label class="campo largo">Cerca<input type="search" id="vc-cerca" value="${esc(params.get("q") || "")}" placeholder="es. scuola, bilancio, sicurezza"></label>
+        <label class="campo">Mostra<select id="vc-tipo"><option value="">Tutti i voti</option><option value="finale">Voti finali</option><option value="legge">Già diventati legge</option><option value="fiducia">Voti di fiducia</option><option value="sfiducia">Mozioni di sfiducia</option><option value="divisi">Un gruppo si è diviso</option></select></label></div>
+        <p class="nota" id="vc-conto" role="status"></p><ul class="vc-elenco" id="vc-elenco"></ul><button class="btn" id="vc-altri" type="button">Mostra altri 10</button>
+        <details class="tx-dettaglio"><summary>Che cosa sono fiducia e sfiducia</summary><p>${esc(T.fiducia || "")} ${esc(T.sfiducia || "")}</p></details></section>
+      <section class="card blocco" id="vc-insieme"><h2>Chi vota allo stesso modo</h2><p>${esc(T.insieme || "")}</p>
+        <div class="segmenti" role="group" aria-label="Gruppo">${G.map((g) => `<a class="btn s ${g === k ? "primario" : ""}" href="#/dati/voti?g=${encodeURIComponent(g)}" ${g === k ? 'aria-current="true"' : ""}>${esc(VC.nomi[g])}</a>`).join("")}</div>
+        <div class="avviso info" style="margin-top:16px"><p>Su 100 voti finali, <strong>${esc(VC.nomi[k])}</strong> ha votato come <strong>${esc(VC.nomi[R[0][0]])}</strong> ${vcSu(R[0][1])} volte e come <strong>${esc(VC.nomi[R[R.length - 1][0]])}</strong> ${nf(R[R.length - 1][1], 0)} volte.</p></div>
+        <ul class="tx-barre">${R.map(([g, v]) => `<li><span class="tx-nome">${esc(VC.nomi[g])}</span><span class="tx-asse" aria-hidden="true"><span class="tx-contr" style="width:${v.toFixed(1)}%"></span></span><span class="num"><strong>${vcSu(v)} su 100</strong></span></li>`).join("")}</ul>
+        <p class="nota">${nf(VC.base, 0)} voti finali. ${esc(T.trattati || "")}</p></section>
+      <section class="blocco"><h2>Sì, no o astenuto</h2><p>${esc(T.gruppi || "")}</p>
+        <div class="tabella-scorre" tabindex="0" role="region" aria-label="Scelte dei gruppi, scorre in orizzontale"><table class="tabella"><thead><tr><th>Su 100 voti finali</th><th class="num">Sì</th><th class="num">No</th><th class="num">Astenuto</th><th class="num">Diviso</th></tr></thead>
+        <tbody>${G.map((g) => `<tr><td class="principale">${esc(VC.nomi[g])}</td>${["f", "c", "a", "d"].map((p) => `<td class="num">${pc(g, p)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+        <p class="nota">Accordi internazionali esclusi. ${esc(T.assenze || "")}</p></section>
+      <div class="avviso"><div class="avviso-titolo">${icona("info")}Non è una pagella</div><p>${esc(T.non_pagella || "")}</p></div>
+      <p class="nota" style="margin-top:16px">${esc(T.limiti || "")}</p>
+      <p class="nota">Fonti: ${ext("https://dati.camera.it/", "Camera dei deputati, dati aperti")}; ${ext("https://documenti.camera.it/apps/votazioni/votazionitutte/formVotazioni.asp?Legislatura=19", "schede ufficiali delle votazioni")}. Programma: ${ext(repo + "/blob/main/dati/script/12_voti_camera.py", "dati/script/12_voti_camera.py")}.</p>`;
+  }
+
   // ---------- Governi a confronto (storia/governi_confronto.csv) ----------
   const GV = D.governi || { righe: [] };
   const AMBITI_GV = [["conti", "Conti pubblici"], ["crescita", "Crescita"], ["lavoro", "Lavoro"], ["qualità del lavoro", "Qualità del lavoro"], ["prezzi e mercati", "Prezzi e mercati"], ["società", "Società"]];
@@ -2420,7 +2486,7 @@
 
   // ---------- Dati ----------
   const GRUPPI = [["Prezzi e conti pubblici", ["inflazione", "debito_trimestrale", "debito_annuo", "deficit_annuo", "interessi", "spread", "rendimento_btp"]], ["Lavoro e giovani", ["disoccupazione", "disoccupazione_giovani", "neet"]], ["Crescita", ["pil_trimestrale", "produzione_industriale", "fiducia_consumatori"]], ["Società", ["fecondita"]]];
-  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
+  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["voti", "Voti alla Camera", "#/dati/voti"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
   function datiVista() {
     const ok = (D.indicatori || []).filter((i) => i.stato === "ok");
     const salgono = ALLERTE.map((r) => nomeInd(r.ind).split(" (")[0].toLowerCase()).filter((x, i, a) => x && a.indexOf(x) === i);
@@ -3325,6 +3391,7 @@
       else if (b === "storia") { html = storiaVista(params); titolo = "50 anni di scelte"; }
       else if (b === "governi") { html = governiVista(params); titolo = "Governi a confronto"; }
       else if (b === "sicurezza") { html = sicurezzaVista(params); titolo = "Reati e sicurezza"; }
+      else if (b === "voti") { html = votiVista(params); titolo = "Voti alla Camera"; }
       else if (b === "verifica") { html = verificaVista(params); titolo = "Verifica un confronto"; }
       else if (b === "fonti") { html = fontiVista(params); titolo = "Stato delle fonti"; }
       else if (b === "controllo") { html = controlloVista(); titolo = "Doppio controllo dei dati"; }
@@ -3374,6 +3441,7 @@
     if ($("#tx-citta")) $("#tx-citta").addEventListener("change", (e) => { location.hash = txLink({ c: e.target.value }); });
     if ($("#gv-sel")) $("#gv-sel").addEventListener("change", (e) => { const q = new URLSearchParams(location.hash.split("?")[1] || ""); q.set("g", e.target.value); location.hash = "#/dati/governi?" + q.toString(); });
     if ($("#classifica")) { $$("input[type=range]", main).forEach((el) => el.addEventListener("input", aggiornaClassifica)); aggiornaClassifica(); }
+    if ($("#vc-elenco")) { ["#vc-cerca", "#vc-tipo"].forEach((s) => $(s).addEventListener("input", () => { vcQuanti = 10; aggiornaVoti(); })); $("#vc-altri").addEventListener("click", () => { vcQuanti += 10; aggiornaVoti(); }); aggiornaVoti(); }
     if ($("#q")) { $("#q").addEventListener("input", aggiornaRicerca); aggiornaRicerca(); $("#q").focus(); }
     if ($("#schema-scenario")) $("#schema-scenario").addEventListener("change", (e) => { location.hash = "#/programma/una-pagina" + (e.target.value === (D.schema || {}).scenario ? "" : "?scenario=" + e.target.value); });
     if ($("#bp-esito")) { $$(".busta-form input, .busta-form select", main).forEach((el) => el.addEventListener("input", aggiornaBusta)); aggiornaBusta(); }

@@ -1,0 +1,12 @@
+# Testi della pagina «Voti alla Camera» (#/dati/voti). I numeri vengono da dati/script/12_voti_camera.py:
+# qui ci sono solo le parole, senza cifre che invecchiano.
+come_leggere: "Chi ha votato sì e chi ha votato no, legge per legge. Così le parole si possono confrontare con i voti."
+elenco: "Voti finali: l'ultimo sì o no della Camera su un testo. Poi il testo passa al Senato o, se è già passato, diventa legge."
+fiducia: "Con la fiducia il Governo lega la propria sopravvivenza al testo: se perde il voto, deve dimettersi. Chi vota sì sostiene il Governo, non per forza ogni parte del testo."
+sfiducia: "Con una mozione di sfiducia si chiede che il Governo o un ministro lasci l'incarico."
+insieme: "Quante volte due gruppi hanno dato lo stesso voto finale: tutti e due sì, tutti e due no o tutti e due astenuti. Votare uguale non vuol dire essere alleati, e i motivi possono essere diversi."
+trattati: "Gli accordi internazionali li votano quasi tutti insieme: se li contassimo, i gruppi sembrerebbero più d'accordo di quanto sono. Per questo qui sono esclusi."
+gruppi: "Il voto di un gruppo è quello della maggior parte dei suoi deputati che hanno votato. «Diviso» vuol dire che meno di due su tre hanno votato allo stesso modo. Nel gruppo Misto ci sono forze diverse: mostriamo i numeri, non una posizione."
+assenze: "Non facciamo classifiche delle assenze. «In missione» vuol dire assente per un incarico ufficiale, e non partecipare a un voto può essere una scelta politica."
+limiti: "C'è solo la Camera, perché il servizio dati del Senato non risponde. Un voto finale riassume un testo intero: un gruppo può votare no a una legge anche se ne condivide una parte, e viceversa. Le modifiche votate prima, gli emendamenti, qui non ci sono. Azione e Italia Viva erano un solo gruppo fino a novembre 2023: prima di allora il dato è sotto «Azione». Nei voti di fiducia vota anche chi presiede, ma la scheda non dice come: per questo a un gruppo può mancare un voto. I nomi dei singoli deputati sono nella scheda ufficiale, collegata a ogni voto."
+non_pagella: "Questa pagina non dice chi ha votato bene o male: riporta i voti e basta."

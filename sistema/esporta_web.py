@@ -500,6 +500,70 @@ def sicurezza() -> dict:
     }
 
 
+def voti_camera() -> dict:
+    """Voti finali e fiducie alla Camera, per gruppo (dati/script/12_voti_camera.py, testi in temi/voti.yaml)."""
+    d = RADICE / "dati" / "serie"
+    if not all((d / f"12_voti_camera{x}.csv").exists() for x in ("", "_gruppi", "_tipi")):
+        return {}
+    testo = {"id": str, "atto": str}
+    v = pd.read_csv(d / "12_voti_camera.csv", dtype=testo, keep_default_na=False).sort_values(["data", "id"], ascending=False)
+    g = pd.read_csv(d / "12_voti_camera_gruppi.csv", dtype=testo, keep_default_na=False)
+    nomi = {"FDI": "Fratelli d'Italia", "PD-IDP": "Partito Democratico", "LEGA": "Lega", "M5S": "Movimento 5 Stelle", "FI-PPE": "Forza Italia",
+            "AVS": "Alleanza Verdi e Sinistra", "AZ": "Azione", "IV-CR": "Italia Viva", "NM": "Noi Moderati", "MISTO": "Misto"}
+
+    def sigla(x: str) -> str:
+        if x in nomi:
+            return x
+        if x.startswith("NM"):
+            return "NM"
+        if x.startswith("M-") or x == "------":  # «------» = deputato appena entrato, ancora senza gruppo
+            return "MISTO"
+        if x == "IVICRE":
+            return "IV-CR"
+        if x in ("AIV-RE", "A-IV-RE", "AZ-PER-RE", "APERRE"):
+            return "AZ"
+        raise ValueError(f"gruppo non previsto: {x}")
+
+    g["g"] = g.gruppo.map(sigla)
+    g["assenti"] = g.missione + g.non_partecipa
+    conti = {i: {r.g: [int(r.favorevoli), int(r.contrari), int(r.astenuti), int(r.assenti)] for r in t.itertuples()}
+             for i, t in g.groupby(["id", "g"])[["favorevoli", "contrari", "astenuti", "assenti"]].sum().reset_index().groupby("id")}
+
+    def posizione(c: list) -> str:
+        tot = sum(c[:3])
+        if not tot:
+            return ""
+        return "fca"[c.index(max(c[:3]))] if max(c[:3]) / tot >= 2 / 3 else "d"
+
+    def genere(t: str) -> str:
+        if re.search(r"ratifica ed esecuzione|adesione della Repubblica", t, re.I):
+            return "trattato"
+        return "decreto" if re.match(r"\W*(S\. ?\d+\W+)?Conversione in legge", t, re.I) else "altro"
+
+    righe, pos = [], {}
+    for r in v.itertuples():
+        c = conti.get(r.id, {}) if r.conti_ok else {}
+        p = {k: posizione(x) for k, x in c.items() if k != "MISTO"}
+        riga = {"id": r.id, "data": r.data, "tipo": r.tipo, "atto": r.atto, "titolo": r.titolo, "legge": r.legge, "genere": genere(r.titolo),
+                "ok": int(r.approvato), "voti": [int(r.favorevoli), int(r.contrari), int(r.astenuti)], "gruppi": c, "pos": p, "link": r.link}
+        if r.segreto:
+            riga["segreto"] = 1
+        righe.append(riga)
+        if c and r.tipo == "finale" and riga["genere"] != "trattato":
+            pos[r.id] = p
+    gruppi = [k for k in nomi if k != "MISTO"]
+    insieme = {a: {} for a in gruppi}
+    for a in gruppi:
+        for b in gruppi:
+            if a != b:
+                comuni = [(p[a], p[b]) for p in pos.values() if p.get(a, "") in tuple("fca") and p.get(b, "") in tuple("fca")]
+                insieme[a][b] = [sum(x == y for x, y in comuni), len(comuni)]
+    scelte = {a: {k: sum(p.get(a) == k for p in pos.values()) for k in "fcad"} for a in gruppi}
+    tipi = pd.read_csv(d / "12_voti_camera_tipi.csv")
+    return {"testi": yaml.safe_load(leggi(RADICE / "temi" / "voti.yaml")) or {}, "nomi": nomi, "voti": righe, "insieme": insieme,
+            "scelte": scelte, "base": len(pos), "tutte": int(tipi.votazioni.sum())}
+
+
 def tassazione() -> dict:
     """Osservatorio della tassazione (analisi/chi_paga/osservatorio.py): righe compatte (colonne + valori) per il sito."""
     d = RADICE / "analisi" / "chi_paga"
@@ -779,6 +843,7 @@ def main() -> int:
         "chi_paga": chi_paga(),
         "tassazione": tassazione(),
         "sicurezza": sicurezza(),
+        "voti_camera": voti_camera(),
         "trappole": [{k: t.get(k) for k in ("id", "titolo", "domanda", "rischio", "controllo", "dove")}
                      for t in trappole.leggi_regole()["trappole"]],
         "governi": governi(),

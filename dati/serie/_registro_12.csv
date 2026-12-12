@@ -1,0 +1,4 @@
+nome,fonte,url,scaricato,aggiornato_fonte,nota
+12_voti_camera_tipi,"Camera dei deputati, dati aperti, votazioni",https://dati.camera.it/ocd/dump/votazione-19.rdf.zip,2026-12-12,,Tutte le votazioni elettroniche dell'Aula per anno e tipo
+12_voti_camera,"Camera dei deputati, dati aperti, votazioni e atti",https://dati.camera.it/ocd/dump/votazione-19.rdf.zip,2026-12-12,,"Voti finali, questioni di fiducia e mozioni di sfiducia in Aula; conti_ok = somma dei gruppi uguale al totale ufficiale"
+12_voti_camera_gruppi,"Camera dei deputati, schede ufficiali delle votazioni",https://documenti.camera.it/apps/votazioni/votazionitutte/formVotazioni.asp?Legislatura=19,2026-12-12,,Conti per gruppo; nessun nome di deputato
