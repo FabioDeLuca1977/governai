@@ -1407,6 +1407,10 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .tx-barre .num small{ color:var(--c-testo-2); }
 .tx-controllo .tx-nome{ font-style:italic; color:var(--c-testo-2); }
 .tx-controllo .tx-asse>span{ opacity:.55; }
+.tx-zero{ position:relative; }
+@media (min-width:641px){ .tx-gov li{ grid-template-columns:minmax(0,13em) 1fr 8.5em; } } .tx-gov{ margin-top:16px; } .tx-gov + .tabella-box{ margin-top:16px; }
+.tx-zero::after{ content:""; position:absolute; left:50%; top:0; bottom:0; width:1px; background:var(--c-testo-2); }
+.tx-zero .su{ background:var(--c-favorevole); } .tx-zero .giu{ background:var(--c-alto); }
 .tx-caso{ margin:18px 0 4px; font-size:var(--t-corpo-l); }
 .tx-proposta{ display:inline-block; font-size:12px; line-height:1.4; padding:0 6px; border-radius:var(--r-s); border:1px solid var(--c-attenzione); color:var(--c-attenzione); background:var(--c-attenzione-tenue); white-space:nowrap; }
 .tx-scelta td{ background:var(--c-accento-tenue); }

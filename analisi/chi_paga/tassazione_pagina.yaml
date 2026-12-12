@@ -22,3 +22,10 @@ testo_bollo:
   ipotesi: "Auto a benzina o diesel Euro 6, pagamento per un anno intero. I primi 100 kW si pagano alla tariffa base, ogni kW in più alla tariffa più alta. Non sono contati gli sconti per auto elettriche, ibride, a GPL o a metano, per la domiciliazione bancaria o per le auto storiche."
   superbollo: "Sopra i 185 kW lo Stato aggiunge il superbollo: 20 euro per ogni kW in più, uguale in tutta Italia."
   mancano: "Dove la riga è vuota il tariffario ufficiale non si legge ancora in automatico (per esempio perché la tabella è un'immagine): c'è il link al documento, non un numero inventato."
+testo_governi:
+  intro: "Lo stipendio netto compra di più o di meno per tre motivi: gli aumenti in busta, i prezzi e le tasse con i contributi. Qui li separiamo, governo per governo. I governi sono indicati con le date, come in tutto il sito."
+  ipotesi: "Lavoratori dipendenti tipo dell'OCSE, a tempo pieno per tutto l'anno. Ogni anno va al governo rimasto in carica più giorni, ma spesso la manovra di quell'anno era del governo precedente. Non sono contati tutti gli aiuti una tantum. I tre effetti sommati danno circa la variazione totale."
+  attribuzione: "I numeri dicono che cosa è successo durante un governo, non che cosa ha causato. I prezzi del 2021-2023 sono saliti in tutta Europa, soprattutto per l'energia. Nel 2020 ha pesato la pandemia."
+  famiglie: "Il lavoratore tipo non perde mai il lavoro né le ore. Il reddito reale per abitante invece conta tutti: chi ha perso o trovato lavoro, gli autonomi e i pensionati. Per questo i due confronti possono dare risultati diversi."
+  contributi: "Dal 2022 al 2024 lo Stato ha ridotto i contributi pagati da una parte dei dipendenti. Dal 2025 quel taglio è stato sostituito da un bonus e da una detrazione fiscale: i contributi tornano alla misura piena, ma per molti in busta cambia poco. Per questo la pressione fiscale può salire senza che tutti i dipendenti prendano meno."
+  misure: "Non c'è una sola misura dei salari reali. Le altre fonti ufficiali usano stipendi medi calcolati in modo diverso e danno risultati un po' diversi: le differenze di circa un punto vanno lette come «quasi fermo»."

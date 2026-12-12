@@ -431,10 +431,16 @@ def tassazione() -> dict:
         t = pd.read_csv(d / nome)[colonne]
         return {"col": colonne, "righe": [[pulisci(v) for v in r] for r in t.itertuples(index=False)]}
     reg = pd.concat([pd.read_csv(f).fillna("") for f in (RADICE / "dati" / "serie" / "_registro_10e.csv",
-                                                           RADICE / "dati" / "serie" / "_registro_10f.csv") if f.exists()])
+                                                           RADICE / "dati" / "serie" / "_registro_10f.csv",
+                                                           RADICE / "dati" / "serie" / "_registro_10g.csv") if f.exists()])
     fb = RADICE / "dati" / "serie" / "10f_bollo_auto_regioni_2026.csv"
     bollo = pd.read_csv(fb).astype(object).where(lambda x: x.notna(), None).to_dict("records") if fb.exists() else []
     luoghi = pd.read_csv(d / "osservatorio_luoghi.csv").fillna("")
+    # potere d'acquisto per governo (dati/script/10g_potere_acquisto_governi.py); governi indicati con le date
+    def serie_10g(nome: str, filtro=lambda t: t) -> list:
+        f = RADICE / "dati" / "serie" / f"10g_{nome}.csv"
+        return filtro(pd.read_csv(f)).to_dict("records") if f.exists() else []
+    solo_it = lambda t: t[t.paese == "IT"].drop(columns="paese")
     return {
         **(yaml.safe_load(leggi(d / "tassazione_pagina.yaml")) or {}),
         "lavoro": compatta("osservatorio_lavoro.csv", ["forma", "variante", "citta", "lordo", "imposte_stato", "irap",
@@ -449,6 +455,10 @@ def tassazione() -> dict:
         "luoghi": luoghi.to_dict("records"),
         "fonti": reg[["nome", "fonte", "url", "scaricato", "nota"]].to_dict("records"),
         "bollo": [{k: (pulisci(v) if isinstance(v, float) else v) for k, v in r.items()} for r in bollo],
+        "governi": {"effetti": serie_10g("netto_reale_governi", solo_it),
+                    "anni": serie_10g("netto_reale_anni", lambda t: solo_it(t)[["tipo", "anno", "lordo", "netto_reale", "contributi_pct", "irpef_pct"]]),
+                    "voci": serie_10g("pressione_fiscale_voci"),
+                    "famiglie": serie_10g("reddito_reale_famiglie", lambda t: t[t.geo.isin(["IT", "EU27_2020"])])},
         "atto_proposte": (yaml.safe_load(leggi(d / "parametri.yaml")) or {}).get("proposte_non_legge", {}).get("link", ""),
     }
 

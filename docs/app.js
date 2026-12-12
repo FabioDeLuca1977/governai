@@ -1346,7 +1346,7 @@
   let TXL = null, TXF = null;
   const txCitta = (c) => c === TX_MEDIA ? "Italia, addizionali medie" : String(c).toLowerCase().replace(/(^|[\s'])\S/g, (m) => m.toUpperCase());
   const txEur = (v) => `${nf(Math.round(+v || 0), 0)} €`;
-  const TX_VISTE = [["lavoro", "Lavoro"], ["famiglie", "Famiglie"], ["bollo", "Bollo auto"], ["europa", "Con l'Europa"], ["proposte", "Proposte non ancora legge"], ["fonti", "Fonti e chi decide"]];
+  const TX_VISTE = [["lavoro", "Lavoro"], ["famiglie", "Famiglie"], ["governi", "Governo per governo"], ["bollo", "Bollo auto"], ["europa", "Con l'Europa"], ["proposte", "Proposte non ancora legge"], ["fonti", "Fonti e chi decide"]];
   const TX_LIVELLI = [20000, 30000, 50000, 75000, 100000, 150000, 300000];
   const TX_GRUPPI = [["sola", "Persona sola", (f) => f.startsWith("Persona sola")], ["genitore", "Genitore solo", (f) => f.startsWith("Genitore solo")], ["uno", "Coppia, un reddito", (f) => f.startsWith("Coppia, un solo")], ["due", "Coppia, due redditi", (f) => f.startsWith("Coppia, due")]];
   const txLink = (q) => { const p = new URLSearchParams(location.hash.split("?")[1] || ""); Object.entries(q).forEach(([k, v]) => p.set(k, v)); return "#/programma/tasse?" + p.toString(); };
@@ -1426,6 +1426,45 @@
       ${L.length ? `<p class="nota">Limiti noti: ${L.map((x) => `${esc(txCitta(x.citta))}: ${esc(x.nota_locale)}`).join(" · ")}.</p>` : ""}
       <p class="nota">Programmi: ${ext(repo + "/blob/main/dati/script/10e_fisco_lavoro_famiglie.py", "scarico dei dati")} · ${ext(repo + "/blob/main/analisi/chi_paga/osservatorio.py", "calcolatore")} · ${ext(repo + "/blob/main/analisi/chi_paga/parametri.yaml", "regole con le norme")}.</p></section>`;
   }
+  // potere d'acquisto per governo (dati/script/10g_potere_acquisto_governi.py): aumenti, prezzi, tasse e contributi
+  function txGoverni(params) {
+    const G = TX.governi || {}, T = TX.testo_governi || {}, E = G.effetti || [];
+    if (!E.length) return vuoto("Confronto tra governi non ancora disponibile.");
+    const tipi = [...new Set(E.map((r) => r.tipo))];
+    const n = /^\d$/.test(params.get("t") || "") && tipi[+params.get("t")] ? +params.get("t") : 1, tipo = tipi[n];
+    const R = E.filter((r) => r.tipo === tipo), A = (G.anni || []).filter((r) => r.tipo === tipo), primo = A[0], ult = A[A.length - 1];
+    const sg = (v, d = 1) => `${Math.abs(v) < 0.5 * 10 ** -d ? "" : v > 0 ? "+" : "−"}${nf(Math.abs(v), d)}`;
+    const tot = 100 * (ult.netto_reale / primo.netto_reale - 1), eurT = ult.netto_reale - primo.netto_reale;
+    const max = Math.max(...R.map((r) => Math.abs(r.netto_reale_pct))) || 1;
+    const maiu = (x) => x.charAt(0).toUpperCase() + x.slice(1);
+    const V = {}; (G.voci || []).forEach((r) => { (V[r.voce] = V[r.voce] || {})[r.anno] = r.valore; });
+    const anni = Object.keys(V.pressione_fiscale || {}).map(Number).sort((a, b) => a - b);
+    const F = {}; (G.famiglie || []).forEach((r) => { (F[r.geo] = F[r.geo] || {})[r.anno] = r.valore; });
+    const cresce = (g, a, b) => 100 * (F[g][b] / F[g][a] - 1);
+    const VOCI = [["pressione_fiscale", "Pressione fiscale"], ["imposte_dirette", "di cui imposte dirette (IRPEF e altre)"], ["imposte_indirette", "di cui imposte indirette (IVA e altre)"], ["contributi_sociali", "di cui contributi sociali (in gran parte INPS)"], ["contributi_dipendenti", "contributi pagati dai dipendenti"], ["contributi_datori", "contributi pagati dai datori di lavoro"]];
+    return `<section class="card blocco"><h2>Quanto compra lo stipendio netto, governo per governo</h2>
+      <p>${esc(T.intro || "")}</p>
+      <div class="segmenti" role="group" aria-label="Chi lavora">${tipi.map((t, i) => `<a class="btn s ${i === n ? "primario" : ""}" href="${txLink({ v: "governi", t: i })}" ${i === n ? 'aria-current="true"' : ""}>${esc(maiu(t))}</a>`).join("")}</div>
+      <div class="avviso info"><p>Dal ${primo.anno} al ${ult.anno}, tolti i prezzi, il netto di questo caso è cambiato del <strong>${sg(tot)}%</strong>: ${sg(eurT, 0)} € l'anno su ${txEur(ult.netto_reale)}. Lordo nel ${ult.anno}: ${txEur(ult.lordo)}.</p></div>
+      <ul class="tx-barre tx-gov">${R.map((r) => { const w = 50 * Math.abs(r.netto_reale_pct) / max; return `<li><span class="tx-nome">Governo ${esc(r.governo)}<small>confronto ${r.a} su ${r.da}</small></span>
+        <span class="tx-asse tx-zero" aria-hidden="true"><span class="${r.netto_reale_pct < 0 ? "giu" : "su"}" style="width:${w.toFixed(1)}%;margin-left:${(r.netto_reale_pct < 0 ? 50 - w : 50).toFixed(1)}%"></span></span>
+        <span class="num"><strong>${sg(r.netto_reale_pct)}%</strong> <small>${sg(r.euro_anno, 0)} €</small></span></li>`; }).join("")}</ul>
+      <div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Governo</th><th class="num">Aumenti in busta</th><th class="num">Prezzi</th><th class="num">Tasse, contributi e assegni</th><th class="num">Netto reale</th><th class="num">Euro l'anno</th></tr></thead>
+      <tbody>${R.map((r) => `<tr><td class="principale">${esc(r.governo)}</td><td class="num" data-etichetta="Aumenti in busta">${sg(r.stipendio_lordo)}</td><td class="num" data-etichetta="Prezzi">${sg(r.prezzi)}</td><td class="num" data-etichetta="Tasse, contributi e assegni">${sg(r.tasse_contributi_sussidi)}</td><td class="num" data-etichetta="Netto reale"><strong>${sg(r.netto_reale_pct)}%</strong></td><td class="num" data-etichetta="Euro l'anno">${sg(r.euro_anno, 0)} €</td></tr>`).join("")}</tbody></table></div>
+      <p class="nota">Il segno più vuol dire che resta più potere d'acquisto, il meno che ne resta di meno. Euro ai prezzi del ${ult.anno}. ${esc(T.ipotesi || "")}</p>
+      <div class="avviso"><div class="avviso-titolo">${icona("info")}Non è una pagella</div><p>${esc(T.attribuzione || "")} ${esc(T.misure || "")}</p></div>
+      <details class="tx-dettaglio"><summary>Anno per anno</summary><div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Anno</th><th class="num">Netto ai prezzi del ${ult.anno}</th><th class="num">Contributi del lavoratore</th><th class="num">IRPEF e addizionali</th></tr></thead>
+      <tbody>${A.map((r) => `<tr><td class="principale">${r.anno}</td><td class="num" data-etichetta="Netto">${txEur(r.netto_reale)}</td><td class="num" data-etichetta="Contributi">${nf(r.contributi_pct, 1)}% del lordo</td><td class="num" data-etichetta="IRPEF e addizionali">${nf(r.irpef_pct, 1)}% del lordo</td></tr>`).join("")}</tbody></table></div></details></section>
+      ${F.IT && F.EU27_2020 ? `<section class="blocco"><h2>E le famiglie, tutte insieme?</h2><p>${esc(T.famiglie || "")}</p>
+      <div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Governo</th><th class="num">Italia</th><th class="num">Media UE</th></tr></thead>
+      <tbody>${R.filter((r) => F.IT[r.a] && F.EU27_2020[r.a]).map((r) => `<tr><td class="principale">${esc(r.governo)} <span class="nota">${r.a} su ${r.da}</span></td><td class="num" data-etichetta="Italia"><strong>${sg(cresce("IT", r.da, r.a))}%</strong></td><td class="num" data-etichetta="Media UE">${sg(cresce("EU27_2020", r.da, r.a))}%</td></tr>`).join("")}</tbody></table></div>
+      <p class="nota">Reddito reale per abitante, dopo tasse e contributi (Eurostat). L'ultimo anno è provvisorio e può essere rivisto.</p></section>` : ""}
+      ${anni.length ? `<section class="blocco"><h2>Pressione fiscale e contributi <small>in % del PIL</small></h2><p>${esc(T.contributi || "")}</p>
+      <div class="tabella-scorre" tabindex="0" role="region" aria-label="Pressione fiscale per anno, scorre in orizzontale"><table class="tabella"><thead><tr><th>Voce</th>${anni.map((a) => `<th class="num">${a}</th>`).join("")}</tr></thead>
+      <tbody>${VOCI.filter(([k]) => V[k]).map(([k, t], i) => `<tr><td class="principale">${i ? `<span class="nota">${esc(t)}</span>` : esc(t)}</td>${anni.map((a) => `<td class="num" data-etichetta="${a}">${i ? "" : "<strong>"}${V[k][a] == null ? "—" : nf(V[k][a], 1)}${i ? "" : "</strong>"}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+      <p class="nota">La pressione fiscale misura quanto incassa lo Stato rispetto al PIL, non quanto paga una persona: sale anche se il PIL cala, come nel 2020. Non compaiono le imposte sul capitale e le piccole differenze di calcolo.</p></section>` : ""}
+      <p class="nota">Fonti: ${ext("https://data-explorer.oecd.org/", "OCSE, Taxing Wages")}; ${ext("https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table", "Eurostat, prezzi al consumo")}; ${ext("https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table", "Eurostat, imposte e contributi")}; ${ext("https://ec.europa.eu/eurostat/databrowser/view/tepsr_wc310/default/table", "Eurostat, reddito delle famiglie")}. Programma: ${ext(repo + "/blob/main/dati/script/10g_potere_acquisto_governi.py", "dati/script/10g_potere_acquisto_governi.py")}. Per gli altri indicatori: <a href="#/dati/governi">Governi a confronto</a>.</p>`;
+  }
   // bollo auto per regione (dati/script/10f_bollo_auto.py): tariffari ufficiali 2026, auto Euro 6
   function txBollo() {
     const B = TX.bollo || [], T = TX.testo_bollo || {};
@@ -1453,7 +1492,7 @@
     if (!TX.lavoro) return `${schedeProgramma("tasse")}${vuoto("Osservatorio non ancora disponibile.")}`;
     TXL = TXL || txRighe(TX.lavoro); TXF = TXF || txRighe(TX.famiglie);
     const v = TX_VISTE.some((x) => x[0] === params.get("v")) ? params.get("v") : "lavoro";
-    const corpo = v === "famiglie" ? txFamiglie(params) : v === "bollo" ? txBollo() : v === "europa" ? txEuropa() : v === "proposte" ? txProposte() : v === "fonti" ? txFonti() : txLavoro(params);
+    const corpo = v === "famiglie" ? txFamiglie(params) : v === "governi" ? txGoverni(params) : v === "bollo" ? txBollo() : v === "europa" ? txEuropa() : v === "proposte" ? txProposte() : v === "fonti" ? txFonti() : txLavoro(params);
     return `${schedeProgramma("tasse")}
       <p class="risposta">${esc(TX.in_breve || "")}</p>
       <p class="nota">${esc(TX.come_leggere || "")}</p>

@@ -15,9 +15,10 @@ argomenti:
   - id: lavoro
     titolo: Occupazione e lavoro
     icona: briefcase
-    parole: [occupa, lavor, disoccup, impieg, precar, salar, stipend, part time, contratt, posti di lavoro]
+    parole: [occupa, lavor, disoccup, impieg, precar, salar, stipend, part time, contratt, posti di lavoro, potere d, acquist]
     governi: {ambiti: [lavoro, qualità del lavoro]}
     indicatori: [disoccupazione, disoccupazione_giovani]
+    pagina: {href: "#/programma/tasse?v=governi", testo: "Quanto compra lo stipendio netto, governo per governo"}
     tema: lavoro
 
   - id: prezzi
