@@ -1,140 +1,91 @@
 {
- "data": "2026-12-11T23:07:23",
+ "data": "2026-12-12T09:30:06",
  "prima_esecuzione": false,
- "eurostat_aggiornati": [
-  "irt_lt_mcby_m",
-  "nama_10_fcs",
-  "nrg_ind_ren",
-  "sts_inpr_m"
- ],
+ "eurostat_aggiornati": [],
  "file_aggiornati": [
+  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
+  "https://www.istat.it/wp-content/uploads/2026/10/Serie-storiche-SETTEMBRE-retribuzioni-2026.xlsx",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
- "documenti_nuovi": [
-  {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/"
-  },
-  {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/comunicato-stampa/le-esportazioni-delle-regioni-italiane-iii-trimestre-2026/"
-  },
-  {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/"
-  },
-  {
-   "pagina": "Corte dei conti",
-   "aree": [
-    "00",
-    "04"
-   ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=7f29d202-2aaa-41b4-824b-c6ac86b8fabb"
-  },
-  {
-   "pagina": "Corte dei conti",
-   "aree": [
-    "00",
-    "04"
-   ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=7fe08221-937d-46ab-83b6-43db80049557"
-  },
-  {
-   "pagina": "Corte dei conti",
-   "aree": [
-    "00",
-    "04"
-   ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c69fb5e6-0610-4b4b-beb4-efedc5036bf0"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=95"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=142"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=288"
-  },
-  {
-   "pagina": "EUR-Lex - Gazzetta ufficiale UE",
-   "aree": [
-    "00",
-    "01",
-    "03",
-    "08",
-    "09"
-   ],
-   "documento": "https://eur-lex.europa.eu/statistics/statistics.html"
-  }
- ],
+ "documenti_nuovi": [],
  "errori": [],
  "script": {
+  "00_macro.py": "ok",
+  "00b_bilancio.py": "ok",
   "00c_congiuntura.py": "ok",
+  "01_economia.py": "ok",
+  "02_lavoro.py": "ok",
+  "02b_giovani_neet.py": "ok",
+  "02c_giovani_ingresso_ai.py": "ok",
+  "02d_giovani_politiche.py": "ok",
+  "02e_lavoro_territori.py": "ok",
+  "02f_lavoro_salari.py": "ok",
+  "02g_lavoro_gruppi.py": "ok",
   "03_ambiente.py": "ok",
+  "03b_energia_territori.py": "ok",
+  "03c_energia_redditi.py": "ok",
+  "03d_energia_gruppi.py": "ok",
+  "03e_ambiente_territori.py": "ok",
+  "03f_ambiente_redditi.py": "ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\\u2264' in position 250: character maps to <undefined>",
+  "03g_ambiente_gruppi.py": "ok",
+  "03h_agricoltura_territori.py": "ok",
+  "03i_agricoltura_redditi.py": "ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\\u2265' in position 229: character maps to <undefined>",
+  "03j_agricoltura_gruppi.py": "ok",
+  "04_infrastrutture.py": "ok",
+  "04b_casa_territori.py": "ok",
+  "04c_casa_redditi.py": "ok",
+  "04d_casa_gruppi.py": "ok",
+  "04e_trasporti_territori.py": "ok",
+  "04f_trasporti_redditi.py": "ok",
+  "04g_trasporti_gruppi.py": "ok",
+  "04h_ferrovie_ponti_opere.py": "ok",
+  "05_istruzione.py": "ok",
+  "05b_scuola_territori.py": "ok",
+  "05c_scuola_famiglie.py": "ok",
+  "05d_scuola_gruppi.py": "ok",
+  "05e_universita_redditi.py": "ok",
+  "05f_insegnanti_territori.py": "ok",
+  "05g_edifici_adulti.py": "ok",
+  "06_salute.py": "ok",
+  "06b_sanita_territori.py": "ok",
+  "06c_sanita_accesso.py": "ok",
+  "06d_sanita_gruppi.py": "ok",
   "06e_sanita_spesa_privata.py": "ok",
+  "06f_sanita_prevenzione.py": "ok",
+  "06g_sanita_gruppi_cura.py": "ok",
+  "07_giustizia.py": "ok",
+  "07b_giustizia_territori.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "07c_giustizia_accesso.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "07d_giustizia_carcere.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "07e_giustizia_sla.py": "ok",
+  "08_esteri.py": "ok",
+  "09_pa_digitale.py": "ok",
+  "09b_personale_rgs.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "09c_comuni_efficienza.py": "ok",
+  "09d_appalti_offerta_unica.py": "ok",
+  "09e_stanziamenti_non_spesi.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "09f_opere_scostamenti.py": "ok",
+  "09g_partecipate_tusp.py": "ok",
+  "09h_pa_territori.py": "ok",
+  "09i_pa_redditi.py": "ok",
+  "09j_pa_gruppi.py": "ok",
+  "10b_fisco_territori.py": "ok",
   "10c_fisco_aliquote.py": "ok",
+  "10d_fisco_amministrazione.py": "ok",
+  "10e_fisco_lavoro_famiglie.py": "ok",
+  "10f_bollo_auto.py": "ok",
   "bm_benchmark.py": "ok"
  },
  "serie_cambiate": [
-  "00c_produzione_industriale",
-  "00c_rendimenti_decennali",
-  "03_quota_rinnovabili_red",
-  "bm_03_rinnovabili_quota"
+  "02c_apprendisti_per_mille",
+  "04_coesione_attuazione_2021_2027",
+  "04c_tassi_mutui",
+  "04h_cifre_trascritte",
+  "06c_detrazione_sanitaria_fasce",
+  "09h_coesione_2127_pagamenti",
+  "09h_sintesi_regioni",
+  "09h_sintesi_regioni_correlazioni",
+  "10e_rcauto_province"
  ],
- "modalita": "mirato"
+ "modalita": "completo"
 }

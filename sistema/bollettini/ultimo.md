@@ -1,24 +1,15 @@
-# Bollettino GovernAI — 2026-12-11
+# Bollettino GovernAI — 2026-12-12
 
-*Generato automaticamente da `sistema/pipeline.py` alle 23:25. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 09:56. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
-- Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: irt_lt_mcby_m, nama_10_fcs, nrg_ind_ren, sts_inpr_m
-- File ufficiali aggiornati: 1
-- Serie cambiate e archiviate in `dati/storico/`: 00c_produzione_industriale, 00c_rendimenti_decennali, 03_quota_rinnovabili_red, bm_03_rinnovabili_quota
-- Documenti nuovi sulle pagine osservate: 10
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/le-esportazioni-delle-regioni-italiane-iii-trimestre-2026/
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=7f29d202-2aaa-41b4-824b-c6ac86b8fabb
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=7fe08221-937d-46ab-83b6-43db80049557
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c69fb5e6-0610-4b4b-beb4-efedc5036bf0
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=95
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=142
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=288
-  - EUR-Lex - Gazzetta ufficiale UE: https://eur-lex.europa.eu/statistics/statistics.html
+- Modalità di aggiornamento: **completo**
+- Dataset Eurostat aggiornati: nessuno
+- File ufficiali aggiornati: 3
+- Serie cambiate e archiviate in `dati/storico/`: 02c_apprendisti_per_mille, 04_coesione_attuazione_2021_2027, 04c_tassi_mutui, 04h_cifre_trascritte, 06c_detrazione_sanitaria_fasce, 09h_coesione_2127_pagamenti, 09h_sintesi_regioni, 09h_sintesi_regioni_correlazioni, 10e_rcauto_province
+- Documenti nuovi sulle pagine osservate: 0
+- Problemi: 03f_ambiente_redditi.py ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\u2264' in position 250: character maps to <undefined>; 03i_agricoltura_redditi.py ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\u2265' in position 229: character maps to <undefined>; 07b_giustizia_territori.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 07c_giustizia_accesso.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 07d_giustizia_carcere.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 09b_personale_rgs.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 09e_stanziamenti_non_spesi.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 
 ## 2. Cruscotto
 
@@ -81,33 +72,19 @@ Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-**10 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/le-esportazioni-delle-regioni-italiane-iii-trimestre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=7f29d202-2aaa-41b4-824b-c6ac86b8fabb → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=7fe08221-937d-46ab-83b6-43db80049557 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c69fb5e6-0610-4b4b-beb4-efedc5036bf0 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=95 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=142 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=288 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] EUR-Lex - Gazzetta ufficiale UE: https://eur-lex.europa.eu/statistics/statistics.html → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+Nessuna revisione necessaria.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 4, file 1, documenti nuovi 10, serie cambiate 4, errori 0
+- sentinella: sentinella: completo; Eurostat aggiornati 0, file 3, documenti nuovi 0, serie cambiate 9, errori 0
 - doppio controllo: {'confermato': 7}; revisioni registrate: 69
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1222 atti, 1222 con testo; nuovi 15; testi scaricati 15; richieste 95; errori 0
-- europa: europa: 1164 atti GU L in archivio, 367 negli ultimi 30 giorni; 146 direttive con termine (24 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
+- legislazione: archivio GU: 1222 atti, 1222 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
+- europa: europa: 1164 atti GU L in archivio, 349 negli ultimi 30 giorni; 146 direttive con termine (25 critiche, 9 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 24
 - costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 348 previsioni, 18 verificate oggi, 42 verificate in totale
-- verifica sedute: 5 attive, 0 confermate, 5 da riesaminare; riesame accodato: 2026-12-11-riesame-2026-11-08-4-idee-dagli-altri-programmi.md
+- consiglio: 348 previsioni, 0 verificate oggi, 42 verificate in totale
+- verifica sedute: 5 attive, 0 confermate, 5 da riesaminare; riesame accodato: 2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine.md
 - controlla.py: avvisi: 0  ->  bilancio.md
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
 - ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
-
-## 6. Nota del livello AI
-
-Livello AI non eseguito: credenziali dell'API di Claude assenti (impostare la variabile d'ambiente ANTHROPIC_API_KEY).

@@ -1,11 +1,12 @@
 {
  "seduta": "2026-11-12-riesame-2026-11-08-1-conti-in-ordine",
- "verificata": "2026-12-11",
- "eta_giorni": 29,
+ "verificata": "2026-12-12",
+ "eta_giorni": 30,
  "esito": "da riesaminare",
  "motivi": [
   "allerta rientrata: spread_in_salita"
  ],
  "note": [],
- "titolo": "Riesame: Conti in ordine senza tagliare i servizi essenziali"
+ "titolo": "Riesame: Conti in ordine senza tagliare i servizi essenziali",
+ "riesame_accodato": "2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine.md"
 }

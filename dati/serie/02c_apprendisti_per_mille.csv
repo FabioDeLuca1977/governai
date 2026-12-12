@@ -48,10 +48,10 @@ EU27_2020,2017,1867507.0,8482312.0,162920.7,"Eurostat educ_uoe_enrs04, ISCED 3 s
 EU27_2020,2018,2003981.0,8537936.0,165004.9,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",12.1,23.5
 EU27_2020,2019,2051701.0,8509805.0,166915.6,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",12.3,24.1
 EU27_2020,2020,2117325.0,8703707.0,164198.9,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",12.9,24.3
-EU27_2020,2021,2121941.0,8804267.0,166019.0,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",12.8,24.1
-EU27_2020,2022,2198480.0,8934428.0,169871.4,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",12.9,24.6
-EU27_2020,2023,2200012.0,8969687.0,171866.9,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",12.8,24.5
-EU27_2020,2024,2262565.0,9148612.0,173567.0,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",13.0,24.7
+EU27_2020,2021,2121941.0,8804267.0,166015.7,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",12.8,24.1
+EU27_2020,2022,2198480.0,8934428.0,169868.4,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",12.9,24.6
+EU27_2020,2023,2200012.0,8969687.0,172062.2,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",12.8,24.5
+EU27_2020,2024,2262565.0,9148612.0,173704.9,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",13.0,24.7
 FR,2015,267002.0,1081359.0,23222.1,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",11.5,24.7
 FR,2016,261117.0,1080091.0,23265.4,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",11.2,24.2
 FR,2017,259755.0,1078016.0,23484.3,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",11.1,24.1
@@ -60,8 +60,8 @@ FR,2019,268299.0,1065632.0,23616.1,"Eurostat educ_uoe_enrs04, ISCED 3 school and
 FR,2020,274926.0,1064882.0,23404.7,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",11.7,25.8
 FR,2021,306279.0,1096475.0,23952.6,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",12.8,27.9
 FR,2022,354335.0,1131847.0,24330.7,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",14.6,31.3
-FR,2023,377306.0,1143292.0,24542.6,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",15.4,33.0
-FR,2024,385604.0,1163730.0,24790.0,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",15.6,33.1
+FR,2023,377306.0,1143292.0,24740.8,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",15.3,33.0
+FR,2024,385604.0,1163730.0,24931.8,"Eurostat educ_uoe_enrs04, ISCED 3 school and work-based",15.5,33.1
 IT,2021,10256.0,,17366.7,"INPS-INAPP, apprendistato di primo livello (media annua)",0.6,
 IT,2022,11775.0,,17848.6,"INPS-INAPP, apprendistato di primo livello (media annua)",0.7,
 IT (tutti gli apprendisti),2021,544835.0,,17366.7,"INPS-INAPP, apprendistato di tutti i tipi (97,7% professionalizzante)",31.4,

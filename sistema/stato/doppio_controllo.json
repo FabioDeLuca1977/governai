@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-12",
  "indicatori": {
   "inflazione": {
    "registro": {
@@ -25,7 +25,7 @@
     "periodo_fonte": "2026-11",
     "valore_fonte": 5.6,
     "differenza": 0.0,
-    "data": "2026-12-11"
+    "data": "2026-12-12"
    }
   },
   "disoccupazione": {
@@ -150,7 +150,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 6.452,
     "differenza": -0.048,
-    "data": "2026-12-11"
+    "data": "2026-12-12"
    }
   },
   "disoccupazione_giovani": {
@@ -359,7 +359,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 21.806,
     "differenza": 0.006,
-    "data": "2026-12-11"
+    "data": "2026-12-12"
    }
   },
   "rendimento_btp": {
@@ -385,7 +385,7 @@
     "periodo_fonte": "2026-11",
     "valore_fonte": 4.497,
     "differenza": 0.0,
-    "data": "2026-12-11"
+    "data": "2026-12-12"
    }
   },
   "spread": {
@@ -411,7 +411,7 @@
     "periodo_fonte": "2026-11",
     "valore_fonte": 120.4,
     "differenza": -0.0,
-    "data": "2026-12-11"
+    "data": "2026-12-12"
    }
   },
   "pil_trimestrale": {
@@ -512,7 +512,7 @@
     "periodo_fonte": "2026-Q3",
     "valore_fonte": 0.068,
     "differenza": -0.032,
-    "data": "2026-12-11"
+    "data": "2026-12-12"
    }
   },
   "debito_trimestrale": {
@@ -736,7 +736,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 94.4,
     "differenza": 0.0,
-    "data": "2026-12-11"
+    "data": "2026-12-12"
    }
   },
   "fiducia_consumatori": {
