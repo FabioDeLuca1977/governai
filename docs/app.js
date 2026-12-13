@@ -120,7 +120,7 @@
       if (b === "obiettivi") return ["apprendimento/obiettivi.yaml", "apprendimento/esiti.csv"];
       if (b === "storia") return ["storia/decisioni_1977_2026.csv", "storia/periodi.yaml"];
       if (b === "governi" || b === "verifica") return ["storia/governi_confronto.csv", "storia/legislature_confronto.csv", "storia/punti_di_vista.csv", "storia/punti_di_vista_ambiti.csv"];
-      if (b === "voti") return ["dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/12_voti_camera_tipi.csv"];
+      if (b === "voti") return ["dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/12_voti_camera_tipi.csv", "dati/serie/12_voti_camera_buchi.csv"];
       if (b === "sicurezza") return ["sicurezza_bes", "reati_denunciati_it", "reati_europa", "omicidi_vittime_it", "omicidi_dal_1993_it", "reati_province", "quota_denunce"].map((n) => `dati/serie/11_${n}.csv`);
       if (b === "fonti") return ["sistema/stato/fonti.json", "sistema/stato/ultima_sentinella.json"];
       if (b === "controllo") return ["sistema/doppio_controllo.yaml", "sistema/stato/doppio_controllo.json"];
