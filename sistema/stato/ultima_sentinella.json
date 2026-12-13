@@ -1,109 +1,28 @@
 {
- "data": "2026-12-12T21:53:01",
+ "data": "2026-12-13T09:00:24",
  "prima_esecuzione": false,
- "eurostat_aggiornati": [
-  "crim_gen_reg",
-  "crim_off_cat",
-  "tepsr_wc310"
- ],
+ "eurostat_aggiornati": [],
  "file_aggiornati": [
+  "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
   "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
   "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
-  "https://www.istat.it/wp-content/uploads/2026/10/Serie-storiche-SETTEMBRE-retribuzioni-2026.xlsx",
+  "https://www.de.mef.gov.it/modules/documenti_it/attivo_patrimonio/partecipazioni_2023/dati_partecipazioni_anno_2023.csv",
+  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
- "documenti_nuovi": [
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=143"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/regioni/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=48"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=289"
-  },
-  {
-   "pagina": "EUR-Lex - Gazzetta ufficiale UE",
-   "aree": [
-    "00",
-    "01",
-    "03",
-    "08",
-    "09"
-   ],
-   "documento": "https://eur-lex.europa.eu/statistics/statistics.html"
-  }
- ],
+ "documenti_nuovi": [],
  "errori": [],
  "script": {
-  "02_lavoro.py": "ok",
-  "02f_lavoro_salari.py": "ok",
-  "03f_ambiente_redditi.py": "ok",
+  "03f_ambiente_redditi.py": "ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\\u2264' in position 250: character maps to <undefined>",
   "09_pa_digitale.py": "ok",
+  "09g_partecipate_tusp.py": "ok",
   "10c_fisco_aliquote.py": "ok",
-  "10g_potere_acquisto_governi.py": "ok",
-  "11_sicurezza.py": "ok"
+  "10h_carburanti.py": "ok"
  },
  "serie_cambiate": [
-  "10g_netto_reale_anni",
-  "10g_netto_reale_governi",
-  "10g_pressione_fiscale_voci",
-  "10g_reddito_reale_famiglie",
-  "10h_carburanti_europa",
   "10h_carburanti_province",
   "10h_carburanti_regioni",
-  "10h_carburanti_servito",
-  "10h_carburanti_settimane",
-  "10h_prezzi_consumo_mensili",
-  "11_omicidi_dal_1993_it",
-  "11_omicidi_vittime_it",
-  "11_quota_denunce",
-  "11_reati_denunciati_it",
-  "11_reati_europa",
-  "11_reati_province",
-  "11_sicurezza_bes",
-  "12_voti_camera",
-  "12_voti_camera_gruppi",
-  "12_voti_camera_tipi"
+  "10h_carburanti_servito"
  ],
  "modalita": "mirato"
 }
