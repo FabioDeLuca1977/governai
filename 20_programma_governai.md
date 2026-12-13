@@ -12,7 +12,7 @@ Due versioni del programma, entrambe finanziate senza deficit nello scenario pru
 - **Programma base: 9,26 mld l'anno**, 106 misure su 127, con 36 su 43 del nucleo robusto almeno in versione essenziale. Usa solo coperture a basso costo sociale.
 - **Programma completo: 16,34 mld l'anno**, 113 misure, nucleo robusto 43 su 43. Aggiunge coperture strutturali più impegnative.
 - **Programma intermedio: 12,00 mld l'anno**, 112 misure, nucleo robusto 27 su 43 (sotto la versione essenziale: 09-C10 e 02-C5 e 07-C1 e 07-C3 per eccezioni dichiarate). Nessun aumento di aliquote su casa, eredità, affitti e IVA, nessun contributo straordinario sulle pensioni; più istruzione e servizi sociali, con tagli di spesa e di personale nei ministeri. Dopo la verifica delle coperture della sera del 13 novembre 2026 restano il nucleo robusto, le squadre infermieristiche di quartiere (06-C8) e la compensazione dell'autotrasporto (04-P8); dopo la verifica delle ultime otto coperture, il 14 novembre, l'Ufficio per il processo (07-C1) e il governo dei flussi migratori (07-C3) passano a pilota; dal 12 novembre 2026 entrano, senza tasse in più oltre quelle già nel programma, le Case della Comunità (06-C3), 500 squadre infermieristiche di quartiere (06-C8) e la riqualificazione degli amministrativi della sanità (06-C10); dal 13 novembre il progetto di vita per le persone con disabilità (02-C5) parte come pilota sui fondi europei mentre il personale infermieristico (06-C2), il credito per la ricerca (01-P13), il pilota del reddito di inclusione (02-C4) e le merci sul treno (04-P7) escono; 0,06 mld di risorse generali restano da parte per smettere di fumare e per il dopo 2029. Dal 21 novembre entra il dividendo dell'automazione (09-C11): dove le macchine fanno meglio, chi va in pensione non viene sostituito e il risparmio certificato va per l'80% a ridurre le tasse sul lavoro, con regole contro chi aggira i conti (0,015 mld l'anno); per dargli lavoro da certificare, l'automazione dei processi ripetitivi (09-C7) passa da pilota a essenziale nelle amministrazioni centrali, all'INPS e nelle Agenzie fiscali (0,07 mld nel 2028-29, poi 0,02); entra anche il riesame delle funzioni con l'AI (09-C12): in tre anni si chiudono le funzioni che una macchina fa in gran parte, chi ci lavora viene riqualificato e spostato vicino a casa, e il risparmio va per metà alle tasse, per un quarto ai servizi e per un quarto al debito (0,05 mld nel 2028-29, poi 0,02). Entra anche l'AI nelle piccole imprese (01-P26): check-up gratuito, soluzioni per settore pagate a risultato e il 40% delle risorse al Mezzogiorno e alle aree interne (0,08 mld l'anno). Dal 29 novembre i Comuni che spendono più del loro fabbisogno standard e rendono meno servizi (09-C13) ricevono una diagnosi gratuita e possono adottare un piano di tre anni; il risparmio resta al Comune (0,01 mld nel 2028-29, poi 0,003). Restano accise su tabacco, alcol e bevande zuccherate, il riordino di alcune agevolazioni fiscali e dei sussidi dannosi, e dal 2030 una rivalutazione ridotta sulla quota più alta delle pensioni (`programma/selezione_intermedio.md`).
-- **Programma adottato dal governo ombra** (simulazione, `governo/`): 14,79 mld l'anno, 120 misure, coperture al minimo per 14,24 mld più i fondi vincolati.
+- **Programma adottato dal governo ombra** (simulazione, `governo/`): 15,04 mld l'anno, 116 misure, coperture al minimo per 14,24 mld più i fondi vincolati.
 <!-- /auto:totali -->
 
 - **Il nucleo robusto viene prima.** Sono le misure (oggi 43) prioritarie con quasi ogni combinazione di pesi tra i valori: si finanziano almeno in versione essenziale prima di ottimizzare il resto. Erano 23 fino al 15 novembre 2026, 30 fino alle scelte del 16 novembre e 33 fino al 29 novembre, quando con la proposta sui Comuni (09-C13) sono salite 09-C1 e 09-C6, e 35 fino alla sera dello stesso giorno, quando è entrata la giustizia alla pari (07-C8) e 09-C1 e 09-C6 sono tornate dipendenti dai valori; poi 34, 35 con la Carta dei tempi della giustizia (07-C9) 36 con la Carta della qualità della sanità (06-C12) di nuovo 35 il 30 novembre con le proposte sui giovani (02-C10 e 02-C11, uscite 03-P2, 03-P5 e 05-C8) e 34 con quelle sulla scuola (05-C11 e 05-C12, uscite 08-P7, 09-C2 e 09-C9): il perché dei cambi è nei punti 15 e 16 di §6. Le eccezioni sono dichiarate una per una: 09-C10 resta pilota per scelta finché il pilota non ne misura i risparmi; 02-C5 (progetto di vita per le persone con disabilità) è pilota nel quarto degli ambiti con meno servizi, perché la versione essenziale costa 0,8 mld l'anno di risorse generali, oggi tutte impegnate. Nel programma intermedio restano fuori, per scelte precedenti, la casa a canone giusto (04-P2) e i treni per chi viaggia ogni giorno (04-P3), anche se ora sono nel nucleo.
@@ -64,7 +64,7 @@ Costi in mld €/anno a regime. "—" = non inclusa. L'ultima colonna è la deci
 | 01-P11 | Lo scontrino che conviene: un incentivo mirato al posto di lotterie e cashback | Coda | Zero 0,00 | Zero 0,00 | Zero 0,00 |
 | 01-P12 | Pagare è semplice, condonare no: semplificazione, riscossione efficace, sanzioni proporzionate | **Nucleo** | Piena 0,06 | Piena 0,06 | Zero 0,00 |
 | 01-P13 | Un solo credito per la ricerca: stabile, più forte per le piccole imprese, certificato prima di spendere | Coda | — | Zero 0,01 | Zero 0,01 |
-| 01-P14 | Sfide Italia: la pubblica amministrazione compra innovazione in tre fasi | Coda | Pilota 0,03 | Pilota 0,03 | Pilota 0,03 |
+| 01-P14 | Sfide Italia: la pubblica amministrazione compra innovazione in tre fasi | Coda | Pilota 0,03 | Pilota 0,03 | — |
 | 01-P15 | Dalla scoperta all'impresa: prove di fattibilità, regole per gli spin-off, fondo di fondi deep tech | Coda | Zero 0,00 | Zero 0,00 | Zero 0,00 |
 | 01-P16 | Tetti di spesa triennali per ministero, con riserva e regola sulle entrate inattese | Coda | Piena 0,00 | Piena 0,00 | Piena 0,00 |
 | 01-P17 | UPB più forte: revisioni della spesa indipendenti, rispetta o spiega, analisi volontaria dei programmi elettorali | Coda | Piena 0,01 | Piena 0,01 | Essenziale 0,00 |
@@ -87,7 +87,7 @@ Costi in mld €/anno a regime. "—" = non inclusa. L'ultima colonna è la deci
 | 02-C6 | Bilancio generazionale e strategia demografica | Coda | Zero 0,00 | Zero 0,00 | Zero 0,00 |
 | 02-C7 | Housing First dopo il PNRR | **Nucleo** | Essenziale 0,09 | Piena 0,15 | Piena 0,15 |
 | 02-C8 | Aggancio protetto e correttore automatico e temporaneo sulla spesa pensionistica | Coda | Piena 0,00 | Piena 0,00 | Essenziale 0,00 |
-| 02-C9 | Politiche attive dopo il PNRR: nucleo minimo di GOL | Coda | Pilota 0,03 | Pilota 0,03 | Pilota 0,03 |
+| 02-C9 | Politiche attive dopo il PNRR: nucleo minimo di GOL | Coda | Pilota 0,03 | Pilota 0,03 | — |
 | 02-C10 | Gavetta garantita: apprendistato vero, primo lavoro con formazione, incentivi solo dove servono | **Nucleo** | Essenziale 0,37 | Essenziale 0,37 | Pilota 0,08 |
 | 02-C11 | Nessun giovane perso: andare a cercare chi ha smesso, giovani madri, servizio civile | Valori | — | — | — |
 | 02-C12 | Contratti in tempo, appalti che pagano il contratto, tirocini che formano | Valori | Zero 0,00 | Zero 0,00 | Zero 0,00 |
@@ -95,7 +95,7 @@ Costi in mld €/anno a regime. "—" = non inclusa. L'ultima colonna è la deci
 | **Ambiente, Energia, Agricoltura** | [schede](programma/schede/03_ambiente.md) | | | | |
 | 03-P1 | Dividendo climatico: riforma SAD restituita alla cittadinanza | Valori | Zero 0,00 | Zero 0,00 | Essenziale 1,20 |
 | 03-P2 | Elettricità rinnovabile a prezzo rinnovabile (CfD) | Valori | Zero 0,00 | Essenziale 0,07 | Essenziale 0,07 |
-| 03-P3 | Ogni goccia conta: reti idriche e riuso | Valori | Essenziale 0,60 | — | Pilota 0,12 |
+| 03-P3 | Ogni goccia conta: reti idriche e riuso | Valori | Essenziale 0,60 | — | Essenziale 0,60 |
 | 03-P4 | Prevenire costa meno: fondo prevenzione e assicurazione catastrofale | **Nucleo** | Essenziale 0,80 | Essenziale 0,80 | Essenziale 0,80 |
 | 03-P5 | Contratto agro-climatico | Valori | — | — | Pilota 0,05 |
 | 03-P6 | Energia che si può pagare: buono unico che segue il freddo e il caldo, aiuti mirati nelle crisi, niente buio d'inverno | **Nucleo** | Essenziale 0,17 | Essenziale 0,17 | Zero 0,04 |
@@ -129,7 +129,7 @@ Costi in mld €/anno a regime. "—" = non inclusa. L'ultima colonna è la deci
 | 05-C7 | Quota svantaggio nel finanziamento delle scuole | **Nucleo** | Essenziale 0,19 | Essenziale 0,19 | Essenziale 0,19 |
 | 05-C8 | Biblioteche di comunità | Valori | Pilota 0,03 | Pilota 0,03 | Pilota 0,03 |
 | 05-C9 | Zaino culturale a scuola e tariffa sociale della cultura | Valori | Pilota 0,02 | Pilota 0,02 | Pilota 0,02 |
-| 05-C10 | Rete nazionale per la ricerca applicata sul modello Fraunhofer | Coda | — | Pilota 0,05 | Pilota 0,05 |
+| 05-C10 | Rete nazionale per la ricerca applicata sul modello Fraunhofer | Coda | — | Pilota 0,05 | — |
 | 05-C11 | Sostegno che resta: insegnanti di sostegno stabili e specializzati, lo stesso insegnante ogni anno, assistenti garantiti | Valori | — | — | Pilota 0,05 |
 | 05-C12 | Scuola alla pari: tempo pieno almeno al 40% ovunque, classi miste, orientamento senza pregiudizi, italiano per chi arriva, libri e mensa per chi ha poco | **Nucleo** | — | Essenziale 0,50 | Pilota 0,06 |
 | 05-C13 | Insegnanti dove servono: indennità nelle scuole difficili anche per i supplenti, casa per chi insegna lontano, posti vacanti al ruolo, un mentore per chi comincia | Valori | Zero 0,01 | Zero 0,01 | Zero 0,01 |
@@ -138,7 +138,7 @@ Costi in mld €/anno a regime. "—" = non inclusa. L'ultima colonna è la deci
 | 06-C1 | Tempo garantito o rimborso | Valori | Zero 0,00 | Zero 0,00 | Zero 0,00 |
 | 06-C2 | Patto per il personale infermieristico e la medicina generale | Valori | — | — | Pilota 0,35 |
 | 06-C3 | Case della Comunità vive | **Nucleo** | Pilota 0,15 | Essenziale 0,80 | Essenziale 0,80 |
-| 06-C4 | Budget di cura per la non autosufficienza | Valori | Pilota 0,10 | Pilota 0,10 | Pilota 0,10 |
+| 06-C4 | Budget di cura per la non autosufficienza | Valori | Pilota 0,10 | Pilota 0,10 | — |
 | 06-C5 | Salute mentale al 5% | Valori | — | — | — |
 | 06-C6 | Dividendo della prevenzione e budget unico del farmaco | Coda | Zero 0,00 | Zero 0,00 | Zero 0,00 |
 | 06-C8 | Squadre infermieristiche autonome di quartiere per l'ADI | Coda | Pilota 0,02 | Pilota 0,02 | Pilota 0,02 |
@@ -176,7 +176,7 @@ Costi in mld €/anno a regime. "—" = non inclusa. L'ultima colonna è la deci
 | 09-C3 | Squadre tecniche della Repubblica: pool di competenze per i piccoli enti | **Nucleo** | Essenziale 0,22 | Essenziale 0,22 | Essenziale 0,22 |
 | 09-C4 | Cloud pubblico sostenibile e Patto per la manutenzione digitale | Coda | Zero 0,00 | Zero 0,00 | Essenziale 0,12 |
 | 09-C5 | AI nella PA con le mani sul volante | **Nucleo** | Essenziale 0,08 | Piena 0,22 | Essenziale 0,08 |
-| 09-C6 | Lavoro pubblico misurato e giusto: organizzazione, valutazione vera e responsabilità | Valori | Piena 0,03 | Piena 0,03 | Essenziale 0,01 |
+| 09-C6 | Lavoro pubblico misurato e giusto: organizzazione, valutazione vera e responsabilità | Valori | Piena 0,03 | Piena 0,03 | Zero 0,00 |
 | 09-C7 | Automazione dei processi ripetitivi con riallocazione garantita | Valori | Essenziale 0,07 | Piena 0,20 | Essenziale 0,07 |
 | 09-C8 | Staffetta delle competenze: il ricambio generazionale come occasione di riqualificazione | **Nucleo** | Essenziale 0,08 | Essenziale 0,08 | Essenziale 0,08 |
 | 09-C9 | Squadra per la produttività pubblica con l'AI: meno lavoro ripetitivo, più servizi alle persone | Valori | Pilota 0,01 | Piena 0,09 | Piena 0,09 |
@@ -186,7 +186,7 @@ Costi in mld €/anno a regime. "—" = non inclusa. L'ultima colonna è la deci
 | 09-C13 | Comuni sopra lo standard: un piano per spendere meglio, con aiuto tecnico, e il risparmio resta al Comune | Coda | Piena 0,00 | Piena 0,00 | Pilota 0,00 |
 | 09-C14 | Lo Stato che arriva da solo: aiuti proposti in automatico, sportello per chi non va online, lettere chiare, invalidità in 90 giorni | **Nucleo** | Essenziale 0,25 | Essenziale 0,25 | Zero 0,01 |
 | 09-C15 | La PA alla pari, ovunque: chi firma e chi progetta in ogni comune, pagamenti in tempo, permessi di soggiorno online, donne ai vertici | **Nucleo** | Essenziale 0,12 | Essenziale 0,12 | Zero 0,01 |
-| | **Totale** | | **9,26** | **16,34** | **14,79** |
+| | **Totale** | | **9,26** | **16,34** | **15,04** |
 <!-- /auto:misure -->
 
 Come leggere le varianti:

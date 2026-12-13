@@ -1,17 +1,14 @@
-# Bollettino GovernAI — 2026-12-12
+# Bollettino GovernAI — 2026-12-13
 
-*Generato automaticamente da `sistema/pipeline.py` alle 22:10. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 21:33. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: crim_gen_reg, crim_off_cat, tepsr_wc310
-- File ufficiali aggiornati: 4
-- Serie cambiate e archiviate in `dati/storico/`: 10g_netto_reale_anni, 10g_netto_reale_governi, 10g_pressione_fiscale_voci, 10g_reddito_reale_famiglie, 10h_carburanti_europa, 10h_carburanti_province, 10h_carburanti_regioni, 10h_carburanti_servito, 10h_carburanti_settimane, 10h_prezzi_consumo_mensili, 11_omicidi_dal_1993_it, 11_omicidi_vittime_it, 11_quota_denunce, 11_reati_denunciati_it, 11_reati_europa, 11_reati_province, 11_sicurezza_bes, 12_voti_camera, 12_voti_camera_gruppi, 12_voti_camera_tipi
-- Documenti nuovi sulle pagine osservate: 4
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=143
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/regioni/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=48
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=289
+- Dataset Eurostat aggiornati: nessuno
+- File ufficiali aggiornati: 3
+- Serie cambiate e archiviate in `dati/storico/`: 12_voti_camera, 12_voti_camera_buchi, 12_voti_camera_gruppi, 12_voti_camera_tipi
+- Documenti nuovi sulle pagine osservate: 1
   - EUR-Lex - Gazzetta ufficiale UE: https://eur-lex.europa.eu/statistics/statistics.html
 
 ## 2. Cruscotto
@@ -75,22 +72,19 @@ Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-**4 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=143 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/regioni/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=48 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=289 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+**1 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
 - [documento_nuovo] EUR-Lex - Gazzetta ufficiale UE: https://eur-lex.europa.eu/statistics/statistics.html → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 3, file 4, documenti nuovi 4, serie cambiate 20, errori 0
+- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 3, documenti nuovi 1, serie cambiate 4, errori 0
 - doppio controllo: {'confermato': 7}; revisioni registrate: 69
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1234 atti, 1234 con testo; nuovi 12; testi scaricati 12; richieste 63; errori 0
-- europa: europa: 1164 atti GU L in archivio, 349 negli ultimi 30 giorni; 146 direttive con termine (25 critiche, 9 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
+- legislazione: archivio GU: 1234 atti, 1234 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
+- europa: europa: 1164 atti GU L in archivio, 338 negli ultimi 30 giorni; 146 direttive con termine (25 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
 - costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 393 previsioni, 0 verificate oggi, 42 verificate in totale
-- verifica sedute: 5 attive, 1 confermate, 4 da riesaminare; riesame accodato: 2026-12-12-riesame-2026-12-07-riesame-2026-11-08.md
+- consiglio: 432 previsioni, 0 verificate oggi, 42 verificate in totale
+- verifica sedute: 5 attive, 2 confermate, 3 da riesaminare
 - controlla.py: avvisi: 0  ->  bilancio.md
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md

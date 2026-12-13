@@ -320,7 +320,7 @@
   "https://osservatoriosullasalute.it/wp-content/uploads/2025/12/ro-2025-prevenzione.pdf": "\"181653-645f96b7baa2d\"|Mon, 15 Dec 2025 08:30:12 GMT|1578579",
   "https://scuolainospedale.mim.gov.it/sio/assets/PDF/91eccb5d69/Dati.pdf": "\"80ef7-588eee3808d00\"|Wed, 15 May 2019 15:34:44 GMT|528119",
   "https://storagehub.homnya.net/cmsimage/2026/11/monitoraggio-nsg_2024.pdf": "0x8DF38E67949A795|Mon, 02 Nov 2026 13:37:43 GMT|23426554",
-  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf": "\"64602e-5d278b33ead35\"|Mon, 06 Dec 2021 11:38:48 GMT|6578222",
+  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf": "W/\"64602e-5d278b33ead35\"|Mon, 06 Dec 2021 11:38:48 GMT|",
   "https://wp.unil.ch/space/files/2026/06/260626_rapport-space-i-2025.pdf": "\"f6f098fab2fac080e712ea88562aa648\"|Fri, 26 Jun 2026 07:05:13 GMT|",
   "https://www.affaritaliani.it/wp-content/uploads/2026/07/Rapporto_annuale_XXV_2026.pdf": "\"6a4f7d82-d52165\"|Thu, 09 Jul 2026 10:52:50 GMT|13967717",
   "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf": "W/\"2fe91-640ceada8e680\"|Fri, 10 Oct 2025 14:24:41 GMT|",
@@ -341,7 +341,7 @@
   "https://www.cdp.it/resources/cms/documents/CDP_Brief_Student_housing_quale_futuro_tra_pubblico_e_privato.pdf": "",
   "https://www.cisl.it/wp-content/uploads/2025/09/Sfratti-Italia-serie-storica-2001-24.pdf": "\"34be6-63fec9740c46f\"|Mon, 29 Sep 2025 08:40:42 GMT|216038",
   "https://www.cs.camcom.it//sites/default/files/Nuove%20Tabelle%20Spese%20di%20Mediazione.pdf": "\"39122-60b5ed4a9e7c0\"|Thu, 30 Nov 2023 13:43:03 GMT|233762",
-  "https://www.de.mef.gov.it/modules/documenti_it/attivo_patrimonio/partecipazioni_2023/dati_partecipazioni_anno_2023.csv": "|Tue, 10 Mar 2026 13:19:23 GMT|7125301",
+  "https://www.de.mef.gov.it/modules/documenti_it/attivo_patrimonio/partecipazioni_2023/dati_partecipazioni_anno_2023.csv": "\"1773148763:dtagent10349261020121938CBKL:dtagent10349261020121938CBKL:dtagent10349261020121938CBKL\"|Tue, 10 Mar 2026 13:19:20 GMT|20",
   "https://www.efanews.eu/resources/originals/c814b99a34d32d48a6836726ec663085.pdf": "\"64a6c80c-9b40ce\"|Thu, 06 Jul 2023 13:56:28 GMT|10174670",
   "https://www.efficienzaenergetica.enea.it/images/Report_31_10_2026.pdf": "\"a97b2-6612e7e7abbcf\"|Thu, 26 Nov 2026 14:09:38 GMT|694194",
   "https://www.epicentro.iss.it/OKKIOALLASALUTE/pdf2024/convegno-2024/Conv.10-Mag%2010.40%20-%20Lo%20stato%20ponderale%20dei%20bambini%20e%20delle%20bambine%20-%20Nardone%20Ciardullo.pdf": "\"08830696a6da1:0\"|Wed, 15 May 2024 07:03:44 GMT|1346131",
@@ -397,7 +397,7 @@
   "https://www.salute.gov.it/new/sites/default/files/imported/C_17_pubblicazioni_3523_allegato.pdf": "",
   "https://www.snpambiente.it/wp-content/uploads/2026/10/consumo_suolo_2026_dati_principali-1.xlsx": "|Tue, 27 Oct 2026 07:50:08 GMT|1725572",
   "https://www.uil.it/documents/Analisi%20Uil%20su%20attuazione%20Decreto%20Flussi.pdf": "\"cfdc7d87e1dedc1:0\"|Fri, 08 May 2026 11:55:13 GMT|188578",
-  "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf": "W/\"2a72f0-61b526de1b38b\"|Thu, 20 Jun 2024 13:38:25 GMT|2781936",
+  "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf": "\"2a72f0-61b526de1b38b\"|Thu, 20 Jun 2024 13:38:25 GMT|2781936",
   "https://www.welforum.it/wp-content/uploads/2020/02/Seconda-Relazione-Parlamento-legge-112-2016_Ludovisi_RS-17gen20.pdf": "|Tue, 04 Feb 2020 15:22:18 GMT|512604",
   "https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.zip": "\"fb23c-65021cb5a584e\"|Thu, 23 Apr 2026 14:52:16 GMT|1028668",
   "https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.zip?d=1615465800": "\"fb23c-65021cb5a584e\"|Thu, 23 Apr 2026 14:52:16 GMT|1028668"
@@ -808,7 +808,9 @@
    "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=289",
    "https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-10&numeroGazzetta=97"
   ],
-  "https://eur-lex.europa.eu/oj/direct-access.html": []
+  "https://eur-lex.europa.eu/oj/direct-access.html": [
+   "https://eur-lex.europa.eu/statistics/statistics.html"
+  ]
  },
  "ultimo_completo": "2026-12-12",
  "serie": {
@@ -1497,9 +1499,10 @@
   "11_reati_europa": "a7c0a3942ea57397dfd41ffe8a2586429ef6ef2c592293278d54fbc810c92d97",
   "11_reati_province": "6038c681eaa5e247ea596ce068884ee08aa4389796f63c3f4d9a58d9b8dc9e42",
   "11_sicurezza_bes": "240cc645de4c2ed6c050b9dc731a843a9073787faa5d6656bf534e5a7d3a49c2",
-  "12_voti_camera": "461ef5a607ca9aa34cfacc92426dc70eebd7c9e706e6e56e050ab438f1d73525",
-  "12_voti_camera_gruppi": "f51845c955ed5ed105ae19cb231c8128a5db917ecb5c1ac6e34366ee064a3db8",
-  "12_voti_camera_tipi": "ec35a8b603432a12be336686998a1afcdaebd4d1e125ab56c0de70ca1c2d7faa",
+  "12_voti_camera": "4fc63dd704f9397b727efe27fefe6de4d6498d58cb0dba2e9c79b5db49182c60",
+  "12_voti_camera_buchi": "c7cb0385a82e922297d056a0d4cc82535f84b5051d99c772a411eeae5d4d97f7",
+  "12_voti_camera_gruppi": "ce6469d25b65257c006dec8f3976cbfee2c4d17f411ec54c73ad364c36a566e8",
+  "12_voti_camera_tipi": "6b404b272c3d1c8b6f63d755f8939cdecc42f82ab27df1855cbd66b3cad00904",
   "bm_01_produttivita_ora": "2bac84d82e83f55ca75b724007ffbdcee140ac889da50421498129c8d376b070",
   "bm_02_occupazione_20_64": "4ce184e1a7e6a4b0ae20d4babb71a7c0ed13adf462a5ee18548087f1ba3ffdcd",
   "bm_03_rinnovabili_quota": "8b44f7c171fc65277475bf4ee8325a5ae1b1a3dc7d277fb76efa2adc9525a48a",

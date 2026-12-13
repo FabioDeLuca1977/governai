@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-13T09:35",
+ "generato": "2026-12-13T21:35",
  "schede": {
   "vitalizi-meloni": {
    "stato": "aggiornata",
@@ -88,6 +88,14 @@
    "controllo": "concorda_con_correzioni"
   },
   {
+   "id": "atreju-case-comunita-1400",
+   "titolo": "«Con gli ultimi dati Agenas ci sono oltre 1.400 case di comunità attive»",
+   "data": "2026-12-13",
+   "motivo": "Rassegna Atreju 2026, 12 dicembre: frase di un esponente del governo con un numero verificabile sul rapporto Agenas, attribuita da due testate; lo stesso numero circola con tre significati diversi (programmate, con almeno un servizio, con tutti i servizi)",
+   "aggiorna": false,
+   "controllo": "non_concorda"
+  },
+  {
    "id": "atreju-cedu-onere-prova",
    "titolo": "La sentenza della Corte europea dei diritti dell'uomo «rivoluziona completamente» l'approccio all'immigrazione: la prova spetta a chi chiede protezione",
    "data": "2026-12-10",
@@ -152,6 +160,14 @@
    "controllo": "concorda_con_correzioni"
   },
   {
+   "id": "atreju-pnrr-209-miliardi",
+   "titolo": "«Ho portato all'Italia i 209 miliardi» del PNRR",
+   "data": "2026-12-13",
+   "motivo": "Rassegna Atreju 2026, 12 dicembre: la frase fattuale più ripresa dell'ospite di opposizione, attribuita da quattro testate di dicembre 2026 e verificabile su atti europei; la stessa battuta era già stata detta ad Atreju 2024, qui sono usati solo resoconti del 2026",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
    "id": "atreju-sbarchi-rimpatri",
    "titolo": "«Sbarchi ridotti del 70%, rimpatri quasi raddoppiati»",
    "data": "2026-12-08",
@@ -200,5 +216,5 @@
    "controllo": "concorda_con_correzioni"
   }
  ],
- "richieste": 2
+ "richieste": 1
 }

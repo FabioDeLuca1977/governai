@@ -3,9 +3,8 @@
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
 
-## Richieste delle persone (2)
+## Richieste delle persone (1)
 
-- `notizie/richieste/2026-12-08-atreju-12-dicembre.md`
 - `notizie/richieste/2026-12-08-atreju-13-dicembre.md`
 
 ## Schede da riverificare (4)
@@ -15,11 +14,12 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `tasse-piu-alte`: fonte cambiata, fonti cambiate: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en (scadenza 2027-03-07)
 - `superbonus`: fonte cambiata, fonti cambiate: https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)
 
-## Bozze in attesa di approvazione (17)
+## Bozze in attesa di approvazione (19)
 
 - `atreju-101-miliardi-evasione`: ««101 miliardi frutto della lotta all'evasione» in quattro anni» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-39-miliardi-reddito-cittadinanza`: ««Il reddito di cittadinanza, 39 miliardi»» (2026-12-12, controllo: concorda_con_correzioni)
 - `atreju-albania-800-milioni`: ««In Albania il governo ha buttato 800 milioni di soldi pubblici»» (2026-12-08, controllo: concorda_con_correzioni)
+- `atreju-case-comunita-1400`: ««Con gli ultimi dati Agenas ci sono oltre 1.400 case di comunità attive»» (2026-12-13, controllo: non_concorda)
 - `atreju-cedu-onere-prova`: «La sentenza della Corte europea dei diritti dell'uomo «rivoluziona completamente» l'approccio all'immigrazione: la prova spetta a chi chiede protezione» (2026-12-10, controllo: concorda_con_correzioni)
 - `atreju-crescita-zero-tasse-su`: «Il governo ha portato l'Italia alla crescita zero e la pressione fiscale a livelli record» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-flussi-ingressi-contratti`: «Decreti flussi: solo «una percentuale minima» degli ingressi previsti diventa contratto di lavoro e permesso di soggiorno» (2026-12-10, controllo: concorda)
@@ -28,6 +28,7 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `atreju-interessi-14-miliardi`: «Per l'aumento dei tassi pagheremo 14 miliardi in più di interessi» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-le-pen-debiti-francia`: «Le Pen, il giorno dopo Atreju: «Meloni si è legata all'Europa perché l'Italia ha molti debiti; la Francia no»» (2026-12-11, controllo: concorda_con_correzioni)
 - `atreju-nessun-nuovo-debito`: «Il governo non lascerà un euro di debito creato da noi alle future generazioni» (2026-12-08, controllo: concorda_con_correzioni)
+- `atreju-pnrr-209-miliardi`: ««Ho portato all'Italia i 209 miliardi» del PNRR» (2026-12-13, controllo: concorda_con_correzioni)
 - `atreju-sbarchi-rimpatri`: ««Sbarchi ridotti del 70%, rimpatri quasi raddoppiati»» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-tasse-diminuite`: ««Le tasse le abbiamo diminuite per tutti»: e «una maggiore pressione fiscale non significa un aumento delle tasse»» (2026-12-08, controllo: concorda_con_correzioni)
 - `giovani-svogliati`: «Le nuove generazioni sono svogliate, ed è per questo che l'Italia va così» (2026-12-08, controllo: concorda_con_correzioni)
@@ -37,6 +38,7 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 ## Verificate di recente da altri (possibili candidate, da scegliere per diffusione e rilevanza pubblica)
 
+- 2026-12-13 · Open Fact-checking · Bundestag, il video della bambola AfD accoltellata dalla “parlamentare di sinistra” è IA — https://www.open.online/2026/12/13/bundestag-bambola-afd-video-modificato-ia-fact-check/
 - 2026-12-11 · Open Fact-checking · L’inesistente avvertimento di Xi Jinping a Rutte sul conflitto in Ucraina — https://www.open.online/2026/12/11/xi-jinping-ultimatum-rutte-nato-fact-check/
 - 2026-12-11 · Open Fact-checking · Questo grafico su Zelensky non risulta pubblicato da The Economist — https://www.open.online/2026/12/11/zelensky-19-giorni-ucraina-grafico-economist-fact-check/
 - 2026-12-11 · Open Fact-checking · Il video di Susan Dell “rettiliana” e il naso che si allunga è opera dell’IA — https://www.open.online/2026/12/11/susan-dell-bambina-tira-naso-video-ia-rettiliani-fact-check/
@@ -50,4 +52,3 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - 2026-12-09 · Open Fact-checking · Il falso post Truth di Donald Trump sull’11 settembre — https://www.open.online/2026/12/09/trump-post-file-11-settembre-truth-social-fact-check/
 - 2026-12-04 · Open Fact-checking · La foto della cantante iraniana Parastoo Ahmadi con la schiena frustata è modificata con l’IA — https://www.open.online/2026/12/04/parastoo-ahmadi-foto-schiena-modificata-ia-fact-check/
 - 2026-12-04 · Open Fact-checking · La foto delle donne incatenate è alterata e non riguarda l’Afghanistan — https://www.open.online/2026/12/04/donne-incatenate-afghanistan-foto-iraq-ia-fact-check/
-- 2026-12-04 · Open Fact-checking · Il video del sisma in Kamchatka è generato con l’IA — https://www.open.online/2026/12/04/terremoto-kamchatka-video-ia-fact-check/
