@@ -1,0 +1,176 @@
+id: atreju-case-comunita-1400
+tipo: notizia
+titolo: "«Con gli ultimi dati Agenas ci sono oltre 1.400 case di comunità attive»"
+tema: Salute
+data: "2026-12-13"
+riverifica: "2027-03-13"
+giudizio: in_parte
+in_breve: >-
+  Lo ha detto il ministro della Salute Orazio Schillaci il 12 dicembre 2026 ad Atreju, nel dibattito sulla sanità (lo
+  riportano il Secolo d'Italia e Sardegna Live, con parole un po' diverse). Il numero c'è davvero nell'ultimo rapporto
+  Agenas: al 30 giugno 2026 le case della comunità con almeno un servizio obbligatorio erano 1.470. Ma «attive» qui
+  vuol dire «con almeno un servizio», non «complete»: quelle con tutti i servizi obbligatori erano 1.283, e 332 delle
+  1.802 programmate non avevano ancora nessun servizio. Sono dati dichiarati dalle Regioni, vecchi di oltre cinque
+  mesi, e le differenze tra Regioni sono grandi: dal 98% di case complete in Veneto (100% in Valle d'Aosta, che ne ha
+  solo 4) al 38% in Molise.
+fatti:
+  - testo: "La frase riportata. Secolo d'Italia: «Con gli ultimi dati Agenas ci sono oltre 1.400 case di comunità attive», detta nel dibattito sulla sanità di Atreju (Roma), il 12 dicembre 2026. Sardegna Live, stesso giorno: «oltre 1400 quelle attive e che garantiscono i servizi minimi previsti dal decreto», con l'aggiunta che il lavoro è ancora in corso; la colloca «a margine» del dibattito e non cita Agenas. Anche il Secolo d'Italia, subito dopo la frase tra virgolette, riferisce in forma indiretta la stessa precisazione: non solo edifici, ma strutture dove funzionano i servizi minimi previsti dalla normativa. Le due testate attribuiscono la cifra, la parola «attive» e il richiamo ai servizi minimi alla stessa persona; le parole esatte sono diverse."
+    fonte: "Secolo d'Italia, 12 dicembre 2026; Sardegna Live, 12 dicembre 2026"
+    link: https://www.secoloditalia.it/2026/12/sanita-schillaci-ad-atreju-dopo-18-anni-pronto-il-piano-nazionale-marsilio-non-accettiamo-lezioni-dalla-sinistra/
+  - testo: "Il dato Agenas. Al 30 giugno 2026 le case della comunità programmate sono 1.802 (1.527 finanziate dal PNRR con i contratti di sviluppo e 275 con altri soldi). Quelle con almeno un servizio obbligatorio sono 1.470, l'82%. Quelle con tutti i servizi obbligatori sono 1.283, il 71%: 788 principali («hub») e 495 secondarie («spoke»)."
+    fonte: "Agenas, Report nazionale DM 77/2022, I semestre 2026 (ottavo rapporto, presentato il 25 novembre 2026), paragrafi 1.1 e 1.2, figure 1 e 2, tabelle 1 e 3"
+    link: https://www.agenas.gov.it/images/agenas/report_dm77_2026.pdf
+  - testo: "Che cosa vuol dire «con almeno un servizio». Per Agenas sono le case che hanno almeno uno dei servizi obbligatori del decreto, «indipendentemente dal livello di completezza dell'offerta». «Con tutti i servizi» sono quelle che li hanno tutti. Nel comunicato Agenas chiama «realizzate» le 1.470; il rapporto non usa la parola «attive» per nessuna delle due cifre."
+    fonte: "Agenas, Report nazionale DM 77/2022, I semestre 2026, riquadro «Definizioni» del paragrafo 1.1; scheda di monitoraggio del 25 novembre 2026"
+    link: https://www.agenas.gov.it/images/agenas/Scheda_Monitoraggio_DM77_25nov2026.pdf
+  - testo: "Il conto. 1.470 meno 1.283 fa 187 case aperte ma incomplete; 1.802 meno 1.470 fa 332 case programmate senza alcun servizio obbligatorio. «Oltre 1.400» corrisponde alle case con almeno un servizio. Se si intende «che garantiscono i servizi minimi previsti dal decreto», il numero Agenas è 1.283, non oltre 1.400."
+    fonte: "Calcolo di GovernAI sulla tabella 1 del rapporto Agenas, I semestre 2026"
+    tipo: stima
+  - testo: "Che cosa manca alle 187 incomplete. Solo il 23% ha la presenza medica richiesta e il 31% quella infermieristica; il 61% ha il punto unico di accesso. Quasi tutte hanno invece servizi infermieristici (97%) e assistenza domiciliare (94%)."
+    fonte: "Agenas, Report nazionale DM 77/2022, I semestre 2026, figura 5"
+    link: https://www.agenas.gov.it/images/agenas/report_dm77_2026.pdf
+  - testo: "Lo stesso ministro, tre giorni prima, ha dato le due cifre separate. Rispondendo a un'interrogazione alla Camera, secondo la stampa di settore, ha parlato di 1.470 strutture realizzate e di 1.283 attivate con tutti i servizi obbligatori, e ha detto che non bastano gli edifici: servono medici e infermieri."
+    fonte: "Quotidiano Sanità, 9 dicembre 2026; Sanità Oggi (question time del 9 dicembre 2026)"
+    link: https://www.quotidianosanita.it/governo-e-parlamento/case-della-comunita-schillaci-non-bastano-i-muri-servono-medici-e-infermieri-a-giugno-1-283-strutture-attivate/
+    tipo: verificare
+  - testo: "Sei mesi prima i numeri erano molto più bassi. Al 31 dicembre 2025, su 1.715 case programmate, 781 avevano almeno un servizio attivo (comprese le sedi provvisorie) e 66 avevano tutti i servizi obbligatori con la presenza di medici e infermieri prevista dal decreto. In sei mesi: da 781 a 1.470 e da 66 a 1.283."
+    fonte: "Agenas, Report nazionale DM 77/2022, II semestre 2025 (aprile 2026), pagina 14 e tabella 11; Report I semestre 2026, figura 2"
+    link: https://www.agenas.gov.it/images/Report_Nazionale_DM77_II_semestre_2025_-_080426.pdf
+  - testo: "Come si conta la presenza del medico: qui la serie può non essere omogenea. Il rapporto di dicembre 2025 misura la presenza medica con lo standard del decreto: 24 ore su 24 per 7 giorni nelle case principali, almeno 12 ore per 6 giorni nelle secondarie; le case con quella presenza erano 204. Il rapporto di giugno 2026 dice che la copertura è data dai turni dei medici di famiglia e, di notte, dalla centrale telefonica 116117 con la guardia medica presente in almeno una casa principale per distretto; rinvia alle linee guida del Ministero della Salute del 19 dicembre 2025 per dimostrare l'obiettivo PNRR. Il rapporto non spiega quanta parte del salto da 66 a 1.283 dipenda da servizi nuovi e quanta dal modo di contare."
+    fonte: "Agenas, Report II semestre 2025, pagina 14 e tabella 11; Report I semestre 2026, paragrafo 1.3 e nota 2"
+    link: https://www.agenas.gov.it/images/agenas/report_dm77_2026.pdf
+  - testo: "Chi dichiara i numeri. I risultati sono quanto dichiarato da Regioni e Province autonome al 30 giugno 2026, poi discussi con Agenas in incontri con le singole Regioni. A quella data Regioni e Province erano ancora impegnate nella rendicontazione e nella certificazione degli interventi."
+    fonte: "Agenas, Report nazionale DM 77/2022, I semestre 2026, nota metodologica e conclusioni (punto 2)"
+    link: https://www.agenas.gov.it/images/agenas/report_dm77_2026.pdf
+  - testo: "Le differenze tra Regioni. Case con tutti i servizi obbligatori sul totale programmato: Veneto 100 su 102 (98%), Liguria 32 su 33 (97%), Lombardia 189 su 212 (89%); Emilia-Romagna 86 su 184 (47%), Toscana 74 su 156 (47%), Puglia 67 su 161 (42%), Molise 5 su 13 (38%). In Emilia-Romagna 166 case hanno almeno un servizio ma solo 86 li hanno tutti; in Puglia 93 case programmate non hanno alcun servizio."
+    fonte: "Agenas, Report nazionale DM 77/2022, I semestre 2026, tabella 1; differenze calcolate da GovernAI"
+    link: https://www.agenas.gov.it/images/agenas/report_dm77_2026.pdf
+  - testo: "L'obiettivo europeo. Il PNRR prevedeva all'inizio 1.350 case della comunità; con la revisione del Piano approvata dal Consiglio dell'Unione europea l'8 dicembre 2023 l'obiettivo è sceso ad almeno 1.038. Il Ministero spiega la riduzione con l'aumento dei costi di costruzione (circa il 30%) e dice che le altre strutture si finanziano con altri fondi. L'investimento vale 2 miliardi."
+    fonte: "Ministero della Salute, portale PNRR, pagina dell'investimento «Case della Comunità e presa in carico della persona»"
+    link: https://www.pnrr.salute.gov.it/it/pnrr-pagina/case-della-comunita-e-presa-carico-della-persona/
+  - testo: "Che cosa chiede l'obiettivo (sigla M6C1-3). Non solo edifici: servizi attivati in almeno 1.038 case, secondo le voci obbligatorie del decreto 77 del 2022, entro giugno 2026, con relazioni di esperti indipendenti. Il Ministero lo indica come raggiunto (pagina aggiornata il 17 settembre 2026). Secondo il grafico di Agenas l'obiettivo conta solo le case finanziate dal PNRR, mentre 1.283 e 1.470 comprendono anche le altre."
+    fonte: "Ministero della Salute, portale PNRR, scheda dell'obiettivo M6C1-3; Agenas, Report I semestre 2026, figura 2"
+    link: https://www.pnrr.salute.gov.it/it/pnrr-targetmilestone/m6c1-3/
+  - testo: "Tre mesi prima della scadenza l'obiettivo era ancora aperto. Nella relazione aggiornata al 31 marzo 2026 la Corte dei conti scrive che l'obiettivo sulle case della comunità era «ancora in corso» e che per il Ministero aveva una criticità di livello medio-basso."
+    fonte: "Corte dei conti, Relazione sullo stato di attuazione del PNRR aggiornata al 31 marzo 2026 (Camera, Doc. XIII-bis n. 7, trasmessa il 29 maggio 2026), pagina 266 del file"
+    link: https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf
+  - testo: "Chi decide. Il modello e gli standard sono in un regolamento del Ministero della Salute del 23 maggio 2022 (decreto n. 77, in Gazzetta Ufficiale il 22 giugno 2022), adottato dal governo precedente. I soldi e gli obiettivi vengono dal PNRR; la riduzione dell'obiettivo del 2023 è stata chiesta dall'attuale governo e approvata dal Consiglio dell'Unione europea. A programmare, costruire e far funzionare le case sono le Regioni e le aziende sanitarie. Agenas controlla ogni sei mesi; il Ministero della Salute verifica l'obiettivo europeo."
+    fonte: "Gazzetta Ufficiale n. 144 del 22 giugno 2022, decreto 23 maggio 2022, n. 77; Agenas, Report II semestre 2025, pagina 14"
+    link: https://www.gazzettaufficiale.it/eli/id/2022/06/22/22G00085/sg
+  - testo: "La base è cambiata nel tempo. Le case programmate erano 1.649 a fine 2023, 1.715 a fine 2025 e 1.802 a giugno 2026. Agenas spiega che alcune strutture sono state tolte perché non realizzabili in tempo e altre aggiunte in soprannumero per essere sicuri di raggiungere l'obiettivo europeo. Tra dicembre 2025 e giugno 2026 quelle finanziate dal PNRR passano da 1.404 a 1.527."
+    fonte: "Agenas, Report nazionale DM 77/2022, I semestre 2026, paragrafo 1.1 e figura 1"
+    link: https://www.agenas.gov.it/images/agenas/report_dm77_2026.pdf
+  - testo: "Non tutte sono strutture nuove. Agenas scrive che in molti territori le case della comunità nascono da poliambulatori, presidi già esistenti o ex ospedali riconvertiti e riorganizzati. Il rapporto non dice quante delle 1.470 siano nuove e quante riconvertite."
+    fonte: "Agenas, Report nazionale DM 77/2022, I semestre 2026, seconda parte (interviste a 32 direttori di distretto)"
+    link: https://www.agenas.gov.it/images/agenas/report_dm77_2026.pdf
+  - testo: "La lettura della Fondazione Gimbe sugli stessi dati: gli obiettivi europei sono raggiunti ma la riforma è incompleta; 519 case su 1.802 (il 28,8%) non hanno tutti i servizi; le grandi differenze tra Regioni fanno chiedere se i criteri con cui le Regioni dichiarano attivi i servizi siano gli stessi ovunque."
+    fonte: "L'Espresso, 11 dicembre 2026, sul monitoraggio della Fondazione Gimbe (il comunicato originale di Gimbe non è stato aperto)"
+    link: https://lespresso.it/c/salute/2026/12/11/gimbe-report-riforma-sanita-case-comunita/66403
+    tipo: verificare
+tabella_titolo: "Case della comunità secondo Agenas (Italia)"
+tabella:
+  - ["Data", "Programmate", "Con almeno un servizio obbligatorio", "Con tutti i servizi obbligatori"]
+  - ["31 dicembre 2025", "1.715", "781", "66 (con medici e infermieri secondo lo standard del decreto)"]
+  - ["30 giugno 2026", "1.802", "1.470", "1.283"]
+tabella_fonte: "Agenas, Report nazionale DM 77/2022, II semestre 2025 e I semestre 2026. Dati dichiarati dalle Regioni. Tra i due rapporti cambia il modo di descrivere la presenza medica: le due ultime colonne potrebbero non misurare la stessa cosa."
+manca:
+  - "Che cosa vuol dire «attive». Per Agenas 1.470 sono le case con almeno un servizio obbligatorio, anche uno solo. Quelle con tutti i servizi sono 1.283. Quante abbiano davvero medici e infermieri per le ore previste dal decreto, il rapporto di giugno 2026 non lo dice con una cifra separata."
+  - "La base. Le case programmate sono 1.802: 332 non hanno ancora alcun servizio. E la base è cambiata: strutture tolte, altre aggiunte in soprannumero."
+  - "Una possibile rottura nella serie. Da 66 a 1.283 case «complete» in sei mesi è un salto di quasi venti volte. I due rapporti descrivono in modo diverso la presenza del medico (prima lo standard pieno del decreto, poi turni dei medici di famiglia e centrale 116117 di notte). Prima di leggere il salto come 1.217 case nuove bisogna sapere se si conta la stessa cosa."
+  - "La data. Sono dati al 30 giugno 2026, il giorno della scadenza del PNRR: la frase è di dicembre. Il rapporto successivo non è ancora uscito."
+  - "Chi dichiara. I numeri li dichiarano le Regioni, cioè gli stessi enti che dovevano raggiungere l'obiettivo. Per l'obiettivo europeo servono relazioni di esperti indipendenti: non le abbiamo lette."
+  - "Le differenze tra Regioni: la media nazionale del 71% nasconde il 98% del Veneto e il 38-42% di Molise e Puglia."
+  - "L'obiettivo è stato abbassato nel 2023, da 1.350 a 1.038. Con l'obiettivo originario, 1.283 case complete sarebbero state sotto la soglia; con quello nuovo sono sopra. E l'obiettivo conta solo le case pagate dal PNRR: quante delle 1.283 lo siano, il rapporto non lo dice."
+  - "Strutture nuove o riconvertite: molte case nascono da poliambulatori ed ex ospedali che c'erano già. Per il cittadino conta che cosa trova di nuovo, non la targa."
+  - "Aperta non vuol dire usata. Nessuno dei numeri dice quante persone sono state curate, né se sono diminuiti gli accessi al pronto soccorso. Senza questi dati non si può dire se le case funzionano."
+  - "Nella banca dati di GovernAI (dati/serie) non c'è ancora una serie sulle case della comunità: i numeri di questa scheda sono letti dai due rapporti Agenas, non scaricati da uno script."
+punti_di_vista:
+  - chi: Governo e maggioranza
+    testo: "L'obiettivo europeo è stato raggiunto e superato: in sei mesi le case con tutti i servizi sono passate da poche decine a quasi 1.300. Le strutture ci sono; ora il nuovo contratto dei medici di famiglia serve a portarli dentro. Una riforma così non si completa in pochi mesi."
+  - chi: Opposizioni
+    testo: "Contare come attiva una casa con un solo servizio gonfia il risultato. L'obiettivo è stato raggiunto dopo averlo abbassato da 1.350 a 1.038, e fino a dicembre 2025 le case complete erano 66. Senza assunzioni di medici e infermieri restano edifici."
+  - chi: Fondazione Gimbe e osservatori indipendenti
+    testo: "Raggiungere l'obiettivo del PNRR non garantisce cure continue ai cittadini. Quasi tre case su dieci sono incomplete, mancano soprattutto medici e infermieri, e i criteri con cui le Regioni dichiarano attivi i servizi vanno controllati perché siano uguali dappertutto."
+  - chi: Regioni e aziende sanitarie
+    testo: "Abbiamo costruito e aperto le strutture nei tempi europei. Il personale però si paga con la spesa corrente, che il PNRR non copre, e i medici di famiglia sono liberi professionisti con un contratto nazionale: farli lavorare nelle case dipende anche da regole decise a Roma."
+  - chi: Agenas
+    testo: "Una casa della comunità non si giudica con «accesa o spenta»: i servizi si attivano per gradi e le case hanno livelli diversi di maturità. Il controllo passerà dal contare le strutture al misurare come lavorano."
+valori: [EQU, BEN, FID]
+domande:
+  - "Quando senti «case della comunità attive», chiedi: con almeno un servizio, con tutti i servizi, o con medici e infermieri presenti per le ore previste?"
+  - "Quante erano programmate? E nella tua Regione quante sono complete?"
+  - "Il dato è di quale giorno, e chi lo ha dichiarato: un ente indipendente o chi doveva raggiungere l'obiettivo?"
+  - "L'obiettivo raggiunto è quello di partenza o è stato cambiato lungo la strada?"
+da_verificare:
+  - "Le parole esatte nella registrazione integrale di Radio Radicale (Atreju 2026, 12 dicembre): il sito chiede una verifica anti-robot e non è stato aperto. Le due testate riportano parole diverse: «case di comunità attive» con il riferimento ad Agenas (Secolo d'Italia, che subito dopo riferisce in forma indiretta la precisazione sui servizi minimi previsti dalla normativa) e «attive e che garantiscono i servizi minimi previsti dal decreto» (Sardegna Live, tra virgolette, «a margine» del dibattito). Se la seconda è quella esatta, il numero giusto sarebbe 1.283 e il giudizio andrebbe rivisto in senso più severo."
+  - "L'attribuzione regge su due testate, ma è da rafforzare. Il Secolo d'Italia è il giornale di area del partito che organizza l'evento: vale per l'attribuzione, non per i fatti. Sardegna Live è una testata locale e non indica un'agenzia di origine. Le ricerche del 13 dicembre 2026 non hanno trovato lanci di Ansa, Adnkronos, AGI o Askanews con la frase. Un articolo di Diario del Web sullo stesso tema non si è aperto (errore 403): data e contenuto non verificati, non è tra le fonti."
+  - "Attenzione alle edizioni passate: un articolo di Quotidiano Sanità su Schillaci ad Atreju e le case di comunità (medici di famiglia per 16-18 ore) è del 13 dicembre 2024, non di quest'anno. Non è stato usato."
+  - "Le linee guida del Ministero della Salute del 19 dicembre 2025 per dimostrare l'obiettivo M6C1-3 (citate da Agenas; un atto della Regione Piemonte, visto solo in un risultato di ricerca, le dice trasmesse con nota del 22 dicembre 2025): il testo non è stato trovato. Serve per capire se «presenza medica» a giugno 2026 si conta come a dicembre 2025, cioè se 66 e 1.283 sono confrontabili."
+  - "Quante delle 1.283 case con tutti i servizi hanno la presenza medica e infermieristica dello standard pieno del decreto 77 (24 ore su 24 nelle principali): il rapporto di giugno 2026 non dà la cifra. Chiederla ad Agenas."
+  - "Quante delle 1.283 e delle 1.470 sono finanziate dal PNRR (le sole che contano per l'obiettivo europeo di 1.038) e quante con altri fondi."
+  - "Il giudizio della Commissione europea sull'obiettivo M6C1-3 e sul pagamento dell'ultima rata: non abbiamo aperto alcun atto della Commissione. «Raggiunto» è, per ora, quanto scrive il Ministero della Salute. Anche le relazioni degli esperti indipendenti non sono state lette."
+  - "Il testo della decisione del Consiglio dell'Unione europea dell'8 dicembre 2023 con l'obiettivo ridotto a 1.038 (qui letto solo sul portale PNRR del Ministero) e l'obiettivo originario di 1.350 nell'allegato del 2021."
+  - "La risposta del ministro alla Camera del 9 dicembre 2026 (1.470 realizzate, 1.283 attivate): letta su Quotidiano Sanità e Sanità Oggi; la pagina del Ministero con i question time non si è aperta e il resoconto della Camera non è stato cercato."
+  - "Il comunicato originale della Fondazione Gimbe di dicembre 2026: letto solo attraverso L'Espresso. Il comunicato Gimbe del 31 marzo 2026 (dati di dicembre 2025) è stato invece aperto."
+  - "Gli standard del decreto 77 del 2022 (ore di presenza di medici e infermieri, elenco dei servizi obbligatori): letti come li riporta Agenas nel rapporto di dicembre 2025, non sull'allegato del decreto in Gazzetta Ufficiale, di cui è stata aperta solo la pagina di testata."
+  - "Il Focus dell'Ufficio parlamentare di bilancio su PNRR e sanità (2025) non si è aperto (errore 403): manca la sua valutazione su personale e costi di gestione delle case."
+  - "Quante delle case sono strutture nuove e quante sono poliambulatori o case della salute già esistenti e riclassificati: Agenas lo dice a parole, senza numeri."
+  - "Dati di uso: accessi, pazienti presi in carico, effetto sui pronto soccorso. Non ne abbiamo trovati di ufficiali."
+  - "Una serie ufficiale scaricata con uno script (Agenas, monitoraggio DM 77, dati per Regione dal 2023) da aggiungere a dati/serie: oggi nel progetto non c'è."
+  - "Il prossimo rapporto Agenas (dati al 31 dicembre 2026): al momento della riverifica controllare se le 332 case senza servizi e le 187 incomplete sono diminuite."
+fonti:
+  - [https://www.secoloditalia.it/2026/12/sanita-schillaci-ad-atreju-dopo-18-anni-pronto-il-piano-nazionale-marsilio-non-accettiamo-lezioni-dalla-sinistra/, "Secolo d'Italia, 12 dicembre 2026"]
+  - [https://www.sardegnalive.net/in-italia/sanita-schillaci-ad-atreju-col-nuovo-piano-abbiamo-delineato-una-sanita-piu-moderna-ed-equa-uhe18hya, "Sardegna Live, 12 dicembre 2026"]
+  - [https://www.agenas.gov.it/images/agenas/report_dm77_2026.pdf, "Agenas, Report nazionale DM 77/2022, I semestre 2026 (dati al 30 giugno 2026)"]
+  - [https://www.agenas.gov.it/images/agenas/Scheda_Monitoraggio_DM77_25nov2026.pdf, "Agenas, scheda di monitoraggio del 25 novembre 2026"]
+  - ["https://www.agenas.gov.it/aree-tematiche/comunicazione/primo-piano/2936-la-sanit%C3%A0-territoriale,-dai-dati-ai-servizi-presente-e-futuro-di-case-e-ospedali-della-comunit%C3%A0", "Agenas, pagina di presentazione dell'ottavo rapporto"]
+  - [https://www.agenas.gov.it/images/Report_Nazionale_DM77_II_semestre_2025_-_080426.pdf, "Agenas, Report nazionale DM 77/2022, II semestre 2025 (dati al 31 dicembre 2025)"]
+  - [https://www.pnrr.salute.gov.it/it/pnrr-targetmilestone/m6c1-3/, "Ministero della Salute, portale PNRR, obiettivo M6C1-3"]
+  - [https://www.pnrr.salute.gov.it/it/pnrr-pagina/case-della-comunita-e-presa-carico-della-persona/, "Ministero della Salute, portale PNRR, investimento Case della Comunità"]
+  - [https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf, "Corte dei conti, Relazione sullo stato di attuazione del PNRR al 31 marzo 2026 (Doc. XIII-bis n. 7)"]
+  - [https://www.gazzettaufficiale.it/eli/id/2022/06/22/22G00085/sg, "Gazzetta Ufficiale, decreto 23 maggio 2022, n. 77 (pagina di testata)"]
+  - [https://www.quotidianosanita.it/governo-e-parlamento/case-della-comunita-schillaci-non-bastano-i-muri-servono-medici-e-infermieri-a-giugno-1-283-strutture-attivate/, "Quotidiano Sanità, 9 dicembre 2026"]
+  - [https://sanitaoggi.it/case-della-comunita-schillaci-punta-sui-contratti-per-portare-i-medici-di-famiglia-nei-presidi/, "Sanità Oggi, question time del 9 dicembre 2026"]
+  - [https://lespresso.it/c/salute/2026/12/11/gimbe-report-riforma-sanita-case-comunita/66403, "L'Espresso, 11 dicembre 2026 (monitoraggio Gimbe)"]
+  - [https://gest.gimbe.org/comunicatistampa/cs_monitoraggio_gimbe_riforma_sanita_territoriale.docx, "Fondazione Gimbe, comunicato del 31 marzo 2026 (dati al 31 dicembre 2025)"]
+  - [https://lanotiziagiornale.it/case-della-comunita-pnrr-sanita-servizi-personale/, "La Notizia, sull'ottavo rapporto Agenas"]
+  - [https://pagellapolitica.it/articoli/case-comunita-italia, "Pagella Politica, 15 ottobre 2026"]
+  - [https://www.fnob.it/2026/11/25/case-di-comunita-schillaci-target-europeo-raggiunto-ma-il-divario-regionale-e-inaccettabile/, "Agenbio (sito FNOB), 25 novembre 2026: il ministro sui divari tra Regioni"]
+  - [https://www.quotidianosanita.it/governo-e-parlamento/schillaci-le-case-di-comunit-funzioneranno-solo-con-medici-famiglia-al-lavoro-ore/, "Quotidiano Sanità, 13 dicembre 2024 (edizione passata di Atreju: non usato)"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026, 12 dicembre: frase di un esponente del governo con un numero verificabile sul rapporto Agenas, attribuita da due testate; lo stesso numero circola con tre significati diversi (programmate, con almeno un servizio, con tutti i servizi)"
+richiesta: "notizie/richieste/2026-12-08-atreju-12-dicembre.md"
+controllo:
+  esito: non_concorda
+  note: >-
+    Secondo revisore, 13 dicembre 2026. Aperti tutti i 18 link della bozza: tutti rispondono. I quattro PDF (due rapporti
+    Agenas, scheda Agenas del 25 novembre 2026, relazione della Corte dei conti) e il comunicato Gimbe del 31 marzo 2026
+    sono stati letti dal testo estratto; nel PDF del rapporto Agenas di giugno 2026 il testo della figura 5 esce
+    confuso, e sotto la figura c'è la scritta che i valori sono trascritti dall'immagine di una bozza del rapporto
+    (1 ottobre 2026, versione 2): 23% e 31% tornano con Gimbe (77% e 69% fuori standard) e 97% con la scheda Agenas,
+    61% e 94% li ho ricostruiti solo dall'ordine delle voci. Numeri e date controllati e corrispondenti: 1.802
+    (1.527 + 275), 1.470 (82%), 1.283 (71%; 788 + 495), 187, 332, tabella regionale, serie 1.649 / 1.715 / 1.802 e
+    1.404 / 1.527, 781 / 204 / 66 al 31 dicembre 2025, standard orari, linee guida del 19 dicembre 2025, 1.350 e
+    1.038, 8 dicembre 2023, 2 miliardi, pagina M6C1-3 aggiornata il 17 settembre 2026, Corte dei conti pagina 266,
+    Gazzetta n. 144 del 22 giugno 2022, 519 e 28,8%. Attribuzione: regge su due testate del 12 dicembre 2026 (Secolo
+    d'Italia, ore 13:58, articolo firmato; Sardegna Live, senza agenzia indicata); i due testi parlano del nuovo Piano
+    sanitario nazionale e dei dati 2026, quindi non vengono da edizioni passate (l'articolo del 2024 è distinto e non
+    usato). Il nome può restare; una ricerca del 13 dicembre non ha trovato una terza testata. Nessuna citazione
+    supera le 15 parole; fonti di stampa segnate «verificare»; cinque punti di vista; chi decide è indicato.
+    Correzioni fatte: (1) fatto 1 e prima voce di «da verificare»: la bozza diceva che solo Sardegna Live lega le
+    «oltre 1.400» ai servizi minimi; anche il Secolo d'Italia, subito dopo la citazione, riferisce in forma indiretta
+    che si tratta di strutture dove funzionano i servizi minimi previsti dalla normativa; (2) «in breve»: il Veneto
+    (98%) non è il massimo, la Valle d'Aosta è al 100% con 4 case su 4; (3) Corte dei conti: scrive «criticità di
+    livello medio/basso», non «rischio»; (4) fonte del fatto 2: i numeri di hub e spoke sono nel paragrafo 1.2 e
+    nella tabella 3. Perché non concordo con «in_parte»: la bozza stessa scrive che, se la frase lega le oltre 1.400
+    ai servizi minimi previsti dal decreto, il numero giusto è 1.283 e il giudizio va rivisto in senso più severo.
+    Quella condizione risulta da tutte e due le testate, non da una sola. Così la frase presenta 1.470 case come
+    strutture che garantiscono i servizi del decreto, mentre per Agenas 187 di queste non li hanno tutti (solo il
+    23% ha la presenza medica richiesta): un numero vero che porta a una conclusione sbagliata, cioè «fuorviante»
+    più che «in_parte». Il giudizio non è stato cambiato: decide chi approva. Restano aperti: la registrazione
+    integrale non è stata ascoltata e nel Secolo la precisazione è in forma indiretta; «servizi minimi» non è una
+    categoria di Agenas; la frase «riduzione chiesta dall'attuale governo» (fatto «Chi decide») non è nelle fonti
+    citate per quel fatto, la pagina del Ministero dice solo che l'ha approvata il Consiglio dell'Unione europea;
+    le linee guida del 19 dicembre 2025 sono citate già nel rapporto di dicembre 2025, quindi da sole non provano
+    un cambio di conteggio tra i due rapporti.
