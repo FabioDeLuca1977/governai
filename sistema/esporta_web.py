@@ -8,6 +8,7 @@ Uso:  python esporta_web.py
 from __future__ import annotations
 
 import csv
+import itertools
 import json
 import re
 import subprocess
@@ -556,6 +557,60 @@ def promesse_voti() -> dict:
     return {"testi": dati["testi"], "programmi": programmi}
 
 
+ESITI_MANTENUTE = ["Fatta", "Fatta in parte", "Avviata", "Fermata", "Non fatta"]
+
+
+def combina_mantenute(parti: list[str]) -> str:
+    """Sezione 3 di temi/mantenute_regola.md: esito complessivo di una promessa con più parti, tutte con un esito certo."""
+    if len(set(parti)) == 1:
+        return parti[0]
+    if {"Fatta", "Fatta in parte"} & set(parti):
+        return "Fatta in parte"
+    return "Avviata" if "Avviata" in parti else "Fermata"
+
+
+def promesse_mantenute() -> dict:
+    """Che cosa è stato realizzato delle dieci promesse del governo in carica (temi/mantenute_regola.md, temi/mantenute_esiti.yaml)."""
+    t, f = RADICE / "temi", RADICE / "dati" / "serie" / "14_indicatori.csv"
+    if not (t / "mantenute_esiti.yaml").exists() or not f.exists():
+        return {}
+    d = yaml.safe_load(leggi(t / "mantenute_esiti.yaml"))
+    prog = next(x for x in yaml.safe_load(leggi(t / "promesse_scelte.yaml"))["programmi"] if x["id"] == "centrodestra")
+    scelte = {p["tema"]: p for p in prog["promesse"]}
+    s = pd.read_csv(f, keep_default_na=False)
+
+    def valori(q: dict) -> dict:
+        x = s[s.serie == q["serie"]]
+        it = x[x.geo == "IT"].sort_values("anno")
+        base = it[it.anno <= 2022].iloc[-1]
+        ultimo = it.iloc[-1]
+        prec = it[it.anno <= 2019]
+        prec = prec.iloc[-1] if len(prec) and prec.iloc[-1].anno < base.anno else None
+        cella = lambda r: None if r is None else {"anno": int(r.anno), "v": float(r.valore), "flag": r["flag"]}
+        out = {"nome": q["nome"], "unita": q["unita"], "scolastico": q.get("scolastico", False), "prec": cella(prec), "base": cella(base), "ultimo": cella(ultimo),
+               "fonte": ultimo.fonte, "url": ultimo.url}
+        if q.get("confronto"):
+            u = x[x.geo == q["confronto"]].set_index("anno")
+            out["ue_nome"] = {"UE": "Media dell'Unione europea", "UE22": "Media di 22 Paesi dell'Unione europea"}[q["confronto"]]
+            out["ue"] = {a: cella(u.reset_index()[lambda z: z.anno == out[a]["anno"]].iloc[0]) for a in ("base", "ultimo")}
+        return out
+
+    promesse = []
+    for p in d["promesse"]:
+        parti = []
+        for q in p["parti"]:
+            a, b = q["letture"]
+            assert {a, b} <= set(ESITI_MANTENUTE) | {"Non si può dire"}, f"esito sconosciuto: {p['tema']}"
+            parti.append({**q, "esito": a if a == b else "Non si può dire"})
+        # una parte incerta può valere qualunque esito: il complessivo è certo solo se non dipende da quella parte
+        casi = {combina_mantenute(list(c)) for c in itertools.product(*[ESITI_MANTENUTE if q["esito"] == "Non si può dire" else [q["esito"]] for q in parti])}
+        v = scelte[p["tema"]]
+        promesse.append({**p, "frase": v["frase"], "pagina": v["pagina"], "parti": parti, "esito": casi.pop() if len(casi) == 1 else "Non si può dire",
+                         "atti": [{**x, "data": str(x["data"])} for x in p["atti"]], "indicatori": [valori(q) for q in p["indicatori"]]})
+    assert [p["tema"] for p in promesse] == list(scelte), "le promesse non sono le dieci scelte"
+    return {"testi": d["testi"], "controllo": str(d["controllo"]), "governo": d["governo"], "link": prog["fonti"][0]["indirizzo"], "promesse": promesse}
+
+
 def voti_camera() -> dict:
     """Voti finali e fiducie alla Camera, per gruppo (dati/script/12_voti_camera.py, testi in temi/voti.yaml)."""
     d = RADICE / "dati" / "serie"
@@ -901,6 +956,7 @@ def main() -> int:
         "sicurezza": sicurezza(),
         "voti_camera": voti_camera(),
         "promesse": promesse_voti(),
+        "mantenute": promesse_mantenute(),
         "trappole": [{k: t.get(k) for k in ("id", "titolo", "domanda", "rischio", "controllo", "dove")}
                      for t in trappole.leggi_regole()["trappole"]],
         "governi": governi(),

@@ -121,6 +121,7 @@
       if (b === "storia") return ["storia/decisioni_1977_2026.csv", "storia/periodi.yaml"];
       if (b === "governi" || b === "verifica") return ["storia/governi_confronto.csv", "storia/legislature_confronto.csv", "storia/punti_di_vista.csv", "storia/punti_di_vista_ambiti.csv"];
       if (b === "voti") return ["dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/12_voti_camera_tipi.csv", "dati/serie/12_voti_camera_buchi.csv"];
+      if (b === "mantenute") return ["temi/mantenute_regola.md", "temi/mantenute_esiti.yaml", "dati/serie/14_indicatori.csv", "dati/serie/14_gas_concessioni.csv"];
       if (b === "promesse") return ["temi/promesse_regola.md", "temi/promesse_scelte.yaml", "temi/promesse_esiti.yaml", "dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/13_proposte_camera.csv"];
       if (b === "sicurezza") return ["sicurezza_bes", "reati_denunciati_it", "reati_europa", "omicidi_vittime_it", "omicidi_dal_1993_it", "reati_province", "quota_denunce"].map((n) => `dati/serie/11_${n}.csv`);
       if (b === "fonti") return ["sistema/stato/fonti.json", "sistema/stato/ultima_sentinella.json"];
@@ -1764,6 +1765,51 @@
       <p class="nota">Fonti: ${ext("https://dait.interno.gov.it/elezioni/trasparenza/elezioni-politiche-2022", "Ministero dell'Interno, programmi depositati")}; ${ext("https://dati.camera.it/", "Camera dei deputati")}; ${ext("https://www.normattiva.it/", "Normattiva")}. Tutti i voti: <a href="#/dati/voti">Voti alla Camera</a>.</p>`;
   }
 
+  // ---------- Promesse mantenute (temi/mantenute_esiti.yaml; esiti calcolati da sistema/esporta_web.py con temi/mantenute_regola.md) ----------
+  const PM = D.mantenute || {};
+  const PM_ESITI = { "Fatta": ["favorevole", "circle-check", "Fatta"], "Fatta in parte": ["", "circle-dot", "Fatta in parte"], "Avviata": ["", "clock", "Avviata"], "Fermata": ["", "ban", "Fermata"], "Non fatta": ["", "circle-dashed", "Non fatta"], "Non si può dire": ["", "circle-help", "Non si può dire"] };
+  const pmNum = (c, i) => { const d = Math.abs(c.v) >= 1000 ? 0 : i.unita === "miliardi di euro" ? 2 : 1; return c.v.toLocaleString("it-IT", { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: "always" }) + (i.unita === "%" ? "%" : ""); };
+  const pmAnno = (c, i) => (i.scolastico ? `${c.anno}/${String(c.anno + 1).slice(2)}` : c.anno) + (c.flag.includes("p") ? ", provvisorio" : "");
+  function pmDato(i) {
+    const voci = [["prec", "Prima"], ["base", i.base.anno === 2022 ? "Nel 2022" : "Ultimo dato prima del governo"], ["ultimo", "Ultimo dato"]].filter(([k]) => i[k]);
+    const ue = i.ue ? `<p class="nota">${esc(i.ue_nome)}: ${pmNum(i.ue.base, i)} nel ${i.ue.base.anno}, ${pmNum(i.ue.ultimo, i)} nel ${i.ue.ultimo.anno}.</p>` : "";
+    return `<li><p><strong>${esc(i.nome)}</strong>${["%", "posti", "nati", "minori"].includes(i.unita) ? "" : ` <span class="nota">(${esc(i.unita)})</span>`}</p>
+      <dl class="pm-num">${voci.map(([k, n]) => `<div><dt>${n}<span>${k === "base" && i.base.anno === 2022 ? "" : pmAnno(i[k], i)}</span></dt><dd>${pmNum(i[k], i)}</dd></div>`).join("")}</dl>${ue}<p class="nota">Fonte: ${esc(i.fonte)}.</p></li>`;
+  }
+  function pmParte(p, sola) {
+    const diversi = p.letture[0] !== p.letture[1];
+    return `<div class="pm-parte">${sola ? "" : `<h4>${esc(p.nome)}</h4><p>${chip(PM_ESITI[p.esito])}</p>`}<p>${esc(p.motivo)}</p>
+      ${diversi ? `<ul>${[0, 1].map((n) => `<li><strong>${n ? "Secondo" : "Primo"} lettore: ${esc(p.letture[n])}.</strong> ${esc(n ? p.lettura_b : p.lettura_a)}</li>`).join("")}</ul>` : ""}
+      ${p.prima ? `<p><strong>Che cosa c'era già.</strong> ${esc(p.prima)}</p>` : ""}${p.contro ? `<p><strong>Perché si può non essere d'accordo.</strong> ${esc(p.contro)}</p>` : ""}</div>`;
+  }
+  function pmVoce(p, n) {
+    const sola = p.parti.length === 1, incerte = p.parti.some((q) => q.esito === "Non si può dire");
+    const perche = p.fermata_da ? `Fermata ${p.fermata_da}.` : p.esito === "Non si può dire" ? "I due lettori non concordano su una parte, e l'esito complessivo dipende da quella." : incerte ? "Su una parte i lettori non concordano, ma l'esito complessivo non cambia." : "";
+    const soldi = p.soldi.length ? `<ul class="pv-leggi">${p.soldi.map((s) => `<li><p><strong>Soldi ${esc(s.tipo)}.</strong> ${esc(s.testo)}.</p><p class="nota">${ext(s.url, esc(s.fonte))}</p></li>`).join("")}</ul>` : "";
+    const numeri = p.indicatori.length ? `<ul class="pv-leggi">${p.indicatori.map(pmDato).join("")}</ul>` : "";
+    return `<li class="card" id="pm-${n + 1}"><p class="etichetta">${esc(p.tema)}</p><h3>«${esc(pvFrase(p.frase))}»</h3>
+      <p class="nota">${ext(`${PM.link}#page=${p.pagina}`, `Programma 2022, pagina ${p.pagina}`)}</p>
+      <div class="pv-esito">${chip(PM_ESITI[p.esito])}${perche ? `<p>${esc(perche)}</p>` : ""}</div>
+      ${p.parti.map((q) => pmParte(q, sola)).join("")}
+      ${soldi || numeri || p.nota_dati ? `<details class="tx-dettaglio"><summary>${soldi ? (numeri || p.nota_dati ? "I soldi e i numeri" : "I soldi") : "I numeri"}</summary>${soldi}${numeri}${p.nota_dati ? `<p>${esc(p.nota_dati)}</p>` : ""}${numeri ? `<p class="nota">${esc(PM.testi.dopo)}</p>` : ""}</details>` : ""}
+      <details class="tx-dettaglio"><summary>Gli atti e le fonti</summary><ul class="pv-leggi">${p.atti.map((a) => `<li><p><strong>${esc(a.nome)}.</strong> ${esc(a.cosa)}.</p><p class="nota">${dataBreve(a.data)}. ${ext(a.url, "Apri la fonte")}</p></li>`).join("")}${p.controlli.map((c) => `<li><p class="nota">${ext(c.url, esc(c.nome))}</p></li>`).join("")}</ul></details>
+      ${p.manca ? `<p class="nota"><strong>Che cosa manca.</strong> ${esc(p.manca)}</p>` : ""}</li>`;
+  }
+  function mantenuteVista() {
+    if (!PM.promesse) return `${schedeDati("mantenute")}${vuoto("Promesse mantenute non ancora disponibili.")}`;
+    const T = PM.testi;
+    return `${schedeDati("mantenute")}
+      <p class="risposta">${esc(T.intro)}</p>
+      <div class="avviso"><div class="avviso-titolo">${icona("info")}Da sapere prima</div><p>${esc(T.finora)} Ultimo controllo: ${dataBreve(PM.controllo)}.</p></div>
+      <section class="blocco"><h2>In breve</h2><ul class="pm-breve">${PM.promesse.map((p, n) => `<li><button type="button" data-pm="${n + 1}">${esc(p.tema)}</button>${chip(PM_ESITI[p.esito])}</li>`).join("")}</ul></section>
+      <section class="blocco"><h2>Una promessa alla volta</h2><ul class="vc-elenco">${PM.promesse.map(pmVoce).join("")}</ul></section>
+      <section class="card blocco"><h2>Che cosa vogliono dire gli esiti</h2><dl class="pv-legenda">${Object.keys(PM_ESITI).map((k) => `<dt>${chip(PM_ESITI[k])}</dt><dd>${esc(T.esiti[k])}</dd>`).join("")}</dl></section>
+      <div class="avviso"><div class="avviso-titolo">${icona("info")}Non è una pagella</div><p>${esc(T.non_pagella)}</p></div>
+      <section class="blocco"><h2>Come abbiamo controllato</h2><p>${esc(T.lettori)} ${ext(repo + "/blob/main/temi/mantenute_regola.md", "Leggi la regola")}</p>
+        <details class="tx-dettaglio"><summary>I limiti di questo controllo</summary><ul>${T.limiti.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details></section>
+      <p class="nota">Come hanno votato i partiti sulle loro promesse: <a href="#/dati/promesse">Promesse e voti</a>.</p>`;
+  }
+
   // ---------- Governi a confronto (storia/governi_confronto.csv) ----------
   const GV = D.governi || { righe: [] };
   const AMBITI_GV = [["conti", "Conti pubblici"], ["crescita", "Crescita"], ["lavoro", "Lavoro"], ["qualità del lavoro", "Qualità del lavoro"], ["prezzi e mercati", "Prezzi e mercati"], ["società", "Società"]];
@@ -2556,7 +2602,7 @@
 
   // ---------- Dati ----------
   const GRUPPI = [["Prezzi e conti pubblici", ["inflazione", "debito_trimestrale", "debito_annuo", "deficit_annuo", "interessi", "spread", "rendimento_btp"]], ["Lavoro e giovani", ["disoccupazione", "disoccupazione_giovani", "neet"]], ["Crescita", ["pil_trimestrale", "produzione_industriale", "fiducia_consumatori"]], ["Società", ["fecondita"]]];
-  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["voti", "Voti alla Camera", "#/dati/voti"], ["promesse", "Promesse e voti", "#/dati/promesse"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
+  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["voti", "Voti alla Camera", "#/dati/voti"], ["promesse", "Promesse e voti", "#/dati/promesse"], ["mantenute", "Promesse mantenute?", "#/dati/mantenute"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
   function datiVista() {
     const ok = (D.indicatori || []).filter((i) => i.stato === "ok");
     const salgono = ALLERTE.map((r) => nomeInd(r.ind).split(" (")[0].toLowerCase()).filter((x, i, a) => x && a.indexOf(x) === i);
@@ -3462,6 +3508,7 @@
       else if (b === "governi") { html = governiVista(params); titolo = "Governi a confronto"; }
       else if (b === "sicurezza") { html = sicurezzaVista(params); titolo = "Reati e sicurezza"; }
       else if (b === "voti") { html = votiVista(params); titolo = "Voti alla Camera"; }
+      else if (b === "mantenute") { html = mantenuteVista(); titolo = "Promesse mantenute?"; }
       else if (b === "promesse") { html = promesseVista(params); titolo = "Promesse e voti"; }
       else if (b === "verifica") { html = verificaVista(params); titolo = "Verifica un confronto"; }
       else if (b === "fonti") { html = fontiVista(params); titolo = "Stato delle fonti"; }
@@ -3510,6 +3557,7 @@
     if ($("#vf-per")) montaVerifica();
     if ($("#pv-lista")) montaPV();
     if ($("#tx-citta")) $("#tx-citta").addEventListener("change", (e) => { location.hash = txLink({ c: e.target.value }); });
+    document.querySelectorAll("[data-pm]").forEach((b) => b.addEventListener("click", () => { const v = $("#pm-" + b.dataset.pm), h = v.querySelector("h3"); h.tabIndex = -1; v.scrollIntoView({ block: "start" }); h.focus({ preventScroll: true }); }));
     if ($("#pv-tema")) $("#pv-tema").addEventListener("change", (e) => { location.hash = "#/dati/promesse" + (e.target.value ? "?tema=" + e.target.value : ""); });
     if ($("#gv-sel")) $("#gv-sel").addEventListener("change", (e) => { const q = new URLSearchParams(location.hash.split("?")[1] || ""); q.set("g", e.target.value); location.hash = "#/dati/governi?" + q.toString(); });
     if ($("#classifica")) { $$("input[type=range]", main).forEach((el) => el.addEventListener("input", aggiornaClassifica)); aggiornaClassifica(); }

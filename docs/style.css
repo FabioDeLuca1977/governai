@@ -1453,3 +1453,9 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .pv-leggi li{ border-top:1px solid var(--c-bordo); padding-top:10px; }
 .pv-leggi h4{ margin:0 0 4px; } .pv-leggi p{ margin:0 0 4px; }
 .pv-legenda{ display:grid; gap:6px; margin:0; } .pv-legenda dd{ margin:0 0 10px; }
+.pm-breve{ list-style:none; margin:0; padding:0; } .pm-breve li{ display:flex; flex-wrap:wrap; gap:4px 12px; align-items:center; justify-content:space-between; border-top:1px solid var(--c-bordo); padding:8px 0; }
+.pm-breve li:first-child{ border-top:0; }
+.pm-breve button{ min-height:44px; padding:0; background:none; border:0; font:inherit; color:var(--c-accento); text-decoration:underline; text-align:left; cursor:pointer; }
+.pm-parte{ margin:14px 0 0; } .pm-parte h4{ margin:0 0 4px; } .pm-parte p{ margin:0 0 8px; } .pm-parte + .pm-parte{ border-top:1px solid var(--c-bordo); padding-top:12px; }
+.pm-num{ display:flex; flex-wrap:wrap; gap:8px 24px; margin:6px 0; } .pm-num dt{ font-size:13px; color:var(--c-testo-2); } .pm-num dt span{ display:block; } .pm-num dd{ margin:0; font-weight:700; font-size:18px; }
+[id^="pm-"]{ scroll-margin-top:80px; }

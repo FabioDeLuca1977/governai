@@ -1,0 +1,234 @@
+# Promesse mantenute: esiti delle due letture, atti, soldi e dati. La regola è in temi/mantenute_regola.md.
+# `letture`: esito dato dal lettore A e dal lettore B a ogni parte. L'esito della parte e quello complessivo si calcolano in
+# sistema/esporta_web.py con le sezioni 3 e 6 della regola. I testi sono stati controllati sugli atti dopo le due letture.
+# `indicatori`: serie di dati/serie/14_indicatori.csv, aggiornata da dati/script/14_promesse_mantenute.py.
+controllo: 2026-12-14
+governo: "Governo in carica dal 22 ottobre 2022"
+testi:
+  intro: "Abbiamo preso dieci promesse del programma comune del centrodestra del 2022, una per tema. Per ognuna guardiamo che cosa esiste davvero oggi: leggi in vigore, soldi, servizi, opere."
+  finora: "La legislatura non è finita: ogni esito vale «finora». La prova per ogni promessa è stata scritta e pubblicata prima di raccogliere i dati."
+  non_pagella: "Non diamo percentuali, punteggi o classifiche. Dieci promesse non riassumono un programma. La pagina non dice nemmeno se una promessa era giusta: una realizzata può avere effetti buoni o cattivi."
+  dopo: "Se un numero cambia dopo una legge, non vuol dire che sia merito o colpa della legge."
+  lettori: "Due assistenti AI hanno applicato la regola senza vedere il lavoro dell'altro. Se non concordano, l'esito è «Non si può dire» e mostriamo tutte e due le letture. Poi abbiamo controllato gli atti citati."
+  esiti:
+    Fatta: "Tutte le parti sono in vigore e già utilizzabili."
+    Fatta in parte: "Una parte c'è, ma ne manca un'altra, oppure vale solo per alcuni o per un periodo limitato."
+    Avviata: "C'è un atto approvato o ci sono soldi, ma nessuna parte è ancora utilizzabile."
+    Fermata: "Il tentativo c'è stato e si è chiuso, per esempio con un referendum."
+    Non fatta: "Nessun atto in vigore e nessun soldo per quella promessa."
+    Non si può dire: "Mancano dati ufficiali, oppure i due lettori non concordano."
+  limiti:
+    - "Abbiamo cercato negli atti principali, non in tutte le norme dal 2022. Un atto minore può esserci sfuggito."
+    - "Spesso sono pubblici i soldi stanziati, ma non quelli spesi. Dove manca il dato, lo scriviamo."
+    - "Le promesse sono state scelte una per tema con una regola fissa: altre promesse possono avere esiti diversi."
+    - "I due lettori sono assistenti AI dello stesso tipo: possono fare lo stesso errore. Per questo ci sono le fonti."
+promesse:
+  - tema: "Lavoro e salari"
+    parti:
+      - nome: "Taglio per i lavoratori"
+        letture: ["Fatta", "Fatta"]
+        motivo: "Dal 2025 il taglio non ha una scadenza. Fino a 20.000 euro di reddito c'è una somma non tassata; tra 20.000 e 40.000 euro una detrazione in più. Secondo l'Ufficio parlamentare di bilancio ogni misura riguarda circa 9 milioni di persone: insieme sono la maggior parte dei dipendenti."
+        prima: "Nel 2022 c'era già un taglio dei contributi dei lavoratori, ma a tempo."
+        contro: "Con un salario medio il peso di tasse e contributi è quasi uguale al 2022, perché il nuovo taglio ha preso il posto di quelli a tempo. Con un salario più basso è sceso un po'. Nel passaggio dal 2024 al 2025 l'Istat stima che 6,3 milioni di famiglie ci guadagnano e 7,1 milioni ci perdono."
+      - nome: "Taglio per le imprese"
+        letture: ["Fatta in parte", "Fatta in parte"]
+        motivo: "Non c'è un taglio per tutte le imprese. C'è uno sconto sui contributi per le imprese piccole e medie del Mezzogiorno, che cala ogni anno e finisce nel 2029. Altri sconti valgono solo per certe assunzioni."
+        prima: "Nel 2022 c'era già uno sconto del 30% per le imprese del Sud di ogni dimensione, più ampio di quello di oggi."
+        contro: "Si può sostenere «Non fatta»: la prova chiede un taglio per le imprese in generale, e non c'è."
+    atti:
+      - {nome: "Legge 207/2024, art. 1, commi 4-9", data: 2024-12-30, cosa: "Somma non tassata e detrazione per i lavoratori dipendenti", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207~art1"}
+      - {nome: "Legge 207/2024, art. 1, commi 404 e 406-412", data: 2024-12-30, cosa: "Chiude il vecchio sconto per il Sud e crea quello nuovo per le imprese piccole e medie", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207~art1"}
+      - {nome: "Decreto-legge 62/2026, artt. 1-4", data: 2026-04-30, cosa: "Sconti sui contributi per alcune assunzioni del 2026", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-30;62"}
+    soldi:
+      - {tipo: "stanziati", testo: "Lavoratori: circa 12,9 miliardi l'anno di minori entrate previste (2025-2027)", fonte: "Ufficio parlamentare di bilancio, Focus 2/2025", url: "https://www.upbilancio.it/wp-content/uploads/2025/02/Focus-2_2025-LB.pdf"}
+      - {tipo: "stanziati", testo: "Imprese del Sud: 1.632 milioni nel 2025 e 1.517 nel 2026", fonte: "Legge 207/2024, art. 1, comma 422", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207~art1"}
+    indicatori:
+      - {serie: cuneo_salario_medio, nome: "Tasse e contributi sul lavoro, persona sola con salario medio", unita: "%", confronto: UE22}
+      - {serie: cuneo_salario_basso, nome: "Lo stesso, con un salario più basso (67% della media)", unita: "%", confronto: UE22}
+    controlli:
+      - {nome: "Istat, La redistribuzione del reddito in Italia, anno 2025", url: "https://www.istat.it/comunicato-stampa/la-redistribuzione-del-reddito-in-italia-anno-2025/"}
+    manca: "Quante imprese usano gli sconti."
+  - tema: "Tasse"
+    parti:
+      - nome: "Abolire i micro tributi"
+        letture: ["Fatta in parte", "Fatta in parte"]
+        motivo: "Dal 2025 i tributi speciali catastali non esistono più come tassa a sé: sono stati uniti alle tasse ipotecarie. Non abbiamo trovato altri piccoli tributi statali aboliti del tutto. La regola conta le unioni come «in parte»."
+        prima: ""
+        contro: "Si può sostenere «Non fatta»: unire due tributi non è abolirli, e chi usa quel servizio di solito continua a pagare. Il superbollo, citato nella legge delega, c'è ancora."
+    atti:
+      - {nome: "Decreto legislativo 139/2024", data: 2024-09-18, cosa: "Unisce tributi catastali e tasse ipotecarie dal 1° gennaio 2025", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-18;139"}
+      - {nome: "Legge 111/2023, art. 10", data: 2023-08-09, cosa: "Delega fiscale: permette di cancellare o unire tributi minori. Da sola non cancella nulla", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-08-09;111~art10"}
+    soldi: []
+    indicatori: []
+    controlli: []
+    manca: "Un elenco ufficiale dei tributi cancellati e il gettito del tributo unito."
+  - tema: "Sanità"
+    parti:
+      - nome: "Più prestazioni senza ticket"
+        letture: ["Fatta", "Fatta"]
+        motivo: "Dal 30 ottobre 2026 altre malattie danno diritto all'esenzione. Tra le croniche: la fibromialgia molto severa, uno stadio grave di idrosadenite suppurativa e una malattia dei polmoni da micobatteri. Si aggiungono alcune malattie rare. La norma vale in tutta Italia e non ha scadenza."
+        prima: "L'elenco delle esenzioni esisteva già dal 2017. Anche i primi fondi per aggiornarlo erano in una legge del 2021."
+        contro: "Si può sostenere «Fatta in parte»: le nuove esenzioni riguardano soprattutto forme gravi e sono partite da poche settimane. Abbiamo trovato conferme dell'avvio solo per due Regioni, Lombardia e Marche."
+    atti:
+      - {nome: "Decreto del Presidente del Consiglio 7 agosto 2026", data: 2026-08-07, cosa: "Aggiorna le cure garantite a tutti e l'elenco delle malattie croniche esenti", url: "https://www.gazzettaufficiale.it/eli/id/2026/09/30/26A05138/sg"}
+      - {nome: "Decreto del Ministero della salute 3 agosto 2026", data: 2026-08-03, cosa: "Aggiorna l'elenco delle malattie rare esenti", url: "https://www.gazzettaufficiale.it/eli/id/2026/09/30/26A05137/sg"}
+    soldi:
+      - {tipo: "stanziati", testo: "149,5 milioni l'anno per tutte le novità del decreto del 7 agosto, non solo per i ticket", fonte: "Decreto 7 agosto 2026, art. 7", url: "https://www.gazzettaufficiale.it/eli/id/2026/09/30/26A05138/sg"}
+    indicatori:
+      - {serie: ticket_mld_reali, nome: "Ticket pagati per farmaci e visite, al netto dell'inflazione", unita: "miliardi di euro"}
+    nota_dati: "I ticket del 2025 sono stati pagati prima delle nuove esenzioni e il dato è ancora in verifica. Possono salire anche perché si fanno più visite."
+    controlli: []
+    manca: "Quante persone hanno ottenuto la nuova esenzione."
+  - tema: "Scuola e università"
+    parti:
+      - nome: "Buono scuola"
+        letture: ["Fatta in parte", "Fatta in parte"]
+        motivo: "Nel 2026 c'è un contributo fino a 1.500 euro per chi frequenta una scuola paritaria e ha un ISEE fino a 30.000 euro. Vale solo per le medie e i primi due anni delle superiori, e la legge lo prevede solo per il 2026."
+        prima: "C'erano contributi dello Stato dati direttamente alle scuole paritarie. Non abbiamo trovato un buono nazionale per le famiglie."
+        contro: "Si può sostenere «Avviata»: l'elenco dei beneficiari è approvato, ma non abbiamo trovato la prova che i soldi siano già arrivati alle famiglie."
+    atti:
+      - {nome: "Legge 199/2025, art. 1, comma 519", data: 2025-12-30, cosa: "Crea il contributo per il 2026", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1"}
+      - {nome: "Decreto 2439/2026 del Ministero dell'istruzione", data: 2026-10-26, cosa: "Approva l'elenco dei beneficiari: 14.012 studenti", url: "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2439-del-26-ottobre-2026"}
+    soldi:
+      - {tipo: "stanziati", testo: "20 milioni per il 2026, di cui 19,7 assegnati con l'elenco", fonte: "Legge 199/2025 e nostro conteggio sull'elenco ufficiale", url: "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2439-del-26-ottobre-2026"}
+    indicatori: []
+    controlli: []
+    manca: "I soldi già versati alle famiglie. La proroga al 2027 è solo in un disegno di legge, quindi non conta."
+  - tema: "Giustizia e sicurezza"
+    fermata_da: "dagli elettori, con il referendum"
+    parti:
+      - nome: "Separazione delle carriere"
+        letture: ["Fermata", "Fermata"]
+        motivo: "Il Parlamento ha approvato la riforma della Costituzione, ma gli elettori l'hanno respinta nel referendum del 22 e 23 marzo 2026. Il No ha avuto il 53,2% dei voti validi. Il testo non è mai entrato in vigore."
+        prima: "Una legge di giugno 2022, precedente a questo governo, aveva già limitato i passaggi tra giudice e pubblico ministero."
+        contro: ""
+      - nome: "Riforma del CSM"
+        letture: ["Fermata", "Fermata"]
+        motivo: "La riforma del Consiglio superiore della magistratura era nello stesso testo, quindi è stata respinta con lo stesso voto."
+        prima: "La stessa legge di giugno 2022 aveva già cambiato alcune regole sul CSM."
+        contro: "Alcune regole sul CSM sono cambiate con i decreti che attuano la legge del 2022. Ma quella legge è del governo precedente e non è la riforma promessa."
+    atti:
+      - {nome: "Legge costituzionale in Gazzetta Ufficiale 253 del 30 ottobre 2025, respinta", data: 2026-04-17, cosa: "Risultato ufficiale del referendum: Sì 13.254.836, No 15.079.809", url: "https://www.cortedicassazione.it/resources/cms/documents/MOD._40_REF.pdf"}
+      - {nome: "Legge 71/2022", data: 2022-06-17, cosa: "Riforma precedente a questo governo", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-06-17;71"}
+    soldi: []
+    indicatori: []
+    controlli: []
+    manca: ""
+  - tema: "Energia e ambiente"
+    parti:
+      - nome: "Pozzi riattivati"
+        letture: ["Fatta", "Fatta in parte"]
+        lettura_a: "Dal 2023 al 2025 si è lavorato su più di dieci pozzi di gas già esistenti, e diversi producono. La regola chiede che i pozzi producano, e producono."
+        lettura_b: "Alcuni giacimenti fermi sono ripartiti, ma sono pochi e piccoli, e uno si è fermato di nuovo. Intanto i pozzi attivi sono diminuiti."
+        motivo: "La regola chiede pozzi che producono, ma non dice quanti. I due lettori l'hanno capita in modo diverso."
+        prima: "Una norma per estrarre più gas italiano c'era già da marzo 2022."
+        contro: ""
+      - nome: "Pozzi nuovi"
+        letture: ["Fatta", "Fatta"]
+        motivo: "Producono tre giacimenti che prima non avevano mai prodotto: Selva Malvezzi da luglio 2023, Argo-Cassiopea da agosto 2024 e Longanesi da marzo 2025."
+        prima: "Argo-Cassiopea e Longanesi erano progetti decisi prima del 2022. La produzione è iniziata dopo."
+        contro: "Si può sostenere «Fatta in parte»: la promessa parla di «pieno utilizzo», ma la produzione del 2025 è sotto quella del 2022."
+    atti:
+      - {nome: "Decreto-legge 176/2022, art. 4", data: 2022-11-18, cosa: "Permette di estrarre gas in alcuni tratti di mare dove era vietato", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-11-18;176~art4"}
+      - {nome: "Decreto-legge 181/2023, art. 2", data: 2023-12-09, cosa: "Cambia le regole per estrarre più gas e venderlo con contratti lunghi", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-09;181~art2"}
+    soldi: []
+    indicatori:
+      - {serie: gas_prodotto, nome: "Gas prodotto in Italia", unita: "milioni di metri cubi"}
+      - {serie: gas_quota_consumi, nome: "Quota del gas consumato che viene dall'Italia", unita: "%"}
+    nota_dati: "I pozzi attivi di gas e petrolio erano 648 a fine 2022 e 573 a fine 2025. Nei primi otto mesi del 2026 il gas prodotto è stato meno che negli stessi mesi del 2025."
+    controlli:
+      - {nome: "Ministero dell'ambiente, databook 2026 sui pozzi", url: "https://unmig.mase.gov.it/wp-content/uploads/2026/06/databook-2026.pdf"}
+      - {nome: "Produzione di ogni giacimento", url: "https://unmig.mase.gov.it/ricerca-e-coltivazione-di-idrocarburi/produzione-nazionale-di-idrocarburi/"}
+    manca: "Un elenco ufficiale dei pozzi riattivati."
+  - tema: "Famiglia e natalità"
+    parti:
+      - nome: "Asili nido gratuiti"
+        letture: ["Fatta in parte", "Fatta in parte"]
+        motivo: "Il nido non è gratis per tutte le famiglie. C'è un rimborso della retta, il bonus nido, che è stato aumentato: per i bambini nati dal 2024 arriva a 3.600 euro l'anno con un ISEE fino a 40.000 euro."
+        prima: "Il bonus nido esiste dal 2017."
+        contro: "Si può sostenere «Non fatta»: nessuna norma toglie la retta a tutti."
+      - nome: "Asili nido aziendali"
+        letture: ["Non fatta", "Non fatta"]
+        motivo: "Non abbiamo trovato una misura nazionale nuova e finanziata per i nidi nelle aziende. Nel 2025 il Ministero del lavoro ha firmato un accordo con alcune grandi imprese, ma senza soldi pubblici."
+        prima: "Dal 2017 le aziende possono dare ai dipendenti un buono per il nido senza tasse."
+        contro: "Si può sostenere «Avviata» per l'accordo del 2025, che però non è una norma."
+      - nome: "Ludoteche"
+        letture: ["Fatta in parte", "Fatta"]
+        lettura_a: "Il fondo è stabile, ma la legge non nomina le ludoteche e nessun atto dice quante ne siano nate."
+        lettura_b: "La legge non usa la parola «ludoteche», ma comprende i centri con funzione educativa e ricreativa, e i soldi sono andati ai Comuni."
+        motivo: "Dal 2026 c'è un fondo stabile per i Comuni che paga centri estivi, servizi educativi e centri ricreativi per minori. I lettori non concordano su quanto questo valga per le ludoteche."
+        prima: "Fondi simili erano decisi anno per anno."
+        contro: ""
+    atti:
+      - {nome: "Legge 213/2023, art. 1, commi 177-178", data: 2023-12-30, cosa: "Aumenta il bonus nido per i nati dal 2024", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-30;213~art1"}
+      - {nome: "Legge 207/2024, art. 1, commi 209-211", data: 2024-12-30, cosa: "Allarga il bonus: non serve più avere un altro figlio piccolo", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207~art1"}
+      - {nome: "Legge 199/2025, art. 1, commi 222-223", data: 2025-12-30, cosa: "Crea il fondo stabile per le attività educative e ricreative dei minori", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1"}
+    soldi:
+      - {tipo: "spesi", testo: "Bonus nido: 662 milioni nel 2023", fonte: "Istat su dati INPS", url: "https://www.istat.it/wp-content/uploads/2026/02/REPORT_OFFERTA-DI-NIDI-E-SERVIZI-INTEGRATIVI-PER-LA-PRIMA-INFANZIA.pdf"}
+      - {tipo: "stanziati", testo: "Bonus nido: 1.035 milioni per il 2026", fonte: "INPS, circolare 29/2026", url: "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf"}
+      - {tipo: "stanziati", testo: "Fondo per le attività dei minori: 60 milioni l'anno dal 2026", fonte: "Legge 199/2025, art. 1, comma 222", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1"}
+    indicatori:
+      - {serie: posti_nido, nome: "Posti nei nidi ogni 100 bambini sotto i 3 anni", unita: "posti", scolastico: true}
+      - {serie: bambini_al_nido, nome: "Bambini sotto i 3 anni che vanno al nido", unita: "%", confronto: UE}
+      - {serie: nascite, nome: "Bambini nati in Italia", unita: "nati"}
+    nota_dati: "I posti ogni 100 bambini salgono anche perché nascono meno bambini. I bambini con il bonus nido erano 428.287 nel 2022 e 525.561 nel 2024 (INPS)."
+    controlli:
+      - {nome: "INPS, osservatorio sulle prestazioni alla famiglia", url: "https://servizi2.inps.it/servizi/osservatoristatistici/api/getallegato/?idallegato=1021"}
+    manca: "Quante famiglie non pagano più nulla, quanti nidi aziendali e quante ludoteche ci sono."
+  - tema: "Casa, trasporti e grandi opere"
+    parti:
+      - nome: "Alta velocità verso il Sud e in Sicilia"
+        letture: ["Fatta in parte", "Fatta in parte"]
+        motivo: "Alcune tratte nuove sono aperte ai treni: Bicocca-Catenanuova in Sicilia, 38 chilometri, da ottobre 2025; Cancello-Frasso Telesino sulla Napoli-Bari, circa 18 chilometri, da febbraio 2026. Nessuna linea è completa fino in fondo."
+        prima: "I progetti e parte dei cantieri erano partiti prima del 2022."
+        contro: "Si può sostenere «Avviata»: sono doppi binari nuovi su linee non finite, non linee veloci complete."
+      - nome: "Ponte sullo Stretto"
+        letture: ["Avviata", "Avviata"]
+        motivo: "La legge e i soldi ci sono, il ponte no. Il 29 ottobre 2025 la Corte dei conti ha negato il via libera alla decisione che approvava il progetto. Nel marzo 2026 un decreto-legge ha riaperto la procedura: serve una nuova decisione."
+        prima: "Il progetto è molto più vecchio: la prima legge è del 1971."
+        contro: "Si può sostenere «Fermata», per il no della Corte dei conti. Ma il progetto non è stato cancellato e la nuova procedura è aperta."
+    atti:
+      - {nome: "Apertura Bicocca-Catenanuova", data: 2025-10-29, cosa: "Comunicato di Rete ferroviaria italiana", url: "https://www.rfi.it/it/news-e-media/comunicati-stampa-e-news/2025/10/29/nuovo-itinerario-palermo---catania---messina--attivata-la-nuova-.html"}
+      - {nome: "Apertura Cancello-Frasso Telesino", data: 2026-02-15, cosa: "Comunicato di Rete ferroviaria italiana", url: "https://www.rfi.it/it/news-e-media/comunicati-stampa-e-news/2026/2/15/fs-cantieri-parlanti--linea-av-ac-napoli---bari--attivata-la-nuo.html"}
+      - {nome: "Decreto-legge 35/2023", data: 2023-03-31, cosa: "Fa ripartire il progetto del ponte", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-03-31;35"}
+      - {nome: "Corte dei conti, delibera 19/2025", data: 2025-11-27, cosa: "Spiega perché ha negato il via libera al progetto del ponte", url: "https://www.corteconti.it/Download?id=bf448b71-91f0-4957-914d-0bd4dc0f0030"}
+      - {nome: "Decreto-legge 32/2026, art. 1", data: 2026-03-11, cosa: "Riapre la procedura del ponte e sposta parte dei soldi in avanti", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-03-11;32~art1"}
+    soldi:
+      - {tipo: "previsti", testo: "Ponte: costo di 13,5 miliardi. Nel 2026 circa 2,8 miliardi di questi fondi sono stati spostati agli anni 2030-2034", fonte: "CIPESS, 6 agosto 2025, e decreto-legge 32/2026", url: "https://programmazioneeconomica.gov.it/media/3eel5sg1/esito-cipess-6-agosto-2025.pdf"}
+    indicatori: []
+    nota_dati: "Con i fondi europei del PNRR si dovevano costruire 274 chilometri di alta velocità verso il Sud. L'obiettivo è sceso prima a 114 e poi a 97,5 chilometri, di cui 67,5 da completare e 30 solo con le opere civili. Nel sistema dei controlli il nuovo obiettivo risulta raggiunto."
+    controlli:
+      - {nome: "Camera dei deputati, dossier sul PNRR del 3 dicembre 2026", url: "https://www.camera.it/temiap/allegati/2026/12/03/OCD177-9431.pdf"}
+      - {nome: "Corte dei conti, delibera 46/2026/G", url: "https://www.corteconti.it/Download?id=688abad6-a7c3-41ca-94d8-f66d2b22a349"}
+    manca: "Quanto è stato speso finora per il ponte."
+  - tema: "Immigrazione e cittadinanza"
+    parti:
+      - nome: "Soldi ai Comuni per i minori non accompagnati"
+        letture: ["Fatta in parte", "Fatta in parte"]
+        motivo: "Lo Stato rimborsa i Comuni, ma solo finché ci sono soldi nel fondo. Il Ministero del lavoro scrive che nel 2023 e nel 2024 le richieste hanno superato le risorse. Dal 2025 i soldi si dividono ogni tre mesi in proporzione alle richieste, fino a esaurimento."
+        prima: "Il fondo e il limite delle risorse esistevano già prima del 2022."
+        contro: "Si può sostenere «Non si può dire»: manca il totale ufficiale delle spese dei Comuni. E nel 2025 il fondo è stato più che triplicato durante l'anno, quindi la quota coperta può essere cresciuta."
+    atti:
+      - {nome: "Decreto legislativo 142/2015, art. 19, comma 3", data: 2015-08-18, cosa: "Prevede il contributo ai Comuni nel limite delle risorse del fondo", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-08-18;142~art19"}
+      - {nome: "Rapporto del Ministero del lavoro sui minori, dicembre 2025, capitolo 7", data: 2025-12-31, cosa: "Dice che le richieste hanno superato le risorse e spiega la divisione in proporzione", url: "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/rapporto-di-approfondimento-semestrale-sulla-presenza-dei-msna-31122025"}
+    soldi:
+      - {tipo: "stanziati", testo: "115,5 milioni l'anno per il 2026, 2027 e 2028. Nel 2025 erano 115,5 all'inizio e 378,3 dopo le aggiunte", fonte: "Ministero del lavoro e rendiconto dello Stato 2025", url: "https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/rapporto-di-approfondimento-semestrale-sulla-presenza-dei-msna-31122025"}
+      - {tipo: "spesi", testo: "280,4 milioni pagati nel 2025, di cui 39,7 per anni precedenti", fonte: "Rendiconto dello Stato 2025, capitolo 2353", url: "https://openbdap.rgs.mef.gov.it/"}
+    indicatori:
+      - {serie: minori_presenti, nome: "Minori non accompagnati in Italia a fine anno", unita: "minori"}
+    controlli: []
+    manca: "Il totale ufficiale delle spese dei Comuni e la quota rimborsata."
+  - tema: "Istituzioni e riforme della Costituzione"
+    parti:
+      - nome: "Elezione diretta del Presidente della Repubblica"
+        letture: ["Non fatta", "Non fatta"]
+        motivo: "La Costituzione non è cambiata: il Presidente della Repubblica è ancora eletto dal Parlamento. Nei dati del Senato non risulta un disegno di legge con questo titolo in questa legislatura."
+        prima: ""
+        contro: "Il governo ha proposto un'altra riforma, l'elezione diretta del Presidente del Consiglio. È approvata solo dal Senato in prima lettura. È una cosa diversa, e la regola non la conta."
+    atti:
+      - {nome: "Costituzione, art. 83", data: 1947-12-27, cosa: "Dice chi elegge il Presidente della Repubblica", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione~art83"}
+      - {nome: "Disegno di legge A.C. 1921, non approvato", data: 2024-06-18, cosa: "Elezione diretta del Presidente del Consiglio: non conta per questa promessa", url: "https://www.camera.it/leg19/126?leg=19&idDocumento=1921"}
+    soldi: []
+    indicatori: []
+    controlli: []
+    manca: "Abbiamo cercato nei titoli delle proposte: una con un titolo generico può esserci sfuggita."

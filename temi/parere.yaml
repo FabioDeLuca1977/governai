@@ -107,10 +107,17 @@ argomenti:
     pagina: {href: "#/dati/sicurezza", testo: "Reati e sicurezza: quanti sono, se aumentano, quanto ci sentiamo sicuri"}
     tema: giustizia-pa
 
+  - id: mantenute
+    titolo: Promesse mantenute
+    icona: list-checks
+    parole: [mantenut, "promesse del governo", "promesse realizzate", "ha fatto quello che aveva promesso"]
+    serie: [14_indicatori, 14_gas_concessioni]
+    pagina: {href: "#/dati/mantenute", testo: "Promesse mantenute: che cosa è stato realizzato di dieci promesse del 2022"}
+
   - id: promesse
     titolo: Promesse e voti
     icona: list-checks
-    parole: [promess, "programma elettorale", "programmi elettorali", "campagna elettorale", mantenut, coeren]
+    parole: [promess, "programma elettorale", "programmi elettorali", "campagna elettorale", coeren]
     serie: [12_voti_camera, 13_proposte_camera]
     pagina: {href: "#/dati/promesse", testo: "Promesse e voti: che cosa c'era nei programmi del 2022 e come i gruppi hanno votato"}
 
