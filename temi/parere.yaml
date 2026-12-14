@@ -107,6 +107,13 @@ argomenti:
     pagina: {href: "#/dati/sicurezza", testo: "Reati e sicurezza: quanti sono, se aumentano, quanto ci sentiamo sicuri"}
     tema: giustizia-pa
 
+  - id: promesse
+    titolo: Promesse e voti
+    icona: list-checks
+    parole: [promess, "programma elettorale", "programmi elettorali", "campagna elettorale", mantenut, coeren]
+    serie: [12_voti_camera, 13_proposte_camera]
+    pagina: {href: "#/dati/promesse", testo: "Promesse e voti: che cosa c'era nei programmi del 2022 e come i gruppi hanno votato"}
+
   - id: voti
     titolo: Voti alla Camera
     icona: vote

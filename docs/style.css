@@ -1445,3 +1445,11 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 /* Voti alla Camera */
 .vc-elenco{ list-style:none; margin:12px 0; padding:0; display:grid; gap:12px; }
 .vc-elenco h3{ margin:4px 0 8px; overflow-wrap:anywhere; }
+
+/* ---------- promesse e voti ---------- */
+.pv-esito{ display:flex; flex-wrap:wrap; gap:4px 12px; align-items:baseline; margin:10px 0; }
+.pv-esito p{ margin:0; flex:1 1 260px; }
+.pv-leggi{ list-style:none; margin:8px 0 0; padding:0; display:grid; gap:14px; }
+.pv-leggi li{ border-top:1px solid var(--c-bordo); padding-top:10px; }
+.pv-leggi h4{ margin:0 0 4px; } .pv-leggi p{ margin:0 0 4px; }
+.pv-legenda{ display:grid; gap:6px; margin:0; } .pv-legenda dd{ margin:0 0 10px; }

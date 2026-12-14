@@ -1,0 +1,2046 @@
+# Promesse del 2022 e voti alla Camera: legami con le leggi e proposte presentate (pagina #/dati/promesse).
+# Regola: temi/promesse_regola.md. Promesse: temi/promesse_scelte.yaml, fissate prima di cercare leggi e voti.
+# Qui NON ci sono gli esiti: li calcola sistema/esporta_web.py (promesse_voti) dalla regola e dai voti ufficiali.
+# lettura_1 e lettura_2 sono due assistenti AI che hanno lavorato separati. `contenuto` e `articolo` sono del primo che ha trovato la legge.
+# Lettura delle leggi: 12 dicembre 2026. Le proposte di legge le ha cercate un solo lettore, partendo dai titoli (dati/script/13_proposte_camera.py).
+testi:
+  intro: "Che cosa avevano promesso i partiti nel 2022 e come hanno votato alla Camera. Dieci temi uguali per tutti, una promessa per tema."
+  maggioranza: "La maggioranza decide quali testi arrivano al voto. Per questo molte promesse dell'opposizione non sono mai state votate, e non per colpa sua. Per ogni promessa indichiamo quindi anche se il gruppo ha presentato una proposta di legge."
+  scelta: "Le promesse vengono dai programmi depositati al Ministero dell'Interno. Per ogni tema abbiamo preso la prima promessa concreta, nell'ordine del testo, e pubblicato l'elenco prima di guardare i voti."
+  esiti:
+    coerente: "Sì a una legge che fa la cosa promessa, oppure no a una legge che fa il contrario."
+    contrario: "No a una legge che fa la cosa promessa, oppure sì a una legge che fa il contrario. Non vuol dire promessa tradita: un gruppo può votare no per altre parti della legge."
+    mai: "La Camera non ha mai fatto un voto finale su quella promessa."
+    dubbio: "La legge fa solo una parte della promessa, parla di molte cose, oppure il gruppo si è astenuto. Succede anche quando i due lettori non concordano."
+  non_pagella: "Non ci sono punteggi né classifiche. Un voto coerente non dice che la promessa è stata realizzata, e dieci promesse non riassumono un programma."
+  limiti:
+    - "C'è solo la Camera: manca il Senato."
+    - "Le frasi scritte tutte in maiuscolo nei programmi qui sono in minuscolo. Le parole non cambiano."
+    - "La prima promessa concreta su un tema non è sempre la più importante del programma."
+    - "Promesse e leggi sono state lette da due assistenti AI separati. Possono sbagliare: per questo ogni legame ha l'articolo e la fonte."
+    - "«Mai votato» viene dalla lettura di tutti i titoli e dalla ricerca di parole nei testi, non dalla lettura completa di ogni legge."
+    - "Le proposte di legge le ha cercate un solo lettore, partendo dai titoli. Contano solo quelle presentate alla Camera da un deputato del gruppo, non i disegni di legge del Governo. Di quattro proposte non è stato letto il testo: la 416 (Noi Moderati), la 1699 (Azione), la 3093 e la 1758 (Movimento 5 Stelle)."
+    - "Azione e Italia Viva avevano lo stesso programma e fino a novembre 2023 erano un solo gruppo: le proposte di quel periodo valgono per tutti e due."
+note:
+  - promesse: [azione, centrodestra]
+    tema: "Giustizia e sicurezza"
+    testo: "La riforma non è in vigore. Il Parlamento l'ha approvata, ma al referendum del 22 e 23 marzo 2026 ha vinto il No con il 53,2% dei voti validi, contando anche l'estero."
+    fonti:
+      - {nome: "Ministero dell'Interno, risultati", link: "https://elezioni.interno.gov.it/risultati/20260322/referendum/scrutini/incomplesso/01"}
+      - {nome: "Corte di cassazione, verbale", link: "https://www.cortedicassazione.it/page/it/verbale_delle_operazioni_dellufficio_centrale_per_il_referendum?contentId=REF50146"}
+  - promesse: [azione]
+    tema: "Giustizia e sicurezza"
+    testo: "Il programma chiedeva di approvare il testo delle Camere Penali. Quello votato è un altro testo, del Governo, che separa comunque le carriere."
+  - promesse: [centrodestra]
+    tema: "Casa, trasporti e grandi opere"
+    testo: "Il confronto riguarda il ponte. La parte sull'alta velocità non è stata controllata."
+  - promesse: [centrodestra]
+    tema: "Istituzioni e riforme della Costituzione"
+    testo: "La riforma presentata dal Governo prevede l'elezione diretta del Presidente del Consiglio, non di quello della Repubblica: è una cosa diversa. La Camera l'ha ricevuta dal Senato nel giugno 2024 e non l'ha ancora votata."
+    fonti:
+      - {nome: "Camera, atto 1921", link: "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1921"}
+esiti:
+- programma: azione
+  tema: Lavoro e salari
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Decreto-legge 19/2024
+    voti:
+    - '282030'
+    articolo: art. 38, c. 5, lett. b
+    contenuto: Nel credito d'imposta Transizione 5.0 rientrano le spese per formare il personale su tecnologie digitali ed energetiche, fino al 10% dell'investimento
+      e a 300.000 euro, con formatori esterni.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-03-02;19
+  - nome: Decreto-legge 48/2023
+    voti:
+    - '129065'
+    articolo: art. 19
+    contenuto: Aumenta il Fondo nuove competenze, che rimborsa alle imprese ore di lavoro usate per la formazione.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-05-04;48
+  - nome: Legge 36/2024
+    voti:
+    - '192032'
+    articolo: art. 6
+    contenuto: Credito d'imposta dell'80% (massimo 2.500 euro) per le spese 2024 di corsi di formazione sulla gestione dell'azienda agricola.
+    lettura_1:
+    - in parte, specifica
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-03-15;36
+  proposte:
+    AZ:
+      esito: 'no'
+      atti: []
+    IV-CR:
+      esito: 'no'
+      atti: []
+- programma: azione
+  tema: Tasse
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    AZ:
+      esito: 'no'
+      atti: []
+    IV-CR:
+      esito: 'no'
+      atti: []
+- programma: azione
+  tema: Sanità
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Decreto-legge 73/2024
+    voti:
+    - '332001'
+    articolo: artt. 1 e 2
+    contenuto: Crea una piattaforma nazionale delle liste di attesa presso Agenas e un organismo del Ministero che controlla l'assistenza nelle Regioni.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-06-07;73
+  - nome: Legge 86/2024
+    voti:
+    - '309246'
+    articolo: artt. 2, 3 (c. 3, lett. f) e 4
+    contenuto: 'Regola le intese con cui lo Stato trasferisce funzioni alle Regioni. La tutela della salute è fra le materie per cui fissare prima i livelli essenziali
+      delle prestazioni: non è esclusa.'
+    lettura_1:
+    - contrario, specifica
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-06-26;86
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: 1, commi 330 e 331
+    contenuto: Prevede un programma nazionale di valutazione delle tecnologie sanitarie per i dispositivi medici, che le Regioni devono attuare.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  proposte:
+    AZ:
+      esito: 'no'
+      atti: []
+    IV-CR:
+      esito: 'no'
+      atti: []
+- programma: azione
+  tema: Scuola e università
+  lettura_1: solo in parte
+  lettura_2: mai votato
+  leggi:
+  - nome: Decreto-legge 160/2024
+    voti:
+    - '397102'
+    articolo: art. 8, c. 2
+    contenuto: 3,1 milioni per strutture e laboratori e 1 milione per l'offerta formativa degli ITS, nel 2024, per attività con l'estero (Piano Mattei).
+    lettura_1:
+    - in parte, molte cose
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-10-28;160
+  - nome: Decreto-legge 45/2025
+    voti:
+    - '489026'
+    articolo: art. 10, c. 1
+    contenuto: Ripete per il 2025 il milione per l'offerta formativa degli ITS legata al Piano Mattei.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-04-07;45
+  proposte:
+    AZ:
+      esito: 'no'
+      atti: []
+    IV-CR:
+      esito: 'no'
+      atti: []
+- programma: azione
+  tema: Giustizia e sicurezza
+  lettura_1: legame chiaro
+  lettura_2: legame chiaro
+  leggi:
+  - nome: Riforma costituzionale della giustizia
+    voti:
+    - '410031'
+    - '531001'
+    articolo: artt. 2, 3 e 4
+    contenuto: Carriere distinte per giudici e pubblici ministeri; due Consigli superiori separati, con componenti estratti a sorte; Alta Corte per la disciplina
+      al posto del CSM.
+    lettura_1:
+    - fa, specifica
+    lettura_2:
+    - fa, specifica
+    fonte: https://www.senato.it/uri-res/N2Ls?urn:senato-it:parl:ddl:senato;19.legislatura;1353
+  proposte:
+    AZ:
+      esito: si
+      atti:
+      - atto: 23
+        data: '2022-10-13'
+        articolo: artt. 1 e 3
+        contenuto: 'Modifica la Costituzione: magistratura giudicante e requirente separate e due Consigli superiori della magistratura.'
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=23
+      - atto: 434
+        data: '2022-10-24'
+        articolo: artt. 1 e 3
+        contenuto: Testo sullo stesso oggetto della 23, con due Consigli superiori separati.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=434
+    IV-CR:
+      esito: si
+      atti:
+      - atto: 23
+        data: '2022-10-13'
+        articolo: artt. 1 e 3
+        contenuto: 'Modifica la Costituzione: magistratura giudicante e requirente separate e due Consigli superiori della magistratura.'
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=23
+      - atto: 434
+        data: '2022-10-24'
+        articolo: artt. 1 e 3
+        contenuto: Testo sullo stesso oggetto della 23, con due Consigli superiori separati.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=434
+- programma: azione
+  tema: Energia e ambiente
+  lettura_1: solo in leggi con molte cose
+  lettura_2: solo in leggi con molte cose
+  leggi:
+  - nome: Decreto-legge 19/2024
+    voti:
+    - '282030'
+    articolo: art. 38, c. 5, lett. a
+    contenuto: Estende il credito d'imposta 5.0 agli impianti per prodursi energia rinnovabile e agli accumuli, se il progetto riduce i consumi.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-03-02;19
+  - nome: Legge 199/2025
+    voti:
+    - '590001'
+    articolo: art. 1, c. 427-436 (in particolare 429, lett. b)
+    contenuto: Maggiorazione fiscale dell'ammortamento anche per impianti rinnovabili per l'autoconsumo e per gli accumuli.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199
+  - nome: Decreto-legge 38/2026
+    voti:
+    - '664015'
+    articolo: art. 8, c. 3-bis
+    contenuto: Contributo 2026-2028 per spese in impianti rinnovabili per l'autoconsumo e accumuli, per imprese che avevano già comunicato l'investimento per il credito
+      5.0.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-03-27;38
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: 1, commi 427-429
+    contenuto: Modifica il credito Transizione 5.0, aprendolo anche alle società di servizi energetici.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  - nome: Decreto-legge 175/2025
+    voti:
+    - '594001'
+    articolo: '1'
+    contenuto: Fissa il termine finale per le domande di Transizione 5.0.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-11-21;175
+  proposte:
+    AZ:
+      esito: 'no'
+      atti: []
+    IV-CR:
+      esito: 'no'
+      atti: []
+- programma: azione
+  tema: Famiglia e natalità
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    AZ:
+      esito: 'no'
+      atti: []
+    IV-CR:
+      esito: 'no'
+      atti: []
+- programma: azione
+  tema: Casa, trasporti e grandi opere
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Decreto-legge 104/2023
+    voti:
+    - '172018'
+    articolo: art. 3
+    contenuto: Licenze taxi aggiuntive temporanee per chi ha già una licenza e concorso straordinario fino al 20% di licenze in più.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-08-10;104
+  - nome: Legge 193/2024
+    voti:
+    - '391001'
+    articolo: art. 25
+    contenuto: Rafforza il registro nazionale di taxi e noleggio con conducente e aumenta le sanzioni per chi viola le regole.
+    lettura_1:
+    - contrario, molte cose
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-16;193
+  proposte:
+    AZ:
+      esito: si
+      atti:
+      - atto: 1230
+        data: '2023-06-19'
+        articolo: art. 1
+        contenuto: Toglie agli NCC l'obbligo di partire dalla rimessa e apre ai privati, con autorizzazione, nuovi servizi di trasporto su prenotazione.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1230
+      - atto: 1330
+        data: '2023-07-25'
+        articolo: artt. 1-5
+        contenuto: Nuove licenze taxi, obiettivo della massima espansione dell'offerta e abolizione dell'obbligo di rimessa per gli NCC.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1330
+    IV-CR:
+      esito: si
+      atti:
+      - atto: 1230
+        data: '2023-06-19'
+        articolo: art. 1
+        contenuto: Toglie agli NCC l'obbligo di partire dalla rimessa e apre ai privati, con autorizzazione, nuovi servizi di trasporto su prenotazione.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1230
+      - atto: 1330
+        data: '2023-07-25'
+        articolo: artt. 1-5
+        contenuto: Nuove licenze taxi, obiettivo della massima espansione dell'offerta e abolizione dell'obbligo di rimessa per gli NCC.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1330
+- programma: azione
+  tema: Immigrazione e cittadinanza
+  lettura_1: solo in parte
+  lettura_2: mai votato
+  leggi:
+  - nome: Decreto-legge 145/2024
+    voti:
+    - '388001'
+    articolo: art. 1, c. 1, lett. f, n. 4 e 6
+    contenuto: Chi ha un permesso stagionale (agricoltura o turismo) e ha lavorato almeno tre mesi può chiedere di trasformarlo in permesso di lavoro ordinario senza
+      il limite delle quote, se ha un'offerta di contratto. Per il rinnovo stagionale il nuovo lavoro deve iniziare entro 60 giorni dalla fine del precedente.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-10-11;145
+  proposte:
+    AZ:
+      esito: 'no'
+      atti: []
+    IV-CR:
+      esito: 'no'
+      atti: []
+- programma: azione
+  tema: Istituzioni e riforme della Costituzione
+  lettura_1: solo in leggi con molte cose
+  lettura_2: solo in leggi con molte cose
+  leggi:
+  - nome: Legge 180/2026
+    voti:
+    - '691001'
+    - '723001'
+    articolo: art. 8
+    contenuto: 'Elenco degli elettori fuori sede in ogni Comune: chi per studio o lavoro vive almeno nove mesi in un''altra regione può votare lì per politiche, europee
+      e referendum. Vale anche per cura.'
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-10-09;180
+  - nome: Delega sul voto fuori sede
+    voti:
+    - '132031'
+    articolo: art. 1
+    contenuto: Delega al Governo per far votare fuori sede chi è lontano per studio, lavoro o cura, solo per referendum ed europee.
+    lettura_1:
+    - in parte, specifica
+    lettura_2:
+    - in parte, specifica
+    fonte: https://www.senato.it/uri-res/N2Ls?urn:senato-it:parl:ddl:senato;19.legislatura;787
+  - nome: Decreto-legge 27/2025
+    voti:
+    - '479029'
+    articolo: art. 2
+    contenuto: Voto fuori sede per studio, lavoro o cura ai soli referendum del 2025.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-03-19;27
+  - nome: Decreto-legge 7/2024
+    voti:
+    - '267001'
+    articolo: art. 1-ter
+    contenuto: Voto fuori sede, in prova, per i soli studenti alle europee 2024.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-01-29;7
+  proposte:
+    AZ:
+      esito: si
+      atti:
+      - atto: 424
+        data: '2022-10-21'
+        articolo: art. 1
+        contenuto: Chi vive per studio, lavoro o cura in un'altra regione può votare nel comune dove è domiciliato, anche alle politiche, alle europee e ai referendum.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=424
+    IV-CR:
+      esito: si
+      atti:
+      - atto: 424
+        data: '2022-10-21'
+        articolo: art. 1
+        contenuto: Chi vive per studio, lavoro o cura in un'altra regione può votare nel comune dove è domiciliato, anche alle politiche, alle europee e ai referendum.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=424
+- programma: avs
+  tema: Lavoro e salari
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    AVS:
+      esito: si
+      atti:
+      - atto: 142
+        data: '2022-10-13'
+        articolo: artt. 3-6
+        contenuto: Fondo per incentivare i contratti che riducono l'orario a parità di retribuzione.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=142
+      - atto: 2067
+        data: '2024-10-01'
+        articolo: artt. 1-3
+        contenuto: Meno contributi alle imprese che riducono l'orario a parità di salario e più risorse al Fondo nuove competenze.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2067
+- programma: avs
+  tema: Tasse
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Legge 111/2023
+    voti:
+    - '138071'
+    - '154079'
+    articolo: art. 12, c. 1, lett. d
+    contenuto: Delega a riordinare le agevolazioni sui prodotti energetici e a ridurre o togliere gradualmente alcune di quelle dannose per l'ambiente.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-08-09;111
+  - nome: Legge 199/2025
+    voti:
+    - '590001'
+    articolo: art. 1, c. 129
+    contenuto: 'Toglie il vantaggio fiscale del gasolio sulla benzina: 4,05 centesimi al litro in meno sulla benzina e altrettanti in più sul gasolio dal 2026.'
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199
+  - nome: Decreto-legge 33/2026
+    voti:
+    - '658057'
+    articolo: art. 2
+    contenuto: Riduce per un periodo limitato l'accisa sui carburanti.
+    lettura_1:
+    - contrario, molte cose
+    lettura_2:
+    - contrario, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-03-18;33
+  - nome: Decreto-legge 38/2026
+    voti:
+    - '664015'
+    articolo: art. 8-bis
+    contenuto: Riduce per un periodo limitato l'accisa sui carburanti.
+    lettura_1:
+    - contrario, molte cose
+    lettura_2:
+    - contrario, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-03-27;38
+  - nome: Decreto-legge 63/2026
+    voti:
+    - '677082'
+    articolo: art. 1
+    contenuto: Riduce per un periodo limitato l'accisa sui carburanti.
+    lettura_1:
+    - contrario, molte cose
+    lettura_2:
+    - contrario, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-30;63
+  - nome: Decreto-legge 133/2026
+    voti:
+    - '710001'
+    articolo: art. 1
+    contenuto: Riduce per un periodo limitato l'accisa sui carburanti.
+    lettura_1:
+    - contrario, molte cose
+    lettura_2:
+    - contrario, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-07-27;133
+  - nome: Decreto-legge 157/2026
+    voti:
+    - '738071'
+    articolo: art. 1
+    contenuto: Riduce per un periodo limitato l'accisa sui carburanti.
+    lettura_1:
+    - contrario, molte cose
+    lettura_2:
+    - contrario, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-09-10;157
+  - nome: Decreto-legge 162/2026
+    voti:
+    - '739014'
+    articolo: art. 1
+    contenuto: Riduce per un periodo limitato l'accisa sui carburanti.
+    lettura_1:
+    - contrario, molte cose
+    lettura_2:
+    - contrario, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-09-17;162
+  - nome: Decreto-legge 144/2022
+    voti:
+    - 009074
+    articolo: '4'
+    contenuto: Riduce in modo temporaneo le accise sui carburanti nell'autunno del 2022.
+    lettura_1: []
+    lettura_2:
+    - contrario, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-09-23;144
+  - nome: Decreto-legge 176/2022
+    voti:
+    - '034001'
+    articolo: '2'
+    contenuto: Riduce in modo temporaneo le accise sui carburanti fino al 31 dicembre 2022.
+    lettura_1: []
+    lettura_2:
+    - contrario, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-11-18;176
+  - nome: Decreto-legge 34/2023
+    voti:
+    - '105045'
+    articolo: '2'
+    contenuto: Prolunga per il secondo trimestre del 2023 l'IVA ridotta e lo sconto sugli oneri del gas.
+    lettura_1: []
+    lettura_2:
+    - contrario, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-03-30;34
+  proposte:
+    AVS:
+      esito: in parte
+      atti:
+      - atto: 1339
+        data: '2023-07-27'
+        articolo: art. 14
+        contenuto: Riduce i sussidi dannosi per l'ambiente del 10% l'anno, fino ad annullarli entro il 2030.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1339
+- programma: avs
+  tema: Sanità
+  lettura_1: legame chiaro
+  lettura_2: legame chiaro
+  leggi:
+  - nome: Legge 86/2024
+    voti:
+    - '309246'
+    articolo: artt. 2, 3 (c. 3, lett. f) e 4
+    contenuto: 'Regola le intese con cui lo Stato trasferisce funzioni alle Regioni. La tutela della salute è fra le materie per cui fissare prima i livelli essenziali
+      delle prestazioni: non è esclusa.'
+    lettura_1:
+    - contrario, specifica
+    lettura_2:
+    - contrario, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-06-26;86
+  proposte:
+    AVS:
+      esito: 'no'
+      atti: []
+- programma: avs
+  tema: Scuola e università
+  lettura_1: legame chiaro
+  lettura_2: dubbio
+  leggi:
+  - nome: Legge 104/2026
+    voti:
+    - '577001'
+    articolo: art. 1, c. 1-3 e 5
+    contenuto: Attività scolastiche su temi di sessualità solo con consenso preventivo delle famiglie (o degli studenti maggiorenni), dopo aver mostrato il materiale.
+      Escluse nella scuola dell'infanzia e primaria, salvo quanto previsto dalle Indicazioni nazionali.
+    lettura_1:
+    - contrario, specifica
+    lettura_2:
+    - contrario, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-06-09;104
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: art. 1, c. 578
+    contenuto: 500.000 euro per il 2025 per interventi nelle scuole medie e superiori su salute sessuale ed educazione sessuale e affettiva.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  - nome: Legge 199/2025
+    voti:
+    - '590001'
+    articolo: art. 1, c. 233
+    contenuto: Fondo di 7 milioni l'anno per 2026 e 2027, tramite i Comuni, per attività nelle scuole medie e superiori contro la violenza sulle donne e per la consapevolezza
+      affettiva.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199
+  - nome: Decreto-legge 170/2026
+    voti:
+    - '753001'
+    articolo: 4, commi 3 e 3-bis
+    contenuto: Destina l'aumento del fondo contro il cyberbullismo a progetti che comprendono rispetto, relazioni e affettività.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-09-30;170
+  proposte:
+    AVS:
+      esito: si
+      atti:
+      - atto: 1568
+        data: '2023-11-23'
+        articolo: artt. 1 e 2
+        contenuto: Introduce a scuola, nel primo e nel secondo ciclo, l'insegnamento dell'educazione sessuale e affettiva.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1568
+- programma: avs
+  tema: Giustizia e sicurezza
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    AVS:
+      esito: si
+      atti:
+      - atto: 1787
+        data: '2024-03-19'
+        articolo: art. 1
+        contenuto: Permette di coltivare fino a quattro piante di cannabis per uso personale.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1787
+- programma: avs
+  tema: Energia e ambiente
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: art. 1, c. 55
+    contenuto: Proroga ecobonus e bonus ristrutturazioni fino al 2027 con aliquote più basse (50 o 36% nel 2025, poi 36 o 30%), escludendo le caldaie uniche a combustibili
+      fossili.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  - nome: Legge 199/2025
+    voti:
+    - '590001'
+    articolo: art. 1, c. 22
+    contenuto: Mantiene anche nel 2026 le aliquote del 2025 (50% per l'abitazione principale, 36% per le altre); la riduzione slitta al 2027.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199
+  - nome: Decreto-legge 11/2023
+    voti:
+    - 082029
+    articolo: art. 2
+    contenuto: Ferma, per i nuovi interventi, cessione del credito e sconto in fattura sui bonus edilizi, con eccezioni.
+    lettura_1:
+    - contrario, specifica
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-02-16;11
+  - nome: Decreto-legge 212/2023
+    voti:
+    - '237001'
+    articolo: artt. 1 e 3
+    contenuto: Salvaguarda in parte i lavori Superbonus già avviati, ma restringe la detrazione per le barriere architettoniche e alcune eccezioni rimaste.
+    lettura_1:
+    - contrario, specifica
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-29;212
+  - nome: Decreto-legge 39/2024
+    voti:
+    - '298001'
+    articolo: artt. 1, 4-bis e 9-bis
+    contenuto: Riduce ancora le eccezioni per cessione e sconto, divide in dieci anni alcune detrazioni e abbassa al 30% la detrazione sulle ristrutturazioni dal
+      2028 al 2033.
+    lettura_1:
+    - contrario, specifica
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-03-29;39
+  proposte:
+    AVS:
+      esito: 'no'
+      atti: []
+- programma: avs
+  tema: Famiglia e natalità
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    AVS:
+      esito: si
+      atti:
+      - atto: 330
+        data: '2022-10-13'
+        articolo: art. 2
+        contenuto: Permette il matrimonio tra persone dello stesso sesso.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=330
+      - atto: 1105
+        data: '2023-04-19'
+        articolo: art. 1
+        contenuto: Apre l'adozione alle persone singole e alle coppie dello stesso sesso.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1105
+- programma: avs
+  tema: Casa, trasporti e grandi opere
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    AVS:
+      esito: 'no'
+      atti: []
+- programma: avs
+  tema: Immigrazione e cittadinanza
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    AVS:
+      esito: in parte
+      atti:
+      - atto: 1719
+        data: '2024-02-19'
+        articolo: art. 1
+        contenuto: Cittadinanza ai minori che hanno frequentato la scuola in Italia.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1719
+- programma: avs
+  tema: Istituzioni e riforme della Costituzione
+  lettura_1: dubbio
+  lettura_2: dubbio
+  leggi:
+  - nome: Decreto-legge 173/2022
+    voti:
+    - '020022'
+    articolo: artt. 1, 4 e 5
+    contenuto: 'Riordina i ministeri cambiando nomi e competenze: Imprese, Ambiente e Infrastrutture restano tre ministeri separati.'
+    lettura_1:
+    - contrario, molte cose
+    lettura_2:
+    - contrario, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-11-11;173
+  proposte:
+    AVS:
+      esito: 'no'
+      atti: []
+- programma: pd
+  tema: Lavoro e salari
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Legge 144/2025
+    voti:
+    - '210001'
+    articolo: art. 1
+    contenuto: 'Delega al Governo: il minimo è il trattamento economico complessivo dei contratti nazionali più applicati, categoria per categoria. Nessuna cifra
+      oraria fissata per legge.'
+    lettura_1:
+    - in parte, specifica
+    lettura_2:
+    - in parte, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-26;144
+  - nome: Decreto-legge 62/2026
+    voti:
+    - '672060'
+    articolo: art. 7
+    contenuto: Definisce «salario giusto» il trattamento complessivo dei contratti nazionali firmati dalle organizzazioni più rappresentative e lo usa come soglia,
+      anche per i settori non coperti.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-30;62
+  - nome: Legge 15/2024
+    voti:
+    - '217050'
+    articolo: allegato A
+    contenuto: Delega al Governo per recepire, fra molte direttive, quella sui salari minimi adeguati (2022/2041).
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-02-21;15
+  proposte:
+    PD-IDP:
+      esito: si
+      atti:
+      - atto: 210
+        data: '2022-10-13'
+        articolo: art. 1, comma 3
+        contenuto: Prevede un salario minimo di garanzia dove non c'è un contratto collettivo da applicare.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=210
+      - atto: 216
+        data: '2022-10-13'
+        articolo: art. 1, comma 3
+        contenuto: Prevede un salario minimo di garanzia negli ambiti non coperti dai contratti.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=216
+      - atto: 432
+        data: '2022-10-24'
+        articolo: art. 2
+        contenuto: Fissa un trattamento economico minimo, comunque non inferiore a 9,5 euro l'ora lordi.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=432
+- programma: pd
+  tema: Tasse
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Decreto-legge 19/2024
+    voti:
+    - '282030'
+    articolo: art. 38
+    contenuto: Credito d'imposta Transizione 5.0 per investimenti che riducono i consumi, compresi rinnovabili e accumuli.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-03-02;19
+  - nome: Legge 199/2025
+    voti:
+    - '590001'
+    articolo: art. 1, c. 427-436; art. 1, c. 22
+    contenuto: Maggiorazione dell'ammortamento anche per impianti rinnovabili per l'autoconsumo. Mantiene anche nel 2026 le aliquote del 2025 (50% per l'abitazione
+      principale, 36% per le altre); la riduzione slitta al 2027.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: art. 1, c. 55
+    contenuto: Proroga ecobonus e bonus ristrutturazioni fino al 2027 con aliquote più basse (50 o 36% nel 2025, poi 36 o 30%), escludendo le caldaie uniche a combustibili
+      fossili.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  - nome: Decreto-legge 11/2023
+    voti:
+    - 082029
+    articolo: art. 2
+    contenuto: Ferma, per i nuovi interventi, cessione del credito e sconto in fattura sui bonus edilizi, con eccezioni.
+    lettura_1:
+    - contrario, specifica
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-02-16;11
+  - nome: Decreto-legge 212/2023
+    voti:
+    - '237001'
+    articolo: artt. 1 e 3
+    contenuto: Salvaguarda in parte i lavori Superbonus già avviati, ma restringe la detrazione per le barriere architettoniche e alcune eccezioni rimaste.
+    lettura_1:
+    - contrario, specifica
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-29;212
+  - nome: Decreto-legge 39/2024
+    voti:
+    - '298001'
+    articolo: artt. 1, 4-bis e 9-bis
+    contenuto: Riduce ancora le eccezioni per cessione e sconto, divide in dieci anni alcune detrazioni e abbassa al 30% la detrazione sulle ristrutturazioni dal
+      2028 al 2033.
+    lettura_1:
+    - contrario, specifica
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-03-29;39
+  - nome: Legge 111/2023
+    voti:
+    - '138071'
+    - '154079'
+    articolo: 5 e 12
+    contenuto: Delega il Governo a rivedere le detrazioni, tenendo conto dell'efficienza energetica, e le accise secondo l'impatto ambientale.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-08-09;111
+  proposte:
+    PD-IDP:
+      esito: in parte
+      atti:
+      - atto: 508
+        data: '2022-11-03'
+        articolo: art. 1
+        contenuto: Detrazioni più alte per gli impianti fotovoltaici nel Mezzogiorno.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=508
+- programma: pd
+  tema: Sanità
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Legge 197/2022
+    voti:
+    - 027118
+    articolo: art. 1, c. 588
+    contenuto: Cinque milioni in più l'anno per borse di studio a medici che si formano in medicina generale.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-12-29;197
+  proposte:
+    PD-IDP:
+      esito: in parte
+      atti:
+      - atto: 504
+        data: '2022-11-03'
+        articolo: art. 4, comma 2
+        contenuto: Per la carenza di medici di famiglia permette di dare incarichi a laureati in medicina ancora in formazione.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=504
+      - atto: 1741
+        data: '2024-02-26'
+        articolo: art. 3
+        contenuto: Concorsi straordinari per assumere medici e altro personale sanitario.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1741
+      - atto: 662
+        data: '2022-11-30'
+        articolo: art. 1
+        contenuto: Toglie il tetto alla spesa per il personale sanitario.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=662
+- programma: pd
+  tema: Scuola e università
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Decreto-legge 127/2025
+    voti:
+    - '554073'
+    articolo: art. 3
+    contenuto: Destina altre risorse al contratto della scuola 2022-2024.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-09-09;127
+  - nome: Legge 213/2023
+    voti:
+    - '220165'
+    articolo: art. 1, c. 27
+    contenuto: 3 miliardi nel 2024 e 5 l'anno dal 2025 per i contratti del personale statale 2022-2024.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-30;213
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: art. 1, c. 128 e 565
+    contenuto: Risorse per i contratti statali 2025-2027 e fondo per valorizzare il sistema scolastico.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  - nome: Decreto-legge 170/2026
+    voti:
+    - '753001'
+    articolo: art. 3
+    contenuto: Fissa al 10% dello stipendio il premio una tantum per gli insegnanti che completano la formazione incentivata.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-09-30;170
+  - nome: Legge 197/2022
+    voti:
+    - 027118
+    articolo: 1, commi 330 e 561
+    contenuto: Aumento per il solo 2023 ai dipendenti statali e fondo di 150 milioni per valorizzare il personale della scuola.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-12-29;197
+  proposte:
+    PD-IDP:
+      esito: 'no'
+      atti: []
+- programma: pd
+  tema: Giustizia e sicurezza
+  lettura_1: solo in leggi con molte cose
+  lettura_2: solo in leggi con molte cose
+  leggi:
+  - nome: Decreto-legge 19/2024
+    voti:
+    - '282030'
+    articolo: art. 22
+    contenuto: Dal 1° luglio 2026 il Ministero della giustizia può stabilizzare chi ha lavorato almeno 24 mesi, entro i posti disponibili.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-03-02;19
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: art. 1, c. 135
+    contenuto: Autorizza la stabilizzazione dal 1° luglio 2026 fino a 2.600 funzionari e 400 assistenti, con selezione.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  - nome: Decreto-legge 25/2025
+    voti:
+    - '470049'
+    articolo: art. 17-quater
+    contenuto: Abbassa a 12 mesi il periodo di lavoro richiesto e aumenta l'organico del Ministero di 2.600 funzionari e 400 assistenti.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-03-14;25
+  - nome: Legge 199/2025
+    voti:
+    - '590001'
+    articolo: 1, comma 293
+    contenuto: Regola l'uso delle graduatorie della stabilizzazione.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199
+  proposte:
+    PD-IDP:
+      esito: 'no'
+      atti: []
+- programma: pd
+  tema: Energia e ambiente
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    PD-IDP:
+      esito: in parte
+      atti:
+      - atto: 477
+        data: '2022-10-26'
+        articolo: artt. 1 e 5
+        contenuto: Accordi di programma con 800 milioni di opere compensative e riduzione dei costi dell'energia per il territorio di Piombino, sede di un rigassificatore.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=477
+- programma: pd
+  tema: Famiglia e natalità
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    PD-IDP:
+      esito: si
+      atti:
+      - atto: 479
+        data: '2022-10-26'
+        articolo: art. 2
+        contenuto: Permette il matrimonio a persone di sesso diverso o dello stesso sesso.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=479
+- programma: pd
+  tema: Casa, trasporti e grandi opere
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Decreto-legge 5/2023
+    voti:
+    - '055016'
+    articolo: art. 4
+    contenuto: Buono trasporti 2023 per abbonamenti, fino a 60 euro, per redditi fino a 20.000 euro.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-01-14;5
+  - nome: Decreto-legge 144/2022
+    voti:
+    - 009074
+    articolo: art. 12
+    contenuto: Aggiunge 10 milioni al fondo del bonus trasporti 2022.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-09-23;144
+  - nome: Decreto-legge 131/2023
+    voti:
+    - '196066'
+    articolo: art. 2
+    contenuto: La carta per famiglie con pochi mezzi può essere usata anche per abbonamenti al trasporto locale.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-09-29;131
+  proposte:
+    PD-IDP:
+      esito: in parte
+      atti:
+      - atto: 1407
+        data: '2023-09-14'
+        articolo: art. 1
+        contenuto: Fondo per rendere gratuito il trasporto degli alunni tra casa e scuola.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1407
+      - atto: 2503
+        data: '2025-07-09'
+        articolo: art. 1
+        contenuto: Buono trasporti per gli studenti con limite di reddito.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2503
+      - atto: 2949
+        data: '2026-06-04'
+        articolo: art. 13
+        contenuto: Buono trasporti per gli studenti con limite di reddito.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2949
+- programma: pd
+  tema: Immigrazione e cittadinanza
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    PD-IDP:
+      esito: si
+      atti:
+      - atto: 314
+        data: '2022-10-13'
+        articolo: art. 1
+        contenuto: Cittadinanza a chi nasce in Italia da un genitore straniero residente da almeno cinque anni e ai minori che completano un ciclo di studi in Italia.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=314
+- programma: pd
+  tema: Istituzioni e riforme della Costituzione
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    PD-IDP:
+      esito: si
+      atti:
+      - atto: 533
+        data: '2022-11-09'
+        articolo: artt. 1-3
+        contenuto: Regole su statuti, democrazia interna e trasparenza dei partiti, in attuazione dell'articolo 49 della Costituzione.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=533
+- programma: m5s
+  tema: Lavoro e salari
+  lettura_1: solo in parte
+  lettura_2: dubbio
+  leggi:
+  - nome: Legge 144/2025
+    voti:
+    - '210001'
+    articolo: art. 1
+    contenuto: 'Delega al Governo: il minimo è il trattamento economico complessivo dei contratti nazionali più applicati, categoria per categoria. Nessuna cifra
+      oraria fissata per legge.'
+    lettura_1:
+    - in parte, specifica
+    lettura_2:
+    - in parte, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-26;144
+  - nome: Decreto-legge 62/2026
+    voti:
+    - '672060'
+    articolo: art. 7
+    contenuto: Definisce «salario giusto» il trattamento complessivo dei contratti nazionali firmati dalle organizzazioni più rappresentative e lo usa come soglia,
+      anche per i settori non coperti.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-30;62
+  proposte:
+    M5S:
+      esito: si
+      atti:
+      - atto: 306
+        data: '2022-10-13'
+        articolo: art. 2
+        contenuto: La paga oraria minima non può essere inferiore a 9 euro lordi.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=306
+      - atto: 2373
+        data: '2025-04-30'
+        articolo: art. 4
+        contenuto: 'Istituisce il salario minimo legale: il minimo orario non può essere inferiore a 9 euro lordi.'
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2373
+- programma: m5s
+  tema: Tasse
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    M5S:
+      esito: si
+      atti:
+      - atto: 1043
+        data: '2023-03-24'
+        articolo: art. 3
+        contenuto: Delega al Governo per trasformare gradualmente le detrazioni su acquisti tracciabili in rimborsi diretti tramite piattaforme telematiche.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1043
+      - atto: 2780
+        data: '2026-02-02'
+        articolo: art. 1
+        contenuto: Per i redditi fino a 15.000 euro, le spese sanitarie detraibili diventano rimborsi diretti ogni sei mesi.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2780
+- programma: m5s
+  tema: Sanità
+  lettura_1: dubbio
+  lettura_2: dubbio
+  leggi:
+  - nome: Legge 86/2024
+    voti:
+    - '309246'
+    articolo: artt. 2, 3 (c. 3, lett. f) e 4
+    contenuto: 'Regola le intese con cui lo Stato trasferisce funzioni alle Regioni. La tutela della salute è fra le materie per cui fissare prima i livelli essenziali
+      delle prestazioni: non è esclusa.'
+    lettura_1:
+    - contrario, specifica
+    lettura_2:
+    - contrario, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-06-26;86
+  proposte:
+    M5S:
+      esito: si
+      atti:
+      - atto: 312
+        data: '2022-10-13'
+        articolo: art. 1
+        contenuto: Modifica l'articolo 117 della Costituzione e riporta la tutela della salute alla competenza dello Stato.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=312
+- programma: m5s
+  tema: Scuola e università
+  lettura_1: legame chiaro
+  lettura_2: dubbio
+  leggi:
+  - nome: Legge 104/2026
+    voti:
+    - '577001'
+    articolo: art. 1, c. 1-3 e 5
+    contenuto: Attività scolastiche su temi di sessualità solo con consenso preventivo delle famiglie (o degli studenti maggiorenni), dopo aver mostrato il materiale.
+      Escluse nella scuola dell'infanzia e primaria, salvo quanto previsto dalle Indicazioni nazionali.
+    lettura_1:
+    - contrario, specifica
+    lettura_2:
+    - contrario, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-06-09;104
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: art. 1, c. 578
+    contenuto: 500.000 euro per il 2025 per interventi nelle scuole medie e superiori su salute sessuale ed educazione sessuale e affettiva.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  - nome: Legge 199/2025
+    voti:
+    - '590001'
+    articolo: art. 1, c. 233
+    contenuto: Fondo di 7 milioni l'anno per 2026 e 2027, tramite i Comuni, per attività nelle scuole medie e superiori contro la violenza sulle donne e per la consapevolezza
+      affettiva.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199
+  - nome: Decreto-legge 170/2026
+    voti:
+    - '753001'
+    articolo: 4, commi 3 e 3-bis
+    contenuto: Destina l'aumento del fondo contro il cyberbullismo a progetti che comprendono rispetto, relazioni e affettività.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-09-30;170
+  proposte:
+    M5S:
+      esito: si
+      atti:
+      - atto: 1571
+        data: '2023-11-27'
+        articolo: artt. 1 e 2
+        contenuto: Introduce a scuola l'insegnamento dell'educazione affettiva e sessuale.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1571
+- programma: m5s
+  tema: Giustizia e sicurezza
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    M5S:
+      esito: si
+      atti:
+      - atto: 309
+        data: '2022-10-13'
+        articolo: artt. 1 e 2
+        contenuto: Crea le direzioni distrettuali e la Direzione nazionale del lavoro, guidata dal Procuratore nazionale del lavoro.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=309
+- programma: m5s
+  tema: Energia e ambiente
+  lettura_1: legame chiaro
+  lettura_2: legame chiaro
+  leggi:
+  - nome: Decreto-legge 176/2022
+    voti:
+    - '034001'
+    articolo: art. 9
+    contenuto: Porta il Superbonus dal 110% al 90% per le spese 2023, con eccezioni.
+    lettura_1:
+    - contrario, molte cose
+    lettura_2:
+    - contrario, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-11-18;176
+  - nome: Decreto-legge 11/2023
+    voti:
+    - 082029
+    articolo: art. 2
+    contenuto: Ferma, per i nuovi interventi, cessione del credito e sconto in fattura sui bonus edilizi, con eccezioni.
+    lettura_1:
+    - contrario, specifica
+    lettura_2:
+    - contrario, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-02-16;11
+  - nome: Decreto-legge 212/2023
+    voti:
+    - '237001'
+    articolo: artt. 1 e 3
+    contenuto: Salvaguarda in parte i lavori Superbonus già avviati, ma restringe la detrazione per le barriere architettoniche e alcune eccezioni rimaste.
+    lettura_1:
+    - contrario, specifica
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-29;212
+  - nome: Decreto-legge 39/2024
+    voti:
+    - '298001'
+    articolo: artt. 1, 4-bis e 9-bis
+    contenuto: Riduce ancora le eccezioni per cessione e sconto, divide in dieci anni alcune detrazioni e abbassa al 30% la detrazione sulle ristrutturazioni dal
+      2028 al 2033.
+    lettura_1:
+    - contrario, specifica
+    lettura_2:
+    - contrario, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-03-29;39
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: art. 1, c. 55
+    contenuto: Proroga ecobonus e bonus ristrutturazioni fino al 2027 con aliquote più basse (50 o 36% nel 2025, poi 36 o 30%), escludendo le caldaie uniche a combustibili
+      fossili.
+    lettura_1:
+    - contrario, molte cose
+    lettura_2:
+    - contrario, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  - nome: Legge 199/2025
+    voti:
+    - '590001'
+    articolo: art. 1, c. 22
+    contenuto: Mantiene anche nel 2026 le aliquote del 2025 (50% per l'abitazione principale, 36% per le altre); la riduzione slitta al 2027.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199
+  proposte:
+    M5S:
+      esito: in parte
+      atti:
+      - atto: 545
+        data: '2022-11-10'
+        articolo: art. 1
+        contenuto: Detrazione del 40% per i lavori sulla casa fino al 2030, del 100% per fotovoltaico, ricarica di veicoli elettrici e barriere architettoniche.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=545
+- programma: m5s
+  tema: Famiglia e natalità
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    M5S:
+      esito: si
+      atti:
+      - atto: 2039
+        data: '2024-09-16'
+        articolo: art. 1
+        contenuto: Porta il congedo del padre a sei mesi, quanto quello della madre.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2039
+- programma: m5s
+  tema: Casa, trasporti e grandi opere
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Legge 197/2022
+    voti:
+    - 027118
+    articolo: art. 1, c. 74
+    contenuto: Proroga fino al 31 dicembre 2023 gli sgravi per la prima casa degli under 36.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-12-29;197
+  - nome: Decreto-legge 215/2023
+    voti:
+    - '247076'
+    articolo: art. 3, c. 12-terdecies
+    contenuto: Estende gli sgravi agli atti definitivi del 2024 se il preliminare era registrato entro il 2023.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-30;215
+  - nome: Legge 213/2023
+    voti:
+    - '220165'
+    articolo: 1, commi 7 e 8
+    contenuto: Proroga al 2024 la garanzia rafforzata sul mutuo e rifinanzia il fondo.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-30;213
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: 1, commi 112-115
+    contenuto: Estende la garanzia rafforzata sul mutuo fino al 2027 e rifinanzia il fondo.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  - nome: Decreto-legge 95/2025
+    voti:
+    - '524040'
+    articolo: 6-ter
+    contenuto: Aggiunge 30 milioni al fondo di garanzia per la prima casa nel 2025.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-06-30;95
+  - nome: Decreto-legge 156/2025
+    voti:
+    - '581088'
+    articolo: '2'
+    contenuto: Aggiunge 75,6 milioni allo stesso fondo nel 2025.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-10-29;156
+  proposte:
+    M5S:
+      esito: 'no'
+      atti: []
+- programma: m5s
+  tema: Immigrazione e cittadinanza
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    M5S:
+      esito: si
+      atti:
+      - atto: 617
+        data: '2022-11-22'
+        articolo: art. 1
+        contenuto: Cittadinanza al minore nato in Italia, o arrivato entro i 12 anni, che ha frequentato regolarmente la scuola per almeno cinque anni.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=617
+- programma: m5s
+  tema: Istituzioni e riforme della Costituzione
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    M5S:
+      esito: 'no'
+      atti: []
+- programma: centrodestra
+  tema: Lavoro e salari
+  lettura_1: solo in leggi con molte cose
+  lettura_2: solo in leggi con molte cose
+  leggi:
+  - nome: Legge 197/2022
+    voti:
+    - 027118
+    articolo: art. 1, c. 281
+    contenuto: Nel 2023 contributi dei lavoratori ridotti di 2 punti, 3 per le paghe più basse.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-12-29;197
+  - nome: Decreto-legge 48/2023
+    voti:
+    - '129065'
+    articolo: art. 39
+    contenuto: Altri 4 punti in meno da luglio a dicembre 2023.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-05-04;48
+  - nome: Legge 213/2023
+    voti:
+    - '220165'
+    articolo: art. 1, c. 15
+    contenuto: Riduzione di 6 o 7 punti per tutto il 2024.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-30;213
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: art. 1, c. 4-9
+    contenuto: Al posto del taglio dei contributi, una somma esente fino a 20.000 euro di reddito e una detrazione per i redditi superiori, fino a 40.000.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  proposte:
+    FDI:
+      esito: in parte
+      atti:
+      - atto: 2688
+        data: '2025-11-06'
+        articolo: art. 2
+        contenuto: Gli aumenti dei rinnovi contrattuali, fino a 2.000 euro l'anno e a certe condizioni, non pagano imposte né contributi.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2688
+      - atto: 3166
+        data: '2026-10-27'
+        articolo: art. 1
+        contenuto: Per due anni niente contributi e IRPEF su una mensilità aggiuntiva data ai dipendenti per ogni figlio, fino a 3.000 euro.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3166
+    LEGA:
+      esito: in parte
+      atti:
+      - atto: 2401
+        data: '2025-05-14'
+        articolo: art. 1
+        contenuto: Imposta del 5% per cinque anni sui redditi fino a 40.000 euro dei giovani assunti nel 2026-2027 e maggiore deduzione del costo del lavoro per chi
+          assume.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2401
+      - atto: 93
+        data: '2022-10-13'
+        articolo: art. 1
+        contenuto: Le imprese deducono al 200% l'aumento del costo del personale rispetto ai tre anni precedenti.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=93
+    FI-PPE:
+      esito: in parte
+      atti:
+      - atto: 2398
+        data: '2025-05-13'
+        articolo: art. 1
+        contenuto: In via sperimentale, gli aumenti dei rinnovi contrattuali non pagano IRPEF né contributi.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2398
+      - atto: 1328
+        data: '2023-07-25'
+        articolo: art. 2
+        contenuto: Tredicesima, straordinari e lavoro notturno senza imposte, fino a 5.000 euro l'anno, per redditi fino a 25.000 euro.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1328
+    NM:
+      esito: 'no'
+      atti: []
+- programma: centrodestra
+  tema: Tasse
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Legge 111/2023
+    voti:
+    - '138071'
+    - '154079'
+    articolo: art. 10, c. 1, lett. a
+    contenuto: Delega a razionalizzare registro, bollo e altri tributi indiretti, anche unendo o togliendo casi tassati.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-08-09;111
+  proposte:
+    FDI:
+      esito: in parte
+      atti:
+      - atto: 837
+        data: '2023-01-30'
+        articolo: art. 1
+        contenuto: Abolisce il superbollo, l'addizionale sul bollo delle auto potenti.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=837
+    LEGA:
+      esito: in parte
+      atti:
+      - atto: 123
+        data: '2022-10-13'
+        articolo: art. 1
+        contenuto: Abolisce l'imposta di bollo sugli estratti conto bancari e postali e sui libretti di risparmio.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=123
+      - atto: 760
+        data: '2023-01-11'
+        articolo: art. 1
+        contenuto: Abolisce il superbollo sulle auto potenti.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=760
+    FI-PPE:
+      esito: 'no'
+      atti: []
+    NM:
+      esito: 'no'
+      atti: []
+- programma: centrodestra
+  tema: Sanità
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    FDI:
+      esito: in parte
+      atti:
+      - atto: 502
+        data: '2022-11-02'
+        articolo: art. 1
+        contenuto: Riconosce la fibromialgia come malattia cronica e invalidante, con esenzione dal ticket.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=502
+      - atto: 765
+        data: '2023-01-12'
+        articolo: art. 1
+        contenuto: Riconosce l'apnea ostruttiva nel sonno come malattia cronica e invalidante, con esenzione dal ticket.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=765
+      - atto: 2214
+        data: '2025-01-23'
+        articolo: art. 1
+        contenuto: Riconosce l'alopecia, con esenzione dal ticket per le prestazioni collegate.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2214
+    LEGA:
+      esito: in parte
+      atti:
+      - atto: 112
+        data: '2022-10-13'
+        articolo: art. 1
+        contenuto: Riconosce la fibromialgia, con esenzione dal ticket.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=112
+      - atto: 252
+        data: '2022-10-13'
+        articolo: art. 1
+        contenuto: Riconosce l'apnea ostruttiva nel sonno come malattia cronica e invalidante, con esenzione dal ticket.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=252
+      - atto: 1397
+        data: '2023-09-12'
+        articolo: art. 1
+        contenuto: Riconosce la sindrome da fatica cronica come malattia invalidante, con esenzione dal ticket.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1397
+    FI-PPE:
+      esito: in parte
+      atti:
+      - atto: 1525
+        data: '2023-11-02'
+        articolo: art. 1
+        contenuto: Riconosce la fibromialgia come malattia invalidante, con esenzione dal ticket.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1525
+    NM:
+      esito: 'no'
+      atti: []
+- programma: centrodestra
+  tema: Scuola e università
+  lettura_1: solo in parte
+  lettura_2: solo in leggi con molte cose
+  leggi:
+  - nome: Legge 199/2025
+    voti:
+    - '590001'
+    articolo: art. 1, c. 519
+    contenuto: Solo per il 2026, contributo fino a 1.500 euro per studenti di scuole paritarie (medie e primi due anni delle superiori) con ISEE fino a 30.000 euro;
+      20 milioni in tutto.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199
+  proposte:
+    FDI:
+      esito: 'no'
+      atti: []
+    LEGA:
+      esito: in parte
+      atti:
+      - atto: 2717
+        data: '2025-11-26'
+        articolo: artt. 1 e 2
+        contenuto: Crea un «buono scuola» da 300 a 1.700 euro per tre anni scolastici, per i genitori con ISEE fino a 40.000 euro che provvedono privatamente o direttamente
+          all'istruzione dei figli.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2717
+      - atto: 175
+        data: '2022-10-13'
+        articolo: art. 1
+        contenuto: Toglie dall'articolo 33 della Costituzione le parole «senza oneri per lo Stato» sulle scuole private.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=175
+    FI-PPE:
+      esito: 'no'
+      atti: []
+    NM:
+      esito: 'no'
+      atti: []
+- programma: centrodestra
+  tema: Giustizia e sicurezza
+  lettura_1: legame chiaro
+  lettura_2: legame chiaro
+  leggi:
+  - nome: Riforma costituzionale della giustizia
+    voti:
+    - '410031'
+    - '531001'
+    articolo: artt. 2, 3 e 4
+    contenuto: Carriere distinte per giudici e pubblici ministeri; due Consigli superiori separati, con componenti estratti a sorte; Alta Corte per la disciplina
+      al posto del CSM.
+    lettura_1:
+    - fa, specifica
+    lettura_2:
+    - fa, specifica
+    fonte: https://www.senato.it/uri-res/N2Ls?urn:senato-it:parl:ddl:senato;19.legislatura;1353
+  proposte:
+    FDI:
+      esito: 'no'
+      atti: []
+    LEGA:
+      esito: si
+      atti:
+      - atto: 824
+        data: '2023-01-26'
+        articolo: artt. 1-10
+        contenuto: 'Modifica la Costituzione: carriere separate per giudici e pubblici ministeri e due Consigli superiori della magistratura.'
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=824
+    FI-PPE:
+      esito: si
+      atti:
+      - atto: 806
+        data: '2023-01-24'
+        articolo: artt. 1-7
+        contenuto: 'Modifica la Costituzione: carriere separate per giudici e pubblici ministeri e due Consigli superiori della magistratura.'
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=806
+    NM:
+      esito: 'no'
+      atti: []
+- programma: centrodestra
+  tema: Energia e ambiente
+  lettura_1: solo in leggi con molte cose
+  lettura_2: solo in leggi con molte cose
+  leggi:
+  - nome: Decreto-legge 176/2022
+    voti:
+    - '034001'
+    articolo: art. 4
+    contenuto: Permette nuove concessioni di gas in mare in alcune aree (fra 9 e 12 miglia e davanti al delta del Po), per giacimenti sopra 500 milioni di metri cubi,
+      in cambio di gas a prezzo accessibile per l'industria.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-11-18;176
+  - nome: Decreto-legge 181/2023
+    voti:
+    - '234001'
+    articolo: art. 2
+    contenuto: Rivede la procedura per dare gas nazionale alle industrie, con concessioni esistenti e nuove.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-09;181
+  - nome: Decreto-legge 153/2024
+    voti:
+    - '396039'
+    articolo: '2'
+    contenuto: Cancella il piano che limitava le aree per gli idrocarburi e riduce da dodici a nove miglia la distanza dalla costa per il gas.
+    lettura_1: []
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-10-17;153
+  proposte:
+    FDI:
+      esito: 'no'
+      atti: []
+    LEGA:
+      esito: 'no'
+      atti: []
+    FI-PPE:
+      esito: 'no'
+      atti: []
+    NM:
+      esito: 'no'
+      atti: []
+- programma: centrodestra
+  tema: Famiglia e natalità
+  lettura_1: solo in parte
+  lettura_2: solo in parte
+  leggi:
+  - nome: Legge 213/2023
+    voti:
+    - '220165'
+    articolo: art. 1, c. 177
+    contenuto: Bonus nido più alto per i nati dal 2024 se c'è già un figlio sotto i dieci anni, con ISEE fino a 40.000 euro.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-30;213
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: art. 1, c. 209-211
+    contenuto: Estende l'aumento anche senza altri figli e toglie l'assegno unico dal calcolo ISEE del bonus.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  - nome: Decreto-legge 123/2023
+    voti:
+    - '191019'
+    articolo: art. 11
+    contenuto: Nuovo piano per aumentare i posti nido da 0 a 2 anni.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-09-15;123
+  - nome: Decreto-legge 95/2025
+    voti:
+    - '524040'
+    articolo: art. 6-bis
+    contenuto: Chiarisce quali servizi danno diritto al bonus nido e rende la domanda valida per più anni.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-06-30;95
+  - nome: Decreto-legge 45/2025
+    voti:
+    - '489026'
+    articolo: '3'
+    contenuto: Nuovo bando per costruire posti nei nidi con fondi europei.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-04-07;45
+  - nome: Legge 197/2022
+    voti:
+    - 027118
+    articolo: 1, comma 357
+    contenuto: Aumenta l'assegno unico, tra gli altri per i figli sotto un anno.
+    lettura_1: []
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-12-29;197
+  proposte:
+    FDI:
+      esito: si
+      atti:
+      - atto: 1019
+        data: '2023-03-17'
+        articolo: artt. 3 e 12
+        contenuto: Delega al Governo per rendere gratuiti i servizi educativi e le scuole dell'infanzia da 0 a 6 anni, senza limiti di reddito; agevolazione fiscale
+          per gli asili nido aziendali.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=1019
+    LEGA:
+      esito: in parte
+      atti:
+      - atto: 151
+        data: '2022-10-13'
+        articolo: artt. 2 e 3
+        contenuto: 1.000 euro al mese alle madri senza lavoro con reddito fino a 15.000 euro; delega per asili nido gratuiti per i loro figli.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=151
+    FI-PPE:
+      esito: 'no'
+      atti: []
+    NM:
+      esito: 'no'
+      atti: []
+- programma: centrodestra
+  tema: Casa, trasporti e grandi opere
+  lettura_1: legame chiaro
+  lettura_2: legame chiaro
+  leggi:
+  - nome: Decreto-legge 35/2023
+    voti:
+    - '103052'
+    articolo: artt. 1, 2 e 4
+    contenuto: Riavvia società, concessione, contratti e progetto del ponte sullo Stretto.
+    lettura_1:
+    - fa, specifica
+    lettura_2:
+    - fa, specifica
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-03-31;35
+  - nome: Legge 197/2022
+    voti:
+    - 027118
+    articolo: art. 1, c. 487-493
+    contenuto: Dichiara l'opera prioritaria e prepara la ripresa della società concessionaria.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-12-29;197
+  - nome: Legge 213/2023
+    voti:
+    - '220165'
+    articolo: art. 1, c. 272
+    contenuto: Autorizza 9,3 miliardi di spesa per l'opera.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-30;213
+  - nome: Legge 207/2024
+    voti:
+    - '402174'
+    articolo: art. 1, c. 528
+    contenuto: Riscrive la spesa autorizzata e aggiunge le opere collegate.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207
+  - nome: Decreto-legge 89/2024
+    voti:
+    - '336001'
+    articolo: art. 2
+    contenuto: Norme per far funzionare la società concessionaria e costruire per fasi.
+    lettura_1:
+    - fa, molte cose
+    lettura_2: []
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-06-29;89
+  - nome: Decreto-legge 73/2025
+    voti:
+    - '508060'
+    articolo: art. 1
+    contenuto: Corregge regole su prezzi, contratti ed espropri per avviare i cantieri.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-05-21;73
+  - nome: Decreto-legge 32/2026
+    voti:
+    - '655001'
+    articolo: art. 1
+    contenuto: Fa ripetere i passaggi di approvazione dopo le decisioni della Corte dei conti e sposta nel tempo la spesa.
+    lettura_1:
+    - fa, molte cose
+    lettura_2:
+    - fa, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-03-11;32
+  proposte:
+    FDI:
+      esito: 'no'
+      atti: []
+    LEGA:
+      esito: 'no'
+      atti: []
+    FI-PPE:
+      esito: 'no'
+      atti: []
+    NM:
+      esito: si
+      atti:
+      - atto: 420
+        data: '2022-10-20'
+        articolo: art. 1
+        contenuto: Dichiara prioritario il collegamento stabile viario e ferroviario tra la Sicilia e il continente, con un commissario e tempi per il progetto.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=420
+- programma: centrodestra
+  tema: Immigrazione e cittadinanza
+  lettura_1: solo in parte
+  lettura_2: solo in leggi con molte cose
+  leggi:
+  - nome: Decreto-legge 145/2023
+    voti:
+    - '214001'
+    articolo: art. 21, c. 1
+    contenuto: Fondo di 46,9 milioni nel 2023 per l'accoglienza dei migranti, anche per i Comuni e per i minori non accompagnati.
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-10-18;145
+  - nome: Legge 213/2023
+    voti:
+    - '220165'
+    articolo: art. 1, c. 361
+    contenuto: 'Rifinanzia lo stesso fondo: 172,7 milioni nel 2024, 269,2 nel 2025, 185 nel 2026.'
+    lettura_1:
+    - in parte, molte cose
+    lettura_2:
+    - in parte, molte cose
+    fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-30;213
+  proposte:
+    FDI:
+      esito: 'no'
+      atti: []
+    LEGA:
+      esito: in parte
+      atti:
+      - atto: 522
+        data: '2022-11-07'
+        articolo: art. 1
+        contenuto: Lo Stato paga dal 30 al 70% delle spese degli enti locali per i minori accolti in comunità.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=522
+    FI-PPE:
+      esito: in parte
+      atti:
+      - atto: 894
+        data: '2023-02-17'
+        articolo: art. 1
+        contenuto: Fondo da 250 milioni l'anno per le spese dei Comuni per i minori accolti in comunità.
+        link: https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=894
+    NM:
+      esito: 'no'
+      atti: []
+- programma: centrodestra
+  tema: Istituzioni e riforme della Costituzione
+  lettura_1: mai votato
+  lettura_2: mai votato
+  leggi: []
+  proposte:
+    FDI:
+      esito: 'no'
+      atti: []
+    LEGA:
+      esito: 'no'
+      atti: []
+    FI-PPE:
+      esito: 'no'
+      atti: []
+    NM:
+      esito: 'no'
+      atti: []

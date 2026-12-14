@@ -121,6 +121,7 @@
       if (b === "storia") return ["storia/decisioni_1977_2026.csv", "storia/periodi.yaml"];
       if (b === "governi" || b === "verifica") return ["storia/governi_confronto.csv", "storia/legislature_confronto.csv", "storia/punti_di_vista.csv", "storia/punti_di_vista_ambiti.csv"];
       if (b === "voti") return ["dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/12_voti_camera_tipi.csv", "dati/serie/12_voti_camera_buchi.csv"];
+      if (b === "promesse") return ["temi/promesse_regola.md", "temi/promesse_scelte.yaml", "temi/promesse_esiti.yaml", "dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/13_proposte_camera.csv"];
       if (b === "sicurezza") return ["sicurezza_bes", "reati_denunciati_it", "reati_europa", "omicidi_vittime_it", "omicidi_dal_1993_it", "reati_province", "quota_denunce"].map((n) => `dati/serie/11_${n}.csv`);
       if (b === "fonti") return ["sistema/stato/fonti.json", "sistema/stato/ultima_sentinella.json"];
       if (b === "controllo") return ["sistema/doppio_controllo.yaml", "sistema/stato/doppio_controllo.json"];
@@ -1694,6 +1695,75 @@
       <p class="nota">Fonti: ${ext("https://dati.camera.it/", "Camera dei deputati, dati aperti")}; ${ext("https://documenti.camera.it/apps/votazioni/votazionitutte/formVotazioni.asp?Legislatura=19", "schede ufficiali delle votazioni")}. Programma: ${ext(repo + "/blob/main/dati/script/12_voti_camera.py", "dati/script/12_voti_camera.py")}.</p>`;
   }
 
+  // ---------- Promesse e voti (temi/promesse_scelte.yaml, temi/promesse_esiti.yaml; esiti calcolati da sistema/esporta_web.py) ----------
+  const PV = D.promesse || {};
+  const PV_ESITI = { coerente: ["favorevole", "circle-check", "Voto coerente"], contrario: ["attenzione", "circle-x", "Voto contrario"], mai: ["", "circle-dashed", "Mai votato"], dubbio: ["", "circle-help", "Non si può dire"] };
+  const PV_NOMI = { azione: "Azione e Italia Viva", pd: "Partito Democratico", centrodestra: "Centrodestra" };
+  const PV_STATI = { "legame chiaro": "c'è una legge specifica", "solo in parte": "le leggi votate fanno solo una parte della promessa", "solo in leggi con molte cose": "la promessa è dentro leggi che parlano di molte cose", "dubbio": "il legame con le leggi è dubbio", "mai votato": "non è mai stata votata" };
+  const PV_PROPOSTA = { "sì": "sì", "si": "sì", "in parte": "sì, ma copre solo una parte", "no": "non trovata" };
+  const PV_VERSO = { fa: "Fa la cosa promessa", contrario: "Va nel verso opposto", "in parte": "Ne fa una parte" };
+  const pvFrase = (f) => { const s = f === f.toUpperCase() ? f.toLowerCase().replace("costituzione", "Costituzione").replace("stato", "Stato").replace("titolo v ", "Titolo V ") : f; return s.charAt(0).toUpperCase() + s.slice(1); };
+  function pvMotivo(p, g) {
+    if (g.esito !== "dubbio") return "";
+    return { lettori: `i due lettori non concordano. Per uno ${PV_STATI[p.letture[0]]}; per l'altro ${PV_STATI[p.letture[1]]}.`, parte: "le leggi votate fanno solo una parte della promessa.", molte: "la promessa è dentro leggi che parlano di molte cose, e il voto riguarda tutto il testo.",
+      legame: "il legame tra la promessa e le leggi votate è dubbio.", astenuto: "il gruppo si è astenuto.", diviso: "il gruppo si è diviso.", assente: "il gruppo non ha votato.", "voti opposti": "il gruppo ha votato in modi diversi su leggi diverse." }[g.motivo] || "";
+  }
+  function pvLegge(l, p) {
+    const verso = (x) => [...new Set(x.map((y) => y.split(", ")[0]))], uno = !l.letture[0].length || !l.letture[1].length, a = verso(l.letture[0]), b = verso(l.letture[1]);
+    const tutti = [...new Set([...a, ...b])], molte = l.letture.flat().some((x) => x.endsWith("molte cose"));
+    const voti = l.voti.map((i) => VC.voti.find((v) => v.id === i)).filter(Boolean);
+    const num = (voti.find((v) => v.legge) || {}).legge;
+    return `<li><h4>${esc(l.nome)}${num && !/^Legge/.test(l.nome) ? `, convertito nella legge ${esc(num.replace(/^Legge /, ""))}` : ""}</h4>
+      <p>${esc(l.contenuto)} <span class="nota">(${esc(l.articolo)})</span></p>
+      <p class="nota">${tutti.length === 1 ? PV_VERSO[tutti[0]] : "I lettori non concordano sul verso"}.${molte ? " La legge parla anche di altro." : ""}${uno ? " Collegata da un solo lettore." : ""}</p>
+      ${voti.map((v) => { const per = (x) => p.gruppi.filter((g) => (v.pos[g.g] || "") === x).map((g) => VC.nomi[g.g]); return `<p class="nota">Voto finale, ${dataBreve(v.data)}. ${["f", "c", "a", "d", ""].map((x) => [VC_POS[x], per(x)]).filter((x) => x[1].length).map(([n, q]) => `<strong>${n}:</strong> ${esc(q.join(", "))}`).join(". ")}. ${ext(v.link, "Scheda del voto")}</p>`; }).join("")}
+      <p class="nota">${ext(l.fonte, "Testo ufficiale")}</p></li>`.replace("convertito nella legge Legge", "convertito nella legge");
+  }
+  function pvVoce(s, p, perTema) {
+    const uguali = new Set(p.gruppi.map((g) => g.esito + g.motivo)).size === 1, atti = p.gruppi.filter((g) => g.atti.length);
+    const prop = [...new Set(p.gruppi.map((g) => g.proposta))].map((e) => [e, p.gruppi.filter((g) => g.proposta === e).map((g) => VC.nomi[g.g])]);
+    const blocchi = uguali ? [[p.gruppi[0], p.gruppi.map((g) => VC.nomi[g.g])]] : p.gruppi.map((g) => [g, [VC.nomi[g.g]]]);
+    return `<li class="card"><p class="etichetta">${esc(perTema ? s.nome : p.tema)}</p>
+      <h3>«${esc(pvFrase(p.frase))}»</h3>
+      <p class="nota">${ext(`${s.link}#page=${p.pagina}`, `Programma 2022, pagina ${p.pagina}`)}</p>
+      ${blocchi.map(([g, n]) => `<div class="pv-esito">${chip(PV_ESITI[g.esito])}<p>${n.length > 1 || p.gruppi.length > 1 ? `<strong>${esc(n.join(", "))}</strong>` : ""}${pvMotivo(p, g) ? `${p.gruppi.length > 1 ? ": " : ""}${esc(p.gruppi.length > 1 ? pvMotivo(p, g) : pvMotivo(p, g).replace(/^./, (c) => c.toUpperCase()))}` : g.esito === "coerente" || g.esito === "contrario" ? `${p.gruppi.length > 1 ? ": " : ""}${esc(pvCome(p, g, p.gruppi.length > 1))}` : p.gruppi.length > 1 ? "" : "Nessun voto finale della Camera su questa promessa."}</p></div>`).join("")}
+      ${p.note.map((n) => `<div class="avviso info"><p>${esc(n.testo)}${n.fonti.length ? ` ${n.fonti.map((f) => ext(f.link, esc(f.nome))).join(" ")}` : ""}</p></div>`).join("")}
+      <p><strong>Un suo deputato ha presentato una proposta di legge?</strong> ${prop.map(([e, n]) => p.gruppi.length > 1 ? `${esc(n.join(", "))}: ${PV_PROPOSTA[e] || esc(e)}` : (PV_PROPOSTA[e] || e).replace(/^./, (c) => c.toUpperCase())).join(". ")}.</p>
+      ${p.leggi.length ? `<details class="tx-dettaglio"><summary>${p.leggi.length === 1 ? "La legge e il voto" : `Le ${p.leggi.length} leggi e i voti`}</summary><ul class="pv-leggi">${p.leggi.map((l) => pvLegge(l, p)).join("")}</ul></details>` : ""}
+      ${atti.length ? `<details class="tx-dettaglio"><summary>Le proposte di legge presentate</summary><ul class="pv-leggi">${[...new Map(atti.flatMap((g) => g.atti.map((a) => [a.atto, a]))).values()].map((a) => `<li><p>${p.gruppi.length > 1 ? `<strong>${esc(atti.filter((g) => g.atti.some((x) => x.atto === a.atto)).map((g) => VC.nomi[g.g]).join(", "))}.</strong> ` : ""}${esc(a.contenuto)}</p><p class="nota">${dataBreve(a.data)}. ${ext(a.link, `Atto Camera ${a.atto}`)}</p></li>`).join("")}</ul></details>` : ""}
+      ${p.altra ? `<p class="nota">Un lettore avrebbe scelto un'altra promessa: «${esc(p.altra)}». Vale quella che nel programma viene prima.</p>` : ""}</li>`;
+  }
+  // come ha votato il gruppo sulle sole leggi specifiche che decidono l'esito
+  function pvCome(p, g, minuscolo) {
+    const L = p.leggi.filter((l) => ["fa, specifica", "contrario, specifica"].includes(l.letture[0].join()) && l.letture[0].join() === l.letture[1].join());
+    const fa = L.every((l) => l.letture[0][0].startsWith("fa")), si = (g.esito === "coerente") === fa, t = `${si ? "sì" : "no"} a ${L.length > 1 ? "leggi che" : "una legge che"} ${fa ? (L.length > 1 ? "fanno la cosa promessa" : "fa la cosa promessa") : (L.length > 1 ? "vanno nel verso opposto" : "va nel verso opposto")}: ${L.map((l) => l.nome.charAt(0).toLowerCase() + l.nome.slice(1)).join(" e ")}.`;
+    return minuscolo ? t : t.charAt(0).toUpperCase() + t.slice(1);
+  }
+  function promesseVista(params) {
+    if (!PV.programmi || !VC.voti) return `${schedeDati("promesse")}${vuoto("Promesse e voti non ancora disponibili.")}`;
+    const T = PV.testi, S = PV.programmi.map((x) => ({ ...x, nome: PV_NOMI[x.id] || x.nome })).sort((a, b) => a.nome.localeCompare(b.nome, "it")), temi = S[0].promesse.map((p) => p.tema), ti = parseInt(params.get("tema"), 10);
+    const tema = temi[ti - 1], s = S.find((x) => x.id === params.get("p")) || S[0], tutte = S.flatMap((x) => x.promesse);
+    const casi = { si: tutte.filter((p) => p.gruppi.some((g) => g.esito === "coerente" || g.esito === "contrario")).length, mai: tutte.filter((p) => p.gruppi[0].esito === "mai").length };
+    const voci = tema ? S.map((x) => pvVoce(x, x.promesse.find((p) => p.tema === tema), true)) : s.promesse.map((p) => pvVoce(s, p, false));
+    return `${schedeDati("promesse")}
+      <p class="risposta">${esc(T.intro)}</p>
+      <div class="avviso"><div class="avviso-titolo">${icona("info")}Da sapere prima</div><p>${esc(T.maggioranza)}</p></div>
+      <section class="blocco"><h2>In breve</h2><div class="st-dati">
+        <div class="card kpi"><p class="etichetta">Confronto possibile</p><p class="st-num">${casi.si} su ${tutte.length}</p><p class="nota">C'è una legge specifica su quella promessa e un voto finale.</p></div>
+        <div class="card kpi"><p class="etichetta">Mai votate</p><p class="st-num">${casi.mai} su ${tutte.length}</p><p class="nota">La Camera non ha fatto nessun voto finale.</p></div>
+        <div class="card kpi"><p class="etichetta">Non si può dire</p><p class="st-num">${tutte.length - casi.si - casi.mai} su ${tutte.length}</p><p class="nota">Legge parziale, legge con molte cose o lettori in disaccordo.</p></div></div></section>
+      <section class="blocco" id="pv-scelta"><h2>Le promesse</h2>
+        <p class="nota">Guarda un programma</p><div class="segmenti" role="group" aria-label="Programma">${S.map((x) => `<a class="btn s ${!tema && x === s ? "primario" : ""}" href="#/dati/promesse?p=${x.id}" ${!tema && x === s ? 'aria-current="true"' : ""}>${esc(x.nome)}</a>`).join("")}</div>
+        <div class="filtri-barra"><label class="campo">Oppure confronta tutti su un tema<select id="pv-tema"><option value="">Scegli un tema</option>${temi.map((x, i) => `<option value="${i + 1}" ${x === tema ? "selected" : ""}>${esc(x)}</option>`).join("")}</select></label></div>
+        <h3 id="pv-titolo" tabindex="-1">${esc(tema || s.nome)}</h3>${!tema && s.gruppi !== s.nome ? `<p class="nota">Gruppi alla Camera: ${esc(s.gruppi)}.</p>` : ""}
+        <ul class="vc-elenco">${voci.join("")}</ul></section>
+      <section class="card blocco"><h2>Che cosa vogliono dire gli esiti</h2><dl class="pv-legenda">${["coerente", "contrario", "mai", "dubbio"].map((k) => `<dt>${chip(PV_ESITI[k])}</dt><dd>${esc(T.esiti[k])}</dd>`).join("")}</dl></section>
+      <div class="avviso"><div class="avviso-titolo">${icona("info")}Non è una pagella</div><p>${esc(T.non_pagella)}</p></div>
+      <section class="blocco"><h2>Come abbiamo scelto</h2><p>${esc(T.scelta)} ${ext(repo + "/blob/main/temi/promesse_regola.md", "Leggi la regola")}</p>
+        <details class="tx-dettaglio"><summary>I limiti di questo confronto</summary><ul>${T.limiti.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details></section>
+      <p class="nota">Fonti: ${ext("https://dait.interno.gov.it/elezioni/trasparenza/elezioni-politiche-2022", "Ministero dell'Interno, programmi depositati")}; ${ext("https://dati.camera.it/", "Camera dei deputati")}; ${ext("https://www.normattiva.it/", "Normattiva")}. Tutti i voti: <a href="#/dati/voti">Voti alla Camera</a>.</p>`;
+  }
+
   // ---------- Governi a confronto (storia/governi_confronto.csv) ----------
   const GV = D.governi || { righe: [] };
   const AMBITI_GV = [["conti", "Conti pubblici"], ["crescita", "Crescita"], ["lavoro", "Lavoro"], ["qualità del lavoro", "Qualità del lavoro"], ["prezzi e mercati", "Prezzi e mercati"], ["società", "Società"]];
@@ -2486,7 +2556,7 @@
 
   // ---------- Dati ----------
   const GRUPPI = [["Prezzi e conti pubblici", ["inflazione", "debito_trimestrale", "debito_annuo", "deficit_annuo", "interessi", "spread", "rendimento_btp"]], ["Lavoro e giovani", ["disoccupazione", "disoccupazione_giovani", "neet"]], ["Crescita", ["pil_trimestrale", "produzione_industriale", "fiducia_consumatori"]], ["Società", ["fecondita"]]];
-  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["voti", "Voti alla Camera", "#/dati/voti"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
+  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["voti", "Voti alla Camera", "#/dati/voti"], ["promesse", "Promesse e voti", "#/dati/promesse"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
   function datiVista() {
     const ok = (D.indicatori || []).filter((i) => i.stato === "ok");
     const salgono = ALLERTE.map((r) => nomeInd(r.ind).split(" (")[0].toLowerCase()).filter((x, i, a) => x && a.indexOf(x) === i);
@@ -3392,6 +3462,7 @@
       else if (b === "governi") { html = governiVista(params); titolo = "Governi a confronto"; }
       else if (b === "sicurezza") { html = sicurezzaVista(params); titolo = "Reati e sicurezza"; }
       else if (b === "voti") { html = votiVista(params); titolo = "Voti alla Camera"; }
+      else if (b === "promesse") { html = promesseVista(params); titolo = "Promesse e voti"; }
       else if (b === "verifica") { html = verificaVista(params); titolo = "Verifica un confronto"; }
       else if (b === "fonti") { html = fontiVista(params); titolo = "Stato delle fonti"; }
       else if (b === "controllo") { html = controlloVista(); titolo = "Doppio controllo dei dati"; }
@@ -3439,6 +3510,7 @@
     if ($("#vf-per")) montaVerifica();
     if ($("#pv-lista")) montaPV();
     if ($("#tx-citta")) $("#tx-citta").addEventListener("change", (e) => { location.hash = txLink({ c: e.target.value }); });
+    if ($("#pv-tema")) $("#pv-tema").addEventListener("change", (e) => { location.hash = "#/dati/promesse" + (e.target.value ? "?tema=" + e.target.value : ""); });
     if ($("#gv-sel")) $("#gv-sel").addEventListener("change", (e) => { const q = new URLSearchParams(location.hash.split("?")[1] || ""); q.set("g", e.target.value); location.hash = "#/dati/governi?" + q.toString(); });
     if ($("#classifica")) { $$("input[type=range]", main).forEach((el) => el.addEventListener("input", aggiornaClassifica)); aggiornaClassifica(); }
     if ($("#vc-elenco")) { ["#vc-cerca", "#vc-tipo"].forEach((s) => $(s).addEventListener("input", () => { vcQuanti = 10; aggiornaVoti(); })); $("#vc-altri").addEventListener("click", () => { vcQuanti += 10; aggiornaVoti(); }); aggiornaVoti(); }

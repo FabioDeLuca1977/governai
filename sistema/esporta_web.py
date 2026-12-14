@@ -500,6 +500,62 @@ def sicurezza() -> dict:
     }
 
 
+def promesse_voti() -> dict:
+    """Promesse del 2022 e voti alla Camera: gli esiti si calcolano qui, con la sezione 5 di temi/promesse_regola.md."""
+    t = RADICE / "temi"
+    voti = voti_camera()
+    if not voti or not all((t / f"promesse_{x}.yaml").exists() for x in ("scelte", "esiti")):
+        return {}
+    scelte = yaml.safe_load(leggi(t / "promesse_scelte.yaml"))["programmi"]
+    dati = yaml.safe_load(leggi(t / "promesse_esiti.yaml"))
+    esiti = {(e["programma"], e["tema"]): e for e in dati["esiti"]}
+    per_id = {v["id"]: v for v in voti["voti"]}
+
+    def esito(e: dict, gruppo: str) -> tuple[str, str]:
+        """(esito, motivo) di un gruppo: contano solo le leggi specifiche che i due lettori collegano nello stesso verso."""
+        due = [e["lettura_1"], e["lettura_2"]]
+        if not e["leggi"]:
+            return "mai", ""
+        if due != ["legame chiaro"] * 2:
+            return "dubbio", "lettori" if due[0] != due[1] else {"solo in parte": "parte", "solo in leggi con molte cose": "molte"}.get(due[0], "legame")
+        trovati, motivo = set(), "legame"
+        for legge in e["leggi"]:
+            if legge["lettura_1"] == legge["lettura_2"] and legge["lettura_1"] in (["fa, specifica"], ["contrario, specifica"]):
+                fa = legge["lettura_1"] == ["fa, specifica"]
+                for i in legge["voti"]:
+                    p = per_id[i]["pos"].get(gruppo, "")
+                    if p in ("f", "c"):
+                        trovati.add("coerente" if (p == "f") == fa else "contrario")
+                    else:
+                        trovati.add("dubbio")
+                        motivo = {"a": "astenuto", "d": "diviso"}.get(p, "assente")
+        if len(trovati) == 1 and "dubbio" not in trovati:
+            return trovati.pop(), ""
+        return "dubbio", motivo if "dubbio" in trovati else "voti opposti"
+
+    def articolo(x: str) -> str:
+        return x if re.match(r"art|allegato|testo", x) else "art. " + x
+
+    programmi = []
+    for s in scelte:
+        promesse = []
+        for p in s["promesse"]:
+            e = esiti[(s["id"], p["tema"])]
+            gruppi = []
+            for g, q in e["proposte"].items():
+                es, perche = esito(e, g)
+                gruppi.append({"g": g, "esito": es, "motivo": perche, "proposta": q["esito"],
+                               "atti": [{**a, "data": str(a["data"])} for a in q["atti"]]})
+            leggi_ = [{"nome": x["nome"], "articolo": articolo(x["articolo"]), "contenuto": x["contenuto"], "fonte": x["fonte"], "voti": x["voti"],
+                       "letture": [x["lettura_1"], x["lettura_2"]]} for x in e["leggi"]]
+            promesse.append({"tema": p["tema"], "frase": p["frase"], "pagina": p["pagina"], "altra": p.get("altra_lettura", ""),
+                             "letture": [e["lettura_1"], e["lettura_2"]], "leggi": leggi_, "gruppi": gruppi,
+                             "note": [{"testo": n["testo"], "fonti": n.get("fonti", [])} for n in dati["note"] if s["id"] in n["promesse"] and n["tema"] == p["tema"]]})
+        programmi.append({"id": s["id"], "nome": s["nome"], "gruppi": s["gruppi"], "link": s["fonti"][0]["indirizzo"], "promesse": promesse})
+    assert len(esiti) == sum(len(s["promesse"]) for s in scelte), "promesse senza esito o esiti senza promessa"
+    return {"testi": dati["testi"], "programmi": programmi}
+
+
 def voti_camera() -> dict:
     """Voti finali e fiducie alla Camera, per gruppo (dati/script/12_voti_camera.py, testi in temi/voti.yaml)."""
     d = RADICE / "dati" / "serie"
@@ -844,6 +900,7 @@ def main() -> int:
         "tassazione": tassazione(),
         "sicurezza": sicurezza(),
         "voti_camera": voti_camera(),
+        "promesse": promesse_voti(),
         "trappole": [{k: t.get(k) for k in ("id", "titolo", "domanda", "rischio", "controllo", "dove")}
                      for t in trappole.leggi_regole()["trappole"]],
         "governi": governi(),
