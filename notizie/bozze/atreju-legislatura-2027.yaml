@@ -1,0 +1,154 @@
+id: atreju-legislatura-2027
+tipo: notizia
+titolo: "«La legislatura si chiuderà nel 2027, che è l'anno naturale di scadenza»"
+tema: Politica e istituzioni
+data: "2026-12-14"
+riverifica: "2027-03-14"
+giudizio: vero
+in_breve: >-
+  Lo ha detto il responsabile organizzazione di Fratelli d'Italia Giovanni Donzelli il 13 dicembre 2026, alla chiusura di
+  Atreju (lo riportano Ansa, Juorno e Lo Speciale). Il fatto è giusto: le Camere si sono riunite la prima volta il 13
+  ottobre 2022 e durano cinque anni, quindi la scadenza naturale è nell'ottobre 2027. Due cose però vanno sapute. Dire
+  «nel 2027» non dice quando si vota: può essere in primavera, con uno scioglimento anticipato, o tra ottobre e dicembre.
+  E non decide un partito: le Camere le scioglie il Presidente della Repubblica, e la data la fissa un suo decreto dopo
+  una delibera del governo. Ha aggiunto che il mese dipenderà anche dalla Corte costituzionale: la Corte però si muove
+  solo se un giudice le manda la legge elettorale.
+fatti:
+  - testo: "La frase riportata: la legislatura «si chiuderà nel 2027», che è l'anno naturale di scadenza; giorno e mese del voto saranno valutati anche in base a «questioni istituzionali», tra cui i tempi della Corte costituzionale sulla legge elettorale. Detta il 13 dicembre 2026, giorno di chiusura di Atreju."
+    fonte: "Ansa, 13 dicembre 2026 (ore 22:01); Juorno, 13 dicembre 2026; Lo Speciale, 14 dicembre 2026"
+    link: https://www.ansa.it/sito/notizie/politica/2026/12/13/chiude-atreju-180mila-presenze-e-la-spinta-per-il-2027-andiamo-a-vincere_b4437cec-2d95-4ca1-8913-7b9a49d88419.html
+  - testo: "Quanto dura una legislatura. Camera e Senato sono eletti per cinque anni; la durata si può prorogare solo per legge e solo in caso di guerra."
+    fonte: "Costituzione, articolo 60 (testo pubblicato dalla Corte costituzionale)"
+    link: https://www.cortecostituzionale.it/documenti/download/pdf/Costituzione_della_Repubblica_italiana.pdf
+  - testo: "Quando è cominciata questa. Il decreto del Presidente della Repubblica n. 97 del 21 luglio 2022 ha fissato le elezioni per il 25 settembre 2022 e la prima riunione delle Camere per il 13 ottobre 2022. Cinque anni dopo è il 13 ottobre 2027: la scadenza naturale cade quindi nel 2027."
+    fonte: "Gazzetta Ufficiale n. 169 del 21 luglio 2022, decreti del Presidente della Repubblica n. 96 e n. 97; calcolo di GovernAI sulla data"
+    link: https://www.gazzettaufficiale.it/eli/gu/2022/07/21/169/sg/pdf
+  - testo: "Entro quando si vota. Le nuove Camere vanno elette entro settanta giorni dalla fine delle precedenti, e finché non si riuniscono le nuove restano in carica le vecchie. Contando settanta giorni dal 13 ottobre 2027 si arriva al 22 dicembre 2027: a scadenza naturale si vota al più tardi a fine 2027."
+    fonte: "Costituzione, articolo 61; calcolo di GovernAI"
+    link: https://www.cortecostituzionale.it/documenti/download/pdf/Costituzione_della_Repubblica_italiana.pdf
+    tipo: stima
+  - testo: "Chi decide di chiudere prima. Le Camere le può sciogliere il Presidente della Repubblica, dopo aver sentito i loro Presidenti. Nel 2022 è andata così: scioglimento con il decreto n. 96, firmato dal Presidente della Repubblica e controfirmato dal Presidente del Consiglio."
+    fonte: "Costituzione, articolo 88; Gazzetta Ufficiale n. 169 del 21 luglio 2022, decreto n. 96"
+    link: https://www.gazzettaufficiale.it/eli/gu/2022/07/21/169/sg/pdf
+  - testo: "Chi fissa il giorno del voto. Un decreto del Presidente della Repubblica, dopo una deliberazione del Consiglio dei ministri e su proposta del Presidente del Consiglio e del Ministro dell'interno. Nel 2022 il decreto n. 97 cita gli articoli 61 e 87 della Costituzione e la deliberazione del Consiglio dei ministri del 21 luglio 2022."
+    fonte: "Gazzetta Ufficiale n. 169 del 21 luglio 2022, decreto n. 97"
+    link: https://www.gazzettaufficiale.it/eli/gu/2022/07/21/169/sg/pdf
+  - testo: "La legge elettorale di cui si parla è la legge 9 ottobre 2026, n. 180, «Disposizioni in materia di elezioni della Camera dei deputati e del Senato della Repubblica», pubblicata nella Gazzetta Ufficiale n. 235 del 9 ottobre 2026 e in vigore dal 24 ottobre 2026. L'ha approvata il Parlamento: Camera in prima lettura il 16 luglio 2026, Senato con modifiche il 15 settembre 2026, poi di nuovo la Camera."
+    fonte: "Normattiva, legge 180 del 2026; Camera dei deputati, scheda sul provvedimento A.C. 2822-B"
+    link: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-10-09;180"
+  - testo: "Come una legge arriva alla Corte costituzionale. In un processo, una parte o il giudice stesso può sollevare il dubbio di costituzionalità. Il giudice manda gli atti alla Corte solo se la causa non si può decidere senza sciogliere quel dubbio e se la questione non è manifestamente infondata. La Corte non apre da sola un procedimento su una legge."
+    fonte: "Legge 11 marzo 1953, n. 87, articolo 23 (Normattiva)"
+    link: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1953-03-11;87~art23"
+  - testo: "A che punto sono i ricorsi. Secondo la stampa, a fine ottobre 2026 una rete di cittadini e giuristi ha depositato ricorsi contro la nuova legge in 26 tribunali (25 secondo altre testate); le prime udienze sono fissate dal 16 dicembre 2026 (Trento), poi Torino, Firenze e Trieste, e altre tra gennaio e febbraio 2027. Perché decida la Corte, almeno un tribunale deve mandarle la questione. Il presidente della Corte, riferisce Avvenire, ritiene che si farebbe in tempo prima del voto."
+    fonte: "Avvenire, 9 novembre 2026; altre testate di ottobre e novembre 2026"
+    link: https://www.avvenire.it/politica/udienze-e-ricorsi-procede-su-un-doppio-binario-la-caccia-allo-stabilicum_115489
+    tipo: verificare
+  - testo: "Le posizioni note prima di Atreju. A settembre 2026, nella maggioranza c'era chi indicava la fine della legislatura in autunno 2027 e chi definiva più sensato un voto in primavera; dalle opposizioni, più voci si dicevano pronte al voto in qualsiasi momento o chiedevano di votare prima."
+    fonte: "Pagella Politica, 8 settembre 2026 (con i link alle dichiarazioni)"
+    link: https://pagellapolitica.it/articoli/data-incerta-elezioni-politiche-2027
+    tipo: verificare
+manca:
+  - "«Nel 2027» copre due scenari molto diversi: un voto in primavera, con scioglimento anticipato di alcuni mesi, oppure un voto tra ottobre e dicembre, a scadenza naturale. La frase è vera in tutti e due i casi, quindi non dice quando si vota."
+  - "Chi decide: non un partito e nemmeno il solo governo. Lo scioglimento è del Presidente della Repubblica, sentiti i Presidenti delle Camere; il giorno del voto è fissato con suo decreto, dopo la delibera del Consiglio dei ministri. Un partito di maggioranza può dire che cosa vuole, non che cosa accadrà."
+  - "La Corte costituzionale non ha un calendario suo sulla legge elettorale: decide solo se un giudice le manda la questione, e dalle fonti aperte non risulta che sia già successo (vedi «da verificare»). Legare la data del voto ai tempi della Corte è una valutazione politica, non un obbligo di legge."
+  - "Una previsione non è un fatto: che la legislatura «si chiuderà» nel 2027 è un impegno e una previsione, anche se molto probabile perché al 2027 mancano pochi giorni. Il fatto controllabile è la scadenza naturale, ed è corretto."
+  - "Il confronto con il passato: nel 2022 le Camere furono sciolte a luglio, circa otto mesi prima della scadenza naturale. Chiudere una legislatura qualche mese prima è già successo più volte, con governi di ogni colore."
+  - "Votare in autunno pesa sul calendario della legge di bilancio, che il governo presenta alle Camere entro il 20 ottobre: è uno degli argomenti di chi preferisce la primavera. Non lo abbiamo ricostruito qui."
+punti_di_vista:
+  - chi: Chi vuole arrivare alla scadenza
+    testo: "Gli elettori hanno dato un mandato di cinque anni e un governo stabile lo porta a termine. Finire la legislatura è un segno di serietà, in Italia raro."
+  - chi: Chi preferisce votare prima
+    testo: "Un voto in primavera, magari insieme alle comunali delle grandi città, evita una campagna elettorale durante la legge di bilancio. Per altri, prima si vota meglio è, perché il Paese non può aspettare."
+  - chi: Chi guarda alle regole
+    testo: "La scelta non è dei partiti: lo scioglimento spetta al Presidente della Repubblica, che valuta se le Camere possono ancora lavorare. E una legge elettorale cambiata nell'ultimo anno, con ricorsi aperti, chiede che i giudici abbiano il tempo di decidere prima del voto."
+valori: [FID]
+proposte: []
+domande:
+  - "Quando un politico dice quando si voterà, chiedi: chi decide davvero lo scioglimento delle Camere e la data?"
+  - "«Nel 2027» vuol dire in primavera o in autunno? Che cosa cambia tra le due date?"
+  - "È un fatto (la scadenza scritta nella Costituzione) o una previsione (quello che il partito vuole fare)?"
+da_verificare:
+  - "Le parole esatte nella registrazione del 13 dicembre 2026: non abbiamo trovato la pagina di Radio Radicale per la giornata di chiusura. Ansa riporta la frase tra virgolette; Juorno e Lo Speciale la riportano quasi uguale (Lo Speciale con la stessa formula di Ansa, «sintetizza»). Non è chiaro se sia stata detta dal palco o ai giornalisti a margine."
+  - "La frase sulla Corte: Ansa scrive dei tempi con cui la Corte «aprirà il procedimento» sulla legge elettorale. Va controllato sull'audio che cosa è stato detto di preciso."
+  - "Se al 14 dicembre 2026 qualche tribunale o la Cassazione abbia già mandato alla Corte costituzionale la legge 180 del 2026: va controllato sul sito della Corte (ordinanze di rimessione e calendario delle udienze), che non è stato aperto."
+  - "I numeri dei ricorsi (26 tribunali per Avvenire, 25 per altre testate; date delle udienze) e la dichiarazione del presidente della Corte vengono solo dalla stampa. L'articolo di Avvenire del 9 novembre 2026 non riporta numero e data della legge, che abbiamo preso da Normattiva."
+  - "La data dell'approvazione definitiva della legge alla Camera (8 ottobre 2026 secondo la stampa) e i voti di fiducia: la scheda della Camera aperta dice che l'approvazione definitiva c'è stata ma non ne dà la data, e porta come ultimo aggiornamento il 30 settembre 2026."
+  - "L'articolo 11 del testo unico per l'elezione della Camera (decreto del Presidente della Repubblica 361 del 1957), che regola la convocazione dei comizi: la pagina di Normattiva non ha mostrato il testo. La regola è ricavata qui dal decreto n. 97 del 2022."
+  - "Da quando si contano i cinque anni: la prassi li conta dalla prima riunione delle Camere (13 ottobre 2022). Va citata una fonte ufficiale di Camera o Senato; le pagine del Senato sulla Costituzione non si sono aperte."
+  - "Quante legislature si sono chiuse prima della scadenza e di quanto: serve l'elenco ufficiale di Camera o Senato."
+  - "Le posizioni dei partiti sulla data del voto dopo settembre 2026: quelle riportate sono dell'articolo di Pagella Politica dell'8 settembre 2026."
+fonti:
+  - [https://www.ansa.it/sito/notizie/politica/2026/12/13/chiude-atreju-180mila-presenze-e-la-spinta-per-il-2027-andiamo-a-vincere_b4437cec-2d95-4ca1-8913-7b9a49d88419.html, "Ansa, 13 dicembre 2026"]
+  - [https://www.juorno.it/atreju-chiude-con-180mila-presenze-fratelli-ditalia-si-prepara-alle-elezioni-del-2027/, "Juorno, 13 dicembre 2026"]
+  - [https://www.lospecialegiornale.it/2026/12/14/donzelli-e-la-questione-ucraina-non-siamo-un-partito-unico-ma-sappiamo-fare-sintesi-dallaltra-parte-no/, "Lo Speciale, 14 dicembre 2026"]
+  - [https://www.cortecostituzionale.it/documenti/download/pdf/Costituzione_della_Repubblica_italiana.pdf, "Costituzione della Repubblica italiana, articoli 60, 61 e 88 (testo della Corte costituzionale)"]
+  - [https://www.gazzettaufficiale.it/eli/gu/2022/07/21/169/sg/pdf, "Gazzetta Ufficiale n. 169 del 21 luglio 2022, decreti del Presidente della Repubblica n. 96 e n. 97"]
+  - ["https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-10-09;180", "Normattiva, legge 9 ottobre 2026, n. 180"]
+  - [https://temi.camera.it/leg19/temi/disposizioni-in-materia-di-elezioni-della-camera-dei-deputati-e-del-senato-della-repubblica.html, "Camera dei deputati, scheda sul provvedimento A.C. 2822-B (aggiornata al 30 settembre 2026)"]
+  - ["https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1953-03-11;87~art23", "Normattiva, legge 11 marzo 1953, n. 87, articolo 23"]
+  - [https://www.avvenire.it/politica/udienze-e-ricorsi-procede-su-un-doppio-binario-la-caccia-allo-stabilicum_115489, "Avvenire, 9 novembre 2026"]
+  - [https://pagellapolitica.it/articoli/data-incerta-elezioni-politiche-2027, "Pagella Politica, 8 settembre 2026"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026, 13 dicembre: la frase fattuale sulla data del voto più ripresa della giornata di chiusura (Ansa, Juorno, Lo Speciale), verificabile su Costituzione e Gazzetta Ufficiale. Il 13 dicembre non c'erano ospiti di opposizione in programma e non abbiamo trovato repliche fattuali delle opposizioni nello stesso giorno"
+richiesta: "notizie/richieste/2026-12-08-atreju-13-dicembre.md"
+controllo:
+  esito: concorda_con_correzioni
+  note: >-
+    Secondo controllo indipendente, 14 dicembre 2026. Esito: concordo con il giudizio «vero», con sei correzioni.
+    CHE COSA HO CONTROLLATO. Aperti tutti i 10 link della bozza: si aprono tutti. I due PDF (Costituzione sul sito
+    della Corte costituzionale, Gazzetta Ufficiale n. 169 del 2022) non si leggono come pagina: scaricati, convertiti
+    in testo e letti. Aperta in più la pagina della Gazzetta Ufficiale sulla legge 180 del 2026 (codice 26G00201),
+    non citata nella bozza. Non aperti: sito della Corte costituzionale per le ordinanze di rimessione, Radio Radicale.
+    NUMERI, DATE E ARTICOLI, tutti corrispondenti. Costituzione: articolo 60 (cinque anni; proroga solo per legge e
+    in caso di guerra), articolo 61 (settanta giorni; poteri prorogati finché non si riuniscono le nuove Camere),
+    articolo 88 (scioglimento del Presidente della Repubblica, sentiti i Presidenti delle Camere). Gazzetta Ufficiale
+    n. 169 del 21 luglio 2022: decreto n. 96 (scioglimento, visto l'articolo 88, firmato Mattarella e controfirmato
+    Draghi) e decreto n. 97 (elezioni domenica 25 settembre 2022, prima riunione 13 ottobre 2022, articoli 61 e 87
+    terzo comma, deliberazione del Consiglio dei ministri del 21 luglio 2022). Calcoli rifatti: 13 ottobre 2022 più
+    cinque anni fa 13 ottobre 2027; più settanta giorni fa 22 dicembre 2027; dal 21 luglio 2022 alla scadenza della
+    legislatura precedente (marzo 2023) circa otto mesi. Legge elettorale: legge 9 ottobre 2026, n. 180, titolo
+    esatto, Gazzetta Ufficiale n. 235 del 9 ottobre 2026, in vigore dal 24 ottobre 2026: confermati sia da
+    Normattiva sia dalla Gazzetta Ufficiale. Scheda della Camera: 16 luglio e 15 settembre 2026 confermati. Legge 87
+    del 1953, articolo 23: la descrizione corrisponde (questione sollevata da una parte, dal pubblico ministero o
+    d'ufficio dal giudice; rilevanza e non manifesta infondatezza). Avvenire, 9 novembre 2026: udienze dal 16
+    dicembre (Trento), 18 dicembre (Torino), poi Firenze e Trieste, altre tra gennaio e febbraio; dichiarazione del
+    presidente della Corte. Pagella Politica, 8 settembre 2026: le posizioni riassunte corrispondono.
+    ATTRIBUZIONE. La frase del titolo è identica, tra virgolette, in Ansa (13 dicembre 2026, ore 22:01), Juorno (13
+    dicembre) e Lo Speciale (14 dicembre): tre testate, ne bastano due. Il ruolo (responsabile organizzazione di
+    Fratelli d'Italia) è in Juorno e Lo Speciale, non in Ansa. Avvertenza: Juorno e Lo Speciale sono firmati e non
+    citano Ansa, ma le tre citazioni sono uguali parola per parola e Lo Speciale usa la stessa formula di Ansa: è
+    probabile che derivino dallo stesso resoconto. Nessuna delle tre dice se la frase è stata detta dal palco o ai
+    giornalisti. Nessuna citazione oltre 15 parole.
+    CORREZIONI FATTE. (1) Primo fatto: tolto «giorno dell'assemblea nazionale di Fratelli d'Italia», che nessuna
+    delle tre testate riporta; ora «giorno di chiusura di Atreju». Stessa correzione nel primo punto di «da
+    verificare». (2) Fatto su chi fissa il voto: il decreto n. 97 è su proposta del Presidente del Consiglio «e del
+    Ministro dell'interno»; aggiunto. (3) Fatto sui ricorsi: Avvenire, la fonte citata, scrive 26 tribunali e parla
+    di una rete, non di un comitato; la bozza diceva «circa 25» e «comitato». Ora «26 tribunali (25 secondo altre
+    testate)» e «rete»; allineato il punto di «da verificare». (4) La scheda della Camera riguarda l'A.C. 2822-B, non
+    2822: corretto nella fonte del fatto e nell'elenco delle fonti. (5) «Da verificare»: la scheda della Camera non è
+    solo ferma al 30 settembre, dice anche che l'approvazione definitiva c'è stata, senza data; riscritto. (6)
+    «Manca», punto sulla Corte: «a oggi non risulta che sia successo» era detto senza aver aperto il sito della
+    Corte; ora «dalle fonti aperte non risulta», con rinvio a «da verificare». Una mia ricerca del 14 dicembre non ha
+    trovato notizie di ordinanze di rimessione, ma non sostituisce il controllo sul sito della Corte.
+    GIUDIZIO E METODO. «Vero» regge. La frase ha una parte di fatto (il 2027 è l'anno della scadenza naturale),
+    documentata da Costituzione e Gazzetta Ufficiale, e una parte di previsione («si chiuderà»). La previsione è
+    quasi obbligata dalle regole: i cinque anni finiscono il 13 ottobre 2027, e anche uno scioglimento deciso oggi
+    porterebbe al voto e alle nuove Camere nel 2027; la durata si allunga solo per legge e in caso di guerra. La
+    frase non attribuisce a nessuno una decisione non sua, e la bozza dice chi decide (Presidente della Repubblica,
+    Consiglio dei ministri). Il giudizio riguarda solo la frase del titolo: la parte sulla Corte che «aprirà il
+    procedimento» non è giudicata ed è spiegata in «manca» e «da verificare», scelta corretta. Tre punti di vista;
+    fatti da sola stampa segnati «verificare» e non usati per il giudizio; calcoli segnati «stima». Stesse regole:
+    frase della maggioranza giudicata «vero» perché il fatto è esatto, come si farebbe per chiunque. Tema «Politica
+    e istituzioni» e valore FID già usati in notizie.yaml e in altre bozze. Nomi: solo l'autore della frase.
+    PROBLEMI APERTI (non cambiano il giudizio). (a) Caso limite non scritto nella bozza: se si votasse a ridosso del
+    22 dicembre 2027, le nuove Camere potrebbero riunirsi a gennaio 2028 (entro venti giorni dal voto) e la
+    legislatura, contata fino alla vigilia di quella riunione, finirebbe nel 2028. (b) «La Corte non apre da sola un
+    procedimento» è una semplificazione corretta per questo caso: esistono anche altre vie (ricorso diretto di
+    Regioni o governo, conflitti tra poteri), non pertinenti qui. (c) In «manca», «è già successo più volte, con
+    governi di ogni colore» non ha fonte: è già in «da verificare», come la data d'inizio della legislatura
+    precedente. (d) Avvenire non riporta la data della dichiarazione del presidente della Corte e non lega la sua
+    frase alla condizione che un giudice rimetta la questione: quella condizione è una spiegazione di GovernAI, che
+    segue dalla legge 87 del 1953. (e) Il campo «motivo» parla di assenza di ospiti di opposizione il 13 dicembre: la
+    richiesta lo dà «secondo la stampa»; l'articolo Ansa non cita ospiti né repliche di opposizione, il programma
+    ufficiale non è stato aperto.

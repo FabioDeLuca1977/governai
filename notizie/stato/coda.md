@@ -1,4 +1,4 @@
-# Coda della verifica delle notizie, 2026-12-13
+# Coda della verifica delle notizie, 2026-12-14
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.

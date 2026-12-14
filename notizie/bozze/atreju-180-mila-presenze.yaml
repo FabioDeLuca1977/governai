@@ -1,0 +1,134 @@
+id: atreju-180-mila-presenze
+tipo: notizia
+titolo: "Atreju 2026 «festa dei record»: 180 mila presenze in dieci giorni"
+tema: Politica e istituzioni
+data: "2026-12-14"
+riverifica: "2027-03-14"
+giudizio: non_verificabile
+in_breve: >-
+  È il bilancio diffuso da Fratelli d'Italia il 13 dicembre 2026, alla chiusura di Atreju, con una nota del responsabile
+  organizzazione Giovanni Donzelli (la riportano Agenzia giornalistica Opinione, Secolo d'Italia e Lo Speciale; il numero lo
+  danno anche Ansa e Juorno, senza un nome). Il numero viene da chi ha organizzato la festa e nessuna delle testate lo ha controllato. L'ingresso era libero e senza biglietto, e la nota non
+  dice come sono state contate le presenze. Non abbiamo trovato un conteggio indipendente, né di un ente pubblico né di
+  altri. «Presenze» poi non vuol dire persone: chi torna tre sere conta tre volte. Anche il «record» è un confronto tra
+  numeri dello stesso partito, circa 105 mila nel 2025, con sede e durata diverse. Può essere vero, ma oggi non si può controllare.
+fatti:
+  - testo: "La frase riportata. Nota di Fratelli d'Italia del 13 dicembre 2026 (ore 18:08), attribuita al responsabile organizzazione del partito: Atreju 2026 è la «festa dei record», con 180 mila presenze in dieci giorni. Gli altri numeri della nota: 175 ore di dibattiti, oltre 1,2 milioni di visualizzazioni in streaming, 730 relatori, 1.200 volontari, 1.700 giornalisti accreditati, 18 associazioni di volontariato."
+    fonte: "Nota di Fratelli d'Italia riportata da Agenzia giornalistica Opinione, 13 dicembre 2026; Secolo d'Italia, 13 dicembre 2026 (ore 16:47; non riporta il numero dei volontari); Lo Speciale, 14 dicembre 2026"
+    link: https://www.agenziagiornalisticaopinione.it/opinionews/fratelli-ditalia-atreju-2026-donzelli-chiusa-la-manifestazione-politica-180-mila-presenze-in-dieci-giorni-e-12-milioni-di-visualizzazioni-streaming/
+  - testo: "Come lo riportano le agenzie. Ansa scrive di 180 mila presenze in dieci giorni e 730 relatori e attribuisce l'espressione «numeri da record» agli esponenti del partito. Juorno attribuisce gli stessi numeri agli organizzatori. Nessuna delle testate aperte dice di aver controllato la cifra, e nessuna riporta un conteggio diverso."
+    fonte: "Ansa, 13 dicembre 2026 (ore 22:01); Juorno, 13 dicembre 2026"
+    link: https://www.ansa.it/sito/notizie/politica/2026/12/13/chiude-atreju-180mila-presenze-e-la-spinta-per-il-2027-andiamo-a-vincere_b4437cec-2d95-4ca1-8913-7b9a49d88419.html
+  - testo: "Come sono contate le presenze: la nota non lo dice. Non spiega se sono persone diverse, ingressi ai varchi o una stima, e non fa confronti con le edizioni precedenti."
+    fonte: "Nota di Fratelli d'Italia del 13 dicembre 2026, nel testo riportato da Agenzia giornalistica Opinione"
+    link: https://www.agenziagiornalisticaopinione.it/opinionews/fratelli-ditalia-atreju-2026-donzelli-chiusa-la-manifestazione-politica-180-mila-presenze-in-dieci-giorni-e-12-milioni-di-visualizzazioni-streaming/
+  - testo: "L'ingresso era gratuito, senza biglietto e senza prenotazione, con controlli di sicurezza ai varchi. Senza biglietti manca un registro dei biglietti emessi; non sappiamo se ai varchi gli ingressi siano stati contati. Dentro l'area c'erano anche un villaggio di Natale e una pista di pattinaggio."
+    fonte: "Hot-news, 11 dicembre 2026 (aggiornato il 13 dicembre 2026)"
+    link: https://www.hot-news.it/portal/news/28543-atreju-2026-quanto-dura-e-come-finisce-conte-e-abascal-sabato-12-chiusura-domenica-13-senza-meloni
+    tipo: verificare
+  - testo: "Il termine di confronto. Per l'edizione 2025 lo stesso partito aveva dichiarato circa 105 mila presenze, 144 ore di dibattiti, 743 interventi, 1.000 volontari, 1.400 giornalisti, e l'aveva definita la più partecipata di sempre. Era nei giardini di Castel Sant'Angelo; l'edizione 2026 è al Circo Massimo. Anche quella cifra viene dagli organizzatori e non spiega il metodo di conteggio."
+    fonte: "Nota di Fratelli d'Italia del 14 dicembre 2025, riportata da Agenzia giornalistica Opinione; Secolo d'Italia, 14 dicembre 2025"
+    link: https://www.agenziagiornalisticaopinione.it/opinionews/fdi-atreju-2025-donzelli-edizione-record-105-mila-presenze-144-ore-di-dibattiti-743-interventi-1-000-volontari-1-400-giornalisti-da-tutto-il-mondo/
+    tipo: verificare
+  - testo: "Due anni prima, nella stessa sede. Per l'edizione 2024 (Circo Massimo, 8-15 dicembre, otto giorni) gli organizzatori avevano dichiarato 50 mila presenze, parlando anche allora di numeri da record. Nella stessa sede il numero dichiarato sarebbe quindi salito di 3,6 volte in due anni; al giorno, da 6.250 a 18.000. Anche qui manca il metodo di conteggio."
+    fonte: "Hot-news, 11 dicembre 2026 (riporta le 50 mila presenze dichiarate nel 2024); ItaliaOggi, 7 dicembre 2024 (date e sede); il comunicato di Fratelli d'Italia del 2024 non si è aperto; calcolo di GovernAI"
+    link: https://www.hot-news.it/portal/news/28543-atreju-2026-quanto-dura-e-come-finisce-conte-e-abascal-sabato-12-chiusura-domenica-13-senza-meloni
+    tipo: verificare
+  - testo: "Il conto sui numeri dichiarati. Da 105 mila a 180 mila presenze l'aumento è del 71%. Ma i giorni sono dieci nel 2026 (4-13 dicembre) e nove nel 2025 (6-14 dicembre): al giorno sono 18.000 contro circa 11.700, cioè più 54%. Il confronto regge solo se le presenze sono state contate nello stesso modo nei due anni, e questo non è scritto da nessuna parte."
+    fonte: "Calcolo di GovernAI sui numeri dichiarati da Fratelli d'Italia nel 2025 e nel 2026; date delle edizioni dalla stampa"
+    tipo: stima
+  - testo: "Non tutti i numeri delle due note si confrontano. Nel 2025 la nota conta 743 «interventi», nel 2026 730 «relatori»: sono due cose diverse. Le visualizzazioni in streaming contano gli avvii di un video, non le persone."
+    fonte: "Confronto di GovernAI tra le note di Fratelli d'Italia del 14 dicembre 2025 e del 13 dicembre 2026"
+    tipo: stima
+manca:
+  - "Chi ha contato e come: tornelli, contapersone, stima a occhio? La nota non lo dice. Un numero senza metodo non si può né confermare né smentire."
+  - "Un controllo indipendente: non abbiamo trovato cifre della Questura, del Comune di Roma o di altri soggetti sulle presenze. Per i cortei di solito esistono due stime, organizzatori e forze dell'ordine; qui ce n'è una sola."
+  - "Presenze non sono persone: chi entra più giorni, o esce e rientra, è contato più volte. I volontari, i relatori e i giornalisti possono essere dentro il totale. 180 mila presenze possono essere molte meno persone diverse."
+  - "Il record è contro sé stessi: il confronto è con le cifre che lo stesso partito ha dato negli anni scorsi, con sede diversa nel 2025 (Castel Sant'Angelo; nel 2024 era il Circo Massimo, con 50 mila presenze dichiarate), un giorno in più e forse un metodo diverso. È una rottura di serie: prima di dire «record» bisogna sapere se si misura la stessa cosa."
+  - "Chi entra per che cosa: nell'area c'erano mercatino, villaggio di Natale e pista di pattinaggio. Chi passa per pattinare è una presenza, ma non è detto che segua i dibattiti. Non c'è un dato su quante persone abbiano seguito gli incontri politici."
+  - "Il confronto con i pari: anche le feste degli altri partiti dichiarano da sole le proprie presenze, senza metodo pubblico. La stessa prudenza vale per tutte, qualunque sia il partito."
+  - "Che cosa non dice il numero: una festa affollata mostra capacità di organizzare e interesse, non consenso nel Paese. Per quello ci sono i voti e, con i loro limiti, i sondaggi."
+punti_di_vista:
+  - chi: Gli organizzatori
+    testo: "La festa è cresciuta ogni anno ed è aperta a tutti, con ospiti di ogni partito. Tante famiglie e tanti non iscritti l'hanno frequentata. I numeri mostrano una comunità che si allarga."
+  - chi: Chi è critico verso la festa
+    testo: "Sono cifre dichiarate da chi ha interesse a gonfiarle, in un'area con attrazioni natalizie gratuite in pieno centro. Il responsabile organizzazione ha riferito che alcuni critici parlavano di sedie vuote: anche questa è un'impressione, non un conteggio."
+  - chi: Chi studia i numeri delle folle
+    testo: "Le stime serie partono dalla superficie, dalla densità e dal ricambio delle persone, oppure da contatori ai varchi, e dichiarano il metodo e il margine di errore. Senza queste informazioni un numero tondo è un ordine di grandezza dichiarato, non una misura."
+valori: [FID]
+proposte: []
+domande:
+  - "Quando senti «presenze», chiedi: sono persone diverse o ingressi? Chi le ha contate, e come?"
+  - "Quando senti «record», chiedi: rispetto a che cosa? Stesso posto, stessi giorni, stesso modo di contare?"
+  - "Il numero viene da chi ha organizzato l'evento o da qualcuno che non ha interesse nel risultato?"
+da_verificare:
+  - "Il metodo di conteggio: va chiesto a Fratelli d'Italia (contapersone ai varchi, stima, altro) e se nel totale ci sono volontari, relatori, giornalisti e rientri."
+  - "Se la Questura o la Prefettura di Roma, il Comune o chi ha dato in concessione l'area abbiano dati su ingressi e capienza: non abbiamo trovato atti pubblici."
+  - "La pagina del comunicato sul sito di Fratelli d'Italia (fratelli-italia.it) non si è aperta (errore di reindirizzamento): il testo è stato letto nella copia pubblicata da Agenzia giornalistica Opinione, che avverte che l'impaginazione automatica può alterare l'originale."
+  - "Chi firma: la nota è attribuita a Donzelli da Agenzia giornalistica Opinione, Secolo d'Italia (giornale di area del partito) e Lo Speciale; Ansa e Juorno attribuiscono i numeri a esponenti del partito e agli organizzatori, senza un nome."
+  - "La durata dell'edizione 2025 (nove giorni, 6-14 dicembre) e la sede: vengono dalla stampa, non dalla nota del 2025."
+  - "La cifra dichiarata per il 2024 (50 mila presenze, Circo Massimo, 8-15 dicembre): la riporta Hot-news e risulta dal titolo del comunicato di Fratelli d'Italia del dicembre 2024, la cui pagina non si è aperta (errore di reindirizzamento). Va letta sul testo originale. La cifra del 2023 non l'abbiamo trovata. Servono per vedere la serie e non solo due punti."
+  - "Ingresso gratuito senza biglietto: viene da una sola testata locale, va confermato sul programma ufficiale."
+  - "Le cifre dichiarate dalle feste nazionali degli altri partiti nel 2026 e il loro metodo, per il confronto tra pari."
+  - "Le parole esatte nella registrazione dell'assemblea nazionale del 13 dicembre 2026, se esiste: non abbiamo trovato la pagina di Radio Radicale."
+fonti:
+  - [https://www.ansa.it/sito/notizie/politica/2026/12/13/chiude-atreju-180mila-presenze-e-la-spinta-per-il-2027-andiamo-a-vincere_b4437cec-2d95-4ca1-8913-7b9a49d88419.html, "Ansa, 13 dicembre 2026"]
+  - [https://www.secoloditalia.it/2026/12/atreju-da-record-180mila-presenze-in-dieci-giorni-lorgoglio-di-arianna-meloni-la-nuova-destra-puo-cambiare-leuropa/, "Secolo d'Italia, 13 dicembre 2026"]
+  - [https://www.juorno.it/atreju-chiude-con-180mila-presenze-fratelli-ditalia-si-prepara-alle-elezioni-del-2027/, "Juorno, 13 dicembre 2026"]
+  - [https://www.lospecialegiornale.it/2026/12/14/donzelli-e-la-questione-ucraina-non-siamo-un-partito-unico-ma-sappiamo-fare-sintesi-dallaltra-parte-no/, "Lo Speciale, 14 dicembre 2026"]
+  - [https://www.agenziagiornalisticaopinione.it/opinionews/fratelli-ditalia-atreju-2026-donzelli-chiusa-la-manifestazione-politica-180-mila-presenze-in-dieci-giorni-e-12-milioni-di-visualizzazioni-streaming/, "Agenzia giornalistica Opinione, nota di Fratelli d'Italia del 13 dicembre 2026"]
+  - [https://www.fratelli-italia.it/atreju-partecipazione-record-180-mila-presenze-in-dieci-giorni/, "Fratelli d'Italia, comunicato sulle presenze (pagina non aperta: errore di reindirizzamento)"]
+  - [https://www.ilgiornale.it/news/interni/giovanni-donzelli-la-sinistra-chiusa-nel-circoletto-non-capisce-il-popolo-di-atreju/, "Il Giornale, intervista del 13 dicembre 2026 (le critiche sulle sedie vuote)"]
+  - [https://www.hot-news.it/portal/news/28543-atreju-2026-quanto-dura-e-come-finisce-conte-e-abascal-sabato-12-chiusura-domenica-13-senza-meloni, "Hot-news, programma dell'ultima giornata e ingresso, 11-13 dicembre 2026"]
+  - [https://www.agenziagiornalisticaopinione.it/opinionews/fdi-atreju-2025-donzelli-edizione-record-105-mila-presenze-144-ore-di-dibattiti-743-interventi-1-000-volontari-1-400-giornalisti-da-tutto-il-mondo/, "Agenzia giornalistica Opinione, nota di Fratelli d'Italia del 14 dicembre 2025 (solo per il confronto)"]
+  - [https://www.secoloditalia.it/2025/12/atreju-la-carica-dei-centomila-numeri-record-per-la-festa-di-fdi-donzelli-tanta-gente-comune/, "Secolo d'Italia, 14 dicembre 2025 (solo per il confronto)"]
+  - [https://www.ildolomiti.it/video/politica/2025/il-video-al-via-atreju-2025-tagliato-il-nastro-si-prosegue-per-9-giorni, "Il Dolomiti, 6 dicembre 2025 (date e durata dell'edizione 2025)"]
+  - [https://www.italiaoggi.it/le-guide-per-tutti/atreju-2024-dall8-al-15-dicembre-programma-e-ospiti-la-storia-dellevento-culturale-della-destra-italiana-dw4ouk8k, "ItaliaOggi, 7 dicembre 2024 (date e sede dell'edizione 2024)"]
+  - [https://fratelli-italia.it/atreju-50-mila-presenze-numeri-da-record, "Fratelli d'Italia, comunicato sulle presenze del 2024 (pagina non aperta: errore di reindirizzamento)"]
+
+# solo nella bozza
+motivo: "Rassegna Atreju 2026, 13 dicembre: il numero più ripreso della giornata di chiusura (Ansa, Secolo d'Italia, Juorno, Lo Speciale). Il 13 dicembre non c'erano ospiti di opposizione in programma e non abbiamo trovato repliche fattuali delle opposizioni nello stesso giorno"
+richiesta: "notizie/richieste/2026-12-08-atreju-13-dicembre.md"
+controllo:
+  esito: concorda_con_correzioni
+  note: >-
+    Secondo controllo indipendente, 14 dicembre 2026. Esito: concordo con il giudizio «non verificabile», con correzioni.
+    CHE COSA HO CONTROLLATO. Aperti i 10 link della bozza: 9 si aprono. Non si apre il comunicato sul sito di Fratelli
+    d'Italia (troppi reindirizzamenti, anche senza «www»): l'ho cercato con un motore di ricerca senza trovarne una
+    copia leggibile; il testo della nota resta quello riportato da Agenzia giornalistica Opinione, che avverte che
+    l'impaginazione automatica può differire dall'originale. Le pagine sono state lette attraverso uno strumento che
+    ne riassume il testo: le citazioni brevi corrispondono, ma non ho confrontato parola per parola.
+    NUMERI E DATE, corrispondenti alle fonti: Opinione 2026 (13 dicembre, ore 18:08; 180 mila in dieci giorni, 175 ore,
+    oltre 1,2 milioni di visualizzazioni, 730 relatori, 1.200 volontari, 1.700 giornalisti, 18 associazioni; «festa
+    dei record»; nessun metodo di conteggio, nessun confronto con il passato; Circo Massimo); Secolo d'Italia (13
+    dicembre, ore 16:47); Ansa (13 dicembre, ore 22:01; 180mila, 10 giorni, 730 relatori; «numeri da record» riferito
+    ai «meloniani», senza un nome); Juorno (13 dicembre; numeri attribuiti agli organizzatori); Lo Speciale (14
+    dicembre); Il Giornale (13 dicembre: l'intervistato parla di chi ha raccontato «sedie vuote», senza nomi e senza
+    numeri); Hot-news (11 dicembre, aggiornato il 13: 4-13 dicembre, ingresso gratuito, niente biglietti né
+    prenotazioni, controlli ai varchi, villaggio di Natale e pista di pattinaggio); Opinione 2025 (14 dicembre 2025,
+    ore 15:12: circa 105 mila, 144 ore, 743 interventi, mille volontari, 1.400 giornalisti, «più partecipata di
+    sempre», Castel Sant'Angelo); Secolo d'Italia 2025 (14 dicembre 2025). Edizioni passate: i due articoli del 2025
+    sono usati solo per il confronto e dichiarati come tali. Date del 2025 (6-14 dicembre, nove giorni) confermate
+    aprendo Il Dolomiti del 6 dicembre 2025. Calcoli rifatti: +71%; 18.000 contro 11.667 al giorno, +54%.
+    CORREZIONI FATTE. (1) In breve: la nota a nome del responsabile organizzazione è riportata da Opinione, Secolo
+    d'Italia e Lo Speciale; Ansa e Juorno danno il numero senza un nome. La bozza metteva le quattro testate insieme.
+    (2) Primo fatto: il Secolo d'Italia non riporta i 1.200 volontari; annotato nella fonte. (3) Ingresso: «senza
+    biglietti non c'è un registro di ingressi» era una deduzione data come fatto, perché ai varchi si può contare
+    anche senza biglietti; riscritto. (4) 2025: la nota dice «circa 105 mila»; aggiunto «circa» nel fatto e in breve.
+    (5) Edizione 2024: la bozza scriveva di non aver trovato la cifra, ma Hot-news, già tra le fonti, riporta 50 mila
+    presenze dichiarate; lo conferma il titolo del comunicato di Fratelli d'Italia del 2024, la cui pagina non si
+    apre. Date e sede (Circo Massimo, 8-15 dicembre 2024) lette su ItaliaOggi. Aggiunto un fatto segnato «da
+    verificare», corretti il punto sul record in «manca» e la voce in «da verificare», aggiunte tre fonti (Il
+    Dolomiti, ItaliaOggi, comunicato 2024 non aperto). Conta perché il 2024 era nella stessa sede del 2026.
+    GIUDIZIO E METODO. «Non verificabile» segue dai fatti e dalla scala: la sola fonte è chi organizza, senza metodo
+    di conteggio e senza un conteggio indipendente; i dati di contorno sono segnati «da verificare» o «stima» e non
+    reggono da soli il giudizio. Non c'è una decisione da attribuire. Il nome compare perché la frase gli è attribuita
+    da tre testate; due sono deboli come conferma (Opinione ricopia il comunicato, il Secolo d'Italia è di area) ma
+    il ruolo è concorde. Tre punti di vista; nessuna citazione oltre 15 parole; tema e valori (FID) già usati nelle
+    altre schede. Pari trattamento: la bozza dice che la stessa prudenza vale per le feste degli altri partiti.
+    PROBLEMI APERTI (non cambiano il giudizio). Ansa e Juorno riportano le stesse frasi: Juorno sembra riprendere
+    l'agenzia e non lo conto come conferma indipendente. Il «mercatino» citato in «manca» viene dalla nota (mercatino
+    solidale), non da Hot-news. Il terzo punto di vista non ha una fonte citata. Ingresso libero e date 2026 vengono
+    da una sola testata locale. Non ho trovato né repliche delle opposizioni sul numero né cifre di Questura o
+    Comune. Le 50 mila presenze del 2024 non le ho lette sul comunicato originale. Non aperta la registrazione
+    dell'assemblea del 13 dicembre.

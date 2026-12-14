@@ -90,6 +90,28 @@ Dettaglio: `programma/selezione_momento.md`.
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
 - ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
 
-## 6. Nota del livello AI
+## 6. Nota del livello AI (lunedì 14 dicembre 2026)
 
-Livello AI non eseguito: credenziali dell'API di Claude assenti (impostare la variabile d'ambiente ANTHROPIC_API_KEY).
+*Scritta dall'attività quotidiana di Claude, senza chiave API, sul bollettino più recente disponibile (13 dicembre): quello del 14 non era ancora stato generato.*
+
+**Cosa è successo**
+
+- Le cinque allerte sono le stesse della settimana scorsa: inflazione al 5,6% (novembre, provvisorio), debito al 139,9% del PIL (+1,3 nel trimestre), disoccupazione giovanile al 21,8%, fiducia a -24,9. L'allerta sullo spread è rientrata (120,4 punti base, -6,0 sul mese), ma il livello resta 40 punti sopra un anno fa.
+- Unico «documento nuovo»: la pagina delle statistiche di EUR-Lex. Non è un atto e non cambia dati, fondi o coperture: nessuna modifica.
+- Europa: la direttiva (UE) 2024/2881 sulla qualità dell'aria è scaduta l'11 dicembre senza misure italiane notificate (collegata a 03-P8). La 2024/1260 sulla confisca risulta ancora senza notifica.
+- Doppio controllo indipendente (4 indicatori). Rendimento decennale: concorda (asta del 27/11 al 4,33%, contro 4,49% a ottobre e 3,44% un anno prima). Inflazione: concorda nella direzione, ma l'indagine della Banca d'Italia si ferma a settembre e le imprese si aspettano il 2,6% a dodici mesi, molto sotto il 5,6% misurato: il dato di novembre va ricontrollato alla fonte. Disoccupazione, totale e giovanile: non disponibile, il report INPS si ferma a giugno e non ha tavole per età.
+- Il Consiglio ha riesaminato la seduta «Idee dagli altri programmi»: impianto confermato, nessuna variante più costosa.
+
+**Opzioni sostenibili per il momento** (senza deficit, dal programma del momento)
+
+1. Tenere 02-C1 e 03-P2 nelle varianti indicate dalle allerte sui prezzi: proteggono i redditi reali con regole più che con spesa.
+2. Dare precedenza a 05-C4, 05-C2 e 05-C1 (ITS, competenze, dispersione) finché la disoccupazione giovanile resta sopra il 20%.
+3. Non salire di variante per il solo rientro dello spread: con il debito in aumento vale la regola FUT, e 07-C5 resta sospesa.
+4. Chiudere a costo zero gli obblighi europei scaduti: notifica delle misure sulla confisca e avvio del recepimento sulla qualità dell'aria.
+
+**Decisioni che spettano alle persone**
+
+- Approvare o respingere le 21 bozze di verifica delle notizie in attesa, comprese le due di oggi.
+- Decidere se il controllo indipendente sui giovani debba usare un'altra fonte, visto che il report INPS non ha il dettaglio per età.
+- Decidere se togliere la pagina delle statistiche di EUR-Lex dalle pagine osservate.
+- Valutare le due regole nuove adottate dal Consiglio (un mandato nuovo solo chiudendone uno; doppia cifra per le coperture non certificate).

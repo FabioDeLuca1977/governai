@@ -1,0 +1,199 @@
+{
+ "esperto": "macroeconomista",
+ "sintesi": "Risposta alla domanda: confermo il parere reso nella seduta riesaminata. Il riesame nasce dal rientro dell'allerta «spread in salita», ma il rientro è un fatto di variazione e non di livello: la media ufficiale di novembre è 120,4 punti base (-6,0 sul mese, +40,2 sull'anno) con il decennale al 4,50%, e le chiusure di mercato di dicembre stanno tra 98 e 104 punti (dati di stampa). Sei punti in meno su una media mensile stanno dentro l'oscillazione normale della serie e la regola di rientro fissata dal Consiglio (due medie mensili sotto 100, mandato M056) non può essere soddisfatta prima di febbraio 2027; restano attive le allerte su debito, inflazione e fiducia. Il criterio macro per le idee degli altri programmi quindi non cambia: adottare quelle regolatorie o a costo quasi nullo, adattare quelle con indicizzazioni o entrate temporanee, rinviare quelle che creano spesa permanente o sostegno generalizzato alla domanda. Aggiorno tre dati: l'inflazione di fondo di novembre scende all'1,8% (dal 2,0%) mentre l'indice generale resta al 5,6%, quindi la distanza tra i due indici si allarga e la scelta dell'indice per 04-P3 e per ogni adeguamento pesa ancora di più; l'inflazione acquisita per il 2026 è 3,3%; la BCE decide il 17 dicembre con il tasso sui depositi al 2,50% e l'esito non è noto. Sui punti 2 e 3 le riscritture decise (02-C1 come modifica del DL 62/2026, 02-C3 senza l'art. 5 comma 1, 04-P3 come fondo sperimentale senza indicizzazione automatica) hanno accolto le mie condizioni e non ho rilievi nuovi; sui punti 4, 6 e 7 non ho elementi tecnici della mia materia.",
+ "pareri": [
+  {
+   "tema": "Che cosa cambia con il rientro dell'allerta sullo spread: la variazione è rientrata, il livello no",
+   "parere": "L'allerta «spread in salita» scatta quando la media mensile sale di oltre 30 punti: a ottobre era +37,5, a novembre è -6,0, quindi rientra. Tre letture evitano di darle più peso di quanto ne abbia. Primo, il livello: 120,4 punti sono 40,2 in più di un anno fa e il rendimento decennale italiano è al 4,497%, 1,04 punti sopra novembre 2025; il costo delle nuove emissioni resta alto anche con lo spread fermo, perché è salito anche il Bund (3,293%). Secondo, il rumore: una discesa di 6 punti su una media mensile non distingue un'inversione da un'oscillazione; il segnale più forte viene dalle chiusure di dicembre intorno a 100 punti, che però sono dati di stampa e precedono la riunione della BCE del 17 dicembre. Terzo, la regola: il Consiglio ha già fissato un criterio di rientro più severo dell'allerta (media sotto 100 per due mesi consecutivi), che con questi dati non può verificarsi prima della media di gennaio, pubblicata a febbraio 2027. Ne segue che l'indicazione «nessuna nuova spesa permanente» non decade con l'allerta: resta sostenuta dall'allerta sul debito (+1,3 punti in un trimestre), dal tetto europeo di spesa netta e dalla stretta monetaria in corso. Correggo anche una mia valutazione: avevo previsto con probabilità 0,85 una media di novembre sotto 120 e il dato è 120,4; avevo sottostimato lo scarto tra la serie ufficiale e le chiusure di mercato, e ne tengo conto nelle previsioni di oggi. Decidere se e quando riaprire la spesa permanente resta una scelta del Consiglio: la mia indicazione è solo che il rientro dell'allerta non fornisce un fatto nuovo sufficiente.",
+   "evidenze": [
+    {
+     "fonte": "Eurostat, rendimenti decennali secondo il criterio di Maastricht (serie del cruscotto GovernAI, dati/serie/00c_rendimenti_decennali.csv), novembre 2026",
+     "dato": "Italia: 4,362% a settembre, 4,680% a ottobre, 4,497% a novembre. Germania: 3,473%, 3,416%, 3,293%. Spread: 88,9, 126,4 e 120,4 punti base; variazione sul mese -6,0, sui dodici mesi +40,2."
+    },
+    {
+     "fonte": "sistema/config.yaml del progetto (regole delle allerte) e mandato M056 del Consiglio",
+     "dato": "Allerta «spread_in_salita»: variazione mensile oltre 30 punti; allerta «spread_alto»: livello oltre 200 punti. Regola di rientro decisa dal Consiglio: media mensile sotto 100 punti base per due mesi consecutivi."
+    },
+    {
+     "fonte": "QuiFinanza e Soldionline, 3-11 dicembre 2026 (dati di stampa, non ufficiali; ricerca del 14 dicembre 2026)",
+     "dato": "Spread BTP-Bund tra 98 e 104 punti base dal 3 all'11 dicembre; l'11 dicembre apertura a 104 con BTP decennale al 4,16% e Bund al 3,12%; fine settimana indicata a 101 punti (chiusura ufficiale dell'11 dicembre non trovata)."
+    },
+    {
+     "fonte": "BCE, comunicato di politica monetaria del 10 settembre 2026 e dichiarazione del 29 ottobre 2026 (sito BCE, consultati il 14 dicembre 2026)",
+     "dato": "10 settembre: rialzo di 25 punti base, tasso sui depositi al 2,50%, rifinanziamento principale 2,65%, marginale 2,90%. 29 ottobre: tassi invariati; inflazione dell'area dell'euro al 3,8% a settembre dal 3,2% di agosto; «le condizioni finanziarie si sono inasprite»; rischi al ribasso per la crescita."
+    },
+    {
+     "fonte": "Cruscotto GovernAI (contesto.json della seduta; fonti Eurostat e ISTAT)",
+     "dato": "Debito 139,9% del PIL nel secondo trimestre 2026 (provvisorio, +1,3 punti sul trimestre); interessi 3,8% del PIL nel 2025; PIL +0,1% nel terzo trimestre; fiducia dei consumatori -24,9 a novembre (-8,3 sull'anno); allerte attive su inflazione, debito, disoccupazione giovanile e fiducia."
+    },
+    {
+     "fonte": "Banca d'Italia, audizione sul Documento programmatico di finanza pubblica, 12 ottobre 2026 (citata nei miei pareri precedenti tramite stampa; non riverificata oggi sul testo)",
+     "dato": "Un aumento di 100 punti base dei rendimenti costa circa 0,15 punti di PIL di interessi il primo anno, 0,3 il secondo e 0,5 il terzo."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La decisione della BCE del 17 dicembre non è nota: un articolo di stampa del 29 ottobre riferiva attese di mercato per un rialzo a dicembre, ma non ho una misura aggiornata. Non ho confrontato gli spread di Spagna, Francia e Grecia negli stessi mesi, quindi non so quanto della discesa sia italiana e quanto comune all'area. Lo scarto tra la serie ufficiale mensile e le chiusure di mercato è una mia stima su due mesi e su dati di stampa. Non esiste una stima ufficiale della spesa per interessi 2027 aggiornata ai rendimenti di novembre (mandato M056). Il nesso tra manovra e andamento dello spread non è dimostrato."
+  },
+  {
+   "tema": "Indicizzazioni: 04-P3 dopo il d.lgs. 147/2026 e soglia del fondo sanitario",
+   "parere": "Confermo il parere e lo rafforzo con il dato di novembre. Un aggancio automatico ai prezzi protegge il servizio dall'erosione ma crea spesa che cresce da sola mentre il tetto di spesa netta scende (1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029). La distanza tra indice generale e inflazione di fondo si è allargata: 5,6% contro 1,8% (era 2,0% a ottobre). Sui 5,26 mld del vecchio Fondo per il trasporto locale un anno di rivalutazione vale circa 0,29 mld con l'indice generale, 0,12 mld con l'indice al netto dei soli energetici (2,3%) e 0,09 mld con l'indice di fondo (calcoli miei). La decisione presa nella seduta riesaminata (fondo sperimentale ex art. 119, quinto comma, pagamento a consuntivo, tetti in euro, nessuna indicizzazione automatica della compartecipazione) è coerente con queste cifre. Due avvertenze restano. Il mandato M005 parla ancora di «indicizzazione HICP»: se si intende l'indice generale, la stima di costo incorpora lo shock energetico; conviene che la stima sia presentata con almeno due indici. Per le aziende di trasporto l'energia è un costo vero: un indice al netto dell'energia non lo copre, e va trattato a parte e a termine. Per il fondo sanitario confermo che una soglia reale automatica irrigidisce la voce più grande dopo le pensioni; la pubblicazione annuale del fondo a prezzi costanti e in rapporto al PIL, già decisa, dà l'informazione senza l'automatismo. Se introdurre una soglia è una scelta di valori.",
+   "evidenze": [
+    {
+     "fonte": "ISTAT, Prezzi al consumo, dati provvisori di novembre 2026, comunicato del 30 novembre 2026 (consultato il 14 dicembre 2026)",
+     "dato": "NIC -0,3% sul mese e +5,5% sull'anno; IPCA -0,3% sul mese e +5,6% sull'anno. Energetici regolamentati +62,7% (da +61,6%), non regolamentati +30,4% (da +29,8%). Inflazione di fondo +1,8% (da +2,0%); al netto dei soli energetici +2,3% (da +2,5%). Servizi +2,5% (da +3,0%), servizi di trasporto +2,8% (da +3,2%). Inflazione acquisita per il 2026: +3,3% generale, +1,8% di fondo. Prossima diffusione il 16 dicembre 2026."
+    },
+    {
+     "fonte": "Raccomandazione del Consiglio UE del 21 gennaio 2025 sul Piano strutturale di bilancio (giuridico/quadro.md)",
+     "dato": "Crescita massima della spesa netta nominale: 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029."
+    },
+    {
+     "fonte": "Verbale GovernAI della seduta 2026-11-08-4 (capo.json, risposta al punto 3)",
+     "dato": "Fondo nazionale per il trasporto locale di 5.259,6 mln l'anno, soppresso dal 2027 e sostituito da una compartecipazione regionale all'IRPEF; limiti di 0,36, 0,51 e 0,62 mld come tetti; nessuna indicizzazione automatica. Calcolo del macroeconomista: 5,26 × 5,6% ≈ 0,29 mld; × 2,3% ≈ 0,12 mld; × 1,8% ≈ 0,09 mld."
+    },
+    {
+     "fonte": "ISTAT, Nota sull'andamento e prospettive dell'economia italiana, anni 2026-2027, 11 novembre 2026 (citata nel mio parere del 9 dicembre; non riverificata oggi)",
+     "dato": "Deflatore dei consumi delle famiglie +3,3% nel 2026 e +2,8% nel 2027; deflatore del PIL +2,1% nel 2026; PIL +0,9% nel 2026 e +0,6% nel 2027."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho verificato il testo vigente del d.lgs. 147/2026 né l'aliquota di compartecipazione (mandati M025, M068 e M083). Non so di quanto il gettito della compartecipazione crescerà da solo con i redditi nominali nel 2027-2029, quindi non so se un adeguamento aggiunga risorse o le duplichi. Non conosco la quota di energia nei costi del trasporto locale. I dati di novembre sono provvisori: i definitivi escono il 16 dicembre. L'indice al netto dei soli energetici importati, usato nei rinnovi contrattuali, non coincide con l'indice al netto di tutti gli energetici che cito qui: la previsione ISTAT di giugno (2,4% per il 2026) non l'ho riverificata."
+  },
+  {
+   "tema": "Contributo temporaneo del settore finanziario come copertura",
+   "parere": "Confermo senza modifiche. Un'entrata limitata al 2027-2028, e in parte fatta di anticipo di gettito, non può finanziare spesa che resta: l'uso coerente è la riserva al deficit o spese una tantum, come il Consiglio ha già deciso. Il rientro dell'allerta sullo spread non sposta l'argomento, che riguarda la durata dell'entrata e non il costo del debito. Restano le due cautele: l'incidenza del prelievo è incerta (la letteratura trova in più casi una traslazione parziale su prestiti e commissioni, altri studi effetti piccoli) e, con crescita allo 0,1% nel trimestre e condizioni finanziarie che la BCE definisce inasprite, un prelievo che riduce il capitale disponibile può frenare il credito. Sono argomenti di cautela, non di esclusione.",
+   "evidenze": [
+    {
+     "fonte": "DDL bilancio 2027, A.C. 3174, come riportato in benchmark/programmi/fisco_conti.md (non riverificato oggi sul testo parlamentare)",
+     "dato": "Circa 5 mld dal settore finanziario: addizionale IRES per le banche dal 3,5% al 6,5% e nuova addizionale del 3% per le assicurazioni, solo per il 2027-2028, più il rinvio delle deduzioni sulle imposte differite attive."
+    },
+    {
+     "fonte": "BCE, parere sul prelievo straordinario sulle banche italiane (DL 104/2023), settembre 2023 (CON/2023/26: numero dell'atto da verificare)",
+     "dato": "La BCE raccomanda di valutare gli effetti del prelievo sulla capacità delle banche di accumulare capitale e di erogare credito, e sconsiglia di usare il gettito di un prelievo straordinario per il risanamento generale del bilancio."
+    },
+    {
+     "fonte": "Capelle-Blancard e Havrylchyk, «Incidence of Bank Levy and Bank Market Power», Review of Finance, 2017 (estremi da verificare)",
+     "dato": "Ungheria: il prelievo sulle banche introdotto nel 2010 è stato trasferito in parte sui clienti con minore possibilità di cambiare banca, in particolare sulle famiglie con mutui in essere."
+    },
+    {
+     "fonte": "BCE, dichiarazione di politica monetaria del 29 ottobre 2026 (consultata il 14 dicembre 2026)",
+     "dato": "«Le condizioni finanziarie si sono inasprite dalla nostra ultima riunione»; prospettive di crescita soggette a rischi al ribasso."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho trovato una stima di terzi (UPB, Banca d'Italia) sull'incidenza del contributo 2027 né la ripartizione dei 5 mld tra maggiore imposta effettiva e anticipo di gettito. I casi studiati dalla letteratura riguardano prelievi sul passivo, non addizionali sull'utile: il trasferimento all'Italia è incerto. Il testo può essere cambiato durante l'esame parlamentare e non ho verificato lo stato dell'iter a oggi."
+  },
+  {
+   "tema": "Drenaggio fiscale, IRPEF continua e tassazione negativa",
+   "parere": "Confermo. Con un'IRPEF non indicizzata l'inflazione alza il prelievo senza alcuna decisione: è un inasprimento automatico che aiuta il deficit e pesa sui redditi reali mentre la fiducia dei consumatori è a -24,9. La pubblicazione annuale del drenaggio per decile, adottata a costo zero, è la risposta tecnicamente giusta alle idee degli altri programmi in questa fase. Due precisazioni sui dati di oggi. La prima: l'inflazione acquisita per il 2026 è 3,3% e l'ISTAT prevede un deflatore dei consumi al 2,8% nel 2027; il drenaggio del 2027 va quindi stimato sulla media annua attesa e non sul 5,6% tendenziale di novembre, come scrive il mandato M013: usare il 5,6% lo sovrastimerebbe. La seconda: l'inflazione viene dall'energia importata e il deflatore del PIL (2,1% nel 2026) cresce meno dei prezzi al consumo; i redditi nominali, che sono la base dell'IRPEF, crescono meno dell'indice dei prezzi, e anche questo riduce il drenaggio rispetto a un calcolo meccanico. Sulle altre idee non cambio giudizio: la curva continua migliora gli incentivi ma non elimina il drenaggio senza indicizzazione; l'indicizzazione automatica costa in modo permanente e toglie uno stabilizzatore; la tassazione negativa si sovrappone a 02-C4 e va dimensionata dopo il pilota. Una restituzione generalizzata nel 2027 sosterrebbe la domanda mentre la politica monetaria stringe; una restituzione mirata ai redditi bassi costa meno e arriva dove la perdita di potere d'acquisto pesa di più. Quanto restituire e a chi resta una scelta di valori.",
+   "evidenze": [
+    {
+     "fonte": "ISTAT, Prezzi al consumo, dati provvisori di novembre 2026, comunicato del 30 novembre 2026 (consultato il 14 dicembre 2026)",
+     "dato": "Inflazione acquisita per il 2026 +3,3%; carrello della spesa +2,6% (da +2,3%); prodotti ad alta frequenza d'acquisto +5,3% (da +5,8%); alimentari non lavorati +7,6%."
+    },
+    {
+     "fonte": "ISTAT, Nota sull'andamento e prospettive dell'economia italiana, anni 2026-2027, 11 novembre 2026 (citata nel mio parere del 9 dicembre; non riverificata oggi)",
+     "dato": "Deflatore dei consumi +3,3% nel 2026 e +2,8% nel 2027; deflatore del PIL +2,1% nel 2026."
+    },
+    {
+     "fonte": "Verbale GovernAI della seduta 2026-11-08-4 (capo.json), che cita l'UPB; fonte primaria non riverificata da me",
+     "dato": "Con le regole 2025 ogni 2 punti di inflazione valgono 3,3 mld di maggiore gettito IRPEF."
+    },
+    {
+     "fonte": "Mandati M013 e M073 del Consiglio (ordine del giorno, sezione 4)",
+     "dato": "Quantificare per decile il drenaggio fiscale 2027 «con inflazione al 5,6%» e presentare due opzioni di restituzione mirata compatibili con il tetto di spesa netta 2028; microsimulazione per decile entro il 31 marzo 2027."
+    },
+    {
+     "fonte": "Cruscotto GovernAI (contesto.json)",
+     "dato": "Fiducia dei consumatori -24,9 a novembre 2026 (-1,7 sul mese, -8,3 sull'anno); inflazione IPCA 5,6% (provvisorio)."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste una stima ufficiale del drenaggio fiscale 2026-2027 per decile. La cifra UPB di 3,3 mld ogni 2 punti la riporto dal verbale e non l'ho letta sulla fonte. La previsione ISTAT per il 2027 dipende dai prezzi dell'energia, legati alle tensioni in Medio Oriente, per i quali non ho quotazioni verificate di dicembre. L'effetto di una restituzione sui consumi dipende dalla propensione al consumo dei beneficiari, per la quale non ho stime italiane aggiornate. La letteratura non è concorde sulla dimensione dei moltiplicatori in fase di stagnazione (Auerbach e Gorodnichenko 2012 li trovano più alti, Ramey e Zubairy 2018 no)."
+  },
+  {
+   "tema": "Difesa finanziata con debito comune UE e clausola nazionale",
+   "parere": "Confermo. Un prestito UE allo Stato è debito nazionale a tutti gli effetti e conviene solo per la differenza di rendimento; una sovvenzione finanziata con emissioni comuni non entra nel debito nazionale ma viene rimborsata dal bilancio UE, quindi in prospettiva da contributi nazionali o da nuove risorse proprie. L'idea è compatibile con la regola del programma solo nella forma a sovvenzione, richiede l'unanimità e non può essere contata come copertura: la decisione di trattarla come posizione negoziale è coerente. Sulla clausola nazionale aggiorno solo i numeri: lo spread non sale più, ma il debito è cresciuto di 1,3 punti in un trimestre e il decennale costa il 4,50%, oltre un punto più di un anno fa; la clausola sospende il giudizio europeo sulla deviazione, non il costo di finanziarla. Con questi rendimenti 13 mld di deficit aggiuntivo costano circa 0,6 mld l'anno di interessi a regime se finanziati a dieci anni (calcolo mio: 13 × 4,5%). Il rientro dell'allerta non è un argomento per rivedere la scelta di non usare la clausola; se e quanto spendere per la difesa resta una scelta politica aperta.",
+   "evidenze": [
+    {
+     "fonte": "MEF, Documento programmatico di bilancio 2027, e DDL A.C. 3174, come riportati in benchmark/programmi/fisco_conti.md e servizi_pubblici.md (non riverificati oggi)",
+     "dato": "Clausola nazionale per difesa ed energia: 0,6% del PIL l'anno nel 2027-2028; manovra 2027 con 23,5 mld di impieghi, 10,3 mld di coperture e 13,0 mld in deficit; deficit programmatico 3,4% nel 2027, debito 138,5% nel 2027."
+    },
+    {
+     "fonte": "Eurostat, rendimenti decennali (serie del cruscotto GovernAI), novembre 2026, e contesto.json",
+     "dato": "Rendimento decennale italiano 4,497% (+1,04 punti in dodici mesi); spread 120,4 punti base; debito 139,9% del PIL nel secondo trimestre 2026 (+1,3 sul trimestre)."
+    },
+    {
+     "fonte": "Eurostat, orientamenti sul trattamento statistico del dispositivo per la ripresa e la resilienza, 2021 (estremi da verificare)",
+     "dato": "I prestiti UE agli Stati membri sono registrati nel debito pubblico nazionale; le sovvenzioni non lo aumentano e il debito emesso dall'Unione è debito dell'Unione."
+    },
+    {
+     "fonte": "Verbale GovernAI della seduta 2026-11-08-4 (capo.json, risposta al punto 1)",
+     "dato": "Difesa europea con debito comune adottata come posizione negoziale dentro 08-P4: serve l'unanimità sulle risorse proprie e non nasce alcun risparmio iscrivibile nel 2027-2029."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste oggi una proposta UE approvata di sovvenzioni per la difesa finanziate con debito comune: tempi, dimensione e chiave di rimborso sono ignoti. Non conosco il differenziale di rendimento attuale tra titoli UE e BTP. Il mio calcolo sugli interessi è un ordine di grandezza: la durata media effettiva delle emissioni è più breve di dieci anni e i rendimenti cambiano. Non so se la clausola nazionale sia stata modificata nell'esame parlamentare della manovra."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "La riscrittura decisa nella seduta riesaminata (fondo sperimentale a termine, pagamento a consuntivo, tetti in euro, nessuna indicizzazione automatica) ha accolto le mie condizioni. Aggiorno l'ultima: l'avevo legata all'allerta sullo spread, che oggi è rientrata per la variazione mensile ma non per il livello (120,4 punti, +40,2 sull'anno). Il criterio corretto è quello fissato dal Consiglio, non l'allerta. Con l'inflazione di fondo all'1,8% e l'indice generale al 5,6% la scelta dell'indice vale circa 0,2 mld l'anno sulla base del vecchio fondo.",
+   "condizione": "Restare alla PILOTA finché non sono rispettate entrambe: media mensile dello spread sotto 100 punti per due mesi consecutivi (mandato M056) e rientro dell'allerta sul debito; presentare la stima di costo del mandato M005 con almeno due indici (generale e al netto degli energetici) e con la crescita spontanea della compartecipazione (mandato M068); trattare a parte e a termine il rincaro dell'energia per le aziende di trasporto."
+  },
+  {
+   "proposta": "02-C1",
+   "giudizio": "favorevole",
+   "motivo": "La riscrittura come modifica dell'art. 7 del DL 62/2026, con il costo ricalcolato sulla sola parte aggiuntiva (mandato M049), non cambia l'effetto macro. L'aggancio ai contratti più rappresentativi, i cui rinnovi usano l'indice al netto degli energetici importati, sostiene i salari bassi senza trasmettere al costo del lavoro lo shock energetico; con l'inflazione di fondo scesa all'1,8% e i servizi al 2,5% non ci sono segnali di spirale salari-prezzi nei dati di novembre.",
+   "condizione": ""
+  },
+  {
+   "proposta": "02-C3",
+   "giudizio": "favorevole",
+   "motivo": "La condizione che avevo posto è stata accolta: l'art. 5, comma 1, che ripeteva l'adesione automatica della L. 199/2025, è soppresso e sostituito da un monitoraggio COVIP-INPS, così costi e risultati non si contano due volte. Resta utile che il monitoraggio riporti anche l'effetto sulla liquidità delle imprese sotto i 50 addetti, in una fase di tassi alti: è un'informazione, non una condizione.",
+   "condizione": ""
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "favorevole",
+   "motivo": "Confermo. Un calendario di scadenze in legge, con le esclusioni decise (lavoro e pensione, contributi obbligatori, famiglia, salute e disabilità, obblighi UE), riduce l'incertezza di imprese e famiglie; scadenze decise anno per anno spostano nel tempo investimenti e acquisti senza aumentarne il livello (House e Shapiro, American Economic Review, 2008). Con il PIL a +0,1% nel trimestre conviene scaglionare le cessazioni per non concentrare un inasprimento nel 2027-2028.",
+   "condizione": ""
+  },
+  {
+   "proposta": "01-P27",
+   "giudizio": "condizionato",
+   "motivo": "La variante senza costi in vigore, con la tabella annuale del drenaggio per decile, è coerente con il quadro. Le varianti con spesa (ESSENZIALE 0,45 mld, PIENA 2,45 mld) sono riduzioni permanenti del prelievo: il rientro dell'allerta sullo spread non basta a renderle compatibili, perché restano l'allerta sul debito e il tetto di spesa netta.",
+   "condizione": "Restare alla variante senza costi fino all'esito dei mandati M013 e M073; stimare il drenaggio 2027 sull'inflazione media annua attesa (2,8% secondo l'ISTAT) e non sul 5,6% tendenziale di novembre, oppure presentare entrambi i calcoli; ogni restituzione in forma mirata e non automatica, dentro il tetto di spesa netta 2028."
+  },
+  {
+   "proposta": "01-P12",
+   "giudizio": "condizionato",
+   "motivo": "Il conto unico per compensare crediti e debiti con la pubblica amministrazione, adottato dentro la variante senza costi, migliora la liquidità delle imprese in una fase di tassi alti e non ha effetti apprezzabili sulla domanda aggregata. Non ha costo di competenza ma anticipa uscite di cassa: aumenta il fabbisogno, cioè le emissioni, nell'anno di avvio.",
+   "condizione": "Efficacia solo dopo la quantificazione della Ragioneria dell'effetto di cassa sul fabbisogno (mandato M050), con avvio graduale se l'effetto supera il margine prudenziale sugli interessi del mandato M056."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": "<",
+   "soglia": 112.0,
+   "periodo": "2026-12",
+   "probabilita": 0.72
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 5.0,
+   "periodo": "2026-12",
+   "probabilita": 0.72
+  },
+  {
+   "indicatore": "fiducia_consumatori",
+   "condizione": "<",
+   "soglia": -22.0,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  }
+ ]
+}
