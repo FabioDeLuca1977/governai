@@ -1,7 +1,7 @@
 {
  "seduta": "2026-11-12-riesame-2026-11-08-1-conti-in-ordine",
- "verificata": "2026-12-13",
- "eta_giorni": 31,
+ "verificata": "2026-12-15",
+ "eta_giorni": 33,
  "esito": "da riesaminare",
  "motivi": [
   "allerta rientrata: spread_in_salita"

@@ -1,0 +1,1156 @@
+concessione,anno,milioni_m3,tipo
+A.C 1.AG,2015,65.595,gia_attiva
+A.C 1.AG,2016,54.809,gia_attiva
+A.C 1.AG,2017,53.673,gia_attiva
+A.C 1.AG,2018,51.839,gia_attiva
+A.C 1.AG,2019,42.409,gia_attiva
+A.C 1.AG,2020,41.032,gia_attiva
+A.C 1.AG,2021,84.397,gia_attiva
+A.C 1.AG,2022,73.948,gia_attiva
+A.C 1.AG,2023,62.417,gia_attiva
+A.C 1.AG,2024,58.798,gia_attiva
+A.C 1.AG,2025,51.146,gia_attiva
+A.C 1.AG,2026,42.922,gia_attiva
+A.C 11.AG,2015,389.971,gia_attiva
+A.C 11.AG,2016,255.411,gia_attiva
+A.C 11.AG,2017,194.805,gia_attiva
+A.C 11.AG,2018,151.014,gia_attiva
+A.C 11.AG,2019,121.467,gia_attiva
+A.C 11.AG,2020,94.105,gia_attiva
+A.C 11.AG,2021,80.504,gia_attiva
+A.C 11.AG,2022,70.749,gia_attiva
+A.C 11.AG,2023,55.981,gia_attiva
+A.C 11.AG,2024,44.694,gia_attiva
+A.C 11.AG,2025,37.805,gia_attiva
+A.C 11.AG,2026,22.792,gia_attiva
+A.C 12.AG,2015,56.59,gia_attiva
+A.C 12.AG,2016,33.427,gia_attiva
+A.C 12.AG,2017,29.565,gia_attiva
+A.C 12.AG,2018,18.306,gia_attiva
+A.C 12.AG,2019,12.015,gia_attiva
+A.C 12.AG,2020,79.334,gia_attiva
+A.C 12.AG,2021,57.9,gia_attiva
+A.C 12.AG,2022,43.17,gia_attiva
+A.C 12.AG,2023,74.264,gia_attiva
+A.C 12.AG,2024,25.367,gia_attiva
+A.C 12.AG,2025,15.43,gia_attiva
+A.C 12.AG,2026,15.663,gia_attiva
+A.C 13.AS,2015,98.758,gia_attiva
+A.C 13.AS,2016,73.978,gia_attiva
+A.C 13.AS,2017,76.221,gia_attiva
+A.C 13.AS,2018,49.497,gia_attiva
+A.C 13.AS,2019,35.132,gia_attiva
+A.C 13.AS,2020,30.955,gia_attiva
+A.C 13.AS,2021,20.474,gia_attiva
+A.C 13.AS,2022,16.55,gia_attiva
+A.C 13.AS,2023,8.892,gia_attiva
+A.C 13.AS,2024,10.903,gia_attiva
+A.C 13.AS,2025,8.736,gia_attiva
+A.C 13.AS,2026,15.45,gia_attiva
+A.C 17.AG,2015,59.812,gia_attiva
+A.C 17.AG,2016,30.021,gia_attiva
+A.C 17.AG,2017,28.092,gia_attiva
+A.C 17.AG,2018,28.564,gia_attiva
+A.C 17.AG,2019,21.516,gia_attiva
+A.C 17.AG,2020,16.288,gia_attiva
+A.C 17.AG,2021,7.83,gia_attiva
+A.C 17.AG,2022,5.404,gia_attiva
+A.C 17.AG,2023,2.885,gia_attiva
+A.C 17.AG,2024,3.025,gia_attiva
+A.C 17.AG,2025,0.712,gia_attiva
+A.C 17.AG,2026,0.43,gia_attiva
+A.C 18.AG,2015,100.541,gia_attiva
+A.C 18.AG,2016,65.402,gia_attiva
+A.C 18.AG,2017,45.509,gia_attiva
+A.C 18.AG,2018,33.172,gia_attiva
+A.C 18.AG,2019,123.288,gia_attiva
+A.C 18.AG,2020,132.201,gia_attiva
+A.C 18.AG,2021,112.126,gia_attiva
+A.C 18.AG,2022,92.108,gia_attiva
+A.C 18.AG,2023,58.934,gia_attiva
+A.C 18.AG,2024,34.75,gia_attiva
+A.C 18.AG,2025,24.643,gia_attiva
+A.C 18.AG,2026,16.779,gia_attiva
+A.C 2.AS,2015,51.417,gia_attiva
+A.C 2.AS,2016,41.526,gia_attiva
+A.C 2.AS,2017,44.769,gia_attiva
+A.C 2.AS,2018,46.708,gia_attiva
+A.C 2.AS,2019,33.084,gia_attiva
+A.C 2.AS,2020,31.326,gia_attiva
+A.C 2.AS,2021,23.002,gia_attiva
+A.C 2.AS,2022,16.741,gia_attiva
+A.C 2.AS,2023,16.621,gia_attiva
+A.C 2.AS,2024,14.321,gia_attiva
+A.C 2.AS,2025,11.089,gia_attiva
+A.C 2.AS,2026,5.141,gia_attiva
+A.C 21.AG,2015,21.59,gia_attiva
+A.C 21.AG,2016,21.864,gia_attiva
+A.C 21.AG,2017,20.697,gia_attiva
+A.C 21.AG,2018,19.483,gia_attiva
+A.C 21.AG,2019,19.654,gia_attiva
+A.C 21.AG,2020,18.237,gia_attiva
+A.C 21.AG,2021,16.714,gia_attiva
+A.C 21.AG,2022,14.685,gia_attiva
+A.C 21.AG,2023,13.442,gia_attiva
+A.C 21.AG,2024,11.923,gia_attiva
+A.C 21.AG,2025,11.74,gia_attiva
+A.C 21.AG,2026,7.443,gia_attiva
+A.C 25.EA,2015,24.151,gia_attiva
+A.C 25.EA,2016,17.467,gia_attiva
+A.C 25.EA,2017,17.297,gia_attiva
+A.C 25.EA,2018,17.205,gia_attiva
+A.C 25.EA,2019,13.864,gia_attiva
+A.C 25.EA,2020,13.296,gia_attiva
+A.C 25.EA,2021,12.21,gia_attiva
+A.C 25.EA,2022,10.698,gia_attiva
+A.C 25.EA,2023,9.03,gia_attiva
+A.C 25.EA,2024,8.507,gia_attiva
+A.C 25.EA,2025,6.93,gia_attiva
+A.C 26.EA,2015,52.898,gia_attiva
+A.C 26.EA,2016,43.448,gia_attiva
+A.C 26.EA,2017,33.682,gia_attiva
+A.C 26.EA,2018,35.11,gia_attiva
+A.C 26.EA,2019,33.137,gia_attiva
+A.C 26.EA,2020,27.413,gia_attiva
+A.C 26.EA,2021,18.001,gia_attiva
+A.C 26.EA,2022,15.948,gia_attiva
+A.C 26.EA,2023,12.885,gia_attiva
+A.C 26.EA,2024,2.932,gia_attiva
+A.C 26.EA,2025,4.638,gia_attiva
+A.C 26.EA,2026,3.949,gia_attiva
+A.C 27.EA,2015,298.892,gia_attiva
+A.C 27.EA,2016,234.863,gia_attiva
+A.C 27.EA,2017,210.971,gia_attiva
+A.C 27.EA,2018,185.187,gia_attiva
+A.C 27.EA,2019,135.108,gia_attiva
+A.C 27.EA,2020,95.373,gia_attiva
+A.C 27.EA,2021,40.364,gia_attiva
+A.C 27.EA,2022,26.473,gia_attiva
+A.C 27.EA,2023,15.068,gia_attiva
+A.C 27.EA,2024,10.843,gia_attiva
+A.C 27.EA,2025,12.31,gia_attiva
+A.C 27.EA,2026,5.45,gia_attiva
+A.C 29.EA,2015,67.969,gia_attiva
+A.C 29.EA,2016,71.947,gia_attiva
+A.C 29.EA,2017,62.758,gia_attiva
+A.C 29.EA,2018,51.34,gia_attiva
+A.C 29.EA,2019,44.603,gia_attiva
+A.C 29.EA,2020,43.398,gia_attiva
+A.C 29.EA,2021,39.841,gia_attiva
+A.C 29.EA,2022,35.625,gia_attiva
+A.C 29.EA,2023,28.57,gia_attiva
+A.C 29.EA,2024,25.614,gia_attiva
+A.C 29.EA,2025,18.068,gia_attiva
+A.C 29.EA,2026,11.536,gia_attiva
+A.C 30.EA,2015,8.935,gia_attiva
+A.C 30.EA,2016,0.465,gia_attiva
+A.C 30.EA,2017,0.256,gia_attiva
+A.C 30.EA,2018,0.287,gia_attiva
+A.C 30.EA,2019,0.221,gia_attiva
+A.C 30.EA,2020,0.134,gia_attiva
+A.C 30.EA,2021,0.081,gia_attiva
+A.C 30.EA,2022,0.111,gia_attiva
+A.C 30.EA,2023,0.089,gia_attiva
+A.C 30.EA,2024,0.073,gia_attiva
+A.C 32.AG,2015,131.976,gia_attiva
+A.C 32.AG,2016,72.629,gia_attiva
+A.C 32.AG,2017,31.729,gia_attiva
+A.C 32.AG,2018,23.505,gia_attiva
+A.C 32.AG,2019,18.28,gia_attiva
+A.C 32.AG,2020,11.527,gia_attiva
+A.C 32.AG,2021,29.248,gia_attiva
+A.C 32.AG,2022,80.069,gia_attiva
+A.C 32.AG,2023,50.684,gia_attiva
+A.C 32.AG,2024,38.864,gia_attiva
+A.C 32.AG,2025,29.024,gia_attiva
+A.C 32.AG,2026,12.036,gia_attiva
+A.C 33.AG,2015,142.988,gia_attiva
+A.C 33.AG,2016,131.261,gia_attiva
+A.C 33.AG,2017,116.398,gia_attiva
+A.C 33.AG,2018,92.451,gia_attiva
+A.C 33.AG,2019,80.499,gia_attiva
+A.C 33.AG,2020,75.805,gia_attiva
+A.C 33.AG,2021,64.434,gia_attiva
+A.C 33.AG,2022,58.255,gia_attiva
+A.C 33.AG,2023,40.417,gia_attiva
+A.C 33.AG,2024,47.433,gia_attiva
+A.C 33.AG,2025,38.071,gia_attiva
+A.C 33.AG,2026,24.664,gia_attiva
+A.C 35.AG,2015,73.649,gia_attiva
+A.C 35.AG,2016,123.705,gia_attiva
+A.C 35.AG,2017,86.623,gia_attiva
+A.C 35.AG,2018,53.994,gia_attiva
+A.C 35.AG,2019,38.834,gia_attiva
+A.C 35.AG,2020,25.324,gia_attiva
+A.C 35.AG,2021,6.011,gia_attiva
+A.C 35.AG,2022,2.912,gia_attiva
+A.C 36.AG,2015,92.274,gia_attiva
+A.C 36.AG,2016,51.502,gia_attiva
+A.C 36.AG,2017,21.682,gia_attiva
+A.C 36.AG,2018,9.282,gia_attiva
+A.C 36.AG,2019,6.02,gia_attiva
+A.C 36.AG,2020,1.785,gia_attiva
+A.C 36.AG,2021,2.267,gia_attiva
+A.C 36.AG,2022,2.562,gia_attiva
+A.C 36.AG,2023,3.444,gia_attiva
+A.C 36.AG,2024,9.033,gia_attiva
+A.C 36.AG,2025,17.731,gia_attiva
+A.C 36.AG,2026,26.704,gia_attiva
+A.C 5.AV,2015,7.402,gia_attiva
+A.C 5.AV,2016,4.176,gia_attiva
+A.C 5.AV,2017,10.847,gia_attiva
+A.C 5.AV,2018,11.013,gia_attiva
+A.C 5.AV,2019,10.146,gia_attiva
+A.C 5.AV,2020,10.675,gia_attiva
+A.C 5.AV,2021,20.695,gia_attiva
+A.C 5.AV,2022,24.223,gia_attiva
+A.C 5.AV,2023,22.872,gia_attiva
+A.C 5.AV,2024,21.366,gia_attiva
+A.C 5.AV,2025,18.267,gia_attiva
+A.C 5.AV,2026,11.057,gia_attiva
+A.C 7.AS,2015,680.768,gia_attiva
+A.C 7.AS,2016,496.33,gia_attiva
+A.C 7.AS,2017,446.925,gia_attiva
+A.C 7.AS,2018,460.899,gia_attiva
+A.C 7.AS,2019,359.02,gia_attiva
+A.C 7.AS,2020,268.703,gia_attiva
+A.C 7.AS,2021,188.952,gia_attiva
+A.C 7.AS,2022,149.819,gia_attiva
+A.C 7.AS,2023,124.215,gia_attiva
+A.C 7.AS,2024,81.859,gia_attiva
+A.C 7.AS,2025,99.543,gia_attiva
+A.C 7.AS,2026,60.08,gia_attiva
+B.C 1.LF,2015,0.161,gia_attiva
+B.C 1.LF,2016,0.212,gia_attiva
+B.C 1.LF,2017,0.089,gia_attiva
+B.C 1.LF,2018,0.074,gia_attiva
+B.C 1.LF,2019,0.018,gia_attiva
+B.C 1.LF,2020,0.014,gia_attiva
+B.C 1.LF,2021,0.008,gia_attiva
+B.C 1.LF,2022,0.004,gia_attiva
+B.C 1.LF,2023,0.003,gia_attiva
+B.C 1.LF,2024,0.0,gia_attiva
+B.C 1.LF,2025,0.505,gia_attiva
+B.C 1.LF,2026,8.328,gia_attiva
+B.C 10.AS,2015,91.547,gia_attiva
+B.C 10.AS,2016,78.384,gia_attiva
+B.C 10.AS,2017,61.299,gia_attiva
+B.C 10.AS,2018,61.535,gia_attiva
+B.C 10.AS,2019,51.818,gia_attiva
+B.C 10.AS,2020,42.222,gia_attiva
+B.C 10.AS,2021,33.271,gia_attiva
+B.C 10.AS,2022,22.564,gia_attiva
+B.C 10.AS,2023,19.483,gia_attiva
+B.C 10.AS,2024,17.861,gia_attiva
+B.C 10.AS,2025,16.874,gia_attiva
+B.C 10.AS,2026,9.776,gia_attiva
+B.C 13.AS,2015,125.34,gia_attiva
+B.C 13.AS,2016,309.45,gia_attiva
+B.C 13.AS,2017,422.786,gia_attiva
+B.C 13.AS,2018,392.746,gia_attiva
+B.C 13.AS,2019,347.102,gia_attiva
+B.C 13.AS,2020,297.002,gia_attiva
+B.C 13.AS,2021,249.477,gia_attiva
+B.C 13.AS,2022,229.28,gia_attiva
+B.C 13.AS,2023,202.338,gia_attiva
+B.C 13.AS,2024,152.653,gia_attiva
+B.C 13.AS,2025,103.477,gia_attiva
+B.C 13.AS,2026,54.681,gia_attiva
+B.C 14.AS,2015,144.63,gia_attiva
+B.C 14.AS,2016,167.837,gia_attiva
+B.C 14.AS,2017,143.31,gia_attiva
+B.C 14.AS,2018,150.161,gia_attiva
+B.C 14.AS,2019,145.541,gia_attiva
+B.C 14.AS,2020,127.225,gia_attiva
+B.C 14.AS,2021,107.671,gia_attiva
+B.C 14.AS,2022,153.658,gia_attiva
+B.C 14.AS,2023,134.198,gia_attiva
+B.C 14.AS,2024,109.829,gia_attiva
+B.C 14.AS,2025,85.973,gia_attiva
+B.C 14.AS,2026,45.431,gia_attiva
+B.C 17.TO,2015,229.073,gia_attiva
+B.C 17.TO,2016,404.895,gia_attiva
+B.C 17.TO,2017,284.563,gia_attiva
+B.C 17.TO,2018,213.91,gia_attiva
+B.C 17.TO,2019,174.875,gia_attiva
+B.C 17.TO,2020,145.821,gia_attiva
+B.C 17.TO,2021,99.805,gia_attiva
+B.C 17.TO,2022,102.118,gia_attiva
+B.C 17.TO,2023,92.055,gia_attiva
+B.C 17.TO,2024,46.481,gia_attiva
+B.C 18.RI,2015,0.527,gia_attiva
+B.C 18.RI,2016,0.218,gia_attiva
+B.C 18.RI,2017,0.244,gia_attiva
+B.C 18.RI,2018,0.153,gia_attiva
+B.C 18.RI,2019,0.076,gia_attiva
+B.C 18.RI,2020,0.212,gia_attiva
+B.C 18.RI,2021,0.118,gia_attiva
+B.C 18.RI,2022,0.145,gia_attiva
+B.C 2.LF,2015,1.989,gia_attiva
+B.C 2.LF,2017,3.157,gia_attiva
+B.C 2.LF,2018,3.541,gia_attiva
+B.C 2.LF,2019,3.393,gia_attiva
+B.C 2.LF,2020,3.05,gia_attiva
+B.C 2.LF,2021,6.182,gia_attiva
+B.C 2.LF,2022,3.452,gia_attiva
+B.C 2.LF,2023,3.354,gia_attiva
+B.C 2.LF,2024,2.6,gia_attiva
+B.C 2.LF,2025,2.379,gia_attiva
+B.C 2.LF,2026,1.686,gia_attiva
+B.C 22.AG,2015,8.585,gia_attiva
+B.C 22.AG,2016,4.538,gia_attiva
+B.C 22.AG,2017,7.182,gia_attiva
+B.C 22.AG,2018,2.144,gia_attiva
+B.C 22.AG,2019,1.568,gia_attiva
+B.C 22.AG,2020,1.167,gia_attiva
+B.C 22.AG,2021,0.956,gia_attiva
+B.C 22.AG,2022,0.788,gia_attiva
+B.C 22.AG,2023,0.187,gia_attiva
+B.C 23.AG,2015,119.207,gia_attiva
+B.C 23.AG,2016,92.951,gia_attiva
+B.C 23.AG,2017,47.865,gia_attiva
+B.C 23.AG,2018,33.627,gia_attiva
+B.C 23.AG,2019,25.283,gia_attiva
+B.C 23.AG,2020,22.459,gia_attiva
+B.C 23.AG,2021,18.258,gia_attiva
+B.C 23.AG,2022,17.821,gia_attiva
+B.C 23.AG,2023,16.999,gia_attiva
+B.C 23.AG,2024,8.496,gia_attiva
+B.C 3.AS,2015,14.138,gia_attiva
+B.C 3.AS,2016,6.947,gia_attiva
+B.C 3.AS,2017,11.907,gia_attiva
+B.C 3.AS,2018,39.985,gia_attiva
+B.C 3.AS,2019,10.742,gia_attiva
+B.C 3.AS,2020,6.367,gia_attiva
+B.C 3.AS,2021,4.807,gia_attiva
+B.C 3.AS,2022,4.565,gia_attiva
+B.C 3.AS,2023,0.147,gia_attiva
+B.C 3.AS,2024,112.997,gia_attiva
+B.C 3.AS,2025,89.99,gia_attiva
+B.C 3.AS,2026,53.336,gia_attiva
+B.C 5.AS,2015,38.602,gia_attiva
+B.C 5.AS,2016,35.943,gia_attiva
+B.C 5.AS,2017,31.37,gia_attiva
+B.C 5.AS,2018,31.277,gia_attiva
+B.C 5.AS,2019,32.697,gia_attiva
+B.C 5.AS,2020,24.617,gia_attiva
+B.C 5.AS,2021,21.903,gia_attiva
+B.C 5.AS,2022,16.682,gia_attiva
+B.C 5.AS,2023,12.377,gia_attiva
+B.C 5.AS,2024,9.018,gia_attiva
+B.C 5.AS,2025,7.042,gia_attiva
+B.C 5.AS,2026,9.675,gia_attiva
+B.C 7.LF,2015,1.103,gia_attiva
+B.C 7.LF,2016,3.585,gia_attiva
+B.C 7.LF,2017,2.296,gia_attiva
+B.C 7.LF,2018,3.144,gia_attiva
+B.C 7.LF,2019,7.836,gia_attiva
+B.C 7.LF,2020,3.04,gia_attiva
+B.C 7.LF,2021,3.547,gia_attiva
+B.C 7.LF,2022,2.874,gia_attiva
+B.C 7.LF,2023,3.355,gia_attiva
+B.C 7.LF,2024,3.197,gia_attiva
+B.C 7.LF,2025,3.054,gia_attiva
+B.C 7.LF,2026,2.087,gia_attiva
+B.C 9.AS,2016,6.485,gia_attiva
+B.C 9.AS,2017,9.233,gia_attiva
+B.C 9.AS,2018,9.047,gia_attiva
+B.C 9.AS,2019,7.864,gia_attiva
+B.C 9.AS,2020,9.576,gia_attiva
+B.C 9.AS,2021,10.258,gia_attiva
+B.C 9.AS,2022,10.239,gia_attiva
+B.C 9.AS,2023,8.278,gia_attiva
+BARIGAZZO,2015,0.417,gia_attiva
+BARIGAZZO,2016,0.411,gia_attiva
+BARIGAZZO,2017,0.343,gia_attiva
+BARIGAZZO,2018,0.363,gia_attiva
+BARIGAZZO,2019,0.345,gia_attiva
+BARIGAZZO,2020,0.331,gia_attiva
+BARIGAZZO,2021,0.346,gia_attiva
+BARIGAZZO,2022,0.34,gia_attiva
+BARIGAZZO,2023,0.333,gia_attiva
+BARIGAZZO,2024,0.334,gia_attiva
+BARIGAZZO,2025,0.324,gia_attiva
+BARIGAZZO,2026,0.219,gia_attiva
+BRONTE-S.NICOLA,2015,45.252,gia_attiva
+BRONTE-S.NICOLA,2016,41.683,gia_attiva
+BRONTE-S.NICOLA,2017,39.004,gia_attiva
+BRONTE-S.NICOLA,2018,36.614,gia_attiva
+BRONTE-S.NICOLA,2019,31.371,gia_attiva
+BRONTE-S.NICOLA,2020,27.316,gia_attiva
+BRONTE-S.NICOLA,2021,26.122,gia_attiva
+BRONTE-S.NICOLA,2022,28.252,gia_attiva
+BRONTE-S.NICOLA,2023,28.468,gia_attiva
+BRONTE-S.NICOLA,2024,27.707,gia_attiva
+BRONTE-S.NICOLA,2025,25.01,gia_attiva
+BRONTE-S.NICOLA,2026,16.389,gia_attiva
+C.C 1.AG,2015,2.478,gia_attiva
+C.C 1.AG,2016,1.6,gia_attiva
+C.C 1.AG,2017,1.754,gia_attiva
+C.C 1.AG,2018,1.739,gia_attiva
+C.C 1.AG,2019,1.761,gia_attiva
+C.C 1.AG,2020,1.819,gia_attiva
+C.C 1.AG,2021,1.668,gia_attiva
+C.C 1.AG,2022,1.295,gia_attiva
+C.C 1.AG,2023,1.228,gia_attiva
+C.C 1.AG,2024,0.985,gia_attiva
+C.C 1.AG,2025,1.062,gia_attiva
+C.C 1.AG,2026,0.506,gia_attiva
+C.C 3.AG,2015,2.061,gia_attiva
+C.C 3.AG,2016,1.426,gia_attiva
+C.C 3.AG,2017,1.141,gia_attiva
+C.C 3.AG,2018,1.699,gia_attiva
+C.C 3.AG,2019,1.467,gia_attiva
+C.C 3.AG,2020,1.445,gia_attiva
+C.C 3.AG,2021,1.313,gia_attiva
+C.C 3.AG,2022,1.018,gia_attiva
+C.C 3.AG,2023,1.005,gia_attiva
+C.C 3.AG,2024,1.189,gia_attiva
+C.C 3.AG,2025,1.196,gia_attiva
+C.C 3.AG,2026,0.117,gia_attiva
+C.C 6.EO,2015,1.032,gia_attiva
+C.C 6.EO,2016,1.009,gia_attiva
+C.C 6.EO,2017,0.961,gia_attiva
+C.C 6.EO,2018,0.781,gia_attiva
+C.C 6.EO,2019,0.918,gia_attiva
+C.C 6.EO,2020,0.791,gia_attiva
+C.C 6.EO,2021,0.729,gia_attiva
+C.C 6.EO,2022,0.696,gia_attiva
+C.C 6.EO,2023,0.688,gia_attiva
+C.C 6.EO,2024,0.701,gia_attiva
+C.C 6.EO,2025,0.659,gia_attiva
+C.C 6.EO,2026,0.382,gia_attiva
+CAPO COLONNE,2015,7.461,gia_attiva
+CAPO COLONNE,2016,7.222,gia_attiva
+CAPO COLONNE,2017,6.809,gia_attiva
+CAPO COLONNE,2018,6.053,gia_attiva
+CAPO COLONNE,2019,5.898,gia_attiva
+CAPO COLONNE,2020,5.611,gia_attiva
+CAPO COLONNE,2021,5.157,gia_attiva
+CAPO COLONNE,2022,5.119,gia_attiva
+CAPO COLONNE,2023,5.075,gia_attiva
+CAPO COLONNE,2024,5.506,gia_attiva
+CAPO COLONNE,2025,5.424,gia_attiva
+CAPO COLONNE,2026,3.676,gia_attiva
+CASA MAGGI,2015,1.035,gia_attiva
+CASA MAGGI,2016,1.076,gia_attiva
+CASA MAGGI,2019,0.044,gia_attiva
+CASA MAGGI,2020,0.389,gia_attiva
+CASA MAGGI,2021,0.356,gia_attiva
+CASA MAGGI,2022,1.213,gia_attiva
+CASA MAGGI,2023,0.662,gia_attiva
+CASA MAGGI,2024,0.234,gia_attiva
+CASCINA CASTELLO,2015,0.912,gia_attiva
+CASCINA CASTELLO,2016,0.0,gia_attiva
+CASCINA CASTELLO,2017,3.847,gia_attiva
+CASCINA CASTELLO,2018,2.645,gia_attiva
+CASCINA CASTELLO,2019,4.48,gia_attiva
+CASCINA CASTELLO,2020,1.172,gia_attiva
+CASCINA CASTELLO,2022,0.786,gia_attiva
+CASCINA CASTELLO,2023,5.913,gia_attiva
+CASCINA CASTELLO,2024,4.803,gia_attiva
+CASCINA CASTELLO,2025,2.911,gia_attiva
+CASCINA CASTELLO,2026,0.001,gia_attiva
+CASE SCHILLACI,2015,22.464,gia_attiva
+CASE SCHILLACI,2016,19.777,gia_attiva
+CASE SCHILLACI,2017,17.871,gia_attiva
+CASE SCHILLACI,2018,16.89,gia_attiva
+CASE SCHILLACI,2019,17.217,gia_attiva
+CASE SCHILLACI,2020,14.828,gia_attiva
+CASE SCHILLACI,2021,15.134,gia_attiva
+CASE SCHILLACI,2022,14.528,gia_attiva
+CASE SCHILLACI,2023,14.996,gia_attiva
+CASE SCHILLACI,2024,10.757,gia_attiva
+CASE SCHILLACI,2025,11.136,gia_attiva
+CASE SCHILLACI,2026,6.286,gia_attiva
+CASTEGGIO,2015,2.067,gia_attiva
+CASTEGGIO,2016,0.258,gia_attiva
+CASTEGGIO,2022,1.085,gia_attiva
+CASTEGGIO,2023,2.13,gia_attiva
+CASTEGGIO,2024,1.382,gia_attiva
+CASTEGGIO,2025,0.354,gia_attiva
+CASTEGGIO,2026,0.0,gia_attiva
+CAVIAGA,2015,5.047,gia_attiva
+CAVIAGA,2016,4.198,gia_attiva
+CAVIAGA,2017,3.207,gia_attiva
+CAVIAGA,2018,4.639,gia_attiva
+CAVIAGA,2019,4.533,gia_attiva
+CAVIAGA,2020,4.495,gia_attiva
+CAVIAGA,2021,4.257,gia_attiva
+CAVIAGA,2022,4.135,gia_attiva
+CAVIAGA,2023,4.19,gia_attiva
+CAVIAGA,2024,4.036,gia_attiva
+CAVIAGA,2025,3.639,gia_attiva
+CAVIAGA,2026,1.173,gia_attiva
+CELLINO STOCCAGGIO,2015,11.283,gia_attiva
+CELLINO STOCCAGGIO,2016,9.906,gia_attiva
+CELLINO STOCCAGGIO,2017,9.583,gia_attiva
+CELLINO STOCCAGGIO,2018,9.103,gia_attiva
+CELLINO STOCCAGGIO,2019,8.594,gia_attiva
+CELLINO STOCCAGGIO,2020,6.975,gia_attiva
+CELLINO STOCCAGGIO,2021,7.906,gia_attiva
+CELLINO STOCCAGGIO,2022,8.066,gia_attiva
+CELLINO STOCCAGGIO,2023,10.954,gia_attiva
+CELLINO STOCCAGGIO,2024,12.719,gia_attiva
+CELLINO STOCCAGGIO,2025,8.225,gia_attiva
+CELLINO STOCCAGGIO,2026,4.785,gia_attiva
+CERVIA MARE,2015,214.417,gia_attiva
+CERVIA MARE,2016,238.707,gia_attiva
+CERVIA MARE,2017,389.741,gia_attiva
+CERVIA MARE,2018,399.502,gia_attiva
+CERVIA MARE,2019,387.606,gia_attiva
+CERVIA MARE,2020,254.948,gia_attiva
+CERVIA MARE,2021,186.598,gia_attiva
+CERVIA MARE,2022,159.163,gia_attiva
+CERVIA MARE,2023,88.833,gia_attiva
+CERVIA MARE,2024,60.341,gia_attiva
+CERVIA MARE,2025,117.504,gia_attiva
+CERVIA MARE,2026,51.652,gia_attiva
+COLLALTO STOCCAGGIO,2015,1.364,gia_attiva
+COLLALTO STOCCAGGIO,2016,1.395,gia_attiva
+COLLALTO STOCCAGGIO,2017,1.86,gia_attiva
+COLLALTO STOCCAGGIO,2018,1.564,gia_attiva
+COLLALTO STOCCAGGIO,2019,0.119,gia_attiva
+COLLALTO STOCCAGGIO,2020,1.345,gia_attiva
+COLLALTO STOCCAGGIO,2021,0.924,gia_attiva
+COLLALTO STOCCAGGIO,2022,1.624,gia_attiva
+COLLALTO STOCCAGGIO,2023,1.391,gia_attiva
+COLLALTO STOCCAGGIO,2024,0.379,gia_attiva
+COLLE DI LAURO,2015,15.657,gia_attiva
+COLLE DI LAURO,2016,14.517,gia_attiva
+COLLE DI LAURO,2017,13.351,gia_attiva
+COLLE DI LAURO,2018,14.727,gia_attiva
+COLLE DI LAURO,2019,20.361,gia_attiva
+COLLE DI LAURO,2020,19.197,gia_attiva
+COLLE DI LAURO,2021,17.946,gia_attiva
+COLLE DI LAURO,2022,18.19,gia_attiva
+COLLE DI LAURO,2023,20.047,gia_attiva
+COLLE DI LAURO,2024,19.533,gia_attiva
+COLLE DI LAURO,2025,3.278,gia_attiva
+COLLE DI LAURO,2026,11.306,gia_attiva
+COMISO SECONDO,2015,4.648,gia_attiva
+COMISO SECONDO,2016,3.131,gia_attiva
+COMISO SECONDO,2017,4.873,gia_attiva
+COMISO SECONDO,2018,4.691,gia_attiva
+COMISO SECONDO,2019,5.413,gia_attiva
+COMISO SECONDO,2020,4.839,gia_attiva
+COMISO SECONDO,2021,5.159,gia_attiva
+COMISO SECONDO,2022,4.287,gia_attiva
+COMISO SECONDO,2023,5.355,gia_attiva
+COMISO SECONDO,2024,4.358,gia_attiva
+COMISO SECONDO,2025,0.36,gia_attiva
+COMISO SECONDO,2026,0.0,gia_attiva
+D.C 1.AG,2015,557.192,gia_attiva
+D.C 1.AG,2016,508.338,gia_attiva
+D.C 1.AG,2017,474.914,gia_attiva
+D.C 1.AG,2018,438.408,gia_attiva
+D.C 1.AG,2019,375.681,gia_attiva
+D.C 1.AG,2020,283.735,gia_attiva
+D.C 1.AG,2021,214.155,gia_attiva
+D.C 1.AG,2022,213.734,gia_attiva
+D.C 1.AG,2023,243.798,gia_attiva
+D.C 1.AG,2024,267.334,gia_attiva
+D.C 1.AG,2025,198.693,gia_attiva
+D.C 1.AG,2026,129.863,gia_attiva
+D.C 2.AG,2015,35.082,gia_attiva
+D.C 2.AG,2016,31.96,gia_attiva
+D.C 2.AG,2017,30.239,gia_attiva
+D.C 2.AG,2018,27.415,gia_attiva
+D.C 2.AG,2019,26.508,gia_attiva
+D.C 2.AG,2020,24.809,gia_attiva
+D.C 2.AG,2021,23.02,gia_attiva
+D.C 2.AG,2022,20.651,gia_attiva
+D.C 2.AG,2023,19.222,gia_attiva
+D.C 2.AG,2024,16.837,gia_attiva
+D.C 2.AG,2025,12.718,gia_attiva
+D.C 2.AG,2026,8.514,gia_attiva
+D.C 4.AG,2015,65.475,gia_attiva
+D.C 4.AG,2016,61.779,gia_attiva
+D.C 4.AG,2017,62.887,gia_attiva
+D.C 4.AG,2018,57.578,gia_attiva
+D.C 4.AG,2019,54.79,gia_attiva
+D.C 4.AG,2020,50.726,gia_attiva
+D.C 4.AG,2021,48.095,gia_attiva
+D.C 4.AG,2022,47.662,gia_attiva
+D.C 4.AG,2023,46.425,gia_attiva
+D.C 4.AG,2024,47.455,gia_attiva
+D.C 4.AG,2025,46.75,gia_attiva
+D.C 4.AG,2026,30.259,gia_attiva
+DOSSO DEGLI ANGELI,2015,98.944,gia_attiva
+DOSSO DEGLI ANGELI,2016,92.316,gia_attiva
+DOSSO DEGLI ANGELI,2017,101.003,gia_attiva
+DOSSO DEGLI ANGELI,2018,117.621,gia_attiva
+DOSSO DEGLI ANGELI,2019,90.02,gia_attiva
+DOSSO DEGLI ANGELI,2020,77.95,gia_attiva
+DOSSO DEGLI ANGELI,2021,63.021,gia_attiva
+DOSSO DEGLI ANGELI,2022,56.627,gia_attiva
+DOSSO DEGLI ANGELI,2023,49.885,gia_attiva
+DOSSO DEGLI ANGELI,2024,39.99,gia_attiva
+DOSSO DEGLI ANGELI,2025,37.669,gia_attiva
+DOSSO DEGLI ANGELI,2026,25.535,gia_attiva
+FIUME TENNA,2015,0.24,gia_attiva
+FIUME TENNA,2016,0.135,gia_attiva
+FIUME TENNA,2017,0.037,gia_attiva
+FIUME TENNA,2018,0.064,gia_attiva
+FIUME TENNA,2019,0.031,gia_attiva
+FIUME TENNA,2020,0.038,gia_attiva
+FIUME TENNA,2021,0.031,gia_attiva
+FIUME TENNA,2022,0.031,gia_attiva
+FIUME TENNA,2023,0.063,gia_attiva
+FIUME TENNA,2024,0.042,gia_attiva
+FIUME TENNA,2025,0.038,gia_attiva
+FIUME TENNA,2026,0.092,gia_attiva
+FIUME TRESTE STOCCAGGIO,2025,0.604,ripartita
+FIUMETTO,2015,61.965,gia_attiva
+FIUMETTO,2016,57.236,gia_attiva
+FIUMETTO,2017,54.688,gia_attiva
+FIUMETTO,2018,50.866,gia_attiva
+FIUMETTO,2019,48.554,gia_attiva
+FIUMETTO,2020,46.216,gia_attiva
+FIUMETTO,2021,44.646,gia_attiva
+FIUMETTO,2022,40.564,gia_attiva
+FIUMETTO,2023,39.943,gia_attiva
+FIUMETTO,2024,35.361,gia_attiva
+FIUMETTO,2025,32.142,gia_attiva
+FIUMETTO,2026,21.066,gia_attiva
+FORNOVO DI TARO,2015,4.699,gia_attiva
+FORNOVO DI TARO,2016,4.371,gia_attiva
+FORNOVO DI TARO,2017,3.871,gia_attiva
+FORNOVO DI TARO,2018,4.918,gia_attiva
+FORNOVO DI TARO,2019,4.156,gia_attiva
+FORNOVO DI TARO,2020,3.766,gia_attiva
+FORNOVO DI TARO,2021,8.64,gia_attiva
+FORNOVO DI TARO,2022,9.055,gia_attiva
+FORNOVO DI TARO,2023,6.352,gia_attiva
+FORNOVO DI TARO,2024,6.206,gia_attiva
+FORNOVO DI TARO,2025,4.414,gia_attiva
+FORNOVO DI TARO,2026,2.301,gia_attiva
+G.C 1.AG,2024,130.935,nuova
+G.C 1.AG,2025,654.881,nuova
+G.C 1.AG,2026,141.423,nuova
+GAGGIOLA,2015,1.429,gia_attiva
+GAGGIOLA,2016,1.409,gia_attiva
+GAGGIOLA,2017,1.125,gia_attiva
+GAGGIOLA,2018,1.266,gia_attiva
+GAGGIOLA,2019,1.41,gia_attiva
+GAGGIOLA,2020,1.371,gia_attiva
+GAGGIOLA,2021,1.34,gia_attiva
+GAGGIOLA,2022,1.355,gia_attiva
+GAGGIOLA,2023,1.185,gia_attiva
+GAGGIOLA,2024,1.018,gia_attiva
+GAGGIOLA,2025,0.62,gia_attiva
+GAGGIOLA,2026,0.439,gia_attiva
+GAGLIANO,2015,21.852,gia_attiva
+GAGLIANO,2016,20.947,gia_attiva
+GAGLIANO,2017,16.285,gia_attiva
+GAGLIANO,2018,13.974,gia_attiva
+GAGLIANO,2019,17.02,gia_attiva
+GAGLIANO,2020,17.32,gia_attiva
+GAGLIANO,2021,17.206,gia_attiva
+GAGLIANO,2022,19.71,gia_attiva
+GAGLIANO,2023,23.523,gia_attiva
+GAGLIANO,2024,25.156,gia_attiva
+GAGLIANO,2025,23.646,gia_attiva
+GAGLIANO,2026,13.615,gia_attiva
+GARAGUSO,2015,0.461,gia_attiva
+GARAGUSO,2016,8.335,gia_attiva
+GARAGUSO,2017,0.191,gia_attiva
+GARAGUSO,2018,0.181,gia_attiva
+GARAGUSO,2019,39.859,gia_attiva
+GARAGUSO,2020,40.282,gia_attiva
+GARAGUSO,2021,37.796,gia_attiva
+GARAGUSO,2022,37.428,gia_attiva
+GARAGUSO,2023,34.36,gia_attiva
+GARAGUSO,2024,37.117,gia_attiva
+GARAGUSO,2025,37.929,gia_attiva
+GARAGUSO,2026,23.454,gia_attiva
+GELA-AGIP,2015,8.253,gia_attiva
+GELA-AGIP,2016,8.669,gia_attiva
+GELA-AGIP,2017,7.903,gia_attiva
+GELA-AGIP,2018,7.993,gia_attiva
+GELA-AGIP,2019,8.12,gia_attiva
+GELA-AGIP,2020,7.61,gia_attiva
+GELA-AGIP,2021,8.07,gia_attiva
+GELA-AGIP,2022,8.343,gia_attiva
+GELA-AGIP,2023,6.809,gia_attiva
+GELA-AGIP,2024,5.368,gia_attiva
+GELA-AGIP,2025,4.385,gia_attiva
+GELA-AGIP,2026,2.504,gia_attiva
+GIAURONE,2015,1.056,gia_attiva
+GIAURONE,2016,0.971,gia_attiva
+GIAURONE,2017,1.162,gia_attiva
+GIAURONE,2018,1.126,gia_attiva
+GIAURONE,2019,1.215,gia_attiva
+GIAURONE,2020,1.094,gia_attiva
+GIAURONE,2021,1.038,gia_attiva
+GIAURONE,2022,1.019,gia_attiva
+GIAURONE,2023,0.827,gia_attiva
+GIAURONE,2024,0.565,gia_attiva
+GIAURONE,2025,0.537,gia_attiva
+GIAURONE,2026,0.395,gia_attiva
+GORGOGLIONE,2016,0.47,gia_attiva
+GORGOGLIONE,2018,1.174,gia_attiva
+GORGOGLIONE,2019,3.055,gia_attiva
+GORGOGLIONE,2020,156.723,gia_attiva
+GORGOGLIONE,2021,115.137,gia_attiva
+GORGOGLIONE,2022,98.606,gia_attiva
+GORGOGLIONE,2023,113.145,gia_attiva
+GORGOGLIONE,2024,124.321,gia_attiva
+GORGOGLIONE,2025,115.533,gia_attiva
+GORGOGLIONE,2026,72.836,gia_attiva
+GRECCHIA,2015,0.457,gia_attiva
+GRECCHIA,2016,0.441,gia_attiva
+GRECCHIA,2017,0.435,gia_attiva
+GRECCHIA,2018,0.412,gia_attiva
+GRECCHIA,2019,0.432,gia_attiva
+GRECCHIA,2020,0.471,gia_attiva
+GRECCHIA,2021,0.453,gia_attiva
+GRECCHIA,2022,0.428,gia_attiva
+GRECCHIA,2023,0.374,gia_attiva
+GRECCHIA,2024,0.437,gia_attiva
+GRECCHIA,2025,0.428,gia_attiva
+GRECCHIA,2026,0.247,gia_attiva
+IRMINIO,2015,0.685,gia_attiva
+IRMINIO,2016,1.243,gia_attiva
+IRMINIO,2017,0.531,gia_attiva
+IRMINIO,2018,0.009,gia_attiva
+IRMINIO,2019,0.645,gia_attiva
+IRMINIO,2021,0.339,gia_attiva
+IRMINIO,2022,0.121,gia_attiva
+IRMINIO,2023,0.191,gia_attiva
+IRMINIO,2024,0.193,gia_attiva
+IRMINIO,2025,0.266,gia_attiva
+LIPPONE-MAZARA,2015,3.095,gia_attiva
+LIPPONE-MAZARA,2016,3.214,gia_attiva
+LIPPONE-MAZARA,2017,4.599,gia_attiva
+LIPPONE-MAZARA,2018,8.335,gia_attiva
+LIPPONE-MAZARA,2019,4.889,gia_attiva
+LIPPONE-MAZARA,2020,4.843,gia_attiva
+LIPPONE-MAZARA,2021,4.193,gia_attiva
+LIPPONE-MAZARA,2022,4.293,gia_attiva
+LIPPONE-MAZARA,2023,3.686,gia_attiva
+LIPPONE-MAZARA,2024,2.975,gia_attiva
+LIPPONE-MAZARA,2025,3.183,gia_attiva
+LIPPONE-MAZARA,2026,1.425,gia_attiva
+LONGANESI,2025,165.891,nuova
+LONGANESI,2026,157.208,nuova
+MACERATA,2015,0.932,gia_attiva
+MACERATA,2016,0.859,gia_attiva
+MACERATA,2019,0.013,gia_attiva
+MACERATA,2020,0.284,gia_attiva
+MACERATA,2021,0.456,gia_attiva
+MACERATA,2022,1.294,gia_attiva
+MACERATA,2023,0.918,gia_attiva
+MACERATA,2024,0.399,gia_attiva
+MAFALDA,2015,1.167,gia_attiva
+MAFALDA,2016,2.241,gia_attiva
+MAFALDA,2017,0.059,gia_attiva
+MAFALDA,2019,0.151,gia_attiva
+MAFALDA,2020,0.11,gia_attiva
+MAFALDA,2021,0.33,gia_attiva
+MAFALDA,2022,1.129,gia_attiva
+MAFALDA,2023,0.569,gia_attiva
+MAFALDA,2024,0.536,gia_attiva
+MAFALDA,2025,0.09,gia_attiva
+MASSERIA VERTICCHIO,2015,54.321,gia_attiva
+MASSERIA VERTICCHIO,2016,58.415,gia_attiva
+MASSERIA VERTICCHIO,2017,55.613,gia_attiva
+MASSERIA VERTICCHIO,2018,54.881,gia_attiva
+MASSERIA VERTICCHIO,2019,57.017,gia_attiva
+MASSERIA VERTICCHIO,2020,53.535,gia_attiva
+MASSERIA VERTICCHIO,2021,36.829,gia_attiva
+MASSERIA VERTICCHIO,2022,23.028,gia_attiva
+MASSERIA VERTICCHIO,2023,23.389,gia_attiva
+MASSERIA VERTICCHIO,2024,23.265,gia_attiva
+MASSERIA VERTICCHIO,2025,23.17,gia_attiva
+MASSERIA VERTICCHIO,2026,14.685,gia_attiva
+MASSERIA VIORANO,2015,0.003,ripartita
+MASSERIA VIORANO,2016,0.09,ripartita
+MASSERIA VIORANO,2017,0.473,ripartita
+MASSERIA VIORANO,2018,0.385,ripartita
+MASSERIA VIORANO,2019,0.383,ripartita
+MASSERIA VIORANO,2020,0.159,ripartita
+MASSERIA VIORANO,2021,0.018,ripartita
+MASSERIA VIORANO,2023,0.009,ripartita
+MASSERIA VIORANO,2024,0.0,ripartita
+MASSERIA VIORANO,2025,0.056,ripartita
+MEZZOCOLLE,2017,7.723,gia_attiva
+MEZZOCOLLE,2018,27.777,gia_attiva
+MEZZOCOLLE,2019,26.833,gia_attiva
+MEZZOCOLLE,2020,26.421,gia_attiva
+MEZZOCOLLE,2021,24.461,gia_attiva
+MEZZOCOLLE,2022,23.262,gia_attiva
+MEZZOCOLLE,2023,20.055,gia_attiva
+MEZZOCOLLE,2024,18.113,gia_attiva
+MEZZOCOLLE,2025,14.934,gia_attiva
+MEZZOCOLLE,2026,8.286,gia_attiva
+MIRANDOLA,2015,0.67,gia_attiva
+MIRANDOLA,2016,0.64,gia_attiva
+MIRANDOLA,2017,0.523,gia_attiva
+MIRANDOLA,2018,0.344,gia_attiva
+MIRANDOLA,2019,0.889,gia_attiva
+MIRANDOLA,2020,0.792,gia_attiva
+MIRANDOLA,2021,0.826,gia_attiva
+MIRANDOLA,2022,0.629,gia_attiva
+MIRANDOLA,2023,0.516,gia_attiva
+MIRANDOLA,2024,0.419,gia_attiva
+MIRANDOLA,2025,0.48,gia_attiva
+MISANO ADRIATICO,2015,0.413,gia_attiva
+MISANO ADRIATICO,2016,0.383,gia_attiva
+MISANO ADRIATICO,2017,0.36,gia_attiva
+MISANO ADRIATICO,2018,0.3,gia_attiva
+MISANO ADRIATICO,2019,0.359,gia_attiva
+MISANO ADRIATICO,2020,0.289,gia_attiva
+MISANO ADRIATICO,2021,0.266,gia_attiva
+MISANO ADRIATICO,2022,0.349,gia_attiva
+MISANO ADRIATICO,2023,0.253,gia_attiva
+MISANO ADRIATICO,2024,0.29,gia_attiva
+MISANO ADRIATICO,2025,0.263,gia_attiva
+MISANO ADRIATICO,2026,0.094,gia_attiva
+MONTE CANTIERE,2015,0.107,gia_attiva
+MONTE CANTIERE,2016,0.107,gia_attiva
+MONTE CANTIERE,2017,0.097,gia_attiva
+MONTE CANTIERE,2018,0.107,gia_attiva
+MONTE CANTIERE,2019,0.107,gia_attiva
+MONTE CANTIERE,2020,0.101,gia_attiva
+MONTE CANTIERE,2021,0.098,gia_attiva
+MONTE CANTIERE,2022,0.096,gia_attiva
+MONTE CANTIERE,2023,0.094,gia_attiva
+MONTE CANTIERE,2024,0.094,gia_attiva
+MONTE CANTIERE,2025,0.091,gia_attiva
+MONTE CANTIERE,2026,0.062,gia_attiva
+MONTEARDONE,2015,10.96,gia_attiva
+MONTEARDONE,2016,9.712,gia_attiva
+MONTEARDONE,2017,9.059,gia_attiva
+MONTEARDONE,2018,8.507,gia_attiva
+MONTEARDONE,2019,7.403,gia_attiva
+MONTEARDONE,2020,6.969,gia_attiva
+MONTEARDONE,2021,7.233,gia_attiva
+MONTEARDONE,2022,6.117,gia_attiva
+MONTEARDONE,2023,6.019,gia_attiva
+MONTEARDONE,2024,5.208,gia_attiva
+MONTEARDONE,2025,5.534,gia_attiva
+MONTEARDONE,2026,3.635,gia_attiva
+MONTIGNANO,2015,0.048,gia_attiva
+MONTIGNANO,2016,0.024,gia_attiva
+MONTIGNANO,2017,1.609,gia_attiva
+MONTIGNANO,2018,1.724,gia_attiva
+MONTIGNANO,2019,1.808,gia_attiva
+MONTIGNANO,2020,1.574,gia_attiva
+MONTIGNANO,2021,1.278,gia_attiva
+MONTIGNANO,2022,0.515,gia_attiva
+MONTIGNANO,2023,0.261,gia_attiva
+MONTIGNANO,2024,0.169,gia_attiva
+MONTIGNANO,2025,0.031,gia_attiva
+MONTIGNANO,2026,0.009,gia_attiva
+PIETRAMALA,2015,1.145,gia_attiva
+PIETRAMALA,2016,1.203,gia_attiva
+PIETRAMALA,2017,1.212,gia_attiva
+PIETRAMALA,2018,1.281,gia_attiva
+PIETRAMALA,2019,1.242,gia_attiva
+PIETRAMALA,2020,0.812,gia_attiva
+PIETRAMALA,2021,1.197,gia_attiva
+PIETRAMALA,2022,1.754,gia_attiva
+PIETRAMALA,2023,1.087,gia_attiva
+PIETRAMALA,2024,0.805,gia_attiva
+PIETRAMALA,2025,0.209,gia_attiva
+PIETRAMALA,2026,0.705,gia_attiva
+PIGAZZANO,2015,1.549,gia_attiva
+PIGAZZANO,2016,1.368,gia_attiva
+PIGAZZANO,2017,1.317,gia_attiva
+PIGAZZANO,2018,1.253,gia_attiva
+PIGAZZANO,2019,1.196,gia_attiva
+PIGAZZANO,2020,1.248,gia_attiva
+PIGAZZANO,2021,1.099,gia_attiva
+PIGAZZANO,2022,0.922,gia_attiva
+PIGAZZANO,2023,1.463,gia_attiva
+PIGAZZANO,2024,1.446,gia_attiva
+PIGAZZANO,2025,1.462,gia_attiva
+PIGAZZANO,2026,0.703,gia_attiva
+POGGIO CASTIONE,2015,0.006,gia_attiva
+POGGIO CASTIONE,2016,0.058,gia_attiva
+POGGIO CASTIONE,2017,0.087,gia_attiva
+POGGIO CASTIONE,2018,0.099,gia_attiva
+POGGIO CASTIONE,2019,0.1,gia_attiva
+POGGIO CASTIONE,2020,0.083,gia_attiva
+POGGIO CASTIONE,2021,0.102,gia_attiva
+POGGIO CASTIONE,2022,0.055,gia_attiva
+POGGIO CASTIONE,2023,0.049,gia_attiva
+POGGIO CASTIONE,2024,0.062,gia_attiva
+POGGIO CASTIONE,2025,0.059,gia_attiva
+POGGIO CASTIONE,2026,0.048,gia_attiva
+POLICORO,2015,1.303,gia_attiva
+POLICORO,2016,11.489,gia_attiva
+POLICORO,2017,7.741,gia_attiva
+POLICORO,2018,3.017,gia_attiva
+POLICORO,2019,0.481,gia_attiva
+POLICORO,2021,0.349,gia_attiva
+POLICORO,2022,0.071,gia_attiva
+POLICORO,2023,0.088,gia_attiva
+POLICORO,2024,0.085,gia_attiva
+POLICORO,2025,0.074,gia_attiva
+POLICORO,2026,0.059,gia_attiva
+POMPOSA,2022,7.195,gia_attiva
+POMPOSA,2023,9.127,gia_attiva
+POMPOSA,2024,7.382,gia_attiva
+POMPOSA,2025,1.598,gia_attiva
+POMPOSA,2026,0.002,gia_attiva
+PORTO CIVITANOVA,2023,0.68,ripartita
+PORTO CIVITANOVA,2024,0.182,ripartita
+PORTO CORSINI MARE,2015,37.748,gia_attiva
+PORTO CORSINI MARE,2016,24.982,gia_attiva
+PORTO CORSINI MARE,2017,16.16,gia_attiva
+PORTO CORSINI MARE,2018,21.507,gia_attiva
+PORTO CORSINI MARE,2019,15.756,gia_attiva
+PORTO CORSINI MARE,2020,9.578,gia_attiva
+PORTO CORSINI MARE,2021,6.054,gia_attiva
+PORTO CORSINI MARE,2022,8.318,gia_attiva
+PORTO CORSINI MARE,2023,6.644,gia_attiva
+PORTO CORSINI MARE,2024,5.457,gia_attiva
+PORTO CORSINI MARE,2025,4.146,gia_attiva
+PORTO CORSINI MARE,2026,3.773,gia_attiva
+QUARTO,2015,1.051,gia_attiva
+QUARTO,2016,1.428,gia_attiva
+QUARTO,2017,2.216,gia_attiva
+QUARTO,2018,1.61,gia_attiva
+QUARTO,2019,1.362,gia_attiva
+QUARTO,2020,1.102,gia_attiva
+QUARTO,2021,0.8,gia_attiva
+QUARTO,2022,0.612,gia_attiva
+QUARTO,2023,0.747,gia_attiva
+QUARTO,2024,0.581,gia_attiva
+QUARTO,2025,0.645,gia_attiva
+QUARTO,2026,0.352,gia_attiva
+RAGUSA,2015,13.672,gia_attiva
+RAGUSA,2016,14.349,gia_attiva
+RAGUSA,2017,15.899,gia_attiva
+RAGUSA,2018,14.284,gia_attiva
+RAGUSA,2019,14.884,gia_attiva
+RAGUSA,2020,14.336,gia_attiva
+RAGUSA,2021,14.066,gia_attiva
+RAGUSA,2022,11.55,gia_attiva
+RAGUSA,2023,11.007,gia_attiva
+RAGUSA,2024,9.902,gia_attiva
+RAGUSA,2025,10.51,gia_attiva
+RAGUSA,2026,6.415,gia_attiva
+RAPAGNANO,2015,3.565,gia_attiva
+RAPAGNANO,2016,3.01,gia_attiva
+RAPAGNANO,2017,3.169,gia_attiva
+RAPAGNANO,2018,2.616,gia_attiva
+RAPAGNANO,2019,2.421,gia_attiva
+RAPAGNANO,2020,2.367,gia_attiva
+RAPAGNANO,2021,2.112,gia_attiva
+RAPAGNANO,2022,1.806,gia_attiva
+RAPAGNANO,2023,1.503,gia_attiva
+RAPAGNANO,2024,1.562,gia_attiva
+RAPAGNANO,2025,1.271,gia_attiva
+RAPAGNANO,2026,0.791,gia_attiva
+RECOVATO,2015,7.216,gia_attiva
+RECOVATO,2016,4.195,gia_attiva
+RECOVATO,2017,5.464,gia_attiva
+RECOVATO,2018,4.686,gia_attiva
+RECOVATO,2019,3.951,gia_attiva
+RECOVATO,2020,0.412,gia_attiva
+RECOVATO,2022,0.002,gia_attiva
+ROCCA CAVALLO,2015,31.533,gia_attiva
+ROCCA CAVALLO,2016,30.949,gia_attiva
+ROCCA CAVALLO,2017,29.507,gia_attiva
+ROCCA CAVALLO,2018,28.184,gia_attiva
+ROCCA CAVALLO,2019,26.645,gia_attiva
+ROCCA CAVALLO,2020,25.017,gia_attiva
+ROCCA CAVALLO,2021,25.261,gia_attiva
+ROCCA CAVALLO,2022,25.159,gia_attiva
+ROCCA CAVALLO,2023,23.435,gia_attiva
+ROCCA CAVALLO,2024,22.517,gia_attiva
+ROCCA CAVALLO,2025,20.841,gia_attiva
+ROCCA CAVALLO,2026,14.508,gia_attiva
+S. ANNA,2015,18.118,gia_attiva
+S. ANNA,2016,10.851,gia_attiva
+S. ANNA,2017,5.028,gia_attiva
+S. ANNA,2018,3.464,gia_attiva
+S. ANNA,2019,2.727,gia_attiva
+S. ANNA,2020,1.193,gia_attiva
+S. ANNA,2021,1.157,gia_attiva
+S. ANNA,2022,1.859,gia_attiva
+S. ANNA,2023,1.276,gia_attiva
+S. ANNA,2024,1.371,gia_attiva
+S. ANNA,2025,1.263,gia_attiva
+S. ANNA,2026,0.643,gia_attiva
+S. MAURO,2015,1.85,gia_attiva
+S. MAURO,2016,1.583,gia_attiva
+S. MAURO,2017,0.939,gia_attiva
+S. MAURO,2019,0.22,gia_attiva
+S. MAURO,2020,1.543,gia_attiva
+S. MAURO,2021,1.396,gia_attiva
+S. MAURO,2022,1.371,gia_attiva
+S. MAURO,2023,1.204,gia_attiva
+S. MAURO,2024,1.445,gia_attiva
+S. MAURO,2025,0.986,gia_attiva
+S. MAURO,2026,0.847,gia_attiva
+SALSOMAGGIORE I,2015,0.479,gia_attiva
+SALSOMAGGIORE I,2016,0.519,gia_attiva
+SALSOMAGGIORE I,2017,0.598,gia_attiva
+SALSOMAGGIORE I,2018,0.496,gia_attiva
+SALSOMAGGIORE I,2019,0.389,gia_attiva
+SALSOMAGGIORE I,2020,0.32,gia_attiva
+SALSOMAGGIORE I,2021,0.273,gia_attiva
+SALSOMAGGIORE I,2022,0.276,gia_attiva
+SALSOMAGGIORE I,2023,0.263,gia_attiva
+SALSOMAGGIORE I,2024,0.313,gia_attiva
+SALSOMAGGIORE I,2025,0.282,gia_attiva
+SALSOMAGGIORE I,2026,0.216,gia_attiva
+SAN LORENZO,2015,1.401,gia_attiva
+SAN LORENZO,2016,0.942,gia_attiva
+SAN LORENZO,2017,0.994,gia_attiva
+SAN LORENZO,2018,0.935,gia_attiva
+SAN LORENZO,2019,0.59,gia_attiva
+SAN LORENZO,2020,0.255,gia_attiva
+SAN LORENZO,2021,0.731,gia_attiva
+SAN LORENZO,2022,0.262,gia_attiva
+SAN LORENZO,2023,0.769,gia_attiva
+SAN LORENZO,2024,0.599,gia_attiva
+SAN LORENZO,2025,0.612,gia_attiva
+SAN LORENZO,2026,0.204,gia_attiva
+SAN MARCO,2015,6.047,gia_attiva
+SAN MARCO,2016,4.614,gia_attiva
+SAN MARCO,2017,1.549,gia_attiva
+SAN MARCO,2018,0.453,gia_attiva
+SAN MARCO,2019,0.388,gia_attiva
+SAN MARCO,2020,0.51,gia_attiva
+SAN MARCO,2021,0.402,gia_attiva
+SAN MARCO,2022,0.279,gia_attiva
+SAN MARCO,2023,0.359,gia_attiva
+SAN MARCO,2024,0.317,gia_attiva
+SAN MARCO,2025,0.354,gia_attiva
+SAN MARCO,2026,0.112,gia_attiva
+SANTERNO,2018,0.579,gia_attiva
+SANTERNO,2019,1.671,gia_attiva
+SANTERNO,2020,1.902,gia_attiva
+SANTERNO,2021,1.654,gia_attiva
+SANTERNO,2022,0.726,gia_attiva
+SANTERNO,2023,0.836,gia_attiva
+SANTERNO,2024,0.412,gia_attiva
+SANTERNO,2025,0.479,gia_attiva
+SANTERNO,2026,0.353,gia_attiva
+SELVA MALVEZZI,2023,9.838,nuova
+SELVA MALVEZZI,2024,27.562,nuova
+SELVA MALVEZZI,2025,28.205,nuova
+SELVA MALVEZZI,2026,19.279,nuova
+SILLARO,2015,9.08,gia_attiva
+SILLARO,2016,4.551,gia_attiva
+SILLARO,2017,3.298,gia_attiva
+SILLARO,2018,3.218,gia_attiva
+SILLARO,2019,5.183,gia_attiva
+SILLARO,2020,1.416,gia_attiva
+SILLARO,2022,2.164,gia_attiva
+SILLARO,2023,0.0,gia_attiva
+SORESINA,2015,17.458,gia_attiva
+SORESINA,2016,12.017,gia_attiva
+SORESINA,2017,8.601,gia_attiva
+SORESINA,2018,10.256,gia_attiva
+SORESINA,2019,9.642,gia_attiva
+SORESINA,2020,7.234,gia_attiva
+SORESINA,2021,4.73,gia_attiva
+SORESINA,2022,3.946,gia_attiva
+SORESINA,2023,2.885,gia_attiva
+SORESINA,2024,0.512,gia_attiva
+SPILAMBERTO,2015,29.504,gia_attiva
+SPILAMBERTO,2016,25.903,gia_attiva
+SPILAMBERTO,2017,23.57,gia_attiva
+SPILAMBERTO,2018,24.17,gia_attiva
+SPILAMBERTO,2019,20.084,gia_attiva
+SPILAMBERTO,2020,16.922,gia_attiva
+SPILAMBERTO,2021,17.699,gia_attiva
+SPILAMBERTO,2022,12.521,gia_attiva
+SPILAMBERTO,2023,11.178,gia_attiva
+SPILAMBERTO,2024,6.743,gia_attiva
+SPILAMBERTO,2025,6.796,gia_attiva
+SPILAMBERTO,2026,5.227,gia_attiva
+TERTIVERI,2015,100.644,gia_attiva
+TERTIVERI,2016,93.834,gia_attiva
+TERTIVERI,2017,89.11,gia_attiva
+TERTIVERI,2018,84.392,gia_attiva
+TERTIVERI,2019,78.368,gia_attiva
+TERTIVERI,2020,71.483,gia_attiva
+TERTIVERI,2021,49.351,gia_attiva
+TERTIVERI,2022,51.287,gia_attiva
+TERTIVERI,2023,46.886,gia_attiva
+TERTIVERI,2024,29.407,gia_attiva
+TERTIVERI,2025,28.137,gia_attiva
+TERTIVERI,2026,17.243,gia_attiva
+TOMBOLO,2015,4.949,ripartita
+TOMBOLO,2016,1.48,ripartita
+TOMBOLO,2017,2.574,ripartita
+TOMBOLO,2018,1.387,ripartita
+TOMBOLO,2019,1.393,ripartita
+TOMBOLO,2020,2.056,ripartita
+TOMBOLO,2021,1.978,ripartita
+TOMBOLO,2023,0.934,ripartita
+TOMBOLO,2024,0.534,ripartita
+TOMBOLO,2025,0.213,ripartita
+TOMBOLO,2026,0.656,ripartita
+TORRENTE CIGNO,2015,4.171,gia_attiva
+TORRENTE CIGNO,2016,4.576,gia_attiva
+TORRENTE CIGNO,2017,3.567,gia_attiva
+TORRENTE CIGNO,2018,3.224,gia_attiva
+TORRENTE CIGNO,2019,4.616,gia_attiva
+TORRENTE CIGNO,2020,1.027,gia_attiva
+TORRENTE CIGNO,2021,2.308,gia_attiva
+TORRENTE CIGNO,2022,4.664,gia_attiva
+TORRENTE CIGNO,2023,4.246,gia_attiva
+TORRENTE CIGNO,2024,4.167,gia_attiva
+TORRENTE CIGNO,2025,3.083,gia_attiva
+TORRENTE CIGNO,2026,1.28,gia_attiva
+TRIGNANO,2021,0.245,gia_attiva
+TRIGNANO,2022,0.245,gia_attiva
+TRIGNANO,2023,0.207,gia_attiva
+TRIGNANO,2024,0.223,gia_attiva
+TRIGNANO,2025,0.214,gia_attiva
+TRIGNANO,2026,0.14,gia_attiva
+VAL D'AGRI,2015,1487.256,gia_attiva
+VAL D'AGRI,2016,982.021,gia_attiva
+VAL D'AGRI,2017,1290.305,gia_attiva
+VAL D'AGRI,2018,1550.375,gia_attiva
+VAL D'AGRI,2019,1444.392,gia_attiva
+VAL D'AGRI,2020,1300.771,gia_attiva
+VAL D'AGRI,2021,1034.169,gia_attiva
+VAL D'AGRI,2022,1089.898,gia_attiva
+VAL D'AGRI,2023,964.554,gia_attiva
+VAL D'AGRI,2024,889.223,gia_attiva
+VAL D'AGRI,2025,830.119,gia_attiva
+VAL D'AGRI,2026,539.105,gia_attiva
+VALLE DEL ROVELLO,2015,0.264,gia_attiva
+VALLE DEL ROVELLO,2016,0.215,gia_attiva
+VALLE DEL ROVELLO,2017,0.173,gia_attiva
+VALLE DEL ROVELLO,2018,0.092,gia_attiva
+VALLE DEL ROVELLO,2019,0.098,gia_attiva
+VALLE DEL ROVELLO,2020,0.011,gia_attiva
+VALLE DEL ROVELLO,2022,0.012,gia_attiva
+VALLE DEL ROVELLO,2023,0.003,gia_attiva
+VALLE DEL ROVELLO,2024,0.05,gia_attiva
+VALLE DEL ROVELLO,2025,0.05,gia_attiva
+VESCOVATO,2023,6.65,ripartita
+VESCOVATO,2024,9.99,ripartita
+VESCOVATO,2025,9.716,ripartita
+VESCOVATO,2026,6.737,ripartita
+VETTA,2015,0.534,gia_attiva
+VETTA,2016,0.539,gia_attiva
+VETTA,2017,0.408,gia_attiva
+VETTA,2018,0.545,gia_attiva
+VETTA,2019,0.488,gia_attiva
+VETTA,2020,0.514,gia_attiva
+VETTA,2021,0.523,gia_attiva
+VETTA,2022,0.537,gia_attiva
+VETTA,2023,0.527,gia_attiva
+VETTA,2024,0.48,gia_attiva
+VETTA,2025,0.524,gia_attiva
+VETTA,2026,0.353,gia_attiva
+VILLAFORTUNA-TRECATE,2015,10.146,gia_attiva
+VILLAFORTUNA-TRECATE,2016,4.179,gia_attiva
+VILLAFORTUNA-TRECATE,2017,0.517,gia_attiva
+VILLAFORTUNA-TRECATE,2018,7.632,gia_attiva
+VILLAFORTUNA-TRECATE,2019,7.673,gia_attiva
+VILLAFORTUNA-TRECATE,2020,7.958,gia_attiva
+VILLAFORTUNA-TRECATE,2021,6.974,gia_attiva
+VILLAFORTUNA-TRECATE,2022,7.271,gia_attiva
+VILLAFORTUNA-TRECATE,2023,5.366,gia_attiva

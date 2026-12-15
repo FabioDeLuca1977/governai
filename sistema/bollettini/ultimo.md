@@ -1,15 +1,27 @@
-# Bollettino GovernAI — 2026-12-13
+# Bollettino GovernAI — 2026-12-15
 
-*Generato automaticamente da `sistema/pipeline.py` alle 21:33. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 01:33. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: nessuno
-- File ufficiali aggiornati: 3
-- Serie cambiate e archiviate in `dati/storico/`: 12_voti_camera, 12_voti_camera_buchi, 12_voti_camera_gruppi, 12_voti_camera_tipi
-- Documenti nuovi sulle pagine osservate: 1
-  - EUR-Lex - Gazzetta ufficiale UE: https://eur-lex.europa.eu/statistics/statistics.html
+- Dataset Eurostat aggiornati: rail_pa_total, road_eqr_carpda, road_eqs_carhab, road_eqs_carpda
+- File ufficiali aggiornati: 9
+- Serie cambiate e archiviate in `dati/storico/`: 04_auto_per_1000_abitanti, 04h_cifre_trascritte, 06c_detrazione_sanitaria_fasce, 10h_carburanti_province, 10h_carburanti_regioni, 10h_carburanti_servito, 13_proposte_camera, 14_gas_concessioni, 14_indicatori
+- Documenti nuovi sulle pagine osservate: 12
+  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/le-vittime-di-omicidio-anno-2025/
+  - ISTAT - Home e comunicati: https://www.istat.it/documenti/sistema-informativo-6/
+  - ISTAT - Home e comunicati: https://www.istat.it/documenti/statistica-sperimentale/
+  - ISTAT - Home e comunicati: https://www.istat.it/statistica-sperimentale/indici-spaziali-dei-prezzi-al-consumo-anno-2024/
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=1076a692-6ac1-44bf-828e-15c7e6f4a3c0
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=504b28f5-567f-4bc3-9f1f-8c05cbc7a1f3
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=a6db993d-afd5-4ff0-af06-66a0bcf8f5d0
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=b59d5c2d-50f7-45f1-8a97-0240308c4e37
+  - Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=30726bf2-3b34-40bd-b4ae-75a114e63a0a
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=143
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=290
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=98
+- Problemi: 04_infrastrutture.py ERRORE: ModuleNotFoundError: No module named 'pymupdf'; 07c_giustizia_accesso.py ERRORE: requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='bdap-opendata.rgs.mef.gov.it', port=443): Max retries exceeded with url: /SpodCkanApi/api/3/action/package_search?q=rendiconto%20pubblicat
 
 ## 2. Cruscotto
 
@@ -72,46 +84,35 @@ Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-**1 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] EUR-Lex - Gazzetta ufficiale UE: https://eur-lex.europa.eu/statistics/statistics.html → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+**12 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/le-vittime-di-omicidio-anno-2025/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/documenti/sistema-informativo-6/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/documenti/statistica-sperimentale/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/statistica-sperimentale/indici-spaziali-dei-prezzi-al-consumo-anno-2024/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=1076a692-6ac1-44bf-828e-15c7e6f4a3c0 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=504b28f5-567f-4bc3-9f1f-8c05cbc7a1f3 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=a6db993d-afd5-4ff0-af06-66a0bcf8f5d0 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=b59d5c2d-50f7-45f1-8a97-0240308c4e37 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=30726bf2-3b34-40bd-b4ae-75a114e63a0a → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=143 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=290 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=98 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 3, documenti nuovi 1, serie cambiate 4, errori 0
-- doppio controllo: {'confermato': 7}; revisioni registrate: 69
+- sentinella: sentinella: mirato; Eurostat aggiornati 4, file 9, documenti nuovi 12, serie cambiate 9, errori 0
+- ATTENZIONE doppio controllo: TypeError: Object of type date is not JSON serializable
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1234 atti, 1234 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- europa: europa: 1164 atti GU L in archivio, 338 negli ultimi 30 giorni; 146 direttive con termine (25 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
-- costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 432 previsioni, 0 verificate oggi, 42 verificate in totale
-- verifica sedute: 5 attive, 2 confermate, 3 da riesaminare
+- legislazione: archivio GU: 1249 atti, 1249 con testo; nuovi 15; testi scaricati 15; richieste 109; errori 0
+- europa: europa: 1189 atti GU L in archivio, 332 negli ultimi 30 giorni; 146 direttive con termine (25 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
+- costituzione: 1 atti con forza di legge esaminati; con segnali alti 0
+- consiglio: 486 previsioni, 0 verificate oggi, 42 verificate in totale
+- verifica sedute: 5 attive, 3 confermate, 2 da riesaminare
 - controlla.py: avvisi: 0  ->  bilancio.md
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
 - ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
 
-## 6. Nota del livello AI (lunedì 14 dicembre 2026)
+## 6. Nota del livello AI
 
-*Scritta dall'attività quotidiana di Claude, senza chiave API, sul bollettino più recente disponibile (13 dicembre): quello del 14 non era ancora stato generato.*
-
-**Cosa è successo**
-
-- Le cinque allerte sono le stesse della settimana scorsa: inflazione al 5,6% (novembre, provvisorio), debito al 139,9% del PIL (+1,3 nel trimestre), disoccupazione giovanile al 21,8%, fiducia a -24,9. L'allerta sullo spread è rientrata (120,4 punti base, -6,0 sul mese), ma il livello resta 40 punti sopra un anno fa.
-- Unico «documento nuovo»: la pagina delle statistiche di EUR-Lex. Non è un atto e non cambia dati, fondi o coperture: nessuna modifica.
-- Europa: la direttiva (UE) 2024/2881 sulla qualità dell'aria è scaduta l'11 dicembre senza misure italiane notificate (collegata a 03-P8). La 2024/1260 sulla confisca risulta ancora senza notifica.
-- Doppio controllo indipendente (4 indicatori). Rendimento decennale: concorda (asta del 27/11 al 4,33%, contro 4,49% a ottobre e 3,44% un anno prima). Inflazione: concorda nella direzione, ma l'indagine della Banca d'Italia si ferma a settembre e le imprese si aspettano il 2,6% a dodici mesi, molto sotto il 5,6% misurato: il dato di novembre va ricontrollato alla fonte. Disoccupazione, totale e giovanile: non disponibile, il report INPS si ferma a giugno e non ha tavole per età.
-- Il Consiglio ha riesaminato la seduta «Idee dagli altri programmi»: impianto confermato, nessuna variante più costosa.
-
-**Opzioni sostenibili per il momento** (senza deficit, dal programma del momento)
-
-1. Tenere 02-C1 e 03-P2 nelle varianti indicate dalle allerte sui prezzi: proteggono i redditi reali con regole più che con spesa.
-2. Dare precedenza a 05-C4, 05-C2 e 05-C1 (ITS, competenze, dispersione) finché la disoccupazione giovanile resta sopra il 20%.
-3. Non salire di variante per il solo rientro dello spread: con il debito in aumento vale la regola FUT, e 07-C5 resta sospesa.
-4. Chiudere a costo zero gli obblighi europei scaduti: notifica delle misure sulla confisca e avvio del recepimento sulla qualità dell'aria.
-
-**Decisioni che spettano alle persone**
-
-- Approvare o respingere le 21 bozze di verifica delle notizie in attesa, comprese le due di oggi.
-- Decidere se il controllo indipendente sui giovani debba usare un'altra fonte, visto che il report INPS non ha il dettaglio per età.
-- Decidere se togliere la pagina delle statistiche di EUR-Lex dalle pagine osservate.
-- Valutare le due regole nuove adottate dal Consiglio (un mandato nuovo solo chiudendone uno; doppia cifra per le coperture non certificate).
+Livello AI non eseguito: credenziali dell'API di Claude assenti (impostare la variabile d'ambiente ANTHROPIC_API_KEY).

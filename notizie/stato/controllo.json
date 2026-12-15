@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-14T11:37",
+ "generato": "2026-12-15T01:35",
  "schede": {
   "vitalizi-meloni": {
    "stato": "aggiornata",
@@ -68,6 +68,14 @@
    "titolo": "«101 miliardi frutto della lotta all'evasione» in quattro anni",
    "data": "2026-12-08",
    "motivo": "Rassegna Atreju 2026: frase dal palco molto ripresa; la stessa cifra era già stata data nel 2026 per tre anni e qui è attribuita a quattro anni invece che a tre.",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "atreju-180-mila-presenze",
+   "titolo": "Atreju 2026 «festa dei record»: 180 mila presenze in dieci giorni",
+   "data": "2026-12-14",
+   "motivo": "Rassegna Atreju 2026, 13 dicembre: il numero più ripreso della giornata di chiusura (Ansa, Secolo d'Italia, Juorno, Lo Speciale). Il 13 dicembre non c'erano ospiti di opposizione in programma e non abbiamo trovato repliche fattuali delle opposizioni nello stesso giorno",
    "aggiorna": false,
    "controllo": "concorda_con_correzioni"
   },
@@ -152,6 +160,14 @@
    "controllo": "concorda_con_correzioni"
   },
   {
+   "id": "atreju-legislatura-2027",
+   "titolo": "«La legislatura si chiuderà nel 2027, che è l'anno naturale di scadenza»",
+   "data": "2026-12-14",
+   "motivo": "Rassegna Atreju 2026, 13 dicembre: la frase fattuale sulla data del voto più ripresa della giornata di chiusura (Ansa, Juorno, Lo Speciale), verificabile su Costituzione e Gazzetta Ufficiale. Il 13 dicembre non c'erano ospiti di opposizione in programma e non abbiamo trovato repliche fattuali delle opposizioni nello stesso giorno",
+   "aggiorna": false,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
    "id": "atreju-nessun-nuovo-debito",
    "titolo": "Il governo non lascerà un euro di debito creato da noi alle future generazioni",
    "data": "2026-12-08",
@@ -216,5 +232,5 @@
    "controllo": "concorda_con_correzioni"
   }
  ],
- "richieste": 1
+ "richieste": 0
 }
