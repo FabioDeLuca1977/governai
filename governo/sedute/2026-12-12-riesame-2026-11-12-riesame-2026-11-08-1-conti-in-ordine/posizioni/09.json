@@ -1,0 +1,183 @@
+{
+ "area": "09",
+ "risposta_alla_domanda": "RIESAME. Parto dalla mia posizione del 12 novembre e dalle decisioni in vigore (verbali del 12 novembre e del 7, 8, 9 e 11 dicembre). Il motivo del riesame non cambia nulla nella mia area: lo spread è sceso da 126,4 a 120,4 punti base, meno di un'oscillazione mensile normale, e la regola di rientro (sotto 100 per due mesi) non è soddisfatta. Confermo tutte le varianti in vigore e non chiedo salite. Cambio invece le coperture, perché i conti fatti dall'esperto di PA e digitale mostrano che le mie misure chiedono più di quanto le voci di risparmio possono dare. (A) CHE COSA CORREGGO. Primo: il 12 novembre ho scritto che la base statale delle consulenze è di 189 milioni. La categoria «consulenze e studi» del rendiconto 2025 ne vale 59: il 25% del mandato M014 è circa 15 milioni, non 47. Il parere sull'integrità usa ancora 189: seguo quello di PA e digitale, che cita la verifica sul rendiconto per capitolo, e la cifra definitiva spetta alla Ragioneria. Secondo: 09-C4 (0,12), 09-C5 (0,05) e 09-C2 (0,03) chiedono 0,20 mld permanenti alla spesa informatica dei ministeri, che il menu stima in 0,04-0,09 (voce RA09, a regime nel 2030). Terzo: 09-C7 (0,02) e 09-C8 (0,06) poggiano sul taglio dei servizi di back-office esternalizzati (R12-1). Ho controllato il menu delle coperture: quella voce non c'è. Il 12 novembre avevo presentato queste due misure come quasi pronte; per la parte che costa non lo sono. (B) RISPOSTA AI TRE PUNTI. (1) Sprechi e sequenza. Nella PA l'ordine è: capitoli informatici ridotti uno per uno; consulenze, sulla base reale; turnover deciso posto per posto; automazione solo dopo la certificazione, oggi a zero ore. Sono centesimi di miliardo, non la leva che fa scendere il debito. La leva potenzialmente più grande è la concorrenza negli acquisti (il 35,9% delle gare esaminate ha una sola offerta; scenario prudente 0,29 mld l'anno per tutti gli enti), ma si vede solo a consuntivo e non la iscrivo. Nessun altro taglio uniforme del personale: la manovra in esame limita già le assunzioni 2027 al 75% della spesa dei cessati, e un blocco colpisce allo stesso modo funzioni superate e profili che mancano. (2) Che cosa rinviare. Le parti di sole regole partono subito, perché non dipendono dallo spread: decisione motivata su ogni cessazione, clausola di uscita dal cloud, albo e supervisione umana dei sistemi di IA, diritto a non fornire due volte lo stesso dato. Ogni euro permanente aspetta l'elenco dei capitoli ridotti. Le due cifre dell'area: le varianti in vigore valgono circa 0,53 mld a regime sulla riallocazione e 0,21 mld sui fondi di coesione (somma mia dalle schede); nessuna copertura è oggi certificata. (3) Regole europee. Per la Commissione il margine 2027 è zero anche contando la clausola nazionale. Dal 1° gennaio i canoni cloud degli enti migrati con il PNRR sono spesa corrente nazionale: è un aumento che non decidiamo noi, e va contenuto rinegoziando i contratti prima che con un fondo. I fondi di coesione restano fuori dalla spesa netta, ma sono impegnati per intero e finiscono nel 2029: non pagano personale stabile. (C) SERVIZI ESSENZIALI. Nella mia area tagliarli significa lasciare senza tecnici i piccoli comuni e senza manutenzione i sistemi delle aziende sanitarie. Per questo, se i fondi non bastano, cedo prima il resto (vedi rinunce). (D) OBBLIGHI EUROPEI. Restano i mandati esistenti: direttiva (UE) 2023/2864 (procedura 2026_0182, M080), direttiva (UE) 2023/2661 (procedura 2026_0084, M026 con l'area 04), direttiva (UE) 2024/2839 (procedura 2026_0085, al parere motivato, M075). La direttiva (UE) 2025/516 sull'IVA digitale scade il 31 dicembre 2026 senza misure notificate; secondo il fiscalista il d.lgs. 227/2026 ne recepisce una parte: se è così va notificato subito, dentro M072 (da verificare sul testo). La direttiva delegata (UE) 2026/2325 scade il 31 gennaio 2027, non ha misure notificate e non compare nei mandati aperti: chiedo di aggiungerla all'elenco M075. La data dell'AI Act, 2 dicembre 2027, non si sposta. (E) MANDATI. Seguo l'esperto di valutazione: nessun mandato nuovo. L'area ne ha 15 aperti e nessuno consegnato. Propongo di accorparne due: M076 in M081 (stessa clausola tipo per il cloud) e M093 in M042 (stesso pilota di 09-C13). Accolgo anche il suo rilievo sui piloti: 09-C1 è una prova di attuazione e non va presentata come misura di un effetto.",
+ "situazione": "L'area non ha indicatori propri nel cruscotto: la vincolano i conti, che restano stretti (debito al 139,9% del PIL nel 2026-Q2, +1,3; spread a 120,4 punti base a novembre, -6,0 sul mese e +40,2 sull'anno; inflazione al 5,6%, provvisoria). Il fondo RIALLOCAZIONE, da cui dipende quasi tutta la spesa permanente dell'area, è impegnato per 5,93 mld contro 3,42 di capienza, e COESIONE_2127 per 2,00 su 2,00. Le coperture specifiche sono più piccole di quanto avevo scritto: 0,04-0,09 mld dall'informatica dei ministeri contro 0,20 richiesti, 0,10-0,25 dal turnover riservato ai tecnici contro 0,22, nessuna voce nel menu per il back-office esternalizzato. Il bisogno resta misurato: 3.919 amministrazioni qualificate per bandire gare contro 7.896 comuni, il 43,5% dei 16-74enni che usa online la PA contro il 57,7% UE, e circa 13.000 enti che da gennaio pagano da soli i canoni cloud senza una stima ufficiale del costo. Con la disoccupazione giovanile al 21,8% (allerta attiva) e il turnover 2027 al 75% nel disegno di legge di bilancio, i pochi ingressi possibili vanno ai profili che mancano.",
+ "richieste": [
+  {
+   "azione": "modificare",
+   "proposta": "09-C3",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la variante in vigore (3.000 tecnici per i comuni sotto i 5.000 abitanti di Mezzogiorno e aree interne, 0,22 mld a regime) e chiedo di correggere copertura e calendario. Seguo l'esperto di PA e digitale su tre punti. (a) Una sola copertura: il turnover riservato ai profili tecnici. I verbali oggi dicono due cose diverse: quello del 12 novembre esclude le consulenze, quello dell'11 dicembre blocca le assunzioni finché la loro base non è certificata. Con una base di 59 milioni quella condizione non serve e ferma la misura senza motivo: chiedo di toglierla e di togliere 09-C3 dalla ripartizione del mandato M014. (b) Ingressi più lenti. Il turnover pieno di ministeri, agenzie ed enti pubblici non economici vale circa 0,52 mld l'anno; riservando ai tecnici il 28% della parte generica (ipotesi: 40% delle uscite) la copertura matura a circa 0,04 mld nel 2027, 0,10 nel 2028 e 0,16 nel 2029, contro un costo previsto di 0,06, 0,14 e 0,20. Chiedo che i limiti massimi di spesa in legge siano i primi tre numeri, ridotti se la Ragioneria certifica meno. (c) Copertura calcolata sul testo approvato della legge di bilancio 2027 (oggi l'art. 66 limita le assunzioni al 75%), con riduzione degli stanziamenti di personale dei ministeri che cedono i posti e differenziale retributivo coperto nello stesso atto. Aggiungo un punto che il parere non affronta: l'arrivo a regime nel 2030 non si concilia con i contratti a termine fino al 31 dicembre 2029 decisi l'11 dicembre. Entro quella data i limiti di spesa consentono circa 2.200 tecnici, non 3.000 (stima mia, in proporzione al costo). Il testo deve dirlo: 3.000 è il traguardo solo se, dopo la valutazione, il Consiglio decide di proseguire. Carta: Equità (piccoli comuni e Mezzogiorno), Responsabilità verso il futuro (niente spesa oltre la copertura), Innovazione. La riserva per chi ha lavorato al PNRR resta da verificare rispetto all'art. 97 Cost. Nessuna scommessa: nessun indicatore del cruscotto misura la capacità tecnica degli enti.",
+   "pre_mortem": "I ministeri, con le assunzioni già ridotte al 75%, difendono i loro posti e il decreto riserva ai tecnici una quota minima: entrano poche centinaia di persone l'anno, con contratti a termine che i più preparati rifiutano, e le squadre non raggiungono la dimensione per qualificarsi come stazioni appaltanti.",
+   "effetti_altri": [
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "Ministeri e agenzie, comprese quelle economiche, rinunciano a circa il 28% delle assunzioni generiche nello stesso anno in cui il turnover scende al 75%. Alla Ragioneria serve una certificazione annuale."
+    },
+    {
+     "area": "01",
+     "segno": "+",
+     "effetto": "Nel 2027-2029 la spesa massima scende di circa 0,10 mld in tutto rispetto al profilo della scheda (0,30 invece di 0,40)."
+    },
+    {
+     "area": "04",
+     "segno": "-",
+     "effetto": "Meno tecnici nei primi tre anni per opere e gare dei piccoli comuni; quelli del Centro-Nord restano scoperti."
+    },
+    {
+     "area": "07",
+     "segno": "-",
+     "effetto": "Il presidio informatico dei piccoli comuni collegato a 07-C6 arriva più tardi; la riserva tocca anche le assunzioni generiche di giustizia e interno, se il decreto non le esclude."
+    },
+    {
+     "area": "08",
+     "segno": "+",
+     "effetto": "Tolta 09-C3 dalla ripartizione delle consulenze, i circa 15 milioni disponibili si dividono tra cinque misure invece di sei."
+    },
+    {
+     "area": "02",
+     "segno": "+",
+     "effetto": "Supporto tecnico ai comuni che devono attivare i posti nido negli ambiti sotto il 33%."
+    }
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "modificare",
+   "proposta": "09-C4",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la misura ma chiedo di scrivere un tetto realistico. La voce che la copre vale al massimo 0,09 mld e gli obblighi dell'AI Act di 09-C5 ne prendono prima 0,05: per il cloud restano tra zero e 0,04 mld, non 0,12. Mi discosto in parte dall'esperto di PA e digitale, che mantiene 0,12 mld come tetto e lega la dotazione alla quota certificata: propongo che il limite massimo di spesa in legge sia 0,04 mld, e che 0,12 torni solo con un nuovo atto se l'elenco certificato lo copre. Un tetto tre volte più alto della copertura possibile crea attese negli enti e pressione per finanziarlo in altro modo. Restano le condizioni decise: nessun riparto prima del censimento M009 (15 febbraio 2027) e dell'elenco dei capitoli M063 (31 marzo 2027); precedenza ad aziende sanitarie e comuni sotto i 5.000 abitanti; tetto in euro non indicizzato; quota statale decrescente; accesso legato alla sicurezza informatica. Quello che serve a gennaio non costa: clausola tipo di uscita e portabilità pubblicata entro il 12 gennaio 2027, quando secondo il quadro del progetto cessano gli oneri per il cambio di fornitore (Reg. (UE) 2023/2854, data da verificare sul testo); prezzi massimi in un accordo quadro; canoni iscritti nei bilanci degli enti. Confermo quell'impegno anche se i mandati scadono il 31 gennaio. Dichiaro il limite: con 0,04 mld una parte degli enti fragili resterà fuori, e quanti siano lo dirà solo il censimento. Il motore indica la variante ZERO: se l'elenco M063 certifica solo quanto serve a 09-C5, ci si ferma lì. Carta: Sicurezza senza controllo assoluto, Responsabilità verso il futuro. Nessuna scommessa: nessun indicatore del cruscotto misura la continuità dei servizi.",
+   "pre_mortem": "Tra gennaio e il primo riparto gli enti più deboli rinnovano i contratti alle condizioni del fornitore o riportano i servizi su server locali; quando l'elenco dei capitoli arriva, certifica meno di 0,05 mld e il fondo non parte affatto.",
+   "effetti_altri": [
+    {
+     "area": "01",
+     "segno": "+",
+     "effetto": "Il limite massimo di spesa scende di 0,08 mld su RIALLOCAZIONE, fondo oltre la capienza."
+    },
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "La Ragioneria deve certificare l'elenco dei capitoli informatici ridotti entro marzo, insieme alle altre scadenze."
+    },
+    {
+     "area": "06",
+     "segno": "-",
+     "effetto": "Le aziende sanitarie pagano i canoni con risorse proprie almeno fino alla primavera 2027 e devono rispondere al censimento; con il tetto ridotto il contributo coprirà una parte più piccola."
+    },
+    {
+     "area": "06",
+     "segno": "+",
+     "effetto": "Hanno la precedenza nel primo riparto, insieme ai piccoli comuni, e contratti più facili da rinegoziare."
+    },
+    {
+     "area": "04",
+     "segno": "-",
+     "effetto": "I canoni restano a carico dei bilanci dei piccoli comuni, che nel 2027 sostengono anche la gestione delle opere PNRR."
+    },
+    {
+     "area": "07",
+     "segno": "-",
+     "effetto": "I capitoli ridotti devono restare distinti da quelli di 07-C9 e non toccare il processo telematico: lo spazio per la giustizia si restringe. Se qualche ente torna ai server locali, cresce l'esposizione agli attacchi."
+    }
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "modificare",
+   "proposta": "09-C8",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la variante in vigore e chiedo di dividerla in due parti con tempi diversi. Parte subito ciò che non costa: ogni cessazione ha una decisione motivata e pubblica (sostituire, cambiare profilo, riqualificare chi c'è, non sostituire), con il saldo annuale tra uscite e ingressi per funzione. Con le assunzioni 2027 al 75% serve di più, perché è il modo per scegliere quali posti coprire invece di subire un taglio uguale per tutti. Se la norma non entra nella legge di bilancio 2027, la anticipa una direttiva della Funzione pubblica per i ministeri, e la legge segue. Aspetta invece l'affiancamento su circa 2.250 posti critici l'anno: costa 0,06 mld permanenti, coperti da una voce che non esiste nel menu. Parte solo quando i capitoli ridotti sono indicati uno per uno, cominciando dai posti che restano scoperti per effetto della manovra. Anche i 0,02 mld di formazione sui fondi di coesione aspettano la tabella delle risorse disponibili (M067). Seguo l'esperto di PA e digitale, passato da favorevole a condizionato per questa ragione. È uno strumento per contenere la spesa di personale senza tagli lineari, in linea con la domanda. Carta: Responsabilità verso il futuro, Fiducia e trasparenza, Apprendimento. Nessuna scommessa: nessun indicatore del cruscotto la misura.",
+   "pre_mortem": "La decisione motivata diventa un modulo: gli uffici confermano quasi sempre il profilo uscente con una frase standard. Intanto, senza affiancamento, le competenze dei posti critici escono con chi va in pensione.",
+   "effetti_altri": [
+    {
+     "area": "01",
+     "segno": "+",
+     "effetto": "Nessuna spesa permanente finché la copertura non è indicata: 0,06 mld non impegnati su RIALLOCAZIONE."
+    },
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "Individuare i capitoli di servizi esternalizzati richiede lavoro di Ragioneria e ministeri; le imprese fornitrici perdono commesse."
+    },
+    {
+     "area": "06",
+     "segno": "-",
+     "effetto": "Gli uffici amministrativi della sanità, prioritari nella scheda, restano per ora senza affiancamento."
+    },
+    {
+     "area": "04",
+     "segno": "-",
+     "effetto": "Lo stesso vale per gli uffici tecnici dei piccoli comuni, dove l'uscita di una persona può fermare il servizio."
+    },
+    {
+     "area": "05",
+     "segno": "+",
+     "effetto": "Il saldo per funzione rende visibile se scuola e università perdono personale oltre il calo degli alunni."
+    }
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "modificare",
+   "proposta": "09-C7",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la variante in vigore e le condizioni del 9 dicembre, e aggiungo quella sulla copertura chiesta dall'esperto di PA e digitale. I 0,02 mld permanenti poggiano sulla stessa voce assente di 09-C8: non si impegnano finché l'atto non indica i capitoli ridotti. I 0,05 mld di coesione restano sospesi fino alla riprogrammazione (M067). Nessun progetto parte prima che tempi, volumi ed errori di partenza siano rilevati, e nessun risparmio entra in bilancio prima della certificazione. Se il metodo di misura non è pubblicato entro il 31 marzo 2027 (M092), la misura scende al PILOTA, come già deciso. Non chiedo la PIENA indicata dal motore (0,20 mld). Quindi nel piano 2027-2029 il contributo dell'automazione ai conti è zero, e va detto: le esperienze danese e britannica citate nel parere hanno realizzato circa un quinto e un quarto dell'atteso. La tengo perché senza una misura delle ore liberate nessun risparmio di questo tipo sarà mai certificabile. Per evitare una nuova certificazione, chiedo che i capitoli per 09-C7 e 09-C8 siano una sezione separata dell'elenco M063. Carta: Innovazione, Fiducia e trasparenza. Nessuna scommessa: gli effetti non si vedono nel cruscotto.",
+   "pre_mortem": "Il metodo arriva in ritardo o misura ore dichiarate dagli uffici: la prima certificazione non distingue l'effetto dell'automazione dal calo del personale già in corso e nessuno stanziamento viene ridotto.",
+   "effetti_altri": [
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "INPS e Agenzie fiscali devono rilevare i dati di partenza con il personale esistente; nessun risparmio da automazione è disponibile per i conti prima della certificazione."
+    },
+    {
+     "area": "01",
+     "segno": "+",
+     "effetto": "0,07 mld non impegnati finché mancano capitoli e riprogrammazione."
+    },
+    {
+     "area": "02",
+     "segno": "-",
+     "effetto": "I progetti sulle pratiche INPS slittano: i tempi delle prestazioni non migliorano nel 2027 per effetto della misura."
+    },
+    {
+     "area": "04",
+     "segno": "+",
+     "effetto": "Sui fondi di coesione, già impegnati per intero, la misura non occupa spazio nei primi mesi del 2027."
+    }
+   ],
+   "scommessa": null
+  }
+ ],
+ "rinunce": [
+  "Ordine con cui l'area cede, se i fondi non bastano. Primo: la quota permanente di 09-C2 (0,03 mld). È ultima su una voce già insufficiente: considero vigente la sola variante ZERO (diritto e cruscotto, senza fondi) finché non c'è copertura certificata. Se i fondi di coesione servono a una priorità d'allerta, cedo anche gli 0,11 mld una tantum.",
+  "Secondo: 09-C4 fino alla ZERO, cioè sole regole, se l'elenco certificato copre solo 09-C5. Già oggi rinuncio a 0,08 mld del suo tetto.",
+  "Terzo: l'affiancamento di 09-C8 (0,06 mld) e la quota permanente di 09-C7 (0,02 mld). Se entro il 30 settembre 2027 non esistono i capitoli di copertura, 09-C8 scende alla ZERO e 09-C7 al PILOTA.",
+  "Quarto: 09-C1 PILOTA (0,012 mld), se la quota sulle consulenze non basta per tutte le misure che la chiedono. Il registro continua con il personale e gli strumenti esistenti.",
+  "Nessuna salita di variante con il rientro dell'allerta: non chiedo 09-C5 e 09-C7 PIENA, 09-C6 sopra la ZERO prima della consegna M041, 09-C14 e 09-C15 ESSENZIALE, né 09-C9, 09-C10, 09-C11 e 09-C12, che il motore inserisce nel programma.",
+  "Non rinuncio a tre cose: le garanzie dell'AI Act in 09-C5, che sono un obbligo con data 2 dicembre 2027 e valgono anche se la quota di 0,05 mld non è certificata; le squadre tecniche di 09-C3 entro la copertura del turnover; la decisione motivata su ogni cessazione, che non costa."
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.84
+  },
+  {
+   "indicatore": "rendimento_btp",
+   "condizione": "<",
+   "soglia": 4.45,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "debito_trimestrale",
+   "condizione": "<",
+   "soglia": 139.9,
+   "periodo": "2026-Q3",
+   "probabilita": 0.8
+  }
+ ]
+}

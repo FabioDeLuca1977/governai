@@ -1,0 +1,202 @@
+{
+ "esperto": "fiscalista",
+ "sintesi": "Alla domanda del Consiglio: il rientro dell'allerta sullo spread non cambia il parere tributario. È rientrato il rialzo mensile (da 126,4 a 120,4 punti base), non il livello (40,2 punti sopra un anno fa), e la regola di rientro (sotto 100 per due mesi) non è soddisfatta; inoltre la spesa netta europea esclude gli interessi, quindi uno spread più basso non crea spazio. Il piano 2027-2029 regge solo su entrate decise per legge, iscritte al minimo e riconciliate con i 7,37 mld del Piano strutturale: recupero di evasione e drenaggio fiscale vanno al saldo. Correggo il parere di novembre su un punto: una stima ufficiale del drenaggio esiste. ISTAT indica 5,4 mld nel 2027 (inflazione al 2,8%) e mostra che in media, dal 2021, sotto i 20.000 euro le riforme lo hanno già più che compensato, mentre la perdita cade sopra quella soglia e sui pensionati. La novità urgente è l'IVA: il 31 dicembre 2026 scade la norma italiana sull'inversione contabile per cellulari, dispositivi elettronici, gas ed energia ai rivenditori. L'Unione ha autorizzato la proroga al 2030, ma serve una legge nazionale, che al 2 dicembre non risultava approvata.",
+ "pareri": [
+  {
+   "tema": "Allerta sullo spread rientrata: che cosa cambia per le entrate del piano 2027-2029",
+   "parere": "Nulla nel contenuto. (1) Resta la regola: gettito al valore minimo, solo dopo la norma con relazione tecnica, e nessuna spesa su gettito non accertato. Due fondi hanno ancora spesa superiore al gettito minimo (RIALLOCAZIONE e RIORDINO_BONUS) e l'equilibrio complessivo è esatto, senza margine: basta una copertura stimata male per romperlo. (2) Per l'UPB la manovra 2027, se confermata in linea con i documenti programmatici, usa tutto lo spazio disponibile nel triennio: ogni misura nuova, comprese le riduzioni d'imposta, va coperta. (3) Il riordino delle spese fiscali parte da una base che si muove nella direzione opposta: il DDL di bilancio estende il regime forfetario fino a 100.000 euro di ricavi, riduce l'imposta su alcuni affitti, introduce nuove spese fiscali e ne proroga altre. Se approvato così, vanno ricalcolate prima della certificazione almeno SF01, SF02, SF11 e AS03, che presuppongono le regole precedenti o l'avvio della sugar tax, differito al 1° luglio 2027. (4) Una parte delle entrate della manovra è transitoria: non va letta come base permanente per il 2028-2029.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatori",
+     "dato": "Spread 120,4 punti base a novembre 2026 (-6,0 sul mese, +40,2 sull'anno); rendimento decennale 4,497% (da 4,68% a ottobre); debito 139,9% del PIL nel secondo trimestre 2026"
+    },
+    {
+     "fonte": "ordine_del_giorno.md, sezione 3 e mandato M056",
+     "dato": "Risorse generali: spesa 13,94 mld, gettito minimo 13,94. RIALLOCAZIONE: spesa 5,93, gettito 3,42. RIORDINO_BONUS: 1,09 contro 0,31. SPESE_FISCALI: 5,10 contro 6,33. SAD: 0,89 contro 2,65. Rientro: spread sotto 100 punti base per due mesi consecutivi"
+    },
+    {
+     "fonte": "UPB, Audizione sul DDL di bilancio 2027, 12/11/2026 (PDF letto, documenti.camera.it), p. 34 e 52",
+     "dato": "Oneri per misure temporanee senza copertura specifica: 8,8 mld nel 2027, 4,7 nel 2028, 2,5 nel 2029. Se l'impatto sulla spesa netta è quello indicato dal Governo, la manovra usa tutto lo spazio di bilancio 2027-2029"
+    },
+    {
+     "fonte": "UPB, Audizione sul DDL di bilancio 2027, 12/11/2026 (PDF letto, documenti.camera.it), p. 76 e 88",
+     "dato": "Forfetario da 85.000 a 100.000 euro: circa 41.000 contribuenti, minori entrate per 263 mln nel 2027, 330 nel 2028 e 323 a regime. Entrate dalle imprese: oltre il 60% del gettito aggiuntivo 2027 (4,2 mld) ha effetti transitori"
+    },
+    {
+     "fonte": "MEF, Rapporto annuale sulle spese fiscali 2025, in ministeri/01_economia_imprese.md",
+     "dato": "573 spese fiscali erariali, 129,7 mld nel 2026; riordino già contato nel Piano strutturale: 7,37 mld"
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Il DDL di bilancio è ancora in esame: le misure citate sono quelle del testo valutato dall'UPB a novembre e possono cambiare. Non conosciamo la composizione dei 7,37 mld finché i mandati M011 e M035 non sono chiusi. Non ho stimato l'effetto del DDL su SF01, SF02, SF11 e AS03: indico solo che la base cambia. Il dato dello spread di dicembre non è nel cruscotto."
+  },
+  {
+   "tema": "IVA: inversione contabile in scadenza il 31 dicembre 2026 e split payment prorogato (01-P3, mandati M001 e M072)",
+   "parere": "Tre fatti da separare. (1) Inversione contabile a termine: la direttiva (UE) 2026/2653 ne consente la proroga fino al 31 dicembre 2030, ma è una facoltà. La norma italiana per cellulari, console, tablet, laptop, microprocessori, quote di emissione, certificati, gas ed energia ceduti a rivenditori si ferma al 31 dicembre 2026. Senza una legge nazionale dal 1° gennaio 2027 torna l'IVA ordinaria proprio nei settori esposti alle frodi carosello. Per questi settori non serve la deroga dell'art. 395: serve una norma interna, e la data conta più del testo completo di 01-P3. (2) Split payment: la deroga italiana non è scaduta. La decisione di esecuzione (UE) 2026/1728 la proroga fino al 30 giugno 2029, con una relazione dell'Italia entro il 30 settembre 2027. Questo risponde alla prima parte del mandato M072. Il Consiglio UE chiede però di rendere superflua un'altra proroga: allargarlo a nuovi settori, come prevede la variante PIENA, diventa meno probabile, e il mandato M001 va valutato con questa cautela. (3) IVA nell'era digitale: il d.lgs. 227/2026 recepisce l'art. 2 della direttiva 2025/516, cioè la parte che si applica dal 2027. Resta da verificare la notifica alla Commissione.",
+   "evidenze": [
+    {
+     "fonte": "europa/novita.md (EUR-Lex, CELEX 32026L2653)",
+     "dato": "Direttiva (UE) 2026/2653 del 30/11/2026, in GU L dell'1/12/2026: proroga del meccanismo facoltativo di inversione contabile; collegata a 01-P3"
+    },
+    {
+     "fonte": "Stampa specializzata: money.it e dequo.it, 2/12/2026 (da verificare sul testo)",
+     "dato": "Proroga UE al 31/12/2030; termine italiano al 31/12/2026 (art. 17 DPR 633/1972, poi art. 64, comma 8, d.lgs. 10/2026); al 2 dicembre nessuna proroga nazionale approvata"
+    },
+    {
+     "fonte": "ANCE, luglio 2026, sulla decisione di esecuzione (UE) 2026/1728 del 10/7/2026 (GU UE 15/7/2026)",
+     "dato": "Split payment dal 1/7/2026 al 30/6/2029 senza interruzioni; relazione dell'Italia entro il 30/9/2027 su rimborsi ed efficacia; escluse le società del FTSE MIB"
+    },
+    {
+     "fonte": "MEF, Dipartimento delle finanze, Bollettino delle entrate tributarie n. 296, ottobre 2026 (PDF letto)",
+     "dato": "IVA da split payment: 15.981 mln tra gennaio e ottobre 2026 (+6,3%), su 147.530 mln di IVA totale (+4,5%)"
+    },
+    {
+     "fonte": "Fisco Oggi (Agenzia delle Entrate), dicembre 2026",
+     "dato": "D.lgs. 18/11/2026 n. 227, in Gazzetta Ufficiale n. 285 del 7/12/2026: attua l'art. 2 della direttiva (UE) 2025/516, con regole applicabili dal 1/1/2027"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho potuto leggere su EUR-Lex la direttiva 2026/2653 né la decisione 2026/1728: le date vengono da fonti specializzate concordi. Non so se dopo il 2 dicembre la proroga nazionale sia entrata in un emendamento o in un decreto-legge: non ne ho trovato traccia, ma la ricerca non è completa. Non esiste una stima pubblica a me nota del gettito a rischio in caso di interruzione. Il file europa/scadenze.csv indica ancora zero misure notificate per la direttiva 2025/516."
+  },
+  {
+   "tema": "Drenaggio fiscale: ora c'è una stima ufficiale, e non cade dove si pensava (mandati M013 e M073)",
+   "parere": "Correggo il parere di novembre, che dichiarava assente una stima ufficiale. ISTAT stima 6,5 mld nel 2026 (inflazione al 3,4%), 5,4 nel 2027 (2,8%) e 3,5 nel 2028 (1,7%). Tre conseguenze. (1) La base giusta per il 2027 è l'inflazione media attesa, non il 5,6% tendenziale di novembre: il calcolo sul 5,6% resta uno scenario alto, non la previsione. (2) L'effetto cumulato dal 2021 non è uniforme. Per ISTAT, in media, sotto i 20.000 euro le riforme hanno più che compensato il drenaggio; sopra si perde, e i pensionati hanno un saldo negativo. Per l'UPB, tra i dipendenti il prelievo reale è aumentato soprattutto tra 32.000 e 48.000 euro. Una restituzione destinata solo ai redditi bassi risponde quindi a un obiettivo di equità, non alla restituzione di ciò che il drenaggio ha tolto: sono due scelte diverse e il Consiglio deve dire quale vuole. (3) Non è copertura: non è deciso per legge. Restituirlo riduce le entrate per legge e va coperto. Nei dati di cassa il drenaggio non si legge da solo: l'IRPEF cresce quanto l'inflazione media, ma nel 2026 è cambiata anche l'aliquota del secondo scaglione e il confronto con il 2025 non è a regole invariate.",
+   "evidenze": [
+    {
+     "fonte": "ISTAT, Audizione sul DDL di bilancio 2027, 11/11/2026 (PDF letto), p. 14-15",
+     "dato": "Drenaggio: 6,5 mld nel 2026, 5,4 nel 2027, 3,5 nel 2028, comprese le addizionali locali. Tra 2021 e 2027: vantaggio medio delle riforme circa 1.000 euro, drenaggio circa 1.100. Saldo: dipendenti +50 euro annui, pensionati oltre -350"
+    },
+    {
+     "fonte": "UPB, Audizione sul DDL di bilancio 2027, 12/11/2026 (PDF letto, documenti.camera.it), p. 66",
+     "dato": "Dipendenti: prelievo inferiore di 1,5-2,5 punti al sistema 2021 indicizzato tra circa 11.000 e 32.000 euro; superiore tra 32.000 e 48.000, fino a circa 3 punti a 40.000 euro"
+    },
+    {
+     "fonte": "MEF, Dipartimento delle finanze, Bollettino delle entrate tributarie n. 296, ottobre 2026 (PDF letto)",
+     "dato": "IRPEF gennaio-ottobre 2026: 193.337 mln, +2,9% (ritenute dipendenti privati +2,4%, pubblici +4,9%)"
+    },
+    {
+     "fonte": "dati/serie/00c_inflazione_annua.csv (Eurostat HICP), media semplice GovernAI",
+     "dato": "Inflazione media dei tassi annui gennaio-ottobre 2026: 2,9%; novembre 5,6% (provvisorio)"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La distribuzione per decile di famiglia manca: ISTAT e UPB lavorano per contribuente e classe di reddito. I due enti usano perimetri e ipotesi diversi e i loro numeri non si sommano. Se i prezzi dell'energia restano alti, l'inflazione media del 2027 può superare il 2,8%. In letteratura c'è disaccordo tra chi considera il drenaggio un aumento d'imposta non votato e chi un'entrata legittima in fase di consolidamento: è una scelta di valori."
+  },
+  {
+   "tema": "Definizioni agevolate nella manovra ed evasione: il divieto va difeso adesso, il recupero non è copertura",
+   "parere": "Confermo: il gettito da evasione migliora il saldo e non finanzia spesa. La novità è che la tentazione segnalata a novembre è diventata un fatto: tra gli emendamenti segnalati alla manovra ci sono la chiusura agevolata delle liti pendenti e il recupero di chi è decaduto dalla rottamazione quater. Non risultano approvati. Sono entrate una tantum, quindi non valgono per la spesa netta, e possono ridurre i versamenti spontanei futuri perché premiano chi aspetta. Il divieto contenuto in 01-P3 e 01-P12 non costa nulla ed è la parte più urgente delle due misure. Un limite tecnico va detto: una legge ordinaria non impedisce a una legge successiva di disporre diversamente, quindi il divieto vale come impegno pubblico verificabile, non come blocco giuridico. I maggiori incassi da controllo del 2026 sono un buon segno, ma misurano la cassa recuperata, non la riduzione dell'evasione.",
+   "evidenze": [
+    {
+     "fonte": "Stampa specializzata (soluzionialdebito.it, 1-9/12/2026), da verificare sul fascicolo della Camera A.C. 3174",
+     "dato": "Emendamento 10.023: definizione agevolata delle liti pendenti, segnalato per il voto. Emendamento 41.013: recupero dei decaduti dalla rottamazione quater, riammesso in parte il 24/11/2026. Nessun esito indicato"
+    },
+    {
+     "fonte": "MEF, Dipartimento delle finanze, Bollettino delle entrate tributarie n. 296, ottobre 2026 (PDF letto), sezione I",
+     "dato": "Incassi da accertamento e controllo gennaio-ottobre 2026: 13.899 mln, +8,4%; di cui IVA 6.557 mln, +11,9%"
+    },
+    {
+     "fonte": "MEF, Relazione sull'evasione 2026, in programma/schede/11_evasione.md e ministeri/01_economia_imprese.md",
+     "dato": "Tax gap 2023: 107,9-112,8 mld; gap IVA 34,4 mld (+3,6 sul 2022); imposte dichiarate e non versate circa 17% del totale"
+    },
+    {
+     "fonte": "giuridico/quadro.md, regole UE",
+     "dato": "Creano spazio di spesa netta solo nuove entrate decise per legge o tagli effettivi; non lo crea il gettito da evasione"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Il voto in commissione è in corso: lo stato degli emendamenti può cambiare in pochi giorni. Manca una valutazione controfattuale ufficiale delle rottamazioni italiane dal 2016: l'effetto sull'adempimento è ricavato in gran parte da altri Paesi o da condoni più vecchi. La crescita degli incassi 2026 può dipendere da rate di definizioni precedenti o da singoli grandi accertamenti: il bollettino non permette di distinguerlo. Il tax gap del 2026 si conoscerà solo tra due o tre anni."
+  },
+  {
+   "tema": "Sequenza delle coperture sui consumi e coperture strutturali lente",
+   "parere": "Confermo la sequenza: prima le coperture progressive e a gettito rapido (SF06, SF07, SF12, SF14; FN01 e FN02 insieme alla quota studio), poi quelle sui prezzi, con la restituzione già in pagamento nello stesso periodo. Il calendario deciso (secondo blocco dei sussidi dannosi dal 1° luglio 2028, termine ultimo 1° gennaio 2030) è coerente con i dati: l'inflazione è al 5,6% e la fiducia scende. Un controllo tecnico in più: nel 2026 il gettito delle accise sui carburanti è sceso per effetto, almeno in parte, di riduzioni temporanee. La base di calcolo dei sussidi dannosi va quindi presa a regole ordinarie, non sull'incasso 2026, altrimenti la stima del mandato M002 parte falsata. La revisione del catasto (SF13) resta un'entrata dal 2030 in poi: non va contata nel 2027-2029. FN03 va iscritta con il profilo crescente, perché va a regime solo nel 2032.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatori",
+     "dato": "Inflazione 5,6% a novembre 2026 (provvisorio); fiducia dei consumatori -24,9 (-1,7 sul mese, -8,3 sull'anno)"
+    },
+    {
+     "fonte": "MEF, Dipartimento delle finanze, Bollettino delle entrate tributarie n. 296, ottobre 2026 (PDF letto)",
+     "dato": "Accisa sugli oli minerali gennaio-ottobre 2026: 18.960 mln, -8,7%. Accisa sul gas naturale: 2.330 mln, +15,4%"
+    },
+    {
+     "fonte": "UPB, Audizione sul DDL di bilancio 2027, 12/11/2026 (PDF letto, documenti.camera.it)",
+     "dato": "Le riduzioni delle accise disposte nel 2026 si sono concluse"
+    },
+    {
+     "fonte": "programma/coperture_menu.md e coperture_menu.csv",
+     "dato": "SAD12: 0,25-0,32 mld netti, effetto regressivo (EQU -2); SAD13: 0,80-1,10 mld; SF13: 0,80-1,50 mld con 3-4 anni di attuazione; FN03: 0,25-0,40 mld a regime nel 2032"
+    },
+    {
+     "fonte": "giuridico/quadro.md, direttiva 2006/112/CE modificata dalla 2022/542",
+     "dato": "Aliquote IVA ridotte su combustibili fossili e gas da eliminare entro il 1/1/2030"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Quanta parte di accise e IVA passi sui prezzi finali: le stime variano molto tra studi. Non c'è una microsimulazione per famiglia che sommi drenaggio, detrazioni abolite e rincari. Non ho separato, nel calo delle accise 2026, l'effetto delle riduzioni di aliquota da quello dei consumi. La stima ufficiale del gettito dei sussidi dannosi (M002) non è ancora arrivata."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Resta lo strumento centrale: entrata decisa per legge, valida sulla spesa netta e chiesta dalle raccomandazioni UE. Passo da favorevole a condizionato per due ragioni: la scheda pubblicata fa ancora cessare anche elementi strutturali dell'IRPEF, e il DDL di bilancio aggiunge spese fiscali mentre il piano conta di ridurle. Non è una risorsa in più rispetto ai 7,37 mld.",
+   "condizione": "Art. 2 riscritto come già deciso dal Consiglio (esclusi dalla cessazione automatica detrazioni per lavoro e pensione, contributi obbligatori, carichi di famiglia, salute, disabilità e obblighi UE). Gettito iscritto solo a decadenza effettiva e dopo la riconciliazione M011. Tabella M035 aggiornata alla legge di bilancio 2027 approvata, con le spese fiscali nuove e prorogate in evidenza."
+  },
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "La ESSENZIALE agisce su frodi e crediti falsi senza bisogno di deroghe. La scadenza italiana dell'inversione contabile al 31/12/2026 rischia però di togliere uno strumento antifrode già in uso.",
+   "condizione": "Verificare subito se la proroga nazionale dell'inversione contabile è stata approvata e, se manca, trattarla per prima e separata dal resto. Correggere il presupposto sullo split payment, prorogato al 30/6/2029. Limitare la richiesta ex art. 395 ai soli settori non coperti dalla direttiva 2026/2653. Nessun gettito iscritto come copertura; rimborsi ai contribuenti affidabili davvero entro 60 giorni."
+  },
+  {
+   "proposta": "01-P12",
+   "giudizio": "favorevole",
+   "motivo": "La variante ZERO in vigore basta per ciò che conta ora: nessuna nuova definizione agevolata e valutazione del concordato preventivo biennale prima del rinnovo, senza costi. Il conto unico crediti-debiti resta efficace solo dopo la quantificazione dell'effetto di cassa (M050)."
+  },
+  {
+   "proposta": "01-P10",
+   "giudizio": "favorevole",
+   "motivo": "Il PILOTA in tre settori con gruppo di confronto è la forma che avevo chiesto a novembre: spesa a termine, garanzie in legge, gettito misurato e destinato al saldo. Passare alla variante PIENA indicata dal motore prima dei risultati toglierebbe la possibilità di misurare l'effetto."
+  },
+  {
+   "proposta": "01-P8",
+   "giudizio": "condizionato",
+   "motivo": "Abolire le detrazioni minori del 19% semplifica ed è progressivo solo se la quota studio compensa le famiglie con ISEE basso. Separare le due parti crea un aggravio da un lato e una spesa nuova dall'altro.",
+   "condizione": "Stessa legge per FN01, FN02, FN03 e quota studio; microsimulazione per famiglia prima del voto (M073), comprensiva del drenaggio 2027 stimato da ISTAT; FN03 iscritta con il profilo crescente; quota studio in vigore solo con il gettito già disposto per legge."
+  },
+  {
+   "proposta": "01-P27",
+   "giudizio": "favorevole",
+   "motivo": "La variante ZERO rende pubblici drenaggio e aliquota marginale effettiva, senza spesa. Può partire dalle stime di ISTAT e UPB già disponibili, con tre scenari di inflazione dichiarati, invece di attendere un calcolo nuovo. Le varianti con spesa vanno coperte come ogni riduzione d'imposta."
+  },
+  {
+   "proposta": "03-P1",
+   "giudizio": "condizionato",
+   "motivo": "La restituzione forfettaria ai redditi bassi conserva il segnale di prezzo e corregge la regressività. I valori del Catalogo dei sussidi dannosi sono teorici, a comportamento invariato, e il margine del fondo SAD oggi compensa altri fondi in difetto.",
+   "condizione": "Erogazione solo su gettito accertato (M002, M015), calcolato a regole ordinarie e non sull'incasso delle accise 2026. Restituzione pagata nello stesso periodo del rincaro. Nessuno sconto d'accisa per categoria; quota per le imprese sospesa finché non è verificato il regolamento che sostituisce il 651/2014, in scadenza il 31/12/2026."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": "<",
+   "soglia": 115.0,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.8,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "interessi",
+   "condizione": ">",
+   "soglia": 3.9,
+   "periodo": "2026",
+   "probabilita": 0.85
+  }
+ ]
+}

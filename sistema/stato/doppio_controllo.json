@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13",
+ "aggiornato": "2026-12-15",
  "indicatori": {
   "inflazione": {
    "registro": {
@@ -14,7 +14,14 @@
     "ente": "Banca d'Italia",
     "nome": "Indagine sulle aspettative di inflazione e crescita delle imprese",
     "link": "https://www.bancaditalia.it/pubblicazioni/indagine-inflazione/index.html",
-    "cosa": "Tutte le misure dei prezzi al consumo vengono dall'Istat: non esiste un secondo indice indipendente. Si controlla che l'inflazione che le imprese osservano e si aspettano vada nella stessa direzione."
+    "cosa": "Tutte le misure dei prezzi al consumo vengono dall'Istat: non esiste un secondo indice indipendente. Si controlla che l'inflazione che le imprese osservano e si aspettano vada nella stessa direzione.",
+    "ultimo_controllo": {
+     "data": "2026-12-14",
+     "esito": "concorda",
+     "periodo": "3° trimestre 2026 (rilevazione 25 agosto - 18 settembre) contro 2° trimestre 2026 e 3° trimestre 2025; non copre ottobre-novembre",
+     "nota": "Inflazione attesa dalle imprese a 12 mesi 2,6% (2,7% il trimestre prima, 1,8% un anno prima): stabile sul trimestre, in salita sull'anno, come l'indicatore. Il livello atteso resta molto sotto il 5,6% misurato.",
+     "fonte": "https://www.bancaditalia.it/pubblicazioni/indagine-inflazione/2026-indagine-inflazione/09/Statistiche_iai_2026Q3.pdf"
+    }
    },
    "originale": {
     "ente": "Istat",
@@ -25,7 +32,7 @@
     "periodo_fonte": "2026-11",
     "valore_fonte": 5.6,
     "differenza": 0.0,
-    "data": "2026-12-13"
+    "data": "2026-12-15"
    }
   },
   "disoccupazione": {
@@ -90,7 +97,14 @@
     "ente": "INPS",
     "nome": "Osservatorio sul mercato del lavoro (assunzioni, cessazioni e saldo dei rapporti di lavoro privati)",
     "link": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/report-cartaceo.html",
-    "cosa": "I contratti registrati all'INPS sono dati amministrativi, non un'indagine: il saldo tra assunzioni e cessazioni deve andare nella stessa direzione dell'occupazione. Esce con circa tre mesi di ritardo."
+    "cosa": "I contratti registrati all'INPS sono dati amministrativi, non un'indagine: il saldo tra assunzioni e cessazioni deve andare nella stessa direzione dell'occupazione. Esce con circa tre mesi di ritardo.",
+    "ultimo_controllo": {
+     "data": "2026-12-14",
+     "esito": "non_disponibile",
+     "periodo": "l'ultimo report copre gennaio-giugno 2026, l'indicatore è di ottobre 2026",
+     "nota": "Solo contesto: saldo annualizzato a giugno 2026 +298.530 posizioni, contro +355.818 a giugno 2025 e +313.513 a maggio 2026. Positivo ma in calo; non è lo stesso periodo.",
+     "fonte": "https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/osservatorio-precariato/Osservatorio_Mercato_del_Lavoro_GEN-GIU_2026.pdf"
+    }
    },
    "originale": {
     "ente": "Istat",
@@ -150,7 +164,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 6.452,
     "differenza": -0.048,
-    "data": "2026-12-13"
+    "data": "2026-12-15"
    }
   },
   "disoccupazione_giovani": {
@@ -299,7 +313,14 @@
     "ente": "INPS",
     "nome": "Osservatorio sul mercato del lavoro (assunzioni per età)",
     "link": "https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche/report-cartaceo.html",
-    "cosa": "Il dato mensile dei giovani viene da un campione piccolo e oscilla molto: si confronta la direzione su più mesi con le posizioni di lavoro dei giovani nei dati amministrativi."
+    "cosa": "Il dato mensile dei giovani viene da un campione piccolo e oscilla molto: si confronta la direzione su più mesi con le posizioni di lavoro dei giovani nei dati amministrativi.",
+    "ultimo_controllo": {
+     "data": "2026-12-14",
+     "esito": "non_disponibile",
+     "periodo": "l'ultimo report copre gennaio-giugno 2026, l'indicatore è di ottobre 2026",
+     "nota": "Il report non ha tavole per età. Unici dati sui giovani: attivazioni con esonero giovani -53,5% nel 1° semestre 2026 sul 1° semestre 2025; apprendistato -14.431 nel saldo annualizzato di giugno.",
+     "fonte": "https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/osservatorio-precariato/Osservatorio_Mercato_del_Lavoro_GEN-GIU_2026.pdf"
+    }
    },
    "originale": {
     "ente": "Istat",
@@ -359,7 +380,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 21.806,
     "differenza": 0.006,
-    "data": "2026-12-13"
+    "data": "2026-12-15"
    }
   },
   "rendimento_btp": {
@@ -375,7 +396,14 @@
     "ente": "Ministero dell'Economia, Dipartimento del Tesoro",
     "nome": "Risultati delle aste dei BTP decennali",
     "link": "https://www.dt.mef.gov.it/it/debito_pubblico/emissioni_titoli_di_stato_interni/risultati_aste/",
-    "cosa": "Il rendimento pagato davvero all'asta deve andare nella stessa direzione del rendimento medio di mercato."
+    "cosa": "Il rendimento pagato davvero all'asta deve andare nella stessa direzione del rendimento medio di mercato.",
+    "ultimo_controllo": {
+     "data": "2026-12-14",
+     "esito": "concorda",
+     "periodo": "asta BTP 10 anni del 27 novembre 2026 contro 29 ottobre 2026 e 27 novembre 2025",
+     "nota": "Rendimento lordo all'asta 4,33% contro 4,49% (ottobre 2026) e 3,44% (novembre 2025): -0,16 sul mese e +0,89 sull'anno. L'indicatore segna -0,18 e +1,04.",
+     "fonte": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/risultati_aste/risultati_aste_btp_10_anni/BTP-10-Anni-Risultati-Asta-27-30.11.2026.pdf"
+    }
    },
    "originale": {
     "ente": "Banca centrale europea",
@@ -385,7 +413,7 @@
     "periodo_fonte": "2026-11",
     "valore_fonte": 4.497,
     "differenza": 0.0,
-    "data": "2026-12-13"
+    "data": "2026-12-15"
    }
   },
   "spread": {
@@ -411,7 +439,7 @@
     "periodo_fonte": "2026-11",
     "valore_fonte": 120.4,
     "differenza": -0.0,
-    "data": "2026-12-13"
+    "data": "2026-12-15"
    }
   },
   "pil_trimestrale": {
@@ -512,7 +540,7 @@
     "periodo_fonte": "2026-Q3",
     "valore_fonte": 0.068,
     "differenza": -0.032,
-    "data": "2026-12-13"
+    "data": "2026-12-15"
    }
   },
   "debito_trimestrale": {
@@ -736,7 +764,7 @@
     "periodo_fonte": "2026-10",
     "valore_fonte": 94.4,
     "differenza": 0.0,
-    "data": "2026-12-13"
+    "data": "2026-12-15"
    }
   },
   "fiducia_consumatori": {

@@ -1,0 +1,169 @@
+{
+ "area": "07",
+ "risposta_alla_domanda": "Riesame: confermo la risposta del 12 novembre nell'impianto e non chiedo varianti più ampie. Il motivo del riesame non apre spazio di spesa: l'allerta sullo spread è uscita per la variazione mensile (da 126,4 a 120,4 punti base), ma il livello resta 40,2 punti sopra un anno fa e la regola del Consiglio (media sotto 100 per due mesi, insieme alla certificazione della copertura) non è soddisfatta. Gli esperti sono concordi e li seguo. Che cosa resta uguale. (1) Sprechi e sequenza: prima riduzioni di stanziamento scritte in legge su capitoli indicati (accoglienza straordinaria adeguata alle presenze effettive, capitoli informatici della giustizia, sicurezza informatica di Interno, Difesa e ACN), poi la mappatura dei programmi duplicati e delle infrastrutture dismissibili della Difesa nel 2027; solo a consuntivo, mai a copertura, i minori indennizzi per i processi troppo lunghi (207 milioni pagati nel 2025) e le minori presenze in carcere. (2) Rinvii: la Difesa (07-C5) resta alla ZERO, che è la leva più grande dell'area. (3) Non si riducono polizia, magistratura e Ufficio per il processo. Che cosa cambio o correggo. Primo, la copertura di 07-C1. La scheda conta 90 milioni l'anno dal contributo unificato maggiorato per chi iscrive oltre 500 cause; la verifica di GovernAI sulle fonti primarie del 14 novembre, successiva alla mia posizione, stima 15-40 milioni a regime dal 2028. Mancano quindi 50-75 milioni l'anno su 320. Non chiedo di coprirli con altri fondi: fino alla relazione tecnica del mandato M018 gli ingressi si riducono in proporzione. Secondo, la scadenza dei 1.350 addetti, che era da verificare. Ho letto l'art. 1 del DL 168/2026 coordinato con la L. 218/2026: la proroga finisce il 31 gennaio 2027, vale solo per chi a quella data ha meno di 36 mesi di servizio e costa 5,69 milioni per il 2027 (cioè per gennaio), dal Fondo unico giustizia. È il servizio essenziale dell'area con la scadenza più vicina. Terzo, la direttiva (UE) 2024/1260 sulla confisca: il 12 novembre scrivevo che era senza misure italiane. È sbagliato: la attua il d.lgs. 186/2026, che lo dichiara all'art. 1 e ha la clausola di invarianza all'art. 16. Manca la notifica alla Commissione (mandato M096, 31 dicembre 2026), che per questo aspetto non ha più verifiche da attendere. Quarto, il 12 novembre scrivevo che il rialzo dello spread era tutto italiano: macroeconomista e valutazione lo correggono con i dati Eurostat (in ottobre la Francia è salita di 50,7 punti, l'Italia di 37,5), quindi né il rialzo né il calo si possono attribuire ai nostri conti soltanto. Quinto, per i rinnovi di personale e per i contratti uso come riferimento l'inflazione media attesa nel 2027 (ISTAT: deflatore dei consumi 2,8%) e non il 5,6% di novembre, che è un dato mensile tendenziale. Regole europee: il parere della Commissione del 24 novembre indica una spesa netta 2027 a +3,3% contro l'1,9% ammesso, conforme solo grazie alla clausola nazionale e con margine zero. Ogni assunzione dell'area va quindi compensata nello stesso anno. Obblighi UE, che non si pesano: notifica del d.lgs. 186/2026 entro l'anno; risposta alle messe in mora 2026_0410 e 2025_0229; piano dei pagamenti arretrati a difensori e ausiliari dopo la sentenza sulla procedura 2021_4037 (dispositivo da verificare); antiriciclaggio e tutela di chi segnala nei mandati M029 e M095. Non chiedo mandati nuovi, come suggerisce l'esperto di valutazione: l'area deve consegnare quelli aperti.",
+ "situazione": "Il cruscotto non ha indicatori propri dell'area; la toccano i conti. A novembre lo spread è a 120,4 punti base (-6,0 sul mese, +40,2 sull'anno) e il decennale al 4,50%; il debito è al 139,9% del PIL nel secondo trimestre 2026 (+1,3 punti sul trimestre, +2,3 sull'anno, dato provvisorio) e l'allerta debito_in_salita tiene sospesa 07-C5. Le misure in vigore nell'area valgono circa 0,97 mld a regime (07-C1, C2, C3 e C4 ESSENZIALE, C6 e C8 PILOTA, C7 e C9 PIENA) e poggiano in gran parte su fondi tesi o non certificati: RIALLOCAZIONE spende 5,93 mld contro 3,42 di capienza. I dati di servizio non sono cambiati dal 12 novembre: carceri al 128,8% della capienza regolamentare (66.063 persone per 51.295 posti al 30/9/2026), 19.414 immobili confiscati ancora in gestione a fine 2025, durata civile nei tre gradi a 1.789 giorni nel 2025 contro 2.512 nel 2019 (il dato di 1.251 giorni del primo semestre 2026 è semestrale e non fa da base). La scadenza più vicina è il 31 gennaio 2027, quando finiscono i contratti di 1.350 addetti all'Ufficio per il processo. Nessun mandato dell'area risulta consegnato: M046 è stato chiuso solo perché sostituito da M096.",
+ "richieste": [
+  {
+   "azione": "modificare",
+   "proposta": "07-C1",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la ESSENZIALE in vigore (4.500 addetti, 0,32 mld a regime), senza salita alla PIENA; la proposta è robusta e per la regola 7 del motore non scende sotto l'essenziale. Chiedo di correggere la copertura e l'ordine degli ingressi, a costo invariato. 1) Copertura: la scheda conta 90 milioni l'anno dal contributo unificato maggiorato, anche nel 2027. La voce RA10 del menu, rivista il 14 novembre, ne stima 15-40 a regime dal 2028. La differenza non si sposta su altri fondi: finché M018 non certifica la cifra, gli ingressi si riducono in proporzione, secondo la formula già decisa l'11 dicembre (limite massimo di spesa per anno, efficacia subordinata all'accertamento). La parte sulle spese fiscali (170 milioni) resta ferma fino a M011. 2) Primo scaglione: nel 2027 è disponibile solo la quota di circa 60 milioni tra Fondo unico giustizia e riduzioni di spesa del Ministero, da certificare al netto dei 5,69 milioni già usati dal DL 168/2026. Al costo mensile di quel decreto (circa 5,6-5,7 milioni per 1.350 persone, calcolo mio) il resto paga 1.350 addetti per circa nove-dieci mesi. Propongo quindi che il primo scaglione di posti a concorso sia dimensionato su quella quota e che i bandi del mandato M010 restino pubblicati per 4.500 posti con assunzioni a scaglioni: il bando deve dirlo, per non creare aspettative senza copertura. 3) Proroga ponte: il Consiglio ha chiesto data, costo mensile e capitolo prima di decidere entro il 20 gennaio. La data è verificata e il costo mensile è circa 5,7 milioni, cioè circa 34 per sei mesi; manca il capitolo, che resta il compito di M077. Avverto di un limite: il DL 168/2026 ammette solo chi ha meno di 36 mesi di servizio, quindi una proroga nuova riguarderebbe meno persone o richiederebbe un'altra deroga, con un rischio rispetto alla direttiva 1999/70/CE sui contratti a termine (da verificare). 4) Equità: il contributo unificato si recupera dalla parte che perde, spesso un consumatore; il testo deve dire che la maggiorazione resta a carico di chi promuove le cause in serie, anche se il gettito scende verso il minimo. Seguo finanza pubblica e giurista: nel 2027 parte solo ciò che ha la copertura nello stesso atto. Valori: Fiducia, Equità tra territori, Responsabilità verso il futuro.",
+   "pre_mortem": "La relazione M077 arriva senza un capitolo certificato: il 31 gennaio scadono i 1.350 contratti, gli uffici perdono personale formato e i concorsi lo sostituiscono solo a fine 2027. Secondo rischio: M018 conferma la stima bassa sul contributo unificato e M011 non riconosce la quota sulle spese fiscali, quindi la misura resta ferma al primo scaglione, molto sotto i 4.500 addetti annunciati.",
+   "effetti_altri": [
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "Resta un impegno di 0,32 mld a regime di cui oggi solo circa 0,06 ha una fonte individuata, comunque da certificare: 0,17 attende M011 e tra 0,05 e 0,075 di contributo unificato va tolto dal conto delle entrate attese. La certificazione per i 1.350 addetti occupa la Ragioneria a gennaio (M078)."
+    },
+    {
+     "area": "01",
+     "segno": "+",
+     "effetto": "La correzione evita di contare 50-75 milioni l'anno di entrate che la verifica non conferma; tempi civili più brevi aiutano credito e imprese."
+    },
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "Banche, società di recupero crediti e gestori di servizi pagano di più e, se la maggiorazione non è recuperabile dal debitore, la assorbono per intero."
+    },
+    {
+     "area": "02",
+     "segno": "-",
+     "effetto": "Gli ingressi a scaglioni lasciano senza una data certa la maggior parte degli ex addetti PNRR, in prevalenza giovani."
+    },
+    {
+     "area": "09",
+     "segno": "-",
+     "effetto": "Concorsi e triage nel processo telematico impegnano gli uffici digitali della giustizia e competono con le assunzioni di tecnici di 09-C3."
+    }
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "modificare",
+   "proposta": "07-C2",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la ESSENZIALE in vigore (0,25 mld) e correggo la mia posizione del 12 novembre su un punto. Allora scrivevo che la valutazione d'ufficio delle misure alternative partiva subito; l'opposizione ha mostrato il 7 dicembre che il 60% della copertura (0,15 mld su 0,25) è sul gettito dei sussidi dannosi, ancora sospeso. Vale quindi la regola decisa dal capo di governo: l'atto indica quante delle 1.000 assunzioni per l'esecuzione penale esterna sono pagate nel 2027 dalla sola quota certificata dell'amministrazione penitenziaria (fino a 0,10 mld) e l'accesso si allarga distretto per distretto in base a quel numero (mandato M069). Partono comunque le parti organizzative senza onere: braccialetti disponibili entro 48 ore dentro i contratti in corso e statistica ufficiale sulla recidiva. Una cautela che aggiungo: la riduzione colpisce spese per i servizi di custodia, con carceri al 128,8% della capienza. La certificazione deve escludere le voci di sorveglianza, sanità e manutenzione, altrimenti si taglia il servizio essenziale che si vuole proteggere. Restano rinviati case di reinserimento, posti inagibili e credito d'imposta rafforzato; i risparmi da minori presenze non sono copertura. Nessun esperto di questa seduta dà un parere specifico sulla proposta; applico il criterio di finanza pubblica (niente quote permanenti su sussidi dannosi fino a M002) e quello del giurista: l'attuazione di diritti già dovuti non può dipendere dallo spread, e il divieto di trattamenti inumani (art. 27 Cost., art. 3 CEDU) è tra questi. Valori: Rispetto, Sicurezza senza controllo assoluto, Equità.",
+   "pre_mortem": "La quota certificata paga solo una parte delle assunzioni e la stima M002 slitta: l'accesso si allarga in pochi distretti, la magistratura di sorveglianza usa poco lo strumento e le presenze non calano. Un reato grave commesso da una persona in misura alternativa può fermare tutto.",
+   "effetti_altri": [
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "Usa 0,10 mld di RIALLOCAZIONE, fondo impegnato oltre la capienza, e le assunzioni sono spesa permanente dentro il tetto di spesa netta."
+    },
+    {
+     "area": "03",
+     "segno": "-",
+     "effetto": "Dopo M002 occupa 0,15 mld del gettito dei sussidi dannosi, in coda al bonus clima di 03-P1."
+    },
+    {
+     "area": "04",
+     "segno": "-",
+     "effetto": "Sullo stesso gettito passa davanti alla quota di mantenimento di 04-P3, come deciso il 7 dicembre."
+    },
+    {
+     "area": "06",
+     "segno": "-",
+     "effetto": "L'avvio graduale prolunga la pressione sulla sanità penitenziaria e sulla salute mentale in carcere."
+    },
+    {
+     "area": "06",
+     "segno": "+",
+     "effetto": "Dove l'accesso si allarga, meno presenze alleggeriscono i servizi sanitari degli istituti."
+    }
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "modificare",
+   "proposta": "07-C4",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la ESSENZIALE con la spesa a tappe decisa l'11 dicembre: la variante vale 0,07 mld, oggi può spendere zero e nel 2027 al massimo 0,02 in Sicilia e Campania, dopo la certificazione della quota del Fondo unico giustizia al netto del DL 168/2026 (mandato M052). Rispetto al 12 novembre ritiro la parte sul recepimento: la direttiva (UE) 2024/1260 è attuata dal d.lgs. 186/2026. Ne ho letto gli articoli 1, 9, 10, 11 e 16, non il testo intero: l'art. 1 dichiara l'attuazione, quindi la notifica del mandato M096 può partire subito; la tabella di concordanza resta nel mandato M079. Accolgo le condizioni dell'esperto di integrità e ne preciso una sul testo. L'art. 11 modifica il codice antimafia e disciplina la vendita prima della confisca quando il bene si deteriora o costa troppo da amministrare, con il vincolo che passa alla somma ricavata. È ragionevole, ma con i conti tesi può diventare una via rapida per fare cassa. Chiedo che la scheda riscritta preveda verifiche antimafia su acquirenti e titolari effettivi anche per queste vendite e la pubblicazione, bene per bene, del motivo della vendita. Quelle somme restano accantonate fino alla confisca definitiva e vanno restituite se la confisca non arriva: non sono copertura. Restano: fondo di soli prestiti con beneficiari e importi pubblici, aiuti alle aziende entro il «de minimis», nessun uso della direttiva come titolo della misura. Valori: Fiducia e trasparenza, Cittadinanza responsabile, Equità tra territori.",
+   "pre_mortem": "La quota del Fondo unico giustizia non viene certificata, perché lo stesso fondo serve anche a 07-C1 e alla proroga degli addetti, e la misura resta senza spesa nel 2027. Anche con i fondi, gli abusi edilizi e la scarsa capacità tecnica dei piccoli Comuni tengono fermi gli immobili. Sul lato europeo, la tabella di concordanza può trovare lacune nel decreto.",
+   "effetti_altri": [
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "0,07 mld a regime, di cui 0,04 su RIALLOCAZIONE già oltre la capienza, e una certificazione in più per la Ragioneria; nessuna entrata da vendite entra nelle coperture."
+    },
+    {
+     "area": "04",
+     "segno": "-",
+     "effetto": "I Comuni sotto i 15.000 abitanti non hanno contributi a fondo perduto e fuori da Sicilia e Campania la misura non parte nel 2027; la parte sui fondi di coesione (circa 0,05 mld l'anno) pesa su un fondo già pieno (2,00 su 2,00)."
+    },
+    {
+     "area": "08",
+     "segno": "+",
+     "effetto": "La notifica del d.lgs. 186/2026 entro l'anno toglie una direttiva critica dall'elenco di quelle senza misure comunicate."
+    },
+    {
+     "area": "09",
+     "segno": "+",
+     "effetto": "Dati aperti su ogni bene, compresi i motivi delle vendite prima della confisca."
+    }
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "rinviare",
+   "proposta": "07-C5",
+   "variante": "ZERO",
+   "motivazione": "Confermo il rinvio: PIENA (32,0 mld) ed ESSENZIALE (9,1 mld) sono escluse dalle linee rosse e l'allerta sul debito sospende la proposta. I pareri concordano: contrari alle varianti a debito finanza pubblica e macroeconomista; il giurista conferma che il rinvio è compatibile con il diritto UE. Cambia che cosa sappiamo della clausola nazionale, che il 12 novembre era da verificare. Secondo il giurista, che ha letto il testo, la flessibilità copre solo l'aumento effettivo della spesa per la difesa rispetto al 2024, arriva al 2028 e poi vale solo per le consegne di contratti già firmati; nel 2027 il quadro ufficiale ne usa 0,3 punti di PIL per la difesa e 0,3 per l'energia, senza margine residuo. Accolgo le sue condizioni: nessun contratto pluriennale firmato entro il 2028 solo per usare la clausola senza dichiarare l'onere successivo, e deficit indicato sempre con e senza flessibilità (3,5% e 2,9% del PIL nel 2027). I prestiti SAFE restano debito. Il calo del decennale dal 4,68% al 4,50% non cambia il giudizio. Restano le parti a costo zero: mappatura entro il 2027 dei programmi duplicati e delle infrastrutture dismissibili, con risparmi contati solo dopo la certificazione, e nota del mandato M044. Dichiaro di nuovo che questa linea non rispetta l'impegno dell'Aia (3,5% del PIL al 2035): la scelta tra Sicurezza e Responsabilità verso il futuro spetta al Parlamento, con un voto esplicito.",
+   "pre_mortem": "La spesa cresce comunque per vie ordinarie: contratti firmati entro il 2028 con consegne successive creano oneri che dal 2029 vanno assorbiti dentro il tetto dell'1,5%. Oppure la mappatura dei programmi duplicati resta un documento interno, o un peggioramento della sicurezza europea rende la ZERO insostenibile prima che il debito scenda.",
+   "effetti_altri": [
+    {
+     "area": "01",
+     "segno": "+",
+     "effetto": "Nessuna nuova spesa permanente a deficit; dal 2029, finita la clausola, il quadro ufficiale dovrebbe assorbire circa 7,6 mld l'anno (calcolo GovernAI)."
+    },
+    {
+     "area": "08",
+     "segno": "-",
+     "effetto": "Costo di credibilità verso gli alleati e nei negoziati sulla difesa europea."
+    },
+    {
+     "area": "05",
+     "segno": "-",
+     "effetto": "Meno risorse per ricerca e tecnologie a doppio uso, con la spesa in ricerca e sviluppo già in calo (1,37% del PIL nel 2025)."
+    },
+    {
+     "area": "06",
+     "segno": "+",
+     "effetto": "Evita che la crescita della difesa tolga spazio alla sanità dentro lo stesso tetto di spesa netta."
+    }
+   ],
+   "scommessa": null
+  }
+ ],
+ "rinunce": [
+  "07-C1: rinuncio alla PIENA e accetto che gli ingressi seguano solo le coperture certificate, anche se la stima bassa sul contributo unificato riduce il numero di addetti sotto i 4.500. Chiedo di proteggere per primo lo scaglione dei 1.350.",
+  "Ordine di cessione nell'area se i fondi non bastano: prima il premio a chi segnala di 07-C7, poi la quota di 07-C4 oltre il pilota, poi il pilota di 07-C4, poi 07-C6 PILOTA (0,03 mld), fermi gli obblighi NIS2 di aziende sanitarie e ospedali. Per ultime 07-C2 e 07-C1.",
+  "Sul Fondo unico giustizia, se la quota certificata non basta per tutti, 07-C4 cede a 07-C1.",
+  "07-C8: non chiedo la PIENA indicata dal motore (0,14 mld) e confermo la PILOTA (0,03), perché poggerebbe su spese fiscali non riconciliate. Il pagamento degli arretrati a difensori e ausiliari è fuori dalla rinuncia: è un debito già maturato e segue la sentenza europea.",
+  "07-C3 resta alla ESSENZIALE: esame dell'asilo entro sei mesi e rappresentante per i minori non accompagnati sono obblighi del Patto UE e non scendono. Accetto che la quota sui sussidi dannosi (0,15 mld) slitti oltre il 2027.",
+  "07-C7 e 07-C9: senza gli allegati dei capitoli ridotti (M052, M062, M028) partono solo le parti a costo nullo; nessuna riduzione può toccare la vigilanza dell'ANAC o la tutela di chi segnala.",
+  "Nessuna crescita della spesa per la Difesa, nessun uso della clausola nazionale o dei prestiti SAFE come copertura, nessuna vendita di beni confiscati per fare cassa. Nessun mandato nuovo chiesto per l'area."
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "rendimento_btp",
+   "condizione": "<",
+   "soglia": 4.45,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2027-01",
+   "probabilita": 0.77
+  }
+ ]
+}

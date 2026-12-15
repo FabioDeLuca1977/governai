@@ -1,0 +1,83 @@
+{"esperto": "integrita",
+ "sintesi": "Alla domanda del Consiglio confermo il parere del 12 novembre: negli acquisti pubblici i risparmi esistono, ma contano solo dopo che il dato è completo, lo scarto di prezzo è misurato e lo stanziamento è ridotto per legge. Il rientro dell'allerta non cambia nulla nella mia materia: lo spread scende di 6 punti in un mese, entro la sua oscillazione abituale, e resta a 120,4 punti base, 40 sopra un anno fa. Cambiano invece quattro cose. (1) I vertici dell'ANAC sono in proroga con poteri limitati fino al 22 dicembre 2026; i nuovi sono stati deliberati dal Governo l'11 dicembre e manca la conferma del decreto di nomina: la delibera sul cruscotto di 08-P7 e il parere dell'Autorità sul carico di lavoro vanno chiesti al nuovo collegio. (2) Correggo il parere di novembre sulla direttiva confisca: è attuata dal d.lgs. 186/2026, manca la notifica. (3) 08-P7 è scesa alla variante essenziale e le coperture ripetute sul bilancio dell'ANAC sono bloccate fino all'allegato M062: due rilievi accolti. (4) Nessun risparmio sugli acquisti è stato finora accertato: il problema non è la direzione, è la consegna. Nei miei limiti, la priorità è chiudere M014, M062 e M094 prima di aggiungere misure.",
+ "pareri": [
+  {"tema": "Risparmi sugli acquisti: sequenza confermata, nessun importo da iscrivere",
+   "parere": "La sequenza resta: prima completezza dei dati e prezzi di riferimento, poi misura degli scarti, poi riduzione degli stanziamenti su capitoli indicati. Non ci sono dati nuovi sulle gare rispetto a novembre. La stima sull'offerta unica (0,29 mld l'anno se un quarto di quelle gare trovasse concorrenza) indica dove guardare, cioè nei contratti oltre 5,5 milioni, ma non è un risparmio certificabile dalla Ragioneria: è un confronto tra gare diverse e riguarda tutte le amministrazioni, non solo lo Stato. Anche se fosse tutto reale, diventerebbe copertura solo con una riduzione di stanziamento. Anche per le consulenze la base è piccola: 189 milioni impegnati nel 2025, con un risparmio di 0,02-0,03 mld nel menu. Né l'una né l'altra voce sposta la traiettoria del debito: sono misure di buona gestione, e vanno presentate così.",
+   "evidenze": [
+    {"fonte": "ANAC, open data CIG 2025 (gennaio-giugno) e Aggiudicazioni; elaborazione GovernAI, dati/serie/09d_appalti_offerta_unica_totale.csv, scaricato il 12/12/2026", "dato": "9.781 gare da 40.000 euro in su, già aggiudicate, per 24,7 mld: 35,9% con una sola offerta; ribasso mediano 1,75% contro 16,09% nelle gare simili con concorrenza. Prezzo pagato in più stimato: 0,58 mld nel semestre; 0,29 mld l'anno nell'ipotesi prudente."},
+    {"fonte": "Stessa elaborazione, dati/serie/09d_appalti_offerta_unica_classi.csv", "dato": "Le 164 gare oltre 5,5 mln con offerta unica valgono 4,33 mld su 6,80 mld a offerta unica e pesano per 0,37 dei 0,58 mld stimati nel semestre."},
+    {"fonte": "programma/coperture_menu.csv, voce RA03 (RGS, Rendiconto 2025 per capitolo)", "dato": "Consulenze statali: 189 mln impegnati nel 2025; risparmio atteso da RA03 0,02-0,03 mld dal 2028."},
+    {"fonte": "Ordine del giorno della seduta, fondi contesi", "dato": "RIALLOCAZIONE: spesa 5,93 mld contro capienza 3,42, invariata rispetto al riesame di novembre."}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La differenza di ribasso non è un effetto causale: può dipendere da mercati con pochi operatori, oggetti specifici o basi d'asta già basse. Un solo semestre non dice nulla sulla tendenza, e le gare senza esito comunicato mancano dal campione con una distorsione di segno ignoto. Non esiste una stima ufficiale RGS o UPB del risparmio ottenibile dalla maggiore concorrenza. Gli scarti rispetto ai prezzi di riferimento in sanità (M017) non sono ancora disponibili."},
+  {"tema": "ANAC in fase di passaggio: effetto su 08-P7, 08-P9 e sui mandati",
+   "parere": "A novembre avevo scritto di non conoscere il DL 200/2026. Letto il testo, è rilevante per questo piano. Il collegio uscente può compiere solo atti di ordinaria amministrazione o indifferibili e urgenti, non oltre 45 giorni dal 7 novembre, cioè fino al 22 dicembre 2026. Una delibera che istituisce il cruscotto dei rischi, la scelta del perimetro dell'indicatore e il parere dell'Autorità sul carico di lavoro sono, a mio giudizio, atti di indirizzo: conviene che li adotti il nuovo collegio. Le commissioni parlamentari hanno dato parere favorevole unanime il 2 dicembre e il Consiglio dei ministri ha deliberato le nomine l'11 dicembre; l'emanazione del decreto di nomina non mi risulta confermata. Se arriva entro il 22 dicembre il ritardo è di poche settimane; se non arriva, l'Autorità resta senza collegio nella fase in cui il programma le affida più compiti. Non serve una misura nuova: basta tenerne conto nelle date di M052, M062 e M094 (31 marzo 2027) e non contare sul cruscotto nei primi mesi del 2027.",
+   "evidenze": [
+    {"fonte": "Decreto-legge 6 novembre 2026, n. 200, art. 1 (GU n. 259 del 6/11/2026; legislazione/archivio/testi/2026/26G00223.txt, letto per intero)", "dato": "Presidente e componenti nominati l'11/9/2020 continuano «limitatamente agli atti di ordinaria amministrazione e a quelli indifferibili e urgenti», fino alle nuove nomine e non oltre 45 giorni dall'entrata in vigore."},
+    {"fonte": "ANCE, resoconto del Consiglio dei ministri n. 202 dell'11/12/2026 (ance.it)", "dato": "Deliberate le nomine del nuovo presidente e di quattro componenti dell'ANAC."},
+    {"fonte": "L'Eco di Bergamo, dicembre 2026 (fonte di stampa, da verificare sui resoconti parlamentari)", "dato": "Parere favorevole delle commissioni il 2 dicembre: 22 voti su 22 al Senato e 28 su 28 alla Camera."},
+    {"fonte": "Scheda 08-P7, programma/schede/13_integrita.md, calendario", "dato": "La variante essenziale parte con una delibera dell'ANAC nei primi 100 giorni."}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho trovato conferma del decreto di nomina né della legge di conversione del DL 200/2026: secondo le fonti consultate il Senato ha approvato il testo il 25 novembre e il 2 dicembre era ancora all'esame della Camera. Non so quali priorità si darà il nuovo collegio, che è indipendente: il programma può chiedere, non disporre. La qualificazione della delibera sul cruscotto come atto di indirizzo è una mia lettura; la decide il giurista."},
+  {"tema": "Coperture ripetute sul bilancio dell'ANAC: rilievo accolto, capienza ancora ignota",
+   "parere": "Il Consiglio ha accolto il rilievo di novembre: M062 estende l'allegato a 08-P10 e 08-P7, la variante piena di 08-P7 è sospesa e le parti con oneri di 07-C7, 08-P8 e 08-P9 aspettano. Confermo questa impostazione anche ora che l'allerta è uscita, perché il motivo non era lo spread ma la capacità di vigilanza. Segnalo che 07-C7 resta in vigore nella variante piena con 0,006 mld coperti in parte sullo stesso bilancio: la condizione già decisa (prima le parti a costo nullo) va mantenuta in modo espresso. Vale per tutte la stessa verifica: quali attività dell'Autorità si riducono, e che nessuna sia la vigilanza sui contratti o la tutela di chi segnala. Il ritorno alle varianti piene è una scelta del Consiglio, ma tecnicamente non è valutabile prima dell'allegato.",
+   "evidenze": [
+    {"fonte": "Verbale 2026-12-07-riesame-2026-11-08, risposta del capo di governo all'obiezione su 08-P7", "dato": "Si torna alla piena solo con l'allegato M062, la dichiarazione che nessun capitolo ridotto finanzia vigilanza o tutela dei segnalanti, e il parere dell'Autorità. Fino ad allora di 07-C7, 08-P8 e 08-P9 partono solo le parti a costo nullo."},
+    {"fonte": "Commissione europea, Relazione sullo Stato di diritto 2026, capitolo Italia, come riportata in programma/schede/13_integrita.md (08-P11)", "dato": "I procedimenti di vigilanza dell'ANAC sono scesi da 450 a 208 in un anno."},
+    {"fonte": "Schede 07-C7 (art. 3) e 08-P10 (art. 3), programma/schede/13_integrita.md", "dato": "07-C7: 1 mln nel 2027 e fino a 6 mln annui dal 2028 su ANAC e Giustizia. 08-P10, non adottata: 2 mln nel 2027, 5 nel 2028, 4 annui dal 2029 sul bilancio dell'ANAC."}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto il bilancio dell'ANAC: quanta parte sia rimodulabile resta da verificare. Il calo dei procedimenti è un confronto tra due soli anni e può dipendere da un cambio di criteri o di conteggio, non per forza da minore capacità. Il testo ufficiale della Relazione sullo Stato di diritto non è stato riverificato oggi."},
+  {"tema": "Allerta rientrata: non riapre lo spazio per incassi rapidi né per attribuire meriti",
+   "parere": "L'allerta è uscita perché la variazione mensile è tornata sotto la soglia di 30 punti, non perché il livello sia tornato quello di prima. Come a novembre, la mia materia non offre una spiegazione dei movimenti mensili: non attribuisco né la salita né la discesa a fatti di integrità o a decisioni del Consiglio. La regola di rientro fissata il 12 novembre (media mensile sotto 100 punti per due mesi consecutivi) non è soddisfatta e non può esserlo prima dei dati di gennaio. Restano quindi valide le tre esclusioni già decise: nessuna nuova definizione agevolata, nessuna vendita rapida di beni confiscati, nessun taglio agli organi di controllo. La rinuncia ai condoni sta in 01-P12 variante zero, che non costa nulla.",
+   "evidenze": [
+    {"fonte": "Eurostat, rendimenti a lungo termine (dati/serie/00c_rendimenti_decennali.csv); calcolo GovernAI su 70 variazioni mensili da febbraio 2021", "dato": "Spread 120,4 pb a novembre (126,4 a ottobre, 80,2 un anno prima). La variazione mensile mediana in valore assoluto è 7,0 punti: un calo di 6 è ordinario. Cali superiori a 20 punti in un mese: 2 su 70."},
+    {"fonte": "sistema/config.yaml, allerta spread_in_salita", "dato": "L'allerta scatta con una variazione mensile superiore a 30 punti; non guarda il livello."},
+    {"fonte": "MEF, Relazione sull'economia non osservata e sull'evasione 2026, citata nella scheda 01-P12", "dato": "Circa 17 mld di gap (17% del totale, 2023) sono imposte dichiarate e non versate, contro il 15% del 2019."}
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "La certezza alta riguarda i numeri e la regola dell'allerta, non le cause: il cruscotto non le distingue. La media di dicembre non è disponibile. Sull'effetto dei condoni sull'adempimento futuro la letteratura non è unanime: l'effetto negativo è più netto quando il condono è atteso e ripetuto. L'aumento dal 15 al 17% è tra due anni e non prova che le definizioni agevolate ne siano la causa."},
+  {"tema": "Obblighi europei di integrità: correzione sulla confisca, notifica prima di nuove norme",
+   "parere": "Correggo il parere di novembre. La direttiva (UE) 2024/1260 su recupero e confisca non è priva di attuazione: la attua il d.lgs. 186/2026, pubblicato prima del termine. Quello che manca nel registro europeo è la notifica, da fare entro il 31 dicembre (M096); la tabella di concordanza segue (M079). Anche per la direttiva sui segnalanti esiste già un atto nazionale notificato, il d.lgs. 24/2023: la procedura aperta riguarda quindi la completezza o la correttezza, e il primo passo è sapere che cosa contesta la Commissione (M095), non scrivere una legge da capo. Sono compiti a costo quasi nullo che evitano un rischio di sanzioni, quindi spreco puro. Dal d.lgs. 186/2026 segnalo un punto per 07-C4: regola la vendita dei beni sequestrati prima della confisca quando si deteriorano o costano troppo da custodire. È ragionevole per evitare perdite, ma rende più importanti i controlli su chi compra.",
+   "evidenze": [
+    {"fonte": "D.lgs. 25 settembre 2026, n. 186 (GU n. 241 del 16/10/2026; legislazione/archivio/testi/2026/26G00203.txt, letto in parte: art. 10)", "dato": "Introduce l'art. 151-bis nel d.P.R. 115/2002: vendita prima della confisca in caso di pericolo di deterioramento o di «rilevanti diseconomie»; il vincolo passa alla somma ricavata."},
+    {"fonte": "europa/scadenze.csv, righe 32024L1260 e 32019L1937 (aggiornamento del 15/12/2026)", "dato": "2024/1260: termine 23/11/2026, misure italiane notificate 0. 2019/1937: due misure notificate, tra cui il d.lgs. 24/2023; procedura 2025_0276 alla messa in mora ex art. 258 TFUE."},
+    {"fonte": "europa/scadenze.csv, riga 32026L1021", "dato": "Direttiva anticorruzione (UE) 2026/1021: termine 1/6/2028 (1/6/2029 per alcune disposizioni), nessuna misura notificata. Non c'è urgenza che giustifichi di saltare la copertura di 07-C7."},
+    {"fonte": "Senato, dossier n. 697 del 18/5/2026 sul disegno di legge sulla rappresentanza di interessi (A.S. 1780), come riportato dalla ricerca del 15/12/2026", "dato": "Il testo approvato dalla Camera risulta in commissione Affari costituzionali al Senato; non ho trovato sviluppi successivi a giugno 2026."}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto per intero il d.lgs. 186/2026 né l'ho confrontato con la direttiva: la completezza resta da verificare, come le cautele sugli acquirenti già previste dal codice antimafia. Non conosco il contenuto della messa in mora sui segnalanti. Lo zero nel registro può dipendere da un ritardo di aggiornamento. L'importo di eventuali sanzioni non è stimato."}
+ ],
+ "proposte": [
+  {"proposta": "08-P7",
+   "giudizio": "favorevole",
+   "motivo": "Sostengo la variante essenziale in vigore (0,003 mld), con la completezza dei dati prima del cruscotto: è la parte più matura e la precondizione per accertare i risparmi. A novembre ero favorevole alla piena: aggiorno il giudizio, perché la capienza del bilancio dell'ANAC non è dimostrata e il collegio sta cambiando. La delibera va chiesta al nuovo collegio; la stima di 0,29 mld resta fuori dalle coperture.",
+   "condizione": ""},
+  {"proposta": "07-C7",
+   "giudizio": "condizionato",
+   "motivo": "Il recepimento è un obbligo, con termine l'1/6/2028, e il reato stretto con le due tutele è coerente con la direttiva. La variante piena poggia però in parte sul bilancio dell'ANAC, non ancora verificato. L'ampiezza del reato è una scelta politica.",
+   "condizione": "Le parti con oneri, a partire dal premio a chi segnala, partono solo dopo l'allegato M052-M062 che esclude riduzioni della vigilanza e della tutela dei segnalanti."},
+  {"proposta": "04-P4",
+   "giudizio": "condizionato",
+   "motivo": "Confermo: nelle grandi opere varianti ed extracosti pesano più del prezzo di aggiudicazione, che gli indicatori di gara non vedono. Il valore della misura dipende dall'indipendenza di chi fa l'analisi.",
+   "condizione": "Organo indipendente definito nel testo unico di M005; dati, modelli e ipotesi aperti; scostamento di costi e tempi pubblicato a consuntivo e collegato al CIG; copertura indicata per capitolo e nessun doppio conteggio con M014."},
+  {"proposta": "07-C4",
+   "giudizio": "condizionato",
+   "motivo": "Confermo la variante essenziale con la spesa a tappe decisa l'11 dicembre. Al 31/12/2025 erano in gestione 19.414 immobili: un bene fermo costa ogni anno. La vendita come fonte di cassa resta la via più esposta al riacquisto tramite prestanome.",
+   "condizione": "Nessuna entrata da vendite iscritta come copertura; verifiche antimafia su acquirenti e titolari effettivi, anche per le vendite prima della confisca; testo riscritto dopo la lettura integrale del d.lgs. 186/2026; beneficiari e importi del fondo rotativo pubblici."},
+  {"proposta": "01-P12",
+   "giudizio": "favorevole",
+   "motivo": "Sostengo la variante zero in vigore: contiene la parte che conta per l'integrità fiscale, nessuna nuova definizione agevolata fino a fine legislatura e valutazione del concordato prima di ogni rinnovo, senza costi. Il rientro dell'allerta non è un motivo per riaprire il tema.",
+   "condizione": ""},
+  {"proposta": "08-P11",
+   "giudizio": "condizionato",
+   "motivo": "Confermo il rinvio. Le verifiche a sorte hanno buone prove sperimentali, ma in Paesi lontani dall'Italia, e un pilota troppo piccolo non distinguerebbe l'effetto dal caso.",
+   "condizione": "Riprendere solo dopo M039: base di legge dei poteri ispettivi verificata, calcolo di potenza firmato da un valutatore indipendente, indicatore di esito fissato prima del sorteggio."}
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "spread", "condizione": ">", "soglia": 100.0, "periodo": "2026-12", "probabilita": 0.8},
+  {"indicatore": "debito_trimestrale", "condizione": ">", "soglia": 138.5, "periodo": "2026-Q3", "probabilita": 0.78},
+  {"indicatore": "rendimento_btp", "condizione": ">", "soglia": 4.25, "periodo": "2026-12", "probabilita": 0.78}
+ ]}

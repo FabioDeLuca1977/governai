@@ -1,0 +1,199 @@
+{
+ "esperto": "sanita_pubblica",
+ "sintesi": "Alla domanda del Consiglio: il piano per i conti resta compatibile con i servizi sanitari solo se non usa il Fondo sanitario nazionale (FSN) come fonte di risparmio oltre a RA06, già decisa con le sue clausole. Il rientro dell'allerta sullo spread non cambia il parere: a novembre lo spread è sceso di 6 punti ma resta a 120,4 punti base, 40 sopra un anno fa, e la regola di rientro (sotto 100 per due mesi) non è soddisfatta. Cambiano due cose rispetto al 12 novembre. Primo, il dato sulle Case della Comunità: il rapporto Agenas al 30/6/2026 ne indica 1.283 su 1.802 con tutti i servizi obbligatori, contro 66 su 1.715 sei mesi prima. L'argomento «solo il 3,9% è pienamente operativo» non è più utilizzabile, ma il rapporto non pubblica quante persone ci lavorano e per quante ore: il rinvio di 06-C3 resta fondato, per un motivo diverso. Secondo, correggo il mio confronto tra FSN e inflazione: il 5,6% è un dato mensile tendenziale; sulla media del 2027 l'ISTAT prevede il 2,8%, quindi la perdita reale del FSN nel 2027 è di circa mezzo punto, mentre è più netta nel 2028. Confermo le varianti in vigore nell'area 06; se proteggere la sanità più di altre spese dentro il tetto di spesa netta è una scelta di valori del Consiglio.",
+ "pareri": [
+  {
+   "tema": "Allerta rientrata: che cosa cambia per la sanità",
+   "parere": "Nulla nelle decisioni. L'allerta è uscita per la variazione mensile, non per il livello. Il FSN 2027 dipende dalla legge di bilancio e non dallo spread; l'effetto passa dalla spesa per interessi e dal rischio di correzioni d'urgenza, ed è lento. Il criterio indicato il 12 novembre resta valido: nessun impegno sanitario permanente che una correzione costringerebbe a ritirare, perché aprire e chiudere un servizio costa più che non aprirlo. Piloti con data di fine e misure di sole regole restano compatibili. Se una correzione servisse, l'ordine meno dannoso è: prezzi dei beni non sanitari e governo della spesa farmaceutica, poi appropriatezza; mai tetti uniformi sul personale. L'esperienza del 2009-2017 mostra che quei tetti migliorano i saldi ma riducono la capacità di offerta, e che recuperarla richiede anni.",
+   "evidenze": [
+    {
+     "fonte": "Cruscotto GovernAI (contesto.json della seduta)",
+     "dato": "Spread a 120,4 punti base a novembre 2026 (-6,0 sul mese, +40,2 sull'anno); rendimento del decennale al 4,50% (-0,18 sul mese, +1,04 sull'anno); debito al 139,9% del PIL nel secondo trimestre 2026"
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, mandato M056",
+     "dato": "Regola di rientro: spread sotto 100 punti base per due mesi consecutivi"
+    },
+    {
+     "fonte": "Ufficio parlamentare di bilancio, Focus tematico n. 3 del 31/3/2026, «Pubblico e privato in sanità» (come riportato in notizie/bozze/sanita-tagliata.yaml)",
+     "dato": "Dipendenti del SSN: circa 46.500 in meno tra il 2009 e il 2017, 64.800 in più tra il 2018 e il 2024. Il dato sostituisce l'ordine di grandezza «oltre 40.000» che il 12 novembre avevo indicato da verificare"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non sappiamo se lo spread continuerà a scendere: è una sola variazione mensile. Non c'è un legame automatico tra spread e FSN, passa da decisioni politiche. Sugli effetti dei piani di rientro sulla salute la letteratura non è concorde: alcuni studi trovano peggioramenti della mortalità evitabile e della mobilità, altri soprattutto effetti sui saldi, e le Regioni coinvolte partivano già da condizioni peggiori. Il recupero di personale dopo il 2018 è in valore assoluto: non dice se la composizione e la distribuzione territoriale siano adeguate."
+  },
+  {
+   "tema": "Finanziamento del SSN: correzione del confronto con l'inflazione",
+   "parere": "Il 12 novembre avevo accostato la crescita del FSN (+2,4% nel 2027) all'inflazione del 5,6%, lasciando intendere una perdita reale di circa tre punti. Il confronto va corretto: il 5,6% è la variazione sui dodici mesi a novembre, mentre il FSN è un importo annuo e va confrontato con la media annua. Con il deflatore dei consumi previsto dall'ISTAT (+2,8%) la perdita nel 2027 è di circa 0,4 punti, pari a circa 0,6 mld; nel 2026 il FSN è cresciuto più dei prezzi (+4,7% contro +3,3%). Il problema maggiore è nel 2028, quando il FSN cresce solo dello 0,6%: con qualunque inflazione vicina al 2% il calo reale supera un punto. In rapporto al PIL la discesa è confermata. La conclusione pratica non cambia: il FSN non ha margine per altre riduzioni a copertura. Il piano 2027-2029 dovrebbe mostrare il finanziamento anche a prezzi costanti, con un deflatore proprio della sanità.",
+   "evidenze": [
+    {
+     "fonte": "DDL bilancio 2027, A.C. 3174, art. 69; Camera dei deputati su dati Corte dei conti (serie dati/serie/06_fsn_pil.csv)",
+     "dato": "FSN: 136,54 mld nel 2025, 142,90 nel 2026, 146,27 nel 2027, 147,15 nel 2028; in rapporto al PIL tendenziale 6,14% nel 2026, 6,11% nel 2027, 5,98% nel 2028"
+    },
+    {
+     "fonte": "Ufficio parlamentare di bilancio, comunicato sull'audizione sul DDL di bilancio 2027, 12/11/2026 (come riportato in notizie/bozze/sanita-tagliata.yaml)",
+     "dato": "Finanziamento dal 6,1% del PIL nel 2027 al 5,8% nel 2029"
+    },
+    {
+     "fonte": "ISTAT, Nota sull'andamento e prospettive dell'economia italiana 2026-2027, 11/11/2026 (come riportata nei pareri della seduta dell'11 dicembre)",
+     "dato": "Deflatore dei consumi delle famiglie +3,3% nel 2026 e +2,8% nel 2027"
+    },
+    {
+     "fonte": "Calcolo mio sulle fonti precedenti",
+     "dato": "Crescita nominale del FSN: +4,7% nel 2026, +2,4% nel 2027, +0,6% nel 2028; 0,4 punti su 142,9 mld valgono circa 0,6 mld"
+    },
+    {
+     "fonte": "Quotidiano Sanità, 16/11 e 11/12/2026; Quotidiano Nazionale, 16-17/11/2026 (fonti secondarie)",
+     "dato": "Proposta del Ministero della Salute di 500 mln l'anno dal 2027 per le indennità del personale (350 per medici e dirigenti sanitari, 150 per infermieri e altre professioni, +329 euro lordi l'anno per infermiere), senza copertura individuata alla data degli articoli; emendamento dei relatori 69.0312 che proroga al 31/12/2027 le stabilizzazioni del personale a risorse invariate, presentato e non risulta votato"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Il deflatore dei consumi delle famiglie non è quello della sanità, che dipende dai rinnovi contrattuali, dai prezzi negoziati dei farmaci e dall'energia: la perdita può arrivare in ritardo ed essere maggiore o minore. Se l'inflazione non rientra come prevede l'ISTAT, la perdita del 2027 cresce di pari passo. La base 2029 del FSN non è verificata. Non ho trovato l'esito del voto sugli emendamenti sanitari alla manovra: il quadro 2027 può ancora cambiare."
+  },
+  {
+   "tema": "Case della Comunità: il dato è cambiato, la prova sul personale manca ancora",
+   "parere": "Ho letto il rapporto Agenas originale, che nella seduta dell'8 dicembre conoscevo solo da fonte secondaria. Le cifre sono confermate. Il salto da 66 a 1.283 sedi complete in sei mesi, a ridosso della scadenza del PNRR, non va letto come 1.217 sedi nuove: il rapporto precedente misurava la presenza medica con lo standard orario del decreto, quello nuovo la descrive come turni dei medici di famiglia e, di notte nelle sedi principali, centrale 116117 con presenza fisica in almeno una sede per distretto. Il rapporto non dice quanta parte del salto dipenda da servizi nuovi e quanta dal modo di contare. I dati sono dichiarati dalle aziende e dalle Regioni, poi discussi con Agenas. Un indizio sul vincolo reale c'è: nelle 187 sedi ancora incomplete i servizi ci sono quasi tutti, mancano medici e infermieri. Per i conti la conseguenza è duplice: non si può più sostenere che le strutture siano quasi tutte ferme, e non si può ancora dire che il costo di gestione sia coperto. Serve il numero di ore e di persone per sede (mandato M006), riferito alle sedi del rapporto nuovo e non più alle 1.038 dell'obiettivo europeo. Il mandato M085 può considerare riscontrata la cifra e limitarsi alla questione della definizione.",
+   "evidenze": [
+    {
+     "fonte": "Agenas, Report nazionale DM 77/2022, I semestre 2026 (presentato il 25/11/2026, letto sull'originale)",
+     "dato": "1.802 Case della Comunità programmate; 1.470 con almeno un servizio obbligatorio; 1.283 con tutti (788 principali e 495 secondarie), cioè il 71%"
+    },
+    {
+     "fonte": "Agenas, Report nazionale DM 77/2022, I semestre 2026 (presentato il 25/11/2026, letto sull'originale), figura 5",
+     "dato": "Nelle 187 sedi da completare: presenza medica nel 23%, infermieristica nel 31%; prenotazione collegata al CUP nel 90% e integrazione con i servizi sociali nel 95%"
+    },
+    {
+     "fonte": "Agenas, Report nazionale DM 77, II semestre 2025",
+     "dato": "Al 31/12/2025: 66 sedi su 1.715 con tutti i servizi e la presenza medica e infermieristica prevista dal decreto; 781 con almeno un servizio"
+    },
+    {
+     "fonte": "Agenas, Report nazionale DM 77/2022, I semestre 2026 (presentato il 25/11/2026, letto sull'originale), tabella 1 (come riportata in notizie/bozze/atreju-case-comunita-1400.yaml)",
+     "dato": "Sedi complete sul totale programmato: Veneto 98%, Lombardia 89%, Emilia-Romagna 47%, Puglia 42%, Molise 38%"
+    },
+    {
+     "fonte": "Agenas, Report nazionale DM 77/2022, I semestre 2026 (presentato il 25/11/2026, letto sull'originale), figura 13",
+     "dato": "Negli Ospedali di Comunità attivati i requisiti minimi di personale sono rispettati nel 91% dei casi"
+    },
+    {
+     "fonte": "Agenas, Report nazionale DM 77/2022, I semestre 2026 (presentato il 25/11/2026, letto sull'originale), figura 19",
+     "dato": "Over 65 in assistenza domiciliare: 1.625.785 nel 2025, 11% della popolazione over 65, contro un obiettivo PNRR di 1.487.590"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Il numero di medici e infermieri in servizio e le ore per sede non sono pubblicati. Non sappiamo quante persone usano le Case della Comunità, né se sono diminuiti gli accessi al pronto soccorso. Il numero di over 65 in assistenza domiciliare conta le persone, non le ore: può crescere con pochi accessi a testa. Le differenze tra Regioni possono dipendere in parte da criteri di dichiarazione diversi. Non ho letto le relazioni degli esperti indipendenti richieste per l'obiettivo europeo. Sugli effetti dell'assistenza primaria in équipe sulla spesa totale la letteratura resta divisa."
+  },
+  {
+   "tema": "Risparmi sanitari: quali si possono certificare",
+   "parere": "Confermo la sequenza accolta dal Consiglio. Si certificano per legge RA06 (tetto alla sola spesa non sanitaria degli enti del SSN), alla stima minima di 0,20 mld, e l'abrogazione della riduzione del payback (RA05, 0,16 mld). Si accertano solo a consuntivo il budget unico del farmaco e i biosimilari (06-C6). Non vanno mai a bilancio appropriatezza, prevenzione e ricoveri evitati: liberano capacità, non cassa. Una cautela su RA06: energia, pulizie, mense e manutenzioni risentono dei prezzi, quindi un tetto nominale può tradursi in meno servizi di supporto invece che in acquisti migliori. Le clausole del mandato M017 (riduzione del FSN solo dopo il consuntivo, verifica dei LEA) sono una condizione tecnica, non un dettaglio. Su RA05, lo stesso articolo 71 è oggetto di emendamenti: la stima va ricalcolata sul testo approvato.",
+   "evidenze": [
+    {
+     "fonte": "AIFA, monitoraggio della spesa farmaceutica gennaio-dicembre 2025, consuntivo (serie dati/serie/06_aifa_spesa_farmaceutica_2025.csv)",
+     "dato": "Acquisti diretti oltre il tetto per 4,77 mld (11,82% del FSN contro l'8,3%); ripiano a carico delle aziende del 50%, 2,38 mld"
+    },
+    {
+     "fonte": "programma/coperture_menu.md e DDL bilancio 2027, art. 71",
+     "dato": "RA06 0,20-0,40 mld, con intesa Stato-Regioni; RA05 0,16 mld"
+    },
+    {
+     "fonte": "Quotidiano Sanità, 11/12/2026 (fonte secondaria)",
+     "dato": "Emendamento dei relatori 71.20 che allarga gli investimenti farmaceutici ammessi al beneficio dell'art. 71, senza importo indicato nell'articolo; non risulta votato"
+    },
+    {
+     "fonte": "Bandiera, Prat e Valletti, American Economic Review, 2009",
+     "dato": "Negli acquisti standardizzati della PA italiana circa quattro quinti dello spreco stimato sono inefficienza e non corruzione"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La forchetta di RA06 è una stima GovernAI: mancano i dati Consip o ANAC sullo scarto tra prezzi pagati e prezzi di riferimento (mandato M017). Lo studio del 2009 usa dati di circa vent'anni fa. Il ripiano farmaceutico contabilizzato può differire da quello incassato, perché è oggetto di contenzioso."
+  },
+  {
+   "tema": "Che cosa rinviare e che cosa no",
+   "parere": "Il motore indica per l'area 06 varianti più costose di quelle in vigore: 06-C3 (0,8 mld), 06-C14 (0,45) e 06-C13 (0,25) nella ESSENZIALE, 06-C12 nella PIENA (0,05). Nessun fatto nuovo giustifica di salire prima delle certificazioni: il fondo RIALLOCAZIONE è impegnato per 5,93 mld contro 3,42 di capienza. Il rinvio ha però un costo sanitario, soprattutto per prevenzione e soglie di volume, e va trattato come rinvio con data, non come rinuncia. La chiamata attiva per il vaccino antinfluenzale degli over 65 non dipende dalla capacità di fare colonscopie e può essere decisa a parte (mandato M085), in tempo per la campagna 2027-28. Se il Consiglio dovesse scegliere una sola estensione a certificazione avvenuta, prevenzione con chiamata attiva e soglie di volume hanno prove di efficacia più solide della gestione delle Case della Comunità.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json e ordine del giorno della seduta",
+     "dato": "Varianti in vigore: 06-C1, 06-C6, 06-C13 e 06-C14 ZERO; 06-C2 e 06-C12 PILOTA; 06-C3 non adottata. RIALLOCAZIONE: spesa 5,93 mld, capienza 3,42"
+    },
+    {
+     "fonte": "Eurostat, vaccinazione antinfluenzale over 65 (serie dati/serie/06f_antinfluenzale_65_ue.csv e benchmark/sanita2_prevenzione.md)",
+     "dato": "Italia 52,5% (2025), Spagna 59,7% (2025), Portogallo 67,5% (2024), Danimarca 75,6% (2024)"
+    },
+    {
+     "fonte": "Agenas, Programma nazionale esiti 2025 (come riportato nella scheda 06-C12; il totale è una stima)",
+     "dato": "Circa 30.000 pazienti l'anno operati di tumore in ospedali sotto le soglie di volume"
+    },
+    {
+     "fonte": "OCSE, Health at a Glance 2025 (dato 2023)",
+     "dato": "6,9 infermieri ogni 1.000 abitanti contro 9,2 della media OCSE"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "I costi delle varianti sono stime GovernAI, non ufficiali. Il costo sanitario di un anno di rinvio non è quantificato. Non conosciamo i tempi per la colonscopia dopo un test positivo Regione per Regione (mandato M020) né l'onere della chiamata attiva per i vaccini (mandato M085). Le soglie precise di volume e l'effetto della concentrazione sull'accesso nelle aree interne sono discussi in letteratura."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "06-C1",
+   "giudizio": "favorevole",
+   "motivo": "Giudizio confermato sulla variante ZERO in vigore: agisce sull'organizzazione delle prenotazioni senza costi e non dipende dai conti. Le varianti finanziate restano premature senza dodici mesi di dati della Piattaforma nazionale. Nessun beneficio va contato come risparmio."
+  },
+  {
+   "proposta": "06-C2",
+   "giudizio": "condizionato",
+   "motivo": "Giudizio confermato sulla variante PILOTA: agisce sul vincolo reale, il personale, ed è a termine. Un fatto da seguire: la manovra può aggiungere un'indennità nazionale (proposta da 500 mln, non risulta approvata) e prorogare le stabilizzazioni. Un aumento uguale per tutti non corregge la carenza nelle aree disagiate e, se arriva durante il pilota, ne confonde la misura.",
+   "condizione": "Data di fine e indennità non consolidabile scritte nella norma (mandato M061); gruppo di confronto e calcolo di potenza depositati prima dell'avvio; importo dell'indennità del pilota espresso come differenza rispetto a quanto deciso dalla manovra 2027 per tutti; copertura confermata anno per anno dalla Ragioneria."
+  },
+  {
+   "proposta": "06-C3",
+   "giudizio": "condizionato",
+   "motivo": "La ESSENZIALE (0,8 mld a regime) resta da rinviare, ma la motivazione va aggiornata: non più «quasi nessuna sede è operativa», bensì «1.283 sedi sono dichiarate complete e non sappiamo con quante persone e quante ore». È spesa permanente senza copertura certificata. Se le sedi sono davvero complete, parte del costo di gestione è già nel FSN e il fabbisogno aggiuntivo potrebbe essere minore di quello stimato.",
+   "condizione": "Rientro in Consiglio solo con i dati del mandato M006 (31/3/2027) sulle ore effettive di medici e infermieri per sede; costo ricalcolato al netto di quanto già finanziato; fondi legati alle ore documentate e non ai servizi dichiarati; indicatore e obiettivo della scheda («80% pienamente operative entro il 2029») riscritti; copertura certificata diversa da RA06."
+  },
+  {
+   "proposta": "06-C6",
+   "giudizio": "condizionato",
+   "motivo": "Giudizio confermato sulla variante ZERO: i tetti separati non governano più la spesa (acquisti diretti oltre il tetto per 4,77 mld nel 2025). Il rischio è iscrivere i risparmi prima di averli accertati.",
+   "condizione": "Risparmi contati solo dopo l'accertamento annuale AIFA-MEF e fuori dal profilo 2027-2029 del mandato M012; nessuna riduzione delle quote per la prevenzione per compensare gli sforamenti; testo coordinato con l'art. 71 della legge di bilancio 2027 come sarà approvato."
+  },
+  {
+   "proposta": "06-C12",
+   "giudizio": "favorevole",
+   "motivo": "Giudizio confermato sulla PILOTA in vigore (0,015 mld): esiti pubblici per ospedale e soglie per pancreas e retto hanno prove solide e costo minimo. L'estensione alla chirurgia del seno è la prima da esaminare quando i fondi saranno certificati. Vanno monitorati distanza e accesso delle persone anziane e delle aree interne."
+  },
+  {
+   "proposta": "06-C13",
+   "giudizio": "condizionato",
+   "motivo": "La variante ZERO è corretta finché SF31 non è certificata e non si conosce la capacità dei centri di secondo livello. La ESSENZIALE (0,25 mld) resta la candidata più solida dell'area per efficacia attesa, limitatamente a screening e vaccini; il colloquio di prevenzione ha prove deboli.",
+   "condizione": "Riesame alla consegna del mandato M020 (28/2/2027), con inviti estesi solo dove i tempi della colonscopia dopo un test positivo sono adeguati; decisione separata sull'antinfluenzale dopo la stima del mandato M085; ticket e detrazioni solo con la distribuzione per reddito."
+  },
+  {
+   "proposta": "06-C14",
+   "giudizio": "condizionato",
+   "motivo": "La variante ZERO adottata l'11 dicembre corrisponde alla condizione che avevo posto il 12 novembre: limiti di perdita sul gioco online, dati sulla salute mentale dei minori, sollievo dentro i fondi esistenti. La ESSENZIALE (0,45 mld) crea un diritto permanente alla psicoterapia senza il personale che lo eroghi.",
+   "condizione": "Restare alla ZERO; psicoterapia nei livelli essenziali solo con gettito accertato del contributo sul gioco e piano del personale concordato con le Regioni; base di legge e parere del Garante per il flusso di dati sui minori."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2027-01",
+   "probabilita": 0.78
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-12",
+   "probabilita": 0.75
+  },
+  {
+   "indicatore": "interessi",
+   "condizione": ">",
+   "soglia": 3.8,
+   "periodo": "2026",
+   "probabilita": 0.7
+  }
+ ]
+}
