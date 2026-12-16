@@ -1,0 +1,207 @@
+{
+ "esperto": "giurista",
+ "sintesi": "Risposta alla domanda: il rientro dell'allerta sullo spread non cambia alcun vincolo giuridico e non apre spazio di spesa; le decisioni in vigore reggono e nessuna merita «illegittimità probabile». Rispetto al mio parere del 7 dicembre cambiano tre cose, verificate oggi sulle fonti. (1) Aiuti di Stato: il 16 dicembre 2026 la Commissione ha adottato il nuovo regolamento generale di esenzione, applicabile dal 1° gennaio 2027. Cade il timore di un vuoto per i regimi nuovi, e va corretta una data scritta nelle decisioni del 12 dicembre: i regimi fiscali e regionali già esentati restano coperti fino al 31 dicembre 2027, non fino al 30 giugno. (2) Paesaggio: ho letto la sentenza 197/2026. Nelle aree idonee il parere paesaggistico obbligatorio e non vincolante è legittimo; ritiro quindi la condizione più rigida che avevo posto su 03-P2, ma la norma riguarda solo gli impianti in attività libera e in procedura semplificata. (3) Confisca: la direttiva 2024/1260, che il 7 dicembre indicavo senza misure italiane, risulta attuata dal d.lgs. 186/2026; manca la notifica. Restano fermi copertura nello stesso atto, livelli essenziali non comprimibili e margine europeo 2027 nullo. Tra l'allerta rimasta sui giovani e la prudenza sui conti la scelta è di valori e spetta al Consiglio.",
+ "pareri": [
+  {
+   "tema": "Aiuti di Stato: adottato il nuovo regolamento di esenzione, date transitorie da correggere",
+   "parere": "Il 7 dicembre era il dato che più poteva cambiare il mio parere; oggi è sciolto. La Commissione ha adottato il 16 dicembre il regolamento che sostituisce il Reg. 651/2014, applicabile dal 1° gennaio 2027. Conseguenze per il programma. Primo: i regimi nuovi (02-C10, 05-C2 per la parte alle imprese, quota settoriale di 03-P1) possono essere scritti sul nuovo regolamento se rientrano nelle sue categorie e ne rispettano le condizioni; il «de minimis» resta un'alternativa, non più l'unica via. L'adozione non rende compatibile da sola alcuna misura: la base va verificata articolo per articolo. Secondo: correggo il mio parere del 12 dicembre, che indicava sei mesi di transizione per tutti i regimi esistenti. I sei mesi, fino al 30 giugno 2027, sono la regola generale; per i regimi fiscali e per gli aiuti regionali la copertura arriva al 31 dicembre 2027; per i regimi esistenti finanziati con fondi europei a gestione concorrente si possono usare le vecchie regole fino al termine di ammissibilità della spesa 2021-2027. Il gruppo a parte deciso per 01-P2 va quindi diviso: regimi fiscali e regionali al 31 dicembre 2027, gli altri al 30 giugno 2027. Terzo: la transizione non proroga le leggi italiane. Se un regime è stato comunicato con durata fino al 31 dicembre 2026, serve la norma nazionale che lo prolunga e una comunicazione alla Commissione, che può essere una semplice email. Questo è l'adempimento vero di fine anno. Il mandato M089 può essere chiuso nella parte sull'atto europeo e ridotto all'elenco dei regimi italiani che scadono per durata propria.",
+   "evidenze": [
+    {
+     "fonte": "Commissione europea, DG Concorrenza, pagina «GBER review» (consultata il 16/12/2026)",
+     "dato": "«On 16 December 2026, the European Commission adopted a new GBER»; applicazione dal 1° gennaio 2027; ritirate lo stesso giorno le comunicazioni sugli aiuti all'occupazione e alla formazione."
+    },
+    {
+     "fonte": "Commissione europea, DG Concorrenza, «2027 GBER - Note on transitional provisions» (letta il 16/12/2026)",
+     "dato": "Regimi esentati dal Reg. 651/2014 attuabili fino al 30/6/2027 (art. 58 par. 4); regimi fiscali e aiuti regionali fino al 31/12/2027 (art. 86 par. 4 del nuovo regolamento); fondi a gestione concorrente secondo l'art. 85 par. 3. La durata del regime la decide lo Stato e non si estende automaticamente."
+    },
+    {
+     "fonte": "Commissione europea, DG Concorrenza, domande e risposte sul nuovo regolamento (consultate il 16/12/2026)",
+     "dato": "Lavoratori svantaggiati: sostegno al salario fino a 24 mesi (prima 12) e intensità dal 50% al 65%; formazione: intensità di base 50%, con maggiorazioni per competenze digitali e STEM."
+    },
+    {
+     "fonte": "Verbale della seduta 2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine, decisioni su 01-P2, 02-C10 e 05-C2",
+     "dato": "Agevolazioni fondate sul Reg. 651/2014: «termine al 30 giugno 2027 per i regimi esistenti»; aiuti nuovi da scrivere nel «de minimis»."
+    },
+    {
+     "fonte": "Reg. (UE) 2023/2831, «de minimis»",
+     "dato": "300.000 euro in tre anni per impresa unica."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho letto il testo integrale del nuovo regolamento, né ne conosco il numero o la data di pubblicazione nella Gazzetta ufficiale dell'UE: le condizioni per singola categoria vanno verificate. La nota sulle disposizioni transitorie è un orientamento informale dei servizi della Commissione e dichiara di non essere vincolante. Non esiste ancora un elenco dei regimi italiani con durata comunicata fino al 31/12/2026."
+  },
+  {
+   "tema": "Paesaggio e rinnovabili: la sentenza 197/2026 cambia la condizione su 03-P2",
+   "parere": "Il 7 dicembre chiedevo parere con termine perentorio, potere sostitutivo con diffida ed esclusione dei beni vincolati, rimandando al quadro interno «niente silenzio-assenso». La sentenza 197/2026, che non avevo considerato, impone di aggiornare. La Corte ha ritenuto non fondate le questioni sull'art. 11-quater del d.lgs. 190/2024: nelle aree idonee l'autorità paesaggistica rende un parere obbligatorio e non vincolante. Il bilanciamento regge perché l'interesse paesaggistico resta nel procedimento e la valutazione avviene caso per caso. La decisione del 12 dicembre di richiamare la norma vigente invece di riscriverla è quindi corretta, e ritiro la mia condizione precedente. Restano tre limiti da scrivere nel testo. Primo: secondo la sentenza l'art. 11-quater riguarda gli interventi degli allegati A e B, cioè attività libera e procedura abilitativa semplificata; per i grandi impianti in autorizzazione unica non va presentato come regola generale. Secondo: lo Stato può sostituirsi alla Regione solo in caso di inerzia, perché la Corte ha annullato il potere esteso alle leggi regionali ritenute non conformi ai criteri. Terzo: è caduta la norma sull'attività libera nelle zone UNESCO (art. 11-quinquies), che non va richiamata. Il silenzio-assenso sugli atti paesaggistici resta comunque da togliere: un parere non reso nei termini non blocca la decisione, ma non equivale a un assenso e non dispensa dalla valutazione. Nella scheda pubblica il vecchio testo è ancora presente: la parte paesaggistica di M003 scade il 31 dicembre e si può chiudere con due richiami normativi.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenza 197/2026 (depositata il 12/11/2026, testo letto sul sito della Corte), punto 28 e dispositivo n. 7",
+     "dato": "Non fondate le questioni sull'art. 11-quater del d.lgs. 190/2024, riferite anche agli artt. 3 e 9 Cost.; la norma riguarda gli interventi degli allegati A e B in aree idonee e richiede un parere «obbligatorio e non vincolante»."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 197/2026 (depositata il 12/11/2026, testo letto sul sito della Corte), dispositivo nn. 1 e 2",
+     "dato": "Illegittimo l'art. 11-bis, comma 3, nella parte sul potere sostitutivo per mancata ottemperanza a criteri e obiettivi; illegittimo l'art. 11-quinquies (siti UNESCO)."
+    },
+    {
+     "fonte": "programma/schede/03_ambiente.md, 03-P2, art. 4, commi 1 e 2 (letto il 16/12/2026)",
+     "dato": "Il testo prevede ancora che il silenzio «equivale ad assenso, anche per gli atti di assenso paesaggistico»."
+    },
+    {
+     "fonte": "governo/mandati.csv, M003 e M099",
+     "dato": "Entrambi aperti, scadenza 31/12/2026: riscrittura dell'art. 4 e avviso in testa alle schede non aggiornate."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho controllato su Normattiva il testo vigente degli artt. 11-bis e 11-quater dopo la sentenza, né la disciplina oggi applicabile al parere paesaggistico nell'autorizzazione unica. Il giudizio nasce da un ricorso della Regione Sardegna: altre questioni potrebbero arrivare in via incidentale."
+  },
+  {
+   "tema": "Spread e conti: l'allerta rientra, i vincoli no",
+   "parere": "Confermo i pareri del 7 e del 12 dicembre. Lo spread non è un parametro di legge: il calo di 6 punti a novembre non è una copertura ai sensi dell'art. 81 e non crea spazio europeo, perché gli interessi sono esclusi dalla spesa netta. La regola del Consiglio, sotto 100 punti per due mesi consecutivi, non è soddisfatta e resta un autovincolo politico legittimo. Può regolare l'avvio di spese nuove, non l'erogazione di livelli essenziali o di diritti già maturati. Sul piano europeo il 2027 è conforme solo grazie alla clausola nazionale e, secondo il parere della Commissione, il saldo dopo tutta la flessibilità è zero: ogni euro permanente nuovo va compensato nello stesso anno. Un punto di metodo per questa seduta: il riesame parte dalle decisioni del 7 dicembre, ma quelle in vigore sono le 87 del verbale del 12. Se il Consiglio confermasse in blocco il verbale del 7 dicembre riporterebbe 05-C1 alla piena senza copertura. Il testo deve quindi confermare le decisioni in vigore e indicare una per una le eventuali modifiche. Per la stessa ragione le varianti del motore non vanno adottate in blocco: il fondo RIALLOCAZIONE risulta speso per 5,93 mld contro 3,42 nel programma del motore, non nelle decisioni del Consiglio. La legge di bilancio 2027 non risulta ancora approvata: nel 2027 vale come copertura solo ciò che sarà nel testo definitivo, e senza approvazione entro il 31 dicembre servirebbe l'esercizio provvisorio, per legge e per non più di quattro mesi.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatori spread, rendimento_btp e debito_trimestrale",
+     "dato": "Spread 120,4 punti base a novembre 2026 (-6,0 sul mese, +40,2 sull'anno); rendimento decennale 4,497%; debito 139,9% del PIL nel secondo trimestre."
+    },
+    {
+     "fonte": "Commissione europea, parere C(2026) 9508 del 24/11/2026 (letto per la seduta del 12/12/2026)",
+     "dato": "Spesa netta 2027 +3,3% contro un massimo dell'1,9%; deviazione 0,6% del PIL coperta per intero dalla flessibilità; saldo cumulato 0,0%."
+    },
+    {
+     "fonte": "Costituzione, art. 81 commi 3 e 5; Corte costituzionale, sentenze 26/2013 e 275/2016",
+     "dato": "Mezzi di copertura per ogni legge di spesa; esercizio provvisorio non oltre quattro mesi; copertura credibile e non arbitraria; i diritti incomprimibili incidono sul bilancio e non il contrario."
+    },
+    {
+     "fonte": "contesto.json, decisioni_vigenti; verbali del 7 e del 12 dicembre 2026",
+     "dato": "87 misure in vigore; 05-C1 PIENA il 7 dicembre, ESSENZIALE dal 12 dicembre; programma del motore: 112 proposte."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Lo stato della manovra viene da fonti di stampa, che indicavano l'arrivo in aula alla Camera intorno al 18 dicembre: non l'ho riscontrato sugli atti parlamentari e gli emendamenti possono cambiare le coperture. Il dato dello spread di dicembre non è disponibile. Nessuna copertura risulta finora certificata dalla Ragioneria."
+  },
+  {
+   "tema": "Giovani: quali spese il diritto consente senza aprire spesa permanente",
+   "parere": "L'allerta sulla disoccupazione giovanile resta attiva e chiede le varianti piene di 05-C4, 05-C2 e 05-C1; il rientro di quella sullo spread non crea la copertura che manca. Il quadro che avevo descritto il 7 dicembre regge, con due precisazioni. Primo: la borsa alle persone idonee ha una base propria nell'art. 34 della Costituzione e nel d.lgs. 68/2012 e viene prima di ITS e residenze; l'ordine deciso dal Consiglio è corretto. Secondo: per gli incentivi all'assunzione il nuovo regolamento di esenzione offre una base meno stretta, con durata e intensità più alte per i lavoratori svantaggiati. Non è un motivo per alzare la spesa di 02-C10, ma permette di disegnare il pilota senza il solo tetto del «de minimis». Un'età giovane, da sola, non prova che si rientri nella categoria: va letta la nuova definizione. Un esonero aperto a tutti i datori di lavoro non è aiuto di Stato, ma diventa selettivo se varia per territorio. La via del Fondo sociale europeo plus resta possibile per spesa a termine, con modifica dei programmi d'intesa con le Regioni; fondi e cofinanziamento sono fuori dalla spesa netta. Quanto rischio di copertura accettare per agire prima sui giovani è una scelta di valori.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatori e allerte",
+     "dato": "Disoccupazione sotto i 25 anni al 21,8% a ottobre 2026 (+2,7 sull'anno); allerta con priorità a 05-C4, 05-C2 e 05-C1, tutte in vigore nella ESSENZIALE."
+    },
+    {
+     "fonte": "Costituzione, art. 34; d.lgs. 68/2012; Corte costituzionale, sentenze 370/2003 e 251/2016 (da giuridico/quadro.md)",
+     "dato": "Diritto allo studio per capaci e meritevoli privi di mezzi; intesa sui riparti in materie regionali e sui decreti legislativi che intrecciano le competenze."
+    },
+    {
+     "fonte": "Commissione europea, DG Concorrenza, domande e risposte sul nuovo regolamento (consultate il 16/12/2026)",
+     "dato": "Sostegno al salario dei lavoratori svantaggiati fino a 24 mesi e al 65% dei costi; 36 mesi per quelli molto svantaggiati."
+    },
+    {
+     "fonte": "Reg. (UE) 2024/1263, art. 2; giuridico/quadro.md",
+     "dato": "Programmi UE e cofinanziamento nazionale esclusi dalla spesa netta; spesa di coesione 2021-2027 fino al 31/12/2029."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto la definizione di lavoratore svantaggiato nel nuovo regolamento. Le risorse del Fondo sociale europeo plus ancora riprogrammabili non sono note (M067, 28/2/2027). L'efficacia delle misure sull'occupazione spetta agli esperti di lavoro; il dato mensile sugli under 25 è volatile."
+  },
+  {
+   "tema": "Scadenze di fine anno e infrazioni: prima le notifiche",
+   "parere": "Il 31 dicembre scadono sei mandati. Tre non costano e hanno effetto giuridico immediato. M096: notificare il d.lgs. 186/2026; correggo il parere del 7 dicembre, che dava la direttiva 2024/1260 priva di misure italiane. L'inadempimento contestabile oggi è la mancata comunicazione, e l'art. 260 par. 3 TFUE consente sanzioni pecuniarie già nel primo ricorso quando le misure non sono comunicate. M100: la proroga dell'inversione contabile IVA richiede una norma nazionale in vigore dal 1° gennaio, perché la facoltà europea non opera da sola; se salta la legge di bilancio resta il decreto-legge, che deve motivare l'urgenza nella scadenza. M003: il testo sul paesaggio è ormai semplice. Sulle infrazioni il quadro è stabile: 85 procedure nelle aree convocate, nove alla fase dell'art. 260. La più esposta tra quelle per mancato recepimento è la direttiva 2022/362 sui pedaggi dei veicoli pesanti (M045 e M026), da trattare come spesa evitabile. Con 92 mandati aperti e 29 in scadenza entro gennaio non servono mandati nuovi: conviene chiudere o ridurre quelli già risolti, a partire da M089 e dalla parte paesaggistica di M003, e rispettare l'ordine di M097, con le notifiche prima delle tabelle di concordanza complete.",
+   "evidenze": [
+    {
+     "fonte": "governo/mandati.csv (16/12/2026)",
+     "dato": "92 mandati aperti e 17 chiusi; scadenza 31/12/2026 per M003, M007, M089, M096, M099 e M100; 29 aperti con scadenza entro il 31/1/2027."
+    },
+    {
+     "fonte": "europa/infrazioni.csv (16/12/2026)",
+     "dato": "85 procedure: 45 messe in mora e 19 pareri motivati ex art. 258; alla fase dell'art. 260: 3 messe in mora, 1 ricorso (2024_0161) e 5 sentenze."
+    },
+    {
+     "fonte": "europa/scadenze.csv (16/12/2026), riga 32024L1260",
+     "dato": "Termine 23/11/2026, misure italiane notificate: 0; il d.lgs. 186/2026 risulta attuare la direttiva secondo l'esame interno dell'8 dicembre."
+    },
+    {
+     "fonte": "TFUE, art. 260 par. 3",
+     "dato": "Se lo Stato non comunica le misure di attuazione di una direttiva legislativa, la Commissione può chiedere somma forfettaria o penalità nel ricorso per inadempimento."
+    },
+    {
+     "fonte": "Costituzione, art. 77",
+     "dato": "Decreto-legge ammesso in casi straordinari di necessità e urgenza, con conversione entro sessanta giorni."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto i testi del d.lgs. 186/2026 e della direttiva (UE) 2026/2653, che EUR-Lex oggi non mi ha restituito; l'indicazione che la proroga IVA sia facoltativa viene dal verbale del 12 dicembre. Non so se la notifica sia già partita e il registro sia in ritardo. Non conosco gli importi delle sanzioni già pagate o richieste."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "03-P2",
+   "giudizio": "condizionato",
+   "motivo": "Cambio la condizione del 7 dicembre: il parere paesaggistico obbligatorio e non vincolante nelle aree idonee è legittimo (sentenza 197/2026, letta). La scheda contiene ancora il silenzio-assenso, e il potere sostitutivo va limitato.",
+   "condizione": "Entro il 31/12/2026 sostituire l'art. 4 con il richiamo agli artt. 11-bis e 11-quater del d.lgs. 190/2024 nel testo vigente; dichiarare che l'art. 11-quater vale per gli allegati A e B; potere sostitutivo solo per inerzia della Regione; togliere il silenzio-assenso anche dalla sintesi; notificare il regime dei contratti per differenza."
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Resta un'entrata decisa per legge, conforme alla raccomandazione UE. Va corretta la data unica del 30 giugno 2027 per le agevolazioni fondate sul Reg. 651/2014: per i regimi fiscali e regionali la copertura transitoria arriva al 31 dicembre 2027.",
+   "condizione": "Nella tabella M035 distinguere regimi fiscali e regionali (31/12/2027) dagli altri (30/6/2027), con la durata già comunicata di ciascuno; criteri e calendario nella delega (art. 76 Cost., sentenza 192/2024); diritti maturati salvi; nessuna spesa prima della riconciliazione M011."
+  },
+  {
+   "proposta": "03-P1",
+   "giudizio": "condizionato",
+   "motivo": "La riduzione dei sussidi dannosi crea spazio europeo. La quota per le imprese, sospesa per mancanza di base, ora può essere verificata sul nuovo regolamento di esenzione, che non la autorizza in via automatica.",
+   "condizione": "Quota settoriale limitata a investimenti di conversione riconducibili a un articolo preciso del nuovo regolamento, del regolamento agricolo o del «de minimis», altrimenti notifica; nessuna compensazione del costo corrente del carburante senza base verificata; bonus nei limiti del gettito accertato."
+  },
+  {
+   "proposta": "02-C10",
+   "giudizio": "condizionato",
+   "motivo": "Il pilota è spesa a termine e può partire con una base europea certa dal 1° gennaio 2027. La decisione del 12 dicembre lo scriveva nel «de minimis» solo in attesa del nuovo regolamento.",
+   "condizione": "Norma primaria con criteri di scelta delle Regioni, metodo di assegnazione, durata e data di fine; scelta espressa tra «de minimis» e nuovo regolamento dopo lettura della definizione di lavoratore svantaggiato; registrazione nel Registro nazionale degli aiuti; copertura 2027 certificata."
+  },
+  {
+   "proposta": "05-C4",
+   "giudizio": "condizionato",
+   "motivo": "La ESSENZIALE è conforme e l'ordine interno, prima le borse, rispetta l'art. 34 Cost. Salire alla PIENA aggiungerebbe spesa permanente senza copertura certificata.",
+   "condizione": "Borse a copertura piena nello stesso atto, al netto dei fondi della L. 199/2025 da verificare; ITS e residenze con limite massimo; intesa sui riparti; delega o decreto previsto dal d.lgs. 68/2012 per modificare i livelli essenziali."
+  },
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "La norma sull'inversione contabile è l'unico atto della misura con scadenza al 31 dicembre 2026 e non comporta spesa. La richiesta di deroga europea riguarda solo i settori non già coperti dalla direttiva.",
+   "condizione": "Verifica della disposizione applicabile dal 1° gennaio e della direttiva 2026/2653; norma in legge di bilancio o decreto-legge con urgenza motivata; salvezza dei comportamenti in buona fede, senza sanzioni retroattive; nessun gettito come copertura; parere del Garante sull'analisi del rischio."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Confermo: la sola quota sperimentale per le Regioni aderenti è conforme. La scheda pubblica rivaluta ancora un Fondo che risulta soppresso dal 2027 (d.lgs. 147/2026, testo da verificare) e la variante piena resta incompatibile.",
+   "condizione": "Riscrittura come intervento ex art. 119, quinto comma, Cost., con criteri in legge, intesa e fine al 31/12/2029; abbonamento unico come condizione concordata; nessun uso per coprire funzioni ordinarie se manca il decreto sull'aliquota; compensazioni secondo il Reg. (CE) 1370/2007."
+  },
+  {
+   "proposta": "07-C4",
+   "giudizio": "condizionato",
+   "motivo": "Correggo il 7 dicembre: il recepimento della direttiva 2024/1260 risulta già nel d.lgs. 186/2026 e non va ripetuto qui. La misura è organizzazione e spesa; il sostegno alle aziende confiscate resta aiuto di Stato.",
+   "condizione": "Notifica entro il 31/12/2026 (M096) dopo riscontro sul testo; coordinamento espresso con il d.lgs. 186/2026; prestiti e garanzie nel «de minimis» o nel nuovo regolamento, se ne ricorrono le condizioni; somme da vendite anticipate accantonate e non usate come copertura."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.87
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "spread",
+   "condizione": "<",
+   "soglia": 125.0,
+   "periodo": "2027-01",
+   "probabilita": 0.83
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+id: parlamentari-piu-pagati
+tipo: notizia
+titolo: "I parlamentari italiani sono i più pagati d'Europa"
+tema: Politica e istituzioni
+data: "2026-12-16"
+riverifica: "2027-03-16"
+giudizio: in_parte
+in_breve: >-
+  Sul solo stipendio lordo oggi non è vero: in un anno un deputato olandese, austriaco o tedesco prende più di un
+  deputato italiano (125.220 euro). L'Italia resta però in alto tra i sette paesi esaminati: sommando stipendio e rimborsi mensili
+  supera di poco la Germania, ma con regole diverse, e il distacco dallo stipendio medio del paese è più forte che
+  in Germania, Austria e Francia. La frase era più vicina al vero con i dati del 2009.
+fatti:
+  - testo: "Indennità lorda di un deputato italiano: 10.435 euro al mese per 12 mesi, cioè 125.220 euro l'anno; circa 5.000 euro netti al mese. Non viene adeguata dal 2006 ed è stata tagliata nel 2006, nel 2011 e nel 2012: prima dei tagli era di 12.434 euro."
+    fonte: "Camera dei deputati, trattamento economico (riletta il 16 dicembre 2026). Totale annuo: stima di GovernAI (12 mensilità)"
+    link: https://www.camera.it/deputati/trattamento-economico
+  - testo: "Un senatore ha 10.385 euro lordi al mese. Si aggiungono 3.500 euro di diaria, 1.650 di spese generali e 4.180 per l'esercizio del mandato, metà dei quali da rendicontare."
+    fonte: "Senato della Repubblica, trattamento economico (letta il 16 dicembre 2026)"
+    link: https://www.senato.it/composizione/senatori/trattamento-economico
+  - testo: "Chi ha deciso in Italia: l'Ufficio di Presidenza della Camera, non il governo. Il 17 dicembre 2025 ha prorogato fino al 31 dicembre 2028 il blocco e i tagli su indennità, diaria e rimborso. All'inizio sono intervenute anche norme dello Stato: la legge finanziaria per il 2008 sul blocco e il decreto-legge 138 del 2011 sui tagli. La pagina della Camera sui compensi indica ancora il 2026 come scadenza."
+    fonte: "Camera dei deputati, Bollettino degli organi collegiali n. 27, Ufficio di Presidenza del 17 dicembre 2025, allegato 1"
+    link: https://documenti.camera.it/leg19/boc/pdf/0027/leg.19.boc.0027.pdf
+  - testo: "Senza la proroga, la spesa per i deputati sarebbe salita di 30,7 milioni di euro nel 2028."
+    fonte: "Camera dei deputati, progetto di bilancio per il 2026, Doc. VIII n. 8 (deliberazione n. 154 del 17 dicembre 2025)"
+    link: https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/IndiceETesti/008/008/INTERO.pdf
+  - testo: "Indennità lorda di un deputato tedesco: 11.833 euro al mese, senza mensilità aggiuntive, cioè circa 142.000 euro l'anno. Si aggiunge un rimborso forfettario non tassato di 5.467 euro al mese."
+    fonte: "Bundestag, pagina in tedesco sui compensi (stato: luglio 2026). Totale annuo: stima di GovernAI (12 mensilità)"
+    link: https://www.bundestag.de/abgeordnete/mdb_diaeten/mdb_diaeten-214848
+  - testo: "L'importo tedesco è lo stesso del luglio 2025. Doveva salire del 4,2%, a 12.330 euro, dal 1° luglio 2026: il 10 luglio 2026 il Bundestag ha deciso all'unanimità di rinunciare all'aumento di quest'anno. Il prossimo adeguamento è previsto per il 1° luglio 2027."
+    fonte: "Bundestag, «Bundestag beschließt Verzicht auf die diesjährige Erhöhung der Diäten», 10 luglio 2026"
+    link: https://www.bundestag.de/dokumente/textarchiv/2026/kw28-de-abgeordnetengesetz-1192574
+  - testo: "Un deputato austriaco ha 10.351 euro lordi al mese, importo fermo dal gennaio 2024. La legge prevede però 14 mensilità: sono circa 144.900 euro l'anno. Dal 1° gennaio 2027 l'importo salirà dell'1%."
+    fonte: "Parlamento austriaco, pagina sui compensi; per le 14 mensilità e l'aumento del 2027, legge federale sui compensi (Bundesbezügegesetz), modificata dal BGBl. I n. 72/2026, nella banca dati RIS. Totale annuo: stima di GovernAI"
+    link: https://www.parlament.gv.at/verstehen/nationalrat/abgeordnete/bezuege
+  - testo: "Un deputato olandese ha 10.408 euro lordi al mese dal 1° luglio 2026, più l'8% per le ferie e l'8,3% di fine anno: circa 145.200 euro in un anno intero."
+    fonte: "Legge olandese sul compenso dei deputati (Wet schadeloosstelling leden Tweede Kamer), articoli 2 e 2b. Totale annuo: stima di GovernAI, con le due percentuali calcolate sui 12 mesi di compenso"
+    link: https://wetten.overheid.nl/BWBR0004939
+  - testo: "Altri paesi stanno sotto l'Italia sul lordo. In Irlanda un deputato ha 119.467 euro l'anno dal 1° giugno 2026. In Francia un deputato ha 7.637 euro lordi al mese, più 7.238 per il funzionamento. In Spagna ha 3.367 euro, più 2.163 per le spese (1.032 per chi è eletto a Madrid)."
+    fonte: "Assemblée nationale, situation matérielle du député (gennaio 2026); Congreso de los Diputados, régimen económico (2026); Oireachtas, Salaries (giugno 2026)"
+    link: https://www.assemblee-nationale.fr/dyn/synthese/deputes-groupes-parlementaires/la-situation-materielle-du-depute
+  - testo: "In Italia ogni deputato riceve anche la diaria (3.503 euro al mese, ridotta per le assenze) e il rimborso per le spese del mandato (3.690 euro al mese), con cui può pagare fino a tre collaboratori."
+    fonte: "Camera dei deputati, trattamento economico"
+    link: https://www.camera.it/deputati/trattamento-economico
+  - testo: "Sommando indennità e rimborsi mensili si arriva a 17.628 euro per un deputato italiano, 17.301 per un tedesco e 14.875 per un francese. La somma è indicativa: in Germania e in Francia i collaboratori si pagano con fondi a parte, e mancano viaggi e telefono."
+    fonte: "Calcolo di GovernAI sui dati di Camera, Bundestag e Assemblée nationale"
+    link: https://www.camera.it/deputati/trattamento-economico
+    tipo: stima
+  - testo: "L'indennità lorda annua vale circa 3,7 volte lo stipendio medio in Italia (34.213 euro nel 2025), 2,5 volte in Germania (56.360), 2,4 in Austria (60.727) e 2,0 in Francia (44.734)."
+    fonte: "Calcolo di GovernAI: compensi dei Parlamenti nel 2026 divisi per lo stipendio medio a tempo pieno 2025 di Eurostat (serie nama_10_fte, aggiornata il 6 novembre 2026)"
+    link: https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table
+    tipo: stima
+  - testo: "La cifra più condivisa, circa 144.000 euro l'anno, viene da uno studio per il Parlamento europeo del 2020 con dati del 2009: 12.017 euro al mese per l'Italia contro 7.668 per la Germania. Lo studio non chiarisce che cosa comprenda la cifra."
+    fonte: "Parlamento europeo, Policy Department per la commissione CONT, «MEPs' Pension Rights before and after the Members' Statute in 2009», novembre 2020, p. 46 (144.000 euro), p. 100 (Germania) e p. 120 (Italia)"
+    link: https://st.ilfattoquotidiano.it/wp-content/uploads/2020/11/10/Study-MEP-pensions_EN.pdf
+  - testo: "Dal 2022 i parlamentari eletti sono 600 invece di 945."
+    fonte: "Legge costituzionale 1/2020, confermata dal referendum del 2020 (Gazzetta Ufficiale n. 261 del 21 ottobre 2020)"
+    link: https://www.gazzettaufficiale.it/eli/id/2020/10/21/20G00151/sg
+manca:
+  - "Quante mensilità: 10.351 euro in Austria sembrano meno di 10.435 in Italia, ma là si pagano 14 volte l'anno e qui 12."
+  - "Lordo o netto, stipendio o rimborsi: in Germania e in Francia i collaboratori hanno fondi a parte, in Italia il deputato li paga con il rimborso. Tasse e contributi cambiano da paese a paese."
+  - "Il periodo: da allora l'Italia ha congelato e tagliato, altri paesi hanno adeguato agli stipendi. Anche altrove ci sono stati blocchi: in Austria dal 2025, in Germania nel 2026."
+  - "Il confronto con lo stipendio medio e con il costo della vita, che cambia molto la classifica."
+  - "Una classifica completa: qui ci sono sette paesi, non tutta l'Europa. Bastano per dire che sul lordo l'Italia non è prima, non per dire in che posto è."
+punti_di_vista:
+  - chi: Di mercato, meritocratico
+    testo: "Un compenso alto attira persone capaci e riduce la tentazione della corruzione. Meglio legare una parte alla presenza e al lavoro svolto e rendere trasparente ogni voce."
+  - chi: Sociale, egualitario
+    testo: "Chi rappresenta i cittadini non dovrebbe guadagnare molte volte il salario medio: indennità agganciata a un multiplo fisso dello stipendio medio e tasse anche sui rimborsi non documentati."
+  - chi: Istituzionale
+    testo: "Il problema è la trasparenza più del livello: un'autorità indipendente, come quella britannica, che fissi compensi e rimborsi e tolga al Parlamento la decisione sui propri stipendi."
+valori: [FID, CIT, EQU]
+domande:
+  - "Conta di più il compenso in euro o il rapporto con lo stipendio medio di chi vota?"
+  - "Chi dovrebbe decidere quanto guadagna un parlamentare?"
+da_verificare:
+  - "Senato: la pagina ufficiale non dice fino a quando valgono blocco e riduzioni; la proroga al 2028 che abbiamo letto riguarda la Camera."
+  - "Altri paesi europei, per esempio Belgio e Lussemburgo: importi attuali non trovati su fonti primarie. Nei Paesi Bassi manca anche il confronto con lo stipendio medio."
+  - "Studio del 2020 letto da una copia integrale, non dal sito del Parlamento europeo."
+fonti:
+  - [https://www.bundestag.de/abgeordnete/mdb_diaeten/mdb_diaeten-214848, "Bundestag, compensi dei deputati (in tedesco, aggiornata)"]
+  - [https://www.bundestag.de/en/members/remuneration, "Bundestag, compensi dei deputati (in inglese: riporta ancora il rimborso vecchio, 4.725 euro)"]
+  - [https://www.bundestag.de/abgeordnete/mdb_diaeten/1334d-260806, "Bundestag, fondi per i collaboratori (in tedesco, 1° maggio 2026)"]
+  - [https://www.congreso.es/es/cem/regecodip, "Congreso de los Diputados, régimen económico (2026)"]
+  - [https://www.oireachtas.ie/en/members/salaries-and-allowances/salaries, "Parlamento irlandese, compensi (dal 1° giugno 2026)"]
+  - ["https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001475", "Austria, legge federale sui compensi (Bundesbezügegesetz)"]
+  - [https://www.ris.bka.gv.at/eli/bgbl/I/2026/72, "Austria, gazzetta ufficiale BGBl. I n. 72/2026 (29 luglio 2026)"]
+  - [https://zoek.officielebekendmakingen.nl/stcrt-2026-23463.html, "Paesi Bassi, Staatscourant 2026 n. 23463 (aumento dal 1° luglio 2026)"]
+  - [https://pagellapolitica.it/articoli/stipendi-parlamentari-italia-europa, "Pagella Politica, stipendi dei parlamentari in Europa (2023)"]
+  - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo1.md, "La nostra ricerca completa"]
+correzioni:
+  - "7 dic 2026: compensi verificati sui siti di Camera, Assemblée nationale e Congreso (Spagna: 3.367 euro, non 3.100); trovato lo studio del 2020 da cui viene la cifra di 144.000 euro."
+  - "16 dic 2026: riaperte le fonti; gli importi non cambiano. Corretta la scadenza del blocco italiano alla Camera: 31 dicembre 2028, non 2026. Precisato che l'indennità non è solo ferma dal 2006, è stata anche tagliata nel 2011 e nel 2012. Aggiunti la rinuncia tedesca all'aumento 2026, il Senato, l'Austria, i Paesi Bassi, l'Irlanda, la somma con i rimborsi e il rapporto con lo stipendio medio. Per il rimborso tedesco ora si cita la pagina in tedesco, perché quella in inglese non è aggiornata. Corretto il link alla legge costituzionale 1/2020, che non apriva l'atto. Giudizio invariato."
+
+# solo nella bozza
+motivo: "Fonte cambiata: la sentinella segnala la pagina in inglese del Bundestag. È cambiata solo la pagina: rispetto alla copia archiviata del 28 ottobre 2026 sono diverse le voci dei menu e la data di stampa, non il testo sui compensi (11.833,47 euro). La stessa pagina contiene però due importi vecchi (11.227,20 euro e un rimborso di 4.725,48 euro), mentre quella in tedesco, stato luglio 2026, dà 11.833,47 e 5.467,27. Alla riapertura sono emerse due novità non legate alla segnalazione: la rinuncia del Bundestag all'aumento 2026 (10 luglio 2026) e la proroga del blocco alla Camera fino al 2028 (17 dicembre 2025), che correggono o completano la scheda."
+controllo:
+  esito: concorda_con_correzioni
+  note: >-
+    Secondo controllo del 16 dicembre 2026. Aperte tutte le fonti citate; Senato, legge olandese e Congreso lette con
+    il browser, i dati Eurostat dall'interfaccia ufficiale della serie nama_10_fte (aggiornata il 6 novembre 2026).
+    Rifatti somme, mensilità e rapporti con lo stipendio medio: tornano, tranne il totale olandese.
+    Correzioni fatte.
+    (1) Paesi Bassi: la gratifica di fine anno dell'8,3% è nella stessa legge già citata, articolo 2b, quindi è fonte
+    primaria. Il totale annuo passa da 134.900 a circa 145.200 euro (10.407,54 x 12, più 8% e 8,3%); tolta la voce da
+    «da verificare».
+    (2) Legge costituzionale 1/2020: il link (codice 20A05727) apre una pagina della Gazzetta senza l'atto; messo quello
+    giusto (20G00151). Lo stesso link sbagliato è nella scheda pubblicata, che non ho toccato.
+    (3) Studio del 2020: i 7.668 euro della Germania sono a p. 100 e i 12.017 dell'Italia a p. 120, non a p. 99 e 119,
+    dove iniziano le tabelle; p. 46 è giusta.
+    (4) Austria: l'aumento dell'1% dal 2027 è già nel testo consolidato della legge (articolo 21, comma 24) dopo il
+    BGBl. I n. 72/2026 del 29 luglio 2026; spostato da «da verificare» ai fatti, con la fonte.
+    (5) Chi ha deciso in Italia: aggiunto che sul blocco e sui tagli sono intervenute anche la legge finanziaria per il
+    2008 e il decreto-legge 138/2011, citati nello stesso allegato 1 della Camera.
+    (6) I totali annui sono ora segnati come stima nella fonte, anche per Italia e Germania.
+    (7) In breve: precisato che l'Italia è in alto «tra i sette paesi esaminati» e che i dati vecchi sono del 2009;
+    «parlamentari eletti» perché 600 e 945 non contano i senatori a vita.
+    Giudizio: «in parte» segue dai fatti. Sullo stipendio lordo annuo Paesi Bassi, Austria e Germania superano l'Italia;
+    l'Italia è prima solo nella somma con i rimborsi, calcolata per tre paesi e dichiarata non omogenea, e nel rapporto
+    con lo stipendio medio, calcolato per quattro. Tono neutro; nessuna frase copiata oltre 15 parole.
+    Limiti: il rapporto divide compensi del 2026 per stipendi del 2025, come dichiarato.
+    I fondi per i collaboratori, fuori dalla somma, sono molto più alti del margine tra Italia e Germania: 27.396 euro
+    al mese in Germania (pagina del Bundestag, aggiunta alle fonti) e 11.463 in Francia. Non ho rifatto il confronto
+    con la copia archiviata del 28 ottobre 2026 citata nel motivo; gli importi vecchi e nuovi delle due pagine del
+    Bundestag invece corrispondono.

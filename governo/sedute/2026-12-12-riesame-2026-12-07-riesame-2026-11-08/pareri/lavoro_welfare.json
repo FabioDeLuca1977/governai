@@ -1,0 +1,206 @@
+{
+  "esperto": "lavoro_welfare",
+  "sintesi": "Risposta alla domanda: per la mia materia il rientro dell'allerta sullo spread non cambia nessuna decisione, perché il livello resta alto (120,4 punti base) e nessuna copertura è certificata. Cambia invece la lettura del mercato del lavoro, e correggo il mio parere del 7 dicembre, scritto senza aver letto le note ISTAT: tra maggio e ottobre i disoccupati sono aumentati di 218 mila, ma gli occupati sono quasi fermi (-16 mila) e gli inattivi sono scesi di 244 mila. Nel saldo, quindi, l'aumento della disoccupazione viene soprattutto da persone che prima non cercavano lavoro, non da posti persi. Fanno eccezione i giovani di 15-24 anni, che in un anno perdono 51 mila occupati; l'aumento più grande dei disoccupati è però tra i 25-34enni (+91 mila) e tra le donne (+118 mila). Correggo anche due cifre sull'inflazione: la rivalutazione delle pensioni del 2027 risulta del 3,2%, non del 5,6%, e la perdita media dell'Assegno di inclusione nel 2026 è di circa 21 euro al mese (38 è la perdita misurata a novembre sui dodici mesi). Confermo le varianti in vigore; la domanda di servizi per l'impiego cresce e rende più costoso il rinvio di 02-C9, che resta però senza copertura.",
+  "pareri": [
+    {
+      "tema": "Disoccupazione in aumento: soprattutto più persone che cercano, non meno posti (correzione del parere del 7 dicembre)",
+      "parere": "Il 7 dicembre avevo scritto che il peggioramento del mercato del lavoro era reale e che non conoscevo la scomposizione tra meno occupati e più persone in cerca. I dati ISTAT la danno. Da maggio a ottobre 2026: disoccupati +218 mila, occupati -16 mila, inattivi di 15-64 anni -244 mila. In dodici mesi: disoccupati +207 mila, occupati +152 mila, inattivi -400 mila. I dati di flusso vanno nella stessa direzione: i passaggi verso la disoccupazione crescono soprattutto dall'inattività (+2,3 punti) e poco dall'occupazione (+0,2). Parlare di perdita generale di posti sarebbe quindi sbagliato. Non è però una buona notizia senza riserve: l'occupazione non cresce più da giugno, calano i contratti a termine e il tasso di posti vacanti (1,5%, -0,3 punti), e gli scoraggiati tornano ad aumentare dopo dodici trimestri (+57 mila). Chi si è messo a cercare, in gran parte, non ha ancora trovato. Sull'affidabilità: l'errore campionario sul tasso totale è di circa 0,3 punti in più o in meno, quindi il +0,1 di un mese non è informativo, mentre l'aumento di 0,7-0,8 punti in un anno è confermato dal dato trimestrale. Il salto di giugno, che sospettavo dovuto a una revisione, non risulta tale: ISTAT pubblica revisioni minime. Non attribuisco l'aumento della ricerca a una causa; la perdita di reddito reale delle famiglie è un'ipotesi compatibile, non una prova.",
+      "evidenze": [
+        {
+          "fonte": "ISTAT, Occupati e disoccupati, dati provvisori ottobre 2026, 2 dicembre 2026, prospetto 7",
+          "dato": "Maggio 2026: 24.330 mila occupati, 1.455 mila disoccupati, 12.271 mila inattivi; ottobre 2026: 24.314, 1.673 e 12.027 mila (differenze calcolate dall'esperto)"
+        },
+        {
+          "fonte": "ISTAT, Occupati e disoccupati, dati provvisori ottobre 2026, 2 dicembre 2026, prospetto 1",
+          "dato": "Su ottobre 2025: occupati +152 mila (+0,6%), disoccupati +207 mila (+14,1%), inattivi 15-64 anni -400 mila (-3,2%)"
+        },
+        {
+          "fonte": "ISTAT, Occupati e disoccupati, dati provvisori ottobre 2026, 2 dicembre 2026, nota metodologica",
+          "dato": "Intervallo di confidenza al 95% del tasso di disoccupazione non destagionalizzato: 6,64% ± 0,31 punti; revisioni mensili del tasso al massimo di 0,1 punti"
+        },
+        {
+          "fonte": "ISTAT, Il mercato del lavoro, III trimestre 2026, 11 dicembre 2026",
+          "dato": "Disoccupati +18,3% in un anno, tasso 6,6% (+0,9 punti, dati grezzi); flussi verso la disoccupazione +2,3 punti dall'inattività e +0,2 dall'occupazione; scoraggiati +57 mila (+7,9%); posti vacanti 1,5% (-0,3 punti)"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Le differenze tra occupati, disoccupati e inattivi sono saldi: non seguono le singole persone. Non sappiamo perché più persone cercano lavoro (redditi reali più bassi, requisiti dei sussidi, percorsi dei centri per l'impiego, composizione per età) né se troveranno un posto nei prossimi mesi. I dati di ottobre sono provvisori; quelli di novembre escono il 7 gennaio 2027. ISTAT non pubblica errori campionari per le serie destagionalizzate."
+    },
+    {
+      "tema": "Giovani: l'allerta guarda gli under 25, ma l'aumento più grande è tra 25 e 34 anni e tra le donne",
+      "parere": "Qui il quadro è misto. Tra 15 e 24 anni il peggioramento è vero anche sui posti: in un anno 51 mila occupati in meno (-5,0%) e 29 mila disoccupati in più. Il 21,8% va però letto insieme a un'altra misura: i disoccupati sono il 4,6% di tutti i giovani di quell'età (+0,5 punti), perché quasi otto su dieci sono inattivi, in gran parte studenti. Tra 25 e 34 anni succede un'altra cosa: 91 mila disoccupati in più (+23,4%), ma anche 90 mila occupati in più e 169 mila inattivi in meno; il tasso è al 10,0% (+1,6 punti) e l'allerta del cruscotto non lo vede. Per genere, le donne hanno 118 mila disoccupate in più e 10 mila occupate in meno. Conseguenze tecniche per 02-C10 PILOTA, che copre i 18-29enni: il sorteggio va stratificato per sesso e per età (sotto e sopra i 25 anni), altrimenti il risultato mescola due situazioni diverse. Le evidenze sull'efficacia non sono cambiate: effetti positivi ma differiti, con un effetto iniziale negativo, e assunzioni che in parte ci sarebbero state comunque. ITS, competenze e dispersione (05-C4, 05-C2, 05-C1) agiscono in anni e non rispondono al dato di ottobre. Se dare precedenza agli under 25, dove calano i posti, o ai 25-34enni, che sono di più, è una scelta di valori che spetta al Consiglio.",
+      "evidenze": [
+        {
+          "fonte": "ISTAT, Occupati e disoccupati, dati provvisori ottobre 2026, 2 dicembre 2026, prospetti 4 e 5",
+          "dato": "15-24 anni: 975 mila occupati (-51 mila in un anno), 272 mila disoccupati (+29 mila), tasso 21,8% (+2,7 punti), disoccupati sulla popolazione 4,6% (+0,5), inattività 78,8%. 25-34 anni: 4.301 mila occupati (+90 mila), 478 mila disoccupati (+91 mila), tasso 10,0% (+1,6), inattivi -169 mila"
+        },
+        {
+          "fonte": "ISTAT, Occupati e disoccupati, dati provvisori ottobre 2026, 2 dicembre 2026, prospetto 1",
+          "dato": "Donne: occupate -10 mila, disoccupate +118 mila (+17,2%), inattive -164 mila in un anno; tasso di disoccupazione 7,2% (+1,0)"
+        },
+        {
+          "fonte": "ISTAT, Il mercato del lavoro, III trimestre 2026, 11 dicembre 2026, prospetto 4",
+          "dato": "Tasso di disoccupazione 25-34 anni: 10,2% (+2,2 punti), donne 11,6% (+2,9); Mezzogiorno 11,2% (+1,2), donne del Mezzogiorno 13,6% (+2,3)"
+        },
+        {
+          "fonte": "Eurostat, dati/serie/00c_disoccupazione_mensile.csv, elaborazione dell'esperto",
+          "dato": "Under 25: variazione media mensile 0,94 punti negli ultimi 36 mesi; area dell'euro 15,7% a ottobre 2026 (+0,5 in un anno)"
+        },
+        {
+          "fonte": "ANPAL, II rapporto di valutazione di Garanzia Giovani, via INAPP/ETF 2025 (dati/serie/02d_giovani_valutazioni.csv)",
+          "dato": "Occupazione dei partecipanti rispetto ai controlli: -6,7 punti a 6 mesi, +8,9 a 12, +12,3 a 18; impiego continuativo +3,4 al netto degli incentivi"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "La nota mensile che ho letto non dà l'errore campionario per classe di età: sui giovani è più ampio che sul totale. Non sappiamo quanti dei 51 mila occupati in meno siano tornati a studiare: gli inattivi della stessa età aumentano. Il dato NEET del 2026 non è disponibile; quello del 2025 (13,3%) precede il peggioramento. Non c'è ancora il calcolo della dimensione necessaria per 02-C10, e la stratificazione richiede un campione più grande."
+    },
+    {
+      "tema": "Servizi per l'impiego: più persone li cercano, senza una valutazione e senza copertura",
+      "parere": "La scomposizione della disoccupazione cambia il peso di 02-C9. Se l'aumento viene da persone che escono dall'inattività, lo strumento pertinente è l'aiuto a trovare lavoro, più degli incentivi alle imprese. La domanda di servizi cresce: si è rivolto a un centro pubblico per l'impiego il 34,8% di chi cerca lavoro, contro il 29,7% di un anno prima, su una platea più grande. In valore assoluto significa passare da circa 430 a circa 590 mila persone (mio calcolo). Intanto l'azione PNRR che finanziava GOL è chiusa dal 30 giugno 2026. La letteratura trova effetti piccoli nel primo anno e maggiori a due o tre anni: non è una risposta immediata. Con meno posti vacanti, inoltre, una parte dell'effetto può essere solo spostamento, cioè chi è aiutato trova lavoro al posto di un altro; il disegno dovrebbe misurarlo, per esempio sorteggiando anche i territori. Il motivo del rinvio, cioè fondi di coesione già impegnati per intero, resta valido e non lo contesto. Segnalo che il costo dell'attesa è più alto di quanto risultava il 7 dicembre e che l'analisi INPS-INAPP del mandato M088, senza spesa nuova, è la parte che non conviene far slittare.",
+      "evidenze": [
+        {
+          "fonte": "ISTAT, Il mercato del lavoro, III trimestre 2026, 11 dicembre 2026",
+          "dato": "Ricorso al centro pubblico per l'impiego 34,8% dei disoccupati (+5,1 punti in un anno); agenzie private 25,6% (+5,4); disoccupati 1.704 mila (+264 mila); disoccupati da almeno 12 mesi 849 mila (49,8%)"
+        },
+        {
+          "fonte": "Elaborazione dell'esperto sugli stessi dati",
+          "dato": "34,8% di 1.704 mila = circa 590 mila; 29,7% di 1.440 mila = circa 430 mila"
+        },
+        {
+          "fonte": "Scheda 02-C9 (Ministero del lavoro e INAPP, note di monitoraggio; cifre da riscontrare sull'originale)",
+          "dato": "GOL: 3.076.507 beneficiari rendicontati al 31/12/2025; azione PNRR chiusa il 30/6/2026"
+        },
+        {
+          "fonte": "Card, Kluve e Weber, What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations, Journal of the European Economic Association, 2018 (citato a memoria)",
+          "dato": "Effetti medi vicini a zero nel breve periodo, più positivi a 2-3 anni e nelle fasi di alta disoccupazione; stime puntuali da verificare sul testo"
+        },
+        {
+          "fonte": "Crépon e altri, Do Labor Market Policies Have Displacement Effects?, Quarterly Journal of Economics, 2013 (citato a memoria)",
+          "dato": "Esperimento francese su giovani diplomati e laureati: una parte dei benefici per chi è assistito è a scapito di chi non lo è, soprattutto con mercato del lavoro debole; da verificare sul testo"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Rivolgersi a un centro per l'impiego non significa ricevere un servizio utile: non ho dati sui tempi e sulla qualità della presa in carico dopo la fine di GOL. Non so se la manovra 2027 o i programmi del Fondo sociale europeo plus finanzino già una prosecuzione. Non esiste, che io sappia, una valutazione con gruppo di confronto di GOL; l'analisi di M088 sarà descrittiva."
+    },
+    {
+      "tema": "Salari e sostegni ai più poveri: quanto pesa davvero l'inflazione (02-C1, 02-C4)",
+      "parere": "Tre aggiornamenti. Primo: ora c'è il dato che mancava sulle retribuzioni di fatto. Nel terzo trimestre crescono del 2,5% in un anno, come quelle contrattuali, contro prezzi in aumento in media del 3,4% nello stesso trimestre: i premi e gli straordinari non hanno compensato. A ottobre, se le retribuzioni contrattuali fossero rimaste ferme a settembre, il loro valore reale sarebbe circa l'11% sotto gennaio 2021 (calcolo dell'esperto, non dato ISTAT). Secondo: l'inflazione è quasi tutta energia (+32,4%; di fondo 1,8%). Se i rinnovi seguono, come nella prassi, un indice che esclude l'energia importata, questa perdita non sarà recuperata dai contratti. La soglia di 02-C1 riguarda circa 160 mila persone e non la recupera nemmeno lei: resta una misura contro i minimi troppo bassi, non contro il carovita. Terzo: correggo la cifra sull'Assegno di inclusione ripresa nel verbale del 7 dicembre. I 38 euro al mese sono la perdita di novembre sui dodici mesi; sulla media gennaio-novembre (3,1%) sono circa 21. È in ogni caso una stima prudente, perché le famiglie povere spendono una quota maggiore in energia e alimentari. Resta una differenza di trattamento: pensioni e Assegno unico si adeguano ai prezzi per legge, mentre per l'Assegno di inclusione non risulta un adeguamento automatico. Se correggerla, e con quali risorse, è una scelta di valori che oggi non ha né proposta né copertura nel programma.",
+      "evidenze": [
+        {
+          "fonte": "ISTAT, Il mercato del lavoro, III trimestre 2026, 11 dicembre 2026, prospetto 1",
+          "dato": "Retribuzioni di fatto per unità di lavoro, industria e servizi: +2,5% in un anno, +0,5% sul trimestre; costo del lavoro +2,8%"
+        },
+        {
+          "fonte": "Eurostat, HICP Italia (dati/serie/00c_inflazione_annua.csv e 02_hicp_it.csv)",
+          "dato": "Luglio 2,9%, agosto 3,2%, settembre 4,2%; media gennaio-novembre 2026 3,1%; indice 130,3 a settembre e 132,0 a ottobre (2015=100)"
+        },
+        {
+          "fonte": "ISTAT, Prezzi al consumo, dati provvisori novembre 2026, 30 novembre 2026 (da sintesi di ricerca, da riscontrare sul comunicato)",
+          "dato": "Energetici +32,4% in un anno; inflazione di fondo 1,8%; inflazione acquisita per il 2026 3,3%"
+        },
+        {
+          "fonte": "Elaborazione GovernAI su ISTAT ed Eurostat (dati/serie/02_retribuzioni_contrattuali_reali.csv)",
+          "dato": "Retribuzioni contrattuali orarie reali -10,2% a settembre 2026 su gennaio 2021"
+        },
+        {
+          "fonte": "INPS, Osservatorio ADI-SFL, luglio 2026 (dossier area 02)",
+          "dato": "690 mila nuclei a giugno 2026, importo medio 672 euro al mese"
+        },
+        {
+          "fonte": "Stampa specializzata, novembre-dicembre 2026 (Investireoggi e altre guide; fonte secondaria, da verificare sulla norma)",
+          "dato": "Nessuna rivalutazione automatica prevista per importi e soglie dell'Assegno di inclusione nel 2027; per l'Assegno unico la prevede il d.lgs. 230/2021"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Manca il dato sulle retribuzioni contrattuali di ottobre-dicembre. Non so quanto durerà il rincaro dell'energia: se rientra, una parte della perdita si riassorbe da sola. La quantificazione INPS sulla perdita di valore dell'Assegno di inclusione (mandato M065) non è consegnata. Non ho un indice dei prezzi aggiornato per le famiglie povere. Non sappiamo quanti dipendenti siano pagati sotto il contratto di riferimento dopo il DL 62/2026. Sugli effetti occupazionali dei minimi la letteratura è divisa: prevalgono stime piccole o non significative, ma in fasi di crescita."
+    },
+    {
+      "tema": "Pensioni: la rivalutazione 2027 risulta del 3,2%, e la clausola di 02-C8 va riscritta",
+      "parere": "Il 7 dicembre avevo scritto che il correttore di 02-C8 supera la prova dell'inflazione di oggi, perché negli anni con inflazione oltre il 4% la quota più alta è rivalutata almeno al 75%. È da correggere. La rivalutazione non usa il 5,6% di novembre, ma la media annua di un altro indice (famiglie di operai e impiegati, senza tabacchi): per il 2027 il tasso provvisorio risulta del 3,2%. Con quell'indice la clausola del 4% non scatterebbe, nonostante i prezzi di fine anno. La scheda dice solo «inflazione»: va scritto quale indice e quale periodo. Si riduce anche la perdita che avevo indicato per una rivalutazione al 50%: circa 1,6 punti, non 2,8, sempre permanente. Secondo punto: la manovra in esame riduce già la rivalutazione 2027 sopra quattro volte il minimo, con percentuali che oltre sei volte scendono al 47, 37 e 32% e, secondo le fonti, si applicano all'intero assegno. È un intervento più severo del correttore, che non scende sotto il 50% e tocca solo la parte eccedente. Tenere il correttore fuori dal testo fino alla relazione INPS, come deciso il 12 dicembre, è quindi la scelta corretta. L'aggancio all'aspettativa di vita resta invece giustificato dalle proiezioni e non dipende dall'inflazione. Quanto chiedere alle pensioni alte è una scelta di valori.",
+      "evidenze": [
+        {
+          "fonte": "ItaliaOggi, 26 novembre 2026, sul decreto interministeriale del 13 novembre 2026, G.U. n. 274/2026 (fonte secondaria; testo del decreto da verificare)",
+          "dato": "Rivalutazione provvisoria 2027: 3,2%; per il 2026 confermato 1,4%, senza conguaglio"
+        },
+        {
+          "fonte": "GovernAI, costituzione/esami/AC3174_manovra_2027.md, art. 55 del ddl di bilancio 2027",
+          "dato": "Rivalutazione 2027: 100% fino a 4 volte il minimo, poi 85, 53, 47, 37 e 32%"
+        },
+        {
+          "fonte": "UPB, audizione sul ddl di bilancio 2027, novembre 2026 (da sintesi di stampa; memoria originale da verificare)",
+          "dato": "Il ritorno alla rivalutazione per fasce riduce in modo permanente il valore delle prestazioni interessate"
+        },
+        {
+          "fonte": "Scheda 02-C8, art. 3 (programma/schede/02_lavoro.md)",
+          "dato": "Quota oltre 6 volte il minimo al 50%, al 75% se l'inflazione supera il 4%; l'indice non è indicato"
+        },
+        {
+          "fonte": "RGS, Le tendenze di medio-lungo periodo del sistema pensionistico e socio-sanitario, luglio 2026 (dossier area 02)",
+          "dato": "Spesa pensionistica 15,2% del PIL nel 2025; picco 17,1%, che salirebbe al 18,0% senza aggancio all'aspettativa di vita"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "La manovra è ancora in esame: le fasce dell'art. 55 possono cambiare. Il tasso del 3,2% è provvisorio e l'ho letto su fonti di stampa. Se i prezzi restano alti, l'effetto pieno arriverà con la rivalutazione del 2028: non ho una stima della Ragioneria (mandati M012 e M056 non consegnati). Manca la relazione INPS sulla perdita cumulata dei raffreddamenti dal 2023."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "02-C10",
+      "giudizio": "favorevole",
+      "motivo": "Giudizio riferito alla sola PILOTA in vigore. Tra i 15-24enni calano anche gli occupati (-51 mila in un anno), quindi il bersaglio è giusto, e le condizioni di valutazione decise il 12 dicembre sono quelle che servono. Suggerisco di stratificare il sorteggio per sesso e per età, sotto e sopra i 25 anni. Non abbasserà il tasso nazionale e oggi può spendere zero: se la spesa slitta al 2028 il disegno va comunque completato."
+    },
+    {
+      "proposta": "02-C9",
+      "giudizio": "condizionato",
+      "motivo": "Le ragioni di merito si rafforzano: l'aumento dei disoccupati viene soprattutto dall'inattività e più persone si rivolgono ai centri per l'impiego (34,8%, +5,1 punti), mentre GOL è chiuso e non valutato. L'ostacolo resta la copertura, non il merito.",
+      "condizione": "Solo PILOTA (0,03 mld a termine) e solo se la tabella del mandato M067 mostra risorse riprogrammabili con l'assenso delle Regioni; disegno che misuri anche lo spostamento tra assistiti e non assistiti; tra i gruppi, donne e persone di 25-34 anni in uscita dall'inattività; fino ad allora, analisi del mandato M088 nei tempi previsti."
+    },
+    {
+      "proposta": "02-C1",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE in vigore. Retribuzioni di fatto a +2,5% contro prezzi al 3,4% nel terzo trimestre confermano la perdita di potere d'acquisto, ma la misura agisce sui minimi più bassi (circa 160 mila persone) e non recupera un'inflazione fatta quasi tutta di energia. Con occupazione ferma, applicare la soglia solo dove manca un contratto adeguato limita il rischio per le micro-imprese.",
+      "condizione": "Testo scritto come modifica del DL 62/2026 e costo ricalcolato al netto di quanto già finanziato (mandato M049); ispettori solo con copertura permanente certificata; non presentarla come risposta al carovita; nessun passaggio alla PIENA prima della valutazione a 36 mesi."
+    },
+    {
+      "proposta": "02-C4",
+      "giudizio": "condizionato",
+      "motivo": "Confermo la PILOTA: è il modo per avere stime su adesione ed effetti sul lavoro prima di una spesa da 1,5 mld. Le coperture maturano dal 2028, quindi nel 2027 non protegge nessuno dall'inflazione. La perdita media 2026 di chi riceve l'Assegno di inclusione è di circa 21 euro al mese, non 38.",
+      "condizione": "Soglie e importi in termini reali, con l'indice indicato nel testo e, se possibile, lo stesso usato per l'Assegno unico; calcolo della dimensione necessaria prima dell'avvio; secondo braccio solo se il campione basta; quantificazione INPS del mandato M065 sia sulla media annua sia a fine anno."
+    },
+    {
+      "proposta": "02-C8",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE per la parte sull'aggancio protetto, giustificata dalle proiezioni (picco al 17,1% del PIL, 18,0% senza aggancio). Correggo il giudizio sul correttore: la clausola oltre il 4% non indica l'indice e, con il 3,2% usato per la rivalutazione 2027, non scatterebbe; inoltre si aggiungerebbe nel tempo a un raffreddamento già previsto dalla manovra.",
+      "condizione": "Correttore fuori dal testo fino alla relazione INPS sulla perdita cumulata e all'esito del mandato M058; se rientra, indicare l'indice e il periodo della clausola, chi certifica che lo scarto non è ciclico e un intervallo minimo dopo altri raffreddamenti sulle stesse pensioni."
+    },
+    {
+      "proposta": "02-C2",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE. I dati nuovi rafforzano il legame con il lavoro: gli inattivi per motivi familiari calano di 260 mila in un anno, ma le disoccupate aumentano di 118 mila e le occupate no. Più donne cercano lavoro e i servizi per l'infanzia sono una delle condizioni per trovarlo e tenerlo. La quota aggiuntiva oggi può spendere zero; crescono solo i fondi già in legge.",
+      "condizione": "Nel 2027 misurare i posti davvero attivati con i fondi già in legge, ambito per ambito (mandati M016 e M058); quota aggiuntiva solo per posti in più e nei limiti certificati; valutare l'effetto sulle lavoratrici con reddito tra 32.000 e 40.000 euro che perdono il bonus usato come copertura."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "disoccupazione",
+      "condizione": ">",
+      "soglia": 6.1,
+      "periodo": "2027-02",
+      "probabilita": 0.75
+    },
+    {
+      "indicatore": "disoccupazione_giovani",
+      "condizione": ">",
+      "soglia": 19.5,
+      "periodo": "2027-02",
+      "probabilita": 0.78
+    },
+    {
+      "indicatore": "neet",
+      "condizione": "<",
+      "soglia": 14.0,
+      "periodo": "2026",
+      "probabilita": 0.75
+    }
+  ]
+}

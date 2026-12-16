@@ -1,0 +1,173 @@
+{
+ "area": "03",
+ "risposta_alla_domanda": "Le decisioni del 7 dicembre, come corrette il 12, reggono: per l'area 03 nessuna variante sale e nessuna scende oggi. Il motivo del riesame non tocca l'area: è rientrata la variazione mensile dello spread, non il livello (120,4 punti base a novembre, 40,2 sopra un anno fa), e la regola del Consiglio non è soddisfatta. Su questo concordo con tutti gli esperti. Restano in vigore 03-P1, 03-P2 e 03-P4 ESSENZIALE, 03-P6 e 03-P7 ZERO; restano rinviate 03-P3, 03-P5, 03-P8, 03-P9, 03-P10 e 03-P11. Rispetto alla mia posizione del 7 dicembre cambiano quattro cose. (1) Qualità dell'aria: correggo un mio errore. Avevo chiesto una delega per recepire la direttiva (UE) 2024/2881, ma la delega esisteva già (L. 91/2025, art. 12). Il decreto è uscito: d.lgs. 229/2026, Gazzetta n. 290 del 14 dicembre. L'ho letto in parte. La delega chiesta dal mandato M070 non serve più: servono la notifica del decreto e la tabella di concordanza. (2) Aiuti di Stato: il 16 dicembre la Commissione ha adottato il nuovo regolamento di esenzione, applicabile dal 1° gennaio 2027 (giurista ed esperto di affari europei). La quota imprese di 03-P1 non è più ferma per mancanza di una norma europea: resta ferma finché non si indica l'articolo che la consente. (3) Paesaggio: ritiro le condizioni che avevo posto su 03-P2. La sentenza 197/2026 ha ritenuto legittimo il parere obbligatorio e non vincolante nelle aree idonee: la scheda deve richiamare quella norma, non riscriverla. (4) Inflazione: ora sappiamo dove nasce il divario con l'area dell'euro. Secondo il macroeconomista viene tutto dall'energia, e a ottobre per oltre nove decimi da elettricità, gas e combustibili per la casa. La misura dell'area più vicina al problema è quindi 03-P6, non il dividendo climatico; 03-P2 agisce sulla causa, ma non sul 2027. L'allerta sulla disoccupazione giovanile non riguarda misure dell'area: non chiedo risorse a quel titolo. Non chiedo mandati nuovi. Chiedo di riscrivere M070 e la parte di M097 sull'aria, e di aggiungere all'elenco di M103 la direttiva (UE) 2025/1237 sullo status di protezione del lupo, che scade il 15 gennaio 2027 e che nessun mandato nomina. Che cosa non so: il gettito effettivo dei sussidi dannosi (M002), l'onere tariffario di 03-P6 (M051), le condizioni del nuovo regolamento di esenzione, se il d.lgs. 229/2026 recepisce per intero la direttiva.",
+ "situazione": "L'inflazione è al 5,6% a novembre 2026 (+4,5 punti in un anno) e nasce dall'energia: energetici a +32,7%, elettricità a +39,5% sul mercato libero e +60,2% in tutela, gas a +42,1% e +63,9%, inflazione di fondo all'1,7% (ISTAT, dati definitivi citati dal macroeconomista). Il gas quota 75-79 euro/MWh a dicembre (dato di stampa) contro i 60,1 ipotizzati dalla Banca d'Italia per il 2027, mentre la fiducia dei consumatori è a -24,9 e il PIL è fermo a +0,1%. Nessuna misura dell'area può impegnare oggi nuova spesa: le coperture certificate sono zero, il debito è al 139,9% del PIL nel secondo trimestre e nel programma del motore COESIONE_2127 è esaurito (2,00 su 2,00) e RIALLOCAZIONE supera la capienza (5,93 contro 3,42 mld). Restano i problemi strutturali: 7,19 GW di nuove rinnovabili nel 2025 contro circa 9 necessari all'anno (Terna), 94,5% dei comuni a rischio di dissesto (ISPRA), 22,38 mld di sussidi dannosi nel 2025 (Catalogo MASE). Per questo confermo senza modifiche 03-P4 ESSENZIALE, con le condizioni decise il 12 dicembre: parte subito solo ciò che non costa, cioè il divieto di costruire nelle aree a pericolosità elevata e molto elevata. Confermo anche 03-P7 ZERO. Sugli obblighi europei tutte le direttive critiche dell'area hanno un mandato, ma nessun mandato dell'area risulta chiuso con una consegna; M003 scade il 31 dicembre. Due leggi recenti vanno inserite nelle consegne: il d.lgs. 229/2026 sull'aria e, per la direttiva 2019/904 sulla plastica (M037), il DL 177/2026 convertito dalla L. 221/2026, che modifica il d.lgs. 196/2021 sul contenuto riciclato delle bottiglie; se risponda alla contestazione della Commissione è da verificare.",
+ "richieste": [
+  {
+   "azione": "modificare",
+   "proposta": "03-P6",
+   "variante": "ZERO",
+   "motivazione": "Confermo la ZERO (0,045 mld, di cui 0,04 sulle tariffe) e non chiedo la ESSENZIALE del motore (0,17 mld): sarebbe spesa permanente senza copertura certificata. Il macroeconomista dà parere favorevole proprio alla ZERO. I dati nuovi la rafforzano: il divario di inflazione sta nelle bollette di casa e i prezzi in tutela crescono più di quelli sul mercato libero. Chiedo due precisazioni a costo zero nella stima ARERA già dovuta il 31 gennaio 2027 (M051). (a) Confrontare i livelli dei prezzi, non le variazioni: +60,2% contro +39,5% dice chi è cresciuto di più, non quanto risparmia un cliente vulnerabile passando al prezzo di gara. (b) Calcolare l'onere sulle altre bollette in due scenari, gas a 60 e a 75-79 euro/MWh, e sommarlo a quello del DL 207/2026, che copre con componenti sui prelievi elettrici il rimborso di oneri del gas alle centrali (art. 1, letto nell'archivio della Gazzetta; conversione attesa entro il 12 gennaio 2027 circa, calcolo mio). Senza la somma, due interventi pensati per ridurre le bollette potrebbero aumentarle a chi non è protetto. La parte tariffaria parte solo dopo la stima; misura ufficiale della povertà energetica e divieto di sospendere la fornitura d'inverno non la aspettano, come già deciso. Restano i limiti europei: aiuti temporanei, mirati, senza sconti generali. Carta: benessere, equità.",
+   "pre_mortem": "La stima ARERA arriva tardi o mostra un onere troppo alto per gli altri clienti, la parte tariffaria non parte e l'inverno 2026-27 passa senza un aiuto in più ai clienti vulnerabili. Resta solo il divieto di sospensione, che protegge chi è già in ritardo con i pagamenti ma non abbassa la bolletta.",
+   "effetti_altri": [
+    {
+     "area": "02",
+     "segno": "+",
+     "effetto": "Il prezzo di gara e il divieto di sospendere la fornitura d'inverno proteggono le famiglie con redditi bassi dove l'inflazione colpisce di più."
+    },
+    {
+     "area": "02",
+     "segno": "-",
+     "effetto": "2,4 milioni di famiglie in povertà energetica (9,1%, OIPE 2024) restano senza il buono unico, che è nelle varianti superiori."
+    },
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "Fino a 0,04 mld l'anno passano sulle bollette degli altri clienti, imprese comprese, e si sommano all'onere del DL 207/2026; il divieto di sospensione può aumentare i crediti non pagati dei venditori."
+    }
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "modificare",
+   "proposta": "03-P2",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la decisione del 12 dicembre (0,07 mld, oggi zero spendibile) e non chiedo la PIENA del motore. La misura è priorità dell'allerta sull'inflazione e agisce sulla causa, la dipendenza del prezzo elettrico dal gas; seguo però il macroeconomista e non conto effetti sui prezzi prima del 2029. Seguo giurista e costituzionalista sull'art. 4, che nella scheda pubblica contiene ancora il silenzio-assenso sugli atti paesaggistici. Entro il 31 dicembre (M003), dopo il controllo su Normattiva, il testo deve: (a) richiamare gli artt. 11-bis e 11-quater del d.lgs. 190/2024 senza riscriverli; (b) dichiarare che l'art. 11-quater vale per gli interventi degli allegati A e B, cioè attività libera e procedura semplificata, e non per i grandi impianti in autorizzazione unica; (c) limitare il potere sostitutivo dello Stato alla Regione che non adotta la legge, con diffida; (d) escludere i siti UNESCO dall'attività libera; (e) togliere il silenzio-assenso anche dalla sintesi. Il limite (b) va detto anche fuori dal testo: la norma non riguarda gli impianti più grandi, quindi da sola non colma la distanza tra 7,19 e 9 GW l'anno. Sulla copertura dei 60 tecnici sono esplicito. La base verificata delle consulenze è 59 milioni, ne sono ripartibili circa 15 tra più misure, e qui ne servono 50. L'esito più probabile del 31 gennaio 2027 è la discesa alla ZERO: confermo la regola automatica e non chiedo proroghe. Propongo che in quel caso si valuti se conservare l'acquisto a prezzo di costo per chi ha il bonus sociale elettrico: la scheda (art. 6, comma 2) lo dichiara senza oneri per il bilancio. Cambierebbe la definizione della variante, quindi decide il Consiglio dopo una nuova valutazione del panel. Notifica dei contratti per differenza e classificazione contabile restano in M071. Carta: sicurezza, futuro, tutela del paesaggio.",
+   "pre_mortem": "Il testo si limita a richiamare norme già in vigore, i tecnici decadono il 31 gennaio e i grandi impianti restano fermi nell'autorizzazione unica: la misura si riduce ai contratti per differenza, con rendimenti ancora oltre il 4% che alzano i prezzi d'asta.",
+   "effetti_altri": [
+    {
+     "area": "05",
+     "segno": "+",
+     "effetto": "Il parere paesaggistico resta obbligatorio e il silenzio-assenso esce dalla scheda."
+    },
+    {
+     "area": "05",
+     "segno": "-",
+     "effetto": "Senza i 60 tecnici le Soprintendenze rendono i pareri con il solo personale attuale."
+    },
+    {
+     "area": "08",
+     "segno": "+",
+     "effetto": "Potere sostitutivo entro i limiti della sentenza 197/2026: meno contenzioso con le Regioni."
+    },
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "Se i contratti per differenza fossero classificati nel conto della PA salirebbero debito e spesa netta; l'esito della verifica non è noto."
+    },
+    {
+     "area": "02",
+     "segno": "-",
+     "effetto": "Con la ZERO, se la definizione non cambia, chi ha il bonus sociale elettrico perde l'acquisto a prezzo di costo."
+    },
+    {
+     "area": "09",
+     "segno": "+",
+     "effetto": "La discesa alla ZERO libera la richiesta di 0,05 mld sulla base delle consulenze (M014)."
+    }
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "modificare",
+   "proposta": "03-P1",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la ESSENZIALE (1,2 mld a regime, oggi zero) e il calendario in due scaglioni di M108: luglio 2028 per il gasolio delle imprese e le voci fuori dalle bollette, luglio 2029 per l'IVA sul gas domestico e le voci a carico delle famiglie. Il 12 dicembre chiedevo una sola clausola di slittamento; la soluzione del Consiglio è migliore e la sostengo. Il motore indica la ZERO: resta la deroga, perché senza restituzione la riforma sposterebbe costi sui redditi bassi (linea rossa sull'equità). I dati nuovi sostengono le date. Il divario di inflazione sta nelle bollette, quindi anticipare al 2027 aggraverebbe lo shock. Il calcolo a prezzi fermi del macroeconomista porta l'inflazione al 2,4% già a settembre 2027: se regge, la clausola di slittamento non scatterà nel 2028. È un'ipotesi, non una previsione. Chiedo due correzioni al testo, entro la consegna di M108 del 31 gennaio. (a) Quota imprese (0,4 mld): resta sospesa, ma cambia il motivo. Con il nuovo regolamento di esenzione la base può esistere; l'atto deve indicare un articolo preciso, oppure il regolamento agricolo, il «de minimis» o la notifica. Solo investimenti di conversione, nessun rimborso del costo corrente del carburante. Seguo giurista ed esperto di affari europei. Serve comunque la copertura, e il bonus viene prima. (b) Una sola clausola di sospensione. La scheda (art. 4) ferma gli scaglioni se il gasolio supera una soglia per due mesi; il Consiglio ha deciso un criterio diverso, l'inflazione media di tre mesi sopra il 3%, con termini ultimi. Tenerle entrambe permetterebbe rinvii senza fine: chiedo di togliere quella della scheda. Carta: equità, responsabilità verso il futuro, fiducia.",
+   "pre_mortem": "Il gettito accertato del primo blocco risulta molto sotto gli 0,87 mld stimati al minimo: le stime sono a comportamento quasi invariato e due voci sull'IVA delle case nuove si sovrappongono in parte. Il bonus è piccolo, il secondo scaglione arriva solo al termine ultimo del 2030 e la riforma si vede prima nei rincari che nei benefici.",
+   "effetti_altri": [
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "Fino a 0,8 mld del primo blocco sono accantonati per il bonus e non vanno al deficit; il gettito del secondo blocco arriva tra il 2028 e il 2030 e va scritto così nel profilo M012."
+    },
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "Autotrasporto, pesca e agricoltura restano senza contributi alla conversione finché mancano articolo europeo e copertura; togliere la clausola sul gasolio li espone di più a un rincaro."
+    },
+    {
+     "area": "02",
+     "segno": "+",
+     "effetto": "Le famiglie con ISEE fino a 15.000 euro ricevono il bonus prima del rincaro sul gas domestico."
+    },
+    {
+     "area": "02",
+     "segno": "-",
+     "effetto": "I nuclei poco sopra 15.000 euro di ISEE pagano il rincaro senza compensazione."
+    },
+    {
+     "area": "04",
+     "segno": "-",
+     "effetto": "Le quote di altre misure sul fondo SAD, compresa 04-P3, vengono dopo il bonus e possono slittare; IVA ordinaria su parte delle case nuove."
+    },
+    {
+     "area": "07",
+     "segno": "-",
+     "effetto": "Le misure dell'area 07 che contano sul fondo SAD, come 07-C3, aspettano la stima M002."
+    }
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "rinviare",
+   "proposta": "03-P8",
+   "variante": "ZERO",
+   "motivazione": "Non chiedo l'adozione: la copertura non è certificata e la scheda torna con M074 dopo il 28 febbraio. La porto in seduta perché è cambiato un fatto. Il d.lgs. 229/2026 attua la direttiva (UE) 2024/2881. Ho letto gli articoli che contano qui: piani e tabelle di marcia delle Regioni entro due anni dal superamento (art. 16), poteri sostitutivi (art. 25), abrogazione del d.lgs. 155/2010 (art. 28), invarianza di spesa (art. 30). Seguo il costituzionalista e mi discosto dall'esperto di affari europei, che conta ancora la direttiva tra quelle a zero misure: il dato del registro è esatto, ma precede il decreto. Chiedo quattro correzioni a costo zero: (a) M070: sostituire la delega con la tabella di concordanza, stessa scadenza del 28 febbraio; (b) M097: notificare entro il 15 gennaio il d.lgs. 229/2026, non il d.lgs. 155/2010, che decade con la sua entrata in vigore (29 dicembre 2026, da verificare); (c) scheda 03-P8: togliere la delega dall'art. 2, comma 1, e metterla tra quelle con l'avviso di M099; (d) nella concordanza controllare prima il risarcimento: l'art. 24 regola solo da quando decorre la prescrizione, e va verificato se basti rispetto all'art. 28 della direttiva. Eventuali lacune si colmano con un decreto correttivo. Il recepimento non chiude le procedure sui superamenti dei limiti (2014_2147 sul PM10, 2015_2043 sul biossido di azoto, 2020_2299 sul PM2,5, 2025_2187 su Napoli-Caserta e Palermo): quelle dipendono dall'aria che si respira, non dalla norma. Lezione per la mia area: prima di chiedere un mandato di recepimento si controllano la legge di delegazione europea e la Gazzetta. Carta: benessere, fiducia, futuro.",
+   "pre_mortem": "Il decreto viene notificato ma resta senza mezzi: le Regioni devono scrivere piani e tabelle di marcia a risorse invariate, 03-P8 resta rinviata, l'aria del bacino padano non migliora abbastanza entro il 2030 e le procedure sui superamenti avanzano verso le sanzioni.",
+   "effetti_altri": [
+    {
+     "area": "08",
+     "segno": "+",
+     "effetto": "Una direttiva critica passa da zero a una misura notificata; l'area 08 riceve un atto già pronto per M097 e M103."
+    },
+    {
+     "area": "06",
+     "segno": "-",
+     "effetto": "Senza i contributi di 03-P8 per sostituire le stufe, i benefici per la salute arrivano più tardi."
+    },
+    {
+     "area": "04",
+     "segno": "-",
+     "effetto": "Regioni e Comuni hanno obblighi nuovi senza risorse dedicate, e chi viola ripetutamente certi obblighi del decreto rischia di perdere i finanziamenti ministeriali su aria e mobilità (art. 29)."
+    },
+    {
+     "area": "01",
+     "segno": "-",
+     "effetto": "Le azioni di risarcimento per danni alla salute e le procedure aperte sono passività potenziali, non quantificate."
+    }
+   ],
+   "scommessa": null
+  }
+ ],
+ "rinunce": [
+  "03-P2: rinuncio alla PIENA (0,15 mld) e accetto la discesa automatica alla ZERO il 31 gennaio 2027 se la copertura dei 60 tecnici non è certificata; non chiederò proroghe.",
+  "03-P6 e 03-P7: rinuncio alle ESSENZIALE del motore (0,17 e 0,20 mld). Se la stima ARERA mostra un onere sproporzionato sugli altri clienti, rinuncio anche alla parte tariffaria di 03-P6 (0,04 mld).",
+  "03-P1: la quota imprese (0,4 mld) cade per prima, anche se la base europea ora può esistere. Il bonus si riduce in proporzione al gettito accertato, senza integrazioni da altri fondi.",
+  "03-P4: rinuncio alla PIENA (+0,70 mld). Se coesione o spesa emergenziale certificate sono inferiori al previsto, il Fondo parte più piccolo e non cerca altre fonti.",
+  "03-P3, 03-P5, 03-P8, 03-P9, 03-P10 e 03-P11: non le chiedo in nessuna variante. Tornano alle date e alle condizioni già decise; 03-P3 solo come PILOTA e con fondi europei riprogrammati. Gli obblighi europei collegati proseguono senza spesa.",
+  "Nessun mandato nuovo: chiedo solo di correggere quelli esistenti."
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "inflazione",
+   "condizione": "<",
+   "soglia": 4.6,
+   "periodo": "2027-04",
+   "probabilita": 0.74
+  },
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "pil_trimestrale",
+   "condizione": "<",
+   "soglia": 0.3,
+   "periodo": "2026-Q4",
+   "probabilita": 0.79
+  }
+ ]
+}

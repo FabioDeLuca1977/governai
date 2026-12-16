@@ -1,0 +1,207 @@
+{
+  "esperto": "europa_esteri",
+  "sintesi": "Risposta alla domanda: il rientro dell'allerta sullo spread non cambia nessun vincolo europeo e non giustifica varianti più alte. La spesa netta esclude gli interessi, e nel 2027 il margine per misure non compensate è zero. Dal mio parere del 7 dicembre cambiano però tre fatti, più importanti dello spread. (1) Oggi, 16 dicembre, la Commissione ha adottato il nuovo regolamento generale di esenzione sugli aiuti di Stato, applicabile dal 1° gennaio 2027: la base che mancava a 03-P1, 01-P5 e 02-C10 ora esiste, ma il testo va letto articolo per articolo prima di usarlo. (2) Il 30 novembre la Commissione ha valutato positivamente l'ultima rata del PNRR (28,4 mld): si riduce il rischio di incasso che avevo segnalato, resta il costo nazionale delle strutture dal 2027. (3) Il negoziato sul bilancio UE 2028-2034 è slittato a gennaio 2027, su una base più bassa di circa il 10% rispetto alla proposta della Commissione. Sugli obblighi di recepimento tutte le 25 direttive critiche sono ora citate in un mandato, ma sei hanno ancora zero misure notificate: servono notifiche, non mandati nuovi.",
+  "pareri": [
+    {
+      "tema": "Aiuti di Stato: il nuovo regolamento di esenzione è stato adottato oggi",
+      "parere": "Si chiude l'incertezza principale del mio parere precedente. Il nuovo regolamento si applica dal 1° gennaio 2027 e il 651/2014 scade il 31 dicembre 2026. Conseguenze per il programma. (a) Regimi nuovi (quota imprese di 03-P1, garanzia di 01-P5, pilota 02-C10, eventuale 08-P6): non godono dei periodi transitori; possono usare il nuovo regolamento, se rispettano un suo articolo, oppure il de minimis o la notifica. La condizione «base europea» diventa quindi verificabile subito e non giustifica più un'attesa indefinita. Resta separata la condizione della copertura. (b) Regimi esistenti: gli aiuti possono continuare fino al 30 giugno 2027, ma la proroga non è automatica: se il regime italiano scade il 31 dicembre 2026, lo Stato deve prolungarlo con un proprio atto e informare la Commissione. (c) Correzione al verbale precedente, che per 01-P2 fissa il termine del 30 giugno 2027 a tutte le agevolazioni fondate sul 651/2014: secondo la nota della Commissione i regimi fiscali e quelli a finalità regionale già esentati restano coperti fino al 31 dicembre 2027. (d) Per i regimi esistenti pagati con fondi europei a gestione concorrente, le vecchie regole possono valere fino alla fine dell'ammissibilità della spesa 2021-2027: non vale per i piloti ancora da istituire. Il mandato M089, in scadenza il 31 dicembre, può quindi essere chiuso con una risposta certa sull'esistenza dell'atto e con l'elenco dei regimi nei quattro gruppi.",
+      "evidenze": [
+        {
+          "fonte": "Commissione europea, DG Concorrenza, pagina sulla revisione del regolamento generale di esenzione, consultata il 16/12/2026",
+          "dato": "Nuovo regolamento adottato il 16 dicembre 2026, applicabile dal 1° gennaio 2027; ritirate lo stesso giorno le comunicazioni sugli aiuti all'occupazione e alla formazione"
+        },
+        {
+          "fonte": "Commissione europea, DG Concorrenza, «2027 GBER - Note on transitional provisions», dicembre 2026, risposte 1-3",
+          "dato": "Regimi esentati dal 651/2014 attuabili fino al 30/6/2027 (art. 58, par. 4); la durata la decide lo Stato e non si estende «automaticamente»; dall'1/7/2027 i nuovi aiuti devono rispettare il nuovo regolamento"
+        },
+        {
+          "fonte": "Stessa nota, risposta 4, che cita gli artt. 85(3) e 86(4) del nuovo regolamento",
+          "dato": "Regimi fiscali e regimi regionali esentati dal 651/2014: compatibili fino al 31/12/2027. Regimi esistenti al 31/12/2026 su fondi a gestione concorrente: regole precedenti applicabili fino alla fine dell'ammissibilità della spesa"
+        },
+        {
+          "fonte": "Regolamento (UE) 2023/2831, art. 3",
+          "dato": "De minimis: 300.000 euro per impresa unica in tre anni"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho letto il testo del nuovo regolamento: numero, soglie, articoli su energia, garanzie e assunzioni sono da verificare. Non ho trovato la pubblicazione in Gazzetta UE. La nota sui periodi transitori è un orientamento informale dei servizi, dichiaratamente non vincolante: le date vanno riscontrate sugli articoli 85 e 86. Non conosciamo l'elenco dei regimi fiscali italiani fondati sul 651/2014."
+    },
+    {
+      "tema": "Regole di bilancio UE: lo spread rientra, il margine resta zero",
+      "parere": "Confermo il parere del 7 dicembre e lo preciso con il parere della Commissione sul bilancio 2027, che allora non avevo considerato. Il bilancio è conforme solo grazie alla clausola nazionale per difesa ed energia, usata per intero: ogni spesa nuova va compensata nello stesso anno con entrate decise per legge o tagli effettivi. Uno spread più basso riduce nel tempo gli interessi, che però sono fuori dalla spesa netta: aiuta il deficit e il debito, non il tetto. Il dato europeo da proteggere è il deficit 2026: la stima è 2,9% del PIL, e il valore sotto il 3% è una condizione per chiudere la procedura in primavera. La chiusura non libererebbe spesa, perché i tetti del 2028 e del 2029 restano. Sui tassi segnalo che le quotazioni di stampa di dicembre, intorno a 100 punti, non sono la serie del cruscotto: la regola del Consiglio (media sotto 100 per due mesi) va applicata solo a quella serie e non è soddisfatta. Con l'inflazione al 5,6% le misure sull'energia restano soggette alla raccomandazione europea: temporanee, mirate alle famiglie vulnerabili o alle imprese energivore, compatibili con il tetto. Quanto deficit ridurre oltre il minimo richiesto è una scelta di valori del Consiglio. Cambio anche la mia previsione: il 7 dicembre davo al 58% un deficit 2026 oltre il 3%; con la stima della Commissione al 2,9% ritengo ora più probabile un valore non oltre il 3,0%.",
+      "evidenze": [
+        {
+          "fonte": "Commissione europea, parere C(2026) 9508 del 24/11/2026, come riportato nel parere del giurista della seduta 2026-12-12 sui conti",
+          "dato": "Spesa netta 2027 +3,3% contro un massimo dell'1,9%; scarto dello 0,6% del PIL coperto dalla flessibilità (0,3% difesa, 0,3% energia); saldo residuo 0,0%. Deficit 2,9% nel 2026 e 3,5% nel 2027"
+        },
+        {
+          "fonte": "Consiglio UE, raccomandazione del 10/7/2026 (CELEX 32026H03925), in europa/semestre.md",
+          "dato": "Massimi della spesa netta: 1,6% nel 2026, 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029; procedura per disavanzo eccessivo sospesa, non chiusa"
+        },
+        {
+          "fonte": "Regolamento (UE) 2024/1263, art. 2",
+          "dato": "La spesa netta esclude la spesa per interessi e le misure discrezionali di entrata"
+        },
+        {
+          "fonte": "contesto.json, cruscotto, novembre 2026",
+          "dato": "Spread 120,4 punti base (-6,0 sul mese, +40,2 sull'anno); rendimento decennale 4,497%; inflazione 5,6% (provvisorio)"
+        },
+        {
+          "fonte": "QuiFinanza, 14/12/2026 (stampa, quotazioni di mercato)",
+          "dato": "Spread a 101 punti base; BTP decennale al 4,13%"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non ho riletto oggi il testo del parere C(2026) 9508: uso la lettura fatta nella seduta precedente. Il testo finale della legge di bilancio 2027 e gli emendamenti approvati non sono noti. Il deficit 2026 definitivo arriva in primavera e un decimale può decidere. Non sappiamo se la serie ufficiale dei rendimenti abbia cambiato titolo di riferimento (mandato M101) né quanta parte del movimento dello spread sia italiana."
+    },
+    {
+      "tema": "Obblighi di recepimento: mandati completi, notifiche ancora ferme",
+      "parere": "Correggo il conteggio del 7 dicembre. Le direttive critiche sono 25 e non più 24, perché l'11 dicembre è scaduta la 2024/2881 sulla qualità dell'aria. Le dieci che risultavano senza mandato sono ora tutte citate: la copertura è completa. Il risultato misurabile invece non si è mosso: sei direttive hanno zero misure notificate (2024/869, 2024/1260, 2024/2749, 2024/2881, 2024/2994, 2026/374). L'ordine di rischio resta: prima la 2022/362 sui pedaggi, già al ricorso ex art. 260 TFUE (M045); poi le sei a zero notifiche, dove comunicare le norme esistenti costa poco; poi le cinque al parere motivato. La verifica più vicina è M096: notifica del d.lgs. 186/2026 per la direttiva 2024/1260 entro il 31 dicembre. Tre direttive di priorità alta scadono a gennaio senza un mandato che le nomini: 2025/1237 (status di protezione del lupo, 15/1/2027), 2025/1 e 2025/2 (assicurazioni, 29/1/2027). Non serve un mandato nuovo: basta aggiungerle all'elenco di M103. Il rischio organizzativo è concreto: 19 mandati scadono lo stesso giorno, il 31 gennaio 2027.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, europa/scadenze.csv, 16/12/2026 (dati EUR-Lex e EUR-Infra)",
+          "dato": "25 direttive critiche; 22 con procedura aperta e 3 scadute senza procedura (2024/1260, 2024/2881, 2026/374); 0 misure notificate per sei direttive; 2025/1237, 2025/1 e 2025/2 in scadenza il 15 e il 29/1/2027"
+        },
+        {
+          "fonte": "Ordine del giorno, sezione 4, confronto tra i numeri delle direttive e il testo dei 92 mandati",
+          "dato": "25 direttive critiche su 25 citate in almeno un mandato; nessuna citazione per 2025/1237, 2025/1 e 2025/2; 19 mandati con scadenza 31/1/2027"
+        },
+        {
+          "fonte": "GovernAI, europa/infrazioni.csv (EUR-Infra, aggiornamento del 19/11/2026)",
+          "dato": "85 procedure aperte, 21 per mancato recepimento; procedura 2024_0161 alla fase «Ricorso Art. 260 TFUE»; 2021_4037 (spese di giustizia) alla sentenza ex art. 258"
+        },
+        {
+          "fonte": "TFUE, art. 260, par. 3",
+          "dato": "Per la mancata comunicazione delle misure di attuazione la Commissione può chiedere sanzioni pecuniarie già nel primo ricorso"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Il conteggio delle notifiche misura gli atti, non la completezza del recepimento, e la banca dati può registrarle in ritardo. La corrispondenza con i mandati è fatta cercando il numero nel testo. Non ho trovato decisioni della Commissione sulle infrazioni di dicembre 2026. Importo chiesto e stato della causa sui pedaggi: da verificare. Non so se la legge di delegazione europea contenga già le deleghe necessarie."
+    },
+    {
+      "tema": "PNRR: ultima rata valutata positivamente, dal 2027 i costi sono nazionali",
+      "parere": "Il 7 dicembre avevo scritto che non sapevo se l'ultima richiesta fosse stata valutata: il 30 novembre la Commissione aveva già dato una valutazione preliminare positiva su 28,4 mld. È una mia omissione, la correggo. Il rischio di incasso è ora basso, ma il pagamento richiede ancora il parere del Comitato economico e finanziario e la decisione della Commissione, attesi entro dicembre. L'incasso non è una copertura: porta a compimento un finanziamento già previsto e in larga parte fatto di prestiti. La conseguenza per il programma non cambia: personale, canoni cloud e costi di gestione delle opere diventano dal 2027 spesa nazionale dentro il tetto della spesa netta. Per questo i mandati M007, M027, M077 e M105 contano più dell'esito della rata. I fondi di coesione possono aiutare solo a termine e solo dopo la conferma delle risorse libere (M067): il fondo del programma è già impegnato per intero.",
+      "evidenze": [
+        {
+          "fonte": "Il Sole 24 Ore, 30/11/2026",
+          "dato": "Valutazione positiva della decima e ultima rata: 28,4 mld, 112 target e 44 traguardi; versamento previsto entro fine 2026"
+        },
+        {
+          "fonte": "Eunews, 30/11/2026",
+          "dato": "Il Comitato economico e finanziario ha fino a quattro settimane per il parere. Piano da 194,4 mld: 122,6 di prestiti e 71,8 di sovvenzioni"
+        },
+        {
+          "fonte": "Regolamento (UE) 2021/241, art. 24",
+          "dato": "Pagamenti del dispositivo entro il 31/12/2026"
+        },
+        {
+          "fonte": "Ordine del giorno, sezione 3; Regolamento (UE) 2021/1060, art. 63",
+          "dato": "COESIONE_2127: spesa 2,00 mld su 2,00 disponibili; spese ammissibili se pagate entro il 31/12/2029"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Le informazioni sulla rata vengono dalla stampa e il pagamento non risulta ancora eseguito. Il fabbisogno annuo nazionale lasciato dalla fine del PNRR non è stimato: è l'oggetto di M027 e M105. Le risorse di coesione riprogrammabili non sono note fino alla consegna di M067."
+    },
+    {
+      "tema": "Bilancio UE 2028-2034 e commercio estero: nessuna entrata su cui contare",
+      "parere": "Confermo: nessun beneficio europeo futuro può coprire spese del programma. Il vertice di novembre si è chiuso senza accordo e la discussione è stata rinviata alla seconda metà di gennaio 2027. La bozza del Presidente del Consiglio europeo vale 1.582,5 mld a prezzi 2025, circa il 10% meno dei 1.763,1 proposti dalla Commissione, e prevede 140,4 mld per rimborsare il debito di NextGenerationEU. Le nuove risorse proprie della bozza (servizi digitali, tabacco, rifiuti elettronici, quote di emissione, dazio sul carbonio) in parte sono contributi nazionali e in parte tolgono gettito che oggi resta agli Stati: se approvate, riducono margini nazionali dal 2028. Per questo il controllo parlamentare di 08-P4 è utile proprio a gennaio. Sul commercio correggo l'accento del parere precedente: nei dati più recenti il peggioramento dei conti con l'estero viene dall'energia importata, non dalle vendite verso gli Stati Uniti, che a ottobre crescono sull'anno ma oscillano molto da un mese all'altro. L'inflazione ha quindi una componente importata che le misure di bilancio non rimuovono; ridurre la dipendenza dal gas (03-P2) agisce sulla causa, ma in tempi lunghi.",
+      "evidenze": [
+        {
+          "fonte": "Consiglio UE, doc. 15692/26 del 21/11/2026, progetto di conclusioni, punti 5, 89 e 145",
+          "dato": "Massimale 2028-2034: 1.582.516 milioni in impegni, prezzi 2025; rimborso NGEU 140.411 milioni; cinque nuove risorse proprie, tra cui il 30% dei proventi ETS1"
+        },
+        {
+          "fonte": "Commissione europea, proposta del 16/7/2025, citata in ministeri/08_esteri_europa_istituzioni.md",
+          "dato": "1.763,1 mld a prezzi 2025; lo scarto di circa 181 mld (-10,2%) è un calcolo di questo parere"
+        },
+        {
+          "fonte": "Camera dei deputati, dossier sul Consiglio europeo del 17-18/12/2026; ItaliaOggi, dicembre 2026",
+          "dato": "Discussione sul quadro finanziario spostata a una riunione straordinaria nella seconda metà di gennaio 2027"
+        },
+        {
+          "fonte": "ISTAT, Commercio estero extra UE, ottobre 2026 (27/11/2026)",
+          "dato": "Deficit energetico 6.889 milioni contro 3.582 un anno prima; export extra UE +3,7% sull'anno e -1,8% sul mese; verso gli Stati Uniti +10,9% sull'anno; avanzo dei primi dieci mesi 38,5 mld contro 35,4"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "La bozza di novembre non è un accordo e può essere superata a gennaio; le stime di stampa sul contributo netto italiano divergono e non le uso. Non ho letto una ripartizione ufficiale per Paese. Un solo mese di commercio estero è rumoroso e i dati sono in valore: con i prezzi in aumento non indicano quantità maggiori. L'effetto dei dazi non è isolato e le stime in letteratura divergono. La composizione dell'inflazione non è nel cruscotto."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "01-P2",
+      "giudizio": "condizionato",
+      "motivo": "Il riordino delle spese fiscali è chiesto dalla raccomandazione n. 1 del 2026 e, se deciso per legge, conta per la spesa netta. Il verbale precedente assegna però il 30 giugno 2027 a tutte le agevolazioni fondate sul regolamento 651/2014, mentre la nota della Commissione indica il 31 dicembre 2027 per i regimi fiscali e regionali già esentati.",
+      "condizione": "Correggere il gruppo a parte distinguendo: regimi fiscali e regionali (31/12/2027), altri regimi esistenti (30/6/2027, con atto italiano di proroga e comunicazione alla Commissione), regimi nuovi (solo nuovo regolamento); riscontrare le date sugli artt. 85 e 86 del testo adottato."
+    },
+    {
+      "proposta": "03-P1",
+      "giudizio": "condizionato",
+      "motivo": "La riduzione dei sussidi dannosi è chiesta dall'Unione e vale per la spesa netta. Per la quota imprese il motivo della sospensione cambia: il regolamento che sostituisce il 651/2014 ora esiste.",
+      "condizione": "Tenere sospesa la quota imprese fino all'indicazione, nel mandato M051 (31/1/2027), dell'articolo preciso del nuovo regolamento, di quello agricolo o del de minimis; parte generale e bonus possono procedere secondo il calendario già deciso."
+    },
+    {
+      "proposta": "01-P5",
+      "giudizio": "condizionato",
+      "motivo": "La garanzia di prima perdita è un regime nuovo: non può usare i periodi transitori, ma può poggiare sul nuovo regolamento se ne rispetta le condizioni, altrimenti va notificata. La capienza dei fondi di coesione resta non confermata.",
+      "condizione": "Entro il 28/2/2027, data già decisa, indicare l'articolo applicabile o avviare la notifica, e confermare la capienza con M067; senza una delle due vale la discesa alla PILOTA già prevista."
+    },
+    {
+      "proposta": "02-C10",
+      "giudizio": "condizionato",
+      "motivo": "Il pilota è un regime nuovo. Dal 1° gennaio il nuovo regolamento offre una possibile alternativa al de minimis; le comunicazioni sugli aiuti all'occupazione e alla formazione sono state ritirate il 16 dicembre e non possono più essere citate come base.",
+      "condizione": "Scrivere il testo sul de minimis, già sicuro, oppure sul nuovo regolamento solo dopo la lettura degli articoli su assunzioni e formazione; indicare una sola base per ciascun aiuto ed evitare cumuli oltre le soglie."
+    },
+    {
+      "proposta": "01-P3",
+      "giudizio": "condizionato",
+      "motivo": "Aggiorno il parere precedente: secondo i verbali successivi lo split payment risulta prorogato fino al 30/6/2029 e la direttiva (UE) 2026/2653 proroga l'inversione contabile facoltativa. L'Unione quindi consente di proseguire, ma serve la norma nazionale prima del 31 dicembre 2026.",
+      "condizione": "Rispettare M100 (norma di un solo articolo entro il 31/12/2026) e limitare la richiesta di deroga di M001 ai settori non coperti; nessun gettito a copertura."
+    },
+    {
+      "proposta": "04-P6",
+      "giudizio": "condizionato",
+      "motivo": "La variante non è in discussione per motivi europei. Resta l'obbligo collegato della direttiva 2022/362 sui pedaggi, unica procedura per mancato recepimento al ricorso ex art. 260 TFUE.",
+      "condizione": "Notificare le misure esistenti entro il 31/1/2027 (M045) senza legarle alla proposta; usare i fondi di coesione solo per investimenti con spesa entro il 2029, come già deciso."
+    },
+    {
+      "proposta": "08-P4",
+      "giudizio": "favorevole",
+      "motivo": "La PIENA in vigore non costa e non iscrive benefici attesi. Il rinvio del negoziato a gennaio 2027 rende utile subito il controllo parlamentare del mandato, in particolare su rimborso del debito comune e nuove risorse proprie. La posizione da tenere è una scelta politica."
+    },
+    {
+      "proposta": "08-P5",
+      "giudizio": "favorevole",
+      "motivo": "Confermo la ZERO: nessun vincolo europeo la impedisce e con margine di spesa netta nullo le varianti superiori richiederebbero una compensazione piena. Va dichiarato che, con l'inflazione al 5,6%, il non arretramento nominale è una riduzione in termini reali."
+    },
+    {
+      "proposta": "08-P6",
+      "giudizio": "condizionato",
+      "motivo": "Il rinvio alla legge di bilancio 2028 resta corretto: non c'è una necessità europea e i voucher sono un regime nuovo. Il nuovo regolamento potrebbe offrire una base diversa dal de minimis, ma gli aiuti legati ai quantitativi esportati restano esclusi.",
+      "condizione": "Se la proposta rientra: sola PILOTA, base giuridica indicata sul testo adottato il 16/12/2026 o sul de minimis, nessun aiuto legato ai volumi esportati, nessuna quota su COESIONE_2127 senza capienza confermata."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "spread",
+      "condizione": ">",
+      "soglia": 100.0,
+      "periodo": "2027-01",
+      "probabilita": 0.68
+    },
+    {
+      "indicatore": "debito_annuo",
+      "condizione": ">",
+      "soglia": 137.0,
+      "periodo": "2026",
+      "probabilita": 0.86
+    },
+    {
+      "indicatore": "deficit_annuo",
+      "condizione": ">",
+      "soglia": -3.05,
+      "periodo": "2026",
+      "probabilita": 0.7
+    }
+  ]
+}

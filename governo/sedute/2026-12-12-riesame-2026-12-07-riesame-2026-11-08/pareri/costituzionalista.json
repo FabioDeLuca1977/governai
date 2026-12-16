@@ -1,0 +1,224 @@
+{
+ "esperto": "costituzionalista",
+ "sintesi": "Risposta alla domanda del riesame: il rientro dell'allerta sullo spread (120,4 punti base a novembre 2026, 6,0 in meno sul mese ma 40,2 in più sull'anno) non cambia alcun parametro costituzionale. Non crea copertura ai sensi dell'art. 81 e non rende legittimo o illegittimo nulla di ciò che è in vigore: confermo l'impianto del mio parere del 7 dicembre e non rilevo illegittimità probabili nelle 87 misure. Cambiano invece tre giudizi per fatti giuridici. Primo: ho letto la sentenza 197/2026 nella parte sulle aree idonee; il parere paesaggistico obbligatorio e non vincolante è legittimo, ma il potere sostitutivo dello Stato vale solo contro l'inerzia delle Regioni, quindi 03-P2 si può chiudere con un rinvio alla norma vigente. Secondo: la direttiva sulla qualità dell'aria è attuata dal d.lgs. 229/2026 (Gazzetta del 14 dicembre), che abroga il d.lgs. 155/2010: i mandati M070 e M097 vanno corretti, perché chiedono una delega già superata e la notifica di un decreto che sta per cessare. Terzo: sulla soglia dello spread prendo atto che il Consiglio la tiene fuori dalle leggi di spesa; è la forma più semplice e la condivido sul piano tecnico. Restano aperti i dubbi seri su 01-P2 e 04-P3, perché le schede contengono ancora i testi da correggere.",
+ "pareri": [
+  {
+   "tema": "Motivo del riesame: lo spread rientra tra le soglie d'allerta, l'art. 81 resta uguale",
+   "parere": "Confermo il parere del 7 dicembre e ne aggiorno un punto. (1) L'obbligo di indicare i mezzi di copertura vale con qualunque livello dello spread; il ricorso al debito resta ammesso solo per il ciclo o per eventi eccezionali, con voto a maggioranza assoluta. Un'allerta che esce per la variazione mensile non è un fatto giuridico. (2) Il 7 dicembre chiedevo di scrivere in legge soglia, fonte e atto di accertamento se lo spread doveva condizionare una spesa. Il Consiglio ha scelto un'altra strada: la condizione di legge è la copertura accertata, lo spread resta un criterio politico del Consiglio. Così il problema non si pone più, purché nessun articolato faccia dipendere l'efficacia di una spesa da quella regola. (3) Le «due cifre» (valore della variante e quota spendibile oggi) sono una buona pratica di trasparenza, ma non sono una copertura: nel testo di legge va scritto solo il limite massimo coperto per ciascun anno. Le discese automatiche di variante decise il 12 dicembre (03-P2, 01-P5, 09-C7, 09-C8) sono legittime come impegni del Consiglio; se la legge è già in vigore, per ridurre la spesa serve una norma o una clausola già scritta in quella legge. (4) La condizione di copertura può fermare l'avvio di spese nuove, non le prestazioni già dovute per legge o che attuano un nucleo incomprimibile. Argomento contrario, da dichiarare: la Corte riconosce al legislatore la gradualità nell'attuare i diritti sociali, e il confine si decide caso per caso.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatore spread (2026)",
+     "dato": "120,4 punti base a novembre 2026: -6,0 sul mese, +40,2 sull'anno."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 1/1966, 70/2012 e 26/2013 (registro verificato costituzione/giurisprudenza_verificata.json)",
+     "dato": "La copertura deve essere credibile anche per gli esercizi futuri; non bastano entrate solo presunte."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 275/2016 (dispositivo riletto oggi sui dati aperti)",
+     "dato": "Illegittimo l'inciso che limitava un servizio per studenti con disabilità alle disponibilità fissate ogni anno dalla legge di bilancio."
+    },
+    {
+     "fonte": "Verbale 2026-12-07-riesame-2026-11-08, risposta del Consiglio; verbale 2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine",
+     "dato": "La soglia dello spread non entra nelle leggi di spesa; la condizione di legge è la copertura accertata. La regola non ferma prestazioni che attuano livelli essenziali."
+    },
+    {
+     "fonte": "Ordine del giorno, sezioni 2 e 3 (2026)",
+     "dato": "Programma del motore: risorse generali, spesa 13,94 mld pari al gettito minimo 13,94. I dati per fondo descrivono il motore, non le misure in vigore (chiarito nel verbale del 12 dicembre)."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non c'è una pronuncia della Corte su spese condizionate a un indicatore di mercato: la conclusione applica principi generali. I profili annuali di gettito e spesa per fondo (M002, M011, M012, M055) non sono consegnati, quindi non si può dire quali limiti massimi siano coperti anno per anno."
+  },
+  {
+   "tema": "Paesaggio e rinnovabili: la sentenza 197/2026 chiude il dubbio su 03-P2 se il testo si limita a richiamare la norma vigente",
+   "parere": "Correggo il mio giudizio del 7 e dell'11 dicembre. Chiedevo un parere paesaggistico a termine perentorio con potere sostitutivo: la norma esiste già e la Corte l'ha esaminata. Dalla motivazione risultano quattro confini. (1) Nelle aree idonee, per gli interventi in attività libera e in procedura semplificata, il parere obbligatorio e non vincolante è un bilanciamento non manifestamente irragionevole tra paesaggio e transizione energetica: la questione sull'art. 9 non è fondata. La Corte ricorda che, già nella disciplina precedente, scaduto il termine l'amministrazione procedente doveva comunque decidere. Non è un silenzio-assenso: la decisione resta espressa e valuta il caso concreto. (2) La prevalenza delle rinnovabili non è assoluta: cade se ci sono effetti negativi significativi, e le Regioni non possono qualificare come idonee le aree dei beni tutelati né le loro fasce di rispetto. (3) È illegittima la norma che ammetteva impianti in attività libera nelle zone dei siti UNESCO senza alcuna verifica. (4) Il potere sostitutivo dello Stato è stato cancellato per il caso in cui la Regione abbia legiferato senza rispettare principi o obiettivi: lì lo Stato deve impugnare la legge regionale (art. 127). Resta per la mancata adozione. La decisione del 12 dicembre («lo Stato sostituisce le Regioni solo se restano inerti») è quindi corretta. La scheda però contiene ancora il silenzio-assenso «anche per gli atti di assenso paesaggistico»: il dubbio serio riguarda quel testo, non la decisione.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenza 197/2026, depositata il 12/11/2026 (verificata e letta in parte sui dati aperti della Corte)",
+     "dato": "Punto 7 del dispositivo: non fondate le questioni sull'art. 11-quater del d.lgs. 190/2024, anche rispetto all'art. 9. Punto 1: illegittimo l'art. 11-bis, comma 3, nelle parole sulla mancata ottemperanza a principi, criteri e obiettivi. Punto 2: illegittimo l'art. 11-quinquies (siti UNESCO)."
+    },
+    {
+     "fonte": "Sentenza 197/2026, punti 28.2-28.5 della motivazione",
+     "dato": "La norma riguarda gli interventi degli Allegati A e B; l'autorità paesaggistica conserva un ruolo necessario nel procedimento; la prevalenza delle rinnovabili opera in sede di ponderazione degli interessi."
+    },
+    {
+     "fonte": "Scheda 03-P2, art. 4, comma 2 (programma/schede/03_ambiente.md, letta il 16/12/2026)",
+     "dato": "Il testo prevede ancora che il silenzio equivalga ad assenso anche per gli atti paesaggistici."
+    },
+    {
+     "fonte": "Ordine del giorno, sezione 4",
+     "dato": "Mandato M003: riscrittura dell'art. 4, comma 2, entro il 31/12/2026."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho riletto su Normattiva il testo vigente del d.lgs. 190/2024 dopo la sentenza. La pronuncia decide un ricorso della Regione Sardegna e non esamina gli impianti in autorizzazione unica: per quelli la regola va verificata sulla norma. Altri giudizi su norme simili possono seguire in via incidentale."
+  },
+  {
+   "tema": "Obblighi UE: la direttiva sulla qualità dell'aria è già attuata; mandati M070 e M097 e scheda 03-P8 da correggere",
+   "parere": "È il fatto nuovo della settimana. Il d.lgs. 11 novembre 2026, n. 229, pubblicato il 14 dicembre 2026, attua la direttiva (UE) 2024/2881 sulla base della delega della L. 91/2025. Ne derivano quattro conseguenze. (1) La delega autonoma chiesta da M070 e quella dell'art. 2, comma 1, della scheda 03-P8 (proposta non adottata) non servono più: chiedere una nuova delega per un compito già svolto sarebbe un testo scritto su un quadro superato, come è accaduto per 04-P3. (2) M097 chiede di notificare le norme esistenti «a partire dal d.lgs. 155/2010», ma il nuovo decreto lo abroga dalla propria entrata in vigore: da notificare è il d.lgs. 229/2026. (3) Il termine della direttiva (11 dicembre) è stato superato di pochi giorni: l'adempimento urgente è la notifica, a costo zero. (4) La tabella di concordanza deve controllare un punto preciso: l'art. 24 del decreto, dedicato al risarcimento dei danni alla salute, regola la decorrenza della prescrizione; se basti ad attuare il diritto al risarcimento previsto dalla direttiva va verificato. Eventuali lacune si colmano con un decreto correttivo o con la legge di delegazione europea, non con un decreto-legge. Sul riparto: il decreto è stato adottato con il parere della Conferenza unificata, non con l'intesa; l'ambiente è materia statale esclusiva e il rilievo automatico è di livello medio, quindi lo considero a rischio basso. Lezione di metodo: prima di ogni mandato di recepimento va controllata la Gazzetta. È il quarto caso, dopo le direttive 2024/1069, 2024/1260 e 2023/2864.",
+   "evidenze": [
+    {
+     "fonte": "D.lgs. 11 novembre 2026, n. 229 (GU n. 290 del 14/12/2026; legislazione/archivio/testi/2026/26G00247.txt, letto in parte)",
+     "dato": "Titolo: attuazione della direttiva (UE) 2024/2881. Art. 24: prescrizione delle azioni di risarcimento dei danni alla salute. Art. 28: abroga il d.lgs. 155/2010 dalla data di entrata in vigore. Art. 30: invarianza finanziaria."
+    },
+    {
+     "fonte": "Screening automatico costituzione/esami/gu/26G00247.md (2026)",
+     "dato": "30 articoli esaminati, nessun segnale alto, sei medi; data di riferimento per l'entrata in vigore 29/12/2026."
+    },
+    {
+     "fonte": "europa/scadenze.csv, riga 32024L2881",
+     "dato": "Termine 11/12/2026 scaduto, nessuna misura italiana notificata: il registro non riporta ancora il decreto."
+    },
+    {
+     "fonte": "Ordine del giorno, mandati M070 (28/2/2027) e M097 (15/1/2027); scheda 03-P8, art. 2, comma 1",
+     "dato": "M070 chiede la delega di recepimento come atto autonomo; M097 la notifica delle norme esistenti a partire dal d.lgs. 155/2010; la scheda delega il Governo a recepire la stessa direttiva."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho confrontato il decreto articolo per articolo con la direttiva, né verificato se la notifica sia già partita. La data del 29 dicembre 2026 deriva dalla vacatio ordinaria di quindici giorni, da verificare sul testo. Non so se esista una procedura d'infrazione per il ritardo."
+  },
+  {
+   "tema": "Allerta sui giovani e livelli essenziali: che cosa la copertura mancante può fermare (05-C4, 05-C2, 02-C5, 07-C2)",
+   "parere": "L'allerta sulla disoccupazione giovanile resta (21,8%), quella sullo spread no: salire alle varianti piene è una scelta politica e di copertura, e la Costituzione non la impone né la vieta. Confermo i quattro punti del 7 dicembre e prendo atto che il Consiglio li ha accolti: borse separate da ITS e residenze, priorità per età scritta in legge con indicatore e termine, delega fuori dalla legge di bilancio, intesa con le Regioni. La decisione del 12 dicembre aggiunge per molte misure la formula «oggi può spendere zero». È legittima per le spese nuove, ma va scritta con una precisazione in tre casi. (1) 05-C4: zero riguarda la quota aggiuntiva; le borse dovute in base alla legge vigente continuano. Se il testo definisce livello essenziale la borsa a tutte le persone idonee, un tetto di spesa per quella parte non regge: o l'onere è coperto per intero o la qualifica va graduata in modo espresso, d'intesa con le Regioni. (2) 02-C5: il rinvio degli operatori aggiuntivi non può ridurre le valutazioni e i progetti di vita già previsti dal d.lgs. 62/2024. (3) 07-C2: il divieto di trattamenti contrari al senso di umanità (art. 27, terzo comma) obbliga comunque lo Stato; la misura può essere graduata, il risultato minimo no. Resta politica la scelta del ritmo e dello strumento oltre questi minimi.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatore disoccupazione_giovani",
+     "dato": "21,8% a ottobre 2026: +0,8 sul mese, +2,7 sull'anno."
+    },
+    {
+     "fonte": "Verbale 2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine, decisioni 05-C4, 02-C5 e 07-C2",
+     "dato": "05-C4: tetto di 0,45 mld a regime, borse «a copertura piena», oggi spendibile zero. 02-C5: 0,8 mld a regime, operatori aggiuntivi rinviati. 07-C2: carceri al 128,8% della capienza, oggi spendibile zero."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 275/2016 e 220/2021 (registro verificato)",
+     "dato": "275/2016: il nucleo indefettibile di un diritto non dipende dagli stanziamenti annuali. 220/2021: la Corte richiama il ruolo dei livelli essenziali e la necessità di definirli."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 182/2026 (dispositivo riletto oggi)",
+     "dato": "Illegittime due norme della L. 199/2025 sul livello essenziale di assistenza agli alunni con disabilità, perché non prevedevano la previa intesa in Conferenza unificata."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 370/2003, 251/2016 e 192/2024 (registro verificato)",
+     "dato": "Fondi statali vincolati in materie regionali e deleghe su materie intrecciate: servono coinvolgimento delle Regioni e criteri direttivi specifici."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non so quante borse 2027/28 restino scoperte dopo l'aumento del fondo previsto dalla L. 199/2025 (M066). Non ho riletto su Normattiva il d.lgs. 68/2012 e il d.lgs. 62/2024. Non c'è una soglia numerica che separi gradualità e lesione del nucleo essenziale. Sulla priorità per età non ho trovato una pronuncia in termini; la compatibilità con la direttiva 2000/78/CE resta da verificare."
+  },
+  {
+   "tema": "Scadenze del 31 dicembre e testi non ancora riscritti (01-P3, 04-P3, 01-P2, 02-C8)",
+   "parere": "Le decisioni del Consiglio sono conformi, gli articolati in parte non lo sono ancora. (1) 01-P3: la proroga dell'inversione contabile può stare nella legge di bilancio o in un decreto-legge. Il decreto-legge richiede un caso straordinario di necessità e urgenza (art. 77): una scadenza nota da tempo è un argomento debole, l'imminenza del vuoto normativo è un argomento forte, e il testo deve restare omogeneo. Se la norma arriva dopo il 1° gennaio, la clausola deve solo far salvi i comportamenti già tenuti: una norma retroattiva che rendesse irregolari fatture corrette al momento dell'emissione violerebbe l'affidamento. (2) 04-P3: dubbio serio confermato sul testo. Il decreto sull'aliquota di compartecipazione all'IRPEF non compare nell'archivio della Gazzetta fino al 15 dicembre e una ricerca in rete non ne conferma l'adozione. Se non arriva entro il 31 dicembre si apre un problema di continuità tra funzioni e risorse delle Regioni (art. 119, quarto comma): riguarda la legge vigente, non la nostra proposta, ma rende più urgente non citare il Fondo soppresso. (3) 01-P2: dubbio serio confermato sul testo. La decisione esclude dalla cessazione automatica gli elementi strutturali dell'IRPEF; la scheda fa ancora cessare «ciascuna spesa fiscale censita». (4) 02-C8: la manovra in esame riduce la rivalutazione sopra una soglia di reddito ancora in discussione. Qualunque sia l'esito, è un nuovo raffreddamento che si somma a quelli del 2023-2024 e restringe lo spazio di un eventuale correttore: tenerlo fuori dal testo resta la scelta corretta. Il mandato M099, che chiede un avviso in testa alle schede non aggiornate entro il 31 dicembre, riduce il rischio che un testo superato venga letto come proposta attuale.",
+   "evidenze": [
+    {
+     "fonte": "Ordine del giorno, mandati M100, M099, M003 (31/12/2026), M083 (31/1/2027), M025 e M035 (28/2/2027)",
+     "dato": "Tutti aperti. M100: norma di un solo articolo che proroga l'inversione contabile al 31/12/2030, con clausola per le operazioni intermedie."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 171/2007 e 22/2012 (registro verificato)",
+     "dato": "171/2007: l'evidente mancanza dei presupposti vizia il decreto-legge e la legge di conversione. 22/2012: illegittime le norme estranee inserite in sede di conversione di un decreto di proroga."
+    },
+    {
+     "fonte": "legislazione/archivio/testi/2026 (atti fino alla GU n. 291 del 15/12/2026), ricerca testuale",
+     "dato": "Nessun atto trovato sull'aliquota di compartecipazione per il trasporto locale né sulla proroga dell'inversione contabile."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 222/2005, 370/2003 e 423/2004 (registro verificato)",
+     "dato": "Trasporto locale e altre materie regionali: riparto delle risorse statali con intesa e nei limiti dell'art. 119."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 70/2015, 234/2020, 19/2025 e 52/2026 (registro verificato)",
+     "dato": "70/2015: illegittimo il blocco della perequazione senza gradualità né motivazione adeguata. Le altre hanno salvato raffreddamenti graduati; per 19/2025 e 52/2026 si tratta del 2023-2024."
+    },
+    {
+     "fonte": "Informazione Fiscale, articolo dell'11/12/2026 sugli emendamenti alla manovra (stampa, non atto parlamentare)",
+     "dato": "Aula della Camera prevista il 18 dicembre; rivalutazione piena delle pensioni fino a 4 volte il minimo nel testo base, con ipotesi di salire a 5."
+    },
+    {
+     "fonte": "Schede 01-P2, art. 2, e 04-P3 (programma/schede, lette il 16/12/2026)",
+     "dato": "01-P2: cessa «ciascuna spesa fiscale censita». 04-P3: il Fondo per il trasporto locale viene ancora «indicizzato all'inflazione»."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "L'assenza di un atto dall'archivio non prova che non esista: può essere firmato e non pubblicato. Il testo finale della legge di bilancio 2027 non c'è ancora e gli emendamenti non sono stati letti sugli atti della Camera. Non ho riletto oggi l'art. 33 del d.lgs. 147/2026 né la norma IVA da prorogare. La dottrina è divisa su quante volte un raffreddamento temporaneo delle pensioni possa ripetersi."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "03-P2",
+   "giudizio": "condizionato",
+   "motivo": "Giudizio migliorato: con la decisione del 12 dicembre il rilievo sull'art. 9 scende a rischio basso, perché la sentenza 197/2026 ha ritenuto legittimo il parere paesaggistico obbligatorio e non vincolante nelle aree idonee. Resta un dubbio serio sul testo della scheda, che prevede ancora il silenzio-assenso paesaggistico.",
+   "condizione": "Entro il 31/12/2026 (M003): sopprimere il silenzio-assenso e richiamare l'art. 11-quater del d.lgs. 190/2024 senza riscriverlo né estenderlo ad altri impianti; potere sostitutivo statale solo per la mancata adozione da parte della Regione, con diffida, e mai per leggi regionali ritenute non conformi; esclusi beni tutelati, fasce di rispetto e siti UNESCO; parte sul mercato elettrico come modifica espressa del DL 21/2026 dopo la conversione del DL 207/2026."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio confermato sul testo della scheda, che indicizza un Fondo soppresso dal 2027 (d.lgs. 147/2026, art. 33, da rileggere). La decisione in vigore, cioè la sola quota sperimentale per tre Regioni fino al 31/12/2029, è la forma conforme. Diventa illegittimità probabile solo se si ricrea un trasferimento vincolato in materia regionale senza intesa né titolo dell'art. 119, quinto comma (sent. 222/2005, 370/2003, 423/2004).",
+   "condizione": "Depositare il testo M025: fondo aggiuntivo ex art. 119, quinto comma, con criteri di scelta delle Regioni, riparto, obiettivi, durata e non sostituzione scritti in legge, adesione delle Regioni e intesa in Conferenza unificata; nessun riferimento al Fondo soppresso. Verificare entro gennaio il decreto sull'aliquota (M083)."
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio confermato sul testo (artt. 53, 3 e 76; sent. 262/2020 e 192/2024). La decisione del 12 dicembre accoglie le esclusioni richieste e distribuisce le scadenze, ma l'art. 2 della scheda fa ancora cessare tutte le spese fiscali censite.",
+   "condizione": "Riscrivere l'art. 2 con esclusione dalla cessazione automatica, non dalla valutazione, degli elementi che misurano la capacità contributiva, di salute, disabilità e obblighi UE; criteri oggettivi in legge per esclusioni e rinvii; decorrenza dal periodo d'imposta successivo e salvezza di quote maturate e investimenti avviati; principi e criteri direttivi su che cosa il Governo può fare alla scadenza; disegno di legge collegato, fuori dalla legge di bilancio."
+  },
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per la norma di proroga dell'inversione contabile (M100): non crea un tributo nuovo e cambia solo chi versa l'imposta. I due punti da curare sono il veicolo, se si usa il decreto-legge (art. 77; sent. 171/2007 e 22/2012), e gli effetti sulle operazioni tra il 1° gennaio e l'entrata in vigore.",
+   "condizione": "Preferire la legge di bilancio se i tempi lo permettono; altrimenti decreto-legge omogeneo, con motivazione sull'imminenza del vuoto normativo. Clausola transitoria solo favorevole: restano validi i comportamenti tenuti secondo la norma in vigore in quel momento, senza sanzioni né recuperi se l'imposta è stata versata. Riferimento normativo controllato su Normattiva."
+  },
+  {
+   "proposta": "05-C4",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso nella forma decisa, con le borse separate da ITS e residenze e a copertura piena. La contraddizione rinasce se il tetto complessivo di 0,45 mld si applica anche alle borse qualificate come livello essenziale (art. 34; sent. 275/2016).",
+   "condizione": "Scrivere che il tetto vale solo per ITS e residenze; per le borse onere valutato e coperto per intero nello stesso atto, al netto dei fondi già previsti dalla L. 199/2025 (M066); intesa in Conferenza sui riparti, compresa la quota del 30% legata agli esiti (sent. 370/2003, 182/2026); nelle pagine pubbliche precisare che «spendibile zero» riguarda solo la quota aggiuntiva."
+  },
+  {
+   "proposta": "05-C2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso. Il tetto annuo in legge (0,05, 0,15 e 0,20 mld) è la forma corretta per una dote che non è un diritto incondizionato. Restano da scrivere nel testo le condizioni accolte il 7 dicembre sulla delega e sulla priorità per età (artt. 3, 76 e 117; sent. 251/2016, 192/2024).",
+   "condizione": "Delega in un disegno di legge collegato, con criteri numerati, pareri parlamentari e intesa in Conferenza Stato-Regioni sugli schemi; priorità a chi ha meno di 30 anni legata a un indicatore pubblico, con criterio oggettivo e termine finale, senza togliere ad altri doti già assegnate; coordinamento con le deleghe della L. 206/2026."
+  },
+  {
+   "proposta": "02-C10",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per il PILOTA adottato. Il sorteggio tra persone o imprese è una differenza di trattamento ammissibile se ha base di legge, durata e scopo di valutazione (art. 3). La formazione nell'apprendistato tocca la competenza regionale.",
+   "condizione": "In legge: criteri di scelta delle cinque Regioni, metodo di assegnazione, indicatore, durata e data di fine; accordo con le Regioni aderenti; nessuna perdita di incentivi già spettanti per chi resta fuori; copertura nello stesso atto; base sugli aiuti di Stato verificata (M064)."
+  },
+  {
+   "proposta": "02-C8",
+   "giudizio": "condizionato",
+   "motivo": "Variante ESSENZIALE a rischio basso: l'obbligo di copertura interna al sistema è un autovincolo in legge ordinaria, derogabile da leggi successive. Il correttore resta un dubbio serio attenuato se entrasse nel testo, anche per il nuovo raffreddamento in discussione nella manovra 2027 (sent. 70/2015, 234/2020, 19/2025, 52/2026).",
+   "condizione": "Correttore fuori dal testo fino alla verifica M058, alla relazione dell'INPS sulla perdita cumulata per fascia e alla lettura della legge di bilancio 2027 approvata; eventuali compiti dell'UPB solo nel disegno di legge a maggioranza assoluta (M034; sent. 88/2014)."
+  },
+  {
+   "proposta": "07-C5",
+   "giudizio": "favorevole",
+   "motivo": "Confermo: la variante ZERO, rinviata, non crea oneri ed è compatibile con gli artt. 11 e 81. La clausola europea autorizza una deviazione, non sostituisce il voto delle Camere a maggioranza assoluta per una spesa a debito (art. 81, secondo comma; art. 6 L. 243/2012). Il livello della spesa per la difesa è una scelta politica su cui non mi esprimo."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.88
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-11",
+   "probabilita": 0.78
+  }
+ ]
+}

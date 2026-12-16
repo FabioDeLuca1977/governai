@@ -1,0 +1,115 @@
+{
+ "esperto": "fiscalista",
+ "sintesi": "Alla domanda del Consiglio: il rientro dell'allerta sullo spread non cambia il parere tributario del 7 dicembre. È rientrato il rialzo di un mese (da 126,4 a 120,4 punti base), non il livello, che resta 40,2 punti sopra un anno fa; e uno spread più basso non crea entrate né spazio sulla spesa netta. Aggiorno due punti di allora: esiste una stima ufficiale del drenaggio fiscale (ISTAT: 5,4 mld nel 2027), e la base di calcolo è l'inflazione media attesa, non il 5,6% di novembre, che oggi ISTAT conferma in via definitiva. Due scadenze vengono prima del resto: la norma italiana sull'inversione contabile IVA finisce il 31 dicembre e non trovo una proroga nazionale; la manovra è ancora al voto alla Camera con emendamenti di riapertura della rottamazione. Sulle altre allerte la leva tributaria può poco: le coperture sui consumi restano dopo il 2027 e nuovi sgravi generali per i giovani non sono consigliabili senza valutazione.",
+ "pareri": [
+  {
+   "tema": "Allerta spread rientrata e debito in salita: che cosa cambia per le coperture tributarie",
+   "parere": "Confermo il parere del 7 dicembre. (1) Il gettito si iscrive al valore minimo, solo dopo la norma con relazione tecnica, e nessuna spesa parte su gettito non accertato. Nel programma del motore le risorse generali sono in pareggio esatto, senza margine, e due fondi spendono più del proprio gettito. (2) Le 87 misure in vigore non vanno ampliate verso le varianti del motore finché la riconciliazione con i 7,37 mld del Piano strutturale (M011, M035) non è consegnata: il rischio di contare due volte lo stesso riordino è concreto. (3) La manovra in discussione muove la base nella direzione opposta al riordino: alza per il solo 2027 il limite del secondo scaglione IRPEF a 55.000 euro ed estende il regime forfetario. La prima misura, se fosse rinnovata, costerebbe circa 1,4 mld l'anno: il Consiglio non deve considerarla già coperta nel 2028. Prolungarla o no è una scelta politica; sul piano tecnico il beneficio va a circa l'8% dei contribuenti e non tocca lo scalino delle detrazioni tra 32.000 e 40.000 euro. (4) Le entrate una tantum non sostituiscono quelle permanenti.",
+   "evidenze": [
+    {"fonte": "contesto.json, indicatori, dicembre 2026", "dato": "Spread 120,4 punti base a novembre 2026 (-6,0 sul mese, +40,2 sull'anno); rendimento decennale 4,497%; debito 139,9% del PIL nel secondo trimestre 2026 (provvisorio)"},
+    {"fonte": "ordine_del_giorno.md, sezioni 2 e 3 (programma del motore, non misure in vigore)", "dato": "Risorse generali: spesa 13,94 mld, gettito minimo 13,94. RIALLOCAZIONE 5,93 contro 3,42; RIORDINO_BONUS 1,09 contro 0,31; SPESE_FISCALI 5,10 contro 6,33; SAD 0,89 contro 2,65"},
+    {"fonte": "DDL di bilancio 2027, A.C. 3174, testo e relazioni (dati/raw/00b_ddl_bilancio_2027_AC3174_relazioni.txt), ottobre 2026", "dato": "Per l'anno 2027 il limite del secondo scaglione IRPEF (33%) passa da 50.000 a 55.000 euro; costo indicato circa 1,4 miliardi"},
+    {"fonte": "UPB, audizione sul DDL di bilancio 2027, 12/11/2026, come riportata da QuiFinanza", "dato": "Circa 3,25 milioni di contribuenti, l'8% del totale; minori entrate per circa 1,45 mld; ne beneficiano l'89% dei dirigenti e l'1% degli operai"},
+    {"fonte": "MEF, Rapporto annuale sulle spese fiscali 2025, in programma/schede/01_economia.md", "dato": "573 spese fiscali erariali per 129,7 mld nel 2026; 7,37 mld di riordino già contati nel Piano strutturale"}
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "La manovra non è approvata: il testo può cambiare. Non è pubblica la composizione dei 7,37 mld. La tabella dei fondi descrive il programma del motore; la situazione delle misure in vigore, fondo per fondo e anno per anno, è l'oggetto del mandato M012, non ancora consegnato. Lo spread di dicembre non è nel cruscotto: la stampa indica chiusure tra 99 e 104 punti, ma la serie ufficiale può usare un titolo diverso (M101)."
+  },
+  {
+   "tema": "Inversione contabile IVA: quindici giorni alla scadenza (01-P3, mandato M100)",
+   "parere": "È il punto tributario più urgente e non dipende da nessuna allerta. La direttiva (UE) 2026/2653 permette di proseguire fino al 31 dicembre 2030, ma la proroga è facoltativa e richiede una norma nazionale. Le fonti consultate indicano che la disposizione compare sia nell'art. 17 del DPR 633/1972 sia nell'art. 64, comma 8, del testo unico IVA (d.lgs. 10/2026), con lo stesso termine del 31 dicembre 2026. Se è così, la norma di proroga deve correggere entrambi i testi, o quello applicabile dal 1° gennaio con una clausola di coordinamento: modificarne uno solo rischia di lasciare il vuoto. Vanno distinti i casi: la scadenza riguarda cellulari, console, tablet, laptop, microprocessori, quote e certificati energetici, gas ed elettricità ceduti a rivenditori; non riguarda subappalti edili, pulizie e cessioni di fabbricati. Se la legge di bilancio si chiude senza la proroga, resta il decreto-legge di fine anno. Una proroga tardiva richiede la clausola di salvezza per le fatture emesse nel frattempo, già prevista da M100. L'effetto sul gettito non è stimato e non va scritto come entrata.",
+   "evidenze": [
+    {"fonte": "europa/novita.md (EUR-Lex, CELEX 32026L2653)", "dato": "Direttiva (UE) 2026/2653 del 30/11/2026, GU L dell'1/12/2026: proroga del meccanismo facoltativo di inversione contabile"},
+    {"fonte": "partitaiva.it, 2/12/2026 (stampa specializzata, da verificare su Normattiva)", "dato": "Termine del 31/12/2026 presente nell'art. 17 DPR 633/1972 e nell'art. 64, comma 8, d.lgs. 10/2026; proroga nazionale non ancora adottata; non in scadenza subappalto edile, pulizie e cessioni di fabbricati"},
+    {"fonte": "DDL di bilancio 2027, A.C. 3174, testo presentato e relazioni (dati/raw/00b_ddl_bilancio_2027_AC3174_relazioni.txt), ricerca testuale", "dato": "L'espressione «inversione contabile» non compare mai: il testo presentato non risulta contenere la proroga"},
+    {"fonte": "Ricerca web del fiscalista, 16/12/2026", "dato": "Nessuna notizia trovata di un emendamento approvato o di un decreto-legge che proroghi il termine nazionale"},
+    {"fonte": "ordine_del_giorno.md, mandato M100", "dato": "Norma di un solo articolo da depositare entro il 31/12/2026, con clausola di buona fede per le operazioni tra il 1° gennaio e l'entrata in vigore"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto il testo vigente su Normattiva, né la direttiva su EUR-Lex, né il fascicolo completo degli emendamenti: non trovare una proroga non prova che non esista. Non conosco una stima pubblica del gettito a rischio. Il divario IVA di 34,4 mld riguarda tutta l'imposta e non misura il beneficio di questa norma."
+  },
+  {
+   "tema": "Inflazione al 5,6% e drenaggio fiscale: aggiornamento del parere del 7 dicembre",
+   "parere": "Correggo due cose scritte il 7 dicembre. Avevo detto che mancava una stima ufficiale: c'è, ed è di ISTAT. E la misura del 2027 va calcolata sull'inflazione media attesa per l'anno, non sul dato di novembre. Il mandato M013 chiede ancora il calcolo «con inflazione al 5,6%»: va corretto con uno scenario centrale al 2,8% e uno alto dichiarato come tale. Resta valido il punto contabile: il DPB 2027 riporta che il metodo della Commissione conta la mancata indicizzazione come misura discrezionale di entrata. Trattenerla migliora quindi già l'indicatore europeo, e restituirla va coperta. Questo non la rende una copertura per le nostre misure: il suo effetto è già nei conti tendenziali e nessuna norma la dispone. Chi perde non è chi ha meno: per ISTAT, in media, sotto i 20.000 euro le riforme dal 2021 hanno più che compensato il drenaggio; perdono i redditi superiori e chi è in pensione. Un sostegno ai redditi bassi è quindi una misura di equità, non una restituzione, come il Consiglio ha già riconosciuto. Alla Camera un fondo da 4,5 mld per restituire il drenaggio 2026 è stato respinto il 3 dicembre. Se e a chi restituirlo è una scelta tra valori.",
+   "evidenze": [
+    {"fonte": "ISTAT, Audizione sul DDL di bilancio 2027, 11/11/2026, p. 14-15 (letta per il parere del riesame sui conti)", "dato": "Drenaggio: 6,5 mld nel 2026, 5,4 nel 2027 con inflazione al 2,8%, 3,5 nel 2028. Saldo 2021-2027: dipendenti +50 euro annui, pensionati oltre -350"},
+    {"fonte": "ISTAT, Prezzi al consumo, novembre 2026, dati definitivi, 16/12/2026", "dato": "IPCA +5,6% sull'anno (confermato); NIC +5,4% (stima provvisoria 5,5%); inflazione acquisita per il 2026 +3,3%; energetici non regolamentati +30,6%; inflazione di fondo +1,7%"},
+    {"fonte": "MEF, Documento programmatico di bilancio 2027, nota 14 (dati/raw/01_mef_dpb_2027.txt)", "dato": "La mancata indicizzazione degli scaglioni IRPEF corrisponde a una misura discrezionale di entrata"},
+    {"fonte": "Studio Teruzzi, dicembre 2026, sull'emendamento 5.9 all'A.C. 3174-bis (da verificare sugli atti della Camera)", "dato": "Fondo da 4,5 mld per la restituzione del drenaggio sul periodo d'imposta 2026: respinto in commissione Bilancio il 3/12/2026"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Manca la distribuzione per decile di famiglia: ISTAT lavora per contribuente e classe di reddito. Non conosco l'importo che la Commissione attribuisce all'Italia per il 2027. Se l'energia resta cara, l'inflazione media del 2027 può superare il 2,8%. In letteratura c'è disaccordo tra chi considera il drenaggio un aumento d'imposta non votato e chi un'entrata legittima in fase di risanamento."
+  },
+  {
+   "tema": "Definizioni agevolate nella manovra ed evasione",
+   "parere": "Confermo: il recupero di evasione va al saldo e non finanzia spesa. Il rischio del momento sono gli emendamenti. Quello che riammette i decaduti dalla rottamazione quater è tornato in discussione il 24 novembre, solo per alcuni commi. La stampa segnala anche una chiusura agevolata delle liti pendenti. Al 14 dicembre non ho trovato un esito per nessuno dei due. Sono entrate una tantum: non contano per la spesa netta e possono ridurre i versamenti futuri di chi si aspetta la sanatoria successiva. Una rateazione più lunga senza sconto è cosa diversa, perché l'imposta resta dovuta per intero, ed è la via già scelta in 01-P12. L'impegno del Consiglio resta politico e verificabile: una legge ordinaria non vincola quella successiva. Con l'arrivo in Aula previsto dal 18 dicembre, conviene che il verbale riporti l'esito solo dopo averlo letto sugli atti.",
+   "evidenze": [
+    {"fonte": "Studio Teruzzi, dicembre 2026 (da verificare sul fascicolo A.C. 3174-bis)", "dato": "Emendamento 41.013 sui decaduti dalla rottamazione quater: riammesso il 24/11/2026 per i commi 1, 2, 4 e 5, escluso il comma 3; non approvato"},
+    {"fonte": "ItaliaOggi, novembre 2026 (titolo e sintesi, testo riservato)", "dato": "Proposta di definizione agevolata delle liti fiscali pendenti tra gli emendamenti alla manovra"},
+    {"fonte": "MEF, Dipartimento delle finanze, Bollettino delle entrate tributarie n. 296, ottobre 2026 (letto per il parere del riesame sui conti)", "dato": "Incassi da accertamento e controllo gennaio-ottobre 2026: 13.899 mln, +8,4%"},
+    {"fonte": "MEF, Relazione sull'evasione 2026, in programma/schede/11_evasione.md", "dato": "Tax gap 2023: 107,9-112,8 mld; circa 17% sono imposte dichiarate e non versate; propensione al 59,7% per l'IRPEF da lavoro autonomo e impresa"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Il voto è in corso e lo stato può cambiare in pochi giorni. Manca una valutazione controfattuale ufficiale delle rottamazioni italiane dal 2016: l'effetto sui versamenti spontanei viene da altri Paesi o da condoni più vecchi. La crescita degli incassi 2026 può dipendere da rate di definizioni precedenti o da singoli grandi accertamenti."
+  },
+  {
+   "tema": "Fiducia in calo e giovani senza lavoro: tempi delle coperture e limiti della leva fiscale",
+   "parere": "Confermo la sequenza. Le coperture che passano sui prezzi (IVA sul gas domestico, gasolio, tabacchi) restano dopo il 2027. Il calendario in due scaglioni deciso con M108 è coerente con un'inflazione che viene dall'energia: gasolio delle imprese dal 1° luglio 2028, IVA sul gas delle famiglie dal 1° luglio 2029. Per il gas il margine riguarda la data e non la scelta, perché l'aliquota ridotta sui combustibili fossili deve finire entro il 1° gennaio 2030. Nel 2028 vengono prima le coperture che pesano sui redditi medio-alti (SF06, SF07, SF12, SF14). Sui giovani resto contrario, sul piano tecnico, a nuovi sgravi generali: l'esperienza del 2015 mostra più assunzioni stabili, ma in parte anticipate o comunque previste, e gli sgravi tendono a essere prorogati. La manovra discute una riscrittura del bonus per le assunzioni di giovani: il pilota 02-C10 va coordinato con il testo approvato, altrimenti il gruppo di confronto riceve un altro incentivo e il pilota non misura più nulla.",
+   "evidenze": [
+    {"fonte": "contesto.json, indicatori, dicembre 2026", "dato": "Fiducia dei consumatori -24,9 a novembre (-1,7 sul mese, -8,3 sull'anno); disoccupazione sotto i 25 anni 21,8% a ottobre (+0,8 sul mese, +2,7 sull'anno)"},
+    {"fonte": "ordine_del_giorno.md, mandato M108", "dato": "Secondo blocco dei sussidi dannosi in due scaglioni: 1° luglio 2028 e 1° luglio 2029, con termine ultimo al 1° gennaio 2030 per la parte a carico delle famiglie"},
+    {"fonte": "giuridico/quadro.md, direttiva 2006/112/CE modificata dalla 2022/542", "dato": "Aliquote IVA ridotte su combustibili fossili e gas da eliminare entro il 1/1/2030"},
+    {"fonte": "Sestito e Viviano, Banca d'Italia, sull'esonero contributivo del 2015 (quote da verificare sul testo)", "dato": "Effetto positivo sulle assunzioni a tempo indeterminato, in parte per trasformazioni e anticipi"},
+    {"fonte": "QuiFinanza, 14/12/2026", "dato": "Riscrittura del bonus per i giovani neoassunti indicata tra le misure ancora da definire nella manovra"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Quanta parte di accise e IVA passa sui prezzi finali: le stime variano molto tra studi. Manca una microsimulazione per famiglia che sommi rincari, drenaggio e detrazioni abolite. Gli studi sul 2015 riguardano una fase di ripresa e un incentivo generoso: non è detto che valgano con il PIL a +0,1%. Il dato mensile sui giovani è rumoroso; più solida è la variazione sull'anno."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "La ESSENZIALE in vigore agisce su frodi e crediti falsi senza deroghe europee. La sua parte urgente è la proroga nazionale dell'inversione contabile, che scade tra quindici giorni.",
+   "condizione": "Norma di proroga separata e depositata per prima (M100), con coordinamento tra DPR 633/1972 e testo unico IVA e clausola di buona fede. Nessun gettito iscritto come copertura. Rimborsi ai contribuenti affidabili entro 60 giorni e sospensioni annullate pubblicate ogni anno."
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "È lo strumento tributario centrale: un'entrata decisa per legge, che vale sulla spesa netta ed è chiesta dalle raccomandazioni europee. È però il metodo per ottenere i 7,37 mld già promessi, non una risorsa in più, e la scheda pubblicata include ancora nella cessazione automatica elementi strutturali dell'IRPEF.",
+   "condizione": "Art. 2 riscritto come già deciso, con l'esclusione di detrazioni per lavoro e pensione e contributi obbligatori, oltre a salute, disabilità, famiglia e obblighi UE. Gettito iscritto solo a decadenza effettiva e dopo M011. Tabella M035 aggiornata alla legge di bilancio approvata, con le agevolazioni nuove e prorogate in evidenza."
+  },
+  {
+   "proposta": "01-P12",
+   "giudizio": "favorevole",
+   "motivo": "La variante ZERO contiene ciò che serve ora e non costa: nessuna nuova definizione agevolata, rateazione automatica senza sconto, valutazione del concordato preventivo biennale prima del rinnovo. Il conto unico tra crediti e debiti aspetta la quantificazione di cassa (M050)."
+  },
+  {
+   "proposta": "01-P10",
+   "giudizio": "favorevole",
+   "motivo": "Il PILOTA (0,02 mld) con gruppo di confronto misura rendimento netto e falsi positivi dove l'evasione è più alta. Salire ora alla PIENA indicata dal motore toglierebbe la possibilità di misurare l'effetto. Le garanzie sui dati vanno in legge prima dell'avvio e il gettito va al saldo."
+  },
+  {
+   "proposta": "01-P8",
+   "giudizio": "condizionato",
+   "motivo": "Abolire le detrazioni minori del 19% semplifica, ma è equo solo se la quota studio compensa le famiglie con ISEE basso. Separare le due parti crea un aggravio da un lato e una spesa scoperta dall'altro.",
+   "condizione": "Abolizioni e quota studio nella stessa legge; microsimulazione per famiglia prima del voto (M073), con il drenaggio 2027 stimato da ISTAT; FN03 iscritta con il profilo crescente fino al 2032; quota studio pagata solo con gettito già disposto per legge."
+  },
+  {
+   "proposta": "01-P27",
+   "giudizio": "favorevole",
+   "motivo": "La variante ZERO rende pubblici il drenaggio e le aliquote marginali effettive senza spesa, e può partire dalle stime ISTAT già disponibili. Le varianti finanziate (0,45 e 2,45 mld) sono spesa permanente oggi senza copertura certificata."
+  },
+  {
+   "proposta": "03-P1",
+   "giudizio": "condizionato",
+   "motivo": "La restituzione forfettaria ai redditi bassi corregge l'effetto regressivo e conserva il segnale di prezzo. Le stime di gettito sono statiche e il primo blocco, tolto il bonus, lascia circa 0,07 mld per altri usi.",
+   "condizione": "Calendario e accantonamento di M108; bonus pagato nello stesso semestre del rincaro; gettito calcolato a regole ordinarie e non sull'incasso delle accise 2026; quota per le imprese ferma finché non è verificata la base sugli aiuti di Stato dal 2027 (M089)."
+  }
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "inflazione", "condizione": ">", "soglia": 4.9, "periodo": "2026-12", "probabilita": 0.8},
+  {"indicatore": "rendimento_btp", "condizione": "<", "soglia": 4.45, "periodo": "2026-12", "probabilita": 0.85},
+  {"indicatore": "fiducia_consumatori", "condizione": "<", "soglia": -20.0, "periodo": "2026-12", "probabilita": 0.85}
+ ]
+}
