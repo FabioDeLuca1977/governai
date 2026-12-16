@@ -1,27 +1,23 @@
-# Bollettino GovernAI — 2026-12-15
+# Bollettino GovernAI — 2026-12-16
 
-*Generato automaticamente da `sistema/pipeline.py` alle 01:33. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 02:33. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: rail_pa_total, road_eqr_carpda, road_eqs_carhab, road_eqs_carpda
-- File ufficiali aggiornati: 9
-- Serie cambiate e archiviate in `dati/storico/`: 04_auto_per_1000_abitanti, 04h_cifre_trascritte, 06c_detrazione_sanitaria_fasce, 10h_carburanti_province, 10h_carburanti_regioni, 10h_carburanti_servito, 13_proposte_camera, 14_gas_concessioni, 14_indicatori
-- Documenti nuovi sulle pagine osservate: 12
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/le-vittime-di-omicidio-anno-2025/
-  - ISTAT - Home e comunicati: https://www.istat.it/documenti/sistema-informativo-6/
-  - ISTAT - Home e comunicati: https://www.istat.it/documenti/statistica-sperimentale/
-  - ISTAT - Home e comunicati: https://www.istat.it/statistica-sperimentale/indici-spaziali-dei-prezzi-al-consumo-anno-2024/
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=1076a692-6ac1-44bf-828e-15c7e6f4a3c0
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=504b28f5-567f-4bc3-9f1f-8c05cbc7a1f3
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=a6db993d-afd5-4ff0-af06-66a0bcf8f5d0
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=b59d5c2d-50f7-45f1-8a97-0240308c4e37
-  - Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=30726bf2-3b34-40bd-b4ae-75a114e63a0a
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=143
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=290
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=98
-- Problemi: 04_infrastrutture.py ERRORE: ModuleNotFoundError: No module named 'pymupdf'; 07c_giustizia_accesso.py ERRORE: requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='bdap-opendata.rgs.mef.gov.it', port=443): Max retries exceeded with url: /SpodCkanApi/api/3/action/package_search?q=rendiconto%20pubblicat
+- Dataset Eurostat aggiornati: nama_10_a10_e, nama_10_fcs, nama_10_lp_ulc, sts_inpr_m
+- File ufficiali aggiornati: 6
+- Serie cambiate e archiviate in `dati/storico/`: 00c_produzione_industriale, 04e_auto_province, 04e_eta_auto_ue, 10h_carburanti_province, 10h_carburanti_regioni, 10h_carburanti_servito
+- Documenti nuovi sulle pagine osservate: 9
+  - Banca d'Italia - Finanza pubblica: https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/2026-finanza-pubblica/statistiche_FPI_20261215.pdf
+  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026/
+  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/investimenti-del-pnrr-e-indicatori-statistici-di-contesto/
+  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-territoriale/incidenti-stradali-a-livello-regionale-anno-2025/
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=f25cd427-5af7-4a27-8914-575140bb1441
+  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/14/26G00247/sg
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-15&numeroGazzetta=96
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-15&numeroGazzetta=144
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-15&numeroGazzetta=291
 
 ## 2. Cruscotto
 
@@ -84,30 +80,27 @@ Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-**12 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/le-vittime-di-omicidio-anno-2025/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/documenti/sistema-informativo-6/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/documenti/statistica-sperimentale/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/statistica-sperimentale/indici-spaziali-dei-prezzi-al-consumo-anno-2024/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=1076a692-6ac1-44bf-828e-15c7e6f4a3c0 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=504b28f5-567f-4bc3-9f1f-8c05cbc7a1f3 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=a6db993d-afd5-4ff0-af06-66a0bcf8f5d0 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=b59d5c2d-50f7-45f1-8a97-0240308c4e37 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=30726bf2-3b34-40bd-b4ae-75a114e63a0a → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=143 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=290 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=98 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+**9 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] Banca d'Italia - Finanza pubblica: https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/2026-finanza-pubblica/statistiche_FPI_20261215.pdf → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/investimenti-del-pnrr-e-indicatori-statistici-di-contesto/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-territoriale/incidenti-stradali-a-livello-regionale-anno-2025/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=f25cd427-5af7-4a27-8914-575140bb1441 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/14/26G00247/sg → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-15&numeroGazzetta=96 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-15&numeroGazzetta=144 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-15&numeroGazzetta=291 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 4, file 9, documenti nuovi 12, serie cambiate 9, errori 0
-- ATTENZIONE doppio controllo: TypeError: Object of type date is not JSON serializable
+- sentinella: sentinella: mirato; Eurostat aggiornati 4, file 6, documenti nuovi 9, serie cambiate 6, errori 0
+- doppio controllo: {'confermato': 7}; revisioni registrate: 69
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1249 atti, 1249 con testo; nuovi 15; testi scaricati 15; richieste 109; errori 0
-- europa: europa: 1189 atti GU L in archivio, 332 negli ultimi 30 giorni; 146 direttive con termine (25 critiche, 10 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
-- costituzione: 1 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 486 previsioni, 0 verificate oggi, 42 verificate in totale
-- verifica sedute: 5 attive, 3 confermate, 2 da riesaminare
+- legislazione: archivio GU: 1276 atti, 1276 con testo; nuovi 27; testi scaricati 27; richieste 134; errori 0
+- europa: europa: 1220 atti GU L in archivio, 363 negli ultimi 30 giorni; 146 direttive con termine (25 critiche, 11 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
+- costituzione: 2 atti con forza di legge esaminati; con segnali alti 0
+- consiglio: 543 previsioni, 0 verificate oggi, 42 verificate in totale
+- verifica sedute: 5 attive, 4 confermate, 1 da riesaminare
 - controlla.py: avvisi: 0  ->  bilancio.md
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md

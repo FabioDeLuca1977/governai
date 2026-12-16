@@ -1,4 +1,4 @@
-# Coda della verifica delle notizie, 2026-12-15
+# Coda della verifica delle notizie, 2026-12-16
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
@@ -7,9 +7,10 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 - nessuna
 
-## Schede da riverificare (4)
+## Schede da riverificare (5)
 
 - `giovani-svogliati`: fonte cambiata, fonti cambiate: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_pt_a?geo=IT&age=Y15-24&sex=T, https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ (scadenza 2027-03-07)
+- `parlamentari-piu-pagati`: fonte cambiata, fonti cambiate: https://www.bundestag.de/en/members/remuneration (scadenza 2027-03-07)
 - `sanita-tagliata`: fonte cambiata, fonti cambiate: https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf (scadenza 2027-03-07)
 - `tasse-piu-alte`: fonte cambiata, fonti cambiate: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en (scadenza 2027-03-07)
 - `superbonus`: fonte cambiata, fonti cambiate: https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)

@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-15T01:35",
+ "generato": "2026-12-16T02:36",
  "schede": {
   "vitalizi-meloni": {
    "stato": "aggiornata",
@@ -15,9 +15,11 @@
    ]
   },
   "parlamentari-piu-pagati": {
-   "stato": "aggiornata",
+   "stato": "fonte_cambiata",
    "riverifica": "2027-03-07",
-   "fonti_cambiate": []
+   "fonti_cambiate": [
+    "https://www.bundestag.de/en/members/remuneration"
+   ]
   },
   "immigrati-costano": {
    "stato": "aggiornata",

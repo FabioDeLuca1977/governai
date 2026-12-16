@@ -25,9 +25,9 @@
   "impronta": "83c38321291856eb"
  },
  "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ": {
-  "cambiata_il": "2026-12-11",
+  "cambiata_il": "2026-12-16",
   "dal": "2026-12-07",
-  "impronta": "ad72cf54aa67efb8"
+  "impronta": "52ab4dcbae3975c3"
  },
  "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table": {
   "dal": "2026-12-07",
@@ -93,8 +93,9 @@
   "impronta": "e14f202eaab8cbd5"
  },
  "https://www.bundestag.de/en/members/remuneration": {
+  "cambiata_il": "2026-12-16",
   "dal": "2026-12-07",
-  "impronta": "58cdb04802666b70"
+  "impronta": "c0652f6fbd7c3ace"
  },
  "https://www.camera.it/deputati/trattamento-economico": {
   "dal": "2026-12-07",
