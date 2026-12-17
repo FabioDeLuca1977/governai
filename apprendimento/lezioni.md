@@ -8,6 +8,7 @@
 **Indicatori che si allontanano dall'obiettivo anche senza intervento** (priorità da rivalutare):
 - 01-P13 «Spesa in R&S delle imprese, % PIL»: 0.76 % PIL (2025) contro base 0.8
 - 05-C3 «Spesa totale in R&S, % PIL»: 1.37 % PIL (2025) contro base 1.41
+- 09-C5 «16-74enni con competenze digitali almeno di base»: 51.12 % (2026) contro base 54.27
 
 ## Interpretazioni del livello AI
 

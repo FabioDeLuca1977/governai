@@ -25,9 +25,9 @@
   "impronta": "83c38321291856eb"
  },
  "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ": {
-  "cambiata_il": "2026-12-16",
+  "cambiata_il": "2026-12-17",
   "dal": "2026-12-07",
-  "impronta": "52ab4dcbae3975c3"
+  "impronta": "f1a14a4ebf96dce8"
  },
  "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table": {
   "dal": "2026-12-07",
@@ -38,12 +38,14 @@
   "impronta": "5f8abaf0606ffe37"
  },
  "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1": {
+  "cambiata_il": "2026-12-17",
   "dal": "2026-12-07",
-  "impronta": "653475bfd518cfb8"
+  "impronta": "9f97401bb316cf7c"
  },
  "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2": {
+  "cambiata_il": "2026-12-17",
   "dal": "2026-12-07",
-  "impronta": "2fd8670b669ae8dc"
+  "impronta": "8a23732c5659e278"
  },
  "https://senato.it/show-doc?id=1391924&leg=19&part=doc_dc&tipodoc=Resaula": {
   "dal": "2026-12-07",
@@ -93,9 +95,9 @@
   "impronta": "e14f202eaab8cbd5"
  },
  "https://www.bundestag.de/en/members/remuneration": {
-  "cambiata_il": "2026-12-16",
+  "cambiata_il": "2026-12-17",
   "dal": "2026-12-07",
-  "impronta": "c0652f6fbd7c3ace"
+  "impronta": "543834abed2d10ca"
  },
  "https://www.camera.it/deputati/trattamento-economico": {
   "dal": "2026-12-07",

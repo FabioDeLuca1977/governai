@@ -1,9 +1,9 @@
 stima,valore,unita,ipotesi
-"interazione online con la PA, 75-89 anni: distanza Italia - UE (2025)",-10.7,punti,differenza semplice tra due percentuali Eurostat
-"interazione online con la PA, 65-74 anni: distanza Italia - UE (2025)",-9.4,punti,differenza semplice tra due percentuali Eurostat
-"interazione online con la PA, al più licenza media: distanza Italia - UE (2025)",-12.2,punti,differenza semplice tra due percentuali Eurostat
-"interazione online con la PA, nati fuori dalla UE: distanza Italia - UE (2025)",-21.9,punti,differenza semplice tra due percentuali Eurostat
-"interazione online con la PA, 55-74 anni: istruzione alta meno istruzione bassa (2025)",43.3,punti,differenza semplice
+"interazione online con la PA, 75-89 anni: distanza Italia - UE (2026)",-9.0,punti,differenza semplice tra due percentuali Eurostat
+"interazione online con la PA, 65-74 anni: distanza Italia - UE (2026)",-8.3,punti,differenza semplice tra due percentuali Eurostat
+"interazione online con la PA, al più licenza media: distanza Italia - UE (2026)",-11.8,punti,differenza semplice tra due percentuali Eurostat
+"interazione online con la PA, nati fuori dalla UE: distanza Italia - UE (2026)",-22.3,punti,differenza semplice tra due percentuali Eurostat
+"interazione online con la PA, 55-74 anni: istruzione alta meno istruzione bassa (2026)",45.8,punti,differenza semplice
 rinnovi annui di permessi di soggiorno a scadenza (circa),1430000.0,n.,"permessi validi non di lungo periodo (4,03 mln × 53,4%) divisi per una durata media di 1,5 anni (ipotesi GovernAI)"
 pratiche annue nelle Questure tra nuovi rilasci e rinnovi (circa),1860000.0,n.,"rinnovi stimati + 426.956 nuovi permessi ISTAT 2025; esclusi duplicati, aggiornamenti e conversioni"
 "occupati sotto i 25 anni nella PA in senso stretto, IT (2025)",2.2,%,"lfsa_egan2, NACE O"

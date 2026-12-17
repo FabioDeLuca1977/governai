@@ -42,7 +42,7 @@ id,proposta,nome,unita,direzione,base,periodo_base,obiettivo,valori,ultimo,perio
 03-P2-a,03-P2,Quota rinnovabili sulla domanda elettrica,%,su,41.1,2025,62.0,"FUT,INN",,,,,manuale
 03-P2-b,03-P2,Nuova capacità rinnovabile installata,GW/anno,su,7.19,2025,10.0,"FUT,INN",,,,,manuale
 03-P2-c,03-P2,Tempo medio di autorizzazione degli impianti in area idonea,giorni,giu,,,,"INN,FID",,,,,manuale
-03-P3-a,03-P3,Perdite idriche totali in distribuzione,%,giu,42.4,2022,33.0,"FUT,BEN",42.35002822987733,2022,0.005,,in osservazione
+03-P3-a,03-P3,Perdite idriche totali in distribuzione,%,giu,42.4,2022,33.0,"FUT,BEN",42.350028229877324,2022,0.005,,in osservazione
 03-P3-b,03-P3,Regioni con perdite oltre il 50%,regioni,giu,5.0,2022,0.0,"EQU,FUT",5.0,2022,-0.0,,in osservazione
 03-P3-c,03-P3,Acqua reflua riutilizzata in agricoltura,mln m3,su,,,,FUT,,,,,manuale
 03-P4-a,03-P4,Imprese con polizza catastrofale,% imprese,su,16.0,2026-04,80.0,"SIC,FUT",,,,,manuale
@@ -145,7 +145,7 @@ id,proposta,nome,unita,direzione,base,periodo_base,obiettivo,valori,ultimo,perio
 09-C1-a,09-C1,Quota di atti VIP-AI con dati e codice pubblicati,% atti,su,0.0,2026,90.0,"FID,INN",,,,,manuale
 09-C1-b,09-C1,Quota di analisi del campione riprodotte dall'Ufficio 08-P1,% analisi,su,,,80.0,FID,,,,,manuale
 09-C1-c,09-C1,Modelli pubblici di microsimulazione con licenza aperta,modelli,su,0.0,2026,6.0,"FID,INN",,,,,manuale
-09-C2-a,09-C2,16-74enni che hanno interagito online con la PA,%,su,43.5,2025,60.0,"INN,CIT",43.51,2025,0.001,,in osservazione
+09-C2-a,09-C2,16-74enni che hanno interagito online con la PA,%,su,43.5,2025,60.0,"INN,CIT",43.51,2026,0.001,,in osservazione
 09-C2-b,09-C2,Procedimenti dell'elenco con acquisizione esclusiva via PDND,procedimenti su 100,su,,,100.0,"INN,FID",,,,,manuale
 09-C2-c,09-C2,Indennizzi pagati per 10.000 pratiche,indennizzi per 10.000 pratiche,giu,0.0,2026,,"FID,INN",,,,,manuale
 09-C3-a,09-C3,Comuni sotto i 5.000 abitanti serviti da un pool qualificato,comuni,su,0.0,2026,4000.0,"EQU,INN",,,,,manuale
@@ -154,7 +154,7 @@ id,proposta,nome,unita,direzione,base,periodo_base,obiettivo,valori,ultimo,perio
 09-C4-a,09-C4,PA su infrastrutture cloud qualificate,% amministrazioni,su,75.0,2026-07,95.0,"INN,SIC",,,,,manuale
 09-C4-b,09-C4,Incidenti cyber gravi noti in Italia,incidenti,giu,245.0,2026-H1,,SIC,,,,,manuale
 09-C4-c,09-C4,Risparmi certificati sui canoni,% canoni,su,0.0,2026,50.0,"FUT,FID",,,,,manuale
-09-C5-a,09-C5,16-74enni con competenze digitali almeno di base,%,su,54.27,2025,72.0,"INN,APC,CIT",54.27,2025,0.0,,in osservazione
+09-C5-a,09-C5,16-74enni con competenze digitali almeno di base,%,su,54.27,2025,72.0,"INN,APC,CIT",51.12,2026,-0.178,,in osservazione
 09-C5-b,09-C5,Sistemi IA che incidono su provvedimenti iscritti nell'albo con valutazione d'impatto pubblica,% sistemi,su,0.0,2026,100.0,"FID,RIS,SIC",,,,,manuale
 09-C5-c,09-C5,Personale che ha completato 24 ore su IA e dati,% dipendenti,su,,,100.0,"INN,APC",,,,,manuale
 05-C7-a,05-C7,Divario tra scuole beneficiarie e media nazionale nella quota di alunne e alunni di V primaria almeno al livello base in matematica,% del divario iniziale,giu,,2026,,"APC,EQU",,,,,manuale

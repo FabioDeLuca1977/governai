@@ -4,7 +4,7 @@
   "inflazione": {
    "registro": {
     "dal": "2026-11-07",
-    "versioni": 4,
+    "versioni": 5,
     "revisioni": [],
     "n": 0,
     "al_rialzo": 0,
@@ -435,10 +435,8 @@
     "ente": "Banca centrale europea",
     "nome": "Differenza tra i rendimenti a lungo termine di Italia e Germania",
     "pagina": "https://data.ecb.europa.eu/data/datasets/IRS",
-    "esito": "confermato",
-    "periodo_fonte": "2026-11",
-    "valore_fonte": 120.4,
-    "differenza": -0.0,
+    "esito": "non_raggiungibile",
+    "dettaglio": "504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/IRS/M.DE.L.L40.CI.0000.EUR.N.Z?format=csvdata&lastNObservations=36",
     "data": "2026-12-17"
    }
   },
@@ -892,7 +890,8 @@
   }
  },
  "riepilogo": {
-  "confermato": 7
+  "confermato": 6,
+  "non_raggiungibile": 1
  },
  "revisioni_totali": 69
 }

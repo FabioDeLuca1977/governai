@@ -1,63 +1,26 @@
 {
- "data": "2026-12-17T09:30:04",
+ "data": "2026-12-17T12:42:44",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [
-  "aact_ali01",
-  "aact_eaa01",
-  "aact_eaa06",
-  "hlth_dh030",
-  "hlth_dhc140",
-  "hlth_dm050",
-  "hlth_dm110",
-  "hlth_dpe010",
-  "hlth_silc_02",
-  "hlth_silc_05",
-  "hlth_silc_08",
-  "hlth_silc_09",
-  "hlth_silc_10",
-  "hlth_silc_11",
-  "ilc_atst01",
-  "ilc_atst02",
-  "ilc_atst03",
-  "ilc_atst04",
-  "ilc_atst06",
-  "ilc_lvhe11",
-  "ilc_lvhe12",
-  "ilc_lvhe13",
-  "ilc_lvhe15",
-  "ilc_lvho02",
-  "ilc_lvps08",
-  "ilc_lvps09",
-  "ilc_lvps15",
-  "ilc_mddu05a",
-  "ilc_mddu05b",
-  "ilc_mddw01",
-  "ilc_mddw02",
-  "ilc_mddw04",
-  "ilc_mddw05",
-  "ilc_mded01",
-  "ilc_mded02",
-  "ilc_mdes01",
-  "ilc_mdes03",
-  "ilc_mdes06",
-  "ilc_mdes07",
-  "ilc_peps13n",
-  "ilc_scp20",
-  "nama_10_a10",
-  "nama_10_a10_e",
+  "isoc_ciegi_ac",
+  "isoc_sk_dskl_i21",
   "nama_10_fcs",
-  "nama_10_gdp",
   "nama_10_lp_ulc",
-  "namq_10_gdp",
-  "sdg_02_20",
-  "sts_inpr_m",
-  "tepsr_sp200"
+  "prc_hicp_minr",
+  "sts_inpr_m"
  ],
  "file_aggiornati": [
+  "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+  "https://mit.gov.it/nfsmitgov/files/media/normativa/2026-07/m_inf.A866FAA.REG_DECRETI_R_.0000337.17-12-2025.pdf",
   "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
   "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
-  "https://www.de.mef.gov.it/modules/documenti_it/attivo_patrimonio/partecipazioni_2023/dati_partecipazioni_anno_2023.csv",
-  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
+  "https://www.camera.it/temiap/2025/07/08/OCD177-8213.pdf",
+  "https://www.camera.it/temiap/2025/07/14/OCD177-8245.pdf",
+  "https://www.camera.it/temiap/2025/11/18/OCD177-8602.pdf",
+  "https://www.camera.it/temiap/2026/02/04/OCD177-8791.pdf",
+  "https://www.camera.it/temiap/2026/06/30/OCD177-9089.pdf",
+  "https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf",
+  "https://www.istat.it/wp-content/uploads/2026/10/Serie-storiche-SETTEMBRE-retribuzioni-2026.xlsx",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
  "documenti_nuovi": [
@@ -68,7 +31,7 @@
     "05",
     "06"
    ],
-   "documento": "https://www.istat.it/comunicato-stampa/commercio-con-lestero-e-prezzi-allimport-ottobre-2026/"
+   "documento": "https://www.istat.it/comunicato-stampa/matrimoni-unioni-civili-separazioni-e-divorzi-anno-2025/"
   },
   {
    "pagina": "ISTAT - Home e comunicati",
@@ -77,7 +40,7 @@
     "05",
     "06"
    ],
-   "documento": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-novembre-2026/"
+   "documento": "https://www.istat.it/comunicato-stampa/popolazione-residente-e-dinamica-demografica-anno-2025/"
   },
   {
    "pagina": "ISTAT - Home e comunicati",
@@ -86,7 +49,7 @@
     "05",
     "06"
    ],
-   "documento": "https://www.istat.it/documenti/infografiche/"
+   "documento": "https://www.istat.it/comunicato-stampa/prezzi-delle-abitazioni-dati-provvisori-iii-trimestre-2026/"
   },
   {
    "pagina": "Corte dei conti",
@@ -94,7 +57,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=10e53327-7c8e-4a18-89c2-6bd924dbfbad"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=012b117e-06a7-4689-8d1e-444717dbb066"
   },
   {
    "pagina": "Corte dei conti",
@@ -102,23 +65,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=cb0bde76-f635-486c-82e5-7647963b68ea"
-  },
-  {
-   "pagina": "Corte dei conti",
-   "aree": [
-    "00",
-    "04"
-   ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=f9f3acc7-5407-4a6e-bd84-73743254ea3c"
-  },
-  {
-   "pagina": "Corte dei conti",
-   "aree": [
-    "00",
-    "04"
-   ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=fe9f5d46-7c58-40c7-8732-084d237fdff5"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=02936e18-dd60-411e-8a1a-d42cbda6d440"
   },
   {
    "pagina": "Gazzetta Ufficiale",
@@ -134,134 +81,44 @@
     "08",
     "09"
    ],
-   "documento": "http://www.gazzettaufficiale.it/eli/gu/2026/12/15/96/s4/html"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/sg"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00251/sg"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-16&numeroGazzetta=144"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/corte_costituzionale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-16&numeroGazzetta=50"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-16&numeroGazzetta=292"
+   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/26G00249/sg"
   }
  ],
  "errori": [],
  "script": {
-  "00_macro.py": "ok",
   "00c_congiuntura.py": "ok",
   "01_economia.py": "ok",
   "02_lavoro.py": "ok",
-  "03c_energia_redditi.py": "ok",
-  "03d_energia_gruppi.py": "ok",
-  "03f_ambiente_redditi.py": "ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\\u2264' in position 250: character maps to <undefined>",
-  "03g_ambiente_gruppi.py": "ok",
-  "03i_agricoltura_redditi.py": "ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\\u2265' in position 229: character maps to <undefined>",
-  "03j_agricoltura_gruppi.py": "ok",
-  "04b_casa_territori.py": "ok",
-  "04c_casa_redditi.py": "ok",
-  "04d_casa_gruppi.py": "ok",
-  "04f_trasporti_redditi.py": "ok",
-  "04g_trasporti_gruppi.py": "ok",
-  "06_salute.py": "ok",
+  "02f_lavoro_salari.py": "ok",
+  "03_ambiente.py": "ok",
+  "03e_ambiente_territori.py": "ok",
+  "03f_ambiente_redditi.py": "ok",
+  "04e_trasporti_territori.py": "ok",
+  "04h_ferrovie_ponti_opere.py": "ok",
   "06c_sanita_accesso.py": "ok",
-  "06d_sanita_gruppi.py": "ok",
   "06e_sanita_spesa_privata.py": "ok",
+  "07c_giustizia_accesso.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "09_pa_digitale.py": "ok",
-  "09g_partecipate_tusp.py": "ok",
+  "09i_pa_redditi.py": "ERRORE: ModuleNotFoundError: No module named 'pymupdf'",
+  "09j_pa_gruppi.py": "ok",
   "10c_fisco_aliquote.py": "ok",
   "10h_carburanti.py": "ok",
   "bm_benchmark.py": "ok"
  },
  "serie_cambiate": [
-  "03f_inquinamento_rumore_poverta",
-  "03f_inquinamento_rumore_urbanizzazione",
-  "03g_inquinamento_zona_famiglie",
-  "03g_inquinamento_zona_urbanizzazione",
-  "03g_rumore_famiglie",
-  "03i_reddito_agricolo_reale_ula",
-  "03i_reddito_agricolo_vs_salari",
-  "03j_reddito_agricolo_per_unita_lavoro",
-  "03j_unita_lavoro_agricole",
+  "00c_inflazione_annua",
+  "02_hicp_it",
+  "04e_auto_province",
+  "04h_cifre_trascritte",
   "06c_detrazione_sanitaria_fasce",
-  "10h_carburanti_europa",
-  "10h_carburanti_province",
-  "10h_carburanti_regioni",
-  "10h_carburanti_servito",
-  "10h_carburanti_settimane",
-  "bm_01_produttivita_ora",
-  "bm_06_bisogni_cure_insoddisfatti"
+  "09_competenze_digitali_base",
+  "09_comuni_classi_ampiezza",
+  "09_egov_uso_cittadini",
+  "09j_competenze_digitali_gruppi",
+  "09j_egov_per_gruppo",
+  "09j_stime_gruppi",
+  "10h_prezzi_consumo_mensili",
+  "bm_09_egov_uso"
  ],
  "modalita": "mirato"
 }
