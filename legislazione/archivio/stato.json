@@ -57,17 +57,18 @@
   "2026-12-11#288",
   "2026-12-12#289",
   "2026-12-14#290",
-  "2026-12-15#291"
+  "2026-12-15#291",
+  "2026-12-16#292"
  ],
- "ultima_esecuzione": "2026-12-16T02:30:09",
+ "ultima_esecuzione": "2026-12-17T09:55:02",
  "ultima": {
   "fascicoli_nuovi": 1,
-  "atti_nuovi": 27,
+  "atti_nuovi": 26,
   "da_normattiva": 0,
-  "testi_scaricati": 27,
-  "richieste": 134,
+  "testi_scaricati": 26,
+  "richieste": 132,
   "errori": []
  },
- "totale_atti": 1276,
- "atti_con_testo": 1276
+ "totale_atti": 1302,
+ "atti_con_testo": 1302
 }

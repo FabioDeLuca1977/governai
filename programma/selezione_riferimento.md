@@ -119,26 +119,26 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | 02-C8 | Aggancio protetto e correttore automatico e temporaneo sulla spesa pensionistica | PIENA | 1,0 | 0,00 | 95% |
 | 05-C6 | AI a scuola | ZERO | 0,2 | 0,00 | 95% |
 | 01-P5 | Energia a prezzo stabile per le PMI (PPA rinnovabili) | ESSENZIALE | 0,6 | 0,15 | 94% |
-| 01-P14 | Sfide Italia: la pubblica amministrazione compra innovazione in tre fasi | PILOTA | 0,1 | 0,03 | 92% |
+| 01-P14 | Sfide Italia: la pubblica amministrazione compra innovazione in tre fasi | PILOTA | 0,1 | 0,03 | 93% |
 | 01-P6 | Turismo che ripaga i territori: tassa di soggiorno intelligente | ZERO | 0,4 | 0,00 | 92% |
-| 09-C1 | Stato a vetro: infrastruttura aperta per l'analisi delle politiche | PIENA | 1,0 | 0,07 | 91% |
 | 06-C9 | Equipe di benessere scolastico in rete con la Casa della Comunita' | PILOTA | 0,1 | 0,03 | 91% |
-| 09-C7 | Automazione dei processi ripetitivi con riallocazione garantita | PIENA | 1,0 | 0,20 | 90% |
+| 09-C1 | Stato a vetro: infrastruttura aperta per l'analisi delle politiche | PIENA | 1,0 | 0,07 | 91% |
 | 01-P15 | Dalla scoperta all'impresa: prove di fattibilita', regole per gli spin-off, fondo di fondi deep tech | ZERO | 0,2 | 0,00 | 90% |
+| 09-C7 | Automazione dei processi ripetitivi con riallocazione garantita | PIENA | 1,0 | 0,20 | 89% |
 | 01-P10 | Controlli mirati con garanzie: usare meglio i dati che il fisco ha già, senza sorvegliare tutti | PIENA | 1,0 | 0,10 | 88% |
-| 01-P4 | Crescere conviene: eliminare i gradini dimensionali | ZERO | 0,2 | 0,01 | 87% |
+| 01-P4 | Crescere conviene: eliminare i gradini dimensionali | ZERO | 0,2 | 0,01 | 86% |
 | 01-P13 | Un solo credito per la ricerca: stabile, piu' forte per le piccole imprese, certificato prima di spendere | ZERO | 0,2 | 0,01 | 85% |
-| 05-C10 | Rete nazionale per la ricerca applicata sul modello Fraunhofer | PILOTA | 0,1 | 0,05 | 83% |
 | 02-C7 | Housing First dopo il PNRR | PIENA | 1,0 | 0,15 | 82% |
+| 05-C10 | Rete nazionale per la ricerca applicata sul modello Fraunhofer | PILOTA | 0,1 | 0,05 | 81% |
 | 04-P11 | Casa alla pari: test contro la discriminazione, dalla casa rifugio a una casa propria, fine dei ghetti, case accessibili, alloggi per chi lavora e studia in città | ESSENZIALE | 0,6 | 0,15 | 80% |
 | 02-C12 | Contratti in tempo, appalti che pagano il contratto, tirocini che formano | ZERO | 0,4 | 0,00 | 80% |
 | 07-C8 | Giustizia alla pari: aiuto legale per famiglie e ceto medio, tempi uguali tra territori, carcere solo quando serve | PIENA | 1,0 | 0,14 | 77% |
 | 01-P26 | AI nelle piccole imprese: una sola porta, soluzioni per settore, pagamento a risultato | PIENA | 1,0 | 0,08 | 77% |
 | 09-C8 | Staffetta delle competenze: il ricambio generazionale come occasione di riqualificazione | ESSENZIALE | 0,4 | 0,08 | 77% |
-| 07-C6 | Scudo cyber territoriale | PILOTA | 0,2 | 0,03 | 71% |
 | 04-P9 | Consegne pulite in citta': zone a emissioni zero per le merci | PIENA | 1,0 | 0,07 | 71% |
-| 06-C4 | Budget di cura per la non autosufficienza | PILOTA | 0,1 | 0,10 | 69% |
-| 01-P28 | Fisco che risponde, uguale ovunque: tempi garantiti, liti alla pari, squadre di giudici dove l'arretrato è più vecchio, catasto corretto dove sbaglia di più | PIENA | 1,0 | 0,11 | 65% |
+| 07-C6 | Scudo cyber territoriale | PILOTA | 0,2 | 0,03 | 71% |
+| 06-C4 | Budget di cura per la non autosufficienza | PILOTA | 0,1 | 0,10 | 70% |
+| 01-P28 | Fisco che risponde, uguale ovunque: tempi garantiti, liti alla pari, squadre di giudici dove l'arretrato è più vecchio, catasto corretto dove sbaglia di più | PIENA | 1,0 | 0,11 | 67% |
 | 05-C1 | Nessuna esclusione: squadre di prossimita' contro la dispersione | PIENA | 1,0 | 0,25 | 65% |
 | 01-P3 | IVA in tempo reale | PIENA | 1,0 | 0,15 | 57% |
 | 07-C4 | Dal bene confiscato al bene comune | ESSENZIALE | 0,6 | 0,07 | 53% |
@@ -185,7 +185,7 @@ La colonna **Robustezza** indica in quale quota delle combinazioni di pesi tra i
 | SF22 | Previdenza complementare (art. 8 d.lgs. 252/2005; art. 10 c. 1 lett. e-bis TUIR): per chi ha reddito oltre 50.000 € il risparmio d'imposta sui contributi dedotti non supera il 33% (oggi 43%); tetto di deduzione e regole invariati per tutti gli altri | SPESE_FISCALI | 0,15 | Persone iscritte a fondi pensione con reddito complessivo oltre 50.000 €; nessun effetto sotto i 50.000 € | 100% |
 | SAD03 | Accisa sul cherosene dei voli nazionali (EN.SI.04b) al 50% dell'aliquota normale in 3 anni; esenti le rotte in continuità territoriale (OSP) con Sardegna, Sicilia e isole minori | SAD | 0,12 | Compagnie aeree e chi viaggia sui voli nazionali non OSP | 100% |
 | SF23 | Libera professione intramuraria dei medici del SSN (art. 52 c. 1 lett. a-bis TUIR): i compensi contano nel reddito al 100% invece che al 75%, come gli altri redditi di lavoro | SPESE_FISCALI | 0,10 | Medici e dirigenti sanitari del SSN che svolgono attività intramoenia, con redditi in prevalenza alti | 100% |
-| RB03 | Bonus lavoratrici madri (DDL 2027 art. 57): soglia di reddito da 40.000 a 32.000 € con uscita graduale fino a 40.000 € | RIORDINO_BONUS | 0,10 | Lavoratrici madri con 2 o più figli e reddito tra 32.000 e 40.000 € | 87% |
+| RB03 | Bonus lavoratrici madri (DDL 2027 art. 57): soglia di reddito da 40.000 a 32.000 € con uscita graduale fino a 40.000 € | RIORDINO_BONUS | 0,10 | Lavoratrici madri con 2 o più figli e reddito tra 32.000 e 40.000 € | 88% |
 | RA06 | SSN: tetto di legge alla spesa per beni e servizi non sanitari degli enti, con gare centralizzate, e riduzione corrispondente del FSN (R-SAN2, area 06) | RIALLOCAZIONE | 0,10 | Fornitori non sanitari del SSN | 100% |
 | SAD08 | Abolizione di quattro SAD energetici minori: deduzione forfetaria gestori carburanti (EN.SI.18), accisa ridotta gas grandi consumatori (EN.SI.20), GPL industriale (EN.SI.15), esenzione oli lubrificanti (EN.SI.03) | SAD | 0,10 | Gestori di impianti di distribuzione, grandi consumatori industriali di gas, imprese gomma/plastica | 100% |
 | TS01 | Imposta di soggiorno: tetto massimo +2 €/notte nei comuni ad alta intensità turistica, con vincolo di destinazione a casa per residenti, trasporti e patrimonio | TASSA_SOGGIORNO | 0,10 | Chi pernotta nei comuni ad alta pressione turistica | 100% |
