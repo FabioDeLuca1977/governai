@@ -25,9 +25,9 @@
   "impronta": "83c38321291856eb"
  },
  "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ": {
-  "cambiata_il": "2026-12-17",
+  "cambiata_il": "2026-12-18",
   "dal": "2026-12-07",
-  "impronta": "f1a14a4ebf96dce8"
+  "impronta": "667af7c9b0fbbc28"
  },
  "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table": {
   "dal": "2026-12-07",
@@ -140,8 +140,9 @@
   "impronta": "ef3743f917ad64d9"
  },
  "https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/": {
+  "cambiata_il": "2026-12-18",
   "dal": "2026-12-07",
-  "impronta": "4ced80bc78bbe6cb"
+  "impronta": "cda0f33bbd1c9ca7"
  },
  "https://www.istat.it/comunicato-stampa/migrazioni-interne-e-internazionali-della-popolazione-residente-anni-2024-2025/": {
   "dal": "2026-12-07",

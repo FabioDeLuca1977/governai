@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-17T13:06",
+ "generato": "2026-12-18T12:45",
  "schede": {
   "vitalizi-meloni": {
    "stato": "aggiornata",
@@ -29,9 +29,11 @@
    "fonti_cambiate": []
   },
   "reddito-poverta": {
-   "stato": "aggiornata",
+   "stato": "fonte_cambiata",
    "riverifica": "2027-03-07",
-   "fonti_cambiate": []
+   "fonti_cambiate": [
+    "https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/"
+   ]
   },
   "sanita-tagliata": {
    "stato": "fonte_cambiata",

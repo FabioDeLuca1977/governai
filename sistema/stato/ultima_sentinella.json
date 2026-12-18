@@ -1,36 +1,64 @@
 {
- "data": "2026-12-18T09:49:22",
+ "data": "2026-12-18T12:20:21",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [
-  "ef_lf_main",
-  "ef_m_farmang",
-  "migr_eiord",
-  "migr_eirtn",
+  "nama_10_a10",
   "nama_10_a10_e",
+  "nama_10_fcs",
   "nama_10_gdp",
-  "une_rt_m"
+  "nama_10_lp_ulc",
+  "namq_10_gdp",
+  "nrg_ind_ren"
  ],
  "file_aggiornati": [
-  "https://dati.camera.it/ocd/dump/atto-19.rdf.zip",
-  "https://mit.gov.it/nfsmitgov/files/media/normativa/2026-07/m_inf.A866FAA.REG_DECRETI_R_.0000337.17-12-2025.pdf",
-  "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
-  "https://www.camera.it/temiap/2025/07/08/OCD177-8213.pdf",
-  "https://www.camera.it/temiap/2025/07/14/OCD177-8245.pdf",
-  "https://www.camera.it/temiap/2025/11/18/OCD177-8602.pdf",
-  "https://www.camera.it/temiap/2026/02/04/OCD177-8791.pdf",
-  "https://www.camera.it/temiap/2026/06/30/OCD177-9089.pdf",
-  "https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf",
-  "https://www.istat.it/wp-content/uploads/2026/10/Serie-storiche-SETTEMBRE-retribuzioni-2026.xlsx",
-  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv"
+  "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
+  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
+  "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf"
  ],
  "documenti_nuovi": [
   {
+   "pagina": "ISTAT - Home e comunicati",
+   "aree": [
+    "02",
+    "05",
+    "06"
+   ],
+   "documento": "https://www.istat.it/comunicato-stampa/dati-meteoclimatici-nelle-citta-anni-1971-2024/"
+  },
+  {
+   "pagina": "ISTAT - Home e comunicati",
+   "aree": [
+    "02",
+    "05",
+    "06"
+   ],
+   "documento": "https://www.istat.it/comunicato-stampa/fatturato-dellindustria-e-dei-servizi-ottobre-2026/"
+  },
+  {
+   "pagina": "ISTAT - Home e comunicati",
+   "aree": [
+    "02",
+    "05",
+    "06"
+   ],
+   "documento": "https://www.istat.it/comunicato-stampa/produzione-nelle-costruzioni-ottobre-2026/"
+  },
+  {
+   "pagina": "ISTAT - Home e comunicati",
+   "aree": [
+    "02",
+    "05",
+    "06"
+   ],
+   "documento": "https://www.istat.it/documenti/tavole-di-dati/"
+  },
+  {
    "pagina": "Corte dei conti",
    "aree": [
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=1e868610-0a92-41c2-9e3b-0d9d6ce6a312"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=0f8b065e-7777-4d57-ace3-c1b7edb2adb3"
   },
   {
    "pagina": "Corte dei conti",
@@ -38,7 +66,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=54e21cef-f6b7-44cc-bf72-3d5c4db83d28"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=da8b8221-0a69-4d17-bea4-0186f81d082d"
   },
   {
    "pagina": "Corte dei conti",
@@ -46,108 +74,26 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c852881d-4001-411c-bd18-14a4f60f9a45"
-  },
-  {
-   "pagina": "Corte dei conti",
-   "aree": [
-    "00",
-    "04"
-   ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=ce7df647-59ca-4081-9130-012be0a0dede"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/17/26G00250/sg"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=145"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=293"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=99"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=e2548add-1251-451d-aac2-20e6946dea4f"
   }
  ],
  "errori": [],
  "script": {
   "00_macro.py": "ok",
   "00c_congiuntura.py": "ok",
-  "02_lavoro.py": "ok",
-  "02f_lavoro_salari.py": "ok",
+  "01_economia.py": "ok",
   "03_ambiente.py": "ok",
-  "03e_ambiente_territori.py": "ok",
+  "03f_ambiente_redditi.py": "ok",
   "03j_agricoltura_gruppi.py": "ok",
-  "04e_trasporti_territori.py": "ok",
-  "04h_ferrovie_ponti_opere.py": "ok",
-  "06c_sanita_accesso.py": "ok",
-  "07_giustizia.py": "ok",
-  "07c_giustizia_accesso.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "06e_sanita_spesa_privata.py": "ok",
   "09_pa_digitale.py": "ok",
   "10h_carburanti.py": "ok",
-  "13_proposte_camera.py": "ok"
+  "bm_benchmark.py": "ok"
  },
  "serie_cambiate": [
-  "04h_cifre_trascritte",
-  "06c_detrazione_sanitaria_fasce",
-  "07_ordini_allontanamento_eurostat",
-  "07_rimpatri_eurostat",
-  "10h_carburanti_province",
-  "10h_carburanti_regioni",
-  "10h_carburanti_servito",
-  "13_proposte_camera"
+  "03_quota_rinnovabili_red",
+  "bm_01_produttivita_ora",
+  "bm_03_rinnovabili_quota"
  ],
  "modalita": "mirato"
 }

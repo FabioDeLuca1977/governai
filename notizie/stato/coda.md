@@ -1,4 +1,4 @@
-# Coda della verifica delle notizie, 2026-12-17
+# Coda della verifica delle notizie, 2026-12-18
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
@@ -7,10 +7,11 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 - nessuna
 
-## Schede da riverificare (5)
+## Schede da riverificare (6)
 
 - `giovani-svogliati`: fonte cambiata, fonti cambiate: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_pt_a?geo=IT&age=Y15-24&sex=T, https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2 (scadenza 2027-03-07)
 - `parlamentari-piu-pagati`: fonte cambiata, fonti cambiate: https://www.bundestag.de/en/members/remuneration (scadenza 2027-03-07)
+- `reddito-poverta`: fonte cambiata, fonti cambiate: https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/ (scadenza 2027-03-07)
 - `sanita-tagliata`: fonte cambiata, fonti cambiate: https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf (scadenza 2027-03-07)
 - `tasse-piu-alte`: fonte cambiata, fonti cambiate: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en (scadenza 2027-03-07)
 - `superbonus`: fonte cambiata, fonti cambiate: https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)
@@ -42,6 +43,7 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 ## Verificate di recente da altri (possibili candidate, da scegliere per diffusione e rilevanza pubblica)
 
+- 2026-12-18 · Open Fact-checking · Il selfie tra Giorgia Meloni e il leader egiziano al Sisi al G20 è fatto con l’IA — https://www.open.online/2026/12/18/meloni-al-sisi-selfie-g20-ia-fact-check/
 - 2026-12-15 · Open Fact-checking · Il video dell’anziano che consegna il pane ai bambini a Gaza è generato con l’IA — https://www.open.online/2026/12/15/video-pane-bambini-macerie-ia-fact-check/
 - 2026-12-15 · Open Fact-checking · La strage di Odessa non è opera di nazisti e infiltrati protetti dalla Cia — https://www.open.online/2026/12/15/strage-odessa-sentenza-corte-europea-cia-fact-check/
 - 2026-12-14 · Open Fact-checking · Il video del contadino in Cisgiordania contro i coloni israeliani è creato con l’IA — https://www.open.online/2026/12/15/video-contadino-soldato-cisgiordania-ia-fact-check/
@@ -54,5 +56,4 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - 2026-12-11 · Open Fact-checking · Questo grafico su Zelensky non risulta pubblicato da The Economist — https://www.open.online/2026/12/11/zelensky-19-giorni-ucraina-grafico-economist-fact-check/
 - 2026-12-11 · Open Fact-checking · Il video di Susan Dell “rettiliana” e il naso che si allunga è opera dell’IA — https://www.open.online/2026/12/11/susan-dell-bambina-tira-naso-video-ia-rettiliani-fact-check/
 - 2026-12-11 · IDMO, Osservatorio italiano sui media digitali · Disney, Google e Yahoo tra i 141 grandi marchi che convogliano risorse pubblicitarie sulle content farm prodotte con l’intelligenza artificiale — https://www.idmo.it/2026/12/11/disney-google-e-yahoo-tra-i-141-grandi-marchi-che-convogliano-risorse-pubblicitarie-sulle-content-farm-prodotte-con-lintelligenza-artificiale/
-- 2026-12-10 · Open Fact-checking · Zelensky non ha acquistato la società madre di Pornhub per 670 milioni di dollari — https://www.open.online/2026/12/10/zelensky-pornhub-aylo-vendita-falsa-fact-check/
 - 2026-12-10 · IDMO, Osservatorio italiano sui media digitali · La Russia prende di mira i candidati pro-Ucraina alle presidenziali francesi con 230 affermazioni false — https://www.idmo.it/2026/12/10/la-russia-prende-di-mira-i-candidati-pro-ucraina-alle-presidenziali-francesi-con-230-affermazioni-false/
