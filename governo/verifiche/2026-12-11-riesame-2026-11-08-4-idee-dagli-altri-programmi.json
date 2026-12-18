@@ -1,9 +1,11 @@
 {
  "seduta": "2026-12-11-riesame-2026-11-08-4-idee-dagli-altri-programmi",
- "verificata": "2026-12-17",
- "eta_giorni": 6,
- "esito": "confermata",
- "motivi": [],
+ "verificata": "2026-12-18",
+ "eta_giorni": 7,
+ "esito": "da riesaminare",
+ "motivi": [
+  "nuovo obbligo UE critico: 32023L2864 (termine 2025-07-10)"
+ ],
  "note": [],
  "titolo": "Riesame: Idee dagli altri programmi e aggiornamento alla legislazione vigente"
 }

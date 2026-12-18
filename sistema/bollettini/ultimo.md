@@ -1,21 +1,23 @@
-# Bollettino GovernAI — 2026-12-17
+# Bollettino GovernAI — 2026-12-18
 
-*Generato automaticamente da `sistema/pipeline.py` alle 13:04. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 10:00. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: isoc_ciegi_ac, isoc_sk_dskl_i21, nama_10_fcs, nama_10_lp_ulc, prc_hicp_minr, sts_inpr_m
-- File ufficiali aggiornati: 12
-- Serie cambiate e archiviate in `dati/storico/`: 00c_inflazione_annua, 02_hicp_it, 04e_auto_province, 04h_cifre_trascritte, 06c_detrazione_sanitaria_fasce, 09_competenze_digitali_base, 09_comuni_classi_ampiezza, 09_egov_uso_cittadini, 09j_competenze_digitali_gruppi, 09j_egov_per_gruppo, 09j_stime_gruppi, 10h_prezzi_consumo_mensili, bm_09_egov_uso
-- Documenti nuovi sulle pagine osservate: 6
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/matrimoni-unioni-civili-separazioni-e-divorzi-anno-2025/
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/popolazione-residente-e-dinamica-demografica-anno-2025/
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/prezzi-delle-abitazioni-dati-provvisori-iii-trimestre-2026/
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=012b117e-06a7-4689-8d1e-444717dbb066
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=02936e18-dd60-411e-8a1a-d42cbda6d440
-  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/16/26G00249/sg
-- Problemi: 07c_giustizia_accesso.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 09i_pa_redditi.py ERRORE: ModuleNotFoundError: No module named 'pymupdf'
+- Dataset Eurostat aggiornati: ef_lf_main, ef_m_farmang, migr_eiord, migr_eirtn, nama_10_a10_e, nama_10_gdp, une_rt_m
+- File ufficiali aggiornati: 11
+- Serie cambiate e archiviate in `dati/storico/`: 04h_cifre_trascritte, 06c_detrazione_sanitaria_fasce, 07_ordini_allontanamento_eurostat, 07_rimpatri_eurostat, 10h_carburanti_province, 10h_carburanti_regioni, 10h_carburanti_servito, 13_proposte_camera
+- Documenti nuovi sulle pagine osservate: 8
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=1e868610-0a92-41c2-9e3b-0d9d6ce6a312
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=54e21cef-f6b7-44cc-bf72-3d5c4db83d28
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c852881d-4001-411c-bd18-14a4f60f9a45
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=ce7df647-59ca-4081-9130-012be0a0dede
+  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/17/26G00250/sg
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=145
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=293
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=99
+- Problemi: 07c_giustizia_accesso.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 
 ## 2. Cruscotto
 
@@ -78,29 +80,27 @@ Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-**6 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/matrimoni-unioni-civili-separazioni-e-divorzi-anno-2025/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/popolazione-residente-e-dinamica-demografica-anno-2025/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/prezzi-delle-abitazioni-dati-provvisori-iii-trimestre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=012b117e-06a7-4689-8d1e-444717dbb066 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=02936e18-dd60-411e-8a1a-d42cbda6d440 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/16/26G00249/sg → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+**8 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=1e868610-0a92-41c2-9e3b-0d9d6ce6a312 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=54e21cef-f6b7-44cc-bf72-3d5c4db83d28 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c852881d-4001-411c-bd18-14a4f60f9a45 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=ce7df647-59ca-4081-9130-012be0a0dede → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/17/26G00250/sg → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=145 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=293 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=99 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 6, file 12, documenti nuovi 6, serie cambiate 13, errori 0
-- doppio controllo: {'confermato': 6, 'non_raggiungibile': 1}; revisioni registrate: 69
+- sentinella: sentinella: mirato; Eurostat aggiornati 7, file 11, documenti nuovi 8, serie cambiate 8, errori 0
+- doppio controllo: {'confermato': 7}; revisioni registrate: 69
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1302 atti, 1302 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- europa: europa: 1260 atti GU L in archivio, 382 negli ultimi 30 giorni; 149 direttive con termine (25 critiche, 11 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
+- legislazione: archivio GU: 1332 atti, 1332 con testo; nuovi 30; testi scaricati 30; richieste 130; errori 0
+- europa: europa: 1291 atti GU L in archivio, 403 negli ultimi 30 giorni; 148 direttive con termine (24 critiche, 11 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 24
 - costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
 - consiglio: 597 previsioni, 0 verificate oggi, 42 verificate in totale
-- verifica sedute: 5 attive, 5 confermate, 0 da riesaminare
+- verifica sedute: 5 attive, 0 confermate, 5 da riesaminare; riesame accodato: 2026-12-18-riesame-2026-12-08-riesame-2026-11-08-2-servizi-che-rendono.md
 - controlla.py: avvisi: 0  ->  bilancio.md
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
 - ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
-
-## 6. Nota del livello AI
-
-Livello AI non eseguito: credenziali dell'API di Claude assenti (impostare la variabile d'ambiente ANTHROPIC_API_KEY).

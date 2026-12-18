@@ -1,9 +1,11 @@
 {
  "seduta": "2026-12-09-riesame-2026-11-08-3-sprechi-che-non-tornano",
- "verificata": "2026-12-17",
- "eta_giorni": 8,
- "esito": "confermata",
- "motivi": [],
+ "verificata": "2026-12-18",
+ "eta_giorni": 9,
+ "esito": "da riesaminare",
+ "motivi": [
+  "nuovo obbligo UE critico: 32024L1226 (termine 2025-05-20)"
+ ],
  "note": [],
  "titolo": "Riesame: Sprechi che non tornano: regole permanenti contro la spesa inefficiente"
 }

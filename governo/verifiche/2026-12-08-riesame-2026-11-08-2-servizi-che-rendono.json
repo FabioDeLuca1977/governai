@@ -1,9 +1,12 @@
 {
  "seduta": "2026-12-08-riesame-2026-11-08-2-servizi-che-rendono",
- "verificata": "2026-12-17",
- "eta_giorni": 9,
- "esito": "confermata",
- "motivi": [],
+ "verificata": "2026-12-18",
+ "eta_giorni": 10,
+ "esito": "da riesaminare",
+ "motivi": [
+  "nuovo obbligo UE critico: 32024L1226 (termine 2025-05-20)"
+ ],
  "note": [],
- "titolo": "Riesame: Servizi che rendono: dove investire ogni euro liberato"
+ "titolo": "Riesame: Servizi che rendono: dove investire ogni euro liberato",
+ "riesame_accodato": "2026-12-18-riesame-2026-12-08-riesame-2026-11-08-2-servizi-che-rendono.md"
 }

@@ -1,29 +1,28 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-18",
  "fonti": {
-  "cellar_gu_l": "ok: 1 atti nuovi dal 2026-12-10",
+  "cellar_gu_l": "ok: 31 atti nuovi dal 2026-12-10",
   "cellar_testi": "0/0 testi di direttive",
-  "cellar_direttive": "ok: 152 direttive con termine tra 2023-12-17 e 2028-12-17",
-  "cellar_proposte": "ok: 47 proposte dal 2026-10-18",
+  "cellar_direttive": "ok: 151 direttive con termine tra 2023-12-18 e 2028-12-18",
+  "cellar_proposte": "ok: 54 proposte dal 2026-10-19",
   "cellar_semestre": "ok: 17 documenti",
-  "cellar_testo_csr": "ok (riscaricato)",
   "ecfin_edp": "ok: 9 passaggi",
   "eurinfra": "ok: 85 procedure (il sito dichiara 85)",
   "dpe_aggiornamenti": "ok: 10 aggiornamenti"
  },
- "ultima_esecuzione": "2026-12-17T13:03:42",
+ "ultima_esecuzione": "2026-12-18T09:59:44",
  "archivio": {
-  "atti_gu_l": 1260,
+  "atti_gu_l": 1291,
   "dal": "2026-09-09",
-  "direttive_monitorate": 152,
-  "proposte_ue": 100,
-  "testi": 1
+  "direttive_monitorate": 151,
+  "proposte_ue": 107,
+  "testi": 8
  },
  "totali": {
-  "novita_30g": 382,
-  "scadenze": 149,
+  "novita_30g": 403,
+  "scadenze": 148,
   "scadenze_per_priorita": {
-   "critica": 25,
+   "critica": 24,
    "alta": 11,
    "media": 94,
    "bassa": 19
@@ -35,47 +34,47 @@
  "per_area": {
   "01": {
    "nome": "Economia e imprese",
-   "novita_30g": 112,
+   "novita_30g": 114,
    "novita_30g_alta": 9,
-   "obblighi_30g": 35,
+   "obblighi_30g": 34,
    "opportunita_30g": 6,
    "vincoli_bilancio_30g": 2,
    "direttive_in_scadenza_12m": 13,
    "direttive_scadute_senza_misure": 1,
    "direttive_con_infrazione": 13,
    "infrazioni_aperte": 31,
-   "proposte_ue_30g": 8
+   "proposte_ue_30g": 12
   },
   "02": {
    "nome": "Lavoro, welfare e famiglia",
-   "novita_30g": 27,
+   "novita_30g": 26,
    "novita_30g_alta": 4,
-   "obblighi_30g": 11,
+   "obblighi_30g": 10,
    "opportunita_30g": 0,
    "vincoli_bilancio_30g": 0,
    "direttive_in_scadenza_12m": 4,
    "direttive_scadute_senza_misure": 0,
    "direttive_con_infrazione": 1,
    "infrazioni_aperte": 9,
-   "proposte_ue_30g": 0
+   "proposte_ue_30g": 1
   },
   "03": {
    "nome": "Ambiente, energia e agricoltura",
    "novita_30g": 182,
-   "novita_30g_alta": 8,
-   "obblighi_30g": 58,
+   "novita_30g_alta": 9,
+   "obblighi_30g": 60,
    "opportunita_30g": 4,
    "vincoli_bilancio_30g": 0,
    "direttive_in_scadenza_12m": 11,
    "direttive_scadute_senza_misure": 1,
    "direttive_con_infrazione": 12,
    "infrazioni_aperte": 37,
-   "proposte_ue_30g": 7
+   "proposte_ue_30g": 11
   },
   "04": {
    "nome": "Infrastrutture e territori",
    "novita_30g": 70,
-   "novita_30g_alta": 7,
+   "novita_30g_alta": 6,
    "obblighi_30g": 21,
    "opportunita_30g": 2,
    "vincoli_bilancio_30g": 0,
@@ -87,20 +86,20 @@
   },
   "05": {
    "nome": "Istruzione, ricerca e cultura",
-   "novita_30g": 25,
+   "novita_30g": 23,
    "novita_30g_alta": 7,
-   "obblighi_30g": 13,
+   "obblighi_30g": 11,
    "opportunita_30g": 3,
    "vincoli_bilancio_30g": 0,
    "direttive_in_scadenza_12m": 2,
    "direttive_scadute_senza_misure": 0,
    "direttive_con_infrazione": 0,
    "infrazioni_aperte": 0,
-   "proposte_ue_30g": 5
+   "proposte_ue_30g": 6
   },
   "06": {
    "nome": "Salute",
-   "novita_30g": 93,
+   "novita_30g": 92,
    "novita_30g_alta": 2,
    "obblighi_30g": 29,
    "opportunita_30g": 0,
@@ -109,37 +108,37 @@
    "direttive_scadute_senza_misure": 0,
    "direttive_con_infrazione": 2,
    "infrazioni_aperte": 3,
-   "proposte_ue_30g": 2
+   "proposte_ue_30g": 3
   },
   "07": {
    "nome": "Giustizia, interno e difesa",
-   "novita_30g": 55,
-   "novita_30g_alta": 17,
-   "obblighi_30g": 23,
+   "novita_30g": 52,
+   "novita_30g_alta": 16,
+   "obblighi_30g": 21,
    "opportunita_30g": 5,
    "vincoli_bilancio_30g": 0,
    "direttive_in_scadenza_12m": 6,
    "direttive_scadute_senza_misure": 1,
-   "direttive_con_infrazione": 5,
+   "direttive_con_infrazione": 4,
    "infrazioni_aperte": 8,
-   "proposte_ue_30g": 5
+   "proposte_ue_30g": 8
   },
   "08": {
    "nome": "Esteri, Europa e istituzioni",
-   "novita_30g": 172,
-   "novita_30g_alta": 26,
-   "obblighi_30g": 39,
+   "novita_30g": 182,
+   "novita_30g_alta": 25,
+   "obblighi_30g": 37,
    "opportunita_30g": 10,
    "vincoli_bilancio_30g": 1,
    "direttive_in_scadenza_12m": 2,
    "direttive_scadute_senza_misure": 1,
-   "direttive_con_infrazione": 3,
+   "direttive_con_infrazione": 2,
    "infrazioni_aperte": 5,
-   "proposte_ue_30g": 8
+   "proposte_ue_30g": 10
   },
   "09": {
    "nome": "PA e digitale",
-   "novita_30g": 29,
+   "novita_30g": 30,
    "novita_30g_alta": 2,
    "obblighi_30g": 11,
    "opportunita_30g": 0,
@@ -148,7 +147,7 @@
    "direttive_scadute_senza_misure": 0,
    "direttive_con_infrazione": 2,
    "infrazioni_aperte": 2,
-   "proposte_ue_30g": 1
+   "proposte_ue_30g": 2
   }
  },
  "semestre": {
@@ -177,16 +176,6 @@
    "infrazione": "2024_2053",
    "aree": "01,03,08",
    "proposte": "03-P3"
-  },
-  {
-   "priorita": "critica",
-   "celex": "32019L1937",
-   "titolo": "Direttiva (UE) 2019/1937 del Parlamento europeo e del Consiglio, del 23 ottobre 2019, riguardante la protezione delle persone che segnalano violazioni del diritto dell’Unione",
-   "termine_recepimento": "2023-12-17",
-   "stato": "procedura d'infrazione aperta",
-   "infrazione": "2025_0276",
-   "aree": "07,08",
-   "proposte": ""
   },
   {
    "priorita": "critica",
@@ -256,6 +245,16 @@
    "stato": "procedura d'infrazione aperta",
    "infrazione": "2025_0335",
    "aree": "01",
+   "proposte": ""
+  },
+  {
+   "priorita": "critica",
+   "celex": "32024L0869",
+   "titolo": "Direttiva (UE) 2024/869 del Parlamento europeo e del Consiglio, del 13 marzo 2024, recante modifica della direttiva 2004/37/CE del Parlamento europeo e del Consiglio e della direttiva 98/24/CE del Consiglio per quanto riguarda i valori limite per il piombo e i suoi composti inorganici e per i diisocianati",
+   "termine_recepimento": "2026-04-09",
+   "stato": "procedura d'infrazione aperta",
+   "infrazione": "2026_0247",
+   "aree": "02,03,06",
    "proposte": ""
   }
  ]

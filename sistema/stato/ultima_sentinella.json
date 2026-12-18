@@ -1,18 +1,18 @@
 {
- "data": "2026-12-17T12:42:44",
+ "data": "2026-12-18T09:49:22",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [
-  "isoc_ciegi_ac",
-  "isoc_sk_dskl_i21",
-  "nama_10_fcs",
-  "nama_10_lp_ulc",
-  "prc_hicp_minr",
-  "sts_inpr_m"
+  "ef_lf_main",
+  "ef_m_farmang",
+  "migr_eiord",
+  "migr_eirtn",
+  "nama_10_a10_e",
+  "nama_10_gdp",
+  "une_rt_m"
  ],
  "file_aggiornati": [
-  "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+  "https://dati.camera.it/ocd/dump/atto-19.rdf.zip",
   "https://mit.gov.it/nfsmitgov/files/media/normativa/2026-07/m_inf.A866FAA.REG_DECRETI_R_.0000337.17-12-2025.pdf",
-  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
   "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
   "https://www.camera.it/temiap/2025/07/08/OCD177-8213.pdf",
   "https://www.camera.it/temiap/2025/07/14/OCD177-8245.pdf",
@@ -21,35 +21,16 @@
   "https://www.camera.it/temiap/2026/06/30/OCD177-9089.pdf",
   "https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf",
   "https://www.istat.it/wp-content/uploads/2026/10/Serie-storiche-SETTEMBRE-retribuzioni-2026.xlsx",
-  "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
+  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv"
  ],
  "documenti_nuovi": [
   {
-   "pagina": "ISTAT - Home e comunicati",
+   "pagina": "Corte dei conti",
    "aree": [
-    "02",
-    "05",
-    "06"
+    "00",
+    "04"
    ],
-   "documento": "https://www.istat.it/comunicato-stampa/matrimoni-unioni-civili-separazioni-e-divorzi-anno-2025/"
-  },
-  {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/comunicato-stampa/popolazione-residente-e-dinamica-demografica-anno-2025/"
-  },
-  {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/comunicato-stampa/prezzi-delle-abitazioni-dati-provvisori-iii-trimestre-2026/"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=1e868610-0a92-41c2-9e3b-0d9d6ce6a312"
   },
   {
    "pagina": "Corte dei conti",
@@ -57,7 +38,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=012b117e-06a7-4689-8d1e-444717dbb066"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=54e21cef-f6b7-44cc-bf72-3d5c4db83d28"
   },
   {
    "pagina": "Corte dei conti",
@@ -65,7 +46,15 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=02936e18-dd60-411e-8a1a-d42cbda6d440"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c852881d-4001-411c-bd18-14a4f60f9a45"
+  },
+  {
+   "pagina": "Corte dei conti",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=ce7df647-59ca-4081-9130-012be0a0dede"
   },
   {
    "pagina": "Gazzetta Ufficiale",
@@ -81,44 +70,84 @@
     "08",
     "09"
    ],
-   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/16/26G00249/sg"
+   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/17/26G00250/sg"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=145"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=293"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=99"
   }
  ],
  "errori": [],
  "script": {
+  "00_macro.py": "ok",
   "00c_congiuntura.py": "ok",
-  "01_economia.py": "ok",
   "02_lavoro.py": "ok",
   "02f_lavoro_salari.py": "ok",
   "03_ambiente.py": "ok",
   "03e_ambiente_territori.py": "ok",
-  "03f_ambiente_redditi.py": "ok",
+  "03j_agricoltura_gruppi.py": "ok",
   "04e_trasporti_territori.py": "ok",
   "04h_ferrovie_ponti_opere.py": "ok",
   "06c_sanita_accesso.py": "ok",
-  "06e_sanita_spesa_privata.py": "ok",
+  "07_giustizia.py": "ok",
   "07c_giustizia_accesso.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "09_pa_digitale.py": "ok",
-  "09i_pa_redditi.py": "ERRORE: ModuleNotFoundError: No module named 'pymupdf'",
-  "09j_pa_gruppi.py": "ok",
-  "10c_fisco_aliquote.py": "ok",
   "10h_carburanti.py": "ok",
-  "bm_benchmark.py": "ok"
+  "13_proposte_camera.py": "ok"
  },
  "serie_cambiate": [
-  "00c_inflazione_annua",
-  "02_hicp_it",
-  "04e_auto_province",
   "04h_cifre_trascritte",
   "06c_detrazione_sanitaria_fasce",
-  "09_competenze_digitali_base",
-  "09_comuni_classi_ampiezza",
-  "09_egov_uso_cittadini",
-  "09j_competenze_digitali_gruppi",
-  "09j_egov_per_gruppo",
-  "09j_stime_gruppi",
-  "10h_prezzi_consumo_mensili",
-  "bm_09_egov_uso"
+  "07_ordini_allontanamento_eurostat",
+  "07_rimpatri_eurostat",
+  "10h_carburanti_province",
+  "10h_carburanti_regioni",
+  "10h_carburanti_servito",
+  "13_proposte_camera"
  ],
  "modalita": "mirato"
 }

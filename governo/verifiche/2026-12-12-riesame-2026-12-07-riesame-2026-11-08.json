@@ -1,9 +1,11 @@
 {
  "seduta": "2026-12-12-riesame-2026-12-07-riesame-2026-11-08",
- "verificata": "2026-12-17",
- "eta_giorni": 5,
- "esito": "confermata",
- "motivi": [],
+ "verificata": "2026-12-18",
+ "eta_giorni": 6,
+ "esito": "da riesaminare",
+ "motivi": [
+  "nuovo obbligo UE critico: 32023L2864 (termine 2025-07-10)"
+ ],
  "note": [
   "programma in vigore finanziabile senza deficit (spesa 10.13  coperture 11.86  proposte 86/127)"
  ],
