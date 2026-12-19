@@ -1828,7 +1828,8 @@
     const v = c[7 + CM.campi.indexOf(i.id)], g = CM.gruppi[`${i.id}|${c[4]}|${c[5]}`];
     const prima = i.prima ? c[7 + CM.campi.indexOf(i.prima)] : null;
     let conf = "";
-    if (v != null && g) {
+    if (v != null && (i.senza_confronto || []).includes(c[2])) conf = `<p class="cm-conf">${esc(i.perche_no)}</p>`;
+    else if (v != null && g) {
       const [n, q1, med, q3, dove] = g;
       const pari = cmNum(v, i) === cmNum(med, i);
       const come = pari || (v >= q1 && v <= q3) ? "Come molti Comuni simili" : v > q3 ? i.alto || "Più alto di molti Comuni simili" : i.basso || "Più basso di molti Comuni simili";

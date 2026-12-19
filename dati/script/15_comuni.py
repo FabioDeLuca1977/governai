@@ -30,6 +30,9 @@ U = {
     "suolo": "https://www.snpambiente.it/wp-content/uploads/2026/10/consumo_suolo_2026_dati_principali-1.xlsx",
     "sisma": "https://rischi.protezionecivile.gov.it/static/4717c6a369cdc298b69730c9d740e39a/classificazione-sismica-aggiornata-maggio-2025.csv",
     "idro": "https://idrogeo.isprambiente.it/api/pir/comuni",
+    "censimento": "https://esploradati.istat.it/databrowser/DWL/PERMPOP/MUN/DCSS_ISTR_LAV_PEN_2%20-%20Istruzione,%20lavoro%20e%20spostamenti%20per%20studio%20o%20lavoro%20-%20intero%20ds.csv.zip",
+    "giovani": "https://www.istat.it/storage/misura-comune/4-Istruzione.xlsx",
+    "sociale": "https://www.istat.it/storage/misura-comune/10b-Servizi-sociali-per-abitante.xlsx",
 }
 
 
@@ -215,7 +218,67 @@ def idro(an: pd.DataFrame) -> pd.DataFrame:
     return collega(an, d, ["pop_frane", "pop_alluvioni"], "frane e alluvioni")
 
 
-FONTE = ("Istat (elenco dei Comuni; popolazione 2019 e 2026), MEF (dichiarazioni 2025, redditi 2024), OpenCivitas 2023, RGS (pagamenti 2025), "
+def censimento() -> pd.DataFrame:
+    """Censimento permanente Istat: righe di Comune, totale di sesso e cittadinanza, 15 anni e più (lavoro) e 25-49 anni (titoli di studio).
+    Il file intero è 4,6 GB: si legge a blocchi una volta sola e la parte utile resta in dati/raw."""
+    f = RAW / "15_censimento_ridotto.csv"
+    if not f.exists():
+        nome = "15_istat_censimento_istruzione_lavoro.zip"
+        if not (RAW / nome).exists():
+            scarica(U["censimento"], nome)
+        pat = re.compile(rb'^"(?:\d{6}|IT)"\|[^\n]*\|"T"\|"totale"\|"(?:Y_GE15|Y25-49)"\|"[^"\n]*"\|"TOTAL"\|[^\n]*\|"(?:2019|2023|2024)"\|[^\n]*\n', re.M)
+        z = zipfile.ZipFile(RAW / nome)
+        resto, parti = b"", []
+        with z.open(z.infolist()[0]) as h:
+            while b := h.read(1 << 25):
+                b = resto + b
+                k = b.rfind(b"\n") + 1
+                resto = b[k:]
+                parti += pat.findall(b[:k])
+        f.write_bytes(b"".join(parti))
+    d = pd.read_csv(f, sep="|", header=None, dtype=str, keep_default_na=False, usecols=[0, 1, 6, 10, 12, 14, 16, 18, 20])
+    d.columns = ["istat", "nome", "eta", "titolo", "lavoro", "dest", "motivo", "anno", "v"]
+    d = d[(d.dest == "ALL") & (d.motivo == "ALL")]
+    return d.assign(v=pd.to_numeric(d.v, errors="coerce"))
+
+
+def lavoro_studio(an: pd.DataFrame) -> pd.DataFrame:
+    d = censimento()
+    nomi = d.drop_duplicates("istat").set_index("istat").nome
+    lav = d[(d.eta == "Y_GE15") & (d.titolo == "ALL")].pivot_table(index="istat", columns=["anno", "lavoro"], values="v", aggfunc="first")
+    stu = d[(d.eta == "Y25-49") & (d.lavoro == "99")].pivot_table(index="istat", columns=["anno", "titolo"], values="v", aggfunc="first")
+    o = pd.DataFrame(index=nomi.index)
+    for a in ("2019", "2024"):
+        o[f"diplomati_{a}"] = 100 * stu[a][["USE_IF", "BL", "ML_RDD"]].fillna(0).sum(axis=1) / stu[a]["ALL"]
+    # niente occupati 2019: nel 2022 la serie salta (Cannobio, al confine svizzero: da 34% a 51% in un anno), quindi il confronto non vale
+    o["occupati_2024"] = 100 * lav["2024"]["1"] / lav["2024"]["99"]
+    o["disoccupati"] = 100 * lav["2023"]["12"].fillna(0) / lav["2023"]["22"]
+    campi = list(o.columns)
+    o["nome"] = nomi
+    return collega(an, o.drop(index="IT").reset_index(names="istat"), campi, "lavoro e studio")
+
+
+def tavola_istat(url: str, nome: str, foglio: str, anno: int, campo: str) -> pd.DataFrame:
+    """Una tavola comunale di «A misura di Comune» (Istat, statistica sperimentale). I segni «-», «.» e «..» sono dati mancanti."""
+    x = pd.ExcelFile(io.BytesIO(scarica(url, nome)))
+    t = x.parse(next(f for f in x.sheet_names if f.startswith(foglio)), header=3, dtype=object, keep_default_na=False)
+    t.columns = [str(c) for c in t.columns]
+    t = t[t["Codice comune Istat"].astype(str).str.fullmatch(r"\d{6}")]
+    return pd.DataFrame({"istat": t["Codice comune Istat"].astype(str), "nome": t["Denominazione comune"], "regione": t["Denominazione regione"],
+                         campo: pd.to_numeric(t[str(anno)], errors="coerce")})
+
+
+def giovani_fermi(an: pd.DataFrame) -> pd.DataFrame:
+    return collega(an, tavola_istat(U["giovani"], "15_misura_istruzione.xlsx", "Tav. 6.1", 2022, "giovani_fermi"), ["giovani_fermi"], "giovani")
+
+
+def spesa_sociale(an: pd.DataFrame) -> pd.DataFrame:
+    t = tavola_istat(U["sociale"], "15_misura_sociale.xlsx", "Tav. 2.1", 2022, "spesa_sociale")
+    t.loc[t.spesa_sociale <= 0, "spesa_sociale"] = np.nan   # zero: spesso il Comune non ha risposto o il servizio è di un altro ente
+    return collega(an, t, ["spesa_sociale"], "spesa sociale")
+
+
+FONTE = ("Istat (elenco dei Comuni; popolazione 2019 e 2026; censimento permanente 2019, 2023 e 2024; A misura di Comune 2022), MEF (dichiarazioni 2025, redditi 2024), OpenCivitas 2023, RGS (pagamenti 2025), "
          "ISPRA (rifiuti 2019 e 2024, suolo 2025, IdroGEO frane e alluvioni), Protezione civile (zone sismiche, maggio 2025)")
 
 
@@ -224,9 +287,10 @@ def main() -> int:
         idro(anagrafe())
         return 0
     an = anagrafe()
-    t = pd.concat([an] + [f(an) for f in (popolazione, confini, redditi, conti, pagamenti, rifiuti, suolo, sisma, idro)], axis=1)
+    t = pd.concat([an] + [f(an) for f in (popolazione, confini, lavoro_studio, giovani_fermi, spesa_sociale, redditi, conti, pagamenti, rifiuti, suolo, sisma, idro)], axis=1)
     assert len(t) == len(an) and t.abitanti.notna().mean() > 0.99
-    t.loc[t.confini_cambiati == 1, ["abitanti_2019", "var_abitanti", "differenziata_2019"]] = np.nan   # territori diversi: confronto nel tempo non valido
+    t.loc[t.confini_cambiati == 1, ["abitanti_2019", "var_abitanti", "differenziata_2019", "diplomati_2019"]] = np.nan   # territori diversi: confronto nel tempo non valido
+    t.loc[~(t.abitanti > 1000), "disoccupati"] = np.nan   # stima troppo incerta nei Comuni molto piccoli (sezione 4 della regola)
     num = [c for c in t.columns if c not in an.columns and c != "zona_sismica"]
     t[num] = t[num].apply(pd.to_numeric, errors="coerce").replace([np.inf, -np.inf], np.nan).round(2)
     print(t[num].describe().T[["count", "min", "50%", "max"]].to_string())

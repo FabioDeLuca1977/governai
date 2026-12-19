@@ -9,7 +9,7 @@ testi:
   speciale: "Il confronto tra spesa e servizi esiste solo per i Comuni delle Regioni a statuto ordinario."
   limiti:
     - "Un numero diverso dagli altri non prova uno spreco, un merito o una colpa. Può dipendere da turismo, montagna, terremoti o lavori straordinari."
-    - "Mancano ancora lavoro, scuola e salute: dati per Comune esistono e li aggiungeremo dopo i controlli. Per i reati i dati aperti si fermano alle province e alle città capoluogo, e non li usiamo al posto di quelli del Comune."
+    - "Mancano ancora la salute, gli edifici scolastici e altri servizi: li aggiungeremo dopo i controlli. Per i reati i dati aperti si fermano alle province e alle città capoluogo, e non li usiamo al posto di quelli del Comune."
     - "Mancano anche i debiti e i bilanci completi. I dati esistono, ma per molti Comuni il debito risulta zero anche quando il Comune paga interessi: li aggiungeremo dopo i controlli."
     - "Gli anni non sono tutti uguali: ogni numero ha il suo."
 temi:
@@ -19,6 +19,13 @@ temi:
       - {id: var_abitanti, nome: "Abitanti dal 2019 al 2026", unita: "%", segno: true, anno: "1° gennaio 2019 e 2026 (stima)", fonte: Istat, url: "https://demo.istat.it/app/?i=POS&l=it"}
       - {id: quota_u5, nome: "Bambini sotto i 5 anni", unita: "% degli abitanti", anno: "1° gennaio 2026 (stima)", fonte: Istat, url: "https://demo.istat.it/app/?i=POS&l=it"}
       - {id: quota_o65, nome: "Persone con 65 anni o più", unita: "% degli abitanti", anno: "1° gennaio 2026 (stima)", fonte: Istat, url: "https://demo.istat.it/app/?i=POS&l=it"}
+  - id: lavoro
+    nome: Lavoro e studio
+    indicatori:
+      - {id: occupati_2024, nome: "Persone che lavorano", unita: "% di chi ha 15 anni o più", spiega: "Il calcolo comprende anche studenti e pensionati: dove vivono molti anziani la percentuale è più bassa.", anno: "2024", fonte: "Istat, censimento permanente", url: "https://www.istat.it/statistiche-per-temi/censimenti/popolazione-e-abitazioni/risultati/"}
+      - {id: disoccupati, nome: "Persone che cercano lavoro", unita: "% di chi lavora o cerca lavoro", spiega: "È il tasso di disoccupazione.", vuoto: "dato non disponibile, o troppo incerto perché il Comune è molto piccolo", anno: "2023", fonte: "Istat, censimento permanente", url: "https://www.istat.it/statistiche-per-temi/censimenti/popolazione-e-abitazioni/risultati/"}
+      - {id: diplomati_2024, nome: "Adulti con almeno il diploma", unita: "% di chi ha tra 25 e 49 anni", prima: diplomati_2019, prima_anno: "2019", spiega: "Diploma di scuola superiore, qualifica professionale o laurea.", anno: "2024", fonte: "Istat, censimento permanente", url: "https://www.istat.it/statistiche-per-temi/censimenti/popolazione-e-abitazioni/risultati/"}
+      - {id: giovani_fermi, nome: "Giovani che non studiano e non lavorano", unita: "% di chi ha tra 15 e 29 anni", spiega: "Stima di Istat. Chi lavora senza contratto o all'estero può risultare come chi non lavora.", senza_confronto: [CO, IM, SO, VA, VB], perche_no: "Nessun confronto: in questa provincia molte persone lavorano oltre confine e possono mancare dal conto. Il numero vero può essere più basso.", vuoto: "dato non disponibile: Istat lo pubblica solo per i Comuni sopra i 5.000 abitanti", anno: "2022", fonte: "Istat, A misura di Comune", url: "https://www.istat.it/statistica-sperimentale/aggiornamento-degli-indicatori-del-sistema-informativo-a-misura-di-comune/"}
   - id: conti
     nome: Conti del Comune
     indicatori:
@@ -36,6 +43,7 @@ temi:
       - {id: servizi_tot, nome: "Servizi offerti rispetto a quelli previsti", unita: "%", segno: true, spiega: "Confronto con un Comune con le stesse caratteristiche. Misura la quantità, non la qualità.", anno: "2023", fonte: OpenCivitas, url: "https://www.opencivitas.it/"}
       - {id: servizi_istruzione, nome: "Servizi per la scuola (mensa, trasporto e altri)", unita: "%", segno: true, spiega: "Rispetto a quelli previsti.", anno: "2023", fonte: OpenCivitas, url: "https://www.opencivitas.it/"}
       - {id: servizi_sociale, nome: "Servizi sociali e asili nido", unita: "%", segno: true, spiega: "Rispetto a quelli previsti.", anno: "2023", fonte: OpenCivitas, url: "https://www.opencivitas.it/"}
+      - {id: spesa_sociale, nome: "Spesa per i servizi sociali", unita: "euro per abitante", spiega: "Aiuti ad anziani, famiglie, minori e persone con disabilità, nidi compresi. Se più Comuni li gestiscono insieme, Istat stima la parte di ognuno.", vuoto: "dato non disponibile: la fonte segna zero, e spesso vuol dire che il dato manca", anno: "2022", fonte: "Istat, A misura di Comune", url: "https://www.istat.it/statistica-sperimentale/aggiornamento-degli-indicatori-del-sistema-informativo-a-misura-di-comune/"}
       - {id: differenziata_2024, nome: "Raccolta differenziata", unita: "% dei rifiuti", prima: differenziata_2019, prima_anno: "2019", spiega: "L'obiettivo di legge è il 65%.", anno: "2024", fonte: ISPRA, url: "https://www.catasto-rifiuti.isprambiente.it/"}
   - id: rischi
     nome: Rischi del territorio

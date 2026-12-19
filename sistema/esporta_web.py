@@ -641,7 +641,7 @@ def comuni_web() -> None:
                     gruppi[f"{i}|{z}|{k}"] = gruppo(s, nome)
                 elif len(tutti) >= 10:
                     gruppi[f"{i}|{z}|{k}"] = gruppo(tutti, "Italia")
-    extra = ["differenziata_2019", "zona_sismica", "confini_cambiati"]
+    extra = [i["prima"] for tema in c["temi"] for i in tema["indicatori"] if i.get("prima")] + ["zona_sismica", "confini_cambiati"]
     regioni = sorted(d.regione.unique())
     pul = lambda v: None if pd.isna(v) else (int(v) if isinstance(v, (float, np.floating)) and float(v).is_integer() else v)
     righe = [[x.istat, x.nome, x.sigla, regioni.index(x.regione), x.z, x.fascia, int(x.abitanti), *[pul(getattr(x, i)) for i in ind + extra]] for x in d.itertuples()]
