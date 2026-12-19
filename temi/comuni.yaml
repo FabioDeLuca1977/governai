@@ -9,8 +9,8 @@ testi:
   speciale: "Il confronto tra spesa e servizi esiste solo per i Comuni delle Regioni a statuto ordinario."
   limiti:
     - "Un numero diverso dagli altri non prova uno spreco, un merito o una colpa. Può dipendere da turismo, montagna, terremoti o lavori straordinari."
-    - "Lavoro, sanità e reati mancano: i dati ufficiali di solito si fermano alla provincia o alla Regione, e non li usiamo al posto di quelli del Comune."
-    - "Mancano anche i debiti e i bilanci completi del Comune: il sito ufficiale che li pubblica non rispondeva quando abbiamo scaricato i dati."
+    - "Mancano ancora lavoro, scuola e salute: dati per Comune esistono e li aggiungeremo dopo i controlli. Per i reati i dati aperti si fermano alle province e alle città capoluogo, e non li usiamo al posto di quelli del Comune."
+    - "Mancano anche i debiti e i bilanci completi. I dati esistono, ma per molti Comuni il debito risulta zero anche quando il Comune paga interessi: li aggiungeremo dopo i controlli."
     - "Gli anni non sono tutti uguali: ogni numero ha il suo."
 temi:
   - id: abitanti
