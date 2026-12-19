@@ -79,3 +79,6 @@ Le frasi sono quelle del programma. L'ultima colonna dà il contesto: **non deci
   un criterio con data e motivo, e vale per tutte le promesse.
 - Gli esiti si ricontrollano almeno ogni sei mesi e quando finisce la legislatura. Quelli vecchi restano visibili.
 - Chi trova un errore può segnalarlo. Ogni correzione resta visibile.
+- *Aggiunta del 19 dicembre 2026.* Ogni promessa ha un approfondimento (`temi/mantenute_approfondimenti.yaml`): perché è andata così e che
+  cosa può cambiare. Vale per tutte e dieci le promesse, porta le fonti e **non decide l'esito**. Può citare anche giornali o parti
+  interessate, per fatti recenti senza un atto pubblico, e in quel caso il testo lo dice.

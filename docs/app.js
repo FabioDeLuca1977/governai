@@ -122,7 +122,7 @@
       if (b === "governi" || b === "verifica") return ["storia/governi_confronto.csv", "storia/legislature_confronto.csv", "storia/punti_di_vista.csv", "storia/punti_di_vista_ambiti.csv"];
       if (b === "voti") return ["dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/12_voti_camera_tipi.csv", "dati/serie/12_voti_camera_buchi.csv"];
       if (b === "comune") return ["temi/comuni_regola.md", "temi/comuni.yaml", "dati/serie/15_comuni.csv"];
-      if (b === "mantenute") return ["temi/mantenute_regola.md", "temi/mantenute_esiti.yaml", "dati/serie/14_indicatori.csv", "dati/serie/14_gas_concessioni.csv"];
+      if (b === "mantenute") return ["temi/mantenute_regola.md", "temi/mantenute_esiti.yaml", "temi/mantenute_approfondimenti.yaml", "dati/serie/14_indicatori.csv", "dati/serie/14_gas_concessioni.csv", "dati/serie/14_gas_riepilogo.csv"];
       if (b === "promesse") return ["temi/promesse_regola.md", "temi/promesse_scelte.yaml", "temi/promesse_esiti.yaml", "dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/13_proposte_camera.csv"];
       if (b === "sicurezza") return ["sicurezza_bes", "reati_denunciati_it", "reati_europa", "omicidi_vittime_it", "omicidi_dal_1993_it", "reati_province", "quota_denunce"].map((n) => `dati/serie/11_${n}.csv`);
       if (b === "fonti") return ["sistema/stato/fonti.json", "sistema/stato/ultima_sentinella.json"];
@@ -1783,6 +1783,7 @@
       ${diversi ? `<ul>${[0, 1].map((n) => `<li><strong>${n ? "Secondo" : "Primo"} lettore: ${esc(p.letture[n])}.</strong> ${esc(n ? p.lettura_b : p.lettura_a)}</li>`).join("")}</ul>` : ""}
       ${p.prima ? `<p><strong>Che cosa c'era già.</strong> ${esc(p.prima)}</p>` : ""}${p.contro ? `<p><strong>Perché si può non essere d'accordo.</strong> ${esc(p.contro)}</p>` : ""}</div>`;
   }
+  const pmLink = (h) => h.replace(/<a href="([^"]+)">(.*?)<\/a>/g, (_, u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}<span class="vh"> (si apre in una nuova scheda)</span></a>`);
   function pmVoce(p, n) {
     const sola = p.parti.length === 1, incerte = p.parti.some((q) => q.esito === "Non si può dire");
     const perche = p.fermata_da ? `Fermata ${p.fermata_da}.` : p.esito === "Non si può dire" ? "I due lettori non concordano su una parte, e l'esito complessivo dipende da quella." : incerte ? "Su una parte i lettori non concordano, ma l'esito complessivo non cambia." : "";
@@ -1792,6 +1793,7 @@
       <p class="nota">${ext(`${PM.link}#page=${p.pagina}`, `Programma 2022, pagina ${p.pagina}`)}</p>
       <div class="pv-esito">${chip(PM_ESITI[p.esito])}${perche ? `<p>${esc(perche)}</p>` : ""}</div>
       ${p.parti.map((q) => pmParte(q, sola)).join("")}
+      ${p.approfondimenti.length ? `<details class="tx-dettaglio pm-perche"><summary>Perché è così e che cosa può cambiare</summary>${p.approfondimenti.map((a) => `<h4>${esc(a.titolo)}</h4>${pmLink(md(a.testo))}`).join("")}<p class="nota">Aggiornato al ${dataBreve(PM.approfonditi)}. Queste spiegazioni non cambiano l'esito.</p></details>` : ""}
       ${soldi || numeri || p.nota_dati ? `<details class="tx-dettaglio"><summary>${soldi ? (numeri || p.nota_dati ? "I soldi e i numeri" : "I soldi") : "I numeri"}</summary>${soldi}${numeri}${p.nota_dati ? `<p>${esc(p.nota_dati)}</p>` : ""}${numeri ? `<p class="nota">${esc(PM.testi.dopo)}</p>` : ""}</details>` : ""}
       <details class="tx-dettaglio"><summary>Gli atti e le fonti</summary><ul class="pv-leggi">${p.atti.map((a) => `<li><p><strong>${esc(a.nome)}.</strong> ${esc(a.cosa)}.</p><p class="nota">${dataBreve(a.data)}. ${ext(a.url, "Apri la fonte")}</p></li>`).join("")}${p.controlli.map((c) => `<li><p class="nota">${ext(c.url, esc(c.nome))}</p></li>`).join("")}</ul></details>
       ${p.manca ? `<p class="nota"><strong>Che cosa manca.</strong> ${esc(p.manca)}</p>` : ""}</li>`;

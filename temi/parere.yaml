@@ -111,7 +111,7 @@ argomenti:
     titolo: Promesse mantenute
     icona: list-checks
     parole: [mantenut, "promesse del governo", "promesse realizzate", "ha fatto quello che aveva promesso"]
-    serie: [14_indicatori, 14_gas_concessioni]
+    serie: [14_indicatori, 14_gas_concessioni, 14_gas_riepilogo]
     pagina: {href: "#/dati/mantenute", testo: "Promesse mantenute: che cosa è stato realizzato di dieci promesse del 2022"}
 
   - id: promesse

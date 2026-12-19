@@ -1,0 +1,174 @@
+# Approfondimenti per la pagina «Promesse mantenute?»: perché è andata così e che cosa può cambiare.
+# Non decidono l'esito: quello viene solo da temi/mantenute_regola.md e temi/mantenute_esiti.yaml.
+# Ogni frase con un fatto porta la fonte. I testi sono in Markdown. I calcoli sul gas sono in dati/serie/14_gas_riepilogo.csv.
+aggiornati: 2026-12-19
+temi:
+  "Lavoro e salari":
+    - titolo: "Come funziona il taglio"
+      testo: |
+        - **Fino a 20.000 euro di reddito:** una somma in più, non tassata. È il 7,1% dello stipendio fino a 8.500 euro, il 5,3% fino a 15.000, il 4,8% sopra. ([legge 207/2024, art. 1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207~art1), comma 4)
+        - **Da 20.000 a 32.000 euro:** 1.000 euro l'anno di tasse in meno. Poi lo sconto cala, e a 40.000 euro è zero. ([legge 207/2024, art. 1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207~art1), comma 6)
+    - titolo: "Perché c'è chi ci perde"
+      testo: |
+        Le nuove misure hanno preso il posto di uno sconto sui contributi che c'era già. Il vecchio sconto guardava lo stipendio, le nuove misure guardano tutto il reddito: per questo alcuni ci perdono. L'Istat stima che 6,3 milioni di famiglie guadagnano in media 365 euro l'anno, 7,1 milioni ne perdono in media 145. In tutti e due i casi è meno dell'1% del reddito. ([Istat, anno 2025](https://www.istat.it/comunicato-stampa/la-redistribuzione-del-reddito-in-italia-anno-2025/))
+    - titolo: "Perché per le imprese è solo in parte"
+      testo: |
+        Fino al 2024 c'era uno sconto per le imprese del Sud di ogni dimensione. È stato chiuso dopo una decisione della Commissione europea del 25 giugno 2024 ([Ufficio parlamentare di bilancio, Focus 2/2025](https://www.upbilancio.it/wp-content/uploads/2025/02/Focus-2_2025-LB.pdf)). Quello nuovo, per le imprese del Sud fino a 250 dipendenti, vale per i dipendenti a tempo indeterminato e ha un tetto. Parte dal 25% dei contributi nel 2025, cala fino al 15% nel 2029 e poi finisce. Per quelle più grandi la legge prevede uno sconto simile, ma solo se assumono e solo dopo il via libera europeo. Non abbiamo controllato se sia arrivato. ([legge 207/2024, art. 1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207~art1), commi 406-420)
+    - titolo: "Che cosa può cambiare"
+      testo: |
+        Per i lavoratori non c'è una scadenza: per toglierlo servirebbe una nuova legge. Per completare la promessa servirebbe un taglio per le imprese di tutta Italia.
+  "Tasse":
+    - titolo: "Che cosa è cambiato davvero"
+      testo: |
+        La riforma fiscale permetteva di unire o cancellare piccoli tributi ([legge 111/2023, art. 10](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-08-09;111~art10)). Ne abbiamo trovati due uniti in uno: quelli per i servizi del catasto e dei registri degli immobili ([decreto legislativo 139/2024](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-18;139)). Chi chiede quei servizi paga ancora, ma una tassa sola.
+    - titolo: "Superbollo: non era un obbligo toglierlo"
+      testo: |
+        È la tassa in più sulle auto sopra i 185 chilowatt. La legge chiedeva solo di «valutare» se superarla, e senza nuovi costi per lo Stato nel settore del bollo ([legge 111/2023, art. 10, lettera h](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-08-09;111~art10)).
+    - titolo: "Altri tributi rinviati, non aboliti"
+      testo: |
+        Le imposte su plastica e bevande zuccherate sono rinviate al 1° gennaio 2027. ([legge 199/2025, art. 1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1), comma 125)
+    - titolo: "Che cosa può cambiare"
+      testo: |
+        Per dire «fatta» servirebbe una norma che cancella dei piccoli tributi senza metterne altri al loro posto.
+  "Sanità":
+    - titolo: "Perché ci è voluto tanto"
+      testo: |
+        L'elenco delle cure garantite era del 2017. Una sua parte era rimasta ferma finché non sono state fissate le tariffe, con un decreto di novembre 2024. Solo dopo si poteva aggiornare l'elenco. ([decreto 3 agosto 2026, premesse](https://www.gazzettaufficiale.it/eli/id/2026/09/30/26A05137/sg))
+    - titolo: "Chi ne ha diritto"
+      testo: |
+        Le nuove esenzioni non valgono per tutti i malati. Per la fibromialgia, per esempio, conta solo la forma molto severa, misurata con un questionario medico. ([decreto 7 agosto 2026](https://www.gazzettaufficiale.it/eli/id/2026/09/30/26A05138/sg), allegato sulle malattie croniche)
+    - titolo: "Da dove vengono i soldi"
+      testo: |
+        Dai fondi messi nelle leggi di bilancio: 200 milioni l'anno dal 2025 ([legge 213/2023, comma 235](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-30;213~art1)) e altri 50 ([legge 207/2024, art. 1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207~art1), comma 302). Le novità del 2026 ne usano 149,5. ([decreto 7 agosto 2026](https://www.gazzettaufficiale.it/eli/id/2026/09/30/26A05138/sg), art. 7)
+    - titolo: "Che cosa può cambiare"
+      testo: |
+        Ora tocca alle Regioni dare davvero le esenzioni. Abbiamo trovato conferme solo per Lombardia e [Marche](https://www.regione.marche.it/News-ed-Eventi/Post/118484/Fibromialgia-riconosciuta-nelle-Marche-l-esenzione-dal-ticket-per-le-forme-pi%C3%B9-gravi). Nelle altre può dirlo la ASL.
+  "Scuola e università":
+    - titolo: "A chi va"
+      testo: |
+        A chi frequenta una scuola paritaria, alle medie o nei primi due anni delle superiori, con ISEE fino a 30.000 euro. Chi ha l'ISEE più basso riceve di più. ([legge 199/2025, art. 1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1), comma 519)
+    - titolo: "Quanto spetta"
+      testo: |
+        1.500 euro con ISEE fino a 20.000 euro, 1.287,11 euro tra 20.000 e 30.000. Gli studenti ammessi sono 14.012, secondo il nostro conteggio sull'elenco. ([Ministero dell'istruzione, decreto 2439/2026](https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2439-del-26-ottobre-2026))
+    - titolo: "Perché è solo in parte"
+      testo: |
+        Restano fuori le elementari e gli ultimi tre anni delle superiori. E la legge mette i soldi «per l'anno 2026»: 20 milioni. ([legge 199/2025, art. 1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1), comma 519)
+    - titolo: "Che cosa può cambiare"
+      testo: |
+        Il disegno di legge di bilancio prevede altri 20 milioni per il 2027 ([Camera, A.C. 3174-bis](https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis)). A dicembre il governo ha proposto di aggiungere 20 milioni per il 2028 e 20 per il 2029 ([Avvenire, 15 dicembre 2026](https://www.avvenire.it/scuole-paritarie-il-bonus-da-1500-euro-sara-prorogato-fino-al-2029_117244)). Al nostro controllo non era ancora approvato.
+  "Giustizia e sicurezza":
+    - titolo: "Che cosa prevedeva la riforma"
+      testo: |
+        - **Due carriere separate**, una per i giudici e una per i pubblici ministeri, cioè i magistrati che accusano.
+        - **Due Consigli superiori** al posto di uno, tutti e due guidati dal Presidente della Repubblica.
+        - **Quasi tutti i componenti estratti a sorte**, e non più eletti: un terzo da un elenco fatto dal Parlamento, due terzi tra i magistrati.
+        - **Un'Alta Corte** di 15 giudici per punire i magistrati che sbagliano.
+
+        ([Camera, scheda della riforma](https://temi.camera.it/leg19/provvedimento/norme-in-materia-di-ordinamento-giurisdizionale-e-di-istituzione-della-corte-disciplinare.html))
+    - titolo: "Le ragioni del Sì e del No"
+      testo: |
+        - **Per chi era a favore**, il giudice avrebbe competenze sue. E non sarebbe condizionato dall'aver fatto il pubblico ministero o dal frequentare gli stessi ambienti.
+        - **Per chi era contro**, la riforma divide la magistratura e così la indebolisce.
+
+        ([Il Post, 30 ottobre 2025](https://www.ilpost.it/2025/10/30/separazione-carriere-senato-voto/))
+    - titolo: "Perché si è votato"
+      testo: |
+        Il Parlamento può cambiare la Costituzione da solo se, al secondo voto, due terzi di ogni Camera sono d'accordo. Qui non sono stati raggiunti: al Senato i sì sono stati 112 ([Il Post, 30 ottobre 2025](https://www.ilpost.it/2025/10/30/separazione-carriere-senato-voto/)). Allora si può chiedere il referendum, e vince chi ha più voti validi, anche se votano in pochi. ([Costituzione, art. 138](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione~art138))
+    - titolo: "Che cosa può cambiare"
+      testo: |
+        Il testo respinto non può entrare in vigore. Per riprovarci bisogna ricominciare da capo, con due voti in ogni Camera. Resta la regola del 2022: di solito si può passare da una funzione all'altra una volta sola. ([legge 71/2022, art. 12](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-06-17;71~art12))
+  "Energia e ambiente":
+    - titolo: "Perché la produzione è scesa lo stesso"
+      testo: |
+        I tre giacimenti nuovi nel 2025 hanno dato 849 milioni di metri cubi. Ma tutti gli altri sono scesi da 3.405 a 2.384 milioni, cioè del 30% in tre anni. Il nuovo non è bastato a coprire il calo del vecchio. (Nostro calcolo su [Ministero dell'ambiente, produzione per giacimento](https://unmig.mase.gov.it/wp-content/uploads/dati/produzione/produzione-2026.csv))
+    - titolo: "Che cosa succede nel 2026"
+      testo: |
+        Nei primi otto mesi il gas è sceso da 2.229 a 1.841 milioni di metri cubi, rispetto agli stessi mesi del 2025. Il giacimento nuovo più grande, Argo-Cassiopea, ha perso da solo 392 milioni: più di tutto il calo. Un altro giacimento nuovo, Longanesi, è cresciuto di 83 milioni; quelli vecchi sono scesi di 78. I dati non dicono il motivo. (Nostro calcolo su [Ministero dell'ambiente, produzione per giacimento](https://unmig.mase.gov.it/wp-content/uploads/dati/produzione/produzione-2026.csv))
+    - titolo: "Perché i due lettori non concordano"
+      testo: |
+        La promessa dice di usare i pozzi, ma non dice quanti. Per un lettore basta che alcuni producano. Per l'altro sono troppo pochi, perché intanto i pozzi attivi di gas e petrolio sono scesi da 648 a fine 2022 a 573 a fine 2025. ([Ministero dell'ambiente, dati 2026](https://unmig.mase.gov.it/wp-content/uploads/2026/06/databook-2026.pdf))
+    - titolo: "Che cosa può cambiare"
+      testo: |
+        Dal 2024 si può cercare gas in più tratti di mare: il limite dalla costa è sceso da 12 a 9 miglia. Invece sono vietati i nuovi permessi per il petrolio. ([decreto-legge 153/2024, art. 2](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-10-17;153~art2)) Oggi il gas italiano è circa il 5% di quello che consumiamo. (Il dato è nel riquadro «I numeri».)
+  "Famiglia e natalità":
+    - titolo: "Perché il nido non è gratis"
+      testo: |
+        Il bonus è un rimborso: prima si paga la retta, poi lo Stato ne ridà una parte, o tutta se la retta è bassa. Per i nati dal 2024 arriva a 3.600 euro l'anno con ISEE fino a 40.000 euro, e a 1.500 sopra. ([INPS, circolare 29/2026](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf))
+    - titolo: "I posti non bastano per tutti"
+      testo: |
+        - Nel 2023/2024 il 59,5% dei nidi non ha potuto accogliere tutte le domande.
+        - Al Sud ci sono 19 posti ogni 100 bambini, nelle Isole 19,5, al Centro 40,4, nel Nord-est 39,1, nel Nord-ovest 36,6.
+        - Molti nidi fanno fatica a trovare educatori.
+
+        ([Istat, nidi 2023/2024](https://www.istat.it/wp-content/uploads/2026/02/REPORT_OFFERTA-DI-NIDI-E-SERVIZI-INTEGRATIVI-PER-LA-PRIMA-INFANZIA.pdf))
+    - titolo: "Perché mancano i nidi nelle aziende"
+      testo: |
+        Non c'è una legge nuova con soldi dedicati. Uno sconto del 2026 premia le imprese che aiutano le famiglie, ma non è legato ai nidi ([decreto-legge 62/2026, art. 6](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-30;62~art6)). Una proposta sui nidi in azienda è alla Camera ([A.C. 2801](https://www.camera.it/leg19/126?leg=19&idDocumento=2801)).
+    - titolo: "Che cosa può cambiare"
+      testo: |
+        La legge chiede almeno 33 posti ogni 100 bambini in ogni zona entro il 2027 ([Istat, nidi 2023/2024](https://www.istat.it/wp-content/uploads/2026/02/REPORT_OFFERTA-DI-NIDI-E-SERVIZI-INTEGRATIVI-PER-LA-PRIMA-INFANZIA.pdf)). Per il nido gratis a tutti servirebbe una nuova legge, con i soldi.
+  "Casa, trasporti e grandi opere":
+    - titolo: "Treni: l'obiettivo è stato ridotto"
+      testo: |
+        Con i fondi europei si dovevano fare 274 chilometri verso il Sud. L'obiettivo è stato abbassato due volte, a 114 e poi a 97,5. Di questi, 67,5 sono linee da completare e 30 solo opere civili, senza treni. Il nuovo obiettivo risulta raggiunto, con 103,5 chilometri. ([Camera, dossier PNRR del 3 dicembre 2026](https://www.camera.it/temiap/allegati/2026/12/03/OCD177-9431.pdf))
+    - titolo: "Ponte: perché la Corte dei conti ha detto no"
+      testo: |
+        Il 6 agosto 2025 il governo, con un comitato di ministri chiamato CIPESS, aveva approvato il progetto. Il 29 ottobre 2025 la Corte dei conti ha negato il via libera. La Corte non ha detto che il ponte è inutile o pericoloso: ha detto che **la decisione non rispettava la legge**. Le ragioni principali sono tre.
+
+        1. **Ambiente.** Il ponte tocca tre zone naturali protette. La commissione tecnica aveva dato parere negativo sugli effetti su queste zone. In quel caso si può andare avanti solo se non ci sono alternative e se ci sono ragioni forti. Se sono la salute o la sicurezza, basta informare l'Europa. Se sono economiche, serve prima il suo parere. Per la Corte queste ragioni erano scritte, ma non dimostrate da uffici tecnici. Le alternative non erano state studiate abbastanza. ([Corte dei conti, delibera 19/2025, p. 9 e 16-22](https://www.corteconti.it/Download?id=bf448b71-91f0-4957-914d-0bd4dc0f0030))
+        2. **Appalto senza una nuova gara.** Il contratto è del 2006. Il piano di allora era trovare il 60% dei soldi con prestiti sui mercati, senza garanzie dello Stato. Ora i soldi sono tutti pubblici. Per la Corte il contratto è cambiato così tanto che serve una nuova gara. Il Ministero diceva di no, perché l'aumento dei costi resta sotto il 50%. La Corte risponde che il calcolo non è stato mostrato. ([Corte dei conti, delibera 19/2025, p. 22-27](https://www.corteconti.it/Download?id=bf448b71-91f0-4957-914d-0bd4dc0f0030))
+        3. **Pedaggi.** Mancava il parere dell'Autorità dei trasporti sul piano dei costi e dei pedaggi. ([Corte dei conti, delibera 19/2025, p. 27-30](https://www.corteconti.it/Download?id=bf448b71-91f0-4957-914d-0bd4dc0f0030))
+
+        La Corte ha fatto anche altre osservazioni. Una: il parere del Consiglio superiore dei lavori pubblici era del 1997, e da allora il progetto è cambiato. ([Corte dei conti, delibera 19/2025, p. 31-32](https://www.corteconti.it/Download?id=bf448b71-91f0-4957-914d-0bd4dc0f0030))
+
+        Il 17 novembre 2025 la Corte ha negato il via libera anche a un secondo atto: il decreto sull'accordo tra il Ministero e la società del ponte. ([Euronews, 18 novembre 2025](https://it.euronews.com/2025/11/18/ponte-sullo-stretto-nuovo-stop-dalla-corte-dei-conti))
+    - titolo: "Ponte: perché si può riaprire"
+      testo: |
+        La Corte ha bocciato **quella decisione**, non l'idea del ponte. Si può quindi prendere una nuova decisione, correggendo gli errori. Un decreto di marzo 2026 elenca che cosa fare ([decreto-legge 32/2026, art. 1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-03-11;32~art1)). Ecco a che punto siamo.
+
+        Atti già fatti (vuol dire che ci sono, non che la Corte li ha accettati):
+
+        - **Pedaggi:** l'Autorità dei trasporti ha dato il parere il 27 maggio 2026. Giudica il piano «adeguato» per questa fase iniziale, ma chiede correzioni e controlli continui. ([Autorità di regolazione dei trasporti, parere 39/2026](https://www.autorita-trasporti.it/wp-content/uploads/2026/05/Parere-n.-39_2026_signed.pdf))
+        - **Ragioni di sicurezza e salute:** il 3 luglio 2026 il Ministero ha raccolto i pareri di vigili del fuoco, Protezione civile, Difesa e Istituto superiore di sanità. Secondo i vigili del fuoco, in caso di terremoto le squadre che attraversano lo Stretto comincerebbero almeno un'ora prima. ([provvedimento 312 del 3 luglio 2026, p. 3-12](https://mit.gov.it/nfsmitgov/files/media/normativa/2026-10/m_inf.A81C7D3.REG_DECRETI.R.0000312.03-07-2026.pdf))
+        - **Ambiente e alternative:** il Ministero dell'ambiente ha fatto il suo atto il 2 luglio 2026. Non l'abbiamo letto. ([comunicato del Consiglio dei ministri 185](https://nomoscsp.com/cdm/comunicato-cdm-n-185-del-4-agosto-2026.html))
+        - **Dichiarazione del governo:** il 4 agosto 2026 ha dichiarato che ci sono ragioni di salute e di sicurezza per fare il ponte. Ha dato l'ok a informare la Commissione europea. ([comunicato del Consiglio dei ministri 185](https://nomoscsp.com/cdm/comunicato-cdm-n-185-del-4-agosto-2026.html))
+        - **Parere tecnico sul progetto:** dato il 6 agosto 2026, secondo la [società Stretto di Messina](https://strettodimessina.it/web/il-progetto-definitivo/). Il testo non l'abbiamo letto.
+
+        Ancora aperto:
+
+        - **Gara d'appalto:** il decreto chiede di verificare con la Commissione europea che il progetto rispetti le regole europee. Non parla di una nuova gara. Secondo la [società Stretto di Messina](https://strettodimessina.it/web/il-progetto-definitivo/), il 4 agosto 2026 un portavoce europeo ha confermato che le regole sugli appalti sono rispettate. Un atto scritto non l'abbiamo trovato.
+        - **Europa:** l'8 settembre 2026 la Commissione ha risposto che continua il confronto con l'Italia. Dalla risposta la questione non risulta chiusa. ([StrettoWeb, 21 settembre 2026](https://www.strettoweb.com/2026/09/ponte-sullo-stretto-la-commissione-ue-monitora-il-progetto-contatti-con-litalia-sulla-conformita-alle-norme-europee/2146026/))
+        - **Nuova approvazione e nuovo controllo:** il 6 dicembre 2026 la società ha detto che la nuova decisione era ancora in preparazione. Poi tocca di nuovo alla Corte dei conti. ([BeSicily Mag, 7 dicembre 2026](https://www.besicilymag.it/2026/12/societa/ponte-stretto-cipess-dicembre-corte-conti-2027/))
+    - titolo: "Ponte: quanto costerebbe attraversarlo"
+      testo: |
+        Il piano prevede in media 27,43 euro a veicolo nel 2034 e 48,71 nel 2063 ([Autorità di regolazione dei trasporti, parere 39/2026](https://www.autorita-trasporti.it/wp-content/uploads/2026/05/Parere-n.-39_2026_signed.pdf)). La società dice che è una media tra tutti i tipi di veicoli, e che un'auto pagherebbe tra 4 e 7 euro a viaggio ([Blog Sicilia, 31 maggio 2026](https://www.blogsicilia.it/palermo/scoppia-guerra-pedaggi-prima-avvio-lavori-costruzione-ponte-stretto-messina/1266307/)). Secondo l'Autorità, le tariffe andranno riviste vicino all'apertura, quando costi e traffico saranno più chiari.
+    - titolo: "Ponte: che cosa può succedere ora"
+      testo: |
+        - **Può andare avanti** se la nuova decisione è approvata e la Corte dei conti questa volta dà il via libera.
+        - **Può fermarsi di nuovo** se la Corte trova ancora problemi.
+  "Immigrazione e cittadinanza":
+    - titolo: "Perché i soldi non bastano"
+      testo: |
+        La legge dice due cose: lo Stato paga «nel limite delle risorse» del fondo, e il Comune non deve avere «alcuna spesa o onere» ([decreto legislativo 142/2015, art. 19](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-08-18;142~art19)). Se le richieste superano il fondo, le due cose non stanno insieme. Nel 2023 e nel 2024 è successo. ([Ministero del lavoro, rapporto al 31 dicembre 2025, cap. 7](https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/rapporto-di-approfondimento-semestrale-sulla-presenza-dei-msna-31122025))
+    - titolo: "Come si dividono ora"
+      testo: |
+        Dal 2025 il fondo è diviso in quattro parti, una ogni tre mesi. Se non basta, ogni Comune riceve una quota in proporzione a quello che ha chiesto. ([Ministero del lavoro, rapporto al 31 dicembre 2025, cap. 7](https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/rapporto-di-approfondimento-semestrale-sulla-presenza-dei-msna-31122025))
+    - titolo: "Quanto resta ai Comuni"
+      testo: |
+        Un dato ufficiale non l'abbiamo trovato. L'associazione dei Comuni stima almeno 80 milioni non coperti per il 2023 e più di 110 per il 2024. È la stima di una parte interessata. ([Vita, 7 agosto 2025](https://www.vita.it/tagli-al-fondo-minori-stranieri-non-accompagnati-le-proteste-dei-sindaci/))
+    - titolo: "Che cosa può cambiare"
+      testo: |
+        Per il 2026 il fondo parte di nuovo da 115,5 milioni, come nel 2025. Nel 2025 però è stato aumentato fino a 378,3. Se non succede di nuovo, i Comuni possono dover pagare di più. Conta anche quanti sono i minori: a fine 2025 erano 17.011, un anno prima 18.625. ([Ministero del lavoro, rapporto al 31 dicembre 2025](https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/rapporto-di-approfondimento-semestrale-sulla-presenza-dei-msna-31122025) e rendiconto dello Stato 2025)
+  "Istituzioni e riforme della Costituzione":
+    - titolo: "Chi elegge oggi il Presidente della Repubblica"
+      testo: |
+        Deputati e senatori insieme, con tre delegati per ogni Regione (uno per la Valle d'Aosta). Nei primi tre voti servono i due terzi, poi basta più della metà. ([Costituzione, art. 83](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione~art83))
+    - titolo: "Che cosa ha proposto invece il governo"
+      testo: |
+        Di far eleggere ai cittadini il **Presidente del Consiglio**, cioè il capo del governo. Il Presidente della Repubblica resterebbe eletto dal Parlamento. Il Senato ha approvato il testo il 18 giugno 2024. Alla Camera la commissione lo esamina dal 4 luglio 2024. ([Camera, A.C. 1921](https://www.camera.it/leg19/126?leg=19&idDocumento=1921))
+    - titolo: "Perché non può arrivare in fretta"
+      testo: |
+        Per cambiare la Costituzione ogni Camera deve votare due volte, a distanza di almeno tre mesi. Poi può esserci un referendum. ([Costituzione, art. 138](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione~art138))
+    - titolo: "Che cosa può cambiare"
+      testo: |
+        La legislatura finisce al più tardi nel 2027. Per questa promessa servirebbe un testo nuovo, da votare due volte in ogni Camera. Al nostro controllo non ne abbiamo trovato uno.

@@ -1,8 +1,9 @@
 """Numeri di contesto per la pagina «Promesse mantenute?» (regola: temi/mantenute_regola.md, sezioni 4 e 5).
 
-Crea due file:
+Crea tre file:
   - 14_indicatori: una riga per serie, territorio e anno (cuneo fiscale, ticket, gas, nidi, nascite, minori non accompagnati);
-  - 14_gas_concessioni: gas prodotto ogni anno da ogni concessione, per vedere quali giacimenti sono nuovi o ripartiti dopo il 2022.
+  - 14_gas_concessioni: gas prodotto ogni anno da ogni concessione, per vedere quali giacimenti sono nuovi o ripartiti dopo il 2022;
+  - 14_gas_riepilogo: gas dei giacimenti nuovi e di tutti gli altri, e gli stessi mesi dell'ultimo anno e di quello prima.
 
 Attenzioni:
   - gli euro dei ticket sono anche a prezzi dell'ultimo anno (indice armonizzato dei prezzi, Eurostat);
@@ -97,6 +98,27 @@ def ticket() -> None:
                      "RGS, tab. 4.12, ed Eurostat prc_hicp_aind", RGS, fl)
 
 
+def gas_riepilogo(d: pd.DataFrame, nuove: set[str]) -> None:
+    """Giacimenti nuovi e tutti gli altri: anni completi dal 2022, poi gli stessi mesi dell'ultimo anno (parziale) e di quello prima."""
+    mesi = list(d.columns[6:18])
+    tot = d.groupby("Anno")[mesi].sum()
+    ultimo = int(tot.index.max())
+    fatti = [m for m in mesi if tot.loc[ultimo, m] > 0]
+    gruppi = {"totale": d, "giacimenti nuovi": d[d.Titolo.isin(nuove)], "tutti gli altri": d[~d.Titolo.isin(nuove)], **{t: d[d.Titolo == t] for t in sorted(nuove)}}
+    out = []
+    for nome, g in gruppi.items():
+        for anno in range(2022, ultimo + 1):
+            if (tot.loc[anno] > 0).all():
+                out.append({"gruppo": nome, "anno": anno, "periodo": "anno intero", "milioni_m3": g[g.Anno == anno][mesi].sum().sum() / 1e6})
+        if len(fatti) < 12:
+            periodo = f"{fatti[0]}-{fatti[-1]}".lower()
+            out += [{"gruppo": nome, "anno": a, "periodo": periodo, "milioni_m3": g[g.Anno == a][fatti].sum().sum() / 1e6} for a in (ultimo - 1, ultimo)]
+    out = pd.DataFrame(out).round({"milioni_m3": 1})
+    salva(out, "14_gas_riepilogo", "MASE, UNMIG, produzione nazionale di idrocarburi", GAS, area=AREA,
+          nota="Milioni di metri cubi; nuovi = mai produttivi dal 2004 al 2022; G.C 1.AG è Argo-Cassiopea")
+    print(out.to_string())
+
+
 def gas() -> None:
     d = pd.read_csv(scarica(GAS, "14_gas_concessioni.csv"), sep=";", encoding="utf-8-sig")
     d = d[d.Minerale == "Gas"]
@@ -112,6 +134,8 @@ def gas() -> None:
           nota="Gas per concessione e anno, milioni di metri cubi; nuova = mai produttiva dal 2004 al 2022, ripartita = ferma nel 2022; "
                "l'ultimo anno è parziale")
     print(c[c.tipo != "gia_attiva"].pivot_table(index=["tipo", "concessione"], columns="anno", values="milioni_m3").round(1).to_string())
+
+    gas_riepilogo(d, set(c[c.tipo == "nuova"].concessione))
 
     tot = d.groupby("Anno")[list(d.columns[6:18])].sum()  # i dodici mesi
     anni = tot[(tot > 0).all(axis=1)].sum(axis=1) / 1e6  # solo anni completi

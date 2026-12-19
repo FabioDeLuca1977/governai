@@ -578,6 +578,9 @@ def promesse_mantenute() -> dict:
     prog = next(x for x in yaml.safe_load(leggi(t / "promesse_scelte.yaml"))["programmi"] if x["id"] == "centrodestra")
     scelte = {p["tema"]: p for p in prog["promesse"]}
     s = pd.read_csv(f, keep_default_na=False)
+    a = t / "mantenute_approfondimenti.yaml"
+    approfondimenti = yaml.safe_load(leggi(a)) if a.exists() else {"aggiornati": "", "temi": {}}
+    assert set(approfondimenti["temi"]) <= set(scelte), "approfondimento di un tema sconosciuto"
 
     def valori(q: dict) -> dict:
         x = s[s.serie == q["serie"]]
@@ -606,9 +609,10 @@ def promesse_mantenute() -> dict:
         casi = {combina_mantenute(list(c)) for c in itertools.product(*[ESITI_MANTENUTE if q["esito"] == "Non si può dire" else [q["esito"]] for q in parti])}
         v = scelte[p["tema"]]
         promesse.append({**p, "frase": v["frase"], "pagina": v["pagina"], "parti": parti, "esito": casi.pop() if len(casi) == 1 else "Non si può dire",
-                         "atti": [{**x, "data": str(x["data"])} for x in p["atti"]], "indicatori": [valori(q) for q in p["indicatori"]]})
+                         "atti": [{**x, "data": str(x["data"])} for x in p["atti"]], "indicatori": [valori(q) for q in p["indicatori"]],
+                         "approfondimenti": approfondimenti["temi"].get(p["tema"], [])})
     assert [p["tema"] for p in promesse] == list(scelte), "le promesse non sono le dieci scelte"
-    return {"testi": d["testi"], "controllo": str(d["controllo"]), "governo": d["governo"], "link": prog["fonti"][0]["indirizzo"], "promesse": promesse}
+    return {"testi": d["testi"], "controllo": str(d["controllo"]), "approfonditi": str(approfondimenti["aggiornati"]), "governo": d["governo"], "link": prog["fonti"][0]["indirizzo"], "promesse": promesse}
 
 
 FASCE_COMUNI = [(1000, "fino a 1.000 abitanti"), (3000, "da 1.000 a 3.000 abitanti"), (5000, "da 3.000 a 5.000 abitanti"), (10000, "da 5.000 a 10.000 abitanti"),
