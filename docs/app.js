@@ -122,7 +122,7 @@
       if (b === "governi" || b === "verifica") return ["storia/governi_confronto.csv", "storia/legislature_confronto.csv", "storia/punti_di_vista.csv", "storia/punti_di_vista_ambiti.csv"];
       if (b === "voti") return ["dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/12_voti_camera_tipi.csv", "dati/serie/12_voti_camera_buchi.csv"];
       if (b === "comune") return ["temi/comuni_regola.md", "temi/comuni.yaml", "dati/serie/15_comuni.csv"];
-      if (b === "infrastrutture") return ["temi/infrastrutture.yaml", "dati/script/04i_infrastrutture_settori.py", ...["opere_settori", "opere_avanzamento", "confronto_europeo", "cifre_trascritte"].map((n) => `dati/serie/04i_${n}.csv`)];
+      if (b === "infrastrutture") return ["temi/infrastrutture.yaml", "dati/script/04i_infrastrutture_settori.py", ...["opere_settori", "opere_avanzamento", "confronto_europeo", "cifre_trascritte"].map((n) => `dati/serie/04i_${n}.csv`), "dati/serie/04h_puntualita_rfi.csv", "dati/serie/04k_corrente_interrotta_2024.csv", "dati/serie/09f_opere_tempi.csv", "dati/serie/09f_opere_costi_varianti.csv"];
       if (b === "mantenute") return ["temi/mantenute_regola.md", "temi/mantenute_esiti.yaml", "temi/mantenute_approfondimenti.yaml", "dati/serie/14_indicatori.csv", "dati/serie/14_gas_concessioni.csv", "dati/serie/14_gas_riepilogo.csv"];
       if (b === "promesse") return ["temi/promesse_regola.md", "temi/promesse_scelte.yaml", "temi/promesse_esiti.yaml", "dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/13_proposte_camera.csv"];
       if (b === "sicurezza") return ["sicurezza_bes", "reati_denunciati_it", "reati_europa", "omicidi_vittime_it", "omicidi_dal_1993_it", "reati_province", "quota_denunce"].map((n) => `dati/serie/11_${n}.csv`);
@@ -1835,6 +1835,7 @@
         ${tab("Costo delle opere per stato dei lavori", ["Stato", "Maggio 2022", "Novembre 2025", "Agosto 2026"], I.stati.map(([s, ...v]) => [esc(s), ...v.map(mld)]))}
         <p class="nota">L'elenco delle opere cambia ogni anno. ${camera(58)}</p>
         ${I.lavori.map((l) => `<details class="tx-dettaglio pm-perche"><summary>${esc(l.titolo)}</summary>${t(l.testo)}</details>`).join("")}</section>
+      ${I.approfondimento ? `<section class="blocco if-testo"><h2>Perché le opere si fermano</h2>${I.approfondimento.map((l) => `<details class="tx-dettaglio pm-perche"><summary>${esc(l.titolo)}</summary>${t(l.testo)}</details>`).join("")}</section>` : ""}
       <section class="blocco if-testo"><h2>Nord e Sud</h2>${t(I.nord_sud)}</section>
       <section class="blocco"><h2>Confronto con gli altri Paesi</h2><p>Tra parentesi il valore del 2019.</p>
         ${tab("Confronto europeo", ["Che cosa", ...I.paesi, "Anno"], I.europa.map((r) => [esc(r.nome), ...r.valori.map(([a, b]) => `${n(b, r.dec)}% <span class="nota">(${n(a, r.dec)}%)</span>`), r.anno]))}

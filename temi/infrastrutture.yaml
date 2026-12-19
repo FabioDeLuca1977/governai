@@ -4,7 +4,7 @@ aggiornati: '2026-12-19'
 intro: A che punto sono ferrovie, strade, acqua, energia e internet in Italia. Perché, e che cosa può cambiare.
 avviso: Le grandi opere durano anche trent'anni e passano da un governo all'altro. Un lavoro finito oggi può essere partito molto prima. Per questo qui non diamo voti ai governi.
 breve: |
-  - **Si costruisce di più.** I lavori in corso valgono 161 miliardi; nel 2022 erano 68. Negli ultimi mesi però sono scesi: a novembre 2025 erano 174.
+  - **Ci sono più cantieri aperti.** Le opere in corso costano in tutto 161 miliardi; nel 2022 erano 68. Pesano anche i prezzi più alti e l'elenco che cambia. A novembre 2025 erano 174.
   - **I soldi non bastano.** Le grandi opere costano 554 miliardi e ne hanno 360: ne mancano 194.
   - **Molto è ancora sulla carta.** 208 miliardi di opere sono solo progetti.
   - **Acqua e internet in campagna** sono tra i punti più deboli nella vita di ogni giorno.
@@ -14,10 +14,10 @@ nota_soldi: L'elenco riguarda le opere «strategiche e prioritarie», quasi tutt
 lavori:
 - titolo: Perché il costo sale
   testo: |
-    Nel 2022 era 394 miliardi, oggi è 554. Per l'ultimo aumento, 32 miliardi in nove mesi, il rapporto dà tre ragioni principali: progetti più precisi, conti aggiornati e prezzi più alti. Altri 2,4 miliardi vengono da 12 opere nuove, già compresi nei 32. ([Camera, ANAC e Cresme, rapporto 2026, p. 18](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=18))
+    Nel 2022 era 394 miliardi, oggi è 554. ([Camera, ANAC e Cresme, rapporto 2026, p. 58](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=58)) Per l'ultimo aumento, 32 miliardi in nove mesi, il rapporto dà tre ragioni principali: progetti più precisi, conti aggiornati e prezzi più alti. Di questi 32, 2,4 miliardi vengono da 12 opere nuove. ([Camera, ANAC e Cresme, rapporto 2026, p. 18](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=18))
 - titolo: Perché i tempi si allungano
   testo: |
-    Il rapporto parla di ritardi nelle procedure, nei soldi e nei cantieri. Nelle dieci opere più complesse il 67% è ancora in progettazione e solo l'1% è finito. ([Camera, ANAC e Cresme, rapporto 2026, p. 71](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=71))
+    Il rapporto parla di ritardi nelle procedure, nei soldi e nei cantieri. Nelle dieci opere più complesse il 67% del costo è ancora in progettazione e solo l'1% è finito. ([Camera, ANAC e Cresme, rapporto 2026, p. 71](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=71))
 - titolo: Che cosa succede dopo i fondi europei
   testo: |
     Il PNRR dava soldi solo a chi rispettava le scadenze. È finito ad agosto 2026, ma circa 24 miliardi di spesa arrivano dopo. Ora bisogna tornare agli strumenti normali, e il documento che doveva scegliere le priorità non è ancora stato fatto. ([Camera, ANAC e Cresme, rapporto 2026, p. 16-17](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=16))
@@ -27,33 +27,33 @@ settori:
   punto: |
     - Le opere costano 253,4 miliardi. I soldi ci sono per il 52,8%. ([Camera, ANAC e Cresme, rapporto 2026, p. 54](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=54))
     - Dei 161 miliardi di lavori in corso in Italia, più di 92 sono ferroviari. ([Camera, ANAC e Cresme, rapporto 2026, p. 57](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=57))
-    - Alta velocità verso il Sud: con i fondi europei si dovevano fare 274 chilometri. L'obiettivo è sceso a 97,5 e risulta raggiunto. ([Camera, dossier PNRR del 3 dicembre 2026](https://www.camera.it/temiap/allegati/2026/12/03/OCD177-9431.pdf))
-    - Nel 2025 l'alta velocità è arrivata in orario 64,5 volte su 100, contando tutti i ritardi. Togliendo quelli per cause esterne sono 80. I regionali: 90 e 95. ([RFI, puntualità 2025](https://www.rfi.it/it/chi-siamo/visione--missione-e-valori/Le-vostre-esigenze-al-centro/Qualita-e-puntualita-dei-servizi-alle-IF.html))
+    - Alta velocità verso il Sud: con i fondi europei si dovevano fare 274 chilometri. L'obiettivo è sceso a 97,5 e risulta raggiunto. Ne risultano 103,5: 67,5 sono tratti finiti, contando per alcuni lotti solo i lavori dopo settembre 2023. Per gli altri 36 sono finite solo le opere civili, come gallerie e ponti. ([Camera, dossier PNRR del 3 dicembre 2026](https://www.camera.it/temiap/allegati/2026/12/03/OCD177-9431.pdf))
+    - Nel 2025 l'alta velocità è arrivata in orario 63 volte su 100, cioè con al massimo 5 minuti di ritardo. Contando solo i ritardi causati da chi gestisce i binari sono 78. I regionali: 90 e 95. ([RFI, puntualità 2025](https://www.rfi.it/content/dam/rfi/chi-siamo/missione,-visione-e-valori/puntualita_2025/Puntualit%C3%A0%20valori%20consuntivo%202025_obiettivi%202026_IFN.pdf#page=10))
   perche: |
     - I soldi arrivano un pezzo alla volta, con leggi fatte per la singola opera. ([Camera, ANAC e Cresme, rapporto 2026, p. 39](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=39)) La Roma-Pescara costa 16,4 miliardi e ne ha 1,1. La Salerno-Reggio Calabria costa 30,4 miliardi e ne ha 12,1. ([Camera, ANAC e Cresme, rapporto 2026, p. 78](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=78))
     - I costi salgono quando i progetti diventano precisi e quando crescono i prezzi. ([Camera, ANAC e Cresme, rapporto 2026, p. 18](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=18))
   cambia: |
     - La legge di bilancio 2027 propone altri 6,3 miliardi per i treni. Nel rapporto non era ancora approvata. ([Camera, ANAC e Cresme, rapporto 2026, p. 53](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=53))
-    - Sulla linea Palermo-Catania-Messina i cantieri aperti sono fatti tra il 10 e il 40%. La fine è prevista tra il 2027 e il 2032. ([Camera, ANAC e Cresme, rapporto 2026, p. 78-81](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=78))
+    - Sulla linea Palermo-Catania-Messina quasi tutti i cantieri aperti sono fatti tra il 10 e il 40% e finiscono tra il 2027 e il 2032. Per le parti ancora in progetto si va oltre il 2035. ([Camera, ANAC e Cresme, rapporto 2026, p. 78-81](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=78))
 - nome: Strade, autostrade e ponti
-  breve: I soldi ci sono per sette euro su dieci. Il problema meno visibile è la manutenzione.
+  breve: I soldi ci sono per sette euro su dieci. Sui ponti delle strade locali, però, manca un quadro completo.
   punto: |
     - Le opere costano 173 miliardi e ne hanno 121,7. ([Camera, ANAC e Cresme, rapporto 2026, p. 54](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=54))
-    - Sulle autostrade e sulle strade ANAS ci sono 21.072 ponti e viadotti. Questi dati coprono solo il 4% delle strade italiane. ([ANSFISA, relazione 2025, p. 89](https://www.camera.it/temiap/2026/02/04/OCD177-8791.pdf#page=89))
+    - Sulle autostrade e sulle strade ANAS ci sono 21.072 ponti e viadotti. Questi dati coprono solo il 4% delle strade italiane. ([ANSFISA, relazione 2025, p. 90](https://www.camera.it/temiap/2026/02/04/OCD177-8791.pdf#page=90))
     - Nel 2024 sono morte sulle strade 51 persone ogni milione di abitanti. Nel 2022 erano 54. In Francia sono 46, in Spagna 37, in Germania 33. ([Eurostat, tran_sf_roadus](https://ec.europa.eu/eurostat/databrowser/view/tran_sf_roadus/default/table))
   perche: |
-    Per le strade di Comuni, Province e Regioni non c'è un elenco unico e completo dei ponti. Quindi manca un quadro completo di quanti sono e come stanno. ([ANSFISA, relazione 2025, p. 89](https://www.camera.it/temiap/2026/02/04/OCD177-8791.pdf#page=89))
+    Per le strade di Comuni, Province e Regioni non c'è un elenco unico e completo dei ponti. Quindi manca un quadro completo di quanti sono e come stanno. ([ANSFISA, relazione 2025, p. 90](https://www.camera.it/temiap/2026/02/04/OCD177-8791.pdf#page=90))
   cambia: |
-    Le strade affidate a un commissario o pagate con fondi europei hanno soldi solo per metà del costo. ([Camera, ANAC e Cresme, rapporto 2026, p. 66](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=66)) Sui ponti, secondo noi, il primo passo è completare l'elenco.
+    Le strade affidate a un commissario, del PNRR o del suo fondo nazionale hanno soldi solo per metà del costo. ([Camera, ANAC e Cresme, rapporto 2026, p. 66](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=66)) Sui ponti, secondo noi, il primo passo è completare l'elenco.
 - nome: Metropolitane e tram
   breve: 'È uno dei settori messi meglio: i soldi ci sono per l''80%.'
   punto: |
     - Le opere costano 65,1 miliardi e ne hanno 52. ([Camera, ANAC e Cresme, rapporto 2026, p. 54](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=54))
-    - È aperta la tratta Colosseo-San Giovanni della metro C di Roma. Sono in gara o assegnate la M5 fino a Monza e la linea 2 di Torino. ([Camera, ANAC e Cresme, rapporto 2026, p. 57](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=57) e [Camera, ANAC e Cresme, rapporto 2026, p. 59](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=59))
+    - È finita la tratta Colosseo-San Giovanni della metro C di Roma. Sono in gara o assegnati il prolungamento della M5 fino a Monza e i primi lotti della linea 2 di Torino. ([Camera, ANAC e Cresme, rapporto 2026, p. 57](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=57) e [Camera, ANAC e Cresme, rapporto 2026, p. 59](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=59))
   perche: |
-    Il rapporto non lo spiega per questo settore. In generale dice che le opere con fondi europei sono quasi tutte coperte, per il 95-96%, e più avanti delle altre. ([Camera, ANAC e Cresme, rapporto 2026, p. 20](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=20))
+    Il rapporto non lo spiega per questo settore. In generale dice che le opere del PNRR e del suo fondo nazionale sono quasi tutte coperte, per il 95-96%, e più avanti delle altre. ([Camera, ANAC e Cresme, rapporto 2026, p. 20](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=20))
   cambia: |
-    Finiti i fondi europei, servono soldi nazionali per le linee nuove e per far girare i treni ogni giorno. Il rapporto non dice quanto costerà farli funzionare.
+    Il rapporto non dice quanto costerà far funzionare le linee nuove. Secondo noi va scritto prima di aprire i cantieri.
 - nome: Porti e aeroporti
   breve: Gli aerei crescono in fretta. Nei porti i soldi ci sono in gran parte.
   punto: |
@@ -64,9 +64,9 @@ settori:
   cambia: |
     Per capire se i porti servono davvero, conta anche il treno che li collega. Nel rapporto non c'è un dato unico su questo.
 - nome: Ponte sullo Stretto
-  breve: È l'unico di questi settori con più soldi del costo, ma i lavori non sono partiti.
+  breve: I soldi ci sono, ma i lavori non sono partiti.
   punto: |
-    Costa 13,5 miliardi e ne ha 14,3. Il contratto è firmato, i lavori sono da avviare. ([Camera, ANAC e Cresme, rapporto 2026, p. 55](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=55))
+    Costa 13,5 miliardi e ne ha 14,3. Il contratto è firmato, i lavori sono da avviare. ([Camera, ANAC e Cresme, rapporto 2026, p. 55](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=55) e [Camera, ANAC e Cresme, rapporto 2026, p. 57](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=57))
   perche: |
     Il 29 ottobre 2025 la Corte dei conti ha negato il via libera per tre ragioni: ambiente, appalto senza una nuova gara, pedaggi. ([Corte dei conti, delibera 19/2025](https://www.corteconti.it/Download?id=bf448b71-91f0-4957-914d-0bd4dc0f0030))
   cambia: |
@@ -74,37 +74,68 @@ settori:
 - nome: Acqua
   breve: Più di 4 litri su 10 si perdono prima di arrivare nelle case.
   punto: |
-    - Nel 2025 le reti perdono il 42,5% dell'acqua. Al Sud e nelle Isole il 50,6%, nel Nord-Ovest il 34,4%. ([ARERA, dati 2025](https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf))
-    - Per l'Istat era il 42% nel 2018 e il 42,4% nel 2022: quindi non si vede un miglioramento. Le due fonti però contano in modo un po' diverso. ([Istat, acqua 2020-2023](https://www.istat.it/comunicato-stampa/le-statistiche-dellistat-sullacqua-anni-2020-2023/) e [Istat, tabella dal 2018](https://esploradati.istat.it/SDMXWS/rest/data/IT1,12_60_DF_DCCV_CONSACQUA_1,1.0/ALL?startPeriod=2018))
+    - Nel 2024 le reti hanno perso il 42,5% dell'acqua. Al Sud e nelle Isole il 50,6%, nel Nord-Ovest il 34,4%. Il dato copre l'87% degli abitanti; mancano Calabria e Valle d'Aosta. ([ARERA, relazione annuale 2026, p. 398](https://www.arera.it/fileadmin/allegati/relaz_ann/26/RA26_Volume_1.pdf#page=398))
+    - La percentuale è quasi ferma: con i dati Istat era il 42% nel 2018 e il 42,4% nel 2022 (nostro calcolo). ARERA però vede un lieve miglioramento. Le due fonti contano in modo un po' diverso. ([Istat, acqua 2020-2023](https://www.istat.it/comunicato-stampa/le-statistiche-dellistat-sullacqua-anni-2020-2023/) e [Istat, tabella dal 2018](https://esploradati.istat.it/SDMXWS/rest/data/IT1,12_60_DF_DCCV_CONSACQUA_1,1.0/ALL?startPeriod=2018))
   perche: |
-    L'autorità non indica una causa unica. Segnala però che gli investimenti erano più bassi: 69 euro l'anno per abitante nel 2020-2023, contro i 90 previsti fino al 2029. ([ARERA, dati 2025](https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf))
+    L'autorità non indica una causa unica. Dice che gli investimenti sono cresciuti: 69 euro l'anno per abitante nel 2020-2023, 90 previsti fino al 2029. ([ARERA, comunicato 2026](https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf)) Che le perdite dipendano dai pochi investimenti del passato è una nostra ipotesi.
   cambia: |
-    Circa un quarto dei nuovi investimenti va a ridurre le perdite. ([ARERA, dati 2025](https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf)) Nell'elenco delle opere strategiche l'acqua pesa solo l'1%. ([Camera, ANAC e Cresme, rapporto 2026, p. 55](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=55))
+    Circa un quarto dei nuovi investimenti va a ridurre le perdite. Ma la spesa prevista scende da 6,1 miliardi nel 2025 a 4,1 nel 2029. ([ARERA, comunicato 2026](https://www.arera.it/fileadmin/allegati/com_stampa/26/Comunicato_stampa_ARERA__I_numeri_della_Relazione_Annuale_2025.pdf)) Nell'elenco delle opere strategiche l'acqua pesa solo l'1%. ([Camera, ANAC e Cresme, rapporto 2026, p. 55](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=55))
 - nome: Energia elettrica
-  breve: Cresce l'energia pulita, ma la rete è molto più debole al Sud.
+  breve: Cresce l'energia pulita, ma al Sud la corrente manca più a lungo.
   punto: |
     - Nel 2025 il 43,7% dell'elettricità consumata viene da fonti rinnovabili. Nel 2022 era il 37,1%. Media europea: 49,9%. ([Eurostat, nrg_ind_ren](https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table))
-    - Nel 2024 in Campania la corrente è mancata in media per 67 minuti a utente, in Trentino-Alto Adige per 14 o 15. Conta solo le interruzioni lunghe non annunciate. ([ARERA, continuità elettrica 2024](https://www.arera.it/dati-e-statistiche/dettaglio/prestazioni-delle-imprese-distributrici-continuita-del-servizio-23))
+    - Nel 2024 la corrente è mancata in media per 35 minuti a utente al Nord, 41 al Centro, 60 al Sud e nelle Isole. È un nostro calcolo sui dati ARERA. Non ci sono le interruzioni annunciate, quelle brevi e quelle per eventi eccezionali. Ci sono eccezioni: Basilicata e Molise fanno meglio di Piemonte e Lazio. ([ARERA, continuità elettrica 2024](https://www.arera.it/dati-e-statistiche/dettaglio/prestazioni-delle-imprese-distributrici-continuita-del-servizio-23))
   perche: |
-    I dati non spiegano da soli il divario. Pesano la distanza tra le case, l'età delle reti e il clima, ma non abbiamo una misura ufficiale di quanto conti ognuno.
+    I dati non spiegano il divario. Mostrano solo che la corrente manca più a lungo nei Comuni piccoli. Non abbiamo trovato una misura ufficiale delle cause.
   cambia: |
-    Il rapporto segnala molte gare di Enel e Terna per rafforzare la rete. Non dice quando si vedranno gli effetti sulle interruzioni. ([Camera, ANAC e Cresme, rapporto 2026, p. 23](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=23))
+    Enel e Terna hanno assegnato lavori per circa 26 miliardi. Il rapporto non dice quando si vedranno gli effetti sulle interruzioni. ([Camera, ANAC e Cresme, rapporto 2026, p. 106](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=106))
 - nome: Internet veloce
-  breve: È il settore che ha recuperato di più, ma in campagna siamo indietro.
+  breve: La fibra è cresciuta più della media europea, ma in campagna siamo indietro.
   punto: |
     - Nel 2025 la fibra arriva al 78% delle case. Nel 2019 era al 30%. La media europea è 74%. ([Eurostat, isoc_cbt](https://ec.europa.eu/eurostat/databrowser/view/isoc_cbt/default/table))
-    - In campagna arriva al 44-45% delle case. Media europea 63%, Francia 88%, Spagna 89%. ([Eurostat, isoc_cbt](https://ec.europa.eu/eurostat/databrowser/view/isoc_cbt/default/table))
-    - Il piano pubblico ha collegato 2,69 milioni di indirizzi e ha raggiunto l'obiettivo. ([Camera, ANAC e Cresme, rapporto 2026, p. 116](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=116))
+    - In campagna arriva al 44-45% delle case. Media europea 63%, Francia 88%, Spagna 89%. In Germania è il 43%. ([Eurostat, isoc_cbt](https://ec.europa.eu/eurostat/databrowser/view/isoc_cbt/default/table))
+    - Il piano pubblico ha collegato circa 2,7 milioni di indirizzi e ha raggiunto l'obiettivo. Prima però l'obiettivo era 3,4 milioni: è stato abbassato nel novembre 2025. ([Camera, dossier del 7 ottobre 2026, p. 2](https://www.camera.it/temiap/allegati/2026/10/07/OCD177-9318.pdf#page=2) e [Camera, ANAC e Cresme, rapporto 2026, p. 116](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=116))
   perche: |
-    Il piano riguardava quasi 7 milioni di indirizzi, e quelli collegati sono 2,69 milioni. Il rapporto non spiega la differenza: una parte può essere stata servita in altro modo. ([Camera, ANAC e Cresme, rapporto 2026, p. 116](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=116))
+    All'inizio il piano riguardava quasi 7 milioni di indirizzi. ([Camera, ANAC e Cresme, rapporto 2026, p. 116](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=116)) Dopo i sopralluoghi quelli da collegare sono risultati poco più di 3 milioni. ([Camera, dossier del 7 ottobre 2026, p. 2](https://www.camera.it/temiap/allegati/2026/10/07/OCD177-9318.pdf#page=2))
   cambia: |
     Il nuovo fondo deve collegare altri 477.000 indirizzi entro giugno 2030. ([Camera, ANAC e Cresme, rapporto 2026, p. 117](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=117))
+approfondimento:
+- titolo: 1. Chi decide quali opere vengono prima?
+  testo: |
+    Oggi nessun elenco unico lo dice. La legge prevede un documento con le opere strategiche, ma non è stato ancora fatto. L'elenco ufficiale è vuoto. Un'opera diventa importante per altre strade: una legge apposta, un commissario, un contratto con ferrovie o ANAS, il PNRR. Queste strade si sovrappongono. Le opere con un commissario sono 150. ([Camera, ANAC e Cresme, rapporto 2026, p. 16](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=16) e [Camera, ANAC e Cresme, rapporto 2026, p. 17](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=17))
+- titolo: 2. Quanto pesa la fase prima del cantiere?
+  testo: |
+    Molto. La Palermo-Catania-Messina ha parti decise nel 2003 e cantieri aperti nel 2023: vent'anni prima di cominciare. ([Camera, ANAC e Cresme, rapporto 2026, p. 79](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=79)) La Roma-Pescara ha parti decise nel 2005, ancora senza cantiere e con fine oltre il 2035. Due tratti più piccoli sono invece partiti nel 2025. ([Camera, ANAC e Cresme, rapporto 2026, p. 79](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=79)) Nelle dieci opere più complesse, 56 miliardi su 83 sono ancora progetti. ([Camera, ANAC e Cresme, rapporto 2026, p. 72](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=72))
+- titolo: 3. I ritardi sono solo delle grandi opere?
+  testo: |
+    No. Abbiamo guardato 243.216 opere pubbliche finite tra il 2010 e il 2026. Una su quattro è finita con più di un mese di ritardo. Tra quelle da 100.000 euro a un milione, più di una su tre. Le opere sopra i 50 milioni risultano in ritardo meno spesso, ma nell'elenco sono 401 e contano solo quelle finite. Per metà delle opere il costo non è indicato. Le date le scrivono le amministrazioni e possono cambiarle durante i lavori: i ritardi veri possono essere di più. ([Ragioneria generale, opere pubbliche, ottobre 2026](https://bdap-opendata.rgs.mef.gov.it/), nostro calcolo)
+- titolo: 4. Perché costano più del previsto?
+  testo: |
+    In 24.771 opere finite gli aumenti valgono in tutto il 7% del prezzo di gara, senza contare le opere costate meno. Una su quattro ha superato quel prezzo di più del 5%. Circa un quarto dello sconto ottenuto con la gara si perde poi perché il costo sale durante i lavori. ([Ragioneria generale, opere pubbliche, ottobre 2026](https://bdap-opendata.rgs.mef.gov.it/), nostro calcolo) Nelle grandi opere l'aumento arriva in gran parte quando il progetto diventa preciso e quando salgono i prezzi. ([Camera, ANAC e Cresme, rapporto 2026, p. 18](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=18)) Un esempio: i binari in uscita da Brescia sono passati da 555 milioni a 1,2 miliardi, e ne hanno 13 milioni. ([Camera, ANAC e Cresme, rapporto 2026, p. 57](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=57))
+- titolo: 5. I soldi bastano?
+  testo: |
+    Sempre meno rispetto ai costi. Al Centro-Nord le opere erano coperte al 75% nell'agosto 2024 e al 69% nell'agosto 2026. Al Sud dal 68 al 61%. I soldi non sono per forza diminuiti: i costi corrono di più. ([Camera, ANAC e Cresme, rapporto 2026, p. 60](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=60))
+- titolo: 6. Il PNRR ha aiutato?
+  testo: |
+    Probabilmente sì. Le opere del PNRR e del suo fondo nazionale hanno quasi tutti i soldi che servono, il 95-96% del costo, e sono più avanti di quelle affidate a un commissario. ([Camera, ANAC e Cresme, rapporto 2026, p. 20](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=20)) Secondo noi, però, conta anche che erano state scelte opere da finire entro il 2026. E a marzo 2026 era finito e collaudato il 36,7% dei lavori pubblici esaminati dalla Corte dei conti, che vale solo il 6,2% dei soldi: soprattutto quelli piccoli. ([Corte dei conti, relazione PNRR di maggio 2026, p. 24](https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf#page=24)) Un esempio: 251 interventi dei piani urbani su circa 600 non hanno fatto in tempo e devono chiudere entro il 2027. ([Ufficio parlamentare di bilancio, ottobre 2026, p. 44](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=44))
+- titolo: 7. Che cosa succede adesso?
+  testo: |
+    Senza nuove decisioni, il governo prevede che gli investimenti pubblici scendano dal 4% del PIL nel 2026 al 3,5% nel 2029. Resta un livello più alto del 2019, quando erano al 2,4%. ([Ministero dell'Economia, ottobre 2026, p. 63](https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf#page=63) e [Eurostat, gov_10a_main](https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table)) Una parte delle opere aperte dovrà quindi finire con meno soldi nuovi. Il rischio è che si fermino quelle senza copertura completa.
+- titolo: 8. Che cosa può cambiare?
+  testo: |
+    Queste sono proposte nostre, non dati.
+
+    - **Un elenco unico e pubblico**, con costo, soldi e data di fine di ogni opera. Prima si finisce, poi si comincia.
+    - **Nessun annuncio senza progetto:** il costo si dice quando il progetto è preciso.
+    - **Un tetto alle modifiche:** se il costo sale oltre una soglia, l'opera si ridiscute in pubblico.
+    - **Soldi per la manutenzione scritti prima**, per ogni opera nuova.
+    - **Aiuto ai Comuni piccoli:** uffici tecnici in comune tra più paesi.
 nord_sud: |
   - Il Sud e le Isole hanno il 33% degli abitanti e il 37% del costo delle opere. ([Camera, ANAC e Cresme, rapporto 2026, p. 19](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=19))
   - Però i soldi ci sono per il 61% del costo, contro il 69% del Centro-Nord. ([Camera, ANAC e Cresme, rapporto 2026, p. 60](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=60))
   - Al Sud il 36% dei lavori PNRR in corso finirà dopo il 2027. Nel Centro-Nord il 16%. ([Camera, ANAC e Cresme, rapporto 2026, p. 21](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=21))
-  - Nei primi otto mesi del 2026, 6,2 miliardi di nuovi contratti su 7,9 sono andati al Sud. ([Camera, ANAC e Cresme, rapporto 2026, p. 23](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=23))
-nota_europa: 'Gli investimenti italiani sono saliti molto con i fondi europei: bisogna vedere se restano alti ora che sono finiti.'
+  - Nei primi otto mesi del 2026, 6,2 miliardi su 7,9 di lavori assegnati per opere strategiche sono andati al Sud. ([Camera, ANAC e Cresme, rapporto 2026, p. 23](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=23))
+nota_europa: 'Gli investimenti italiani sono saliti molto negli anni dei fondi europei: bisogna vedere se restano alti ora che sono finiti.'
 lettura: |
   1. **Finire prima di cominciare.** Con 194 miliardi da trovare, aggiungere opere nuove può allungare i tempi di tutte.
   2. **Scegliere con criteri pubblici.** Serve un elenco unico delle priorità, con costi e tempi per ogni opera.

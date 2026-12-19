@@ -79,7 +79,7 @@ argomenti:
     serie: [04h_puntualita_rfi, 04h_investimenti_ferrovia_strada_it, 04h_investimenti_trasporti_ue, 04h_passeggeri_treno_ue, 04e_treni_regionali_eta, 04e_rete_ferroviaria_ue]
     incroci:
       - cosa: puntualità dei treni
-        governo: RFI, gruppo FS, togliendo i ritardi per cause esterne
+        governo: RFI, gruppo FS, contando solo i ritardi causati da chi gestisce i binari
         indipendente: tutti i treni, senza esclusioni (stesso PDF di RFI; manca ancora una misura di un'autorità indipendente)
         serie: 04h_incrocio_puntualita
     tema: territori

@@ -30,7 +30,7 @@ Cifre controllate a mano sull'originale l'8 dicembre 2026:
 
 | Che cosa | Chi governa | Chi controlla | Stato |
 |---|---|---|---|
-| Puntualità dei treni | RFI, «Puntualità RFI»: toglie i ritardi per cause esterne (G) | RFI, «Nessuna esclusione»: conta tutti i treni (G); ART, relazione annuale (I) | **Attivo**: 04h_incrocio_puntualita. Nel 2025 l'alta velocità è all'80% con il primo metro e al 64,5% con il secondo. ART dà solo un grafico per i contratti regionali, da trascrivere |
+| Puntualità dei treni | RFI, «Puntualità RFI»: conta solo i ritardi causati dal gestore dei binari (G) | RFI, «Nessuna esclusione»: conta tutti i treni (G); ART, relazione annuale (I) | **Attivo**: 04h_incrocio_puntualita. Nel 2025 i treni a mercato sono all'80% con il primo metro e al 64,5% con il secondo; la sola alta velocità al 78,4% e al 63,3%. ART dà solo un grafico per i contratti regionali, da trascrivere |
 | Fondi per il Ponte, anno per anno | Ragioneria, OpenBDAP, MIT capitolo 7190 (G) | Testo di legge su Normattiva e dossier della Camera n. 656/2 (P) | **Metà**: il testo di legge è scaricato. OpenBDAP è in manutenzione straordinaria (8 dic 2026), da collegare quando torna |
 | Soldi davvero pagati per il Ponte | Rendiconto dello Stato, OpenBDAP (G) | Corte dei conti, Relazione sul rendiconto generale (I) | Da fare |
 | Investimenti nelle ferrovie | Bilanci del gruppo FS (G) | OCSE-ITF (X) | Da fare: i perimetri sono diversi, e l'Italia ha una rottura di serie nel 2023 |

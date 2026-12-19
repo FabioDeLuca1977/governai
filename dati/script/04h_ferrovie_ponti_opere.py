@@ -6,7 +6,7 @@ Ogni argomento della politica deve poggiare su dati scaricati. Qui cinque blocch
    ogni governo). L'Italia ha una rottura di serie nel 2023 (stato «B»): non si confronta il 2023 con gli anni prima.
 2. Passeggeri del treno, miliardi di passeggeri-km, Italia, Francia, Germania, Spagna (Eurostat rail_pa_total).
 3. Puntualità dei treni dell'anno passato (RFI, gestore della rete del gruppo FS, cioè controllato dallo Stato), con
-   le due misure che RFI pubblica: «Puntualità RFI», che toglie i ritardi dovuti a cause esterne, e «Nessuna
+   le due misure che RFI pubblica: «Puntualità RFI», che conta solo i ritardi causati dal gestore dei binari, e «Nessuna
    esclusione», che conta tutti i treni. La distanza tra le due è il primo controllo incrociato. Il PDF dell'anno è
    conservato in dati/raw con l'anno nel nome, perché RFI tiene in linea solo l'ultimo.
 4. Ponte sullo Stretto: come il decreto-legge 11 marzo 2026, n. 32 (art. 1, commi 8 e 17) sposta negli anni
@@ -101,7 +101,7 @@ def puntualita() -> None:
     pne = next((x for x in pag if re.search(r"Puntualit\S* Nessuna Esclusione", x) and "CONSUNTIVO" in x), "")
     prf = next((x for x in pag if re.search(r"Puntualit\S* RFI", x) and re.search(r"OBJ ?\d{4}", x)), "")
     misure = {"nessuna_esclusione": pne, "puntualita_rfi": prf}
-    cat = {"MERCATO": "alta velocità a mercato", "SERVIZIO": "servizio universale (Intercity)",
+    cat = {"MERCATO": "treni a mercato (non solo alta velocità)", "SERVIZIO": "servizio universale (Intercity)",
            "REGIONALE": "regionali", "MERCI": "merci"}
     righe = []
     for misura, testo in misure.items():
@@ -122,13 +122,13 @@ def puntualita() -> None:
     if len(out) != 8:
         raise SystemExit(f"RFI: attese 8 righe (4 tipi di treno per 2 misure), trovate {len(out)}: controllare il PDF")
     salva(out, f"{AREA}_puntualita_rfi", "RFI (gruppo FS), Dati puntualità, consuntivo e obiettivi", url,
-          "% di treni arrivati entro 5 minuti (merci entro 30); «puntualità RFI» toglie i ritardi per cause esterne, "
+          "% di treni arrivati entro 5 minuti (merci entro 30); «puntualità RFI» conta solo i ritardi causati dal gestore dei binari, "
           "«nessuna esclusione» conta tutti i treni", AREA)
     w = out.pivot_table(index="treni", columns="misura", values="annuo_pct").reset_index()
     w["differenza_punti"] = (w.puntualita_rfi - w.nessuna_esclusione).round(1)
     w.insert(0, "anno", anno)
     salva(w, f"{AREA}_incrocio_puntualita", "RFI, stesso PDF, due misure", url,
-          "controllo incrociato: quanto cambia la puntualità se non si tolgono i ritardi per cause esterne; "
+          "controllo incrociato: quanto cambia la puntualità se si contano tutti i ritardi e non solo quelli del gestore dei binari; "
           "manca ancora una misura di un ente indipendente (ART pubblica solo un grafico per i contratti regionali)", AREA)
 
 
