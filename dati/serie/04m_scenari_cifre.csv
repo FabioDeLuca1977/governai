@@ -1,0 +1,39 @@
+dato,valore,unita,documento,pagina_pdf,link
+"PIL 2027, base",0.7,%,"Banca d'Italia, proiezioni 18 dicembre 2026",2.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=2
+"PIL 2028, base",0.9,%,"Banca d'Italia, proiezioni 18 dicembre 2026",2.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=2
+"Prezzi 2027, base",2.8,%,"Banca d'Italia, proiezioni 18 dicembre 2026",2.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=2
+"Prezzi 2028, base",1.7,%,"Banca d'Italia, proiezioni 18 dicembre 2026",2.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=2
+"PIL 2027, scarto migliore",0.2,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"PIL 2028, scarto migliore",0.3,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"Prezzi 2027, scarto migliore",-0.5,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"Prezzi 2028, scarto migliore",-0.2,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"PIL 2027, scarto difficile",-0.4,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"PIL 2028, scarto difficile",-0.5,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"Prezzi 2027, scarto difficile",0.9,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"Prezzi 2028, scarto difficile",0.2,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"PIL 2027, scarto grave",-1.3,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"PIL 2028, scarto grave",-1.0,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"Prezzi 2027, scarto grave",3.3,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"Prezzi 2028, scarto grave",0.9,punti,"Banca d'Italia, proiezioni 18 dicembre 2026",3.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3
+"Petrolio 2027, base",83.0,dollari al barile,"BCE, proiezioni dicembre 2026",,https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html
+"Gas 2027, base",68.0,euro al megawattora,"BCE, proiezioni dicembre 2026",,https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html
+"Petrolio 2027, migliore",68.0,dollari al barile,"BCE, proiezioni dicembre 2026",,https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html
+"Gas 2027, migliore",53.0,euro al megawattora,"BCE, proiezioni dicembre 2026",,https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html
+"Petrolio 2027, difficile",98.0,dollari al barile,"BCE, proiezioni dicembre 2026",,https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html
+"Gas 2027, difficile",89.0,euro al megawattora,"BCE, proiezioni dicembre 2026",,https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html
+"Petrolio 2027, grave",129.0,dollari al barile,"BCE, proiezioni dicembre 2026",,https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html
+"Gas 2027, grave",149.0,euro al megawattora,"BCE, proiezioni dicembre 2026",,https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html
+Retribuzioni lorde 2027,2.7,%,"ISTAT, prospettive novembre 2026",1.0,https://www.istat.it/wp-content/uploads/2026/11/Nota-sullandamento-e-prospettive-2026_2027-1.pdf#page=1
+Euribor a tre mesi 2026,2.4,%,"Banca d'Italia, proiezioni 18 dicembre 2026",4.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=4
+Euribor a tre mesi 2027,3.2,%,"Banca d'Italia, proiezioni 18 dicembre 2026",4.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=4
+Tasso BCE sui depositi dal 23 dicembre 2026,2.75,%,"BCE, decisione 17 dicembre 2026",,https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
+"Debito pubblico 2027, governo",138.5,% del PIL,"MEF, DPFP 2026",82.0,https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf#page=82
+"Debito pubblico 2029, governo",136.6,% del PIL,"MEF, DPFP 2026",82.0,https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf#page=82
+Simulazioni con debito peggiore del previsto,60.0,% (più di),"UPB, audizione 12 ottobre 2026",78.0,https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=78
+"Debito pubblico 2029, simulazione mediana",139.6,% del PIL,"UPB, audizione 12 ottobre 2026",78.0,https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=78
+"Petrolio, quarto trimestre 2026",104.0,dollari al barile,"Banca d'Italia, proiezioni 18 dicembre 2026",1.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=1
+"Gas, quarto trimestre 2026",87.0,euro al megawattora,"Banca d'Italia, proiezioni 18 dicembre 2026",1.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=1
+"Gas 2027, previsione di ottobre",60.1,euro al megawattora,"Banca d'Italia, proiezioni 18 dicembre 2026",4.0,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=4
+Interessi in più nel 2027 con un punto di inflazione in più,2.6,mld euro,"UPB, audizione 12 ottobre 2026",34.0,https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=34
+Interessi in più nel 2027 se salgono anche i tassi,4.4,mld euro,"UPB, audizione 12 ottobre 2026",35.0,https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=35
+"Rata in più al mese, mutuo variabile di 100.000 euro a 20 anni",42.0,euro,"nostro calcolo: Euribor medio 2027 contro 2026, più un punto per la banca",,https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=4

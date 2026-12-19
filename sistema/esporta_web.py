@@ -654,6 +654,18 @@ def pnrr() -> dict:
     return d
 
 
+def scenari_anno() -> dict:
+    """Pagina «Scenari 2027»: testi da temi/scenari.yaml, numeri da dati/serie/04m_scenari_2027.csv (script 04m_scenari_2027.py)."""
+    t, s = RADICE / "temi" / "scenari.yaml", RADICE / "dati" / "serie" / "04m_scenari_2027.csv"
+    if not t.exists() or not s.exists():
+        return {}
+    d = yaml.safe_load(leggi(t))
+    numeri = pd.read_csv(s).set_index("scenario").astype(float).to_dict("index")
+    d["aggiornati"] = str(d["aggiornati"])
+    d["scenari"] = [{**x, **numeri[x["id"]]} for x in d["scenari"]]
+    return d
+
+
 FASCE_COMUNI = [(1000, "fino a 1.000 abitanti"), (3000, "da 1.000 a 3.000 abitanti"), (5000, "da 3.000 a 5.000 abitanti"), (10000, "da 5.000 a 10.000 abitanti"),
                 (20000, "da 10.000 a 20.000 abitanti"), (60000, "da 20.000 a 60.000 abitanti"), (250000, "da 60.000 a 250.000 abitanti"), (10**9, "con più di 250.000 abitanti")]
 
@@ -1041,6 +1053,7 @@ def main() -> int:
         "mantenute": promesse_mantenute(),
         "infrastrutture": infrastrutture(),
         "pnrr": pnrr(),
+        "scenari_anno": scenari_anno(),
         "trappole": [{k: t.get(k) for k in ("id", "titolo", "domanda", "rischio", "controllo", "dove")}
                      for t in trappole.leggi_regole()["trappole"]],
         "governi": governi(),

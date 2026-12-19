@@ -1,0 +1,72 @@
+# Testi della pagina «Scenari 2027» (#/dati/scenari). Ogni frase con un fatto porta la fonte. I testi sono in Markdown.
+# La tabella viene da dati/serie/04m_scenari_2027.csv (script dati/script/04m_scenari_2027.py). Nessun voto ai governi.
+aggiornati: '2026-12-19'
+intro: 'Come può andare l''Italia nel 2027: quattro scenari, dal migliore al peggiore.'
+avviso: Sono simulazioni, non certezze. Banca d'Italia e BCE le hanno pubblicate a dicembre 2026. Cambieranno con le notizie.
+breve: |
+  - **L'anno previsto è lento, ma l'economia cresce.** Nello scenario di base cresce dello 0,7%. I prezzi salgono del 2,8%. ([Banca d'Italia, dicembre 2026, p. 2](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=2))
+  - **Conta soprattutto l'energia.** Molto dipende dal conflitto in Medio Oriente. ([Banca d'Italia, dicembre 2026, p. 3](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3))
+  - **I rischi pesano di più verso il peggio.** Lo dice la BCE per la crescita dell'area euro. ([BCE, dichiarazione del 17 dicembre 2026](https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html)) Per l'Italia, lo scenario migliore aggiunge 0,2 punti di crescita nel 2027. Quello difficile ne toglie 0,4, quello grave 1,3. ([Banca d'Italia, dicembre 2026, p. 3](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3))
+scenari:
+- id: migliore
+  titolo: Migliore
+  breve: Il conflitto si risolve presto.
+  testo: |
+    L'energia torna a costare meno in tempi brevi. Per la BCE questi prezzi riflettono probabilmente un'idea presente sui mercati: il conflitto può ancora finire molto presto. ([BCE, proiezioni dicembre 2026, riquadro sugli scenari](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html))
+- id: base
+  titolo: Di base
+  breve: Il petrolio cala piano, il gas resta caro nel 2027.
+  testo: |
+    È lo scenario di riferimento. Le famiglie spendono poco di più, solo +0,3%, perché i prezzi alti riducono il reddito vero. Gli investimenti rallentano: finiscono i progetti del PNRR e i prestiti costano di più. ([Banca d'Italia, dicembre 2026, p. 1](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=1) e [Banca d'Italia, dicembre 2026, p. 2](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=2))
+- id: difficile
+  titolo: Difficile
+  breve: Il conflitto dura più del previsto.
+  testo: |
+    Petrolio e gas tornano solo in parte. L'energia resta più cara che nello scenario di base per tutto il periodo. Secondo i mercati, i prezzi di petrolio e gas usati qui hanno circa 25 possibilità su 100 di essere superati. ([BCE, proiezioni dicembre 2026, riquadro sugli scenari](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html))
+- id: grave
+  titolo: Grave
+  breve: Passa di nuovo meno petrolio e gas nello Stretto di Hormuz.
+  testo: |
+    Il conflitto peggiora all'improvviso. Per il gas la BCE immagina anche un inverno molto freddo e più concorrenza dall'Asia. Il gas costa più del doppio che nello scenario di base. L'economia italiana si restringe. ([BCE, proiezioni dicembre 2026, riquadro sugli scenari](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html) e [Banca d'Italia, dicembre 2026, p. 3](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3)) È un caso raro: usa prezzi di petrolio e gas che, secondo i mercati, hanno circa 5 possibilità su 100 di essere superati. La BCE però non dà una probabilità agli scenari. ([BCE, proiezioni dicembre 2026, riquadro sugli scenari](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html))
+tabella_nota: |
+  Petrolio: dollari al barile. Gas: euro al megawattora. Sono medie dell'anno. ([BCE, proiezioni dicembre 2026, riquadro sugli scenari](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html)) Economia e prezzi: Banca d'Italia. Abbiamo sommato noi lo scarto di ogni scenario a quello di base. ([Banca d'Italia, dicembre 2026, p. 2](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=2) e [Banca d'Italia, dicembre 2026, p. 3](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3))
+
+  Il potere d'acquisto è un nostro calcolo su una paga di 2.000 euro al mese: quanto cambia in media nel 2027 rispetto al 2026. Suppone che le paghe lorde salgano del 2,7% in ogni scenario, come prevede l'ISTAT per il 2027. ([ISTAT, novembre 2026, p. 1](https://www.istat.it/wp-content/uploads/2026/11/Nota-sullandamento-e-prospettive-2026_2027-1.pdf#page=1)) Nello scenario grave la perdita può essere più piccola: con prezzi così alti, per la BCE salirebbero di più anche le paghe. ([BCE, proiezioni dicembre 2026, riquadro sugli scenari](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html))
+rischi:
+- titolo: Tassi ancora più alti
+  breve: Mutui variabili e prestiti costano di più.
+  testo: |
+    A dicembre la BCE ha alzato il tasso sui depositi al 2,75%. ([BCE, 17 dicembre 2026](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)) Il tasso di mercato usato per molti mutui variabili passerebbe in media dal 2,4% del 2026 al 3,2% del 2027. ([Banca d'Italia, dicembre 2026, p. 4](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=4)) Per un mutuo di 100.000 euro a 20 anni sono circa 40 euro in più al mese. È un nostro esempio, con un punto in più per la banca. Questo aumento è già nello scenario di base: il rischio è che i tassi salgano ancora di più.
+- titolo: Debito pubblico
+  breve: Può salire più di quanto prevede il governo.
+  testo: |
+    Il governo prevede il 138,5% del PIL nel 2027 e il 136,6% nel 2029. ([MEF, DPFP 2026, p. 82](https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf#page=82)) Per l'Ufficio parlamentare di bilancio, più di 6 simulazioni su 10 vanno peggio. Quella a metà strada arriva al 139,6% nel 2029. ([UPB, audizione 12 ottobre 2026, p. 78](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=78)) Anche i prezzi contano: un punto di inflazione in più nel 2027 costerebbe allo Stato circa 2,6 miliardi di interessi. Se salisse di un punto anche il tasso a tre mesi, in tutto circa 4,4. ([UPB, audizione 12 ottobre 2026, p. 34](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=34) e [UPB, audizione 12 ottobre 2026, p. 35](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=35))
+- titolo: Borse e intelligenza artificiale
+  breve: Può frenare o può aiutare.
+  testo: |
+    Se i guadagni attesi dall'intelligenza artificiale deludono, le borse possono scendere e l'economia frenare. Se invece si diffonde in fretta nelle imprese, può spingere la crescita. La Banca d'Italia segnala tutti e due i casi, senza un numero. ([Banca d'Italia, dicembre 2026, p. 3](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3))
+- titolo: Elezioni
+  breve: Si vota nel 2027, la data non è decisa.
+  testo: |
+    La legislatura scade il 13 ottobre 2027. A settembre si discuteva di votare in primavera o in autunno. Chi preferisce la primavera dice che in autunno resterebbe poco tempo per la legge di bilancio. Chi preferisce l'autunno vuole finire la legislatura. ([Pagella Politica, 8 settembre 2026](https://pagellapolitica.it/articoli/data-incerta-elezioni-politiche-2027)) Qui non facciamo previsioni su chi vince.
+segnali: |
+  Contano le medie dell'anno, non il prezzo di un giorno. A fine 2026 petrolio e gas erano ancora cari: circa 104 dollari e 87 euro nell'ultimo trimestre. ([Banca d'Italia, dicembre 2026, p. 1](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=1))
+
+  1. **Petrolio.** Nello scenario di base cala piano: la media del 2027 è 83 dollari. Se per tutto il 2027 resta vicino a 98, siamo in quello difficile.
+  2. **Gas.** Nello scenario di base la media è 68 euro. In quello difficile è 89, in quello grave 149. ([BCE, proiezioni dicembre 2026, riquadro sugli scenari](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html))
+  3. **Prezzi.** Nello scenario di base salgono del 2,8%, quasi come le paghe (+2,7%). In quello difficile del 3,7%, in quello grave del 6,1%. ([Banca d'Italia, dicembre 2026, p. 2](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=2), [Banca d'Italia, dicembre 2026, p. 3](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=3) e [ISTAT, novembre 2026, p. 1](https://www.istat.it/wp-content/uploads/2026/11/Nota-sullandamento-e-prospettive-2026_2027-1.pdf#page=1))
+  4. **Tassi della BCE.** Aumenti più forti del previsto peserebbero su mutui e imprese.
+lettura: |
+  Lo scenario di base è il riferimento più ragionevole. Ma conviene prepararsi anche a quello difficile.
+
+  - **Per lo Stato:** tenere soldi da parte per aiutare chi ha redditi bassi, se l'energia rincara ancora. Gli aiuti uguali per tutti costano molto e vanno anche a chi non ne ha bisogno. Lo ha notato l'Ufficio parlamentare di bilancio per i carburanti. ([UPB, audizione 12 ottobre 2026, p. 39](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=39))
+  - **Per una famiglia:** controllare i contratti di luce e gas e fare attenzione ai prestiti a tasso variabile.
+obiezione: |
+  - Gli aiuti solo ai redditi bassi lasciano fuori famiglie del ceto medio che fanno fatica.
+  - Tenere soldi da parte può voler dire investire meno proprio quando l'economia è lenta.
+  - Le ipotesi sull'energia cambiano in fretta. In due mesi quella sul gas del 2027 usata dalla Banca d'Italia, basata sui prezzi di mercato, è salita da 60 a 68 euro. ([Banca d'Italia, dicembre 2026, p. 4](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=4)) Prepararsi troppo al peggio ha un costo.
+manca: |
+  - **Le risposte future.** Gli scenari non contano nuovi aiuti dei governi né mosse della BCE diverse da quelle già previste nello scenario di base. Tutte e due potrebbero ridurre i rincari. ([BCE, proiezioni dicembre 2026, riquadro sugli scenari](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html))
+  - **Le differenze tra famiglie.** Sono medie. Chi spende una parte più grande del reddito in energia sente di più i rincari.
+  - **La data del voto.** A dicembre 2026 non abbiamo trovato un annuncio ufficiale.
+  - **La legge di bilancio 2027.** Le previsioni la considerano, ma a dicembre era ancora in discussione. ([Banca d'Italia, dicembre 2026, p. 4](https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf#page=4))
