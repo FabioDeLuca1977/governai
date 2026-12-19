@@ -639,6 +639,21 @@ def infrastrutture() -> dict:
     return d
 
 
+def pnrr() -> dict:
+    """Pagina «PNRR»: testi da temi/pnrr.yaml, tabelle di interessi e crescita da dati/serie/04j_*.csv (script 04j_pnrr.py)."""
+    t, s = RADICE / "temi" / "pnrr.yaml", RADICE / "dati" / "serie"
+    if not t.exists() or not (s / "04j_pnrr_cifre.csv").exists():
+        return {}
+    d = yaml.safe_load(leggi(t))
+    c = pd.read_csv(s / "04j_pnrr_cifre.csv").set_index("dato").valore
+    g = pd.read_csv(s / "04j_crescita_dal_2019.csv").set_index("anno").iloc[-1]
+    d["aggiornati"] = str(d["aggiornati"])
+    d["interessi"] = [[a, round(float(c[f"Interessi {k} nel {a}"]) * 1000), k] for a, k in ((2022, "pagati"), (2025, "pagati"), *((a, "previsti") for a in range(2026, 2030)))]
+    d["crescita_anno"] = int(g.name)
+    d["crescita"] = sorted(([n, float(g[k])] for n, k in (("Italia", "IT"), ("Francia", "FR"), ("Germania", "DE"), ("Spagna", "ES"), ("Unione europea", "EU27_2020"))), key=lambda x: -x[1])
+    return d
+
+
 FASCE_COMUNI = [(1000, "fino a 1.000 abitanti"), (3000, "da 1.000 a 3.000 abitanti"), (5000, "da 3.000 a 5.000 abitanti"), (10000, "da 5.000 a 10.000 abitanti"),
                 (20000, "da 10.000 a 20.000 abitanti"), (60000, "da 20.000 a 60.000 abitanti"), (250000, "da 60.000 a 250.000 abitanti"), (10**9, "con più di 250.000 abitanti")]
 
@@ -1025,6 +1040,7 @@ def main() -> int:
         "promesse": promesse_voti(),
         "mantenute": promesse_mantenute(),
         "infrastrutture": infrastrutture(),
+        "pnrr": pnrr(),
         "trappole": [{k: t.get(k) for k in ("id", "titolo", "domanda", "rischio", "controllo", "dove")}
                      for t in trappole.leggi_regole()["trappole"]],
         "governi": governi(),

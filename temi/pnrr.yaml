@@ -1,0 +1,137 @@
+# Testi della pagina «PNRR» (#/dati/pnrr). Ogni frase con un fatto porta la fonte. I testi sono in Markdown.
+# Le tabelle degli interessi e della crescita vengono da dati/serie/04j_*.csv (script dati/script/04j_pnrr.py). Nessun voto ai governi.
+aggiornati: '2026-12-19'
+intro: Che cosa ha dato il PNRR, che cosa non ha funzionato e quanto ci costerà.
+avviso: Il Piano è nato nel 2021 e l'hanno gestito governi diversi. Molti effetti si vedranno solo tra anni.
+breve: |
+  - **Sono 194,4 miliardi.** Circa 72 sono regalati, 122,6 sono un prestito da restituire.
+  - **La Commissione europea ha dato il via libera a tutte le rate.** Però a ottobre erano stati spesi 133,4 miliardi, e molti obiettivi sono stati abbassati.
+  - **Ha sostenuto l'economia.** Senza, secondo una stima indipendente, nel 2026 l'Italia sarebbe cresciuta mezzo punto in meno. Ma la spinta cala quando i soldi finiscono.
+  - **Il conto arriva dopo.** Circa 3,5 miliardi l'anno di interessi. Dal 2032 si restituisce anche il prestito.
+cosa: |
+  Vale 194,4 miliardi ([UPB, audizione 12 ottobre 2026, p. 43](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=43)), di cui 122,6 di prestiti ([Corte dei conti, delibera 2/2026 affari europei, p. 38](https://www.corteconti.it/Download?id=61067e66-e65c-4211-bf62-15f19a9bd402#page=38)). La parte regalata, circa 72 miliardi, è la differenza. Il PNRR è il piano per ripartire dopo il Covid, con soldi che arrivano dall'Europa. I soldi non arrivano a spesa fatta: arrivano quando si raggiungono degli obiettivi.
+
+
+  - Il 30 novembre 2026 la Commissione europea ha approvato la decima e ultima rata: 28,4 miliardi. Gli obiettivi raggiunti sono 572 in tutto. Il pagamento è previsto entro fine anno, dopo la decisione del Consiglio dell'Unione europea. ([Italia Domani, 30 novembre 2026](https://www.italiadomani.gov.it/content/sogei-ng/it/it/news/via-libera-dalla-commissione-ue-al-pagamento-della-decima-e-ulti.html))
+  - Al 5 ottobre 2026 erano impegnati 193 miliardi e spesi 133,4. È il 69% del Piano, nostro calcolo. ([UPB, audizione 12 ottobre 2026, p. 41](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=41)) Circa 3,3 miliardi di risparmi non saranno usati per il Piano. ([UPB, audizione 12 ottobre 2026, p. 43](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=43))
+  - Quindi **obiettivo raggiunto non vuol dire soldi spesi**, e nemmeno lavori finiti. A marzo 2026 era finito e collaudato il 36,7% dei 19.078 lavori pubblici esaminati dalla Corte dei conti. Valgono però solo il 6,2% dei soldi: sono soprattutto i piccoli. ([Corte dei conti, relazione PNRR maggio 2026, p. 168](https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf#page=168), [Corte dei conti, relazione PNRR maggio 2026, p. 170](https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf#page=170) e [Corte dei conti, relazione PNRR maggio 2026, p. 24](https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf#page=24))
+vantaggi:
+- titolo: Più lavoro per l'economia
+  breve: Nel 2026 il PIL è più alto dell'1,8% grazie al Piano e ai fondi collegati.
+  testo: |
+    È la stima dell'Ufficio parlamentare di bilancio, che è indipendente. Senza questi progetti la crescita del 2026 sarebbe più bassa di mezzo punto: è una stima indicativa. ([UPB, rapporto giugno 2026, p. 29](https://www.upbilancio.it/wp-content/uploads/2026/06/UPB-Rapporto-sulla-politica-di-bilancio-2026.pdf#page=29) e [UPB, rapporto giugno 2026, p. 30](https://www.upbilancio.it/wp-content/uploads/2026/06/UPB-Rapporto-sulla-politica-di-bilancio-2026.pdf#page=30))
+
+
+    Il governo stima effetti più alti, perché conta anche le riforme. È una stima di chi gestisce il Piano: va letta con più prudenza. ([MEF, DPFP 2026, p. 149](https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf#page=149))
+- titolo: Più investimenti pubblici
+  breve: Dal 2,4% del PIL nel 2019 al 3,9% nel 2025.
+  testo: |
+    Prima l'Italia investiva meno della media europea. ([Eurostat, gov_10a_main](https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table)) Le opere del PNRR e del suo fondo nazionale sono anche più avanti di quelle affidate a un commissario. ([Camera, ANAC e Cresme, rapporto 2026, p. 20](https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=20))
+- titolo: Soldi regalati e prestiti meno cari
+  breve: Circa 72 miliardi non si restituiscono direttamente.
+  testo: |
+    - I prestiti europei hanno tassi più bassi dei titoli di Stato italiani di durata simile. ([CNEL, audizione 12 ottobre 2026, p. 41](https://www.cnel.it/media/docs/default-source/audizioni-del-presidente/audizione-dpfp-2026_ver12102026_12e30.pdf?sfvrsn=256994d2_1#page=41)) Non diciamo di quanto: il confronto cambia molto secondo l'anno e la durata.
+    - Secondo il CNEL il vantaggio più grande è un altro: l'Italia ha chiesto meno soldi ai mercati. ([CNEL, audizione 12 ottobre 2026, p. 41](https://www.cnel.it/media/docs/default-source/audizioni-del-presidente/audizione-dpfp-2026_ver12102026_12e30.pdf?sfvrsn=256994d2_1#page=41))
+- titolo: Riforme e servizi
+  breve: Processi più veloci e nuovi servizi, con alcune prudenze.
+  testo: |
+    - **Giustizia.** La durata dei processi civili è scesa del 28,8% tra il 2019 e il 2025. Nel primo semestre 2026 il calo arriva al 50,2%, oltre l'obiettivo del 40%. Ma un salto così grande in sei mesi va confermato. ([Ministero della Giustizia, agosto 2026](https://www.giustizia.it/cmsresources/cms/documents/pnrr_relazione_su_attuazione_interventi_ago2026.pdf#page=3))
+    - **Case della comunità.** Quelle con tutti i servizi obbligatori sono passate da 66 a 1.283 in sei mesi. Il dato lo dichiarano le Regioni. ([Agenas, dati al 30 giugno 2026](https://www.agenas.gov.it/images/report_dm77_2026.pdf))
+    - **Internet.** Circa 2,7 milioni di indirizzi collegati. ([Camera, dossier del 7 ottobre 2026, p. 2](https://www.camera.it/temiap/allegati/2026/10/07/OCD177-9318.pdf#page=2))
+svantaggi:
+- titolo: Obiettivi abbassati strada facendo
+  breve: Per rispettare le scadenze spesso è cambiato il traguardo.
+  tabella: obiettivi
+  testo: |
+    Tutte le rate, tranne le prime tre, sono arrivate dopo una modifica del Piano. ([UPB, audizione 12 ottobre 2026, p. 40](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=40)) Molte modifiche erano solo tecniche: nell'ultima, 93 su 118 erano semplificazioni e 12 riduzioni. Quelle del 2023 e del 2025 invece hanno tolto o ridotto interventi. Cambiare un piano può essere giusto. Però «raggiunto» non vuol dire «come promesso».
+- titolo: Non erano tutti soldi per cose nuove
+  breve: Circa 58 miliardi su 194 non sono spesa in più.
+  testo: |
+    È un nostro calcolo: il totale meno i 136 miliardi che l'Ufficio parlamentare di bilancio considera spesa in più. ([UPB, rapporto giugno 2026, p. 28](https://www.upbilancio.it/wp-content/uploads/2026/06/UPB-Rapporto-sulla-politica-di-bilancio-2026.pdf#page=28)) In parte hanno pagato progetti già previsti: per i soldi regalati è circa il 20%. ([UPB, rapporto giugno 2026, p. 30](https://www.upbilancio.it/wp-content/uploads/2026/06/UPB-Rapporto-sulla-politica-di-bilancio-2026.pdf#page=30)) Non è uno spreco, ma la spinta del solo PNRR è più piccola di 194 miliardi. Con gli altri fondi collegati arriva a circa 193.
+- titolo: Tanti soldi a incentivi
+  breve: L'Ecobonus ha preso 13,9 miliardi.
+  testo: |
+    È quasi un ottavo dei 113,5 miliardi spesi a febbraio 2026: nostro calcolo. ([Corte dei conti, relazione PNRR maggio 2026, p. 17](https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf#page=17) e [Corte dei conti, relazione PNRR maggio 2026, p. 71](https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf#page=71)) L'Ecobonus va alle case. A parte ci sono gli incentivi alle imprese: con la modifica del novembre 2025 sono saliti dal 23 al 25% del Piano, mentre i lavori pubblici sono scesi di un punto. ([Corte dei conti, relazione PNRR maggio 2026, p. 13](https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf#page=13))
+- titolo: Nei Comuni più fragili i lavori rallentano
+  breve: Il Piano doveva ridurre le distanze. C'è il rischio che alcune aumentino.
+  testo: |
+    La Corte dei conti dice che nel complesso le zone lontane dai servizi avanzano bene: i pagamenti sono al 57%, contro il 46% della media. Invita però alla cautela, perché molti progetti sono incentivi, più veloci da pagare. ([Corte dei conti, relazione PNRR maggio 2026, p. 23](https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf#page=23)) I lavori pubblici sono in ritardo, e si va più piano proprio nei Comuni con più problemi. Conta molto la capacità degli uffici di seguire i progetti. ([Corte dei conti, relazione PNRR maggio 2026, p. 24](https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf#page=24))
+- titolo: Edifici senza abbastanza persone
+  breve: Costruire è solo metà del lavoro.
+  testo: |
+    Le 1.283 Case della comunità complete risultano avere anche medici e infermieri. Ma nelle 187 con servizi attivi solo in parte la presenza richiesta di medici c'è nel 23% dei casi e quella di infermieri nel 31%. ([Agenas, p. 14](https://www.agenas.gov.it/images/report_dm77_2026.pdf#page=14)) Altre 332 non hanno ancora nessun servizio obbligatorio: è un nostro calcolo, 1.802 previste meno 1.470 già avviate. ([Agenas, p. 9](https://www.agenas.gov.it/images/report_dm77_2026.pdf#page=9)) Al 1° gennaio 2025 mancavano 5.716 medici di famiglia. ([Corte dei conti, audizione ottobre 2026, p. 51](https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.102541.14-10-2026-10-37-55.681.pdf#page=51))
+- titolo: La crescita resta bassa
+  breve: Dal 2019 al 2025 l'Italia è cresciuta quasi come la media europea, non di più.
+  tabella: crescita
+  testo: |
+    ([Eurostat, nama_10_gdp](https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table), nostro calcolo) L'Italia ha fatto meglio di Francia e Germania, ma ha preso, in miliardi, i prestiti più alti di tutti. ([Corte dei conti, delibera 2/2026 affari europei, p. 38](https://www.corteconti.it/Download?id=61067e66-e65c-4211-bf62-15f19a9bd402#page=38)) Negli ultimi tre anni la crescita è stata vicina all'1%: per il CNEL è una parziale delusione, anche se gli effetti delle riforme, molto incerti, si vedrebbero solo più avanti. ([CNEL, audizione 12 ottobre 2026, p. 37](https://www.cnel.it/media/docs/default-source/audizioni-del-presidente/audizione-dpfp-2026_ver12102026_12e30.pdf?sfvrsn=256994d2_1#page=37)) Questi confronti non dicono da soli quanto è merito del PNRR.
+obiettivi:
+- cosa: Alta velocità verso il Sud
+  prima: 274 km
+  finale: 97,5 km
+  risultato: 'Raggiunto: 103,5 km. Di questi, 67,5 sono tratti finiti, contando per alcuni lotti solo i lavori dopo settembre 2023. Per gli altri 36 sono finite solo le opere civili. ([Camera, dossier PNRR del 3 dicembre 2026, p. 1](https://www.camera.it/temiap/allegati/2026/12/03/OCD177-9431.pdf#page=1))'
+- cosa: Asili nido e scuole dell'infanzia
+  prima: 264.480 posti
+  finale: 150.480 posti
+  risultato: Dichiarato raggiunto. Ma fino a 35.000 posti possono essere ricostruzioni. Nei soli nidi i posti in più sul 2021 sono circa 63.500, pubblici e privati, anche non pagati dal PNRR. Lo stima l'Università Cattolica sui dati del ministero, che contano posti ancora da attivare. ([UPB, audizione 12 ottobre 2026, p. 45](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=45) e [Osservatorio conti pubblici, Università Cattolica, 2026](https://osservatoriocpi.unicatt.it/pubblicazioni/2026/asili-nido-quanti-nuovi-posti-sono-stati-davvero-creati.html))
+- cosa: Internet veloce
+  prima: 3,4 milioni di indirizzi (prima ancora si contava in un altro modo)
+  finale: 2,7 milioni circa
+  risultato: Raggiunto. ([Camera, dossier del 7 ottobre 2026, p. 2](https://www.camera.it/temiap/allegati/2026/10/07/OCD177-9318.pdf#page=2))
+- cosa: Case della comunità
+  prima: '1.350'
+  finale: '1.038'
+  risultato: 1.283 hanno tutti i servizi obbligatori, comprese quelle pagate con altri fondi. ([Agenas, dati al 30 giugno 2026](https://www.agenas.gov.it/images/report_dm77_2026.pdf) e [Pagella Politica](https://pagellapolitica.it/articoli/case-comunita-italia))
+conti:
+- titolo: Gli interessi
+  breve: Da 21 milioni nel 2022 a circa 3,5 miliardi l'anno dal 2027.
+  tabella: interessi
+  testo: |
+    Tra il 2022 e il 2025 sono stati pagati 2,2 miliardi in tutto. ([Corte dei conti, delibera 2/2026 affari europei, p. 40](https://www.corteconti.it/Download?id=61067e66-e65c-4211-bf62-15f19a9bd402#page=40); [MEF, bilancio 2026-2028, p. 1123](https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/attivita_istituzionali/formazione_e_gestione_del_bilancio/bilancio_di_previsione/bilancio_finanziario/2026-2028/DLB/DLB-04-AT-020-MEF.pdf#page=1123); [MEF, bilancio 2027-2029, p. 1122](https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/attivita_istituzionali/formazione_e_gestione_del_bilancio/bilancio_di_previsione/bilancio_finanziario/2027-2029/DLB/DLB-04-AT-020-MEF.pdf#page=1122)) Le previsioni sono soldi messi da parte: la spesa vera può essere più bassa. I dati dal 2026 in poi vengono dai disegni di legge di bilancio.
+
+
+    Per capire la misura: nel 2025 l'Italia ha pagato 87 miliardi di interessi su tutto il debito. ([MEF, DPFP 2026, p. 76](https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf#page=76)) Nel 2027 ne prevede quasi 104: quelli del PNRR saranno circa il 3%. ([MEF, DPFP 2026, p. 62](https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf#page=62), nostro calcolo)
+- titolo: Il prestito da restituire
+  breve: Si comincia nel 2032. Nel periodo più pesante sono circa 6 miliardi l'anno.
+  testo: |
+    - Ogni rata funziona così: dieci anni di soli interessi, poi vent'anni di quote uguali. ([MEF, decreto settima rata](https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/normativa_spalla_destra/Decreto-7-erogazione-NGEU.pdf))
+    - La prima quota si paga nel settembre 2032. ([Corte dei conti, delibera 2/2026 affari europei, p. 38](https://www.corteconti.it/Download?id=61067e66-e65c-4211-bf62-15f19a9bd402#page=38))
+    - Quando tutte le rate saranno partite, verso il 2038, sono circa 6,1 miliardi l'anno, più gli interessi. È un nostro calcolo: 122,6 miliardi divisi per 20.
+    - Si finisce verso il 2057. Pagherà anche chi oggi è bambino.
+- titolo: Anche la parte regalata ha un costo
+  breve: L'Europa si è indebitata per darcela, e ora deve restituire.
+  testo: |
+    Per il 2028-2034 la Commissione ha proposto nel 2025 di mettere da parte 168 miliardi a prezzi correnti, interessi compresi, per tutta l'Europa. ([Commissione europea, proposta di bilancio 2028-2034](https://data.consilium.europa.eu/doc/document/ST-11690-2025-REV-1/en/pdf#page=32)) Quei soldi vengono dal bilancio europeo, che paga anche l'Italia. Quindi ci saranno meno soldi per altre cose, oppure più contributi o nuove tasse europee. Quanto toccherà a noi non è ancora deciso.
+- titolo: La spesa che resta dopo il 2026
+  breve: A ottobre restavano da spendere circa 61 miliardi. Una parte si spenderà dopo il 2026.
+  testo: |
+    I 61 miliardi sono un nostro calcolo: 194,4 meno 133,4. ([UPB, audizione 12 ottobre 2026, p. 41](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=41)) A maggio la Corte dei conti riportava circa 24 miliardi di spesa dopo il 2026, e avvertiva che la stima è incerta: la cifra finale può essere diversa. La gran parte passa da fondi dati in gestione ad altri enti, che pagano soprattutto le imprese un po' alla volta. ([Corte dei conti, relazione PNRR maggio 2026, p. 17](https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf#page=17) e [Corte dei conti, relazione PNRR maggio 2026, p. 18](https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf#page=18)) Così non si perdono i soldi europei. Secondo noi, però, diventa più difficile controllare come finiscono.
+- titolo: Meno investimenti dopo il Piano
+  breve: Senza nuove decisioni scendono dal 4% al 3,5% del PIL entro il 2029.
+  testo: |
+    È la previsione del governo. ([MEF, DPFP 2026, p. 63](https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00390/DPFP26.pdf#page=63)) Resta un livello più alto del 2019, quando erano al 2,4%. ([Eurostat, gov_10a_main](https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table)) In più i prestiti del PNRR finiscono, e lo Stato deve trovare quei soldi in altro modo. L'aumento dei titoli di Stato previsto per il 2027 è però piccolo, 13 miliardi. Aiutano circa 9 miliardi di nuovi prestiti europei per la difesa e 10 miliardi già in cassa. ([UPB, audizione 12 ottobre 2026, p. 73](https://www.upbilancio.it/wp-content/uploads/2026/10/UPB-Audizione-DPFP-2026.pdf#page=73))
+- titolo: I costi per far funzionare tutto
+  breve: Finito il PNRR, personale, luce, pulizie e manutenzione li paghiamo noi.
+  testo: |
+    Asili, Case della comunità e treni nuovi costano ogni anno. Toccherà a Stato, Regioni e Comuni. Nei documenti che abbiamo letto non c'è un conto unico di questa spesa. Secondo noi è il rischio meno visibile.
+lettura: |
+  **Sui conti, il prestito in sé non è il problema.** Pesa poco sul totale del debito e costa meno di titoli simili. Il problema è che cosa ci si è fatto. Se un'opera fa crescere il Paese, il prestito si ripaga. Se paga cose che non durano, resta solo il debito.
+
+
+  **Il Piano ha aiutato, ma nel 2026 meno di quanto si stimava due anni prima.** L'Ufficio parlamentare di bilancio prevedeva un effetto più alto di circa un punto. In gran parte è perché i soldi si spendono più lentamente, fino al 2030: l'effetto è più basso ma dura di più. ([UPB, rapporto giugno 2026, p. 29](https://www.upbilancio.it/wp-content/uploads/2026/06/UPB-Rapporto-sulla-politica-di-bilancio-2026.pdf#page=29)) Ha sostenuto la crescita e ha fatto partire molti cantieri. Non ha cambiato, per ora, la crescita bassa dell'Italia.
+obiezione: |
+  - **Più ottimista:** le opere e le riforme danno frutti dopo dieci anni. Giudicare oggi è presto. E senza il Piano molte non sarebbero mai partite.
+  - **Più critico:** l'Italia ha già un debito molto alto. Molti Paesi non hanno chiesto prestiti, e il nostro, in miliardi, è il più grande di tutti. ([Corte dei conti, delibera 2/2026 affari europei, p. 38](https://www.corteconti.it/Download?id=61067e66-e65c-4211-bf62-15f19a9bd402#page=38))
+proposte: |
+  1. **Finire i cantieri aperti** prima di annunciarne altri.
+  2. **Pubblicare il conto di gestione**: per ogni asilo, Casa della comunità e ferrovia, quanto costa ogni anno e chi paga.
+  3. **Mettere da parte i soldi per il 2032**, un poco ogni anno, senza lasciare il problema a chi verrà.
+  4. **Seguire i soldi ancora da spendere** con gli stessi dati pubblici di oggi. Il controllo non deve finire con il Piano.
+  5. **Tenere ciò che ha funzionato**: scadenze chiare e soldi solo a risultato raggiunto.
+manca: |
+  - Quanto è stato speso esattamente a oggi: l'ultimo dato è del 5 ottobre 2026.
+  - Se gli interessi futuri saranno quelli previsti: dipende dai tassi a cui si indebita l'Europa.
+  - Quanto costerà far funzionare le opere nuove.
+  - Quanto pagherà l'Italia per il debito europeo della parte regalata.
+  - Quanto è crescita dovuta al Piano e quanto ad altro: gli uffici pubblici usano modelli diversi e danno numeri diversi.
+  - Non abbiamo esaminato frodi e irregolarità: serve un'analisi a parte.
