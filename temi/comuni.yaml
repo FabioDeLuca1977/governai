@@ -1,0 +1,45 @@
+# Scheda «Il tuo Comune»: testi e indicatori. Regola di lettura: temi/comuni_regola.md. Dati: dati/script/15_comuni.py.
+testi:
+  intro: "Cerca un Comune italiano e guarda i suoi dati ufficiali accanto a quelli dei Comuni simili."
+  privacy: "La ricerca avviene sul tuo dispositivo: il nome che scrivi non viene inviato a noi."
+  simili: "«Simili» vuol dire della stessa grandezza e della stessa parte d'Italia. «Più alto» e «più basso» non vogliono dire meglio o peggio."
+  piccolo: "È un Comune con pochi abitanti: bastano poche persone per cambiare molto una percentuale."
+  confini: "Dal 2019 i confini di questo Comune sono cambiati, per una fusione o una separazione. Per questo non confrontiamo i numeri nel tempo."
+  salto: "La popolazione è cambiata molto in poco tempo. Può dipendere da correzioni dell'anagrafe, non solo da persone arrivate o partite."
+  speciale: "Il confronto tra spesa e servizi esiste solo per i Comuni delle Regioni a statuto ordinario."
+  limiti:
+    - "Un numero diverso dagli altri non prova uno spreco, un merito o una colpa. Può dipendere da turismo, montagna, terremoti o lavori straordinari."
+    - "Lavoro, sanità e reati mancano: i dati ufficiali di solito si fermano alla provincia o alla Regione, e non li usiamo al posto di quelli del Comune."
+    - "Mancano anche i debiti e i bilanci completi del Comune: il sito ufficiale che li pubblica non rispondeva quando abbiamo scaricato i dati."
+    - "Gli anni non sono tutti uguali: ogni numero ha il suo."
+temi:
+  - id: abitanti
+    nome: Abitanti
+    indicatori:
+      - {id: var_abitanti, nome: "Abitanti dal 2019 al 2026", unita: "%", segno: true, anno: "1° gennaio 2019 e 2026 (stima)", fonte: Istat, url: "https://demo.istat.it/app/?i=POS&l=it"}
+      - {id: quota_u5, nome: "Bambini sotto i 5 anni", unita: "% degli abitanti", anno: "1° gennaio 2026 (stima)", fonte: Istat, url: "https://demo.istat.it/app/?i=POS&l=it"}
+      - {id: quota_o65, nome: "Persone con 65 anni o più", unita: "% degli abitanti", anno: "1° gennaio 2026 (stima)", fonte: Istat, url: "https://demo.istat.it/app/?i=POS&l=it"}
+  - id: conti
+    nome: Conti del Comune
+    indicatori:
+      - {id: spesa_ab, nome: "Spesa per i servizi principali", unita: "euro per abitante", spiega: "Uffici, polizia locale, scuola, strade, rifiuti, sociale e nidi.", anno: "2023", fonte: OpenCivitas, url: "https://www.opencivitas.it/"}
+      - {id: spesa_vs_standard, nome: "Spesa rispetto a quella prevista", unita: "%", segno: true, spiega: "Lo Stato calcola quanto spenderebbe un Comune con le stesse caratteristiche. Zero vuol dire uguale; con il più, il Comune spende di più.", anno: "2023", fonte: OpenCivitas, url: "https://www.opencivitas.it/"}
+      - {id: ritardo_pagamenti, nome: "Quando paga le fatture", unita: "giorni", segno: true, spiega: "Giorni rispetto alla scadenza. Con il meno paga in anticipo, con il più paga in ritardo.", alto: "Paga più tardi di molti Comuni simili", basso: "Paga prima di molti Comuni simili", anno: "2025", fonte: "Ragioneria generale dello Stato", url: "https://www.rgs.mef.gov.it/VERSIONE-I/tempi_di_pagamento_e_debiti_commerciali_delle_pubbliche_amministrazioni/monitoraggio_dei_tempi_di_pagamento_delle_pubbliche_amministrazioni/"}
+  - id: tasse
+    nome: Redditi e tasse
+    indicatori:
+      - {id: reddito_medio, nome: "Reddito medio dichiarato", unita: "euro l'anno", spiega: "Per persona che dichiara, prima delle tasse. La media sale se ci sono poche persone molto ricche.", anno: "redditi 2024", fonte: MEF, url: "https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes"}
+      - {id: addizionale_media, nome: "Tassa comunale sul reddito", unita: "euro l'anno", spiega: "Addizionale comunale, in media per chi la paga. Dipende anche da quanto sono alti i redditi.", vuoto: "nessuna tassa dovuta, o dato nascosto dalla fonte", anno: "redditi 2024", fonte: MEF, url: "https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes"}
+  - id: servizi
+    nome: Servizi
+    indicatori:
+      - {id: servizi_tot, nome: "Servizi offerti rispetto a quelli previsti", unita: "%", segno: true, spiega: "Confronto con un Comune con le stesse caratteristiche. Misura la quantità, non la qualità.", anno: "2023", fonte: OpenCivitas, url: "https://www.opencivitas.it/"}
+      - {id: servizi_istruzione, nome: "Servizi per la scuola (mensa, trasporto e altri)", unita: "%", segno: true, spiega: "Rispetto a quelli previsti.", anno: "2023", fonte: OpenCivitas, url: "https://www.opencivitas.it/"}
+      - {id: servizi_sociale, nome: "Servizi sociali e asili nido", unita: "%", segno: true, spiega: "Rispetto a quelli previsti.", anno: "2023", fonte: OpenCivitas, url: "https://www.opencivitas.it/"}
+      - {id: differenziata_2024, nome: "Raccolta differenziata", unita: "% dei rifiuti", prima: differenziata_2019, prima_anno: "2019", spiega: "L'obiettivo di legge è il 65%.", anno: "2024", fonte: ISPRA, url: "https://www.catasto-rifiuti.isprambiente.it/"}
+  - id: rischi
+    nome: Rischi del territorio
+    indicatori:
+      - {id: pop_frane, nome: "Abitanti in zone a rischio alto di frana", unita: "% degli abitanti", spiega: "Pericolosità elevata o molto elevata.", anno: "mappe più recenti di ISPRA", fonte: "ISPRA, IdroGEO", url: "https://idrogeo.isprambiente.it/app/"}
+      - {id: pop_alluvioni, nome: "Abitanti in zone a rischio medio di alluvione", unita: "% degli abitanti", spiega: "Zone dove un'alluvione può capitare in media ogni 100-200 anni.", anno: "mappe più recenti di ISPRA", fonte: "ISPRA, IdroGEO", url: "https://idrogeo.isprambiente.it/app/"}
+      - {id: suolo_consumato, nome: "Suolo coperto da case, strade e altro", unita: "% del territorio", anno: "2025", fonte: "ISPRA e SNPA", url: "https://www.snpambiente.it/"}

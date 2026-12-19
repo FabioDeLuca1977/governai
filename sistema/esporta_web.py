@@ -611,6 +611,45 @@ def promesse_mantenute() -> dict:
     return {"testi": d["testi"], "controllo": str(d["controllo"]), "governo": d["governo"], "link": prog["fonti"][0]["indirizzo"], "promesse": promesse}
 
 
+FASCE_COMUNI = [(1000, "fino a 1.000 abitanti"), (3000, "da 1.000 a 3.000 abitanti"), (5000, "da 3.000 a 5.000 abitanti"), (10000, "da 5.000 a 10.000 abitanti"),
+                (20000, "da 10.000 a 20.000 abitanti"), (60000, "da 20.000 a 60.000 abitanti"), (250000, "da 60.000 a 250.000 abitanti"), (10**9, "con più di 250.000 abitanti")]
+
+
+def comuni_web() -> None:
+    """Scrive docs/comuni.json per la scheda «Il tuo Comune» (temi/comuni.yaml, temi/comuni_regola.md). Il sito lo scarica solo quando serve."""
+    f, y = RADICE / "dati" / "serie" / "15_comuni.csv", RADICE / "temi" / "comuni.yaml"
+    if not f.exists() or not y.exists():
+        return
+    c = yaml.safe_load(leggi(y))
+    d = pd.read_csv(f, dtype={"istat": str, "zona_sismica": str, "nome": str, "sigla": str}, keep_default_na=False, na_values=[""])
+    ind = [i["id"] for tema in c["temi"] for i in tema["indicatori"]]
+    zone = ["Nord", "Centro", "Sud e Isole"]
+    d["fascia"] = d.abitanti.map(lambda a: next(k for k, (m, _) in enumerate(FASCE_COMUNI) if a <= m))
+    d["z"] = d.zona.map(zone.index)
+
+    def gruppo(s: pd.Series, ambito: str) -> list:
+        q = s.quantile([.25, .5, .75])
+        return [len(s), *(round(float(x), 2) for x in q), ambito]
+
+    gruppi = {}
+    for i in ind:              # sezione 2 della regola: almeno 20 simili nella zona, altrimenti tutta Italia; sotto 10 nessun confronto
+        for k in range(len(FASCE_COMUNI)):
+            tutti = d.loc[d.fascia == k, i].dropna()
+            for z, nome in enumerate(zone):
+                s = d.loc[(d.fascia == k) & (d.z == z), i].dropna()
+                if len(s) >= 20:
+                    gruppi[f"{i}|{z}|{k}"] = gruppo(s, nome)
+                elif len(tutti) >= 10:
+                    gruppi[f"{i}|{z}|{k}"] = gruppo(tutti, "Italia")
+    extra = ["differenziata_2019", "zona_sismica", "confini_cambiati"]
+    regioni = sorted(d.regione.unique())
+    pul = lambda v: None if pd.isna(v) else (int(v) if isinstance(v, (float, np.floating)) and float(v).is_integer() else v)
+    righe = [[x.istat, x.nome, x.sigla, regioni.index(x.regione), x.z, x.fascia, int(x.abitanti), *[pul(getattr(x, i)) for i in ind + extra]] for x in d.itertuples()]
+    out = {"testi": c["testi"], "temi": c["temi"], "campi": ind + extra, "fasce": [n for _, n in FASCE_COMUNI], "regioni": regioni, "gruppi": gruppi, "comuni": righe}
+    (RADICE / "docs" / "comuni.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":"), allow_nan=False), encoding="utf-8")
+    print(f"docs/comuni.json: {(RADICE / 'docs' / 'comuni.json').stat().st_size / 1024:.0f} KB, {len(righe)} Comuni")
+
+
 def voti_camera() -> dict:
     """Voti finali e fiducie alla Camera, per gruppo (dati/script/12_voti_camera.py, testi in temi/voti.yaml)."""
     d = RADICE / "dati" / "serie"
@@ -1002,6 +1041,7 @@ def main() -> int:
     dest.parent.mkdir(exist_ok=True)
     dest.write_text("window.GOVERNAI = " + json.dumps(dati, ensure_ascii=False, separators=(",", ":")) + ";\n",
                     encoding="utf-8")
+    comuni_web()
     print(f"docs/data.js: {dest.stat().st_size / 1024:.0f} KB, {len(proposte)} proposte, {len(scen)} scenari, "
           f"{len(ind)} indicatori, {len(boll)} bollettini")
     return 0

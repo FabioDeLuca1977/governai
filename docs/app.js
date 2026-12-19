@@ -121,6 +121,7 @@
       if (b === "storia") return ["storia/decisioni_1977_2026.csv", "storia/periodi.yaml"];
       if (b === "governi" || b === "verifica") return ["storia/governi_confronto.csv", "storia/legislature_confronto.csv", "storia/punti_di_vista.csv", "storia/punti_di_vista_ambiti.csv"];
       if (b === "voti") return ["dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/12_voti_camera_tipi.csv", "dati/serie/12_voti_camera_buchi.csv"];
+      if (b === "comune") return ["temi/comuni_regola.md", "temi/comuni.yaml", "dati/serie/15_comuni.csv"];
       if (b === "mantenute") return ["temi/mantenute_regola.md", "temi/mantenute_esiti.yaml", "dati/serie/14_indicatori.csv", "dati/serie/14_gas_concessioni.csv"];
       if (b === "promesse") return ["temi/promesse_regola.md", "temi/promesse_scelte.yaml", "temi/promesse_esiti.yaml", "dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/13_proposte_camera.csv"];
       if (b === "sicurezza") return ["sicurezza_bes", "reati_denunciati_it", "reati_europa", "omicidi_vittime_it", "omicidi_dal_1993_it", "reati_province", "quota_denunce"].map((n) => `dati/serie/11_${n}.csv`);
@@ -1810,6 +1811,75 @@
       <p class="nota">Come hanno votato i partiti sulle loro promesse: <a href="#/dati/promesse">Promesse e voti</a>.</p>`;
   }
 
+  // ---------- Il tuo Comune (docs/comuni.json, scaricato solo qui; testi in temi/comuni.yaml, regola in temi/comuni_regola.md) ----------
+  let CM = null;
+  const cmPiano = (s) => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  function cmNum(v, i) {
+    if (v == null) return i.vuoto || "dato non disponibile";
+    if (i.unita === "%" && v > 200) return "oltre il doppio in più";
+    const perc = i.unita.startsWith("%"), giorni = i.unita === "giorni";
+    const dec = perc ? 1 : 0, x = +v.toFixed(dec) || 0;
+    const n = x.toLocaleString("it-IT", { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: "always", signDisplay: i.segno ? "exceptZero" : "auto" });
+    return n + (perc ? "%" : giorni ? (Math.abs(x) === 1 ? " giorno" : " giorni") : i.unita.startsWith("euro") ? " euro" : "");
+  }
+  const migliaia = (n) => n.toLocaleString("it-IT", { useGrouping: "always" });
+  const cmUnita = (u) => u === "%" || u === "giorni" ? "" : u.replace(/^% /, "").replace(/^euro /, "");
+  function cmRiga(i, c) {
+    const v = c[7 + CM.campi.indexOf(i.id)], g = CM.gruppi[`${i.id}|${c[4]}|${c[5]}`];
+    const prima = i.prima ? c[7 + CM.campi.indexOf(i.prima)] : null;
+    let conf = "";
+    if (v != null && g) {
+      const [n, q1, med, q3, dove] = g;
+      const pari = cmNum(v, i) === cmNum(med, i);
+      const come = pari || (v >= q1 && v <= q3) ? "Come molti Comuni simili" : v > q3 ? i.alto || "Più alto di molti Comuni simili" : i.basso || "Più basso di molti Comuni simili";
+      conf = `<p class="cm-conf"><strong>${esc(come)}.</strong> Valore di mezzo: ${cmNum(med, i)} <span class="nota">(${migliaia(n)} Comuni, ${dove === "Italia" ? "tutta Italia" : dove})</span></p>`;
+    } else if (v != null) conf = `<p class="nota">Troppo pochi Comuni simili per un confronto.</p>`;
+    return `<li><p class="cm-nome">${esc(i.nome)}</p><p class="${v == null ? "nota" : "cm-val"}">${cmNum(v, i)}${v == null || !cmUnita(i.unita) ? "" : ` <span>${esc(cmUnita(i.unita))}</span>`}</p>
+      ${conf}${prima != null && v != null ? `<p class="nota">Nel ${i.prima_anno}: ${cmNum(prima, i)}.</p>` : ""}${i.spiega ? `<p class="nota">${esc(i.spiega)}</p>` : ""}
+      <p class="nota">Anno: ${esc(i.anno)}. ${ext(i.url, "Fonte: " + esc(i.fonte))}</p></li>`;
+  }
+  function cmSisma(z) {
+    if (!z) return "Dato non disponibile.";
+    const n = [...new Set(String(z).match(/[1-4]/g) || [])].sort(), T = { 1: "pericolo più alto", 2: "pericolo medio-alto", 3: "pericolo medio-basso", 4: "pericolo basso" };
+    return n.length > 1 ? `Il territorio è diviso in zone diverse: ${n.map((x) => `${x} (${T[x]})`).join(", ")}.` : `Zona ${n[0]}: ${T[n[0]]}.`;
+  }
+  function cmScheda(c) {
+    const [cod, nome, sigla, reg, zona, fascia, ab] = c, T = CM.testi, campo = (k) => c[7 + CM.campi.indexOf(k)];
+    const avvisi = [ab <= 1000 ? T.piccolo : "", campo("confini_cambiati") ? T.confini : "", Math.abs(campo("var_abitanti") || 0) > 25 ? T.salto : ""].filter(Boolean);
+    const senza = campo("spesa_ab") == null && ["Sicilia", "Sardegna", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Valle d'Aosta"].includes(CM.regioni[reg]);
+    return `<section class="blocco" id="cm-scheda"><h2 tabindex="-1">${esc(nome)} <small>${esc(sigla)}, ${esc(CM.regioni[reg])}</small></h2>
+      <p>${migliaia(ab)} abitanti al 1° gennaio 2026 (stima Istat). Lo confrontiamo con i Comuni ${esc(CM.fasce[fascia])}, ${["al Nord", "al Centro", "al Sud e nelle Isole"][zona]}.</p>
+      ${avvisi.length ? `<div class="avviso"><div class="avviso-titolo">${icona("info")}Da sapere prima</div>${avvisi.map((a) => `<p>${esc(a)}</p>`).join("")}</div>` : ""}
+      <p class="nota">${esc(T.simili)}</p>
+      ${CM.temi.map((t) => `<section class="card blocco"><h3>${esc(t.nome)}</h3>${senza && t.id === "conti" ? `<p class="nota">${esc(T.speciale)}</p>` : ""}
+        <ul class="cm-lista">${t.indicatori.filter((i) => !(senza && i.url.includes("opencivitas"))).map((i) => cmRiga(i, c)).join("")}${t.id === "rischi" ? `<li><p class="cm-nome">Terremoti</p><p>${esc(cmSisma(campo("zona_sismica")))}</p><p class="nota">Anno: maggio 2025. ${ext("https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/", "Fonte: Protezione civile")}</p></li>` : ""}</ul></section>`).join("")}
+      <section class="blocco"><h3>Che cosa non dicono questi dati</h3><ul>${T.limiti.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+        <p>${ext(repo + "/blob/main/temi/comuni_regola.md", "Leggi la regola dei confronti")}</p></section></section>`;
+  }
+  const comuneVista = () => `${schedeDati("comune")}<div id="cm"><p class="vuoto" role="status">Carico i dati dei Comuni…</p></div>`;
+  async function comuneAvvia(params) {
+    const box = $("#cm");
+    if (!CM) {
+      try { const r = await fetch("comuni.json?v=" + (document.querySelector('script[src*="app.js"]').src.split("v=")[1] || "")); if (!r.ok) throw r.status; CM = await r.json(); }
+      catch (e) { if (box.isConnected) box.innerHTML = vuoto("Non riusciamo a caricare i dati dei Comuni. Riprova tra poco."); return; }
+    }
+    if (!box.isConnected) return;
+    const scelto = CM.comuni.find((x) => x[0] === params.get("c"));
+    box.innerHTML = `<p class="risposta">${esc(CM.testi.intro)}</p>
+      <div class="filtri-barra"><label class="campo largo">Nome del Comune<input type="search" id="cm-cerca" autocomplete="off" placeholder="es. Matera"></label></div>
+      <p class="nota">${esc(CM.testi.privacy)}</p><p class="vh" role="status" id="cm-stato"></p><ul class="cm-trovati" id="cm-trovati"></ul>${scelto ? cmScheda(scelto) : ""}`;
+    icone();
+    $("#cm-cerca").addEventListener("input", (e) => {
+      const q = cmPiano(e.target.value), el = $("#cm-trovati");
+      if (q.length < 2) { el.innerHTML = ""; $("#cm-stato").textContent = ""; return; }
+      const peso = (n) => n === q ? 0 : n.startsWith(q) ? 1 : (" " + n).includes(" " + q) ? 2 : 9;
+      const t = CM.comuni.map((c) => [peso(cmPiano(c[1])), c]).filter((x) => x[0] < 9).sort((a, b) => a[0] - b[0] || b[1][6] - a[1][6]);
+      $("#cm-stato").textContent = t.length === 1 ? "1 Comune trovato" : `${t.length} Comuni trovati`;
+      el.innerHTML = t.length ? t.slice(0, 8).map(([, c]) => `<li><a href="#/dati/comune?c=${c[0]}">${esc(c[1])} <span class="nota">${esc(c[2])}, ${esc(CM.regioni[c[3]])}</span></a></li>`).join("") + (t.length > 8 ? `<li class="nota">Altri ${t.length - 8}: scrivi qualche lettera in più.</li>` : "") : `<li class="nota">Nessun Comune con questo nome.</li>`;
+    });
+    if (scelto) { document.title = `${scelto[1]} · GovernAI`; const h = $("#cm-scheda h2"); h.scrollIntoView({ block: "start" }); h.focus({ preventScroll: true }); }
+  }
+
   // ---------- Governi a confronto (storia/governi_confronto.csv) ----------
   const GV = D.governi || { righe: [] };
   const AMBITI_GV = [["conti", "Conti pubblici"], ["crescita", "Crescita"], ["lavoro", "Lavoro"], ["qualità del lavoro", "Qualità del lavoro"], ["prezzi e mercati", "Prezzi e mercati"], ["società", "Società"]];
@@ -2602,7 +2672,7 @@
 
   // ---------- Dati ----------
   const GRUPPI = [["Prezzi e conti pubblici", ["inflazione", "debito_trimestrale", "debito_annuo", "deficit_annuo", "interessi", "spread", "rendimento_btp"]], ["Lavoro e giovani", ["disoccupazione", "disoccupazione_giovani", "neet"]], ["Crescita", ["pil_trimestrale", "produzione_industriale", "fiducia_consumatori"]], ["Società", ["fecondita"]]];
-  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["voti", "Voti alla Camera", "#/dati/voti"], ["promesse", "Promesse e voti", "#/dati/promesse"], ["mantenute", "Promesse mantenute?", "#/dati/mantenute"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
+  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["voti", "Voti alla Camera", "#/dati/voti"], ["promesse", "Promesse e voti", "#/dati/promesse"], ["mantenute", "Promesse mantenute?", "#/dati/mantenute"], ["comune", "Il tuo Comune", "#/dati/comune"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
   function datiVista() {
     const ok = (D.indicatori || []).filter((i) => i.stato === "ok");
     const salgono = ALLERTE.map((r) => nomeInd(r.ind).split(" (")[0].toLowerCase()).filter((x, i, a) => x && a.indexOf(x) === i);
@@ -3508,6 +3578,7 @@
       else if (b === "governi") { html = governiVista(params); titolo = "Governi a confronto"; }
       else if (b === "sicurezza") { html = sicurezzaVista(params); titolo = "Reati e sicurezza"; }
       else if (b === "voti") { html = votiVista(params); titolo = "Voti alla Camera"; }
+      else if (b === "comune") { html = comuneVista(); titolo = "Il tuo Comune"; }
       else if (b === "mantenute") { html = mantenuteVista(); titolo = "Promesse mantenute?"; }
       else if (b === "promesse") { html = promesseVista(params); titolo = "Promesse e voti"; }
       else if (b === "verifica") { html = verificaVista(params); titolo = "Verifica un confronto"; }
@@ -3557,6 +3628,7 @@
     if ($("#vf-per")) montaVerifica();
     if ($("#pv-lista")) montaPV();
     if ($("#tx-citta")) $("#tx-citta").addEventListener("change", (e) => { location.hash = txLink({ c: e.target.value }); });
+    if ($("#cm")) comuneAvvia(params);
     document.querySelectorAll("[data-pm]").forEach((b) => b.addEventListener("click", () => { const v = $("#pm-" + b.dataset.pm), h = v.querySelector("h3"); h.tabIndex = -1; v.scrollIntoView({ block: "start" }); h.focus({ preventScroll: true }); }));
     if ($("#pv-tema")) $("#pv-tema").addEventListener("change", (e) => { location.hash = "#/dati/promesse" + (e.target.value ? "?tema=" + e.target.value : ""); });
     if ($("#gv-sel")) $("#gv-sel").addEventListener("change", (e) => { const q = new URLSearchParams(location.hash.split("?")[1] || ""); q.set("g", e.target.value); location.hash = "#/dati/governi?" + q.toString(); });

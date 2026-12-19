@@ -1459,3 +1459,6 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .pm-parte{ margin:14px 0 0; } .pm-parte h4{ margin:0 0 4px; } .pm-parte p{ margin:0 0 8px; } .pm-parte + .pm-parte{ border-top:1px solid var(--c-bordo); padding-top:12px; }
 .pm-num{ display:flex; flex-wrap:wrap; gap:8px 24px; margin:6px 0; } .pm-num dt{ font-size:13px; color:var(--c-testo-2); } .pm-num dt span{ display:block; } .pm-num dd{ margin:0; font-weight:700; font-size:18px; }
 [id^="pm-"]{ scroll-margin-top:80px; }
+.cm-lista,.cm-trovati{ list-style:none; margin:0; padding:0; } .cm-lista > li{ border-top:1px solid var(--c-bordo); padding:12px 0; } .cm-lista > li:first-child{ border-top:0; } .cm-lista p{ margin:0 0 4px; }
+.cm-nome{ font-weight:600; } .cm-val{ font-size:22px; font-weight:700; } .cm-val span{ font-size:15px; font-weight:400; color:var(--c-testo-2); }
+.cm-trovati a{ display:flex; flex-wrap:wrap; gap:2px 8px; align-items:center; min-height:44px; } #cm-scheda h2{ scroll-margin-top:80px; }
