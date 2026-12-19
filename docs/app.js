@@ -122,6 +122,7 @@
       if (b === "governi" || b === "verifica") return ["storia/governi_confronto.csv", "storia/legislature_confronto.csv", "storia/punti_di_vista.csv", "storia/punti_di_vista_ambiti.csv"];
       if (b === "voti") return ["dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/12_voti_camera_tipi.csv", "dati/serie/12_voti_camera_buchi.csv"];
       if (b === "comune") return ["temi/comuni_regola.md", "temi/comuni.yaml", "dati/serie/15_comuni.csv"];
+      if (b === "infrastrutture") return ["temi/infrastrutture.yaml", "dati/script/04i_infrastrutture_settori.py", ...["opere_settori", "opere_avanzamento", "confronto_europeo", "cifre_trascritte"].map((n) => `dati/serie/04i_${n}.csv`)];
       if (b === "mantenute") return ["temi/mantenute_regola.md", "temi/mantenute_esiti.yaml", "temi/mantenute_approfondimenti.yaml", "dati/serie/14_indicatori.csv", "dati/serie/14_gas_concessioni.csv", "dati/serie/14_gas_riepilogo.csv"];
       if (b === "promesse") return ["temi/promesse_regola.md", "temi/promesse_scelte.yaml", "temi/promesse_esiti.yaml", "dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/13_proposte_camera.csv"];
       if (b === "sicurezza") return ["sicurezza_bes", "reati_denunciati_it", "reati_europa", "omicidi_vittime_it", "omicidi_dal_1993_it", "reati_province", "quota_denunce"].map((n) => `dati/serie/11_${n}.csv`);
@@ -1813,6 +1814,36 @@
       <p class="nota">Come hanno votato i partiti sulle loro promesse: <a href="#/dati/promesse">Promesse e voti</a>.</p>`;
   }
 
+  // ---------- Infrastrutture (testi in temi/infrastrutture.yaml, tabelle da dati/serie/04i_*.csv) ----------
+  function infrastruttureVista() {
+    const I = D.infrastrutture || {};
+    if (!I.settori) return `${schedeDati("infrastrutture")}${vuoto("Analisi delle infrastrutture non ancora disponibile.")}`;
+    const n = (x, d = 1) => x.toLocaleString("it-IT", { minimumFractionDigits: d, maximumFractionDigits: d }), mld = (x) => n(x / 1000);
+    const t = (x) => pmLink(md(x)), cella = (e, v) => `<td data-etichetta="${esc(e)}">${v}</td>`;
+    const tab = (nome, teste, righe) => `<div class="tabella-box"><table class="tabella a-card"><caption class="vh">${esc(nome)}</caption><thead><tr>${teste.map((x) => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${righe.map((r) => `<tr>${r.map((v, i) => cella(teste[i], v)).join("")}</tr>`).join("")}</tbody></table></div>`;
+    const camera = (p) => ext(`https://documenti.camera.it/leg19/dossier/pdf/Am0150.pdf#page=${p}`, `Camera, ANAC e Cresme, rapporto 2026, pagina ${p}`);
+    const eu = (k) => ext(`https://ec.europa.eu/eurostat/databrowser/view/${k}/default/table`, `Eurostat, ${k}`);
+    return `${schedeDati("infrastrutture")}
+      <p class="risposta">${esc(I.intro)}</p>
+      <section class="blocco if-testo"><h2>In breve</h2>${t(I.breve)}</section>
+      <div class="avviso"><div class="avviso-titolo">${icona("info")}Non è una pagella</div><p>${esc(I.avviso)}</p></div>
+      <section class="blocco"><h2>Un settore alla volta</h2><ul class="vc-elenco">${I.settori.map((s) => `<li class="card if-testo"><h3>${esc(s.nome)}</h3><p><strong>${esc(s.breve)}</strong></p>${t(s.punto)}<details class="tx-dettaglio pm-perche"><summary>Perché è così e che cosa può cambiare</summary><h4>Perché</h4>${t(s.perche)}<h4>Che cosa può cambiare</h4>${t(s.cambia)}</details></li>`).join("")}</ul></section>
+      <section class="blocco"><h2>Quanto costano le opere e quanti soldi ci sono</h2><p>Miliardi di euro, al 31 agosto 2026.</p>
+        ${tab("Costo delle opere e soldi disponibili per settore", ["Settore", "Costo", "Soldi disponibili", "Parte coperta", "Mancano"], I.soldi.map(([s, c, d]) => [esc(s), mld(c), mld(d), `${n(100 * d / c, 0)}%`, c - d > 0 ? mld(c - d) : "niente"]))}
+        <p class="nota">${esc(I.nota_soldi)} ${camera(55)}</p></section>
+      <section class="blocco"><h2>A che punto sono i lavori</h2><p>Miliardi di euro.</p>
+        ${tab("Costo delle opere per stato dei lavori", ["Stato", "Maggio 2022", "Novembre 2025", "Agosto 2026"], I.stati.map(([s, ...v]) => [esc(s), ...v.map(mld)]))}
+        <p class="nota">L'elenco delle opere cambia ogni anno. ${camera(58)}</p>
+        ${I.lavori.map((l) => `<details class="tx-dettaglio pm-perche"><summary>${esc(l.titolo)}</summary>${t(l.testo)}</details>`).join("")}</section>
+      <section class="blocco if-testo"><h2>Nord e Sud</h2>${t(I.nord_sud)}</section>
+      <section class="blocco"><h2>Confronto con gli altri Paesi</h2><p>Tra parentesi il valore del 2019.</p>
+        ${tab("Confronto europeo", ["Che cosa", ...I.paesi, "Anno"], I.europa.map((r) => [esc(r.nome), ...r.valori.map(([a, b]) => `${n(b, r.dec)}% <span class="nota">(${n(a, r.dec)}%)</span>`), r.anno]))}
+        <p class="nota">${esc(I.nota_europa)} ${eu("gov_10a_main")}, ${eu("gov_10a_exp")}, ${eu("isoc_cbt")}</p></section>
+      <section class="card blocco if-testo"><h2>La nostra lettura</h2><p>Questa è un'opinione sui dati, non un dato.</p>${t(I.lettura)}<h3>Chi non è d'accordo può dire</h3>${t(I.obiezione)}</section>
+      <section class="blocco if-testo"><h2>Che cosa non sappiamo</h2>${t(I.manca)}</section>
+      <p class="nota">Dati raccolti il ${dataBreve(I.aggiornati)}.</p>`;
+  }
+
   // ---------- Il tuo Comune (docs/comuni.json, scaricato solo qui; testi in temi/comuni.yaml, regola in temi/comuni_regola.md) ----------
   let CM = null;
   const cmPiano = (s) => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -2675,7 +2706,7 @@
 
   // ---------- Dati ----------
   const GRUPPI = [["Prezzi e conti pubblici", ["inflazione", "debito_trimestrale", "debito_annuo", "deficit_annuo", "interessi", "spread", "rendimento_btp"]], ["Lavoro e giovani", ["disoccupazione", "disoccupazione_giovani", "neet"]], ["Crescita", ["pil_trimestrale", "produzione_industriale", "fiducia_consumatori"]], ["Società", ["fecondita"]]];
-  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["voti", "Voti alla Camera", "#/dati/voti"], ["promesse", "Promesse e voti", "#/dati/promesse"], ["mantenute", "Promesse mantenute?", "#/dati/mantenute"], ["comune", "Il tuo Comune", "#/dati/comune"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
+  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["voti", "Voti alla Camera", "#/dati/voti"], ["promesse", "Promesse e voti", "#/dati/promesse"], ["mantenute", "Promesse mantenute?", "#/dati/mantenute"], ["comune", "Il tuo Comune", "#/dati/comune"], ["infrastrutture", "Infrastrutture", "#/dati/infrastrutture"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
   function datiVista() {
     const ok = (D.indicatori || []).filter((i) => i.stato === "ok");
     const salgono = ALLERTE.map((r) => nomeInd(r.ind).split(" (")[0].toLowerCase()).filter((x, i, a) => x && a.indexOf(x) === i);
@@ -3582,6 +3613,7 @@
       else if (b === "sicurezza") { html = sicurezzaVista(params); titolo = "Reati e sicurezza"; }
       else if (b === "voti") { html = votiVista(params); titolo = "Voti alla Camera"; }
       else if (b === "comune") { html = comuneVista(); titolo = "Il tuo Comune"; }
+      else if (b === "infrastrutture") { html = infrastruttureVista(); titolo = "Infrastrutture"; }
       else if (b === "mantenute") { html = mantenuteVista(); titolo = "Promesse mantenute?"; }
       else if (b === "promesse") { html = promesseVista(params); titolo = "Promesse e voti"; }
       else if (b === "verifica") { html = verificaVista(params); titolo = "Verifica un confronto"; }

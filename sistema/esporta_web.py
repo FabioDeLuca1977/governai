@@ -615,6 +615,30 @@ def promesse_mantenute() -> dict:
     return {"testi": d["testi"], "controllo": str(d["controllo"]), "approfonditi": str(approfondimenti["aggiornati"]), "governo": d["governo"], "link": prog["fonti"][0]["indirizzo"], "promesse": promesse}
 
 
+def infrastrutture() -> dict:
+    """Pagina «Infrastrutture»: testi da temi/infrastrutture.yaml, tabelle da dati/serie/04i_*.csv (script 04i_infrastrutture_settori.py)."""
+    t, s = RADICE / "temi" / "infrastrutture.yaml", RADICE / "dati" / "serie"
+    if not t.exists() or not (s / "04i_opere_settori.csv").exists():
+        return {}
+    d = yaml.safe_load(leggi(t))
+    o = pd.read_csv(s / "04i_opere_settori.csv").sort_values("costo", ascending=False)
+    a = pd.read_csv(s / "04i_opere_avanzamento.csv").pivot(index="stato", columns="rilevazione", values="milioni")
+    e = pd.read_csv(s / "04i_confronto_europeo.csv").set_index(["serie", "paese", "anno"]).valore
+    stati = [("Solo progetti", ["Progettazione"]), ("In gara o appena assegnati", ["In gara", "Aggiudicati"]), ("Contratto firmato, lavori da avviare", ["Con contratto, da avviare"]),
+             ("Lavori in corso", ["In corso"]), ("Finiti", ["Ultimati"]), ("Stato misto", ["Stato misto"])]
+    assert sum(len(x) for _, x in stati) == len(a), "stato dei lavori senza nome per il sito"
+    date = ["2022-05", "2025-11", "2026-08"]
+    paesi = ["Italia", "Francia", "Germania", "Spagna", "Unione europea"]
+    serie = [("Investimenti pubblici, sul PIL", "investimenti_pubblici", 2025, 1), ("Di cui per i trasporti", "investimenti_pubblici_trasporti", 2024, 1),
+             ("Case raggiunte dalla fibra", "fibra_fino_a_casa", 2025, 0), ("Case in campagna raggiunte dalla fibra", "fibra_fino_a_casa_campagna", 2025, 0)]
+    d["aggiornati"] = str(d["aggiornati"])
+    d["soldi"] = [[r.settore, int(r.costo), int(r.disponibili)] for r in o.itertuples()]
+    d["stati"] = [[n, *[int(a.loc[x, k].sum()) for k in date]] for n, x in stati]
+    d["paesi"] = paesi
+    d["europa"] = [{"nome": n, "anno": y, "dec": dec, "valori": [[float(e[k, p, 2019]), float(e[k, p, y])] for p in paesi]} for n, k, y, dec in serie]
+    return d
+
+
 FASCE_COMUNI = [(1000, "fino a 1.000 abitanti"), (3000, "da 1.000 a 3.000 abitanti"), (5000, "da 3.000 a 5.000 abitanti"), (10000, "da 5.000 a 10.000 abitanti"),
                 (20000, "da 10.000 a 20.000 abitanti"), (60000, "da 20.000 a 60.000 abitanti"), (250000, "da 60.000 a 250.000 abitanti"), (10**9, "con più di 250.000 abitanti")]
 
@@ -1000,6 +1024,7 @@ def main() -> int:
         "voti_camera": voti_camera(),
         "promesse": promesse_voti(),
         "mantenute": promesse_mantenute(),
+        "infrastrutture": infrastrutture(),
         "trappole": [{k: t.get(k) for k in ("id", "titolo", "domanda", "rischio", "controllo", "dove")}
                      for t in trappole.leggi_regole()["trappole"]],
         "governi": governi(),
