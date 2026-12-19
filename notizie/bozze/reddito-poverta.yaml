@@ -1,0 +1,130 @@
+id: reddito-poverta
+tipo: notizia
+titolo: "Il reddito di cittadinanza ha abolito la povertà"
+tema: Lavoro e welfare
+data: "2026-12-19"
+riverifica: "2027-03-19"
+giudizio: falso
+in_breve: >-
+  La povertà assoluta non è stata abolita: negli anni del reddito di cittadinanza (aprile 2019 - dicembre 2023)
+  le persone povere sono state tra 4,5 e 5,7 milioni, e dal 2020 sono aumentate.
+  La misura però ha ridotto la povertà rispetto a quanto sarebbe stata senza: secondo una stima ISTAT,
+  nel 2020 i sussidi hanno tenuto fuori dalla povertà assoluta circa un milione di persone.
+  Con l'Assegno di inclusione, che l'ha sostituita dal 2024, i poveri sono 5,7 milioni nel 2024 e 5,4 nel 2025:
+  per l'ISTAT la quota è stabile.
+tabella_titolo: "Persone in povertà assoluta"
+tabella:
+  - ["Anno", "% dei residenti", "Nota"]
+  - ["2018", "8,3% (4,9 milioni)", "Prima della misura"]
+  - ["2019", "7,5% (4,5 milioni)", "Primo anno (da aprile)"]
+  - ["2020", "9,1% (5,4 milioni)", "Pandemia"]
+  - ["2021", "9,0% (5,3 milioni)", ""]
+  - ["2022", "9,7% (5,7 milioni)", "Inflazione alta"]
+  - ["2023", "9,7% (5,7 milioni)", "Ultimo anno della misura"]
+  - ["2024", "9,8% (5,7 milioni)", "Assegno di inclusione"]
+  - ["2025", "9,3% (5,4 milioni)", "Stabile secondo l'ISTAT"]
+tabella_fonte: "ISTAT, banca dati IstatData, «Povertà nuove serie - Principali indicatori» (serie ricostruita dal 2014 con il metodo adottato nell'ottobre 2023), scaricata il 19 dicembre 2026; per il 2024 e il 2025 gli stessi valori sono nei comunicati «La povertà in Italia». Tutti gli anni sono ora sulla stessa serie. Con il vecchio metodo i valori erano più alti: 8,4% nel 2018, 7,7% nel 2019, 9,4% nel 2020 e nel 2021."
+fatti:
+  - testo: "Chi ha deciso: il reddito di cittadinanza è nato con un decreto-legge del governo (n. 4 del 2019), convertito dal Parlamento nella legge n. 26 del 2019. È stato pagato da aprile 2019 a dicembre 2023. La legge di bilancio 2023 (n. 197 del 2022) lo ha limitato a sette mesi per una parte delle famiglie e il decreto-legge n. 48 del 2023 lo ha sostituito, dal gennaio 2024, con l'Assegno di inclusione."
+    fonte: "INPS, report sul reddito di cittadinanza aprile 2019 - dicembre 2023 (premessa e nota alla tavola 1.4)"
+    link: https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/Report_trimestrale_RdC_Aprile_2019-Dicembre_2023.pdf
+  - testo: "Sulla serie ISTAT ricostruita con il metodo attuale le persone in povertà assoluta erano 4,9 milioni nel 2018 (8,3%), sono scese a 4,5 milioni nel 2019 (7,5%), salite a 5,4 milioni nel 2020 (9,1%) e a 5,7 milioni nel 2022 e nel 2023 (9,7%)."
+    fonte: "ISTAT, banca dati IstatData, Povertà nuove serie - Principali indicatori (scaricata il 19 dicembre 2026)"
+    link: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,34_727_DF_DCCV_POVERTA_1,1.0/A.IT.INCID_POVASS_INDIV+INDIV_POVASS_VAL.........?startPeriod=2014"
+  - testo: "Nel 2024 le persone in povertà assoluta sono oltre 5,7 milioni, il 9,8% dei residenti (9,7% nel 2023): per l'ISTAT la quota è stabile. Nella seconda metà del 2024 l'indagine sulle spese delle famiglie non è stata fatta: la stima dell'anno usa i dati di luglio-dicembre 2023, aggiornati con altre fonti."
+    fonte: "ISTAT, La povertà in Italia, anno 2024 (14 ottobre 2025), testo e nota metodologica"
+    link: https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2024/
+  - testo: "Nel 2025 le persone in povertà assoluta sono oltre 5,4 milioni, il 9,3% dei residenti; le famiglie povere sono poco più di 2,1 milioni (8,0%). L'ISTAT definisce le due quote stabili rispetto al 2024: la differenza per il totale nazionale non è tra le variazioni statisticamente significative."
+    fonte: "ISTAT, La povertà in Italia, anno 2025 (15 ottobre 2026), testo e prospetto 1 della nota metodologica"
+    link: https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/
+  - testo: "Nel 2020 le misure di sostegno (reddito e pensione di cittadinanza, reddito di emergenza e altri sussidi) hanno tenuto fuori dalla povertà assoluta 1 milione di persone, in circa 500 mila famiglie. Per chi è rimasto povero la distanza dalla soglia è scesa: senza sussidi l'intensità della povertà sarebbe stata il 28,8%, contro il 18,7% osservato."
+    tipo: stima
+    fonte: "ISTAT, Rapporto annuale 2022, capitolo 4 (pagina 39 del file; stima ottenuta togliendo il sussidio dalla spesa delle famiglie)"
+    link: https://www.istat.it/storage/rapporto-annuale/2022/Capitolo_4.pdf
+  - testo: "La misura raggiungeva il 44% delle famiglie povere, e il 36% delle famiglie che la ricevevano non era povero. Al Nord le famiglie con il reddito di cittadinanza erano il 37% di quelle in povertà assoluta, al Sud il 95%."
+    tipo: stima
+    fonte: "Caritas italiana, monitoraggio del reddito di cittadinanza, sintesi (2021)"
+    link: https://www.caritas.it/wp-content/uploads/sites/2/2023/01/executive_summary_monitoraggio_RDC_caritas2021.pdf
+  - testo: "Spesa per reddito e pensione di cittadinanza: 3,9 miliardi nel 2019 (da aprile), 7,1 nel 2020, 8,8 nel 2021, 8,0 nel 2022, 6,6 nel 2023. In media l'hanno ricevuta 1,12 milioni di famiglie al mese, con 540 euro a famiglia."
+    fonte: "INPS, report sul reddito di cittadinanza aprile 2019 - dicembre 2023, tavola 1.4 (somma degli importi mensili calcolata da GovernAI)"
+    link: https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/Report_trimestrale_RdC_Aprile_2019-Dicembre_2023.pdf
+  - testo: "Assegno di inclusione: da gennaio 2024 a giugno 2026 l'hanno ricevuto almeno una volta oltre un milione di famiglie, circa 2,4 milioni di persone. A giugno 2026 le famiglie pagate sono 690 mila, con 672 euro in media; a dicembre 2025 erano quasi 647 mila."
+    fonte: "INPS, Osservatorio ADI e SFL, dati a giugno 2026 (3 agosto 2026) e dati al 31 dicembre 2025"
+    link: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.08.osservatorio-adi-e-sfl-i-dati-aggiornati-a-giugno-2026.html
+manca:
+  - "Livello o confronto con «senza misura»: la povertà può salire per altre cause, come pandemia e inflazione, anche se il sussidio funziona."
+  - "Una misura può rendere i poveri meno poveri senza portarli sopra la soglia."
+  - "Chi era escluso: tra le famiglie povere senza la misura erano più frequenti quelle del Nord, con minori, con un richiedente straniero o con risparmi sopra il limite."
+  - "Il metodo: l'ISTAT ha cambiato il calcolo nell'ottobre 2023. I numeri che circolavano negli anni della misura (per esempio 9,4% nel 2020) sono del vecchio metodo e non si confrontano con quelli di oggi."
+  - "Il rumore dei dati: sono stime da un campione. Tra il 2024 e il 2025 il calo da 9,8% a 9,3% non è statisticamente significativo, e il 2024 è stimato in parte con dati del 2023."
+punti_di_vista:
+  - chi: Di mercato
+    testo: "Un sussidio generoso e poco condizionato rischia di scoraggiare il lavoro regolare: meglio un aiuto mirato, con obblighi di formazione e un credito d'imposta per chi lavora con redditi bassi."
+  - chi: Sociale
+    testo: "Serve una misura universale contro la povertà assoluta, per tutti i poveri, con importi legati al costo della vita locale e servizi sociali forti."
+  - chi: Istituzionale
+    testo: "Il problema è la capacità amministrativa: controlli incrociati tra banche dati, centri per l'impiego che funzionino e valutazione indipendente con dati aperti prima di cambiare di nuovo la misura."
+valori: [EQU, BEN, RIS]
+proposte: [02-C4]
+domande:
+  - "Per giudicare una misura contro la povertà, conta il numero di poveri o quanti poveri ci sarebbero stati senza?"
+da_verificare:
+  - "Manca una stima ufficiale ISTAT, come quella sul 2020, di quanti poveri in più ci sarebbero stati senza il reddito di cittadinanza negli altri anni (2019, 2021-2023) e senza l'Assegno di inclusione (2024-2025)."
+  - "La stima ISTAT sul 2020 è stata fatta con il vecchio metodo di calcolo della povertà e somma più sussidi: non dice quanto pesi il solo reddito di cittadinanza."
+  - "Le quote Caritas (44% e 36%) sono una stima del 2021 letta sulla sintesi; il rapporto completo e il metodo non sono stati riletti."
+  - "Spesa per l'Assegno di inclusione nel 2024 e nel 2025: non letta su una fonte primaria, quindi non riportata."
+  - "Le stime ISTAT sul 2026 non sono ancora uscite: le stime preliminari di solito arrivano a marzo, il comunicato a ottobre."
+fonti:
+  - [https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/, "ISTAT, La povertà in Italia 2025"]
+  - [https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2024/, "ISTAT, La povertà in Italia 2024"]
+  - ["https://esploradati.istat.it/SDMXWS/rest/data/IT1,34_727_DF_DCCV_POVERTA_1,1.0/A.IT.INCID_POVASS_INDIV+INDIV_POVASS_VAL.........?startPeriod=2014", "ISTAT, banca dati: povertà assoluta, serie ricostruita dal 2014"]
+  - ["https://esploradati.istat.it/SDMXWS/rest/data/IT1,34_728_DF_DCCV_POVERTA_BRKN1_7,1.0/A.IT.INCID_POVASS_INDIV+INDIV_POVASS_VAL.........?startPeriod=2014", "ISTAT, banca dati: povertà assoluta, serie con il vecchio metodo (fino al 2021)"]
+  - [https://www.istat.it/storage/rapporto-annuale/2022/Capitolo_4.pdf, "ISTAT, Rapporto annuale 2022, capitolo 4"]
+  - [https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/Report_trimestrale_RdC_Aprile_2019-Dicembre_2023.pdf, "INPS, report sul reddito di cittadinanza 2019-2023"]
+  - [https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.08.osservatorio-adi-e-sfl-i-dati-aggiornati-a-giugno-2026.html, "INPS, Osservatorio ADI e SFL, giugno 2026"]
+  - [https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.osservatorio-adi-e-sfl-i-dati-aggiornati-al-31-dicembre-2025.html, "INPS, Osservatorio ADI e SFL, dicembre 2025"]
+  - [https://www.caritas.it/wp-content/uploads/sites/2/2023/01/executive_summary_monitoraggio_RDC_caritas2021.pdf, "Caritas, monitoraggio del reddito di cittadinanza (sintesi)"]
+  - [https://pagellapolitica.it/fact-checking/istat-reddito-cittadinanza, "Pagella Politica, verifica sulla stima ISTAT (11 luglio 2022)"]
+  - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo1.md, "La nostra ricerca completa"]
+correzioni:
+  - "7 dic 2026: verificati su ISTAT e INPS i poveri del 2018, 2019 e 2023 e la spesa della misura; precisato quando è cambiato il metodo ISTAT; corretta la quota di beneficiari non poveri (36%, Caritas)."
+  - "19 dic 2026: riaperte tutte le fonti. I due comunicati ISTAT sul 2024 e sul 2025 non hanno numeri rivisti. La tabella ora usa per tutti gli anni la serie ISTAT ricostruita: 2018 da 8,4% a 8,3% (4,9 milioni, non 5,0), 2019 da 7,7% a 7,5% (4,5 milioni, non 4,6), 2020 da 9,4% a 9,1%; il 9,4% del 2020 era del vecchio metodo, anche se la nota indicava come vecchi solo il 2018 e il 2019. Aggiunti il 2021 e il 2022. Corretta la spesa del 2023: 6,6 miliardi, non 6,7 (somma dei mesi: 6,65). La stima di un milione di poveri in meno è ora citata dal Rapporto annuale ISTAT 2022 e non più da un articolo. Aggiornato l'Assegno di inclusione a giugno 2026 e aggiunto chi ha deciso. Giudizio confermato."
+
+# solo nella bozza
+motivo: "Fonte cambiata: la sentinella segnala le pagine ISTAT «La povertà in Italia» 2024 (19 dicembre 2026) e 2025 (18 dicembre 2026). Alla riapertura i due comunicati hanno la stessa data di pubblicazione (14 ottobre 2025 e 15 ottobre 2026), gli stessi file allegati (PDF creati il 14 ottobre 2025 e il 15 ottobre 2026, tavole salvate il 13 ottobre 2025 e il 12 ottobre 2026) e gli stessi numeri della scheda: nessuna revisione dei dati. L'impronta delle pagine si calcola sul testo visibile, compresi menu, modulo dei commenti e piè di pagina del sito: il cambiamento riguarda con ogni probabilità queste parti comuni, ma senza una copia precedente non si può dire quale. La riverifica ha però trovato nella banca dati ISTAT la serie ricostruita dal 2014, che chiude il punto rimasto «da verificare» e corregge tre valori della tabella."
+controllo:
+  esito: concorda
+  note: >-
+    Secondo revisore, 19 dic 2026. Riaperti tutti i link della bozza: le due serie della banca dati ISTAT
+    (scaricate in CSV), i due comunicati ISTAT con i PDF allegati (creati il 14 ottobre 2025 e il 15 ottobre
+    2026), il capitolo 4 del Rapporto annuale 2022, il report INPS 2019-2023, le due pagine INPS sull'Assegno
+    di inclusione, la sintesi Caritas, Pagella Politica (11 luglio 2022) e la ricerca su GitHub (alla prima
+    richiesta errore 429 per troppe richieste, aperta al secondo tentativo). Nessun link inaccessibile. Numeri
+    e date coincidono con le fonti. Serie ricostruita: 8,3 - 7,5 - 9,1 - 9,0 - 9,7 - 9,7 - 9,8 - 9,3% e 4.946 -
+    4.478 - 5.396 - 5.317 - 5.674 - 5.694 - 5.744 - 5.435 mila persone dal 2018 al 2025, cioè i valori della
+    tabella; vecchio metodo: 8,4 - 7,7 - 9,4 - 9,4% dal 2018 al 2021. Comunicati: 9,8% e oltre 5,7 milioni nel
+    2024 (9,7% nel 2023), 9,3%, oltre 5,4 milioni, poco più di 2,1 milioni di famiglie e 8,0% nel 2025, quote
+    definite stabili; il prospetto 1 della nota 2025 non contiene il totale nazionale; la nota 2024 conferma
+    l'indagine non condotta nel secondo semestre 2024. Rapporto annuale, pagina 39 del file: 1 milione di
+    persone, circa 500 mila famiglie, intensità 28,8% contro 18,7%. INPS, tavola 1.4: somma dei 57 mesi
+    ricalcolata, 3,90 - 7,14 - 8,83 - 8,03 - 6,65 miliardi; media 1.121.690 famiglie e 540,38 euro. Assegno di
+    inclusione: oltre un milione di famiglie, circa 2,4 milioni di persone, 690 mila famiglie e 672 euro a
+    giugno 2026 (pagina del 3 agosto 2026), quasi 647 mila a dicembre 2025. Caritas: 44%, 36%, 37% al Nord e
+    95% al Sud, e le famiglie escluse citate in «manca». Estremi delle leggi controllati su Normattiva:
+    decreto-legge 28 gennaio 2019 n. 4, legge 28 marzo 2019 n. 26, legge 29 dicembre 2022 n. 197,
+    decreto-legge 4 maggio 2023 n. 48; il limite di sette mesi e la fine della misura dal 1° gennaio 2024 sono
+    nel report INPS. Nessuna correzione fatta. Punti aperti, non corretti: a) per l'ISTAT il metodo è
+    cambiato «nel 2022», cioè dalle stime sul 2022, pubblicate il 25 ottobre 2023: «adottato nell'ottobre
+    2023» è la data di pubblicazione, come la scheda già precisa altrove; b) «dal 2020 sono aumentate» vale
+    nell'insieme: nel 2021 il dato è poco sotto il 2020 (5,3 contro 5,4 milioni); c) in «Chi ha deciso» si dice
+    che il primo decreto è stato convertito dal Parlamento, ma non chi ha approvato la legge di bilancio 2023
+    e se il decreto n. 48 del 2023 è stato convertito (la legge di conversione non è stata controllata): per
+    usare le stesse regole converrebbe dirlo anche lì; d) tra i sussidi della stima ISTAT c'è anche il reddito
+    di inclusione, che la bozza comprende in «altri sussidi»; e) la sintesi Caritas riporta anche una stima
+    della Banca d'Italia più alta (51% di famiglie beneficiarie non povere), che la bozza non cita; f) il dato
+    di dicembre 2025 sull'Assegno di inclusione è nella seconda pagina INPS, presente tra le fonti ma non nel
+    link del fatto. Metodo: giudizio «falso» coerente con la scala (il fatto affermato, l'abolizione della
+    povertà, non è avvenuto: mai meno di 4,5 milioni di poveri), e la scheda dà conto con fonte primaria
+    dell'effetto di riduzione; chi ha deciso è detto per la nascita e per la fine della misura, con governi
+    diversi trattati allo stesso modo; nessun nome di persona; tre punti di vista; i dati senza fonte primaria
+    o non riletti sono in da_verificare e non reggono il giudizio; nessuna frase copiata oltre 15 parole.
