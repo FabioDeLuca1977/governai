@@ -209,11 +209,18 @@
   };
   const attoUE = (t) => (String(t).match(/^(Direttiva|Regolamento|Decisione)[^,]*?\d{4}\/\d+/) || [String(t).slice(0, 40)])[0].replace(/ del Parlamento europeo e del Consiglio| del Consiglio/, "");
   const SCADENZE = ((D.europa && D.europa.scadenze) || []).map((x) => ({
-    data: x.termine_recepimento, pr: x.priorita, breve: breveUE(x.titolo), atto: attoUE(x.titolo), titolo: x.titolo, celex: x.celex,
+    data: x.termine_recepimento, pr: x.priorita, breve: x.nome || breveUE(x.titolo), atto: attoUE(x.titolo), titolo: x.titolo, celex: x.celex,
     stato: x.stato, infrazione: x.infrazione, url: x.url_eurlex || `https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:${x.celex}`,
     proposte: String(x.proposte || "").split(",").map((s) => s.trim()).filter(Boolean), aree: String(x.aree || "").split(",").filter(Boolean),
   })).sort((a, b) => a.data.localeCompare(b.data));
   const FUTURE = SCADENZE.filter((s) => s.data >= OGGI);
+  // lo stato di ogni direttiva, detto in parole semplici
+  const statoUE = (t) => /infrazione/.test(t) ? ["alto", "triangle-alert", "L'Unione europea ha aperto una procedura"]
+    : /completezza/.test(t) ? ["", "circle-check", "L'Italia ha comunicato le sue leggi; non sappiamo se bastano"]
+    : /scaduto/.test(t) ? ["alto", "triangle-alert", "L'Italia non ha comunicato nessuna legge"]
+    : /nessuna/.test(t) ? ["attenzione", "hourglass", "L'Italia non ha ancora comunicato una legge"]
+    : ["favorevole", "circle-check", "L'Italia ha già comunicato una legge"];
+  const nomeUfficiale = (t) => `<details class="nome-ufficiale"><summary>Nome ufficiale</summary><p>${esc(t)}</p></details>`;
 
   // ---------- componenti ----------
   function contatore(dec) {
@@ -295,10 +302,11 @@
   }
   function rigaScadenza(s) {
     const t = traGiorni(s.data);
-    return `<li><span class="data">${dataBreve(s.data).split(" ").slice(0, 2).join(" ")}<small>${t >= 0 ? `tra ${t} giorni` : `scaduta da ${-t} giorni`}</small></span>
-      <span class="testo"><span class="chips">${chip(GRAVITA[s.pr] || GRAVITA.media)}<strong>${esc(s.breve)}</strong></span>
-        <span class="nota">${s.url ? ext(s.url, esc(s.atto)) : esc(s.atto)} · ${esc(s.stato)}</span>
-        ${s.proposte.length ? `<span class="mini-codici">Collegata a: ${s.proposte.map((c) => proposta(c) ? `<a href="${linkP(c)}">${c}</a>` : esc(c)).join("")}</span>` : ""}</span></li>`;
+    return `<li><span class="data">${dataBreve(s.data)}${t >= 0 ? `<small>tra ${t} ${t === 1 ? "giorno" : "giorni"}</small>` : ""}</span>
+      <span class="testo"><strong>${esc(s.breve)}</strong>
+        <span class="chips">${chip(statoUE(s.stato))}</span>
+        ${s.proposte.length ? `<span class="mini-codici">Le nostre proposte: ${s.proposte.map((c) => proposta(c) ? `<a href="${linkP(c)}">${c}</a>` : esc(c)).join("")}</span>` : ""}
+        ${nomeUfficiale(s.titolo).replace("</p>", ` ${ext(s.url, "Leggi il testo")}</p>`)}</span></li>`;
   }
 
   // ---------- Le aree di governo (home e #/programma/mappa): tre viste sincronizzate, GovernAI 4.0 ----------
@@ -847,7 +855,7 @@
     const voci = [["bilancio", "Il bilancio in breve"], ["in-breve", "In breve"], ...(q4 ? [["ragionamento", "Perché, come, chi"]] : []), ["valori", "Effetto sui valori"], ...(letturaLenti(p.id) ? [["lenti", "Scuole economiche"]] : []), ["varianti", "Versioni"], ["controlli", "Controlli"], ["obiettivi", "Obiettivi"], ["governo", "Governo ombra"], ["testo", "Testo completo"], ["fonti", "Fonti e metodo"]];
     const esitoDec = dec ? (deroga ? ["attenzione", "git-branch", `${(ESITO_DEC[dec.esito] || [0, 0, dec.esito])[2]} con deroga`] : ESITO_DEC[dec.esito] || ["", "circle-dashed", dec.esito]) : null;
     const collegati = [
-      ...scadenze.map((s) => `<li>${icona("landmark")}<a href="#/controlli/europa">${esc(s.atto)}</a> <span class="nota">scadenza UE ${dataBreve(s.data)}</span></li>`),
+      ...scadenze.map((s) => `<li>${icona("landmark")}<a href="#/controlli/europa">${esc(s.breve)}</a> <span class="nota">scadenza UE ${dataBreve(s.data)}</span></li>`),
       ...mandati.map((x) => `<li>${icona("clipboard-check")}<a href="${linkSeduta(VERBALI.find((v) => v.mandati.some((y) => y.id === x.id))?.id || "")}">Mandato ${x.id}</a> <span class="nota">entro il ${dataBreve(x.scadenza)}</span></li>`),
       ...(seduta ? [`<li>${icona("users-round")}<a href="${linkSeduta(seduta.id)}">${esc(seduta.titolo)}</a> <span class="nota">seduta ${del_(seduta.data)}</span></li>`] : []),
       ...ALLERTE.filter((r) => (r.priorita || []).includes(p.id) || (r.sospendi || []).includes(p.id)).map((r) => `<li>${icona("bell-ring")}<a href="#/dati/allerte">${esc(String(r.messaggio).split(":")[0])}</a></li>`),
@@ -918,7 +926,7 @@
                 <div class="corpo"><p><strong>Norme:</strong> ${esc(r.norme)}</p><p>${esc(r.motivazione)}</p>${r.condizioni ? `<p><strong>Condizioni:</strong> ${esc(r.condizioni)}</p>` : ""}
                   <p>${String(r.fonti || "").split(/[\s;,]+/).filter((u) => /^https?:/.test(u)).map((u, i) => ext(u, `Fonte ${i + 1}`)).join(" · ")}</p></div></details>`).join("")}</div>`
               : `<p>${chip(["", "circle-dashed", "Non valutato"])} La verifica giuridica non è ancora disponibile.</p>`}
-            ${scadenze.map((s) => `<div class="avviso ${s.pr === "critica" ? "critico" : "attenzione"}" style="margin-top:12px"><div class="avviso-titolo">${icona("calendar")}Scadenza europea collegata: ${dataBreve(s.data)}</div><p>${esc(s.breve)} · ${ext(s.url, esc(s.atto))} · ${esc(s.stato)}</p></div>`).join("")}
+            ${scadenze.map((s) => `<div class="avviso ${s.pr === "critica" ? "critico" : "attenzione"}" style="margin-top:12px"><div class="avviso-titolo">${icona("calendar")}Scadenza europea collegata: ${dataBreve(s.data)}</div><p>${esc(s.breve)} · ${ext(s.url, esc(s.atto))} · ${esc(statoUE(s.stato)[2])}</p></div>`).join("")}
           </section>
 
           <section class="blocco" id="obiettivi" aria-labelledby="h-obiettivi">
@@ -2988,6 +2996,7 @@
     const E = D.europa || {}, st = E.stato || {}, tot = st.totali || {};
     const entro60 = FUTURE.filter((s) => traGiorni(s.data) <= 60);
     const scadute = SCADENZE.filter((s) => s.data < OGGI);
+    const problemi = scadute.filter((s) => !/completezza/.test(s.stato));
     const inf = E.infrazioni || [];
     const sentenza = inf.filter((x) => /Sentenza/.test(x.fase)).length;
     const pde = (st.semestre || {}).procedura_disavanzo || "";
@@ -3001,38 +3010,54 @@
       ])}
       <div class="griglia g2 g4-d">
         <div class="card kpi"><p class="etichetta">In scadenza entro 60 giorni</p><p class="numero">${entro60.length}</p><p class="nota">${entro60.filter((s) => /nessuna misura/.test(s.stato)).length} per cui l'Italia non ha ancora comunicato una legge</p></div>
-        <div class="card kpi"><p class="etichetta">Già scadute</p><p class="numero">${scadute.length}</p><p class="nota">${scadute.filter((s) => /completezza non verificata/.test(s.stato)).length} in cui non sappiamo se l'Italia ha applicato tutto</p></div>
-        <div class="card kpi"><p class="etichetta">Infrazioni aperte</p><p class="numero">${tot.infrazioni_aperte ?? inf.length}</p><p class="nota">${sentenza} arrivate a sentenza</p></div>
-        <div class="card kpi"><p class="etichetta">Troppo deficit</p><p style="margin:8px 0">${pdeChip}</p><p class="nota">${esc(pde)}</p></div>
+        <div class="card kpi"><p class="etichetta">Scadute, con un problema</p><p class="numero">${problemi.length}</p><p class="nota">su ${scadute.length} già scadute</p></div>
+        <div class="card kpi"><p class="etichetta">Infrazioni aperte</p><p class="numero">${tot.infrazioni_aperte ?? inf.length}</p><p class="nota">${sentenza} già arrivate a una sentenza</p></div>
+        <div class="card kpi"><p class="etichetta">Troppo deficit</p><p style="margin:8px 0">${pdeChip}</p><p class="nota">La procedura contro l'Italia per i conti pubblici</p></div>
       </div>
-      <nav class="schede" aria-label="Sezioni Europa" style="margin-top:24px">${[["scadenze", "Scadenze", tot.scadenze], ["infrazioni", "Infrazioni", inf.length], ["semestre", "Semestre europeo"]].map(([k, t, c]) => `<a href="#/controlli/europa${k === "scadenze" ? "" : "/" + k}" ${k === tab ? 'aria-current="page"' : ""}>${t}${c != null ? ` <span class="conta">${c}</span>` : ""}</a>`).join("")}</nav>`;
-    const fonti = `<p class="nota sezione">Fonti: EUR-Lex e CELLAR (Ufficio delle pubblicazioni dell'UE), EUR-Infra (Dipartimento per le politiche europee), Commissione europea. Aggiornato ${del_(st.aggiornato || OGGI)}; ${tot.novita_30g ?? 0} atti europei nuovi negli ultimi 30 giorni.</p>`;
+      <nav class="schede" aria-label="Sezioni Europa" style="margin-top:24px">${[["scadenze", "Leggi da applicare", SCADENZE.length], ["infrazioni", "Regole non rispettate", inf.length], ["semestre", "Conti pubblici"]].map(([k, t, c]) => `<a href="#/controlli/europa${k === "scadenze" ? "" : "/" + k}" ${k === tab ? 'aria-current="page"' : ""}>${t}${c != null ? ` <span class="conta">${c}</span>` : ""}</a>`).join("")}</nav>`;
+    const fonti = `<p class="nota sezione">Fonti: EUR-Lex e CELLAR (Ufficio delle pubblicazioni dell'UE), EUR-Infra (Dipartimento per le politiche europee), Commissione europea. Aggiornato ${del_(st.aggiornato || OGGI)}. I nomi semplici li abbiamo scritti noi: il nome ufficiale è sotto ogni voce.</p>`;
     if (tab === "infrazioni") {
-      const FASI = [["Messa in mora", /^Messa in mora (complementare )?Art\. 258/], ["Parere motivato", /^Parere motivato/], ["Ricorso", /^Ricorso Art\. 258/], ["Sentenza", /^Sentenza Art\. 258/], ["Messa in mora art. 260", /^Messa in mora Art\. 260/], ["Ricorso o sentenza art. 260", /Art\. 260/]];
-      const conteggi = FASI.map(([n, re], i) => [n, inf.filter((x) => re.test(x.fase) && (i < 5 || !/^Messa in mora Art\. 260/.test(x.fase))).length]);
-      const max = Math.max(...conteggi.map((x) => x[1]), 1);
+      // le fasi ufficiali, in ordine, dette in parole semplici
+      const FASI = [
+        ["Primo avviso", "La Commissione europea chiede spiegazioni.", (f) => /^Messa in mora/.test(f) && !/260/.test(f), ["attenzione", "mail"]],
+        ["Secondo avviso", "Chiede di rimediare, di solito entro due mesi.", (f) => /^Parere/.test(f), ["attenzione", "circle-alert"]],
+        ["Causa", "Porta l'Italia davanti alla Corte di giustizia.", (f) => /^Ricorso/.test(f), ["alto", "landmark"]],
+        ["Sentenza", "La Corte ha deciso e l'Italia deve adeguarsi.", (f) => /^Sentenza/.test(f) && !/260/.test(f), ["alto", "scale"]],
+        ["Avviso dopo la sentenza", "Per la Commissione l'Italia non si è ancora adeguata.", (f) => /^Messa in mora/.test(f) && /260/.test(f), ["alto", "triangle-alert"]],
+        ["Seconda sentenza", "Può esserci una multa da pagare.", (f) => /^Sentenza/.test(f) && /260/.test(f), ["critico", "octagon-x"]]];
       const area = params.get("tema") || "";
       const lista = inf.filter((x) => !area || String(x.aree).split(",").includes(area));
+      const voce = (x, f) => `<li><span class="testo"><strong>${esc(x.nome || x.oggetto)}</strong>
+          <span class="nota">Aperta nel ${esc(x.numero.slice(0, 4))}</span>
+          <details class="nome-ufficiale"><summary>Nome ufficiale</summary><p>${esc(x.oggetto)}</p><p>Procedura ${esc(x.numero.replace("_", "/"))}. Materia: ${esc(x.materia)}. Fase: ${esc(x.fase)}.</p></details></span></li>`;
+      const gruppi = FASI.map((f) => [f, lista.filter((x) => f[2](x.fase))]).concat([[["Altre fasi", "", null, ["", "circle-dashed"]], lista.filter((x) => !FASI.some((f) => f[2](x.fase)))]]).filter(([, l]) => l.length).reverse();
       return `${testa}
-        <section><div class="sezione-testa"><h2>Fasi delle procedure</h2></div><div class="fasi">${conteggi.map(([n, c], i) => `<div class="fase"><p class="nota" style="margin:0;min-height:40px">${esc(n)}${i < conteggi.length - 1 ? " →" : ""}</p><div class="traccia" aria-hidden="true"><span style="width:${c / max * 100}%"></span></div><b>${c}</b></div>`).join("")}</div></section>
-        <section class="sezione"><div class="sezione-testa"><h2>Elenco delle procedure</h2></div>
+        <section class="sezione"><h2>A che punto sono</h2>
+          <p>Una procedura va avanti per passi. Se l'Italia rimedia, la procedura si chiude prima. Un avviso non è una condanna: decide la Corte di giustizia. I nomi qui sotto dicono che cosa contesta la Commissione europea.</p>
+          <div class="fasi">${FASI.map(([n, d, re], i) => `<div class="fase"><b>${inf.filter((x) => re(x.fase)).length}</b><p style="margin:4px 0"><strong>${i + 1}. ${esc(n)}</strong></p><p class="nota">${esc(d)}</p></div>`).join("")}</div></section>
+        <section class="sezione"><h2>Tutte le procedure</h2><p class="nota">Dalla fase più avanzata alla meno avanzata. Tocca una fase per aprire l'elenco.</p>
         <form class="filtri-barra" onsubmit="return false"><label class="campo">Tema<select id="i-tema"><option value="">Tutti i temi</option>${Object.entries(D.aree).map(([k, v]) => `<option value="${k}" ${k === area ? "selected" : ""}>${esc(v)}</option>`).join("")}</select></label></form>
-        <div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Oggetto</th><th>Materia</th><th>Fase</th></tr></thead><tbody>${lista.map((x) => `<tr><td class="principale"><span class="mono nota">${esc(x.numero.replace("_", "/"))}</span><br>${esc(x.oggetto)}</td><td data-etichetta="Materia">${esc(x.materia)}</td><td data-etichetta="Fase">${chip(/Sentenza|260/.test(x.fase) ? ["critico", "octagon-x", x.fase] : /Parere|Ricorso/.test(x.fase) ? ["alto", "triangle-alert", x.fase] : ["attenzione", "circle-alert", x.fase])}</td></tr>`).join("") || `<tr><td colspan="3" class="vuoto">Nessuna procedura per questo tema.</td></tr>`}</tbody></table></div></section>${fonti}`;
+        ${gruppi.map(([f, l], i) => `<details class="richiudibile" style="margin-top:12px" ${i === 0 || area ? "open" : ""}><summary>${icona(f[3][1])}${esc(f[0])} <span class="conta">${l.length}</span><span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo"><ul class="scadenze senza-data">${l.map(voce).join("")}</ul></div></details>`).join("") || vuoto("Nessuna procedura per questo tema.")}</section>${fonti}`;
     }
-    if (tab === "semestre") return `${testa}<div class="md documento">${md(E.semestre_md || "*Non disponibile.*")}</div>${fonti}`;
-    const prossimi90 = FUTURE.filter((s) => traGiorni(s.data) <= 90);
-    const pr = params.get("priorita") || "";
-    const perMese = {};
-    FUTURE.filter((s) => !pr || s.pr === pr).forEach((s) => { const k = s.data.slice(0, 7); (perMese[k] = perMese[k] || []).push(s); });
+    if (tab === "semestre") {
+      const r = E.raccomandazioni || {};
+      return `${testa}
+        ${r.punti ? `<section class="sezione card if-testo"><h2>I conti dell'Italia visti dall'Europa</h2><ul class="elenco-punti">${r.conti.map((x) => `<li>${x}</li>`).join("")}</ul></section>
+        <section class="sezione card if-testo"><h2>Che cosa chiede l'Europa all'Italia</h2><p>Ogni anno i governi dell'Unione europea danno consigli a ogni Paese. Questi sono del ${esc(r.data)}, riassunti da noi.</p><ul class="elenco-punti">${r.punti.map((x) => `<li>${x}</li>`).join("")}</ul>
+          <p>${ext(`https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:${r.atto}`, "Leggi l'atto ufficiale")}</p></section>` : ""}
+        ${testoCompleto(`<div class="md documento">${md(E.semestre_md || "*Non disponibile.*")}</div>`, "Il testo completo, con le citazioni e tutti i documenti")}${fonti}`;
+    }
+    const presto = FUTURE.filter((s) => traGiorni(s.data) <= 90), dopo = FUTURE.filter((s) => traGiorni(s.data) > 90);
+    const elenco = (l) => `<ul class="scadenze">${l.map(rigaScadenza).join("")}</ul>`;
+    const chiuso = (ic, t, l, nota = "") => l.length ? `<details class="richiudibile" style="margin-top:12px"><summary>${icona(ic)}${t} <span class="conta">${l.length}</span><span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo">${nota ? `<p>${nota}</p>` : ""}${elenco(l)}</div></details>` : "";
     return `${testa}
-      <section><div class="sezione-testa"><h2>Prossimi 90 giorni</h2></div>
-        <ol class="linea-tempo">${prossimi90.map((s) => `<li class="${esc(s.pr)}"><time datetime="${s.data}">${dataBreve(s.data)}</time>${esc(s.breve)}<br><span class="nota">${esc(s.atto)}</span></li>`).join("") || "<li>Nessuna scadenza.</li>"}</ol></section>
-      <section class="sezione"><div class="sezione-testa"><h2>Obblighi in arrivo</h2></div>
-        <div class="segmenti" role="group" aria-label="Priorità">${[["", "Tutte"], ["critica", "Critica"], ["alta", "Alta"], ["media", "Media"]].map(([k, t]) => `<a class="btn s ${k === pr ? "primario" : ""}" href="#/controlli/europa${k ? "?priorita=" + k : ""}">${t}</a>`).join("")}</div>
-        ${Object.entries(perMese).map(([k, l]) => `<h3 class="etichetta" style="margin-top:24px">${MESI_LUNGHI[+k.slice(5) - 1]} ${k.slice(0, 4)}</h3><div class="card" style="padding-top:4px;padding-bottom:4px"><ul class="scadenze">${l.map(rigaScadenza).join("")}</ul></div>`).join("") || vuoto("Nessun obbligo con questa priorità.")}
-      </section>
-      <details class="richiudibile sezione"><summary>${icona("history")}Termini già scaduti <span class="conta">${scadute.length}</span><span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo"><ul class="scadenze">${scadute.slice().reverse().map(rigaScadenza).join("")}</ul></div></details>
-      ${fonti}`;
+      <section class="sezione"><h2>Nei prossimi 90 giorni</h2>
+        ${presto.length ? `<div class="card" style="padding-top:4px;padding-bottom:4px">${elenco(presto)}</div>` : vuoto("Nessuna scadenza.")}</section>
+      <section class="sezione"><h2>Tutte le altre</h2>
+        ${chiuso("calendar", "Scadono più avanti", dopo)}
+        ${chiuso("triangle-alert", "Già scadute, con un problema", problemi.slice().reverse(), "L'Italia non ha comunicato nessuna legge, oppure l'Unione europea ha aperto una procedura.")}
+        ${chiuso("history", "Già scadute, con leggi italiane comunicate", scadute.filter((s) => !problemi.includes(s)).reverse(), "L'Italia ha comunicato le sue leggi. Non sappiamo se applicano tutta la direttiva.")}
+      </section>${fonti}`;
   }
   function integritaVista() {
     const g = D.integrita || { anelli: 0, errori: [], ultimi: [] };

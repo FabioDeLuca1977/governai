@@ -390,13 +390,29 @@ def odg_consiglio(aree: list[str] | None = None, limite: int = 6) -> list[str]:
     return L
 
 
+def nomi_semplici() -> dict:
+    """Nomi semplici scritti a mano (temi/europa_nomi.yaml); vuoto se il file non c'è."""
+    f = QUI.parent / "temi" / "europa_nomi.yaml"
+    if not f.exists():
+        return {}
+    import yaml
+    return yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+
+
 def dati_web() -> dict:
     """Dati compatti per il sito (docs/data.js)."""
     st = leggi_json(QUI / "stato.json", {}) or {}
     scad = leggi_csv(QUI / "scadenze.csv")
     campi = ["priorita", "celex", "tipo", "titolo", "termine_recepimento", "stato", "infrazione", "aree", "proposte", "url_eurlex"]
-    return {"stato": st, "scadenze": [{k: r[k] for k in campi} for r in scad if r["priorita"] in ("critica", "alta", "media")],
-            "infrazioni": [{k: r[k] for k in ("numero", "oggetto", "materia", "fase", "aree", "novita")}
+    nomi = nomi_semplici()
+    racc = nomi.get("raccomandazioni") or {}
+    if racc.get("atto") != (st.get("semestre") or {}).get("raccomandazione"):
+        racc = {}  # atto nuovo: la spiegazione vecchia non vale più
+    return {"stato": st, "raccomandazioni": racc,
+            "scadenze": [{**{k: r[k] for k in campi}, "nome": (nomi.get("direttive") or {}).get(r["celex"], "")}
+                         for r in scad if r["priorita"] in ("critica", "alta", "media")],
+            "infrazioni": [{**{k: r[k] for k in ("numero", "oggetto", "materia", "fase", "aree", "novita")},
+                            "nome": (nomi.get("infrazioni") or {}).get(r["numero"], "")}
                            for r in leggi_csv(QUI / "infrazioni.csv")],
             "novita_md": (QUI / "novita.md").read_text(encoding="utf-8") if (QUI / "novita.md").exists() else "",
             "semestre_md": (QUI / "semestre.md").read_text(encoding="utf-8") if (QUI / "semestre.md").exists() else ""}

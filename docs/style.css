@@ -1472,3 +1472,8 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .parole-semplici{ margin-bottom:24px; border-left:4px solid var(--c-accento); }
 .parole-semplici h2{ display:flex; align-items:center; gap:8px; margin-top:0; }
 .fo-tab td{ overflow-wrap:anywhere; }
+
+/* Europa: nome semplice in evidenza, nome ufficiale a richiesta */
+.scadenze.senza-data li{ grid-template-columns:1fr; }
+.nome-ufficiale summary{ cursor:pointer; font-size:14px; color:var(--c-testo-2); padding:4px 0; }
+.nome-ufficiale p{ font-size:14px; margin:4px 0; overflow-wrap:anywhere; }
