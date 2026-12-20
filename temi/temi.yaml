@@ -27,7 +27,7 @@ temi:
     icona: briefcase
     domanda: Perché in Italia si lavora ma si guadagna poco?
     area: "02"
-    notizie: [reddito-poverta, euro-prezzi-raddoppiati]
+    notizie: [pensione-67-anni, reddito-poverta, euro-prezzi-raddoppiati]
     lezioni: [dati, valori]
     problemi: [lavoro-povero, caldo-esposti, agricoltura-redditi]
     indicatori: [disoccupazione, inflazione]
@@ -82,7 +82,7 @@ temi:
     icona: landmark
     domanda: Quanto ci costa il debito e chi decide quanto lo Stato può spendere?
     area: "01"
-    notizie: [superbonus, immigrati-costano]
+    notizie: [superbonus, immigrati-costano, pensione-67-anni]
     lezioni: [soldi, regole, prezzo]
     problemi: [debito-interessi]
     indicatori: [debito_annuo, deficit_annuo, interessi, spread]

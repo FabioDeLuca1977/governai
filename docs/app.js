@@ -2989,7 +2989,7 @@
         <p>Controllo costituzionale delle ${cos.length} proposte del programma:</p>
         <div class="chips">${Object.entries(conta).map(([k, v]) => chip((ESITO_GIUR[k] || ["", "circle-dashed", k]).slice(0, 2).concat(`${(ESITO_GIUR[k] || [0, 0, k])[2]} ${v}`))).join("")}</div>
         <div class="griglia g2-d" style="margin-top:16px">${(C.esami || []).map((e) => `<a class="card" href="#/controlli/costituzione/${esc(e.id)}"><p class="etichetta">Esame approfondito</p><h3 class="titolo-card">${esc(NOMI_ESAMI[e.id] || e.id)}</h3><p class="nota">${esc(piano((e.testo.match(/^\*([^*]+)\*/m) || [])[1] || "").slice(0, 180))}…</p></a>`).join("")}</div></section>
-      ${(C.gu_alti || []).length ? `<section class="sezione"><div class="sezione-testa"><h2>Gazzetta Ufficiale: atti con segnali alti</h2></div><ul class="mandati">${C.gu_alti.map((g) => `<li><span class="mono nota">${esc(g.codice)} · GU ${dataBreve(g.data_gu)}</span><br>${esc(g.titolo)}<div class="chips" style="margin-top:4px">${chip(["alto", "triangle-alert", `Segnali alti: art. ${(g.alto || []).join(", ")}`])}${(g.medio || []).length ? chip(["attenzione", "circle-alert", `Attenzione: art. ${g.medio.join(", ")}`]) : ""}</div></li>`).join("")}</ul></section>` : ""}
+      ${(C.gu_alti || []).length ? `<section class="sezione" id="gu-alti"><div class="sezione-testa"><h2>Gazzetta Ufficiale: atti con segnali alti</h2></div><ul class="mandati">${C.gu_alti.map((g) => `<li><span class="mono nota">${esc(g.codice)} · GU ${dataBreve(g.data_gu)}</span><br>${esc(g.titolo)}<div class="chips" style="margin-top:4px">${chip(["alto", "triangle-alert", `Segnali alti: art. ${(g.alto || []).join(", ")}`])}${(g.medio || []).length ? chip(["attenzione", "circle-alert", `Attenzione: art. ${g.medio.join(", ")}`]) : ""}</div></li>`).join("")}</ul></section>` : ""}
       <p class="nota sezione">${C.pronunce_verificate || 0} pronunce della Corte costituzionale verificate sui dati aperti ufficiali e usate negli esami.</p>`;
   }
   function europaVista(sotto, params) {
@@ -3070,7 +3070,7 @@
         <div class="card kpi"><p class="etichetta">Anelli registrati</p><p class="numero">${g.anelli}</p></div>
         <div class="card kpi" style="grid-column:span 2"><p class="etichetta">Verifica indipendente</p><p class="nota">Chiunque può ricontrollare la catena con <code>python integrita/catena.py --verifica</code>. Git aggiunge una seconda catena, con autore e data di ogni modifica.</p></div>
       </div>
-      <section class="sezione"><div class="sezione-testa"><h2>Ultimi anelli</h2></div>
+      <section class="sezione" id="anelli"><div class="sezione-testa"><h2>Ultimi anelli</h2></div>
       <div class="tabella-box"><table class="tabella a-card"><thead><tr><th>#</th><th>Data (UTC)</th><th>Evento</th><th>Impronta</th><th>Regole cambiate</th></tr></thead><tbody>
         ${g.ultimi.map((x) => `<tr><td class="principale">Anello ${x.n}</td><td data-etichetta="Data">${esc((x.data || "").replace("T", " ").slice(0, 16))}</td><td data-etichetta="Evento">${esc(x.evento)} <span class="nota">${esc(x.nota || "")}</span></td>
           <td data-etichetta="Impronta"><span class="impronta" title="${esc(x.hash)}">${esc((x.hash || "").slice(0, 16))}…</span></td><td data-etichetta="Regole cambiate">${x.n === 0 ? "genesi" : (x.regole_cambiate || []).map((r) => `<span class="mono nota">${esc(r)}</span>`).join("<br>") || "—"}</td></tr>`).join("")}
@@ -3667,7 +3667,7 @@
       </div>
       <section class="sezione"><div class="sezione-testa"><h2>Richieste e analisi</h2></div>
         ${A.length ? `<ul class="risultati">${A.map((x) => `<li><a href="#/partecipa/${encodeURIComponent(x.id)}"><strong>${esc(x.titolo)}</strong><small>${dataBreve(x.id.slice(0, 10))}${x.issue ? " · richiesta n. " + esc(x.issue) : ""}</small></a></li>`).join("")}</ul>` : `<p class="nota">Nessuna analisi pubblicata ancora: la prima la avvii tu.</p>`}</section>
-      <details class="richiudibile sezione"><summary>${icona("key-round")}Per i membri del progetto<span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo">
+      <details class="richiudibile sezione" data-membri><summary>${icona("key-round")}Per i membri del progetto<span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo">
         <p>I membri del progetto possono scrivere direttamente un file di richiesta, senza passare dall'approvazione.</p>
         <div class="azioni"><a class="btn s" href="${esc(nuovoFile("governo/richieste", "domanda", "# Titolo della domanda\n\n**Domanda:** \n\n**Perché ora:** \n\n**Vincoli o attenzioni:** \n\nMinistri: \n"))}" target="_blank" rel="noopener">Convoca il Consiglio<span class="vh"> (si apre in una nuova scheda)</span></a><a class="btn s" href="${esc(nuovoFile("analisi/richieste", "nuova-richiesta", "# Titolo del problema\n\n### Problema\n\n### Obiettivo\n\n### Area principale\n\n### Vincoli o attenzioni\n"))}" target="_blank" rel="noopener">Richiesta di analisi diretta<span class="vh"> (si apre in una nuova scheda)</span></a><a class="btn s" href="#/governo/decisioni">Chiedi un riesame</a></div></div></details>`;
   }
@@ -3815,9 +3815,56 @@
     if ($("#fo-area")) $("#fo-area").addEventListener("change", (e) => { location.hash = "#/dati/fonti" + (e.target.value ? "?area=" + e.target.value : ""); });
     if ($("#o-tema")) $("#o-tema").addEventListener("change", (e) => { location.hash = "#/dati/obiettivi" + (e.target.value ? "?tema=" + e.target.value : ""); });
     if ($("#i-tema")) $("#i-tema").addEventListener("change", (e) => { location.hash = "#/controlli/europa/infrazioni" + (e.target.value ? "?tema=" + e.target.value : ""); });
+    applicaLettura();
     icone();
     osservaIndice();
   }
+
+  // ---------- versione semplice o completa ----------
+  // Semplice: prima l'essenziale; le parti tecniche sono nascoste ma elencate in un riquadro, i dettagli sono chiusi.
+  // Completa: tutte le parti visibili e i dettagli già aperti. La scelta vale per tutto il sito e resta su questo dispositivo.
+  const PARTI_TECNICHE = [
+    [/^#\/programma\/\d{2}-[PC]\d+/, "valori lenti varianti controlli obiettivi governo testo"],
+    [/^#\/osservatorio\/(?!metodo)./, "rischi giudizio governai"],
+    [/^#\/governo\/sedute\/./, "deroghe obiezioni pareri ministri mandati"],
+    [/^#\/controlli(\/costituzione)?$/, "gu-alti"],
+    [/^#\/controlli\/integrita/, "anelli"],
+  ];
+  const lettura = () => document.documentElement.dataset.lettura === "completa" ? "completa" : "semplice";
+  const idTecnici = () => { const r = PARTI_TECNICHE.find(([re]) => re.test(location.hash.split("?")[0])); return r ? r[1].split(" ") : []; };
+  const dettagliTecnici = () => $$("details.richiudibile,details.nome-ufficiale,details.tx-dettaglio,details.leggi", main)
+    .filter((d) => !d.dataset.csv && !d.dataset.sez && !d.hasAttribute("data-membri") && !d.querySelector("input,select,textarea,[data-csv]"));
+  function applicaLettura() {
+    const completa = lettura() === "completa", ids = idTecnici();
+    const parti = ids.map((id) => document.getElementById(id)).filter(Boolean).map((x) => x.closest("section") || x);
+    parti.forEach((x) => { x.hidden = !completa; });
+    ids.forEach((id) => $$(`a[href="#${id}"]`, main).forEach((a) => { (a.closest("li") || a).hidden = !completa; }));
+    const det = dettagliTecnici();
+    det.forEach((d) => {
+      if (completa && !d.open) { d.open = true; d.dataset.apertoDa = "lettura"; }
+      else if (!completa && d.dataset.apertoDa === "lettura") { d.open = false; d.dataset.apertoDa = ""; }
+    });
+    let altre = $("#altre-parti");
+    if (parti.length && !altre) {
+      const nome = (x) => { const h = x.querySelector("h2"); return h ? [...h.childNodes].filter((n) => !/^(SMALL|SPAN)$/.test(n.nodeName)).map((n) => n.textContent).join("").trim() : ""; };
+      parti[parti.length - 1].insertAdjacentHTML("afterend", `<section class="card sezione altre-parti" id="altre-parti"><h2>${icona("layers")}Per chi vuole approfondire</h2><p>Questa è la versione semplice. Nella versione completa trovi anche:</p><ul class="elenco-punti">${parti.map(nome).filter(Boolean).map((n) => `<li>${esc(n)}</li>`).join("")}</ul><button class="btn" type="button" data-lettura="completa">Mostra la versione completa</button></section>`);
+      altre = $("#altre-parti");
+    }
+    if (altre) altre.hidden = completa;
+    $$(".lettura [data-lettura]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lettura === lettura())));
+    $("#lettura-nota").textContent = parti.length || det.length ? "Versione:" : "Qui la versione è una sola:";
+  }
+  function cambiaLettura(v) {
+    const daRiquadro = !!(document.activeElement && document.activeElement.closest("#altre-parti"));
+    document.documentElement.dataset.lettura = v;
+    try { localStorage.setItem("governai-lettura", v); } catch (err) { /* memoria non disponibile: vale per questa visita */ }
+    applicaLettura(); icone();
+    if (!daRiquadro) return;
+    const t = idTecnici().map((id) => document.getElementById(id)).find(Boolean);
+    if (t) { const s = t.closest("section") || t; s.tabIndex = -1; s.focus({ preventScroll: true }); s.scrollIntoView({ block: "start" }); }
+  }
+  document.addEventListener("click", (e) => { const b = e.target.closest("button[data-lettura]"); if (b) cambiaLettura(b.dataset.lettura); });
+
   function icone() {
     if (!window.lucide) return;
     lucide.createIcons();
@@ -3927,6 +3974,7 @@
     if (!a) return;
     e.preventDefault();
     const t = document.getElementById(a.getAttribute("href").slice(1));
+    if (t && t.closest("[hidden]")) cambiaLettura("completa");
     if (t) { t.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); t.setAttribute("tabindex", "-1"); t.focus({ preventScroll: true }); }
     const d = a.closest("details.indice-mobile"); if (d) d.open = false;
   });
