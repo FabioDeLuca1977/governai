@@ -1464,3 +1464,11 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .cm-nome{ font-weight:600; } .cm-val{ font-size:22px; font-weight:700; } .cm-val span{ font-size:15px; font-weight:400; color:var(--c-testo-2); }
 .cm-trovati a{ display:flex; flex-wrap:wrap; gap:2px 8px; align-items:center; min-height:44px; } #cm-scheda h2{ scroll-margin-top:80px; }
 .if-testo ul,.if-testo ol{ margin:0 0 8px; padding-left:22px; } .if-testo li{ margin:0 0 8px; } .vc-elenco > .if-testo{ margin:0; }
+
+/* Dati: pochi gruppi, sempre tutti visibili anche sul telefono */
+.schede.a-capo{ flex-wrap:wrap; overflow-x:visible; row-gap:0; }
+@media (max-width:899px){ .schede.a-capo a{ min-height:44px; padding:0 10px; } }
+/* Inizio semplice delle pagine lunghe */
+.parole-semplici{ margin-bottom:24px; border-left:4px solid var(--c-accento); }
+.parole-semplici h2{ display:flex; align-items:center; gap:8px; margin-top:0; }
+.fo-tab td{ overflow-wrap:anywhere; }

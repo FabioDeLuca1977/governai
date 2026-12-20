@@ -32,24 +32,27 @@
 
   // ---------- vocabolari del design system ----------
   const CLASSE = {
-    "robusta": ["favorevole", "shield-check", "Nucleo robusto"],
+    "robusta": ["favorevole", "shield-check", "Conviene quasi sempre"],
     "dipendente dai valori": ["info", "scale", "Dipende dai valori"],
-    "in coda": ["", "clock", "In coda"],
-    "sfavorevole": ["alto", "circle-arrow-down", "Sfavorevole"],
+    "in coda": ["", "clock", "Conviene di rado"],
+    "sfavorevole": ["alto", "circle-arrow-down", "Più costi che benefici"],
   };
   const ESITO_GIUR = {
-    compatibile: ["favorevole", "circle-check", "Compatibile"],
-    condizionato: ["attenzione", "circle-alert", "Condizionato"],
+    compatibile: ["favorevole", "circle-check", "In regola"],
+    condizionato: ["attenzione", "circle-alert", "In regola, con condizioni"],
     richiede_notifica: ["attenzione", "circle-alert", "Serve un passaggio prima"],
-    incompatibile: ["critico", "octagon-x", "Incompatibile"],
+    incompatibile: ["critico", "octagon-x", "Non ammessa"],
   };
   // le stesse classi dette in parole semplici (testata e bilancio delle schede)
-  const CLASSE_SEMPLICE = { "robusta": "Utile con quasi ogni peso dei valori", "dipendente dai valori": "Utile secondo i valori che contano di più", "in coda": "Utile solo con alcuni pesi dei valori", "sfavorevole": "Più costi che benefici" };
+  const CLASSE_SEMPLICE = { "robusta": "Conviene quasi sempre, anche cambiando i valori a cui si dà più importanza", "dipendente dai valori": "Conviene o no secondo i valori che contano di più", "in coda": "Conviene di rado: altre proposte rendono di più", "sfavorevole": "Più costi che benefici" };
   const GIUR_SEMPLICE = { compatibile: "In regola con Costituzione e UE", condizionato: "Si può fare, con condizioni giuridiche", richiede_notifica: "Serve un passaggio prima: intesa con le Regioni o notifica alla Commissione UE", incompatibile: "Una versione non è ammessa" };
   const solidita = (r) => r >= 0.995 ? "resta nel programma in tutte le simulazioni" : r >= 0.9 ? "resta nel programma in quasi tutte le simulazioni" : `resta nel programma in ${Math.round(r * 100)} simulazioni su 100`;
   const GRAVITA_GIUR = { compatibile: 0, condizionato: 1, richiede_notifica: 1, incompatibile: 3 };
   const AMBITO = { FIS: "Fiscale", COS: "Costituzionale", UE: "Europeo" };
   const ESITO_DEC = { adottata: ["favorevole", "check", "Accolta"], respinta: ["alto", "x", "Respinta"], rinviata: ["", "calendar-clock", "Rinviata"] };
+  // nomi semplici delle versioni di una misura; nei documenti e nei file restano PIENA, ESSENZIALE, PILOTA, ZERO
+  const NOME_V = { PIENA: "Completa", ESSENZIALE: "Ridotta", PILOTA: "Di prova", ZERO: "Minima" };
+  const versione = (v) => (NOME_V[v] || String(v)).toLowerCase();
   const DOSE = { PIENA: 3, ESSENZIALE: 2, PILOTA: 1, ZERO: 0 };
   const GRAVITA = { critica: ["critico", "octagon-x", "Critica"], alta: ["alto", "triangle-alert", "Alta"], media: ["attenzione", "circle-alert", "Media"], bassa: ["", "circle-dashed", "Bassa"], info: ["info", "info", "Info"] };
 
@@ -57,8 +60,8 @@
   const chipClasse = (c) => chip(CLASSE[c] || ["", "circle-dashed", c]);
   const misuratore = (v) => {
     if (!v) return `<span class="chip tratteggio">${icona("circle-dashed")}Non inclusa</span>`;
-    const n = DOSE[v] ?? 0, nome = v.charAt(0) + v.slice(1).toLowerCase();
-    return `<span class="misuratore" aria-label="Variante ${nome}, intensità ${n} su 3"><span aria-hidden="true">${nome}</span><span class="pallini" aria-hidden="true">${[1, 2, 3].map((i) => `<i class="${i <= n ? "pieno" : ""}"></i>`).join("")}</span></span>`;
+    const n = DOSE[v] ?? 0, nome = NOME_V[v] || v.charAt(0) + v.slice(1).toLowerCase();
+    return `<span class="misuratore" aria-label="Versione ${nome.toLowerCase()}, intensità ${n} su 3"><span aria-hidden="true">${nome}</span><span class="pallini" aria-hidden="true">${[1, 2, 3].map((i) => `<i class="${i <= n ? "pieno" : ""}"></i>`).join("")}</span></span>`;
   };
   // Badge di verifica: solo sulle cifre che vengono da fonti esterne o da stime (design/confronto/valutazione_P3.md)
   const BADGE = { verificato: ["favorevole", "badge-check", "Verificato"], stima: ["info", "calculator", "Stima GovernAI"], verificare: ["attenzione", "circle-help", "Da verificare"], provvisorio: ["neutro", "hourglass", "Provvisorio"], fonte: ["neutro", "file-text", "Fonte"] };
@@ -150,6 +153,10 @@
     });
     return out;
   }
+  // «Riesame: Riesame: …» diventa «Terzo esame: …»: il numero di esami si legge dal codice della seduta
+  const ORDINE = ["", "", "Secondo", "Terzo", "Quarto", "Quinto", "Sesto"];
+  const senzaRiesame = (t) => String(t || "").replace(/^(Riesame:\s*)+/i, "");
+  const titoloSeduta = (id, t) => { const n = (String(id).match(/riesame-/g) || []).length + 1; return n < 2 ? t : `${ORDINE[n] ? ORDINE[n] + " esame" : `Esame numero ${n}`}: ${senzaRiesame(t)}`; };
   function verbale(v) {
     const S = sezioni(v.testo);
     const dec = (S["Decisioni"] || "").split("\n").filter((r) => r.startsWith("| ") && !r.startsWith("| Proposta") && !r.startsWith("|---"))
@@ -165,7 +172,7 @@
       if ((m = r.match(/^\s+- Cosa le farebbe cambiare idea: (.*)/))) u.cambia = m[1];
       if ((m = r.match(/^\s+- Risposta del capo: (.*)/))) u.risposta = m[1];
     });
-    const sotto = (t) => (t || "").split(/\n(?=### )/).filter((x) => x.startsWith("### ")).map((x) => { const nl = x.indexOf("\n"); return { titolo: x.slice(4, nl).trim(), testo: x.slice(nl + 1).trim() }; });
+    const sotto = (t) => (t || "").split(/\n(?=### )/).filter((x) => x.startsWith("### ")).map((x) => { const nl = x.indexOf("\n"); return nl < 0 ? { titolo: x.slice(4).trim(), testo: "" } : { titolo: x.slice(4, nl).trim(), testo: x.slice(nl + 1).trim() }; });
     const mandati = (S["Mandati"] || "").split("\n").map((r) => r.match(/^- (M\d+) — (.+?), entro il (\d{4}-\d{2}-\d{2}): (.*)/)).filter(Boolean).map((m) => ({ id: m[1], chi: m[2], scadenza: m[3], compito: m[4] }));
     const prev = (S["Mandati"] || "").match(/\*\*Previsioni registrate:\*\* (\d+)/);
     const dom = (S["Domanda posta al Consiglio"] || "").split("\n").map((r) => r.replace(/^> ?/, "")).join("\n");
@@ -177,7 +184,7 @@
       id: v.seduta, data: v.seduta.slice(0, 10), S, dec, deroghe, obiezioni, mandati, previsioni: prev ? +prev[1] : null,
       pareri: sotto(S["Pareri degli esperti"]), ministri: sotto(S["Posizioni dei ministri"]),
       tipo: motivo.startsWith("Richiesta") ? "Seduta a richiesta" : "Seduta ordinaria",
-      titolo: (ver && ver.titolo) || domTitolo || piano(motivo).replace(/\.$/, ""), domanda, dom, motivo, verifica: ver,
+      titolo: titoloSeduta(v.seduta, (ver && ver.titolo) || domTitolo || piano(motivo).replace(/\.$/, "")), domanda, dom, motivo, verifica: ver,
       rilievi: (S["Rilievi formali"] || "").split("\n").filter((r) => r.startsWith("- ")).length,
     };
   }
@@ -244,7 +251,7 @@
   // avvertenze delle trappole dei numeri (sistema/trappole.py): [[trappola, testo], ...]
   const TRAPPOLE = D.trappole || [];
   const trappoleDi = (i) => ((i && i.trappole) || {}).avvertenze || [];
-  const nomeInd = (i) => String(i.nome).replace(/\s*\((?:%|% annua|punti base|% PIL[^)]*|2021=100|saldo|figli per donna|% sul trimestre prec\.)\)/, "").replace(/\(HICP, % annua\)/, "(HICP)");
+  const nomeInd = (i) => String(i.nome).replace(/\s*\((?:%|% annua|punti base|% PIL[^)]*|2021=100|saldo|figli per donna|% sul trimestre prec\.)\)/, "").replace(/\s*\(HICP, % annua\)/, "");
   function badgeInd(i) {
     const f = i.fonte || {};
     const testo = `${f.fonte || "Fonte ufficiale"} · dato ${periodoBreve(i.periodo)}${i.provvisorio ? ", provvisorio: può essere rivisto" : ""}. Scaricato ogni giorno dalla sentinella dei dati.`;
@@ -290,22 +297,22 @@
     const t = traGiorni(s.data);
     return `<li><span class="data">${dataBreve(s.data).split(" ").slice(0, 2).join(" ")}<small>${t >= 0 ? `tra ${t} giorni` : `scaduta da ${-t} giorni`}</small></span>
       <span class="testo"><span class="chips">${chip(GRAVITA[s.pr] || GRAVITA.media)}<strong>${esc(s.breve)}</strong></span>
-        <span class="nota">${s.url ? ext(s.url, esc(s.atto)) : esc(s.atto)}${s.celex ? ` · <span class="mono">CELEX ${esc(s.celex)}</span>` : ""} · ${esc(s.stato)}</span>
+        <span class="nota">${s.url ? ext(s.url, esc(s.atto)) : esc(s.atto)} · ${esc(s.stato)}</span>
         ${s.proposte.length ? `<span class="mini-codici">Collegata a: ${s.proposte.map((c) => proposta(c) ? `<a href="${linkP(c)}">${c}</a>` : esc(c)).join("")}</span>` : ""}</span></li>`;
   }
 
   // ---------- Le aree di governo (home e #/programma/mappa): tre viste sincronizzate, GovernAI 4.0 ----------
   // Solo dati reali di programma/mappa_ministeri.yaml: relazioni (sinergia, tensione, entrambe), temi, proposte.
   // Un solo stato: ministero scelto, vista, filtro e relazione aperta. Cambiare vista non azzera la scelta.
-  const TIPO_REL = { sinergia: ["favorevole", "handshake", "Sinergia"], tensione: ["attenzione", "scale", "Tensione"], entrambe: ["", "arrow-left-right", "Sinergia e tensione"] };
-  const KIND = { sinergia: ["sinergia", "S", "sinergia"], tensione: ["tensione", "T", "tensione"], entrambe: ["mista", "S/T", "sinergia e tensione"] };
+  const TIPO_REL = { sinergia: ["favorevole", "handshake", "Collaborazione"], tensione: ["attenzione", "scale", "Tensione"], entrambe: ["", "arrow-left-right", "Collaborazione e tensione"] };
+  const KIND = { sinergia: ["sinergia", "C", "collaborazione"], tensione: ["tensione", "T", "tensione"], entrambe: ["mista", "C/T", "collaborazione e tensione"] };
   const MAPPA = D.mappa || {};
   const relazioniDi = (k) => (MAPPA.relazioni || []).filter((r) => r.aree.includes(k));
   const relCoppia = (a, b) => (MAPPA.relazioni || []).find((r) => r.aree.includes(a) && r.aree.includes(b) && a !== b);
   const chiaveCoppia = (a, b) => [a, b].sort().join("|");
   const REL = { sel: null, vista: "ecosistema", filtro: "tutte", aperta: null };
-  const VISTE = [["ecosistema", "orbit", "Ecosistema"], ["architettura", "layout-grid", "Architettura"], ["atlante", "grid-3x3", "Atlante"], ["flussi", "workflow", "Flussi"]];
-  const FILTRI = [["tutte", "Tutte"], ["sinergia", "Sinergie"], ["tensione", "Tensioni"]];
+  const VISTE = [["ecosistema", "orbit", "I legami"], ["architettura", "layout-grid", "I ministeri"], ["atlante", "grid-3x3", "Tabella"], ["flussi", "workflow", "Uno alla volta"]];
+  const FILTRI = [["tutte", "Tutte"], ["sinergia", "Collaborazioni"], ["tensione", "Tensioni"]];
   const passaFiltro = (r) => REL.filtro === "tutte" || r.tipo === REL.filtro || r.tipo === "entrambe";
   const nomeBreve = (k) => ((MAPPA.aree || {})[k] || {}).breve || D.aree[k] || k;
   const iconaMin = (k) => icona(((MAPPA.aree || {})[k] || {}).icona || "landmark");
@@ -320,8 +327,8 @@
         <div class="temi">${perArea.map(([k, nome, c]) => `<a href="#/programma?tema=${k}">${esc(nome)}<span>${c}</span></a>`).join("")}</div></section>`;
     return `<section class="sezione" aria-labelledby="t-mappa">
         <p class="etichetta sez-etichetta">${icona("landmark")} Le aree di governo</p>
-        <div class="sezione-testa"><h2 id="t-mappa">L'architettura di governo</h2><a href="#/programma">Tutte le ${D.proposte.length} proposte</a></div>
-        <p class="nota" style="margin-top:-8px">Nove ministeri, i temi di cui si occupano e dove lavorano insieme o si contendono le risorse. Quattro modi di leggerli: l'ecosistema dei legami, la griglia dei ministeri, l'atlante di tutte le relazioni, i flussi di un ministero.</p>
+        <div class="sezione-testa"><h2 id="t-mappa">Chi fa che cosa: i nove ministeri</h2><a href="#/programma">Tutte le ${D.proposte.length} proposte</a></div>
+        <p class="nota" style="margin-top:-8px">Nove ministeri, i temi di cui si occupano e dove lavorano insieme o si contendono le risorse. Puoi guardarli in quattro modi diversi.</p>
         <div class="ga-rel" id="ga-rel">${relCorpo()}</div>
       </section>`;
   }
@@ -360,7 +367,7 @@
         ${nodi}
       </div>
       ${relLegenda(true)}
-      <p class="nota">Passa sopra un ministero per vedere i suoi legami, sceglilo per leggerli nel pannello; puoi anche toccare una linea. Le linee dicono il tipo di relazione, non la sua forza, che i dossier non misurano.</p>`;
+      <p class="nota">Passa sopra un ministero per vedere i suoi legami, sceglilo per leggerli nel pannello; puoi anche toccare una linea. Le linee dicono il tipo di relazione, non la sua forza, che le nostre analisi non misurano.</p>`;
   }
   function relArchitettura(keys) {
     return `<div class="ga-rel-grid">${keys.map((k) => `<button type="button" class="ga-rel-tile" data-rel-min="${k}" aria-pressed="${REL.sel === k}">${iconaMin(k)}<strong>${esc(nomeBreve(k))}</strong><small>${nProposte(k)} proposte · ${relazioniDi(k).length} ministeri collegati</small><span class="vh">: ${esc(D.aree[k])}</span></button>`).join("")}</div>
@@ -373,13 +380,13 @@
     const cella = (a, b) => {
       if (a === b) return `<td class="ga-rel-diag"><span aria-hidden="true">·</span><span class="vh">non applicabile</span></td>`;
       const r = relCoppia(a, b), cur = REL.sel && (a === REL.sel || b === REL.sel) ? " ga-rel-current" : "";
-      if (!r) return `<td class="ga-rel-vuota${cur}"><span aria-hidden="true">—</span><span class="vh">${esc(nomeBreve(a))} e ${esc(nomeBreve(b))}: nessuna relazione nei dossier</span></td>`;
+      if (!r) return `<td class="ga-rel-vuota${cur}"><span aria-hidden="true">—</span><span class="vh">${esc(nomeBreve(a))} e ${esc(nomeBreve(b))}: nessuna relazione</span></td>`;
       const off = !passaFiltro(r), aperta = REL.aperta === chiaveCoppia(a, b);
       return `<td class="${cur.trim()}"><button type="button" data-rel-coppia="${a}|${b}"${off ? ' class="ga-rel-off"' : ""}${aperta ? ' aria-current="true"' : ""} aria-label="${esc(nomeBreve(a))} e ${esc(nomeBreve(b))}: ${KIND[r.tipo][2]}. ${esc(r.tema)}${off ? ". Nascosta dal filtro" : ""}">${kindTag(r)}</button></td>`;
     };
     const lista = (MAPPA.relazioni || []).filter(passaFiltro);
-    return `<div class="ga-rel-matrix-wrap" tabindex="0" role="region" aria-label="Atlante delle relazioni, scorre in orizzontale">
-        <table class="ga-rel-matrix"><caption class="vh">Atlante delle relazioni tra i nove ministeri: S sinergia, T tensione, S/T entrambe, trattino nessuna relazione</caption>
+    return `<div class="ga-rel-matrix-wrap" tabindex="0" role="region" aria-label="Tabella delle relazioni, scorre in orizzontale">
+        <table class="ga-rel-matrix"><caption class="vh">Tabella delle relazioni tra i nove ministeri: C collaborazione, T tensione, C/T entrambe, trattino nessuna relazione</caption>
         <thead><tr><td></td>${keys.map((k) => `<th scope="col" class="${REL.sel === k ? "ga-rel-current" : ""}"><span class="ga-rel-th">${iconaMin(k)}<span>${esc(nomeBreve(k))}</span></span></th>`).join("")}</tr></thead>
         <tbody>${keys.map((a) => `<tr><th scope="row" class="${REL.sel === a ? "ga-rel-current" : ""}"><button type="button" class="ga-rel-riga" data-rel-min="${a}" aria-pressed="${REL.sel === a}">${iconaMin(a)}${esc(nomeBreve(a))}</button></th>${keys.map((b) => cella(a, b)).join("")}</tr>`).join("")}</tbody></table>
       </div>
@@ -397,7 +404,7 @@
         <ul class="ga-rel-branches" aria-label="Ministeri collegati a ${esc(nomeBreve(k))}">${rel.map((r) => { const o = altro(r); return `<li class="ga-rel-branch" data-kind="${KIND[r.tipo][0]}"><button type="button" class="ga-rel-target" data-rel-coppia="${k}|${o}"${REL.aperta === chiaveCoppia(k, o) ? ' aria-current="true"' : ""}><span class="ga-rel-target-testa">${iconaMin(o)}<strong>${esc(nomeBreve(o))}</strong>${kindTag(r)}</span><small>${esc(r.tema)}</small><small>${(r.proposte || []).length} proposte collegate</small></button></li>`; }).join("") || `<li class="nota">Nessuna relazione con questo filtro.</li>`}</ul>
       </div>
       ${relLegenda(true)}
-      <p class="nota">Le linee hanno tutte lo stesso spessore: dicono il tipo di relazione, non la sua forza, che i dossier non misurano.${tutte.length > rel.length ? ` ${tutte.length - rel.length === 1 ? "Una relazione nascosta" : `${tutte.length - rel.length} relazioni nascoste`} dal filtro.` : ""}${senza.length ? ` Nessuna relazione nei dossier con: ${senza.map((x) => esc(nomeBreve(x))).join(", ")}.` : ""}</p>`;
+      <p class="nota">Le linee hanno tutte lo stesso spessore: dicono il tipo di relazione, non la sua forza, che le nostre analisi non misurano.${tutte.length > rel.length ? ` ${tutte.length - rel.length === 1 ? "Una relazione nascosta" : `${tutte.length - rel.length} relazioni nascoste`} dal filtro.` : ""}${senza.length ? ` Nessuna relazione con: ${senza.map((x) => esc(nomeBreve(x))).join(", ")}.` : ""}</p>`;
   }
   function relPannello() {
     const R = MAPPA.relazioni || [], k = REL.sel;
@@ -405,9 +412,9 @@
       const c = (t) => R.filter((r) => r.tipo === t || r.tipo === "entrambe").length;
       return `<p class="etichetta">${icona("info")} Come leggere</p>
         <h3 id="ga-rel-titolo" tabindex="-1">Scegli un ministero</h3>
-        <p>Ogni ministero mostra i temi di cui si occupa, le sue proposte e le relazioni con gli altri, ricavate dai dossier ministeriali.</p>
-        <div class="ga-rel-stats"><div><strong>${Object.keys(MAPPA.aree || {}).length}</strong>ministeri</div><div><strong>${R.length}</strong>relazioni</div><div><strong>${c("sinergia")}</strong>con sinergia</div><div><strong>${c("tensione")}</strong>con tensione</div></div>
-        <p class="nota">Sinergia: due ministeri lavorano sugli stessi problemi. Tensione: le scelte dell'uno limitano l'altro, di solito per le risorse. Molte relazioni hanno entrambe.</p>`;
+        <p>Ogni ministero mostra i temi di cui si occupa, le sue proposte e le relazioni con gli altri, ricavate dalle nostre analisi.</p>
+        <div class="ga-rel-stats"><div><strong>${Object.keys(MAPPA.aree || {}).length}</strong>ministeri</div><div><strong>${R.length}</strong>relazioni</div><div><strong>${c("sinergia")}</strong>di collaborazione</div><div><strong>${c("tensione")}</strong>di tensione</div></div>
+        <p class="nota">Collaborazione: due ministeri lavorano sugli stessi problemi. Tensione: le scelte dell'uno limitano l'altro, di solito per le risorse. Molte relazioni hanno entrambe.</p>`;
     }
     const a = (MAPPA.aree || {})[k] || {}, tutte = relazioniDi(k).sort(ordineRel(k)), rel = tutte.filter(passaFiltro);
     const altro = (r) => r.aree[0] === k ? r.aree[1] : r.aree[0];
@@ -415,14 +422,14 @@
     return `<p class="etichetta">${icona(a.icona || "landmark")} Ministero</p>
       <h3 id="ga-rel-titolo" tabindex="-1">${esc(D.aree[k])}</h3>
       ${a.domanda ? `<p class="ga-rel-domanda">${esc(a.domanda)}</p>` : ""}
-      <div class="ga-rel-stats"><div><strong>${nProposte(k)}</strong>proposte</div><div><strong>${tutte.length}</strong>ministeri collegati</div><div><strong>${conta("sinergia")}</strong>relazioni con sinergia</div><div><strong>${conta("tensione")}</strong>relazioni con tensione</div></div>
+      <div class="ga-rel-stats"><div><strong>${nProposte(k)}</strong>proposte</div><div><strong>${tutte.length}</strong>ministeri collegati</div><div><strong>${conta("sinergia")}</strong>relazioni di collaborazione</div><div><strong>${conta("tensione")}</strong>relazioni di tensione</div></div>
       ${(a.temi || []).length ? `<p class="etichetta">Di che cosa si occupa</p><ul class="mappa-temi">${a.temi.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
-      <div class="azioni"><a class="btn s primario" href="#/programma?tema=${k}">Le ${nProposte(k)} proposte ${icona("arrow-right")}</a>${a.dossier ? `<span class="btn s">${ext(repo + "/blob/main/" + a.dossier, "Il dossier completo")}</span>` : ""}</div>
+      <div class="azioni"><a class="btn s primario" href="#/programma?tema=${k}">Le ${nProposte(k)} proposte ${icona("arrow-right")}</a>${a.dossier ? `<span class="btn s">${ext(repo + "/blob/main/" + a.dossier, "L'analisi completa")}</span>` : ""}</div>
       <p class="etichetta">Relazioni con gli altri ministeri (${rel.length}${rel.length < tutte.length ? ` di ${tutte.length}` : ""})</p>
       ${rel.map((r) => { const o = altro(r), t = TIPO_REL[r.tipo] || TIPO_REL.entrambe; return `<details data-coppia="${chiaveCoppia(k, o)}"${REL.aperta === chiaveCoppia(k, o) ? " open" : ""}><summary>${iconaMin(o)}<span><strong>${esc(nomeBreve(o))}</strong> · ${esc(r.tema)}</span></summary>
         <div class="ga-rel-dett"><p class="chips">${chip(t)}</p>${r.spiegazione ? `<p>${esc(r.spiegazione)}</p>` : ""}
         ${(r.proposte || []).length ? `<div class="mini-codici">Proposte: ${r.proposte.map((c) => proposta(c) ? `<a href="${linkP(c)}" title="${esc(proposta(c).titolo)}">${c}</a>` : esc(c)).join("")}</div>` : ""}
-        <button type="button" class="ga-rel-link" data-rel-min="${o}" data-rel-pannello="1">${iconaMin(o)}Apri ${esc(nomeBreve(o))}</button></div></details>`; }).join("") || `<p class="nota">${tutte.length ? "Nessuna relazione con questo filtro." : "Nessuna relazione indicata nei dossier."}</p>`}`;
+        <button type="button" class="ga-rel-link" data-rel-min="${o}" data-rel-pannello="1">${iconaMin(o)}Apri ${esc(nomeBreve(o))}</button></div></details>`; }).join("") || `<p class="nota">${tutte.length ? "Nessuna relazione con questo filtro." : "Nessuna relazione indicata."}</p>`}`;
   }
   // Ridisegna il componente e rimette il fuoco dove era (o dove serve)
   function relAggiorna(fuoco, annuncio) {
@@ -484,7 +491,7 @@
     return `<p><strong>Come si chiude: un calendario di avvio</strong> (scelte del 13 novembre 2026). Ogni anno la spesa sulle risorse generali non supera il gettito dell'anno, con l'ipotesi prudente, tenendo da parte i servizi per smettere di fumare dal 2028 e la riserva per il dopo 2029 dal 2030. I fondi europei 2021-2027 pagano solo spese una tantum, non spesa corrente.</p>
       <ul>
         <li><strong>Partono subito, per intero, le ${(c.riforme_subito || []).length} riforme a costo quasi zero</strong> (al massimo 20 milioni l'anno ciascuna).</li>
-        <li><strong>Il ${a1.anno} è un anno di preparazione:</strong> quasi tutte le coperture rendono dal ${a2.anno}, quindi il nucleo robusto parte al ${pct(a1.quota_nucleo)} e arriva al ${pct(a2.quota_nucleo)} nel ${a2.anno}; è a pieno dal ${c.nucleo_pieno || "—"}.</li>
+        <li><strong>Il ${a1.anno} è un anno di preparazione:</strong> quasi tutte le coperture rendono dal ${a2.anno}, quindi le proposte più solide partono al ${pct(a1.quota_nucleo)} e arrivano al ${pct(a2.quota_nucleo)} nel ${a2.anno}; sono a pieno dal ${c.nucleo_pieno || "—"}.</li>
         ${Object.keys(c.pieno_dal || {}).length ? `<li><strong>Le altre misure partono dopo</strong>, tutte nello stesso modo.</li>` : `<li><strong>Non ci sono altre misure da rinviare:</strong> dopo la verifica delle coperture il programma contiene il nucleo, le sperimentazioni e le riforme a costo quasi zero.</li>`}
         <li>Negli anni di passaggio slittano ${nf(c.rinviata_totale, 1)} mld di spesa, <strong>di cui ${nf(c.rinviata_nucleo, 1)} del nucleo</strong>: nessun anno chiude in deficit, ma il programma arriva a regime più tardi.</li>
       </ul>
@@ -603,8 +610,8 @@
 
       <section class="sezione" aria-labelledby="t-solide">
         <div class="sezione-testa"><h2 id="t-solide">Le proposte più solide</h2><a href="#/programma?classe=robusta">Tutte e ${nucleo.length}</a></div>
-        <p class="nota" style="margin-top:-8px">Restano nella prima metà della classifica con quasi ogni combinazione di pesi tra i valori.</p>
-        <div class="proposte-lista">${solide.map((p) => cardProposta(p, `prima metà nel ${Math.round(p.p_prima_meta * 100)}% dei casi`)).join("")}</div>
+        <p class="nota" style="margin-top:-8px">Restano tra le migliori quasi sempre, anche se cambiano i valori a cui si dà più importanza.</p>
+        <div class="proposte-lista">${solide.map((p) => cardProposta(p, `nella metà alta della classifica in ${Math.round(p.p_prima_meta * 100)} prove su 100`)).join("")}</div>
       </section>
 
       <section class="sezione" aria-labelledby="t-allerte">
@@ -660,21 +667,21 @@
     const coperto = nucleo.filter((p) => sc.misure[p.id] && ["PIENA", "ESSENZIALE"].includes(sc.misure[p.id].variante)).length;
     return `${schedeProgramma("proposte")}
       ${aperturaProgramma(sc, `<div class="segmenti" role="group" aria-label="Versione del programma">${D.scenari.map((x) => `<button type="button" data-scenario="${x.id}" aria-pressed="${x.id === sc.id}" title="${esc(x.descrizione)}">${esc(x.nome)}</button>`).join("")}</div>`,
-        `<p class="nota">Le ${nucleo.length} proposte più solide (nucleo robusto) sono finanziate almeno in versione essenziale per ${coperto} su ${nucleo.length}${eccezioniNucleo(sc)}.</p><p class="nota">Da dove vengono i soldi: ${fontiSoldi(sc)}.</p>`)}
+        `<p class="nota">Le ${nucleo.length} proposte più solide (nei documenti: nucleo robusto) sono finanziate almeno in versione ridotta per ${coperto} su ${nucleo.length}${eccezioniNucleo(sc)}.</p><p class="nota">Da dove vengono i soldi: ${fontiSoldi(sc)}.</p>`)}
       <form class="filtri-barra" role="search" onsubmit="return false">
         <label class="campo largo">Cerca<input type="search" id="f-cerca" value="${esc(params.get("q") || "")}" placeholder="Parola o codice, es. asili, 01-P3"></label>
         <label class="campo">Tema<select id="f-tema"><option value="">Tutti i temi</option>${Object.entries(D.aree).map(([k, v]) => `<option value="${k}" ${k === params.get("tema") ? "selected" : ""}>${esc(v)}</option>`).join("")}</select></label>
-        <label class="campo">Classe<select id="f-classe"><option value="">Tutte le classi</option>${Object.entries(CLASSE).map(([k, v]) => `<option value="${esc(k)}" ${k === params.get("classe") ? "selected" : ""}>${esc(v[2])}</option>`).join("")}</select></label>
-        <label class="spunta"><input type="checkbox" id="f-incluse" ${params.get("incluse") ? "checked" : ""}>Solo incluse</label>
+        <label class="campo">Giudizio<select id="f-classe"><option value="">Tutti i giudizi</option>${Object.entries(CLASSE).map(([k, v]) => `<option value="${esc(k)}" ${k === params.get("classe") ? "selected" : ""}>${esc(v[2])}</option>`).join("")}</select></label>
+        <label class="spunta"><input type="checkbox" id="f-incluse" ${params.get("incluse") ? "checked" : ""}>Solo quelle nel programma</label>
       </form>
       <details class="leggi"><summary>Come leggere la tabella</summary><ul class="nota">
-        <li><strong>Classe</strong>: <em>nucleo robusto</em> = conviene con quasi tutti i pesi tra i valori; <em>dipende dai valori</em> = entra solo con alcuni pesi, quindi è una scelta politica; <em>in coda</em> e <em>sfavorevole</em> = conviene poco o peggiora i valori.</li>
-        <li><strong>Variante</strong>: <em>piena</em>, <em>essenziale</em> (ridotta), <em>pilota</em> (sperimentazione) o <em>zero</em> (solo regole, senza spesa).</li>
-        <li><strong>Costo l'anno</strong>: stima GovernAI a regime, arrotondata.</li>
-        <li><strong>Robustezza</strong>: in quante combinazioni di pesi tra i valori la proposta entra nel programma con questa variante. Per le misure inserite per <em>scelta politica</em> non si calcola: ci sono perché lo ha deciso chi guida il progetto.</li>
-        <li><strong>Controlli</strong>: l'esito peggiore dei controlli su Costituzione, diritto europeo e fisco. <em>Serve un passaggio prima</em> = per il diritto europeo va comunicata alla Commissione come aiuto di Stato prima di partire; per la Costituzione serve un'intesa con le Regioni o un atto preliminare; <em>condizionato</em> = compatibile se rispetta alcune condizioni.</li></ul></details>
+        <li><strong>Giudizio</strong>: abbiamo provato migliaia di modi diversi di dare importanza ai dieci valori. <em>Conviene quasi sempre</em> = resta tra le migliori quasi in ogni caso (nei documenti si chiama «nucleo robusto»); <em>dipende dai valori</em> = conviene solo se certi valori contano di più, quindi è una scelta politica; <em>conviene di rado</em> = è utile, ma altre rendono di più; <em>più costi che benefici</em> = peggiora i valori.</li>
+        <li><strong>Versione</strong>: quanto è grande la misura. <em>Completa</em>, <em>ridotta</em>, <em>di prova</em> (solo in pochi posti) o <em>minima</em> (regole nuove e poca o nessuna spesa). Nei documenti si chiamano piena, essenziale, pilota e zero.</li>
+        <li><strong>Costo l'anno</strong>: una nostra stima, arrotondata, quando la misura è partita del tutto.</li>
+        <li><strong>Quanto è solida</strong>: in quante prove su 100 la proposta entra nel programma in questa versione. <em>Scelta politica</em> = non è uscita dal calcolo: l'ha voluta chi guida il progetto.</li>
+        <li><strong>È in regola?</strong>: il risultato peggiore tra i controlli su Costituzione, diritto europeo e fisco. <em>Serve un passaggio prima</em> = prima di partire bisogna avvisare la Commissione europea o fare un accordo con le Regioni.</li></ul></details>
       <p class="nota" id="f-conta" role="status" aria-live="polite"></p>
-      <div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Proposta</th><th>Classe</th><th>Variante</th><th class="num">Costo l'anno</th><th>Robustezza</th><th>Controlli</th></tr></thead><tbody id="f-corpo"></tbody></table></div>`;
+      <div class="tabella-box"><table class="tabella a-card"><thead><tr><th>Proposta</th><th>Giudizio</th><th>Versione</th><th class="num">Costo l'anno</th><th>Quanto è solida</th><th>È in regola?</th></tr></thead><tbody id="f-corpo"></tbody></table></div>`;
   }
   function aggiornaElenco() {
     const q = ($("#f-cerca").value || "").trim().toLowerCase(), tema = $("#f-tema").value, classe = $("#f-classe").value, incl = $("#f-incluse").checked;
@@ -688,10 +695,10 @@
       const g = (p.giuridico || []).filter((r) => r.tipo === "proposta" || (m && r.id === `${p.id}:${m.variante}`));
       const peggiore = g.reduce((a, r) => (GRAVITA_GIUR[r.esito] ?? 0) > (GRAVITA_GIUR[a] ?? -1) ? r.esito : a, null);
       html += `<tr class="${m ? "" : "esclusa"}"><td class="principale"><a class="riga" href="${linkP(p.id)}">${esc(tit(p.titolo))}</a> <span class="codice">${esc(p.id)}</span>${p.linea_rossa ? " " + chip(["critico", "octagon-x", "Linea rossa in alcune versioni"]) : ""}</td>
-        <td data-etichetta="Classe">${chipClasse(p.classe)}</td><td data-etichetta="Variante">${misuratore(m && m.variante)}</td>
+        <td data-etichetta="Giudizio">${chipClasse(p.classe)}</td><td data-etichetta="Versione">${misuratore(m && m.variante)}</td>
         <td class="num" data-etichetta="Costo l'anno">${m ? euro(m.costo) : "—"}</td>
-        <td data-etichetta="Robustezza">${!m ? "—" : m.imposta ? `<span class="nota">scelta politica</span>` : `<span class="robustezza" aria-hidden="true"><span style="width:${Math.round(m.robustezza * 100)}%"></span></span>${Math.round(m.robustezza * 100)}%`}</td>
-        <td data-etichetta="Controlli">${peggiore ? chip(ESITO_GIUR[peggiore]) : chip(["", "circle-dashed", "Non valutato"])}</td></tr>`;
+        <td data-etichetta="Quanto è solida">${!m ? "—" : m.imposta ? `<span class="nota">scelta politica</span>` : `<span class="robustezza" aria-hidden="true"><span style="width:${Math.round(m.robustezza * 100)}%"></span></span>${Math.round(m.robustezza * 100)}%`}</td>
+        <td data-etichetta="È in regola?">${peggiore ? chip(ESITO_GIUR[peggiore]) : chip(["", "circle-dashed", "Non valutato"])}</td></tr>`;
     }
     $("#f-corpo").innerHTML = html || `<tr><td colspan="6" class="vuoto">Nessuna proposta con questi filtri.</td></tr>`;
     $("#f-conta").textContent = `${righe.length} proposte mostrate`;
@@ -823,6 +830,11 @@
     const titoloLungo = (S.match(/^## [^—]+— (.+)$/m) || [])[1];
     let dec = null, seduta = null, deroga = null;
     for (const v of VERBALI) { const d = v.dec.find((x) => x.id === p.id); if (d) { dec = d; seduta = v; deroga = v.deroghe.find((x) => x.id === p.id); break; } }
+    // stessa proposta, due versioni: quella del programma di riferimento e quella scelta nella simulazione
+    const mRif = rif.misure[p.id];
+    const costoDec = dec && (p.varianti || []).find((y) => y.variante === dec.variante);
+    const diversa = dec && DOSE[dec.variante] != null && (!mRif || mRif.variante !== dec.variante)
+      ? `il governo ombra ha ${{ adottata: "accolto", respinta: "respinto", rinviata: "rinviato" }[dec.esito] || "esaminato"} la versione ${versione(dec.variante)}${costoDec && costoDec.costo > 0 ? ` (${euro(costoDec.costo)} l'anno)` : ""}; il programma che proponiamo ${mRif ? `usa quella ${versione(mRif.variante)} (${euro(mRif.costo)}${mRif.costo > 0 ? " l'anno" : ""})` : "non la include"}.` : "";
     const mandati = (D.governo.mandati || []).filter((x) => x.stato === "aperto" && x.compito.includes(p.id));
     const obiettivi = (D.obiettivi || []).filter((o) => o.proposta === p.id);
     const scadenze = SCADENZE.filter((s) => s.proposte.includes(p.id));
@@ -833,7 +845,7 @@
     const q4 = (D.quattro_domande || {})[p.id];
     const B = bilancio(p, m, q4, medie, peggiore, S);
     const voci = [["bilancio", "Il bilancio in breve"], ["in-breve", "In breve"], ...(q4 ? [["ragionamento", "Perché, come, chi"]] : []), ["valori", "Effetto sui valori"], ...(letturaLenti(p.id) ? [["lenti", "Scuole economiche"]] : []), ["varianti", "Versioni"], ["controlli", "Controlli"], ["obiettivi", "Obiettivi"], ["governo", "Governo ombra"], ["testo", "Testo completo"], ["fonti", "Fonti e metodo"]];
-    const esitoDec = dec ? (deroga ? ["attenzione", "git-branch", "Accolta con deroga"] : ESITO_DEC[dec.esito] || ["", "circle-dashed", dec.esito]) : null;
+    const esitoDec = dec ? (deroga ? ["attenzione", "git-branch", `${(ESITO_DEC[dec.esito] || [0, 0, dec.esito])[2]} con deroga`] : ESITO_DEC[dec.esito] || ["", "circle-dashed", dec.esito]) : null;
     const collegati = [
       ...scadenze.map((s) => `<li>${icona("landmark")}<a href="#/controlli/europa">${esc(s.atto)}</a> <span class="nota">scadenza UE ${dataBreve(s.data)}</span></li>`),
       ...mandati.map((x) => `<li>${icona("clipboard-check")}<a href="${linkSeduta(VERBALI.find((v) => v.mandati.some((y) => y.id === x.id))?.id || "")}">Mandato ${x.id}</a> <span class="nota">entro il ${dataBreve(x.scadenza)}</span></li>`),
@@ -869,9 +881,10 @@
             <h3>La soluzione</h3>
             <p class="testo-lettura">${esc(piano(soluzione)) || esc(titoloLungo || "")}</p>
             <h3>Costo e chi paga</h3>
-            <p>${m ? `<strong>${euro(m.costo)} l'anno</strong> nella variante ${esc(m.variante.toLowerCase())}` : `Costo pieno ${euro(p.costo_pieno)} l'anno; non inclusa nel programma di riferimento`} ${badge("stima", STIMA)}</p>
+            <p>${m ? `<strong>${euro(m.costo)} l'anno</strong> nella versione ${esc(versione(m.variante))}` : `Costo pieno ${euro(p.costo_pieno)} l'anno; non inclusa nel programma di riferimento`} ${badge("stima", STIMA)}</p>
             <h3>Il governo ombra</h3>
-            ${dec ? `${bannerSim("piccolo")}<p>${chip(esitoDec)} in variante ${esc(String(dec.variante).toLowerCase())} nella seduta <a href="${linkSeduta(seduta.id)}">«${esc(seduta.titolo)}»</a> (${dataBreve(seduta.data)}).</p>
+            ${dec ? `${bannerSim("piccolo")}<p>${chip(esitoDec)} in versione ${esc(versione(dec.variante))} nella seduta <a href="${linkSeduta(seduta.id)}">«${esc(seduta.titolo)}»</a> (${dataBreve(seduta.data)}).</p>
+              ${diversa ? `<p class="nota"><strong>Attenzione, sono due versioni diverse:</strong> ${diversa}</p>` : ""}
               ${deroga ? `<p class="nota">${codici(esc(piano(deroga.testo)))}</p>` : ""}
               ${mandati.length ? `<p>${mandati.map((x) => `Mandato <strong class="mono">${x.id}</strong> entro il ${dataBreve(x.scadenza)}`).join(" · ")}</p>` : ""}`
               : `<p class="nota">Non ancora all'ordine del giorno del Consiglio.</p>`}
@@ -901,7 +914,7 @@
           <section class="blocco" id="controlli" aria-labelledby="h-controlli">
             <h2 id="h-controlli">Controlli <small>fiscale, costituzionale, europeo</small></h2>
             ${giur.length ? `<div class="card" style="padding-top:4px;padding-bottom:4px">${giur.map((r) => `<details class="controllo">
-                <summary><span class="ambito">${esc(AMBITO[r.ambito] || r.ambito)}${r.tipo === "variante" ? ` · variante ${esc((r.id.split(":")[1] || "").toLowerCase())}` : ""}<small>${esc(String(r.norme).slice(0, 90))}${String(r.norme).length > 90 ? "…" : ""}</small></span>${chip(ESITO_GIUR[r.esito] || ["", "circle-dashed", r.esito])}<span class="freccia">${icona("chevron-down")}</span></summary>
+                <summary><span class="ambito">${esc(AMBITO[r.ambito] || r.ambito)}${r.tipo === "variante" ? ` · versione ${esc(versione(r.id.split(":")[1] || ""))}` : ""}<small>${esc(String(r.norme).slice(0, 90))}${String(r.norme).length > 90 ? "…" : ""}</small></span>${chip(ESITO_GIUR[r.esito] || ["", "circle-dashed", r.esito])}<span class="freccia">${icona("chevron-down")}</span></summary>
                 <div class="corpo"><p><strong>Norme:</strong> ${esc(r.norme)}</p><p>${esc(r.motivazione)}</p>${r.condizioni ? `<p><strong>Condizioni:</strong> ${esc(r.condizioni)}</p>` : ""}
                   <p>${String(r.fonti || "").split(/[\s;,]+/).filter((u) => /^https?:/.test(u)).map((u, i) => ext(u, `Fonte ${i + 1}`)).join(" · ")}</p></div></details>`).join("")}</div>`
               : `<p>${chip(["", "circle-dashed", "Non valutato"])} La verifica giuridica non è ancora disponibile.</p>`}
@@ -1002,7 +1015,6 @@
   // fondo vincolato, coperture legate, linee rosse automatiche. I conti anno per anno li fa la validazione completa.
   const MOT = D.motore || { prelievi: {}, capienze: {}, generali: [], fuori_bilancio: [], legami: {}, linee_rosse: {}, nomi_fondi: {} };
   const VLET = { PIENA: "P", ESSENZIALE: "E", PILOTA: "T", ZERO: "Z" }, LETV = { P: "PIENA", E: "ESSENZIALE", T: "PILOTA", Z: "ZERO" };
-  const NOME_V = { PIENA: "Piena", ESSENZIALE: "Essenziale", PILOTA: "Prova", ZERO: "Solo regole" };
   const PP = { nome: "", m: {}, c: new Set() };
   // codice compatto e leggibile: n=nome&m=01-P1.E,02-C2.P&c=AS01,SF06 (P piena, E essenziale, T prova, Z solo regole)
   const ppCodice = () => (PP.nome ? "n=" + encodeURIComponent(PP.nome) + "&" : "") +
@@ -1320,7 +1332,7 @@
     return `<section class="blocco"><h2>Prima e dopo le scelte del programma <small>solo imposte, utile lasciato tutto nell'impresa</small></h2>
       <div class="tabella-scorre"><table class="tabella cp-pd"><thead><tr><th>Forma d'impresa</th>${LIV.map((r) => `<th class="num">${nf(r, 0)} €</th>`).join("")}</tr></thead>
       <tbody>${RIGHE.map(([g, v, et]) => `<tr><td class="principale">${esc(et)}</td>${LIV.map((r) => cella(g, v, r)).join("")}</tr>`).join("")}</tbody></table></div>
-      <p class="nota">SNC e ditta individuale: parità con le società (${codici("01-P25")}, versione essenziale, 24% fino a 100.000 € trattenuti per socio), attiva solo insieme alla patrimoniale minima (${codici("01-P24")}). Holding: dividendi della propria società fermi e non reinvestiti oltre la franchigia di 100.000 € l'anno per famiglia (${codici("01-P19")}). Chi preleva tutto non vede cambiamenti. Calcolo: ${ext(repo + "/blob/main/analisi/chi_paga/neutralita.py", "neutralita.py")}.</p></section>`;
+      <p class="nota">SNC e ditta individuale: parità con le società (${codici("01-P25")}, versione ridotta, 24% fino a 100.000 € trattenuti per socio), attiva solo insieme alla patrimoniale minima (${codici("01-P24")}). Holding: dividendi della propria società fermi e non reinvestiti oltre la franchigia di 100.000 € l'anno per famiglia (${codici("01-P19")}). Chi preleva tutto non vede cambiamenti. Calcolo: ${ext(repo + "/blob/main/analisi/chi_paga/neutralita.py", "neutralita.py")}.</p></section>`;
   }
   function chiPaga(params) {
     if (!CP.gruppi) return `${schedeProgramma("chi-paga")}${vuoto("Analisi non ancora disponibile.")}`;
@@ -1400,7 +1412,7 @@
     return `<section class="card blocco"><h2>Quanto resta alla famiglia <small>${esc(txCitta(c))}, regole 2026</small></h2>
       <p>${esc(F.intro || "")}</p>
       <div class="tx-filtri">${txSceltaCitta(c, false)}</div>
-      <div class="segmenti" role="group" aria-label="Tipo di famiglia">${TX_GRUPPI.map((x) => `<a class="btn s ${x === g ? "primario" : ""}" href="${txLink({ v: "famiglie", f: x[0] })}" ${x === g ? 'aria-current="true"' : ""}>${esc(x[1])}</a>`).join("")}</div>
+      <div class="segmenti" role="group" aria-label="Tipo di famiglia">${TX_GRUPPI.map((x) => `<a class="btn s ${x === g ? "primario" : ""}" href="${txLink({ v: "famiglie", f: x[0] })}" ${x === g ? 'aria-current="page"' : ""}>${esc(x[1])}</a>`).join("")}</div>
       <div class="tabella-scorre"><table class="tabella"><thead><tr><th>Famiglia</th><th class="num">Lordo</th><th class="num">Imposte e contributi</th><th class="num">Assegno unico</th><th class="num">Casa e auto</th><th class="num">Resta</th></tr></thead>
       <tbody>${sel.map((r) => { const ic = r.contributi + r.irpef + r.addizionale_regionale + r.addizionale_comunale - r.bonus_lavoro, loc = r.tari_stimata + r.imposta_rc_auto; return `<tr><td class="principale">${esc(r.famiglia.replace(/^(Persona sola|Genitore solo|Coppia, un solo reddito|Coppia, due redditi),?\s*/, "") || "senza figli")}<br><span class="nota">redditi ${esc(r.redditi)} €</span></td>
         <td class="num" data-etichetta="Lordo">${txEur(r.lordo)}</td><td class="num" data-etichetta="Imposte e contributi">−${txEur(ic)}</td><td class="num" data-etichetta="Assegno unico">${r.assegno_unico ? "+" + txEur(r.assegno_unico) : "—"}<br><span class="nota">ISEE ${nf(r.isee_stimato, 0)}</span></td><td class="num" data-etichetta="Casa e auto">−${txEur(loc)}<br><span class="nota">TARI ${txEur(r.tari_stimata)}${r.imposta_rc_auto ? ", RC auto " + txEur(r.imposta_rc_auto) : ""}</span></td>
@@ -2188,7 +2200,7 @@
   const ORIZZ = ["breve", "medio", "lungo"];
   function simulatore() {
     return `${schedeProgramma("valori")}
-      <p class="risposta">Il programma non sceglie un unico peso tra i valori: qui puoi provare il tuo. La classifica si ricalcola con i punteggi dei tre valutatori AI. Le proposte del nucleo robusto restano in alto con <em>qualunque</em> combinazione.</p>
+      <p class="risposta">Il programma non sceglie un unico peso tra i valori: qui puoi provare il tuo. La classifica si ricalcola con i punteggi dei tre valutatori AI. Le proposte che «convengono quasi sempre» restano in alto con quasi ogni combinazione.</p>
       <div class="simulatore">
         <div class="card">
           <h2 style="font-size:20px">In tre passi</h2>
@@ -2269,7 +2281,7 @@
     const P = S.programma || {};
     const costo = (ids) => ids.reduce((a, id) => a + ((sc.misure[id] || {}).costo || 0), 0);
     const cop = D.coperture.filter((c) => sc.coperture.includes(c.misura_id) && c.gettito_min > 0).sort((a, b) => (b.gettito_min || 0) - (a.gettito_min || 0));
-    const dose = (m) => !m ? misuratore(null) : m.variante === "ZERO" ? `<span class="chip">${icona("scroll-text")}Solo regole, costo zero</span>` : misuratore(m.variante) + `<span class="nota">${euro(m.costo)}</span>`;
+    const dose = (m) => !m ? misuratore(null) : m.variante === "ZERO" && !(m.costo > 0) ? `<span class="chip">${icona("scroll-text")}Solo regole, costo zero</span>` : misuratore(m.variante) + `<span class="nota">${euro(m.costo)}</span>`;
     const misura = (id) => { const p = proposta(id), m = sc.misure[id]; if (!p) return ""; return `<li class="${m ? "" : "fuori"}"><a href="${linkP(id)}" title="${esc(id)}">${esc(tit(p.titolo))}</a><span class="q-dose">${dose(m)}</span></li>`; };
     const missione = (m) => {
       const dentro = m.proposte.filter((id) => sc.misure[id]).sort((a, b) => sc.misure[b].costo - sc.misure[a].costo);
@@ -2407,7 +2419,7 @@
     const cal = (rif.calendario || {}).pieno_dal || {};
     const cop = Object.fromEntries((D.coperture || []).map((c) => [c.misura_id, c]));
     const attive = new Set(rif.coperture || []);
-    const LIV = { PIENA: "versione piena", ESSENZIALE: "versione essenziale", PILOTA: "solo sperimentazione", ZERO: "solo regole, a costo zero" };
+    const LIV = { PIENA: "versione completa", ESSENZIALE: "versione ridotta", PILOTA: "versione di prova", ZERO: "versione minima" };
     const scheda = (p) => `<a class="card profilo ${sel && sel.id === p.id ? "attivo" : ""}" href="#/programma/per-me?profilo=${encodeURIComponent(p.id)}" ${sel && sel.id === p.id ? 'aria-current="true"' : ""}><p class="etichetta">${icona(p.icona || "user")}${esc(p.titolo)}</p><p class="nota">${esc(p.in_breve || "")}</p></a>`;
     const voceG = (g) => {
       const pr = proposta(g.proposta) || {};
@@ -2595,15 +2607,35 @@
       <p class="nota">${cap.length - (primo ? 1 : 0)} capitoli: aprili uno alla volta.</p>
       ${cap.filter((c) => c !== primo).map((c) => `<details class="richiudibile capitolo"><summary>${esc(c[0])}<span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo md documento">${md(c[1])}</div></details>`).join("")}`;
   }
+  // Inizio semplice delle pagine lunghe: poche frasi per chi legge per la prima volta, poi il testo completo
+  const inParole = (punti, dopo = "") => `<section class="card parole-semplici" aria-labelledby="t-parole"><h2 id="t-parole">${icona("message-circle")}In parole semplici</h2><ul class="elenco-punti">${punti.filter(Boolean).map((x) => `<li>${x}</li>`).join("")}</ul>${dopo ? `<p class="nota">${dopo}</p>` : ""}</section>`;
+  const testoCompleto = (corpo, titolo = "Il testo completo, con i dettagli tecnici") => `<details class="richiudibile sezione"><summary>${icona("scroll-text")}${titolo}<span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo">${corpo}</div></details>`;
   function equita() {
     return `${schedeProgramma("equita")}
-      ${documentoACapitoli(D.documenti.equita || "*Capitolo non ancora disponibile.*", "In breve")}
+      ${inParole([
+        "<strong>Equità</strong> vuol dire che costi e vantaggi sono divisi in modo giusto. Per ogni proposta chiediamo: chi ci guadagna e chi ci perde?",
+        "In Italia le differenze più grandi sono tra i territori, tra chi ha un lavoro stabile e chi no, tra famiglie italiane e straniere, tra persone con e senza disabilità.",
+        "Il programma interviene su quasi tutte queste differenze, ma spesso con misure ridotte o di prova.",
+        "Non tutto è giusto come vorremmo: una parte dei soldi viene da tasse che pesano di più su chi ha meno, come quelle su tabacco e bevande zuccherate. Lo diciamo apertamente.",
+        "Manca ancora un calcolo per fasce di reddito: senza, nessun giudizio è definitivo.",
+      ], `Vuoi sapere che cosa cambia per te? Guarda <a href="#/programma/per-me">Che cosa cambia per me</a>.`)}
+      ${testoCompleto(documentoACapitoli(D.documenti.equita || "*Capitolo non ancora disponibile.*", "In breve"))}
       <div class="azioni" style="margin-top:24px"><a class="btn primario" href="#/programma/una-pagina">Il programma in una pagina ${icona("arrow-right")}</a>${azioniCondividi()}</div>`;
   }
 
   function sintesi() {
     return `${schedeProgramma("sintesi")}
-      <div class="md documento">${md((D.documenti.sintesi || "*Sintesi non ancora disponibile.*").replace(/^# .*\n/, ""))}</div>
+      ${inParole([
+        `<strong>Che cosa proponiamo:</strong> ${Object.keys(rif.misure).length} misure su ${D.proposte.length} proposte studiate, dalla scuola alla sanità, dalle tasse alla giustizia.`,
+        `<strong>Quanto costa:</strong> circa ${nf(rif.spesa, 0)} miliardi di euro l'anno, ${rif.deficit > 0 ? "in parte a debito" : "senza fare nuovo debito"}. È una nostra stima.`,
+        `<strong>Chi paga:</strong> in parte fondi europei già assegnati, in parte tagli di spesa e tasse o sconti fiscali che cambiano. <a href="#/programma/coperture">Come si paga</a>.`,
+        `<strong>Chi decide:</strong> l'intelligenza artificiale propone e controlla. Le persone decidono.`,
+      ])}
+      <section class="sezione"><div class="sezione-testa"><h2>Un esempio per ogni tema</h2><a href="#/programma">Tutte le proposte</a></div>
+        <ul class="elenco-punti">${[["01-P1", "Conti", "ogni legge importante deve dire chi paga e quando"], ["01-P7", "Tasse", "chi ha solo redditi già noti allo Stato riceve il conto fatto e lo controlla"], ["02-C2", "Famiglie", "più posti al nido e un congedo più lungo per i padri"],
+          ["06-C3", "Salute", "più Case della Comunità, cioè ambulatori vicini a casa"], ["03-P4", "Territorio", "un fondo fisso per prevenire frane e alluvioni, prima dell'emergenza"], ["09-C2", "Uffici pubblici", "lo Stato non ti chiede due volte gli stessi documenti"],
+          ["07-C4", "Legalità", "i beni tolti alla criminalità tornano alla comunità"], ["08-P1", "Istituzioni", "regole chiare su come lo Stato usa l'AI per decidere"]].filter(([id]) => rif.misure[id] && proposta(id)).map(([id, t, x]) => `<li><strong>${t}:</strong> <a href="${linkP(id)}">${x}</a> <span class="nota">(versione ${versione(rif.misure[id].variante)})</span></li>`).join("")}</ul></section>
+      ${testoCompleto(documentoACapitoli(D.documenti.sintesi || "*Sintesi non ancora disponibile.*", "In una frase"))}
       <div class="azioni" style="margin-top:24px"><a class="btn primario" href="#/programma">Tutte le ${D.proposte.length} proposte ${icona("arrow-right")}</a>${azioniCondividi()}</div>`;
   }
 
@@ -2611,14 +2643,25 @@
     const doc = params.get("doc") === "partiti" ? "partiti" : "confronto";
     return `${schedeProgramma("confronti")}
       <div class="segmenti" role="group" aria-label="Confronto"><a class="btn s ${doc === "confronto" ? "primario" : ""}" href="#/programma/confronti">Altri Paesi</a><a class="btn s ${doc === "partiti" ? "primario" : ""}" href="#/programma/confronti?doc=partiti">Governo e partiti</a></div>
-      <div class="md documento" style="margin-top:24px">${md(D.documenti[doc] || "*Documento non ancora disponibile.*")}</div>`;
+      <div style="margin-top:24px">${doc === "partiti" ? inParole([
+        "Abbiamo messo accanto le nostre proposte, quello che ha fatto il governo e i programmi dei partiti, con lo stesso schema per tutti.",
+        "Siamo d'accordo su alcuni punti e in disaccordo su altri con tutti, di ogni parte.",
+        "Quasi sempre l'obiettivo è simile ma la strada è diversa.",
+        "I numeri delle tabelle <strong>non</strong> dicono a quale partito siamo più vicini: dipendono da quante misure abbiamo trovato per ciascuno.",
+      ]) : inParole([
+        "Per ognuno dei nove temi abbiamo scelto un dato ufficiale e guardato quali Paesi europei hanno i risultati migliori.",
+        "L'Italia è ultima o quasi per persone che lavorano, giovani con la laurea e servizi pubblici online.",
+        "I Paesi migliori fanno poche cose, ma le tengono ferme per molti anni.",
+        "Non tutto si può copiare: si possono cambiare le leggi, non la storia o la grandezza di un Paese.",
+      ])}
+      ${testoCompleto(documentoACapitoli(D.documenti[doc] || "*Documento non ancora disponibile.*", doc === "partiti" ? "" : "Quadro di sintesi"), "Il confronto completo, con dati e fonti")}</div>`;
   }
 
   // ---------- Governo ----------
   const nomeRuolo = (a) => { const e = (D.governo.esperti || {}); return a === "capo" ? "Capo di governo" : a === "opposizione" ? "Opposizione leale" : a.startsWith("esperto_") ? (e[a.slice(8)] || a.slice(8)) : a.startsWith("ministro_") ? "Ministro · " + (D.aree[a.slice(9)] || a.slice(9)) : a; };
   const linkConsiglio = () => `${repo}/issues/new?template=consiglio.yml`;
   const linkTavolo = () => `${repo}/issues/new?template=tavolo.yml`;
-  const linkRiesame = (seduta, titolo) => `${repo}/new/main/governo/richieste?filename=${encodeURIComponent(OGGI + "-riesame-" + seduta + ".md")}&value=${encodeURIComponent(`# Riesame: ${titolo}\n\nRiesame della seduta: ${seduta}\n\nMotivi del riesame:\n- verifica dello stato dell'arte richiesta da un membro del progetto\n`)}`;
+  const linkRiesame = (seduta, titolo) => `${repo}/new/main/governo/richieste?filename=${encodeURIComponent(OGGI + "-riesame-" + seduta + ".md")}&value=${encodeURIComponent(`# Riesame: ${senzaRiesame(String(titolo).replace(/^(\S+ esame|Esame numero \d+): /, ""))}\n\nRiesame della seduta: ${seduta}\n\nMotivi del riesame:\n- verifica dello stato dell'arte richiesta da un membro del progetto\n`)}`;
   const schedeGoverno = (k) => `${bannerSim("fisso")}${schede([["sedute", "Sedute", "#/governo", VERBALI.length], ["decisioni", "Esiti ancora validi", "#/governo/decisioni"], ["mandati", "Mandati", "#/governo/mandati", (D.governo.mandati || []).filter((m) => m.stato === "aperto").length], ["credibilita", "Credibilità", "#/governo/credibilita"], ["regolamento", "Chi siede e regole", "#/governo/regolamento"]], k, "Governo ombra")}`;
 
   function governo() {
@@ -2634,7 +2677,7 @@
     return `${schedeGoverno("decisioni")}
       <p class="risposta">Ogni giorno il sistema riverifica, con un controllo ripetibile, se gli esiti della simulazione ancora validi reggono sui dati di oggi. Se una non regge, il riesame si mette in coda da solo.</p>
       ${V.length ? `<div class="griglia">${V.map((v) => `<div class="card"><div class="chips">${v.esito === "confermata" ? chip(["favorevole", "circle-check", "Confermata"]) : chip(["attenzione", "refresh-ccw", "Da riesaminare"])}${v.riesame_accodato ? chip(["", "clock", "Riesame in coda"]) : ""}</div>
-          <h2 style="font-size:20px;margin-top:8px"><a href="${linkSeduta(v.seduta)}">${esc(v.titolo)}</a></h2>
+          <h2 style="font-size:20px;margin-top:8px"><a href="${linkSeduta(v.seduta)}">${esc(titoloSeduta(v.seduta, v.titolo))}</a></h2>
           <p class="nota">Seduta ${del_(v.seduta)} · verificata il ${dataBreve(v.verificata)} · ${v.eta_giorni} giorni</p>
           ${[...(v.motivi || []), ...(v.note || [])].map((x) => `<p>${esc(x)}</p>`).join("")}
           <a class="btn s" href="${esc(linkRiesame(v.seduta, v.titolo))}" target="_blank" rel="noopener">${icona("refresh-ccw")}Chiedi un riesame<span class="vh"> (membri del progetto, si apre in una nuova scheda)</span></a></div>`).join("")}</div>` : vuoto("Nessuna verifica ancora.")}`;
@@ -2642,10 +2685,12 @@
   function mandatiVista() {
     const M = (D.governo.mandati || []).slice().sort((a, b) => a.scadenza.localeCompare(b.scadenza));
     const aperti = M.filter((m) => m.stato === "aperto"), chiusi = M.filter((m) => m.stato !== "aperto");
-    const riga = (m) => { const t = traGiorni(m.scadenza); return `<li><div class="chips"><b>${esc(m.id)}</b>${m.stato === "aperto" ? (t < 0 ? chip(["alto", "triangle-alert", `Scaduto da ${-t} giorni`]) : chip(["", "calendar", `Entro il ${dataBreve(m.scadenza)}`])) : chip(["favorevole", "circle-check", `Chiuso ${m.chiuso_il ? "il " + dataBreve(m.chiuso_il) : ""}`])}<span class="nota">Ministro · ${esc(D.aree[m.area] || m.area)} · seduta ${del_(m.seduta)}</span></div><p style="margin:6px 0 0">${codici(esc(m.compito))}</p></li>`; };
+    const riga = (m) => { const t = traGiorni(m.scadenza); return `<li><div class="chips"><b>${esc(m.id)}</b>${m.stato === "aperto" ? (t < 0 ? chip(["alto", "triangle-alert", `Scaduto da ${-t} giorni`]) : chip(["", "calendar", `Entro il ${dataBreve(m.scadenza)}`])) : chip(["favorevole", "circle-check", `Chiuso ${m.chiuso_il ? "il " + dataBreve(m.chiuso_il) : ""}`])}<span class="nota">Ministro · ${esc(D.aree[m.area] || m.area)} · seduta ${del_(m.seduta)}</span></div><p style="margin:6px 0 0">${codici(breveEResto(m.compito, 170))}</p></li>`; };
+    const vicini = aperti.filter((m) => traGiorni(m.scadenza) <= 30), perMin = Object.entries(D.aree).map(([k, n]) => [n, aperti.filter((m) => m.area === k)]).filter((x) => x[1].length);
     return `${schedeGoverno("mandati")}
-      <p class="risposta">I mandati sono compiti con una scadenza affidati ai ministri. ${aperti.length} sono aperti.</p>
-      <ul class="mandati">${aperti.map(riga).join("") || "<li>Nessun mandato aperto.</li>"}</ul>
+      <p class="risposta">Un mandato è un compito da finire entro una data. Li riceve ogni ministro del governo ombra, che è una simulazione. ${aperti.length} sono ancora aperti, ${vicini.length} scadono entro 30 giorni o sono già scaduti.</p>
+      <p class="nota">I testi sono scritti dagli agenti AI in linguaggio tecnico: servono a controllare che il lavoro sia fatto davvero. Scegli un ministero per leggerli.</p>
+      ${perMin.map(([n, l]) => `<details class="richiudibile"><summary>${esc(n)} <span class="conta">${l.length}</span><span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo"><ul class="mandati">${l.map(riga).join("")}</ul></div></details>`).join("") || "<p>Nessun mandato aperto.</p>"}
       ${chiusi.length ? `<details class="richiudibile"><summary>Mandati chiusi <span class="conta">${chiusi.length}</span><span class="freccia">${icona("chevron-down")}</span></summary><div class="corpo"><ul class="mandati">${chiusi.map(riga).join("")}</ul></div></details>` : ""}`;
   }
   function credibilita() {
@@ -2757,7 +2802,19 @@
 
   // ---------- Dati ----------
   const GRUPPI = [["Prezzi e conti pubblici", ["inflazione", "debito_trimestrale", "debito_annuo", "deficit_annuo", "interessi", "spread", "rendimento_btp"]], ["Lavoro e giovani", ["disoccupazione", "disoccupazione_giovani", "neet"]], ["Crescita", ["pil_trimestrale", "produzione_industriale", "fiducia_consumatori"]], ["Società", ["fecondita"]]];
-  const schedeDati = (k) => `${schede([["indicatori", "Indicatori", "#/dati", (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", (D.obiettivi || []).length], ["diario", "Diario quotidiano", "#/dati/diario"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"], ["voti", "Voti alla Camera", "#/dati/voti"], ["promesse", "Promesse e voti", "#/dati/promesse"], ["mantenute", "Promesse mantenute?", "#/dati/mantenute"], ["comune", "Il tuo Comune", "#/dati/comune"], ["infrastrutture", "Infrastrutture", "#/dati/infrastrutture"], ["pnrr", "PNRR", "#/dati/pnrr"], ["scenari", "Scenari 2027", "#/dati/scenari"], ["storia", "50 anni di scelte", "#/dati/storia"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["controllo", "Doppio controllo", "#/dati/controllo"], ["fonti", "Stato delle fonti", "#/dati/fonti", ((D.fonti || {}).serie || []).length]], k, "Dati")}`;
+  // Dati: quattro gruppi al posto di 17 schede in fila; sotto, le pagine del gruppo aperto
+  const GRUPPI_DATI = [
+    ["Oggi", [["indicatori", "Indicatori", "#/dati", () => (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", () => ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", () => (D.obiettivi || []).length], ["scenari", "Scenari 2027", "#/dati/scenari"], ["diario", "Diario quotidiano", "#/dati/diario"]]],
+    ["Governi e promesse", [["mantenute", "Promesse mantenute?", "#/dati/mantenute"], ["promesse", "Promesse e voti", "#/dati/promesse"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["voti", "Voti alla Camera", "#/dati/voti"], ["storia", "50 anni di scelte", "#/dati/storia"]]],
+    ["Temi e luoghi", [["comune", "Il tuo Comune", "#/dati/comune"], ["infrastrutture", "Infrastrutture", "#/dati/infrastrutture"], ["pnrr", "PNRR", "#/dati/pnrr"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"]]],
+    ["Fonti", [["fonti", "Stato delle fonti", "#/dati/fonti", () => ((D.fonti || {}).serie || []).length], ["controllo", "Doppio controllo", "#/dati/controllo"]]],
+  ];
+  const schedeDati = (k) => {
+    const g = GRUPPI_DATI.find((x) => x[1].some((v) => v[0] === k)) || GRUPPI_DATI[0], v = g[1].find((x) => x[0] === k) || g[1][0];
+    return `<p class="etichetta sez-etichetta">Dati · ${esc(g[0])}</p><h1>${esc(v[1])}</h1>
+      <nav class="schede a-capo" aria-label="Gruppi di dati">${GRUPPI_DATI.map((x) => `<a href="${x[1][0][2]}" ${x === g ? 'aria-current="page"' : ""}>${esc(x[0])}</a>`).join("")}</nav>
+      <nav class="sottoschede" aria-label="${esc(g[0])}">${g[1].map((x) => `<a href="${x[2]}" ${x === v ? 'aria-current="page"' : ""}>${esc(x[1])}${x[3] ? ` <span class="conta">${x[3]()}</span>` : ""}</a>`).join("")}</nav>`;
+  };
   function datiVista() {
     const ok = (D.indicatori || []).filter((i) => i.stato === "ok");
     const salgono = ALLERTE.map((r) => nomeInd(r.ind).split(" (")[0].toLowerCase()).filter((x, i, a) => x && a.indexOf(x) === i);
@@ -2918,7 +2975,7 @@
     return `${schedeControlli("costituzione")}
       ${AVVERTENZA_COST}
       ${(C.screening || []).map((s) => { const e = (C.esami || []).find((x) => x.id.startsWith(s.id + "_")); return `<section class="sezione card"><p class="etichetta">Leggi e manovre</p><h2>${esc(e ? NOMI_ESAMI[e.id] || e.id : s.id)}</h2>
-        <p class="nota">Screening automatico di ${s.articoli} articoli; l'esame approfondito ne verifica i segnali con la giurisprudenza.</p>${barraRischio(s)}
+        <p class="nota">Un primo controllo automatico ha letto ${s.articoli} articoli e segnalato quelli da guardare meglio. L'esame approfondito li confronta con le decisioni della Corte costituzionale.</p>${barraRischio(s)}
         ${e ? `<p style="margin-top:12px"><a class="btn" href="#/controlli/costituzione/${esc(e.id)}">Leggi l'esame approfondito ${icona("arrow-right")}</a></p>` : ""}</section>`; }).join("")}
       <section class="sezione"><div class="sezione-testa"><h2>Le proposte di GovernAI</h2></div>
         <p>Controllo costituzionale delle ${cos.length} proposte del programma:</p>
@@ -2937,12 +2994,16 @@
     const pdeChip = /sospes/i.test(pde) ? chip(["attenzione", "circle-pause", "Sospesa"]) : /chius|abrogat/i.test(pde) ? chip(["favorevole", "circle-check", "Chiusa"]) : chip(["alto", "triangle-alert", "In corso"]);
     const tab = sotto || "scadenze";
     const testa = `${schedeControlli("europa")}
-      <p class="risposta">Nei prossimi 60 giorni scadono ${entro60.length} obblighi di recepimento. Infrazioni aperte: ${tot.infrazioni_aperte ?? inf.length}. Procedura per disavanzo eccessivo: ${esc(pde.replace(/^procedura per disavanzo eccessivo\s*/i, "") || "—")}.</p>
+      ${inParole([
+        `<strong>Le leggi europee da applicare.</strong> L'Unione europea approva le direttive e ogni Paese ha una data entro cui trasformarle in leggi proprie. Per l'Italia ${entro60.length === 1 ? "ne scade una" : `ne scadono ${entro60.length}`} nei prossimi 60 giorni.`,
+        `<strong>Quando un Paese non rispetta le regole.</strong> La Commissione europea apre una «procedura di infrazione», che può finire con una multa. L'Italia ne ha ${tot.infrazioni_aperte ?? inf.length} aperte.`,
+        `<strong>Quando un Paese spende troppo in deficit.</strong> Si apre una procedura per disavanzo eccessivo. Quella dell'Italia oggi è ${/sospes/i.test(pde) ? "sospesa" : /chius|abrogat/i.test(pde) ? "chiusa" : "in corso"}.`,
+      ])}
       <div class="griglia g2 g4-d">
-        <div class="card kpi"><p class="etichetta">In scadenza entro 60 giorni</p><p class="numero">${entro60.length}</p><p class="nota">${entro60.filter((s) => /nessuna misura/.test(s.stato)).length} senza misure italiane notificate</p></div>
-        <div class="card kpi"><p class="etichetta">Già scadute</p><p class="numero">${scadute.length}</p><p class="nota">${scadute.filter((s) => /completezza non verificata/.test(s.stato)).length} con completezza da verificare</p></div>
+        <div class="card kpi"><p class="etichetta">In scadenza entro 60 giorni</p><p class="numero">${entro60.length}</p><p class="nota">${entro60.filter((s) => /nessuna misura/.test(s.stato)).length} per cui l'Italia non ha ancora comunicato una legge</p></div>
+        <div class="card kpi"><p class="etichetta">Già scadute</p><p class="numero">${scadute.length}</p><p class="nota">${scadute.filter((s) => /completezza non verificata/.test(s.stato)).length} in cui non sappiamo se l'Italia ha applicato tutto</p></div>
         <div class="card kpi"><p class="etichetta">Infrazioni aperte</p><p class="numero">${tot.infrazioni_aperte ?? inf.length}</p><p class="nota">${sentenza} arrivate a sentenza</p></div>
-        <div class="card kpi"><p class="etichetta">Disavanzo eccessivo</p><p style="margin:8px 0">${pdeChip}</p><p class="nota">${esc(pde)}</p></div>
+        <div class="card kpi"><p class="etichetta">Troppo deficit</p><p style="margin:8px 0">${pdeChip}</p><p class="nota">${esc(pde)}</p></div>
       </div>
       <nav class="schede" aria-label="Sezioni Europa" style="margin-top:24px">${[["scadenze", "Scadenze", tot.scadenze], ["infrazioni", "Infrazioni", inf.length], ["semestre", "Semestre europeo"]].map(([k, t, c]) => `<a href="#/controlli/europa${k === "scadenze" ? "" : "/" + k}" ${k === tab ? 'aria-current="page"' : ""}>${t}${c != null ? ` <span class="conta">${c}</span>` : ""}</a>`).join("")}</nav>`;
     const fonti = `<p class="nota sezione">Fonti: EUR-Lex e CELLAR (Ufficio delle pubblicazioni dell'UE), EUR-Infra (Dipartimento per le politiche europee), Commissione europea. Aggiornato ${del_(st.aggiornato || OGGI)}; ${tot.novita_30g ?? 0} atti europei nuovi negli ultimi 30 giorni.</p>`;
@@ -2965,7 +3026,7 @@
     FUTURE.filter((s) => !pr || s.pr === pr).forEach((s) => { const k = s.data.slice(0, 7); (perMese[k] = perMese[k] || []).push(s); });
     return `${testa}
       <section><div class="sezione-testa"><h2>Prossimi 90 giorni</h2></div>
-        <ol class="linea-tempo">${prossimi90.map((s) => `<li class="${esc(s.pr)}"><time datetime="${s.data}">${dataBreve(s.data)}</time>${esc(s.atto)}<br><span class="nota">${esc(s.breve.slice(0, 60))}${s.breve.length > 60 ? "…" : ""}</span></li>`).join("") || "<li>Nessuna scadenza.</li>"}</ol></section>
+        <ol class="linea-tempo">${prossimi90.map((s) => `<li class="${esc(s.pr)}"><time datetime="${s.data}">${dataBreve(s.data)}</time>${esc(s.breve)}<br><span class="nota">${esc(s.atto)}</span></li>`).join("") || "<li>Nessuna scadenza.</li>"}</ol></section>
       <section class="sezione"><div class="sezione-testa"><h2>Obblighi in arrivo</h2></div>
         <div class="segmenti" role="group" aria-label="Priorità">${[["", "Tutte"], ["critica", "Critica"], ["alta", "Alta"], ["media", "Media"]].map(([k, t]) => `<a class="btn s ${k === pr ? "primario" : ""}" href="#/controlli/europa${k ? "?priorita=" + k : ""}">${t}</a>`).join("")}</div>
         ${Object.entries(perMese).map(([k, l]) => `<h3 class="etichetta" style="margin-top:24px">${MESI_LUNGHI[+k.slice(5) - 1]} ${k.slice(0, 4)}</h3><div class="card" style="padding-top:4px;padding-bottom:4px"><ul class="scadenze">${l.map(rigaScadenza).join("")}</ul></div>`).join("") || vuoto("Nessun obbligo con questa priorità.")}
@@ -2977,7 +3038,8 @@
     const g = D.integrita || { anelli: 0, errori: [], ultimi: [] };
     const ok = !g.errori.length;
     return `${schedeControlli("integrita")}
-      <p class="risposta">Ogni esecuzione aggiunge un anello a una catena di impronte crittografiche (SHA-256). Le impronte coprono regole, dati in ingresso e risultati, e ogni anello contiene l'impronta del precedente: cambiare di nascosto qualcosa nel passato spezza la catena.</p>
+      <p class="risposta">Questa pagina serve a dimostrare che nessuno cambia di nascosto dati, regole o decisioni già pubblicati. Se qualcuno lo facesse, qui comparirebbe un problema.</p>
+      <p class="nota">Come funziona: ogni esecuzione aggiunge un anello a una catena di impronte crittografiche (SHA-256). Le impronte coprono regole, dati in ingresso e risultati, e ogni anello contiene l'impronta del precedente: cambiare di nascosto qualcosa nel passato spezza la catena.</p>
       <div class="griglia g2 g4-d">
         <div class="card kpi"><p class="etichetta">Stato della catena</p><p style="margin:8px 0">${ok ? chip(["favorevole", "circle-check", "Integra"]) : chip(["critico", "octagon-x", "Problemi"])}</p><p class="nota">${ok ? "nessuna manomissione rilevata" : esc(g.errori.join("; "))}</p></div>
         <div class="card kpi"><p class="etichetta">Anelli registrati</p><p class="numero">${g.anelli}</p></div>
@@ -3022,7 +3084,7 @@
       <div class="segmenti" role="group" aria-label="Documento">${Object.entries(DOCUMENTI).map(([id, t]) => `<a class="btn s ${id === k ? "primario" : ""}" href="#/metodo/documenti/${id}" ${id === k ? 'aria-current="page"' : ""}>${esc(t)}</a>`).join("")}</div>
       <div class="md documento sezione">${md(D.documenti[k] || "*Documento non ancora disponibile.*")}</div>`;
   }
-  const GLOSSARIO = [["A.C.", "Atto della Camera: numero con cui la Camera dei deputati identifica un progetto di legge."], ["Accisa", "Imposta su alcuni prodotti, come carburanti, energia, alcolici e tabacchi, calcolata sulla quantità venduta."], ["AI", "Intelligenza artificiale."], ["APE sociale", "Anticipo pensionistico: un assegno pagato dallo Stato a chi, in alcune condizioni difficili, lascia il lavoro prima dell'età della pensione."], ["ARERA", "Autorità di regolazione per energia reti e ambiente: fissa regole e tariffe per luce, gas, acqua e rifiuti."], ["Brier (punteggio di)", "Misura la qualità delle previsioni: 0 è perfetta, 0,25 come tirare a caso, 1 sempre sbagliata."], ["Catena di integrità", "Registro di impronte crittografiche: ogni anello contiene l'impronta del precedente, così una modifica nascosta si vede."], ["CELEX", "Codice che identifica un atto nella banca dati del diritto europeo EUR-Lex."], ["Clausola nazionale", "Regola europea che permette a uno Stato di spendere di più per la difesa senza violare il percorso di spesa concordato con l'UE."], ["Copertura", "Il modo in cui si paga una misura: un'entrata nuova o un taglio di spesa, indicato prima di spendere."], ["Decreto-legge (DL)", "Atto con forza di legge che il Governo adotta in casi di urgenza. Vale subito, ma perde effetto se il Parlamento non lo converte in legge entro 60 giorni."], ["Decreto legislativo (d.lgs.)", "Atto del Governo con forza di legge, adottato su delega del Parlamento ed entro i limiti fissati dalla legge di delega."], ["Deroga", "Decisione del capo di governo che si discosta dall'esito del motore, sempre dichiarata e motivata."], ["Detrazione", "Somma che si toglie dall'imposta da pagare, per esempio una parte delle spese sanitarie."], ["Disegno di legge (DDL)", "Proposta di legge presentata alle Camere, per esempio dal Governo. Diventa legge solo se Camera e Senato la approvano."], ["DPB", "Documento programmatico di bilancio: il testo che ogni autunno il Governo manda alla Commissione europea con i conti dell'anno successivo."], ["DPFP", "Documento programmatico di finanza pubblica: il documento con cui il Governo presenta il quadro dei conti pubblici e gli obiettivi dei prossimi anni."], ["Governo ombra", "Simulazione di un Consiglio dei ministri fatto di agenti AI con ruoli distinti. Le decisioni non sono in vigore."], ["HICP", "Indice armonizzato dei prezzi al consumo, misura europea dell'inflazione."], ["INPS", "Istituto nazionale della previdenza sociale: paga le pensioni e molte prestazioni sociali."], ["IRAP", "Imposta regionale sulle attività produttive: la pagano le imprese sul valore della produzione."], ["IRES", "Imposta sul reddito delle società."], ["IRPEF", "Imposta sul reddito delle persone fisiche: la principale imposta su stipendi, pensioni e altri redditi delle persone."], ["ISEE", "Indicatore della situazione economica equivalente: misura reddito e patrimonio della famiglia e decide l'accesso a molti aiuti."], ["ISTAT", "Istituto nazionale di statistica."], ["IVA", "Imposta sul valore aggiunto: si paga su beni e servizi acquistati."], ["LEP", "Livelli essenziali delle prestazioni: i servizi minimi che lo Stato deve garantire allo stesso modo in tutto il Paese."], ["Linea rossa", "Limite della Carta che nessuna proposta può superare: se lo supera, è esclusa automaticamente."], ["Mandato", "Compito con scadenza affidato a un ministro dal Consiglio."], ["MEF", "Ministero dell'economia e delle finanze."], ["NEET", "Giovani che non lavorano, non studiano e non seguono una formazione."], ["Nucleo robusto", "Proposte che restano nella prima metà della classifica con quasi ogni combinazione di pesi tra i valori."], ["Opposizione leale", "Ruolo che cerca il punto debole di ogni decisione, con prove; il capo di governo deve rispondere per iscritto."], ["Payback", "Restituzione che le imprese di farmaci e dispositivi medici versano alle Regioni quando la spesa pubblica supera il tetto fissato."], ["PIL", "Prodotto interno lordo."], ["PNRR", "Piano nazionale di ripresa e resilienza: il piano di investimenti e riforme finanziato dall'Unione europea dopo la pandemia."], ["Relazione tecnica", "Documento che accompagna una legge e ne stima costi ed effetti sui conti pubblici; la verifica la Ragioneria generale dello Stato."], ["RGS", "Ragioneria generale dello Stato."], ["Spread", "Differenza di rendimento tra titoli di Stato italiani e tedeschi a 10 anni, in punti base."], ["Stima GovernAI", "Cifra calcolata dal modello, non certificata dalla Ragioneria."], ["TFUE", "Trattato sul funzionamento dell'Unione europea: contiene, tra l'altro, le regole sugli aiuti di Stato (artt. 107-108)."], ["TPL", "Trasporto pubblico locale: autobus, tram, metropolitane e treni regionali."], ["UE", "Unione europea."], ["UPB", "Ufficio parlamentare di bilancio."], ["Variante", "La dose di una misura: Piena, Essenziale, Pilota o Zero."], ["ZES", "Zona economica speciale: area con agevolazioni per chi investe. Oggi c'è una ZES unica per il Mezzogiorno."]];
+  const GLOSSARIO = [["A.C.", "Atto della Camera: numero con cui la Camera dei deputati identifica un progetto di legge."], ["Accisa", "Imposta su alcuni prodotti, come carburanti, energia, alcolici e tabacchi, calcolata sulla quantità venduta."], ["AI", "Intelligenza artificiale."], ["APE sociale", "Anticipo pensionistico: un assegno pagato dallo Stato a chi, in alcune condizioni difficili, lascia il lavoro prima dell'età della pensione."], ["ARERA", "Autorità di regolazione per energia reti e ambiente: fissa regole e tariffe per luce, gas, acqua e rifiuti."], ["Brier (punteggio di)", "Misura la qualità delle previsioni: 0 è perfetta, 0,25 come tirare a caso, 1 sempre sbagliata."], ["Catena di integrità", "Registro di impronte crittografiche: ogni anello contiene l'impronta del precedente, così una modifica nascosta si vede."], ["CELEX", "Codice che identifica un atto nella banca dati del diritto europeo EUR-Lex."], ["Clausola nazionale", "Regola europea che permette a uno Stato di spendere di più per la difesa senza violare il percorso di spesa concordato con l'UE."], ["Copertura", "Il modo in cui si paga una misura: un'entrata nuova o un taglio di spesa, indicato prima di spendere."], ["Decreto-legge (DL)", "Atto con forza di legge che il Governo adotta in casi di urgenza. Vale subito, ma perde effetto se il Parlamento non lo converte in legge entro 60 giorni."], ["Decreto legislativo (d.lgs.)", "Atto del Governo con forza di legge, adottato su delega del Parlamento ed entro i limiti fissati dalla legge di delega."], ["Deroga", "Decisione del capo di governo che si discosta dall'esito del motore, sempre dichiarata e motivata."], ["Detrazione", "Somma che si toglie dall'imposta da pagare, per esempio una parte delle spese sanitarie."], ["Disegno di legge (DDL)", "Proposta di legge presentata alle Camere, per esempio dal Governo. Diventa legge solo se Camera e Senato la approvano."], ["DPB", "Documento programmatico di bilancio: il testo che ogni autunno il Governo manda alla Commissione europea con i conti dell'anno successivo."], ["DPFP", "Documento programmatico di finanza pubblica: il documento con cui il Governo presenta il quadro dei conti pubblici e gli obiettivi dei prossimi anni."], ["Governo ombra", "Simulazione di un Consiglio dei ministri fatto di agenti AI con ruoli distinti. Le decisioni non sono in vigore."], ["HICP", "Indice armonizzato dei prezzi al consumo, misura europea dell'inflazione."], ["INPS", "Istituto nazionale della previdenza sociale: paga le pensioni e molte prestazioni sociali."], ["IRAP", "Imposta regionale sulle attività produttive: la pagano le imprese sul valore della produzione."], ["IRES", "Imposta sul reddito delle società."], ["IRPEF", "Imposta sul reddito delle persone fisiche: la principale imposta su stipendi, pensioni e altri redditi delle persone."], ["ISEE", "Indicatore della situazione economica equivalente: misura reddito e patrimonio della famiglia e decide l'accesso a molti aiuti."], ["ISTAT", "Istituto nazionale di statistica."], ["IVA", "Imposta sul valore aggiunto: si paga su beni e servizi acquistati."], ["LEP", "Livelli essenziali delle prestazioni: i servizi minimi che lo Stato deve garantire allo stesso modo in tutto il Paese."], ["Linea rossa", "Limite della Carta che nessuna proposta può superare: se lo supera, è esclusa automaticamente."], ["Mandato", "Compito con scadenza affidato a un ministro dal Consiglio."], ["MEF", "Ministero dell'economia e delle finanze."], ["NEET", "Giovani che non lavorano, non studiano e non seguono una formazione."], ["Nucleo robusto", "Le proposte con l'etichetta «Conviene quasi sempre»: restano nella metà alta della classifica quasi in ogni caso, anche se cambiano i valori a cui si dà più importanza."], ["Opposizione leale", "Ruolo che cerca il punto debole di ogni decisione, con prove; il capo di governo deve rispondere per iscritto."], ["Payback", "Restituzione che le imprese di farmaci e dispositivi medici versano alle Regioni quando la spesa pubblica supera il tetto fissato."], ["PIL", "Prodotto interno lordo."], ["PNRR", "Piano nazionale di ripresa e resilienza: il piano di investimenti e riforme finanziato dall'Unione europea dopo la pandemia."], ["Relazione tecnica", "Documento che accompagna una legge e ne stima costi ed effetti sui conti pubblici; la verifica la Ragioneria generale dello Stato."], ["RGS", "Ragioneria generale dello Stato."], ["Spread", "Differenza di rendimento tra titoli di Stato italiani e tedeschi a 10 anni, in punti base."], ["Stima GovernAI", "Cifra calcolata dal modello, non certificata dalla Ragioneria."], ["TFUE", "Trattato sul funzionamento dell'Unione europea: contiene, tra l'altro, le regole sugli aiuti di Stato (artt. 107-108)."], ["TPL", "Trasporto pubblico locale: autobus, tram, metropolitane e treni regionali."], ["UE", "Unione europea."], ["UPB", "Ufficio parlamentare di bilancio."], ["Variante", "La versione di una misura, cioè quanto è grande: completa, ridotta, di prova o minima. Nei documenti: piena, essenziale, pilota, zero."], ["ZES", "Zona economica speciale: area con agevolazioni per chi investe. Oggi c'è una ZES unica per il Mezzogiorno."]];
   GLOSSARIO.push(["A regime", "Quando una misura è partita del tutto, dopo gli anni di avvio: il costo o l'effetto «a regime» è quello di ogni anno da lì in poi."], ["Scenario", "Una delle versioni complete del programma (base, intermedio, completo…): ognuna sceglie quali misure fare e con quali coperture, sempre senza deficit."], ["Versione piena, essenziale, pilota", "La «dose» di una misura: piena è tutta, essenziale è la parte più importante, pilota è una prova in pochi luoghi, solo regole costa quasi zero."], ["Fondi di coesione", "Fondi europei per ridurre i divari tra territori, già assegnati all'Italia per il 2021-2027 e spendibili fino al 2029."], ["Spese fiscali", "Sconti sulle tasse (detrazioni, deduzioni, esenzioni, aliquote ridotte): lo Stato rinuncia a un'entrata invece di fare una spesa."], ["Sussidi dannosi per l'ambiente", "Agevolazioni che rendono più conveniente inquinare, per esempio sconti sul gasolio; il Ministero dell'ambiente le elenca ogni anno."]);
   GLOSSARIO.sort((a, b) => a[0].localeCompare(b[0], "it"));
   // parole cercate nelle pagine: la voce del glossario e le forme con cui compare nel testo
@@ -3361,7 +3423,7 @@
   }
 
   // ---------- Tavolo delle decisioni (design/06_imparare_e_decidere.md, § 3) ----------
-  const TV_VAR = { PIENA: "Piena", ESSENZIALE: "Essenziale", PILOTA: "Pilota", ZERO: "Solo regole", NULLA: "Non fare nulla" };
+  const TV_VAR = { ...NOME_V, NULLA: "Non fare nulla" };
   const TV_GIUR = { compatibile: "compatibile", condizionato: "compatibile con condizioni", richiede_notifica: "serve una notifica all'UE o un'intesa con le Regioni", incompatibile: "incompatibile", non_verificato: "non ancora verificata" };
   const TV_GRUPPI = [["territori", "map-pin", "Tra territori"], ["redditi", "wallet", "Tra redditi"], ["gruppi", "users", "Tra gruppi di persone"]];
   const tvVar = (v) => TV_VAR[v] || v;
@@ -3514,7 +3576,7 @@
           <li><strong>Linee rosse.</strong> ${E.regole.linee_rosse.length ? `Superate da ${E.regole.linee_rosse.map(esc).join(", ")}: escluse.` : "Nessuna proposta le supera."}</li>
           <li><strong>Costituzione e regole europee.</strong> ${props.map((p) => `${esc(p)}: ${esc(TV_GIUR[E.opzioni[p].giuridico.esito] || "")}`).join("; ")}.</li>
           <li><strong>Conti senza deficit.</strong> Si confrontano solo combinazioni che costano al massimo quanto quella del programma: ${nf(V.budget, 2)} mld l'anno. Il programma intermedio nel suo insieme spende ${nf(sc.spesa, 2)} mld e si paga senza deficit.${contiAvv.length ? ` <span class="tv-ko">${icona("triangle-alert")}${contiAvv.map((c) => esc(c.avviso)).join(" ")}</span>` : ""}</li>
-          <li><strong>Prima il nucleo robusto.</strong> Le proposte che convengono con quasi ogni peso tra i valori (${V.nucleo.map(esc).join(", ")}) vanno finanziate prima, almeno in versione essenziale, come fa il calcolo del programma.</li>
+          <li><strong>Prima le proposte più solide.</strong> Le proposte che convengono con quasi ogni peso tra i valori (${V.nucleo.map(esc).join(", ")}) vanno finanziate prima, almeno in versione ridotta, come fa il calcolo del programma.</li>
           <li><strong>Poi i valori.</strong> Il beneficio di una versione è il punteggio della proposta sui 10 valori, dato da tre valutatori AI indipendenti, moltiplicato per la dose della versione. Si guarda con pesi uguali e con ${nf(T.esito.generato_con.n, 0)} combinazioni di pesi diverse.</li>
         </ol></section>
 
@@ -3532,7 +3594,7 @@
           <button type="button" class="btn terziario s" data-tv-azzera>Torna ai pesi uguali</button>
         </div>
         <div class="tabella-scorre"><table class="tabella a-card tv-tab"><thead><tr><th>Proposta</th><th>Nel programma</th><th>Carta, pesi uguali</th><th>Solo valori</th><th>Con i tuoi pesi</th><th class="num">Beneficio per mld</th><th>Valutatori A · B · C</th><th class="num">Solidità</th><th>Regole</th><th>Scuole economiche</th></tr></thead><tbody>${righe}</tbody></table></div>
-        <p class="nota"><strong>Carta, pesi uguali</strong>: la combinazione con più beneficio a parità di spesa, dopo aver messo prima il nucleo robusto. <strong>Solo valori</strong>: la stessa cosa senza la regola del nucleo. <strong>Con i tuoi pesi</strong>: come «Carta», ma con i pesi scelti sopra. <strong>Beneficio per mld</strong> e <strong>valutatori</strong>: per la versione piena; se i tre numeri sono vicini, i valutatori sono d'accordo. <strong>Solidità</strong>: in quante combinazioni di pesi resta migliore la versione del programma. In giallo dove il calcolo sceglie diversamente dal programma.</p>
+        <p class="nota"><strong>Carta, pesi uguali</strong>: la combinazione con più beneficio a parità di spesa, dopo aver messo prima le proposte più solide. <strong>Solo valori</strong>: la stessa cosa senza questa precedenza. <strong>Con i tuoi pesi</strong>: come «Carta», ma con i pesi scelti sopra. <strong>Beneficio per mld</strong> e <strong>valutatori</strong>: per la versione piena; se i tre numeri sono vicini, i valutatori sono d'accordo. <strong>Solidità</strong>: in quante combinazioni di pesi resta migliore la versione del programma. In giallo dove il calcolo sceglie diversamente dal programma.</p>
         <div class="card tv-perche">
           <h3>${icona("scale")}Che cosa sceglie il programma, e perché</h3>
           <p><strong>Nel programma:</strong> ${elencoV(V.programma)}. Costo: ${nf(V.budget, 2)} mld l'anno.</p>
@@ -3543,7 +3605,7 @@
           <h4>Che cosa cambierebbe la scelta</h4>
           <ul class="elenco-punti">${K.sensibilita.length ? K.sensibilita.map((s) => `<li>${tvSens(s)}</li>`).join("") : "<li>Nessun valore da solo, fino a 10 volte il peso degli altri.</li>"}</ul>
           <h4>Con più soldi</h4>
-          <ul class="elenco-punti">${K.piu_soldi.map((x) => `<li><strong>+${nf(x.extra, 2)} mld</strong>: ${elencoV(x.versioni)} <span class="nota">(proposte del nucleo almeno in versione essenziale: ${x.nucleo_almeno_essenziale} su ${V.nucleo.length})</span></li>`).join("")}</ul>
+          <ul class="elenco-punti">${K.piu_soldi.map((x) => `<li><strong>+${nf(x.extra, 2)} mld</strong>: ${elencoV(x.versioni)} <span class="nota">(proposte del nucleo almeno in versione ridotta: ${x.nucleo_almeno_essenziale} su ${V.nucleo.length})</span></li>`).join("")}</ul>
           <h4>Chi ha fatto che cosa</h4>
           <ul class="elenco-punti"><li><strong>La macchina</strong> ha controllato i numeri con le serie e calcolato confronto, solidità e sensibilità, senza l'AI.</li><li><strong>Tre valutatori AI</strong>, distinti dagli agenti che scrivono le proposte, hanno dato i punteggi sui valori; un agente AI ha fatto il controllo giuridico. Non sono persone, ed è un limite dichiarato.</li><li><strong>Una persona</strong>, chi guida il progetto, ha fatto le scelte politiche elencate sopra.</li></ul>
         </div></section>
@@ -3748,7 +3810,15 @@
     if (!corpo || corpo.dataset.pronto || !corpo.classList.contains("md")) return;
     if (d.dataset.md === "scheda") { const p = proposta(decodeURIComponent(location.hash.split(/[/?]/)[2] || "")); corpo.innerHTML = md((p.scheda || "").replace(/^## .*\n/, "")); }
     else if (d.dataset.mdTesto != null) corpo.innerHTML = md(d.dataset.mdTesto);
-    else if (d.dataset.sez) { const v = VERBALI.find((x) => x.id === decodeURIComponent(location.hash.split("/")[3] || "")); corpo.innerHTML = md(v[d.dataset.sez][+d.dataset.i].testo); }
+    else if (d.dataset.sez) { const v = VERBALI.find((x) => x.id === decodeURIComponent(location.hash.split("/")[3] || "")); const x = v[d.dataset.sez][+d.dataset.i];
+      if (!x.testo) {
+        corpo.innerHTML = `<p class="nota" role="status">Carico il testo…</p>`;
+        v.testi = v.testi || fetch(`sedute/${encodeURIComponent(v.id)}.json`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+        v.testi.then((t) => { corpo.innerHTML = md(t[d.dataset.sez][+d.dataset.i]); corpo.dataset.pronto = "1"; icone(); })
+          .catch(() => { v.testi = null; corpo.innerHTML = `<p>Non riusciamo a caricare il testo. Chiudi e riapri per riprovare, oppure leggi il ${ext(`${repo}/blob/main/governo/verbali/${encodeURIComponent(v.id)}.md`, "verbale completo")}.</p>`; icone(); });
+        return;
+      }
+      corpo.innerHTML = md(x.testo); }
     corpo.dataset.pronto = "1";
   }, true);
 

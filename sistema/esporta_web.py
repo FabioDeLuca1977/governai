@@ -289,10 +289,34 @@ def integrita() -> dict:
             "ultimi": [{k: a.get(k) for k in campi} for a in anelli[-30:]][::-1]}
 
 
+def sedute_separate(verbali: list[dict]) -> list[dict]:
+    """Pareri degli esperti e posizioni dei ministri sono tre quarti del peso dei verbali e si leggono uno alla volta:
+    vanno in docs/sedute/<seduta>.json, che il sito scarica quando si apre un testo. In data.js restano i titoli."""
+    cartella = RADICE / "docs" / "sedute"
+    cartella.mkdir(exist_ok=True)
+    attesi = set()
+    for v in verbali:
+        fuori = {}
+        for chiave, nome in (("pareri", "Pareri degli esperti"), ("ministri", "Posizioni dei ministri")):
+            m = re.search(rf"^## {nome}[ \t]*\n(.*?)(?=^## |\Z)", v["testo"], re.M | re.S)
+            voci = [x for x in re.split(r"^(?=### )", m.group(1), flags=re.M) if x.startswith("### ")] if m else []
+            fuori[chiave] = [x.partition("\n")[2].strip() for x in voci]
+            if voci:
+                titoli = "\n" + "".join(x.partition("\n")[0] + "\n\n" for x in voci)
+                v["testo"] = v["testo"][:m.start(1)] + titoli + v["testo"][m.end(1):]
+        f = cartella / f"{v['seduta']}.json"
+        attesi.add(f.name)
+        f.write_text(json.dumps(fuori, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for f in cartella.glob("*.json"):
+        if f.name not in attesi:
+            f.unlink()
+    return verbali
+
+
 def governo() -> dict:
     g = RADICE / "governo"
     leggi_csv = lambda f: records(pd.read_csv(f, dtype=str).fillna("")) if f.exists() else []
-    return {"verbali": [{"seduta": f.stem, "testo": leggi(f)} for f in sorted((g / "verbali").glob("*.md"), key=lambda f: f.stem, reverse=True)[:60]],
+    return {"verbali": sedute_separate([{"seduta": f.stem, "testo": leggi(f)} for f in sorted((g / "verbali").glob("*.md"), key=lambda f: f.stem, reverse=True)[:60]]),
             "credibilita": leggi_csv(g / "credibilita.csv"), "mandati": leggi_csv(g / "mandati.csv"),
             "verifiche": sorted((json.loads(leggi(f)) for f in (g / "verifiche").glob("*.json")),
                                 key=lambda x: x["seduta"], reverse=True),
