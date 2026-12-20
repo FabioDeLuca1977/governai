@@ -98,6 +98,7 @@ kbd{ font:600 12px var(--f-mono); border:1px solid var(--c-bordo); border-bottom
 .altre-parti h2{ font-size:22px; } .altre-parti h2 svg{ margin-right:8px; } .altre-parti .btn{ margin-top:12px; }
 main [hidden]{ display:none !important; }
 @media (max-width:599px){ .lettura{ width:100%; } .lettura button{ flex:1; min-height:44px; } }
+:root:not([data-lettura="completa"]) .t-completa,[data-lettura="completa"] .t-semplice,[data-lettura="completa"] .solo-semplice{ display:none !important; }
 @media print{ .lettura,.altre-parti{ display:none !important; } }
 
 /* barra in basso (mobile) */
@@ -432,11 +433,13 @@ details.richiudibile>.corpo{ padding:0 16px 16px; }
 .linea-tempo li.alta::before{ background:var(--c-alto); }
 .linea-tempo li.critica::before{ background:var(--c-critico); }
 .linea-tempo time{ display:block; font-weight:700; color:var(--c-accento); }
-.diario{ display:grid; gap:24px; }
+.diario{ display:grid; grid-template-columns:minmax(0,1fr); gap:24px; }
 @media (min-width:900px){ .diario{ grid-template-columns:220px minmax(0,1fr); } }
-.elenco{ list-style:none; margin:0; padding:0; display:flex; gap:8px; overflow-x:auto; }
-@media (min-width:900px){ .elenco{ flex-direction:column; } }
-.elenco a{ display:flex; align-items:center; min-height:44px; padding:0 12px; border-radius:var(--r-m); text-decoration:none; color:var(--c-testo-2); white-space:nowrap; font-weight:600; }
+.elenco{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px; }
+.diario .elenco{ flex-direction:row; overflow-x:auto; }
+@media (min-width:900px){ .diario .elenco{ flex-direction:column; } }
+.elenco a{ display:flex; align-items:center; min-height:44px; padding:0 12px; border-radius:var(--r-m); text-decoration:none; color:var(--c-testo-2); font-weight:600; overflow-wrap:anywhere; }
+.diario .elenco a{ white-space:nowrap; }
 .elenco a[aria-current="page"]{ background:var(--c-accento-tenue); color:var(--c-accento); }
 
 /* simulatore dei valori */

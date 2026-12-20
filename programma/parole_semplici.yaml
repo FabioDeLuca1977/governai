@@ -1,0 +1,521 @@
+# Nomi e spiegazioni semplici delle proposte, per la versione «Semplice» del sito (docs/app.js, schedaProposta).
+# Scritti a mano il 20/12/2026 a partire dalle schede (programma/schede) e dalla versione scelta nel programma di riferimento.
+# Non aggiungono contenuti e non sostituiscono il testo ufficiale, che resta nella versione «Completa».
+# Campi: nome (senza due punti), problema, proposta. Se nel programma c'è solo una versione ridotta, «proposta» descrive quella e lo dice.
+
+01-P1:
+  nome: Ogni legge dice chi paga, e quando
+  problema: "Nel 2025 lo Stato ha speso 87 miliardi solo per gli interessi sul debito. Le leggi calcolano i costi per tre anni, ma alcune scelte pesano molto più a lungo."
+  proposta: "Le leggi più costose mostrano gli effetti sul debito e sulle diverse generazioni nei prossimi 30 anni. Un ufficio indipendente dà un giudizio: verde, giallo o rosso. Con il rosso il Governo può andare avanti, ma deve spiegare perché."
+01-P2:
+  nome: Sconti sulle tasse con la data di scadenza
+  problema: "Gli sconti sulle tasse dello Stato sono 573 e nel 2026 costano circa 130 miliardi. Nessuno deve dimostrare che funzionano."
+  proposta: "Ogni sconto scade dopo cinque anni. Una commissione indipendente spiega quanto costa e a chi serve. Il Parlamento lo rinnova solo con un voto. Gli sconti per salute, disabilità e famiglia si controllano, ma non scadono."
+01-P3:
+  nome: Fermare l'evasione dell'IVA prima che i soldi spariscano
+  problema: "Nel 2023 allo Stato sono mancati 34,4 miliardi di IVA non pagata."
+  proposta: "Il fisco confronta subito le fatture, gli scontrini e i pagamenti con carta che già conosce. Se un rimborso è sospetto, lo blocca prima di pagarlo. Le imprese affidabili hanno i rimborsi più in fretta. Nessun nuovo condono."
+01-P4:
+  nome: Aiutare le piccole imprese a crescere
+  problema: "In Italia sei lavoratori su dieci sono in imprese con meno di 50 addetti. In Germania sono quattro su dieci. Crescere conviene poco, perché arrivano tanti obblighi tutti insieme."
+  proposta: "Chi supera i 15 o i 50 addetti ha tre anni per mettersi in regola con le pratiche. Sicurezza e diritti di chi lavora valgono da subito. Un premio va alle imprese tra 10 e 49 addetti che crescono o si uniscono."
+01-P5:
+  nome: Energia a prezzo fisso per le imprese che ne usano molta
+  problema: "Nel 2025 l'elettricità all'ingrosso è costata in media 115 euro per megawattora, più dell'anno prima. Gli aiuti in bolletta durano poco e non cambiano il prezzo."
+  proposta: "Gruppi di imprese firmano contratti lunghi con chi produce energia pulita, a un prezzo fisso. Lo Stato garantisce una parte del rischio. Nel programma vale per i settori che consumano di più, come ceramica, carta e vetro."
+01-P6:
+  nome: Tassa di soggiorno che aiuta chi abita nei luoghi turistici
+  problema: "Più di una notte su tre passata dai turisti in Italia è tra luglio e agosto."
+  proposta: "I Comuni più turistici possono cambiare la tassa di soggiorno secondo la stagione e la zona, entro un limite. In bassa stagione deve scendere. Almeno metà dei soldi va a case, trasporti e servizi per gli abitanti."
+01-P7:
+  nome: Dichiarazione dei redditi già fatta dallo Stato
+  problema: "Solo il 4% circa dei contribuenti accetta la dichiarazione già compilata senza cambiarla, inviandola da sé. Chi non dichiara spesso perde sconti che il fisco conosce già."
+  proposta: "Il fisco fa il conto e lo manda. Se è giusto, non devi fare niente e il rimborso arriva da solo. Se è sbagliato, lo correggi. Nel programma si parte da chi ha fatto il 730 l'anno prima e da chi ha solo la pensione."
+01-P8:
+  nome: Meno piccoli sconti fiscali da inseguire con gli scontrini
+  problema: "Sulle tasse dei redditi ci sono 196 sconti diversi. Molti valgono in media poche decine di euro a testa."
+  proposta: "Si tolgono gli sconti sulle assicurazioni vita e infortuni e sulle spese del veterinario. Restano le assicurazioni per chi non è autosufficiente o ha una disabilità grave. Nel programma di riferimento restano anche gli sconti per la scuola e per il mutuo della prima casa."
+01-P9:
+  nome: Un solo sconto per chi lavora, al posto di tre
+  problema: "Tra 32.000 e 40.000 euro di reddito, un lavoratore dipendente paga circa 54 centesimi di tasse su ogni euro in più. È più di quanto paga chi ne guadagna 100.000."
+  proposta: "I tre sconti di oggi diventano uno solo, più facile da capire. Nel programma c'è la versione senza costi: gli importi restano uguali, quindi il problema tra 32.000 e 40.000 euro non è ancora risolto."
+01-P10:
+  nome: Controlli fiscali mirati, con garanzie
+  problema: "Nel 2023 autonomi e imprese non hanno pagato 38,4 miliardi di imposte sui redditi: circa il 60% di quelle dovute."
+  proposta: "Il fisco usa meglio i dati che ha già, per trovare i casi più gravi. Prima manda una lettera, così chi ha sbagliato può correggere e pagare meno sanzioni. Regole scritte per legge proteggono i dati di tutti."
+01-P11:
+  nome: Capire se i premi per chi chiede lo scontrino funzionano
+  problema: "Quando si paga un negoziante o un artigiano, l'evasione passa spesso dallo scontrino non fatto. Lotteria degli scontrini e cashback hanno dato risultati scarsi o mai misurati."
+  proposta: "Nel programma si comincia con una verifica indipendente entro un anno. Se la lotteria degli scontrini non serve, si chiude. L'idea completa è restituire una parte dell'IVA a chi chiede la fattura nei settori più a rischio."
+01-P12:
+  nome: Tasse più facili da pagare e niente condoni
+  problema: "Circa 17 miliardi di tasse mancanti non sono nascosti: sono stati dichiarati, ma poi non pagati. Troppi condoni insegnano ad aspettare il prossimo."
+  proposta: "Le piccole partite IVA trovano i conti già preparati dal fisco. Chi non riesce a pagare tutto può dividere il debito a rate da solo, online. Lo Stato cancella i vecchi crediti che non può più incassare e si concentra sugli altri."
+01-P13:
+  nome: Un solo aiuto per le imprese che fanno ricerca
+  problema: "Le imprese italiane spendono in ricerca lo 0,8% della ricchezza del Paese, poco più della metà della media europea. Le regole degli aiuti cambiano quasi ogni anno."
+  proposta: "Un solo aiuto fiscale, con regole ferme per almeno cinque anni. È più alto per le imprese piccole. L'impresa può far controllare il progetto prima di spendere, così non rischia sorprese."
+01-P14:
+  nome: Lo Stato compra idee nuove per problemi veri
+  problema: "Dal 2019 il programma nazionale per comprare soluzioni innovative ha avuto circa 93 milioni in tutto. L'Europa ci chiede di fare di più."
+  proposta: "Lo Stato descrive un problema che nessuno ha ancora risolto. Le imprese propongono idee, poi le migliori costruiscono un modello di prova. Se funziona, lo Stato lo compra. Nel programma ci sono tre prove su salute, protezione civile ed energia."
+01-P15:
+  nome: Dalle scoperte dell'università alle nuove imprese
+  problema: "Nel 2023 università ed enti di ricerca hanno creato 86 nuove imprese. L'anno prima erano 108."
+  proposta: "Regole uguali in tutta Italia per chi crea un'impresa partendo da una ricerca. Chi lo fa può prendere un congedo e poi tornare al suo posto. Nel programma ci sono solo le regole, senza nuovi soldi."
+01-P16:
+  nome: Un limite di spesa per ogni ministero
+  problema: "Nel 2025 la spesa pubblica è cresciuta dell'1,5%, più dell'1,3% concordato con l'Europa. Nessuna regola dice quanto può spendere ogni ministero."
+  proposta: "La legge fissa per tre anni un limite per ogni ministero. Una parte dei soldi resta da parte per gli imprevisti. Se entra più del previsto, si riduce il debito. Per superare il limite serve una legge che spieghi perché."
+01-P17:
+  nome: Un controllo indipendente più forte sui conti pubblici
+  problema: "L'ufficio indipendente che controlla i conti dello Stato può avere al massimo 40 persone. Sui suoi consigli di spesa il Governo non è obbligato a rispondere."
+  proposta: "L'ufficio ha circa 30 persone in più e ogni anno studia due o tre settori di spesa. Il Governo deve accettare i consigli o spiegare perché no. I partiti che vogliono possono far calcolare i costi del loro programma."
+01-P18:
+  nome: Aiuti calcolati sui redditi di oggi, non di due anni fa
+  problema: "Molti aiuti si calcolano sui redditi di due anni prima. Chi perde il lavoro può ricevere un importo che non corrisponde alla sua situazione."
+  proposta: "Ogni mese i dati su stipendi e pensioni aggiornano gli aiuti, senza nuove domande. Nel programma si fa una prova con l'Assegno di inclusione, usando dati che l'INPS ha già."
+01-P19:
+  nome: Stesse tasse per chi usa una società di famiglia per gli investimenti
+  problema: "Se una persona incassa un dividendo paga il 26% di tasse. Se lo incassa la sua società di famiglia paga l'1,2%, finché i soldi restano lì."
+  proposta: "Se i guadagni restano fermi nella società, pagano anche loro il 26%. I primi 100.000 euro l'anno sono esenti. Non paga chi li reinveste in imprese vere. Comprare titoli o case da affittare non basta. I guadagni messi da parte prima della legge non si toccano."
+01-P21:
+  nome: Polizze vita e trust esteri tassati per quello che sono
+  problema: "Alcune polizze vita sono in realtà investimenti: l'assicurazione non corre quasi nessun rischio. Però rimandano le tasse ed evitano quella sull'eredità."
+  proposta: "Se una polizza non copre un rischio vero, si tassa come un investimento e conta nell'eredità. Vale per i soldi versati dal 2028. Regole simili per i trust esteri, cioè patrimoni affidati ad altri fuori dall'Italia."
+01-P22:
+  nome: Eredità con meno vantaggi per i patrimoni che non producono lavoro
+  problema: "Un figlio o un coniuge che eredita il controllo di un'azienda e lo tiene cinque anni non paga la tassa di successione. Oggi vale anche se la società contiene solo titoli o immobili."
+  proposta: "L'azienda che lavora davvero continua a passare ai figli senza questa tassa. Per denaro in eccesso, titoli e immobili affittati che non servono all'azienda valgono le regole normali, con le soglie esenti di tutti. Se l'erede vende titoli o quote, paga anche sul guadagno maturato prima, oltre un milione."
+01-P23:
+  nome: Sapere quanto paga davvero chi è più ricco
+  problema: "Nessuna statistica ufficiale dice quante tasse paga in tutto chi ha i redditi e i patrimoni più alti. I dati di oggi non contano dividendi e guadagni di Borsa."
+  proposta: "Ogni anno esce una statistica ufficiale, senza nomi. I dati raccolti per la statistica non si possono usare per i controlli. Una squadra del fisco di circa 100 persone segue i grandi patrimoni."
+01-P24:
+  nome: Una tassa minima sopra i 50 milioni di patrimonio
+  problema: "Il 10% delle famiglie ha circa il 60% della ricchezza. La metà più povera ne ha il 7%. Chi possiede quote di società non quotate non paga ogni anno tasse su quel patrimonio."
+  proposta: "Chi ha più di 50 milioni paga l'1% sulla parte oltre quella cifra, e il 2% oltre un miliardo. Si tolgono le tasse sul reddito già pagate. Quindi paga solo chi oggi versa poco rispetto a quello che ha."
+01-P25:
+  nome: Tasse uguali per piccole imprese e società
+  problema: "Con lo stesso guadagno di un milione lasciato in azienda, una SRL paga circa il 28% di tasse. Il socio di una società di persone paga circa il 47%."
+  proposta: "Anche le imprese individuali e le società di persone possono pagare il 24% sui guadagni che restano in azienda, fino a 100.000 euro l'anno a testa. Oltre si pagano le tasse normali. Su quello che il titolare si porta a casa si pagano le tasse normali."
+01-P26:
+  nome: Aiutare le piccole imprese a usare l'intelligenza artificiale
+  problema: "Nel 2025 usa l'intelligenza artificiale il 14% delle piccole imprese italiane. In Germania è il 23%."
+  proposta: "Un solo sportello, alla Camera di commercio, offre un controllo gratuito per capire dove può servire. Lo Stato paga metà della soluzione, fino a 5.000 euro. Il fornitore riceve subito il 70% dell'aiuto. Il resto arriva solo se dopo sei mesi l'impresa usa davvero la soluzione."
+01-P27:
+  nome: Guadagnare di più non deve mai far perdere soldi
+  problema: "Oggi in certi casi un piccolo aumento di stipendio fa perdere sconti e aiuti. Alla fine la famiglia ha meno soldi di prima."
+  proposta: "Sconti e aiuti calano un po' alla volta, invece di sparire di colpo. Vale per le tasse locali, per il coniuge a carico e per l'Assegno di inclusione. Le spese mediche si recuperano anche se si pagano poche tasse."
+01-P28:
+  nome: Un fisco che pubblica i suoi tempi
+  problema: "Oggi i tempi dei rimborsi e delle cause con il fisco cambiano molto da un posto all'altro."
+  proposta: "Il fisco pubblica i suoi tempi, regione per regione. Chi perde una causa paga le spese con le stesse regole, anche se è il fisco. Per somme piccole arriva prima una lettera. Nel programma ci sono solo queste regole. I tempi garantiti sono nella versione più ampia."
+
+02-C1:
+  nome: Contratti veri per paghe più giuste
+  problema: "Nel 2025 un lavoratore su dieci è a rischio di povertà. Tolto l'aumento dei prezzi, le paghe dei contratti valgono il 10% in meno rispetto a gennaio 2021."
+  proposta: "La legge dice con criteri chiari quali contratti valgono come riferimento per la paga. Vale anche negli appalti e nei subappalti. Nel programma ci sono solo queste regole: niente paga minima oraria e niente nuovi ispettori."
+02-C2:
+  nome: Più posti al nido e più congedo per i papà
+  problema: "In Italia ci sono circa 32 posti al nido ogni 100 bambini. Al Sud sono 19. Sei nidi su dieci hanno la lista d'attesa."
+  proposta: "Lo Stato paga il personale dei nidi dove i posti sono pochi, soprattutto al Sud. Lì il nido è gratis per chi ha un ISEE fino a 25.000 euro. Il congedo dei papà passa da 10 giorni a un mese nel 2028 e a due mesi dal 2030."
+02-C3:
+  nome: Pensioni in equilibrio tra giovani e anziani
+  problema: "Le pensioni costano il 15,2% della ricchezza prodotta nel Paese. Verso il 2041-44 saliranno al 17,1%. Intanto i giovani sono sempre meno."
+  proposta: "Si può uscire prima, da 64 anni, ma con un assegno più basso che copre il costo della scelta. L'età continua a seguire la durata della vita. Chi fa lavori pesanti è tutelato. La pensione minima per chi ha lavori instabili è rinviata a una legge futura."
+02-C4:
+  nome: Un aiuto a chi è povero, anche senza figli
+  problema: "Nel 2025 sono in povertà assoluta 5,4 milioni di persone. L'Assegno di inclusione raggiunge circa una famiglia povera su tre."
+  proposta: "L'aiuto va a chi è in grave povertà anche se non ha figli, anziani o persone con disabilità in casa. Chi trova lavoro non lo perde subito: per un anno cala della metà di quanto guadagna."
+02-C5:
+  nome: Un progetto di vita e un lavoro per chi ha una disabilità
+  problema: "Nel 2021 lavorava circa un terzo delle persone con gravi limitazioni. Tra chi non ne aveva, quasi il 60%."
+  proposta: "Ogni persona può avere un piano scritto con lei: casa, cura, scuola, lavoro. La riforma parte in tutta Italia. Nel programma personale e fondi in più vanno solo al quarto di zone con meno servizi. Si controlla meglio che le imprese rispettino i posti riservati."
+02-C6:
+  nome: Un piano per un Paese con meno nascite
+  problema: "Nel 2025 sono nati circa 356.000 bambini, il 3,8% in meno. Le persone anziane saranno sempre di più rispetto a chi lavora."
+  proposta: "Il Governo adotta un piano nazionale su nascite, ritorno dei giovani e lavoro. Ogni anno spiega al Parlamento che cosa ha ottenuto. Nel programma non ci sono nuovi soldi."
+02-C7:
+  nome: Prima una casa per chi vive in strada
+  problema: "A fine 2021 le persone senza casa registrate nei Comuni erano circa 96.000. Dal 2027 mancano fondi sicuri per chi le segue."
+  proposta: "Chi vive in strada da molto tempo riceve subito una casa con un contratto a suo nome. Poi operatori sociali e sanitari lo aiutano, senza imporre condizioni prima. Nel programma riguarda 6.000 persone nelle 14 città metropolitane, come Roma, Milano e Napoli."
+02-C8:
+  nome: Regole stabili per la spesa delle pensioni
+  problema: "La spesa per le pensioni salirà fino al 17,1% della ricchezza del Paese. Se l'età smettesse di seguire la durata della vita, arriverebbe al 18%."
+  proposta: "Chi vuole fermare l'aumento dell'età deve dire con quali soldi, per tutti gli anni. Se la spesa va troppo oltre le previsioni, per un periodo crescono meno solo le pensioni più alte, e solo nella parte oltre circa 3.700 euro lordi al mese."
+02-C9:
+  nome: Aiuto vero a chi cerca lavoro
+  problema: "Il programma nazionale per chi cerca lavoro ha seguito oltre 3 milioni di persone. I suoi fondi europei sono finiti a giugno 2026."
+  proposta: "Chi perde il lavoro viene chiamato entro 30 giorni. Chi ha più difficoltà riceve orientamento, formazione breve e un tirocinio. Nel programma si prova in 10 province per tre anni, per vedere se funziona."
+02-C10:
+  nome: Imparare un mestiere lavorando, sul serio
+  problema: "Solo un apprendista su cinque circa fa la formazione pubblica prevista. Le imprese chiedono esperienza, ma pochi giovani hanno avuto modo di farla."
+  proposta: "Più contratti che uniscono scuola e lavoro, con una persona esperta che insegna. Per chi è fermo, un primo lavoro vero di 6-9 mesi, in parte pagato dallo Stato. Nel programma si prova in cinque Regioni."
+02-C11:
+  nome: Andare a cercare i giovani che si sono fermati
+  problema: "Circa 1,2 milioni di giovani tra 15 e 29 anni non studiano e non lavorano. Molti non sono conosciuti dagli uffici che potrebbero aiutarli."
+  proposta: "Gli operatori vanno a cercarli. Uno sportello unico riunisce lavoro, studio, salute e casa. Le giovani madri hanno la precedenza al nido e corsi pagati. Nel programma si prova in 10 città, e per le madri in tre Regioni."
+02-C12:
+  nome: Contratti rinnovati in tempo e appalti pagati il giusto
+  problema: "Nel 2025, tolto l'aumento dei prezzi, uno stipendio a tempo pieno vale circa il 94% di quello del 2019. Nella media europea è tornato al livello di allora."
+  proposta: "Se un contratto scaduto non viene rinnovato, scatta un aumento automatico. Negli appalti pubblici le tariffe seguono gli aumenti dei contratti. I tirocini devono insegnare davvero qualcosa."
+02-C13:
+  nome: Lavoro più giusto per mamme, stranieri e chi rischia la vita
+  problema: "Con un figlio sotto i 6 anni lavora circa il 58% delle madri e il 93% dei padri. Nel 2025 si sono dimesse oltre 40.000 madri."
+  proposta: "Chi ha figli fino a 12 anni può chiedere un orario ridotto, e l'impresa deve spiegare un eventuale no. Si rendono visibili le differenze di paga. I controlli sulla sicurezza vanno dove si rischia di più. Gli stranieri possono lavorare al livello dei loro studi."
+
+03-P1:
+  nome: Meno aiuti pubblici a ciò che inquina
+  problema: "Nel 2025 lo Stato ha dato 22 miliardi di aiuti che fanno male all'ambiente. Quasi tutti vanno a petrolio, gas e carbone."
+  proposta: "Un calendario pubblico di cinque anni dice quali aiuti si tolgono e quando. Se i carburanti costano troppo, ci si ferma. Nel programma i soldi risparmiati pagano altre proposte: la restituzione diretta ai cittadini non c'è."
+03-P2:
+  nome: Elettricità pulita a un prezzo più stabile
+  problema: "Nel 2025 l'elettricità all'ingrosso è costata il 6,3% in più, perché il prezzo dipende dal gas. Ogni anno si costruiscono meno impianti puliti di quelli necessari."
+  proposta: "Chi costruisce nuovi impianti con l'aiuto pubblico ha un prezzo garantito. Se il mercato paga di più, la differenza torna nelle bollette di tutti. Si stabilisce una volta per tutte dove si può costruire. Nel programma ci sono solo le regole."
+03-P3:
+  nome: Non perdere più acqua dai tubi
+  problema: "Nel 2022 le reti dei Comuni hanno perso il 42% dell'acqua. In Basilicata il 65%."
+  proposta: "Ogni zona ha un obiettivo obbligatorio per ridurre le perdite. Le piccole gestioni si uniscono. I soldi europei vanno alle regioni che perdono più della metà dell'acqua. Dove manca l'acqua, quella depurata si riusa nei campi. Cresce il bonus per chi ha poco."
+03-P4:
+  nome: Prevenire frane e alluvioni invece di riparare i danni
+  problema: "Più di nove Comuni su dieci hanno zone a rischio di frane, alluvioni, erosione o valanghe. In quelle con più rischio di frana vivono quasi 1,3 milioni di persone."
+  proposta: "Un fondo di circa 600 milioni l'anno va ai Comuni più esposti, prima che succeda il disastro. Le case hanno un'assicurazione contro le catastrofi, che si può rifiutare. Vietato costruire dove il rischio è alto."
+03-P5:
+  nome: Aiutare gli agricoltori che proteggono la terra
+  problema: "L'agricoltura produce quasi l'8% dei gas che scaldano il clima. Il calo in vent'anni è stato piccolo."
+  proposta: "Gli aiuti europei premiano un po' alla volta i risultati: terreni più sani, meno acqua sprecata, più natura. Un fondo comune aiuta contro siccità e grandine. Le piccole aziende hanno consigli gratuiti."
+03-P6:
+  nome: Un solo aiuto per pagare l'energia di casa
+  problema: "Circa 2,4 milioni di famiglie fanno fatica a scaldare o illuminare la casa. Meno di una su cinque riceve il bonus elettrico."
+  proposta: "Un buono unico prende il posto dei bonus luce e gas e arriva da solo, senza domanda. È più alto dove fa più freddo. D'estate cresce per chi ha in casa anziani sopra i 75 anni, persone con disabilità o bimbi piccoli. Nel programma cala fino a un ISEE di 12.000 euro. Ci sono tutele per non restare al buio o al freddo."
+03-P7:
+  nome: Case che consumano meno
+  problema: "In cinque anni ha fatto lavori per consumare meno energia il 17% dei proprietari, ma solo il 6% degli inquilini poveri."
+  proposta: "Nel programma ci sono solo le regole. Le società e chi ha più di quattro case non potranno fare nuovi contratti di affitto per quelle che consumano di più, dal 2030 in poi. Le industrie hanno lo sconto pieno sull'energia solo se investono. Nei gruppi che producono energia insieme, un posto su cinque è riservato a chi ne ha più bisogno."
+03-P8:
+  nome: Aria, rifiuti e terreni più puliti
+  problema: "Nel 2023 le polveri sottili hanno causato in Italia circa 43.000 morti premature. Più di metà di quelle emesse direttamente viene dal riscaldamento delle case, soprattutto da stufe e camini a legna."
+  proposta: "Nel programma ci sono solo le regole. Tappe precise per pulire l'aria. Chi produce meno rifiuti paga meno. Le multe europee le paga l'ente in ritardo. Nei luoghi più inquinati d'Italia un grande impianto si autorizza solo dopo aver valutato i danni alla salute."
+03-P9:
+  nome: Proteggere chi soffre di più il caldo
+  problema: "Ogni anno il caldo causa circa 4.300 infortuni e 15 morti sul lavoro. Le regole cambiano da una regione all'altra."
+  proposta: "Nel programma ci sono solo le regole. Un limite uguale in tutta Italia dice quando fa troppo caldo per lavorare. Le malattie da pesticidi sono riconosciute come malattie del lavoro. Una mappa mostra le scuole con più smog da traffico."
+03-P10:
+  nome: Aiuti all'agricoltura per chi lavora davvero la terra
+  problema: "Il 10% di chi riceve gli aiuti europei per l'agricoltura prende il 62% dei soldi. In Francia prende il 33%."
+  proposta: "Gli aiuti vanno prima a chi lavora la terra e rispetta i diritti dei lavoratori. Nessuno può prendere più di 100.000 euro l'anno, tolto il costo del lavoro in regola. I costi medi di produzione aiutano a scoprire chi paga troppo poco gli agricoltori. Non sono un prezzo minimo. I giovani trovano più facilmente un terreno. Aiuti per assicurarsi, anche al Sud."
+03-P11:
+  nome: Cibo buono anche per chi ha poco
+  problema: "Più di nove italiani su cento non possono permettersi carne, pesce o un piatto equivalente ogni due giorni. Nel 2025 quasi tre famiglie su dieci hanno ridotto la spesa per il cibo."
+  proposta: "L'aiuto per la spesa diventa una carta mensile che arriva da sola. I soldi restano validi per 12 mesi. Ogni anno si misura quante persone non mangiano abbastanza. Nel programma la spesa totale non aumenta."
+
+04-P1:
+  nome: Far funzionare le opere costruite con i fondi europei
+  problema: "Le opere del Piano europeo avranno ancora 24 miliardi di spese dopo il 2026. Molte rischiano di aprire senza soldi per farle funzionare."
+  proposta: "Per quattro anni un fondo aiuta i Comuni a pagare la gestione, ogni anno un po' meno. Dal quinto anno smette. Vale solo per le opere usate davvero. Quelle poco usate cambiano funzione."
+04-P2:
+  nome: Case in affitto a un prezzo giusto
+  problema: "Più di una famiglia su cinque in affitto a prezzo di mercato spende per la casa oltre il 40% del reddito. Circa 60.000 case popolari sono vuote perché da riparare."
+  proposta: "Si riparano a gruppi le case popolari vuote. Agenzie pubbliche prendono in affitto case private, garantiscono il proprietario e le danno a un prezzo più basso a chi ne ha bisogno."
+04-P3:
+  nome: Più treni e autobus, poi un solo abbonamento
+  problema: "L'Italia ha 709 auto ogni 1.000 abitanti, più di ogni altro Paese europeo. Le auto e i camion inquinano più che nel 1990."
+  proposta: "Prima si aumentano i servizi, soprattutto al Sud, e i soldi premiano chi è puntuale. Poi arriva un abbonamento unico per treno e autobus nella regione, più basso per i giovani e per chi ha poco."
+04-P4:
+  nome: Prima di una grande opera, i conti in chiaro
+  problema: "Per le opere che costano più di 500 milioni non esiste uno studio indipendente e pubblico su costi e vantaggi."
+  proposta: "Un ufficio indipendente confronta ogni grande opera con le alternative, entro sei mesi, e pubblica i dati. Vale anche per il Ponte sullo Stretto. Il Governo decide, ma se il giudizio è negativo deve spiegare perché va avanti."
+04-P5:
+  nome: Prima i servizi essenziali per tutti, poi più poteri alle Regioni
+  problema: "Nessuno ha calcolato in modo ufficiale quanto costa garantire gli stessi servizi essenziali in tutta Italia. Le stime vanno da 17 a 100 miliardi l'anno."
+  proposta: "Prima si calcolano e si pagano i servizi essenziali ovunque. Solo dopo una Regione può avere più poteri su quelle materie. Gli accordi durano 10 anni, si controllano a metà e si può tornare indietro. Decide il Parlamento. Nel programma ci sono solo le regole: i soldi per i servizi vanno ancora trovati."
+04-P6:
+  nome: Poter restare a vivere nei piccoli paesi
+  problema: "Nelle zone lontane dai servizi vivono oggi 13,3 milioni di persone. Nel 2050 potrebbero essere 11,8 milioni."
+  proposta: "Nelle 72 zone scelte nascono 500 sportelli che offrono più servizi insieme. Medici, infermieri e insegnanti che lavorano nei paesi più lontani ricevono di più. Autobus a chiamata dove le linee normali non arrivano."
+04-P7:
+  nome: Più merci sui treni, meno camion
+  problema: "In Italia viaggia in treno circa il 12% delle merci trasportate via terra. In Germania è il 20%."
+  proposta: "Gli aiuti per le merci in treno durano 10 anni con regole stabili. Si sistemano i binari dentro i porti e nei punti di carico. Le navi ferme in porto si collegano alla corrente, invece di tenere accesi i motori."
+04-P8:
+  nome: Aiutare i camionisti a passare a mezzi puliti
+  problema: "Nel 2025 in Italia si sono venduti solo 80 camion pesanti che non inquinano: tre su mille."
+  proposta: "I soldi restano al settore, ma premiano chi passa a mezzi puliti. Gli sconti sui pedaggi valgono solo per i camion meno inquinanti. Lo Stato aiuta a comprare circa 600 camion puliti l'anno. Nuovi punti di ricarica al Sud."
+04-P9:
+  nome: Consegne in città senza smog
+  problema: "Nel 2025 solo quattro furgoni nuovi su cento erano elettrici. Ogni Comune ha regole diverse per le consegne."
+  proposta: "Regole uguali in tutta Italia, annunciate almeno quattro anni prima: nei centri delle città più grandi si consegna con mezzi che non inquinano. Nel programma ci sono solo le regole."
+04-P10:
+  nome: Affitti che si possono pagare
+  problema: "Lo Stato spende circa 55 miliardi l'anno in sconti fiscali per la casa. Il 60% va al quinto più ricco dei contribuenti. Il fondo per aiutare chi è in affitto è a zero dal 2023."
+  proposta: "L'INPS paga una parte dell'affitto a chi ha poco e spende troppo per la casa. Si comincia da chi paga oltre metà del reddito. Lo Stato fa da garante per giovani, studenti e lavoratori a termine. I Comuni possono limitare gli affitti per turisti dove svuotano i quartieri."
+04-P11:
+  nome: Una casa senza discriminazioni
+  problema: "In una prova in 41 città gli annunci di affitto rispondevano al 62% dei nomi italiani e al 44% dei nomi arabi. La prova è del 2011."
+  proposta: "Ogni anno si controlla se chi affitta discrimina. Una parte delle case popolari va alle donne che escono dalla violenza. Chi vive nei ghetti dei braccianti o nei campi rom passa ad alloggi veri. Aiuti per ascensori e case accessibili a chi ha poco."
+04-P12:
+  nome: Soldi per i trasporti divisi in base al bisogno
+  problema: "Nelle città del Sud i trasporti pubblici offrono meno della metà dei posti rispetto al Nord. Nei Comuni più lontani vivono 5,4 milioni di persone."
+  proposta: "Nel programma ci sono solo le regole. I soldi per autobus e treni locali si dividono anche in base al bisogno. Si dà la precedenza alle linee da migliorare. Dati pubblici dicono quanto tempo serve per arrivare a scuola o in ospedale. La corsa garantita nei paesi lontani c'è solo nella versione più ampia."
+04-P13:
+  nome: Strade più sicure per tutti
+  problema: "Nel 2025 sulle strade sono morte 2.868 persone. Più della metà erano a piedi, in bici o su due ruote."
+  proposta: "Nel programma ci sono solo le regole. Limite di 30 all'ora nelle vie dove si abita. Per le infrazioni gravi la multa dipende dal reddito. Autovelox dove ci sono più morti. In treno, chi ha una disabilità può chiedere aiuto 12 ore prima."
+04-P14:
+  nome: Costruire case in affitto a basso costo
+  problema: "In Italia le case in affitto sociale sono circa il 2,4% del totale. Nella media europea sono l'8%. Più di 650.000 famiglie aspettano una casa popolare."
+  proposta: "Nel programma ci sono solo le regole. Terreni pubblici in uso gratuito, ma che restano pubblici, a chi costruisce case con affitto pari al costo. Nelle città care un quinto dei grandi cantieri privati va a case in affitto a canone basso, per almeno 30 anni. Il fondo che presta i soldi c'è solo nella versione più ampia."
+
+05-C1:
+  nome: Nessun ragazzo lasci la scuola
+  problema: "L'8,2% dei giovani tra 18 e 24 anni ha lasciato gli studi troppo presto. Nelle Isole è quasi il 14%."
+  proposta: "Nelle circa 1.500 scuole più in difficoltà lavora una squadra fissa di insegnanti ed educatori. Più aiuto in matematica alle elementari. Corsi per i ragazzi stranieri appena arrivati."
+05-C2:
+  nome: Soldi per studiare anche da adulti
+  problema: "Nel 2025 solo un adulto su dieci ha seguito un corso nelle ultime quattro settimane. Più di un adulto su tre fa molta fatica a capire un testo."
+  proposta: "900 euro l'anno per corsi seri a chi non ha il diploma, a chi ha più di 25 anni e non lavora né studia, e a chi rischia il posto per l'intelligenza artificiale. Scuole serali per adulti."
+05-C3:
+  nome: Regole più chiare per chi fa ricerca
+  problema: "La ricerca pagata dallo Stato vale lo 0,54% della ricchezza del Paese. La media europea è 0,68%."
+  proposta: "Un'agenzia indipendente gestisce i bandi, con date fisse ogni anno. Chi inizia questo lavoro ha un percorso chiaro verso il posto stabile. Nel programma ci sono le regole, ma non nuovi soldi."
+05-C4:
+  nome: Più giovani con la laurea o un diploma tecnico
+  problema: "Ha una laurea il 31% dei giovani tra 25 e 34 anni. In Europa è il 45%."
+  proposta: "Chi ha diritto alla borsa di studio la riceve davvero. Raddoppiano i posti nelle scuole tecniche dopo il diploma. Vecchi edifici pubblici diventano alloggi per studenti."
+05-C5:
+  nome: Scuole aperte anche il pomeriggio
+  problema: "Tre italiani su dieci non fanno né sport né movimento."
+  proposta: "Nelle circa 1.500 scuole più in difficoltà si fanno sport e attività anche dopo le lezioni, con il Comune e le associazioni. Una regola nazionale chiarisce chi risponde in caso di incidenti."
+05-C6:
+  nome: Imparare a usare bene l'intelligenza artificiale a scuola
+  problema: "Lavoro e scuola cambiano in fretta. Nel 2026 solo il 63% dei bambini di quinta raggiunge il livello base in matematica."
+  proposta: "I ragazzi imparano a usare l'intelligenza artificiale con spirito critico. Non può decidere voti, ammissioni o scelta della scuola: decidono le persone. Nel programma ci sono le regole, senza nuovi soldi."
+05-C7:
+  nome: Più soldi alle scuole più in difficoltà
+  problema: "L'Italia non ha una regola fissa che dia di più alle scuole con più svantaggi. I soldi arrivano con bandi che poi finiscono."
+  proposta: "Ogni anno le scuole statali più svantaggiate ricevono 250 euro in più per alunno, senza fare domanda. Nel programma riguarda una scuola su dieci. Almeno 70 euro su 100 vanno ad attività che hanno dimostrato di funzionare."
+05-C8:
+  nome: Biblioteche aperte più a lungo, vicino a casa
+  problema: "Nel 2022 le biblioteche pubbliche hanno servito circa l'8% degli abitanti. Nessuna regola dice quante ore devono restare aperte."
+  proposta: "Ogni Comune o gruppo di Comuni ha una biblioteca con orari minimi, aiuto per il computer e posti per studiare. Nel programma si prova in tre Regioni."
+05-C9:
+  nome: Teatro, musica e musei per tutti i ragazzi
+  problema: "Per cultura e tempo libero lo Stato e gli enti pubblici spendono meno della media europea: 0,9% della ricchezza del Paese contro 1,2%."
+  proposta: "Ogni alunno vive almeno due esperienze culturali l'anno durante le lezioni. Chi ha un ISEE basso e fino a 25 anni paga biglietti e corsi molto meno. Nel programma si prova in tre Regioni, e gli sconti valgono solo nei loro capoluoghi."
+05-C10:
+  nome: Centri di ricerca che aiutano le imprese
+  problema: "I centri di ricerca nati con i fondi europei hanno avuto circa 4,5 miliardi. I soldi scadono nel 2026 e non si sa che cosa succede dopo."
+  proposta: "Nel programma si fa una prova: cinque centri di ricerca offrono servizi alle piccole imprese, che ricevono un buono per pagarli. Almeno due centri sono al Sud. L'idea completa è una rete nazionale stabile."
+05-C11:
+  nome: Lo stesso insegnante di sostegno ogni anno
+  problema: "Più della metà degli alunni con disabilità cambia insegnante di sostegno da un anno all'altro. Più di due insegnanti su dieci non hanno la formazione specifica."
+  proposta: "L'alunno tiene lo stesso insegnante di sostegno. Chi insegna senza la formazione specifica la riceve pagata. Nel programma si prova in tre Regioni."
+05-C12:
+  nome: Una buona scuola in ogni parte d'Italia
+  problema: "Alle elementari ha il tempo pieno il 55% dei bambini al Centro-Nord e il 24% al Sud. Al Sud conta molto perfino la classe in cui si capita."
+  proposta: "Tempo pieno e libri gratis in dieci province del Sud, per provare. In tutte le scuole, classi formate in modo equilibrato e consigli sulla scuola superiore senza pregiudizi."
+05-C13:
+  nome: Insegnanti stabili dove servono di più
+  problema: "Un insegnante italiano guadagna molto meno di altri laureati. Dopo 15 anni il suo stipendio è il 16% sotto la media europea."
+  proposta: "Nel programma ci sono solo le regole. I posti vuoti da due anni diventano stabili, con concorsi ogni anno. Una parte dei soldi per la formazione va a chi guida i nuovi insegnanti e alle scuole più difficili."
+05-C14:
+  nome: Scuole più trasparenti e una seconda occasione per gli adulti
+  problema: "Nelle zone a rischio di terremoto ci sono circa 17.000 edifici scolastici. Solo uno su quattro è costruito o adeguato per resistere."
+  proposta: "Nel programma ci sono solo le regole. Ogni scuola ha una scheda pubblica con i dati sulla sicurezza. I lavori contro i terremoti ci sono solo nella versione più ampia. Le borse di studio si pagano ogni mese e in tempo. Gli adulti senza diploma sono invitati a tornare a studiare."
+
+06-C1:
+  nome: Visite mediche senza attese infinite
+  problema: "Nel 2025 il 2,5% delle persone ha rinunciato a cure necessarie per i costi, la distanza o l'attesa."
+  proposta: "Nel programma un solo centro prenota tutte le visite, pubbliche e private convenzionate. Chiama i pazienti per non perdere posti e rispetta le urgenze vere. Il rimborso se la visita tarda c'è solo nella versione più ampia."
+06-C2:
+  nome: Più infermieri e medici di famiglia
+  problema: "In Italia ci sono 6,9 infermieri ogni 1.000 abitanti. La media dei Paesi più sviluppati è 9,2."
+  proposta: "Borse di 5.000 euro l'anno a chi studia da infermiere e poi lavora tre anni nel servizio pubblico. Di più a chi va dove mancano. I medici di famiglia lavorano in squadra."
+06-C3:
+  nome: Centri sanitari di quartiere che funzionano davvero
+  problema: "A fine 2025 solo 66 Case della Comunità su 1.715 erano pienamente attive. Sono i centri con medici e infermieri vicino a casa."
+  proposta: "Per 1.038 centri c'è un contratto di tre anni che fissa orari, servizi minimi e cure a domicilio. Un fondo nazionale paga anche in base ai risultati."
+06-C4:
+  nome: Un aiuto unico per chi non è autosufficiente
+  problema: "L'aiuto per gli anziani non autosufficienti è ancora una prova, che finisce nel 2027. Intanto le famiglie pagano molte cure di tasca propria."
+  proposta: "Un solo sportello valuta il bisogno e assegna una somma per le cure. È più alta se si assume in regola chi assiste. Chi ha l'accompagnamento non perde nulla. Nel programma si prova in 20 zone per tre anni."
+06-C5:
+  nome: Più soldi per la salute mentale
+  problema: "La salute mentale riceve circa il 3% dei fondi della sanità. L'obiettivo fissato è il 5%."
+  proposta: "Una parte dei fondi della sanità è riservata alla salute mentale e cresce ogni anno. La precedenza va ai ragazzi. Nei centri di quartiere c'è uno psicologo."
+06-C6:
+  nome: Spendere meglio per i farmaci, di più per la prevenzione
+  problema: "Nel 2025 la spesa per i farmaci comprati da ospedali e ASL è stata più alta del limite: quasi 4,8 miliardi in più. Alla prevenzione va il 4,5% della spesa sanitaria."
+  proposta: "Un solo limite di spesa per tutti i farmaci. Quelli molto cari si pagano in base ai risultati. Si usano di più i farmaci equivalenti. I risparmi accertati vanno alla prevenzione, senza spesa in più."
+06-C8:
+  nome: Infermieri di quartiere che curano a casa
+  problema: "Nel 2023 chi era curato a casa ha ricevuto in media 14 ore di assistenza in un anno. Nel 2021 erano 16."
+  proposta: "Piccole squadre di 10-12 infermieri seguono le persone del quartiere e si organizzano da sole. Si paga il tempo di cura, non il numero di visite. Nel programma ce ne sono 500, dove oggi l'assistenza è più scarsa."
+06-C9:
+  nome: Uno psicologo e un infermiere per le scuole
+  problema: "Oggi lo psicologo a scuola dipende da progetti e bandi che durano un anno. Non c'è un servizio fisso."
+  proposta: "Ogni gruppo di scuole ha uno psicologo e ore di infermiere, collegati alla sanità e al Comune. Ascoltano i ragazzi e fanno prevenzione, senza fare diagnosi a scuola. Nel programma si prova in quattro Regioni."
+06-C10:
+  nome: Meno carte negli uffici sanitari, più aiuto ai pazienti
+  problema: "Nelle aziende sanitarie molto lavoro d'ufficio è ripetitivo: prenotazioni, fatture, ticket. Intanto nei centri di quartiere manca chi accoglie le persone."
+  proposta: "I computer fanno le pratiche ripetitive. Chi lavora negli uffici può spostarsi, se vuole, dove serve di più. Nessun licenziamento. Nel programma si prova in 10 aziende sanitarie."
+06-C11:
+  nome: Dentista e ticket più leggeri per chi ha meno
+  problema: "Tra i più poveri rinuncia alle cure il 4,4% delle persone. Tra i più ricchi lo 0,8%. La differenza è ancora più grande per il dentista."
+  proposta: "Il dentista di base è pagato dal servizio sanitario per chi ha un ISEE sotto 15.000 euro. C'è un tetto annuo ai ticket. Chi non fa i controlli viene chiamato. Nel programma si prova in tre Regioni."
+06-C12:
+  nome: Sanità di qualità in ogni Regione
+  problema: "Nel 2024 in Calabria ha fatto la mammografia pubblica il 15% delle donne nell'età prevista per il controllo. In Emilia-Romagna il 74%."
+  proposta: "Le Regioni in ritardo hanno un piano per recuperare, con aiuto nazionale. Sette tipi di tumore, per esempio seno, polmone e colon, si operano solo negli ospedali che ne fanno abbastanza. Viaggio e alloggio sono pagati. I risultati di ogni ospedale sono pubblici."
+06-C13:
+  nome: Controlli di salute e farmaci che costano meno
+  problema: "Nel 2025 gli italiani hanno pagato di tasca propria 42 miliardi per curarsi. Sono 22 euro ogni 100 spesi per la salute. In Europa sono 15."
+  proposta: "Nel programma ci sono solo le regole. La farmacia propone prima il farmaco equivalente, che costa meno. I controlli gratuiti contro i tumori seguono le età consigliate dall'Europa. Ognuno può vedere quanto ha speso per curarsi."
+06-C14:
+  nome: Psicologo, dipendenze e aiuto a chi assiste un familiare
+  problema: "Nel 2024 i minori sono andati al pronto soccorso per disturbi psichici quasi 75.000 volte. Due anni prima 62.000."
+  proposta: "Con la richiesta del medico, chi ha meno di 25 anni o un ISEE basso può fare una terapia breve con lo psicologo. Paga al massimo il ticket. Più posti per i ragazzi in crisi. Il gioco d'azzardo paga le cure per chi ne è dipendente. Pause di riposo per chi assiste un familiare."
+
+07-C1:
+  nome: Cause civili più veloci
+  problema: "In sei anni le cause civili sono diventate più rapide. Ma circa 10.000 persone assunte per questo avevano un contratto pagato con i fondi europei, finiti a giugno 2026."
+  proposta: "Nel programma 1.500 di loro restano in 20 tribunali più in difficoltà. Un programma al computer aiuta a mettere in ordine le cause. Decide sempre il giudice."
+07-C2:
+  nome: Pene utili, meno carceri affollate
+  problema: "A settembre 2026 nelle carceri c'erano 66.063 persone per 51.295 posti."
+  proposta: "Se una persona è poco pericolosa e ha al massimo due anni da scontare, il giudice valuta se può farlo fuori dal carcere, con controlli e lavoro. Sono esclusi i reati più gravi, come la mafia. Servono più persone che lo seguano. Si misura quanti tornano a commettere reati."
+07-C3:
+  nome: Immigrazione decisa con i dati
+  problema: "Nel 2025 l'Italia ha ordinato a circa 21.000 persone di lasciare il Paese. Ne ha rimpatriate meno di 5.000."
+  proposta: "Un gruppo indipendente calcola ogni anno quanti lavoratori stranieri servono e dove. Il Governo decide, ma spiega se sceglie un numero diverso. Nel programma si prova a decidere sulle domande d'asilo entro sei mesi in tre uffici."
+07-C4:
+  nome: Usare davvero i beni tolti alle mafie
+  problema: "A fine 2025 oltre 19.000 immobili confiscati erano ancora nelle mani dello Stato, senza un nuovo uso."
+  proposta: "L'agenzia che li gestisce diventa più forte. Un fondo presta i soldi per ristrutturarli. Tutti possono vedere su internet a che punto è ogni bene."
+07-C5:
+  nome: Spese per la difesa decise dal Parlamento, senza nuovo debito
+  problema: "L'Italia si è impegnata a portare la spesa per la difesa al 3,5% della ricchezza del Paese entro il 2035. Nel 2026 è il 2,1%."
+  proposta: "Una legge del Parlamento fissa i passi per dieci anni. Ogni aumento deve avere soldi veri, senza nuovo debito. Si compra prima insieme agli altri Paesi europei. Ogni anno un rapporto pubblico controlla i costi. Quanto spendere è una scelta politica: si può anche restare al 2,1%."
+07-C6:
+  nome: Proteggere Comuni e ospedali dagli attacchi informatici
+  problema: "Nel 2025 gli attacchi informatici con danni sono stati 615. I piccoli Comuni e le aziende sanitarie hanno pochi mezzi per difendersi."
+  proposta: "Centri regionali controllano i computer dei piccoli Comuni e delle aziende sanitarie, tengono copie sicure dei dati e aiutano in caso di attacco. Tutto il personale pubblico impara le regole di base."
+07-C7:
+  nome: Regole europee contro la corruzione, scritte bene
+  problema: "L'Italia deve applicare una nuova legge europea contro la corruzione entro giugno 2028. Dopo la fine del reato di abuso d'ufficio alcuni comportamenti gravi restano senza pena."
+  proposta: "Un reato nuovo, molto preciso, punisce solo chi viola apposta regole chiare. Chi sbaglia in buona fede non rischia. Chi segnala la corruzione riceve aiuto e assistenza legale."
+07-C8:
+  nome: Giustizia uguale per chi ha meno soldi
+  problema: "La stessa causa civile dura circa 10 mesi a Ferrara e 7 anni a Vallo della Lucania. L'avvocato pagato dallo Stato spetta solo a chi ha un reddito molto basso."
+  proposta: "Chi è poco sopra quel limite riceve metà della spesa per l'avvocato. Il limite tiene conto della famiglia. In carcere prima del processo solo quando serve. I tribunali piccoli in ritardo lavorano insieme ai vicini."
+07-C9:
+  nome: Tempi certi in ogni tribunale
+  problema: "Nel 2025 in 35 tribunali su 140 una causa civile durava in media più di tre anni."
+  proposta: "Ogni tribunale ha tempi da rispettare, pubblicati per tutti. Chi resta indietro riceve aiuto, non punizioni: più personale e il sostegno di un tribunale che funziona. Le sentenze, senza nomi, si possono consultare."
+
+08-P1:
+  nome: Un parere indipendente sulle leggi, con l'aiuto dell'AI
+  problema: "Nessuna legge dice come il Governo e il Parlamento possono usare l'intelligenza artificiale per farsi consigliare. Alle elezioni del 2022 ha votato il 63,9% delle persone, il minimo di sempre."
+  proposta: "Un gruppo di circa 30 persone usa l'intelligenza artificiale per studiare gli effetti delle leggi più costose. Cento cittadini estratti a sorte decidono quali valori contano di più. Il parere non obbliga nessuno."
+08-P2:
+  nome: Leggi discusse meglio, con meno decreti d'urgenza
+  problema: "Il Governo chiede spesso la fiducia: 91 volte in questa legislatura, secondo la stampa. Così il Parlamento discute poco."
+  proposta: "Il Governo ottiene un voto entro 60-90 giorni sulle sue leggi. In cambio, nei decreti non si possono più aggiungere norme che parlano d'altro. Le leggi molto costose dicono come saranno valutate."
+08-P3:
+  nome: Non cambiare le regole poco prima del voto
+  problema: "La legge elettorale è cambiata quattro volte in circa vent'anni. L'ultima volta, a ottobre 2026, meno di un anno prima delle elezioni del 2027."
+  proposta: "Da una legislatura futura non si può più cambiare la legge elettorale a ridosso del voto. Dopo ogni elezione un rapporto dice se i seggi rispecchiano i voti. Il voto per chi vive lontano da casa c'è solo nella versione più ampia."
+08-P4:
+  nome: Spese comuni europee pagate con soldi europei
+  problema: "Nel 2025, senza contare i fondi straordinari, l'Italia ha dato al bilancio europeo 4,1 miliardi più di quanto ha ricevuto. Dal 2028 l'Europa deve restituire i debiti fatti dopo la pandemia."
+  proposta: "L'Italia chiede che l'Europa abbia entrate proprie, per esempio dalle grandi imprese e da chi inquina. Quei soldi servono per difesa, ricerca e reti comuni. Ogni anno il Parlamento discute la posizione dell'Italia."
+08-P5:
+  nome: Aiuti ai Paesi poveri, con risultati misurati
+  problema: "L'Italia dà ai Paesi poveri lo 0,30% del suo reddito. L'obiettivo è 0,7%. Una parte di quei soldi in realtà resta in Italia per l'accoglienza."
+  proposta: "Nel programma la spesa non può scendere, ma non cresce. I costi dell'accoglienza si contano a parte. Esperti indipendenti controllano i risultati, anche del Piano Mattei per l'Africa."
+08-P6:
+  nome: Aiutare le imprese a vendere in più Paesi
+  problema: "Quasi un terzo di quello che vendiamo all'estero va in tre soli Paesi: Germania, Stati Uniti e Francia."
+  proposta: "Le piccole imprese che entrano in mercati nuovi ricevono un buono per tre anni. Un solo sportello online riunisce gli uffici pubblici che aiutano a esportare. Aiuti temporanei a chi è danneggiato da un accordo."
+08-P7:
+  nome: Appalti pubblici sotto gli occhi di tutti
+  problema: "Nel 2024 più della metà delle gare con un vero confronto, dove il dato è noto, ha ricevuto una sola offerta."
+  proposta: "Ogni tre mesi una pagina pubblica mostra i rischi negli appalti, ente per ente. Si vede anche quali enti non danno tutti i dati. Si giudicano gli enti e le procedure, mai le persone."
+08-P8:
+  nome: Sapere chi cerca di influenzare le leggi
+  problema: "L'Italia non ha una legge nazionale sulle lobby, cioè su chi incontra i politici per difendere interessi. L'Europa la chiede dal 2023."
+  proposta: "Chi vuole influenzare una decisione pubblica si iscrive a un registro. Senza iscrizione, niente incontri. Vale anche per sindacati e associazioni di imprese. Gli incontri dei ministri sono pubblici. I semplici cittadini restano liberi."
+08-P9:
+  nome: Controllare i conflitti di interessi di chi decide
+  problema: "Sui conflitti di interessi l'Italia ha tutte le regole richieste, ma rispetta solo il 22% dei criteri pratici. La media dei Paesi sviluppati è 45%."
+  proposta: "Ministri, presidenti di Regione, sindaci dei Comuni sopra 15.000 abitanti e alti dirigenti dichiarano beni e interessi. Per i Comuni più piccoli non cambia nulla. Un ufficio controlla sempre quelli più importanti e gli altri a sorteggio. Regole per chi passa dalla politica alle imprese."
+08-P10:
+  nome: Sapere chi c'è dietro le imprese che lavorano con lo Stato
+  problema: "Nel 2025 i contratti pubblici valevano circa 310 miliardi. Chi partecipa a una gara non deve sempre dire chi controlla davvero l'impresa."
+  proposta: "Chi partecipa a gare da 40.000 euro in su, o chiede contributi da 100.000, lo dichiara una volta sola. Un sistema automatico controlla sui registri italiani ed europei."
+08-P11:
+  nome: Controlli a sorteggio su chi spende soldi pubblici
+  problema: "Oggi i controlli sul posto arrivano soprattutto dopo una segnalazione. Chi non viene segnalato rischia molto poco."
+  proposta: "Ogni anno un sorteggio pubblico sceglie circa 300 enti. Gli ispettori controllano spese e gare e pubblicano un rapporto. Chi ha sbagliato in buona fede riceve aiuto per correggere. I casi gravi vanno ai giudici."
+
+09-C1:
+  nome: Far vedere i conti dietro le decisioni del Governo
+  problema: "Quando il Governo valuta gli effetti di una legge, non deve pubblicare i dati e i calcoli. Nessuno può controllarli."
+  proposta: "Per le leggi più importanti, dati, calcoli e ipotesi sono pubblici. I dati personali restano protetti. Un registro dice quali programmi automatici usano gli uffici e chi ha deciso."
+09-C2:
+  nome: Lo Stato non ti chiede due volte lo stesso documento
+  problema: "Nel 2025 ha usato i servizi pubblici online il 43,5% delle persone. In Europa quasi il 58%. I collegamenti tra uffici ci sono, ma si usano poco."
+  proposta: "Se un ufficio pubblico ha già un tuo dato, un altro non può chiedertelo di nuovo. Dopo tre anni, per le pratiche più comuni, puoi chiedere 30 euro all'ufficio che lo fa. Puoi vedere chi ha guardato i tuoi dati."
+09-C3:
+  nome: Tecnici in comune per i piccoli paesi
+  problema: "Sette Comuni su dieci hanno meno di 5.000 abitanti. La maggior parte non ha né esperti di gare né tecnici informatici."
+  proposta: "3.000 tecnici lavorano in squadra per più Comuni insieme. Fanno le gare, i progetti e la sicurezza dei computer. Nel programma vale per i Comuni sotto 5.000 abitanti del Sud e delle zone lontane dai centri."
+09-C4:
+  nome: Dati pubblici al sicuro, senza sorprese sui costi
+  problema: "Circa 13.000 enti pubblici hanno spostato i dati su servizi internet sicuri, con i fondi europei. Dal 2027 devono pagare da soli, e nessuno sa quanto costerà."
+  proposta: "Lo Stato concorda prezzi massimi uguali per tutti. Ogni contratto permette di cambiare fornitore e portarsi via i dati. I risparmi sono pubblici. Nel programma ci sono le regole, senza un nuovo fondo."
+09-C5:
+  nome: L'intelligenza artificiale aiuta, ma decidono le persone
+  problema: "Negli uffici pubblici l'intelligenza artificiale si usa in modo disordinato. Non esiste un elenco pubblico dei sistemi in uso."
+  proposta: "Ogni sistema che influisce su una decisione è in un elenco pubblico. Nessuna decisione che riguarda una persona può essere presa solo da una macchina. Chi ha meno pratica trova punti di aiuto, nelle zone lontane e al Sud."
+09-C6:
+  nome: Uffici pubblici che rendono conto dei risultati
+  problema: "Quasi tutti i dipendenti pubblici ricevono il voto massimo. Così non si può né premiare chi lavora bene né aiutare chi è in difficoltà."
+  proposta: "Negli enti con più di 50 dipendenti ogni ufficio pubblica tempi, arretrati ed errori. Il voto massimo va al massimo al 30% delle persone. Chi rende poco riceve prima un piano per migliorare. Le regole contro chi non lavora si applicano davvero, con tempi certi."
+09-C7:
+  nome: Le macchine fanno le pratiche, le persone aiutano le persone
+  problema: "Molto lavoro d'ufficio è ripetitivo. Manca un elenco di questi lavori e una regola su come usare il tempo risparmiato."
+  proposta: "Le pratiche ripetitive passano ai computer. Chi le faceva va allo sportello, ai controlli o ad aiutare i più fragili, con una formazione pagata. Una macchina da sola non è un motivo per licenziare. Nel programma riguarda solo gli uffici centrali dello Stato, l'INPS e il fisco. Se un ufficio intero viene chiuso, valgono le regole di un'altra proposta, la 09-C12."
+09-C8:
+  nome: Chi va in pensione insegna a chi arriva
+  problema: "Entro dieci anni può andare in pensione fino a un terzo dei dipendenti pubblici. Oggi si sostituisce quasi sempre chi esce con una figura uguale."
+  proposta: "Per ogni posto che si libera ci si chiede chi serve davvero. Nei posti più delicati il nuovo arriva quattro mesi prima, per imparare da chi va via. Chi già lavora può cambiare compito, con la formazione."
+09-C9:
+  nome: Una squadra per snellire gli uffici pubblici
+  problema: "Solo 45 enti su 108 esaminati hanno progetti di intelligenza artificiale. Nessuno misura quante ore fanno risparmiare."
+  proposta: "Una squadra pubblica entra negli uffici, lavora con chi c'è e trova dove risparmiare tempo. Misura le ore prima e dopo. Nel programma si prova con 25 persone in tre amministrazioni."
+09-C10:
+  nome: Domande per i bandi più semplici e veloci
+  problema: "Ad agosto 2026 l'Italia aveva speso circa il 15% dei fondi europei 2021-2027. Le domande hanno troppi moduli e le risposte arrivano dopo mesi."
+  proposta: "I dati si scrivono una volta sola e i moduli si compilano da soli. Un programma segnala gli errori, ma decide il funzionario. Nel programma si prova con 10 bandi in tre Regioni."
+09-C11:
+  nome: Meno lavoro ripetitivo nello Stato, meno tasse sul lavoro
+  problema: "Gli stipendi pubblici costano 197 miliardi l'anno. Quando una macchina fa il lavoro di un ufficio, il risparmio spesso si perde."
+  proposta: "Se una macchina fa bene un lavoro ripetitivo, chi va in pensione non viene sostituito. Nello Stato l'80% del risparmio accertato serve a ridurre le tasse sul lavoro. Il 20% è un premio di un anno a chi resta. Regioni e Comuni scelgono se abbassare le loro tasse. Non vale per insegnanti, medici, infermieri, giudici e polizia."
+09-C12:
+  nome: Chiudere gli uffici che non servono più
+  problema: "Usare le macchine non basta per risparmiare. In Danimarca lo Stato ha ottenuto solo un quinto del risparmio previsto, perché il tempo guadagnato era sparso in tanti uffici."
+  proposta: "In tre anni ogni ente si chiede quali attività servono ancora e quali può fare una macchina. Chi lavorava lì viene formato e spostato. Chi rifiuta due offerte adatte senza un buon motivo può perdere il posto, secondo la legge di oggi."
+09-C13:
+  nome: Aiutare i Comuni che spendono di più e danno meno servizi
+  problema: "Nel 2023 774 Comuni hanno speso più di quanto ci si aspetta da Comuni simili e dato meno servizi. La differenza è di 1,2 miliardi l'anno. Non è detto che sia tutto spreco."
+  proposta: "Il Comune riceve un'analisi gratuita per capire perché. Può scegliere un piano di tre anni per migliorare, senza tagliare servizi. I soldi risparmiati restano al Comune, per servizi o tasse locali più basse."
+09-C14:
+  nome: Lo Stato ti avvisa degli aiuti a cui hai diritto
+  problema: "Il bonus nido arriva al 31% delle famiglie con ISEE sotto 25.000 euro e al 55% di quelle un po' più ricche. Se la domanda è difficile, chi ha meno resta fuori."
+  proposta: "Nel programma ci sono solo le regole. Ogni anno ricevi un avviso con gli aiuti che potresti avere. Le lettere degli uffici sono scritte in modo chiaro. Niente sanzioni a chi sbaglia in buona fede."
+09-C15:
+  nome: Uffici pubblici che funzionano in ogni Comune
+  problema: "Nel 2025 pagava in ritardo i fornitori il 6% dei Comuni del Nord e il 48% di quelli del Sud."
+  proposta: "Nel programma ci sono solo le regole. Se manca una figura essenziale, il Comune la condivide con i vicini. Se un ente paga tardi una piccola impresa, le deve gli interessi senza che lei li chieda. I permessi di soggiorno si rinnovano online. Tra i nuovi dirigenti dello Stato almeno il 40% è donna e almeno il 40% è uomo, sempre scelti per merito."

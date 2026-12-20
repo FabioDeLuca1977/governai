@@ -93,7 +93,7 @@
   const TEMI = { generale: "Discussione generale", metodo: "Il metodo e le regole" };
   const nomeTema = (t) => {
     if (TEMI[t]) return TEMI[t];
-    const p = t.match(/^proposta:(.+)$/); if (p) { const x = (ctx.D.proposte || []).find((q) => q.id === p[1]); return x ? `${p[1]} · ${x.titolo}` : p[1]; }
+    const p = t.match(/^proposta:(.+)$/); if (p) { const x = (ctx.D.proposte || []).find((q) => q.id === p[1]); return x ? `${p[1]} · ${x.semplice && document.documentElement.dataset.lettura !== "completa" ? x.semplice.nome : x.titolo}` : p[1]; }
     const o = t.match(/^atto:(.+)$/); if (o) { const x = (((ctx.D.osservatorio || {}).atti) || []).find((q) => q.id === o[1]); return x ? `Osservatorio · ${x.titolo}` : t; }
     const l = t.match(/^lezione:(.+)$/); if (l) { const x = (((ctx.D.impara || {}).lezioni) || []).find((q) => q.id === l[1]); return x ? `Lezione · ${x.titolo}` : t; }
     const pb = t.match(/^problema:(.+)$/); if (pb) { const x = ((((ctx.D.tavolo || {}).catalogo || {}).problemi) || []).find((q) => q.id === pb[1]); return x ? `Tavolo · ${x.titolo}` : t; }

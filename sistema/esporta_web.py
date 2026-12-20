@@ -1096,6 +1096,8 @@ def main() -> int:
                    "schede": {f.stem: leggi(f) for f in sorted((RADICE / "tavolo" / "schede").glob("*.md"))}} if (RADICE / "tavolo" / "esito.json").exists() else {},
         "inefficienze": yaml.safe_load(leggi(RADICE / "programma" / "inefficienze.yaml")) if (RADICE / "programma" / "inefficienze.yaml").exists() else {},
         "lenti": yaml.safe_load(leggi(RADICE / "programma" / "lenti_economiche.yaml")) if (RADICE / "programma" / "lenti_economiche.yaml").exists() else {},
+        "parole_semplici": yaml.safe_load(leggi(RADICE / "programma" / "parole_semplici.yaml")) if (RADICE / "programma" / "parole_semplici.yaml").exists() else {},
+        "testi_semplici": yaml.safe_load(leggi(RADICE / "programma" / "testi_semplici.yaml")) if (RADICE / "programma" / "testi_semplici.yaml").exists() else {},
         "bilancio_breve": yaml.safe_load(leggi(RADICE / "programma" / "bilancio_breve.yaml")) if (RADICE / "programma" / "bilancio_breve.yaml").exists() else {},
         "numeri": {"cifre_verificate": 334, "proposte": len(proposte),
                    "varianti": int(var.drop_duplicates(["proposta_id", "variante"]).shape[0]),
