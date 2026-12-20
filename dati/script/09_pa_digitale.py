@@ -71,7 +71,7 @@ if p is not None:
     out["quota_comuni_pct"] = (100 * out["comuni"] / out["comuni"].sum()).round(1)
     out["quota_pop_pct"] = (100 * out["popolazione"] / out["popolazione"].sum()).round(1)
     out.loc[len(out)] = ["TOTALE", out["comuni"].sum(), out["popolazione"].sum(), 100.0, 100.0]
-    salva(out, "09_comuni_classi_ampiezza", "ISTAT, Popolazione residente al 1° gennaio 2026 (stima) per comune - POSAS",
+    salva(out, "09_comuni_classi_ampiezza", "ISTAT, Popolazione residente al 1° gennaio 2026 per comune - POSAS",
           "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip", "Elaborazione GovernAI per classi", area=AREA)
     print(out)
 

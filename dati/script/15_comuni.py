@@ -80,7 +80,7 @@ def collega(an: pd.DataFrame, d: pd.DataFrame, campi: list[str], cosa: str) -> p
 
 def popolazione(an: pd.DataFrame) -> pd.DataFrame:
     def anno(a: int) -> pd.DataFrame:
-        z = zipfile.ZipFile(io.BytesIO(scarica(U["pop"].format(a), f"15_POSAS_{a}_it_Comuni.zip", (f"09_POSAS_{a}_it_Comuni.zip",))))
+        z = zipfile.ZipFile(io.BytesIO(scarica(U["pop"].format(a), f"15_POSAS_{a}_it_Comuni.zip", ())))  # non il file 09_ già scaricato: nel 2026 era la stima di marzo, i dati definitivi sono del 17 dicembre
         p = pd.read_csv(z.open(z.namelist()[0]), sep=";", skiprows=1, dtype={"Codice comune": str}, encoding="utf-8-sig", keep_default_na=False)
         eta, tot = p.columns[2], next(c for c in p.columns if c in ("Totale", "Totale maschi e femmine"))
         for c in (eta, tot):          # le ultime righe del file sono note di testo

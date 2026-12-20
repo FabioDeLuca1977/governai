@@ -1945,7 +1945,7 @@
     const avvisi = [ab <= 1000 ? T.piccolo : "", campo("confini_cambiati") ? T.confini : "", Math.abs(campo("var_abitanti") || 0) > 25 ? T.salto : ""].filter(Boolean);
     const senza = campo("spesa_ab") == null && ["Sicilia", "Sardegna", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Valle d'Aosta"].includes(CM.regioni[reg]);
     return `<section class="blocco" id="cm-scheda"><h2 tabindex="-1">${esc(nome)} <small>${esc(sigla)}, ${esc(CM.regioni[reg])}</small></h2>
-      <p>${migliaia(ab)} abitanti al 1° gennaio 2026 (stima Istat). Lo confrontiamo con i Comuni ${esc(CM.fasce[fascia])}, ${["al Nord", "al Centro", "al Sud e nelle Isole"][zona]}.</p>
+      <p>${migliaia(ab)} abitanti al 1° gennaio 2026 (Istat). Lo confrontiamo con i Comuni ${esc(CM.fasce[fascia])}, ${["al Nord", "al Centro", "al Sud e nelle Isole"][zona]}.</p>
       ${avvisi.length ? `<div class="avviso"><div class="avviso-titolo">${icona("info")}Da sapere prima</div>${avvisi.map((a) => `<p>${esc(a)}</p>`).join("")}</div>` : ""}
       <p class="nota">${esc(T.simili)}</p>
       ${CM.temi.map((t) => `<section class="card blocco"><h3>${esc(t.nome)}</h3>${senza && t.id === "conti" ? `<p class="nota">${esc(T.speciale)}</p>` : ""}
