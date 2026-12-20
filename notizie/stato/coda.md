@@ -1,4 +1,4 @@
-# Coda della verifica delle notizie, 2026-12-19
+# Coda della verifica delle notizie, 2026-12-20
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
@@ -16,7 +16,7 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `tasse-piu-alte`: fonte cambiata, fonti cambiate: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en, https://www.istat.it/comunicato-stampa/pil-e-indebitamento-delle-ap-anni-2023-2025/ (scadenza 2027-03-07)
 - `superbonus`: fonte cambiata, fonti cambiate: https://www.istat.it/comunicato-stampa/superbonus-il-parere-eurostat-dopo-lo-scambio-di-informazioni-con-istat/, https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)
 
-## Bozze in attesa di approvazione (22)
+## Bozze in attesa di approvazione (23)
 
 - `atreju-101-miliardi-evasione`: ««101 miliardi frutto della lotta all'evasione» in quattro anni» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-180-mila-presenze`: «Atreju 2026 «festa dei record»: 180 mila presenze in dieci giorni» (2026-12-14, controllo: concorda_con_correzioni)
@@ -37,6 +37,7 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `atreju-tasse-diminuite`: ««Le tasse le abbiamo diminuite per tutti»: e «una maggiore pressione fiscale non significa un aumento delle tasse»» (2026-12-08, controllo: concorda_con_correzioni)
 - `giovani-svogliati`: «Le nuove generazioni sono svogliate, ed è per questo che l'Italia va così» (2026-12-08, controllo: concorda_con_correzioni)
 - `parlamentari-piu-pagati`: «I parlamentari italiani sono i più pagati d'Europa» (2026-12-16, controllo: concorda_con_correzioni)
+- `reddito-poverta`: «Il reddito di cittadinanza ha abolito la povertà» (2026-12-19, controllo: concorda)
 - `sanita-tagliata`: «Il governo ha tagliato la sanità» (2026-12-09, controllo: concorda_con_correzioni)
 - `superbonus`: «Il Superbonus ha fatto crescere l'Italia» / «Il Superbonus ha rovinato i conti pubblici» (2026-12-08, controllo: concorda_con_correzioni)
 - `tasse-piu-alte`: «In Italia le tasse sono le più alte d'Europa» (2026-12-09, controllo: concorda_con_correzioni)

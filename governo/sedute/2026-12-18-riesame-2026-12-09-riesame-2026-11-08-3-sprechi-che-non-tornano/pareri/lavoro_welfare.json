@@ -1,0 +1,209 @@
+{
+  "esperto": "lavoro_welfare",
+  "sintesi": "Secondo riesame: confermo il parere del 9 dicembre e dichiaro che cosa cambia. Il motivo del riesame è un obbligo UE (direttiva 2024/1226 sui reati per la violazione delle misure restrittive dell'Unione, procedura 2025_0229): riguarda giustizia ed esteri, non tocca occupazione, prestazioni sociali o pensioni, e su di esso non ho nulla di tecnico da dire; segnalo solo che il recepimento è un atto a invarianza di spesa e non deve assorbire le scadenze di febbraio-aprile 2027 da cui dipendono le regole della mia materia. Risposta alla domanda, invariata: nel lavoro e nel welfare gli sprechi tornano per tre vie, cioè incentivi all'assunzione e sgravi contributivi prorogati senza gruppo di confronto, deroghe pensionistiche temporanee rinnovate a ogni manovra, risparmi di personale riassorbiti da esternalizzazioni e nuovi contratti; le regole che reggono meglio ai dati sono la valutazione ex post disegnata prima dell'avvio (orizzonte 2-3 anni, dati INPS e comunicazioni obbligatorie) e la scadenza con voto esplicito. Che cosa cambia rispetto al 9 dicembre: 1) i dati del cruscotto sono gli stessi (disoccupazione 6,5% e under 25 al 21,8% a ottobre 2026, ultimo mese disponibile), quindi nessun giudizio cambia per effetto dei dati; 2) i mandati sono stati accorpati (M115 sostituisce M023 e M064 sul pilota dell'apprendistato; M116 sostituisce M065 sulla perdita di valore reale dell'Assegno di inclusione; M092 anticipa al 31/3/2027 il metodo di misura delle ore liberate), ma nessuno è consegnato: oggi nessuna regola ha un valore in euro verificato per lavoro e welfare, resta da verificare; 3) correggo una mia imprecisione: l'inflazione al 5,6% è il dato HICP di novembre del cruscotto, mentre il mandato M112 indica come scenario centrale per il 2027 il 2,8% (ISTAT); la perdita di valore reale delle prestazioni va quindi calcolata sulla media annua e a intervallo, non sul solo dato di novembre. Resta ferma l'avvertenza: la spesa che cresce perché l'aiuto arriva a chi ne ha diritto non è uno spreco, e un risparmio ottenuto perché l'aiuto non viene chiesto non è efficienza.",
+  "pareri": [
+    {
+      "tema": "Valutazione ex post obbligatoria di incentivi all'assunzione e politiche attive",
+      "parere": "Confermo: è la regola con il fondamento empirico più solido nella mia materia, a tre condizioni. 1) Il disegno di valutazione (gruppo di confronto, indicatore, dati) va scritto nella norma che istituisce o proroga la misura: senza gruppo di confronto si contano le assunzioni agevolate, non quelle aggiuntive. 2) L'orizzonte minimo è 2-3 anni: una valutazione a 12 mesi penalizza la formazione e premia gli incentivi con effetto immediato ma in buona parte non aggiuntivo. 3) Chi valuta deve avere per legge accesso ai dati INPS e alle comunicazioni obbligatorie in forma pseudonimizzata, e non è il ministero che gestisce la misura. Aggiornamento: il mandato M115, che sostituisce M023 e M064 (testo e disegno di valutazione di 02-C10 PILOTA: sorteggio stratificato per sesso e per età, una sola stima principale, effetto minimo rilevabile, data di fine), e il mandato M088 (esiti a dodici mesi di GOL su dati amministrativi) applicano questa regola a due casi. Sul disegno di M115 due osservazioni tecniche: con cinque Regioni il sorteggio deve avvenire dentro le Regioni (imprese o aree), non tra Regioni, altrimenti le unità indipendenti sono troppo poche per rilevare un effetto; e un eventuale bonus giovani nazionale nella legge di bilancio 2027 ridurrebbe la differenza di trattamento tra i due gruppi, quindi l'effetto minimo rilevabile va ricalcolato su quello scenario prima dell'avvio. Avverto che M088 è un'analisi descrittiva senza gruppo di confronto: dirà quanti lavorano dopo GOL, non quanti lavorano grazie a GOL, e non va letta come prova di efficacia né di spreco. Quanto vale: nessuna stima validata in euro; da verificare. Chi la applica: INAPP e INPS per i dati, UPB o valutatore terzo per il giudizio. Norma: clausola valutativa tipo nella L. 196/2009 o nei regolamenti parlamentari (mandato M038), con accesso ai dati e pubblicazione. Paesi: Germania (ricerca valutativa IAB) e Danimarca (agenzia STAR, sperimentazioni randomizzate); i riferimenti normativi puntuali sono da verificare.",
+      "evidenze": [
+        {
+          "fonte": "Card, Kluve e Weber, «What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations», Journal of the European Economic Association, 2018",
+          "dato": "Meta-analisi di oltre 200 valutazioni: effetti medi vicini a zero nel breve periodo, più positivi dopo 2-3 anni; la formazione rende di più nel medio periodo; i programmi di occupazione pubblica diretta sono i meno efficaci"
+        },
+        {
+          "fonte": "Sestito e Viviano, «Firing costs and firm hiring: evidence from an Italian reform», Economic Policy, 2018 (Banca d'Italia)",
+          "dato": "Sull'esonero contributivo del 2015: una quota rilevante delle nuove assunzioni a tempo indeterminato è attribuibile all'incentivo, con costo elevato per posto aggiuntivo; le quote precise (ordine del 40%, dati del Veneto) sono da verificare sul testo"
+        },
+        {
+          "fonte": "Scheda 02-C9, programma GovernAI (Ministero del lavoro e INAPP, note di monitoraggio GOL)",
+          "dato": "GOL: 4,4 mld PNRR più 1 mld; 3.076.507 beneficiari rendicontati al 31/12/2025 contro un obiettivo di 3 milioni. Misura le prese in carico, non l'effetto sull'occupazione; la scheda indica le cifre come da riscontrare sull'originale"
+        },
+        {
+          "fonte": "Scheda 02-C10, programma GovernAI (INAPP-INPS, XXII rapporto sull'apprendistato)",
+          "dato": "569.264 apprendisti nel 2022, il 97,7% con contratto professionalizzante; circa uno su cinque ha svolto la formazione pubblica prevista: l'agevolazione contributiva è pagata anche quando la formazione non c'è"
+        },
+        {
+          "fonte": "Ordine del giorno della seduta del 18/12/2026, mandati aperti M115 e M088",
+          "dato": "M115 (sostituisce M023 e M064): testo e disegno di valutazione di 02-C10 PILOTA entro il 28/2/2027; M088: analisi INPS-INAPP sugli esiti a dodici mesi di GOL entro il 30/4/2027; nessuno dei due è consegnato"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non esiste una stima validata di quanta spesa italiana per incentivi al lavoro sia priva di effetto aggiuntivo: il valore in euro della regola è da verificare. Manca una valutazione controfattuale italiana di GOL. La letteratura è divisa sull'entità del peso morto degli sgravi generalizzati (sulla decontribuzione per il Mezzogiorno le valutazioni sono poche e da verificare). I risultati di altri Paesi non si trasferiscono automaticamente a un mercato del lavoro con forti divari territoriali. Non so se la legge di bilancio 2027 approvata contenga un bonus giovani nazionale né con quali requisiti: da verificare sul testo, perché cambia il gruppo di confronto del pilota."
+    },
+    {
+      "tema": "Clausole di scadenza su agevolazioni fiscali e contributive per il lavoro",
+      "parere": "Confermo. La scadenza con voto esplicito e scheda di valutazione (01-P2, in vigore nella variante PIENA) è efficace contro la proroga automatica, ma nel lavoro ha due effetti collaterali da prevenire nel testo. Primo: gli incentivi che scadono a data fissa spostano le assunzioni nel tempo (anticipo prima della scadenza, calo dopo) senza aumentarle; servono almeno 12 mesi di preavviso e, dove si riduce, un'uscita graduale. Secondo: il perimetro. Gli esoneri e gli sgravi contributivi sono minori entrate degli enti previdenziali e, salvo verifica, non rientrano tra le 573 spese fiscali censite dal MEF. Aggiornamento: il Consiglio ha affidato la verifica alla Ragioneria con il mandato M035 (28/2/2027), non ancora consegnato, e con il mandato M110 ha chiesto l'elenco dei regimi di aiuto fondati sul regolamento (UE) 651/2014 che finiscono il 31/12/2026 per durata propria: se tra questi ci sono incentivi all'assunzione (giovani, donne, Mezzogiorno: da verificare sull'elenco), la cessazione a fine anno senza preavviso è esattamente il caso di calendario che segnalo, e la scelta tra proroga e cessazione va dichiarata, non subita; finché non lo è, la parte più costosa degli incentivi al lavoro può restare fuori dalla regola. Con la disoccupazione giovanile al 21,8% segnalo un rischio di calendario: una scadenza che cadesse nel 2027 su incentivi per i giovani senza preavviso produrrebbe un calo di assunzioni proprio nella fascia in allerta. Chi la applica: MEF per le spese fiscali, Ministero del lavoro e INPS per le agevolazioni contributive, con la stessa Commissione. Scelta di valore che spetta al Consiglio: quali agevolazioni per famiglia e disabilità esentare dalla scadenza (non dalla valutazione).",
+      "evidenze": [
+        {
+          "fonte": "Scheda 01-P2, programma GovernAI (MEF, Rapporto sulle spese fiscali 2025; UPB, Focus 4/2024)",
+          "dato": "573 spese fiscali erariali per 129,7 mld nel 2026; l'UPB ne contava 466 nel 2018 e 625 nel 2024"
+        },
+        {
+          "fonte": "INPS, Osservatorio sul precariato, dati 2015-2016",
+          "dato": "Picco di assunzioni e trasformazioni a tempo indeterminato a dicembre 2015, prima della riduzione dell'esonero triennale, e calo nei mesi successivi; l'entità precisa è da verificare"
+        },
+        {
+          "fonte": "INPS, Rapporto annuale (sezione sulle agevolazioni contributive)",
+          "dato": "Importo annuo complessivo delle agevolazioni contributive e sua crescita negli ultimi anni: da verificare"
+        },
+        {
+          "fonte": "Eurostat, tasso di disoccupazione mensile destagionalizzato (serie del cruscotto, dati/serie/00c_disoccupazione_mensile.csv)",
+          "dato": "Under 25: 21,8% a ottobre 2026 contro 19,1% a ottobre 2025; totale 6,5% a ottobre 2026 (+0,8 punti in dodici mesi)"
+        },
+        {
+          "fonte": "Ordine del giorno della seduta del 18/12/2026, mandati M035 e M110",
+          "dato": "M035: tabella delle 573 spese fiscali in quattro gruppi e verifica se gli sgravi contributivi INPS rientrano nel perimetro di 01-P2, entro il 28/2/2027; M110: elenco dei regimi fondati sul Reg. (UE) 651/2014 in scadenza il 31/12/2026, entro il 31/12/2026; nessuno dei due è consegnato"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho verificato sul Rapporto MEF se e quali agevolazioni contributive siano già censite tra le spese fiscali: è l'oggetto del mandato M035. Non sappiamo quanta parte dei 7,37 mld di riordino del Piano strutturale riguardi misure per il lavoro (mandato M011). L'esperienza internazionale sulle clausole di scadenza è mista: dove il rinnovo è in blocco, la scadenza diventa un rito. Non so quali incentivi all'assunzione oggi in vigore poggino sul regolamento di esenzione in scadenza il 31/12/2026: è l'oggetto del mandato M110, da verificare."
+    },
+    {
+      "tema": "Automazione delle procedure ripetitive della PA: effetti sul lavoro e condizioni perché il risparmio sia vero",
+      "parere": "Confermo, con un aggravio sul lato giovani. L'automazione libera ore, ma il risparmio di bilancio arriva solo se si chiudono funzioni intere, si ricolloca davvero il personale e si misura la spesa totale per funzione (personale più esternalizzazioni, somministrazione e consulenze). Le esperienze documentate mostrano risparmi dichiarati molto superiori a quelli dimostrati e mobilità che diventa parcheggio. La sequenza decisa dal Consiglio (09-C7 ESSENZIALE in vigore; 09-C11 e 09-C12 non adottate; metodo di misura delle ore anticipato al 31/3/2027 con il mandato M092, con dati solo per processo e per ufficio; posti vacanti per provincia con il mandato M040 entro il 30/6/2027) è coerente con l'evidenza: prima la misura, poi le decisioni sui posti. Tre rischi per il lavoro restano: l'esposizione è più alta per le mansioni impiegatizie, in maggioranza svolte da donne; la non sostituzione riduce gli ingressi di giovani nella PA mentre la disoccupazione under 25 sale (21,8% a ottobre 2026, +2,7 punti in un anno); il personale delle ditte esternalizzate non ha le garanzie dei dipendenti pubblici. Sul vincolo della domanda: le ore liberate si misurano per processo e per ufficio; il controllo a distanza del singolo è già limitato dall'art. 4 della L. 300/1970, applicabile al lavoro pubblico (rinvio dell'art. 51 del d.lgs. 165/2001, da verificare sul testo vigente). Chi la applica: Funzione pubblica e AgID per la mappa, Ragioneria per la certificazione, con accordo sindacale prima di ogni progetto.",
+      "evidenze": [
+        {
+          "fonte": "Scheda 09-C12, programma GovernAI (Rigsrevisionen, Danimarca, gennaio 2016)",
+          "dato": "Posta digitale obbligatoria: nel 2015 lo Stato ha tagliato 48 milioni di corone su 244 attesi, circa un quinto, perché il tempo risparmiato era disperso in molti uffici"
+        },
+        {
+          "fonte": "Scheda 09-C12, programma GovernAI (National Audit Office, Regno Unito, 2007)",
+          "dato": "Programma Gershon: dei 13,3 mld di sterline di efficienze dichiarate, solo il 26% era dimostrato"
+        },
+        {
+          "fonte": "Scheda 09-C12, programma GovernAI (dati dei ministeri portoghesi riportati dalla stampa; Corte dei conti, Sezione autonomie, 8/2016)",
+          "dato": "Portogallo 2006-2008: su 1.734 dipendenti in mobilità speciale meno del 10% ricollocato in due anni (dato di stampa, non ufficiale). Italia, Province 2015-2017: circa 20.000 dipendenti ricollocati in circa due anni, risparmi non dimostrati"
+        },
+        {
+          "fonte": "ILO, Working Paper 140, 2025 (citato nella scheda 09-C7)",
+          "dato": "Nei Paesi ad alto reddito il 9,6% dei posti di lavoro femminili è nella fascia di massima esposizione all'IA generativa, contro il 3,5% di quelli maschili"
+        },
+        {
+          "fonte": "INPS, Osservatorio sui lavoratori pubblici, 11/11/2025 (citato nella scheda 09-C8)",
+          "dato": "Oltre 3,7 milioni di lavoratrici e lavoratori pubblici; 661.919 (17,7%) nella fascia 55-59 anni; al massimo un terzo andrà in pensione entro dieci anni"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non esiste una mappa nazionale dei processi ripetitivi né una misura delle ore liberabili nella PA italiana: 09-C7 ha oggi zero ore certificate e gli scenari di risparmio di 09-C11 e 09-C12 sono stime del progetto, non dati. La letteratura sull'effetto dell'IA generativa sull'occupazione impiegatizia è recente e discorde tra sostituzione e complemento. Il dato portoghese viene dalla stampa. Non so quanti ingressi di giovani nella PA sono previsti nel 2027 a legislazione vigente: da verificare."
+    },
+    {
+      "tema": "Revisione della spesa e prestazioni sociali: distinguere lo spreco dal diritto non esercitato",
+      "parere": "Confermo. Nelle prestazioni sociali la revisione annuale o a base zero deve usare due indicatori insieme: la spesa e la quota di aventi diritto raggiunti. Senza il secondo, una misura complicata che pochi chiedono appare efficiente e una misura automatica che arriva a tutti appare uno spreco. Lo spreco vero è di tre tipi: pagamenti non dovuti perché i redditi usati sono vecchi di due anni, costi di intermediazione, sovrapposizioni tra bonus. Su tutti e tre la leva è la qualità dei dati (registro mensile dei redditi, ISEE precompilato), non il taglio lineare. Aggiornamento: con l'inflazione sopra il 3% (5,6% l'HICP di novembre nel cruscotto; 2,8% lo scenario centrale 2027 indicato nel mandato M112: lo scarto tra i due numeri va chiarito alla fonte) importi e soglie non indicizzati perdono valore reale, e la spesa per prestazioni scende in termini reali senza che nessuno l'abbia deciso. Una revisione della spesa non deve contare questa erosione come risparmio ottenuto; la quantificazione per l'Assegno di inclusione, sulla media annua e a fine anno, è chiesta all'INPS con il mandato M116, che sostituisce M065 e fissa importi e soglie del pilota 02-C4 in termini reali. Chi la applica: INPS misura e pubblica ogni anno la quota di aventi diritto raggiunti per fascia di ISEE e territorio, in forma aggregata. Scelta di valore che spetta al Consiglio: quanta maggiore spesa per prestazioni accettare come effetto di un accesso più semplice, con spread a 120 punti base (fuori dalle allerte per la variazione, non per il livello) e debito in salita.",
+      "evidenze": [
+        {
+          "fonte": "Scheda 09-C14, programma GovernAI (INPS; Banca d'Italia)",
+          "dato": "L'Assegno unico, quasi automatico, raggiunge il 94,8% dei figli; il bonus nido arriva al 31% delle famiglie con ISEE sotto 25.000 euro; l'Assegno di inclusione raggiunge 608.000 famiglie, circa metà della platea potenziale stimata dalla Banca d'Italia"
+        },
+        {
+          "fonte": "Scheda 09-C14, programma GovernAI (INPS; Ministero del lavoro)",
+          "dato": "Nel 2025 l'83,4% degli 11 milioni di ISEE è passato da un CAF; lo Stato paga almeno 0,68 mld l'anno a CAF e patronati; 1,2 milioni di famiglie ricevono l'Assegno unico senza ISEE, in media 82 euro al mese contro 372"
+        },
+        {
+          "fonte": "ISTAT, La povertà in Italia – Anno 2025, ottobre 2026; INPS, Osservatorio ADI-SFL, luglio 2026 (dossier 02)",
+          "dato": "5,4 milioni di persone in povertà assoluta (9,3%), 2,1 milioni di famiglie; l'ADI raggiunge 690 mila nuclei a giugno 2026, importo medio 672 euro al mese"
+        },
+        {
+          "fonte": "Eurostat, HICP (cruscotto della seduta); ordine del giorno, mandato M112",
+          "dato": "Inflazione al 5,6% annuo a novembre 2026, 4,5 punti sopra un anno prima; il mandato M112 indica per il 2027 uno scenario centrale al 2,8% (ISTAT) e tratta il 5,6% come scenario alto"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "L'importo dei pagamenti non dovuti e recuperati dall'INPS sulle prestazioni legate al reddito è da verificare. I due dati sui nuclei ADI (608.000 e 690 mila) vengono da schede e date diverse: vanno riconciliati sulla fonte INPS. La maggiore spesa attesa da un accesso più semplice non è stimata (mandato M031, 31/3/2027). La perdita di valore reale di importi e soglie nel 2026-2027 non è ancora quantificata (mandato M116, 28/2/2027). Le stime di platea potenziale dipendono da ipotesi su redditi e patrimoni non dichiarati. Non so spiegare lo scarto tra il 5,6% del cruscotto e il 2,8% dello scenario centrale: finché non è chiarito, ogni stima dell'erosione reale va data a intervallo."
+    },
+    {
+      "tema": "Pensioni: le deroghe temporanee come spesa che ritorna",
+      "parere": "Confermo, con un dato in più. La voce di spesa sociale in cui il ritorno è più documentato è quella delle uscite anticipate in deroga, introdotte come temporanee e rinnovate o sostituite a ogni legge di bilancio, e delle sospensioni dell'adeguamento dei requisiti alla speranza di vita. Il disegno di legge di bilancio 2027 ripete lo schema, secondo le sintesi disponibili: un fondo di circa 850 milioni l'anno per l'uscita anticipata con requisiti rinviati a un decreto e la proroga dell'APE sociale (da verificare sul testo bollinato e sulla relazione tecnica). Una regola permanente coerente con la domanda è procedurale: ogni deroga ai requisiti ordinari ha una scadenza, una stima pluriennale validata dalla Ragioneria e una relazione ex post dell'INPS su quanti l'hanno usata e a quale costo effettivo, prima di ogni proroga. La misura 02-C8, in vigore nella variante ESSENZIALE, riguarda la perequazione e non le deroghe ai requisiti: la relazione ex post dell'INPS sulle deroghe non è coperta da nessuna misura in vigore, ed è un adempimento su dati che l'INPS già possiede. L'esperienza internazionale dice che i meccanismi automatici aiutano ma non bastano: i governi li sospendono quando scattano. La scelta tra flessibilità in uscita e sostenibilità è politica e spetta al Consiglio.",
+      "evidenze": [
+        {
+          "fonte": "RGS, Le tendenze di medio-lungo periodo del sistema pensionistico e socio-sanitario, aggiornamento 2026, luglio 2026 (dossier 02)",
+          "dato": "Spesa pensionistica al 15,2% del PIL nel 2025, picco atteso al 17,1% nel 2041; con requisiti congelati, senza aggancio alla speranza di vita, il picco salirebbe al 18,0% nel 2043"
+        },
+        {
+          "fonte": "OCSE, Pensions at a Glance 2021, capitolo sui meccanismi automatici di aggiustamento",
+          "dato": "Circa due terzi dei Paesi OCSE hanno qualche meccanismo automatico; diversi sono stati sospesi o modificati quando sono scattati (per esempio il meccanismo di equilibrio svedese dopo il 2009)"
+        },
+        {
+          "fonte": "Leggi di bilancio 2019-2026 e d.l. 4/2019; disegno di legge di bilancio 2027 (sintesi di stampa citate nel dossier 02)",
+          "dato": "Sequenza di deroghe annuali (Quota 100, poi 102 e 103; Opzione donna; APE sociale); per il 2027 fondo di circa 850 milioni l'anno per l'uscita anticipata e proroga dell'APE sociale: da verificare sul testo; il costo complessivo a consuntivo delle deroghe è da verificare su INPS e UPB"
+        },
+        {
+          "fonte": "giuridico/quadro.md, programma GovernAI (Corte cost. 70/2015, 173/2016, 234/2020)",
+          "dato": "Limiti costituzionali: prelievi al massimo triennali, progressivi e interni al sistema; tagli alla perequazione graduati e non ripetuti"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho potuto verificare i consuntivi INPS e UPB delle singole deroghe né il testo della manovra 2027, in esame o appena approvata dalle Camere (stato da verificare in Gazzetta): importi e requisiti sono da verificare. Gli effetti delle uscite anticipate sull'occupazione dei giovani sono controversi: la letteratura prevalente non trova una sostituzione uno a uno, quindi la disoccupazione giovanile in salita non è un argomento tecnico a favore di nuove deroghe."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "01-P2",
+      "giudizio": "condizionato",
+      "motivo": "Confermo, senza cambiamenti dal 9 dicembre. La scadenza con scheda di valutazione e voto esplicito è lo strumento giusto contro gli incentivi al lavoro prorogati senza prova. Il Consiglio ha accolto la mia condizione sul perimetro con il mandato M035, ma la verifica non è ancora consegnata: fino ad allora gli sgravi contributivi possono restare fuori, e resta il rischio di anticipi e cali di assunzioni attorno alle scadenze.",
+      "condizione": "Alla consegna di M035, estendere la stessa regola (scadenza, scheda, voto) alle agevolazioni contributive gestite dall'INPS se risultano fuori perimetro; per gli incentivi all'assunzione preavviso di almeno 12 mesi e uscita graduale, con nessuna scadenza senza preavviso sugli incentivi per i giovani finché l'allerta sulla disoccupazione under 25 è attiva; nella scheda l'indicatore delle assunzioni aggiuntive con gruppo di confronto e orizzonte di almeno 24 mesi. Per gli incentivi all'assunzione che risultassero tra i regimi in scadenza il 31/12/2026 (mandato M110), dichiarare la scelta tra proroga e cessazione prima della data, non dopo."
+    },
+    {
+      "proposta": "09-C7",
+      "giudizio": "favorevole",
+      "motivo": "Confermo, sulla variante ESSENZIALE in vigore: misura le ore prima di contare risparmi, prevede l'accordo con i sindacati, la riqualificazione con priorità alle aree più esposte, dati per genere e una clausola per il personale delle ditte esternalizzate. La misura per processo e per ufficio rispetta il vincolo sulla sorveglianza dei singoli. Il metodo di misura, anticipato al 31/3/2027 con il mandato M092 (base di partenza su tempi, volumi ed errori rilevati dai sistemi, dati solo per processo e per ufficio), è il passaggio da cui dipende tutto il resto; la regola per cui le somme del 2027 si impegnano solo per processi con base di partenza rilevata è coerente con l'evidenza sui risparmi dichiarati e non dimostrati."
+    },
+    {
+      "proposta": "09-C11",
+      "giudizio": "condizionato",
+      "motivo": "Confermo, e la scelta del Consiglio di non adottarla per ora è coerente con i dati. Le regole contro l'elusione (spesa consolidata con le partecipate, spesa totale per funzione, costo per servizio) rispondono ai modi documentati in cui la spesa di personale ritorna. Gli scenari da 50.000 a 218.000 posti non sostituiti restano stime del progetto senza una mappa dei processi, e la non sostituzione riduce gli ingressi di giovani con la disoccupazione under 25 al 21,8%, in salita di 2,7 punti in un anno.",
+      "condizione": "Rientro solo dopo la prima certificazione delle ore liberate di 09-C7 e solo nella variante PILOTA sulle stesse amministrazioni; non usare gli scenari come copertura né come obiettivo di posti; pubblicare ogni anno il saldo tra uscite e ingressi per età e genere e mantenere una quota di ingressi per giovani nei profili tecnici (09-C3, apprendisti di 02-C10)."
+    },
+    {
+      "proposta": "09-C12",
+      "giudizio": "condizionato",
+      "motivo": "Confermo. Chiudere funzioni intere è il solo modo documentato di trasformare l'automazione in risparmio, ma le ricollocazioni riuscite sono poche: sotto il 10% in due anni in Portogallo (dato di stampa), risparmi non dimostrati per le Province italiane. La condizione di rientro fissata dal Consiglio con il mandato M040 (elenco delle funzioni candidate con i posti vacanti compatibili per provincia) è quella che avevo chiesto. La cessazione del rapporto dopo due rifiuti e 24 mesi di disponibilità pesa in modo diverso su chi ha carichi di cura o vive lontano dai posti offerti: è una scelta di valore che spetta al Consiglio.",
+      "condizione": "Variante PILOTA con valutazione indipendente, dopo la consegna di M040; chiusura di una funzione solo quando esistono posti vacanti reali nella stessa provincia e il percorso di riqualificazione è finanziato; definizione per legge di «offerta adeguata» che tenga conto di distanza, orario, carichi di cura e disabilità; obiettivo dell'80% di ricollocati entro 12 mesi verificato prima di ogni estensione."
+    },
+    {
+      "proposta": "01-P18",
+      "giudizio": "favorevole",
+      "motivo": "Confermo nel merito tecnico: un registro mensile dei redditi riduce alla fonte i pagamenti non dovuti e i recuperi successivi su prestazioni oggi calcolate su redditi di due anni prima, e rende possibile l'uscita graduale dall'ADI. Con l'inflazione al 5,6% il ritardo di due anni nei redditi pesa di più, perché redditi nominali e soglie si muovono in fretta. Il rinvio deciso dal Consiglio per ragioni di copertura è una scelta di bilancio che non contesto; segnalo solo che la variante PILOTA (0,005 mld) permetterebbe di misurare i pagamenti non dovuti evitati prima di decidere la spesa permanente. Restano ferme le garanzie sui dati indicate nella scheda (base di legge, finalità chiuse, valutazione d'impatto)."
+    },
+    {
+      "proposta": "09-C14",
+      "giudizio": "condizionato",
+      "motivo": "Confermo. Riduce costi di intermediazione e disparità di accesso, ma fa crescere la spesa per prestazioni già previste dalla legge. Non è spreco, e una regola contro gli sprechi non deve contarla come tale; va però stimata e coperta, con spread a 120 punti base e debito in salita. La variante ZERO in vigore è coerente con questa condizione.",
+      "condizione": "Attendere la stima INPS-Ragioneria del mandato M031 (31/3/2027) prima di passare oltre la variante ZERO; pubblicare ogni anno la quota di aventi diritto raggiunti in forma aggregata, per fascia di ISEE e territorio."
+    },
+    {
+      "proposta": "02-C9",
+      "giudizio": "condizionato",
+      "motivo": "Confermo il giudizio condizionato del 9 dicembre (l'8 novembre ero favorevole). Nel metodo resta il modello di clausola valutativa da replicare: sperimentazione randomizzata in 10 province, valutazione controfattuale INAPP pubblicata, revisione del percorso intensivo se dopo 3 anni non c'è effetto sull'occupazione. Ma la misura non è in vigore perché i fondi di coesione risultano impegnati per intero (2,00 su 2,00 mld) e la quota riprogrammabile non è nota. L'analisi del mandato M088 è utile ma non sostituisce il pilota, perché non ha gruppo di confronto.",
+      "condizione": "Rientro quando la tabella del mandato M067 (28/2/2027) mostra risorse FSE+ riprogrammabili con l'assenso delle Regioni titolari; disegno randomizzato e calcolo di potenza depositati prima dell'avvio; nel frattempo M088 pubblicato con la dichiarazione esplicita che misura gli esiti e non l'effetto."
+    },
+    {
+      "proposta": "02-C10",
+      "giudizio": "condizionato",
+      "motivo": "Limitatamente al metodo chiesto dalla domanda. La variante PILOTA in vigore è il primo incentivo al lavoro del programma con valutazione scritta prima dell'avvio (mandato M115, che sostituisce M023 e M064): è l'applicazione diretta della regola sulla valutazione ex post. Oggi l'agevolazione dell'apprendistato è pagata anche quando la formazione non c'è (circa uno su cinque svolge la formazione pubblica), quindi senza gruppo di confronto e senza verifica della formazione il pilota ripeterebbe lo spreco che vuole correggere.",
+      "condizione": "Nessuna estensione oltre la PILOTA prima dei risultati; indicatore principale le assunzioni aggiuntive e la permanenza a 24 mesi, non il numero di contratti agevolati; agevolazione legata alla formazione effettivamente svolta e registrata; data di fine in legge. Sorteggio dentro le Regioni e non tra Regioni; effetto minimo rilevabile ricalcolato se la legge di bilancio 2027 introduce un bonus giovani nazionale; monitoraggio trimestrale delle assunzioni dei giovani letto come dato descrittivo, non come prova di effetto."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "disoccupazione",
+      "condizione": ">",
+      "soglia": 6.3,
+      "periodo": "2026-12",
+      "probabilita": 0.75
+    },
+    {
+      "indicatore": "disoccupazione_giovani",
+      "condizione": ">",
+      "soglia": 20.0,
+      "periodo": "2026-12",
+      "probabilita": 0.8
+    },
+    {
+      "indicatore": "neet",
+      "condizione": "<",
+      "soglia": 14.0,
+      "periodo": "2026",
+      "probabilita": 0.7
+    }
+  ]
+}

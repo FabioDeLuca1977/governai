@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-19T09:35",
+ "generato": "2026-12-20T09:36",
  "schede": {
   "vitalizi-meloni": {
    "stato": "aggiornata",
@@ -224,6 +224,14 @@
    "motivo": "Fonte cambiata: la sentinella segnala la pagina in inglese del Bundestag. È cambiata solo la pagina: rispetto alla copia archiviata del 28 ottobre 2026 sono diverse le voci dei menu e la data di stampa, non il testo sui compensi (11.833,47 euro). La stessa pagina contiene però due importi vecchi (11.227,20 euro e un rimborso di 4.725,48 euro), mentre quella in tedesco, stato luglio 2026, dà 11.833,47 e 5.467,27. Alla riapertura sono emerse due novità non legate alla segnalazione: la rinuncia del Bundestag all'aumento 2026 (10 luglio 2026) e la proroga del blocco alla Camera fino al 2028 (17 dicembre 2025), che correggono o completano la scheda.",
    "aggiorna": true,
    "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "reddito-poverta",
+   "titolo": "Il reddito di cittadinanza ha abolito la povertà",
+   "data": "2026-12-19",
+   "motivo": "Fonte cambiata: la sentinella segnala le pagine ISTAT «La povertà in Italia» 2024 (19 dicembre 2026) e 2025 (18 dicembre 2026). Alla riapertura i due comunicati hanno la stessa data di pubblicazione (14 ottobre 2025 e 15 ottobre 2026), gli stessi file allegati (PDF creati il 14 ottobre 2025 e il 15 ottobre 2026, tavole salvate il 13 ottobre 2025 e il 12 ottobre 2026) e gli stessi numeri della scheda: nessuna revisione dei dati. L'impronta delle pagine si calcola sul testo visibile, compresi menu, modulo dei commenti e piè di pagina del sito: il cambiamento riguarda con ogni probabilità queste parti comuni, ma senza una copia precedente non si può dire quale. La riverifica ha però trovato nella banca dati ISTAT la serie ricostruita dal 2014, che chiude il punto rimasto «da verificare» e corregge tre valori della tabella.",
+   "aggiorna": true,
+   "controllo": "concorda"
   },
   {
    "id": "sanita-tagliata",

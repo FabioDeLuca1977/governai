@@ -1,0 +1,213 @@
+{
+  "esperto": "europa_esteri",
+  "sintesi": "Risposta alla domanda di riesame, per la parte europea: il motivo del riesame, la direttiva (UE) 2024/1226 sui reati per la violazione delle sanzioni dell'Unione, non tocca nessuna delle sei regole contro gli sprechi e non sposta nessun giudizio. Secondo il verbale della seduta del 18/12 sui servizi risulta attuata dal d.lgs. 211/2025, notificato alla Commissione il 10/1/2026: ciò che manca è la prova che il recepimento sia completo e la risposta alla messa in mora 2025_0229, già affidate al mandato M124. Confermo quindi il parere del 9 dicembre: gli sprechi non tornano se le regole sono agganciate al percorso di spesa netta del regolamento (UE) 2024/1263, alle raccomandazioni del Semestre 2026 e agli standard UE sui dati; nessuna delle sei regole è imposta in quanto tale dal diritto UE e nessuna fonte UE ne stima il valore per l'Italia. Rispetto al 9 dicembre cambiano tre fatti: (1) il 16/12/2026 la Commissione ha adottato il nuovo regolamento generale di esenzione sugli aiuti di Stato, applicabile dal 1/1/2027 (testo non letto: date transitorie da riscontrare), e questo toglie il rischio di vuoto ma non proroga le leggi italiane; (2) il 30/11/2026 la Commissione ha valutato positivamente la decima e ultima rata del PNRR (pagamento da verificare), quindi dal 2027 il controllo esterno a traguardi finisce davvero; (3) le procedure d'infrazione fiscali sul trattamento di redditi o soggetti esteri sono salite da quattro a cinque. Le mie condizioni sono ora quasi tutte dentro mandati (M090, M102, M104, M105, M110, M092), ma nessuno è chiuso: restano aperte.",
+  "pareri": [
+    {
+      "tema": "Il motivo del riesame: direttiva (UE) 2024/1226 e procedura 2025_0229. Un obbligo già attuato si prova, non si riscrive",
+      "parere": "La direttiva definisce reati e sanzioni per chi viola le misure restrittive dell'Unione (materia delle aree 07 e 08): non riguarda revisione della spesa, valutazione, spese fiscali, appalti, automazione o costi standard. Non cambia quindi nessuna delle decisioni di questa seduta. Sul merito europeo dico tre cose. Primo: il registro la classifica «critica» perché il termine è scaduto il 20/5/2025 e la procedura è aperta, ma risulta una misura italiana notificata il 10/1/2026 (d.lgs. 211/2025). Una procedura per mancato recepimento resta aperta finché la Commissione non la archivia, anche dopo la notifica: lo stato «aperta» non dice se manca la legge o se manca solo l'archiviazione. Secondo: il rischio non è nullo. Per le direttive legislative non comunicate la Commissione può chiedere alla Corte sanzioni pecuniarie già con il primo ricorso (art. 260, par. 3, TFUE), e una notifica che la Commissione giudica parziale non chiude la procedura. La cosa utile è quella già decisa: tabella di concordanza articolo per articolo e risposta alla messa in mora (mandato M124, 31/1/2027), non un secondo atto di recepimento. Terzo, un solo punto di contatto con questa seduta: gli indicatori di rischio negli appalti (08-P7) non devono trasformare una condanna o un'indagine per violazione di sanzioni in esclusione automatica, perché le cause di esclusione sono quelle delle direttive appalti; i divieti di aggiudicazione legati alle sanzioni derivano direttamente dai regolamenti UE sulle misure restrittive e si applicano a prescindere dal cruscotto (dettaglio degli articoli da verificare). Segnalo infine un dato di metodo, senza proporre regole: è almeno il quinto riesame aperto da un obbligo che poi risulta già attuato; una seduta così non porta fatti nuovi sulle misure.",
+      "evidenze": [
+        {
+          "fonte": "europa/scadenze.csv (aggiornato al 18/12/2026; fonte EUR-Lex, misure nazionali di recepimento), riga 32024L1226",
+          "dato": "Direttiva (UE) 2024/1226 del 24/4/2024; termine di recepimento 20/5/2025; stato «procedura d'infrazione aperta»; 1 misura italiana notificata il 10/1/2026 («decreto legislativo 30 dicembre 2025, n. 211»); aree 07 e 08; proposta collegata dal registro 07-C2."
+        },
+        {
+          "fonte": "europa/infrazioni.csv (fonte EUR-Infra, Dipartimento per gli affari europei)",
+          "dato": "Procedura 2025_0229, «Mancato recepimento della direttiva UE 2024/1226», DG Giustizia, fase: messa in mora ex art. 258 TFUE."
+        },
+        {
+          "fonte": "Verbale della seduta 2026-12-18-riesame-2026-12-08-riesame-2026-11-08-2-servizi-che-rendono (evidenze citate dal giurista: Normattiva, d.lgs. 211/2025 e L. 91/2025)",
+          "dato": "D.lgs. 30/12/2025 n. 211, «Attuazione della direttiva 2024/1226/UE», GU n. 6 del 9/1/2026, 13 articoli, in vigore dal 24/1/2026, con clausola di invarianza finanziaria; delega nell'art. 5 della L. 91/2025. Il confronto articolo per articolo con la direttiva non è stato fatto. Non ho riletto io il decreto."
+        },
+        {
+          "fonte": "Trattato sul funzionamento dell'Unione europea, art. 260, par. 3",
+          "dato": "Quando uno Stato non comunica le misure di attuazione di una direttiva adottata con procedura legislativa, la Commissione può chiedere alla Corte, già con il ricorso per inadempimento, una somma forfettaria o una penalità. Importi applicabili all'Italia: da verificare sulla comunicazione della Commissione in vigore."
+        },
+        {
+          "fonte": "Ordine del giorno della seduta, mandati M113 e M124",
+          "dato": "M113 inserisce la direttiva 2024/1226 e la procedura 2025_0229 nell'elenco unico delle direttive critiche (M103); M124 chiede entro il 31/1/2027 la lettura della messa in mora, la risposta italiana e la tabella di concordanza, controllando per primi sanzioni agli enti, prescrizione, giurisdizione, strumenti investigativi e dati statistici."
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non so perché la procedura 2025_0229 resti aperta undici mesi dopo la notifica: può essere un ritardo del registro o una contestazione di merito; il testo della messa in mora non è nell'archivio. Non ho confrontato il d.lgs. 211/2025 con la direttiva e non so se la Commissione consideri completa la notifica. Non conosco gli importi delle sanzioni che la Commissione chiederebbe. Il rapporto tra violazione delle sanzioni e cause di esclusione dagli appalti lo indico in via generale: gli articoli precisi (direttiva 2014/24/UE, art. 57; regolamento (UE) 833/2014) sono da verificare sul testo vigente."
+    },
+    {
+      "tema": "Revisione della spesa e tetti: coerenza con il quadro di bilancio UE, aggiornamento",
+      "parere": "Confermo senza modifiche di sostanza. Revisione periodica e tetti per ministero sono coerenti con le regole UE e rispondono a una raccomandazione vigente; conviene esprimerli nella grandezza che l'UE sorveglia (la spesa netta) e contare i risparmi solo a consuntivo. Il regolamento (UE) 2024/1263 non impone né la revisione annuale né la base zero: sono scelte nazionali, e non conosco esempi europei duraturi di base zero generalizzata (constatazione mia, non dato certificato). Restano aperti i tre punti del 9 dicembre, ora dentro un mandato con data: il mandato M090 (31/1/2027) chiede la tabella di concordanza tra la direttiva (UE) 2024/1265 e le dodici misure notificate, e una pagina sui regolamenti (UE) 2026/2668 e 2026/2669. Fino a quella consegna non si può dire quale parte di 01-P16 e 01-P17 sia recepimento dovuto, e nel disegno di legge sulla L. 243/2012 non conviene scrivere rinvii ai regolamenti 473/2013 e 1173/2011 senza aver letto le modifiche. La clausola di salvaguardia adottata il 9/11/2026 va tenuta distinta nei tetti per ministero: secondo il quadro del progetto riguarda difesa ed energia e non apre spazio per altra spesa. Con inflazione al 5,6% a novembre e tetto nominale all'1,9% nel 2027, il percorso UE è una riduzione in termini reali. La scelta tra legge rinforzata e ordinaria non è materia europea.",
+      "evidenze": [
+        {
+          "fonte": "Consiglio dell'UE, raccomandazione del 10 luglio 2026 sull'Italia (CELEX 32026H03925), punto 1, testo in europa/semestre.md",
+          "dato": "Chiede di allineare la spesa netta al percorso correttivo «data la significativa deviazione registrata nel 2025» e di assicurare «la sostenibilità del debito e l'efficienza della spesa». Tassi massimi di crescita della spesa netta (giuridico/quadro.md): 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029."
+        },
+        {
+          "fonte": "Consiglio dell'UE, raccomandazione del 9 novembre 2026 (CELEX 32026H06151), elencata in europa/semestre.md; ambito da giuridico/quadro.md",
+          "dato": "Consente all'Italia di deviare dai tassi massimi di crescita della spesa netta (clausola di salvaguardia nazionale). Ambito secondo il quadro del progetto: difesa fino al 2028, tetto 1,5% del PIL l'anno, con quota energia 0,3% l'anno e 0,6% cumulato. Anni e importi sul testo dell'atto: da verificare."
+        },
+        {
+          "fonte": "europa/scadenze.csv (aggiornato al 18/12/2026), riga della direttiva (UE) 2024/1265",
+          "dato": "Termine di recepimento 31/12/2025, scaduto; stato «misure italiane notificate (completezza non verificata)», 12 misure, ultima notifica 30/10/2026; nessuna procedura d'infrazione indicata; collegata a 01-P16 e 01-P17."
+        },
+        {
+          "fonte": "europa/semestre.md e europa/novita.md (fonte EUR-Lex)",
+          "dato": "Regolamento (UE) 2026/2668 del 25/11/2026, GU L dell'8/12/2026: modifica i regolamenti 1173/2011 e 473/2013 per allinearli al quadro di governance economica e semplificarlo; classificato come vincolo di bilancio. Contenuto: non letto."
+        },
+        {
+          "fonte": "Cruscotto GovernAI (contesto.json), serie ufficiali",
+          "dato": "Inflazione 5,6% (novembre 2026); spread 120,4 punti base (novembre 2026, 40 sopra un anno prima); debito 139,9% del PIL (secondo trimestre 2026, provvisorio), 136,7% nel 2025; saldo di bilancio -3,1% del PIL nel 2025; PIL +0,1% nel terzo trimestre 2026."
+        },
+        {
+          "fonte": "benchmark/conti_pubblici_nord_europa_spagna.md (fonti: Hacienda; Ministero delle finanze olandese; AIReF, fonte secondaria), come citato nel mio parere del 9/12/2026",
+          "dato": "Spagna: primo ciclo di revisioni AIReF 2018-2021 su 108 mld di spesa, proposte recepite solo in parte. Paesi Bassi: revisioni permanenti che presentano più opzioni, comprese varianti di taglio."
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho letto il testo della raccomandazione del 9/11/2026 né i regolamenti 2026/2668 e 2026/2669. Non so se le dodici misure notificate coprano tutti gli obblighi della direttiva 2024/1265. Non conosco il saldo del conto di controllo (quanta deviazione del 2025 va recuperata) né il parere della Commissione sul documento programmatico di bilancio 2027. Non esiste una stima UE del valore in euro di una revisione annuale per l'Italia. Sugli effetti delle revisioni della spesa la letteratura è divisa: trasparenza e opzioni sono documentate, i risparmi realizzati dipendono dalle decisioni successive."
+    },
+    {
+      "tema": "Clausole di scadenza sulle spese fiscali: il nuovo regolamento di esenzione è stato adottato; le infrazioni fiscali salgono a cinque",
+      "parere": "Confermo: la clausola di scadenza è lo strumento più vicino a ciò che il Consiglio dell'UE chiede all'Italia, e il gettito di una spesa fiscale soppressa conta come misura discrezionale sulle entrate nel percorso di spesa netta. Due aggiornamenti. Primo: il 9 dicembre scrivevo che il regolamento che sostituisce il 651/2014 non era verificato. Risulta adottato dalla Commissione il 16/12/2026 e applicabile dal 1/1/2027. Cade il rischio di un vuoto di base giuridica, ma restano tre cautele: non ho letto il testo e non ne conosco il numero in Gazzetta; le date transitorie indicate nel verbale del 12/12 (regimi esistenti da adeguare entro il 30/6/2027; regimi fiscali e regionali già esentati coperti fino al 31/12/2027) vengono da una nota non vincolante della Commissione e vanno riscontrate sugli articoli; la transizione europea non proroga le leggi italiane, quindi un'agevolazione che finisce il 31/12/2026 per durata propria ha bisogno di una norma nazionale. Per 01-P2 questo è un vantaggio: l'adeguamento al nuovo regolamento obbliga comunque a rivedere regime per regime entro il 2027, ed è l'occasione per decidere quali rinnovare. Il mandato M110 lo chiede e distingue, correttamente, il limite europeo dalla data di cessazione scelta dal Consiglio. Secondo: alle quattro procedure d'infrazione fiscali sul trattamento di soggetti o redditi esteri se ne aggiunge una nuova (2026_2273, dividendi di fonte estera). La tabella delle spese fiscali dovrebbe segnare quelle sotto contestazione UE: la loro sorte non dipende solo dal calendario nazionale e una correzione imposta dall'UE può costare gettito invece di recuperarlo. La durata delle clausole (cinque anni) resta una scelta nazionale.",
+      "evidenze": [
+        {
+          "fonte": "Consiglio dell'UE, raccomandazione del 10 luglio 2026 (CELEX 32026H03925), punto 1",
+          "dato": "Chiede di ridurre «le spese fiscali ancora in vigore, comprese quelle riguardanti l'imposta sul valore aggiunto e le sovvenzioni dannose per l'ambiente»."
+        },
+        {
+          "fonte": "Verbale della seduta 2026-12-12-riesame-2026-12-07-riesame-2026-11-08 (pareri del giurista e dell'esperto di affari europei, verificati sulle fonti il 16/12/2026); ricerca sul web del 20/12/2026 (note di studi legali, fonte secondaria; pagina della Commissione sulla revisione del regolamento)",
+          "dato": "Nuovo regolamento generale di esenzione adottato dalla Commissione il 16/12/2026, applicabile dal 1/1/2027; sei mesi agli Stati per adeguare i regimi esistenti. Numero dell'atto, pubblicazione in Gazzetta ufficiale e articoli transitori (58, 85 e 86 secondo il mandato M110): da verificare sul testo."
+        },
+        {
+          "fonte": "Scheda 01-P2 del programma (fonti: MEF, Rapporto spese fiscali 2025; UPB, Focus 4/2024)",
+          "dato": "573 spese fiscali erariali per 129,7 mld nel 2026; 7,37 mld di riordino già contati nel Piano strutturale di bilancio."
+        },
+        {
+          "fonte": "Osservatorio UE del progetto (contesto.json, sezione europa; fonte Dipartimento per gli affari europei), aggiornato al 18/12/2026",
+          "dato": "Procedure alla messa in mora ex art. 258 TFUE: 2026_4015 (interessi delle obbligazioni a non residenti), 2026_2176 (riserve tecniche delle assicurazioni vita estere), 2026_2170 (PIR e art. 63 TFUE), 2026_2088 (direttiva madre-figlia), 2026_2273 (regime «netto frontiera» dei dividendi di fonte estera, nuova). 40 procedure nelle aree convocate, erano 39 il 9 dicembre."
+        },
+        {
+          "fonte": "giuridico/quadro.md, sezioni aiuti di Stato e IVA",
+          "dato": "De minimis 300.000 euro in tre anni (reg. 2023/2831); aiuti al funzionamento e modifiche ai regimi autorizzati vanno notificati; aliquote IVA ridotte su combustibili fossili e gas da eliminare entro il 1/1/2030."
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho letto il nuovo regolamento di esenzione: non so quali categorie di aiuti fiscali cambino condizioni, né se le date transitorie siano quelle indicate. Non so quante delle 573 misure siano aiuti di Stato o attuino obblighi di direttive: la ricognizione voce per voce non esiste ancora (mandati M011, M035, M110). Non conosco il contenuto delle cinque lettere di messa in mora né il loro effetto sul gettito (mandato M102). Non ci sono valutazioni comparate solide sull'effetto delle clausole di scadenza: l'esperienza internazionale indica rinnovi quasi automatici quando il rinnovo non richiede valutazione pubblica e voto esplicito; l'applicazione effettiva delle linee guida tedesche sulle sovvenzioni resta da verificare."
+    },
+    {
+      "tema": "Valutazione ex post e costi standard: l'ultima rata del PNRR è stata valutata positivamente, dal 2027 il vincolo esterno finisce",
+      "parere": "Confermo, con un fatto nuovo. Il 30/11/2026 la Commissione ha dato valutazione preliminare positiva alla decima e ultima rata (28,4 mld, 156 obiettivi). Il 9 dicembre sconsigliavo di riscrivere le norme collegate alle riforme del Piano prima dell'esito: quell'ostacolo si riduce, anche se il pagamento effettivo non l'ho verificato. La conseguenza per la domanda è netta: dal 1/1/2027 nessuno fuori dall'Italia verifica più a traguardi la revisione della spesa e le riforme della pubblica amministrazione. Resta la raccomandazione di «garantire la continuità delle riforme», che è sorveglianza del Semestre e non condizione di pagamento. Una regola nazionale di valutazione ex post e la pubblicazione dei costi standard sono quindi il seguito coerente, e vanno pagate con risorse nazionali. Due avvertenze tecniche. Il metodo a traguardi misura adempimenti più che risultati: la regola nazionale dovrebbe chiedere indicatori di risultato e un gruppo di confronto, come già deciso. Per i costi standard il riferimento europeo già usato in Italia sono le opzioni semplificate in materia di costi della coesione: dove l'oggetto coincide, costo standard nazionale e costo della coesione dovrebbero essere lo stesso numero, per non creare due listini.",
+      "evidenze": [
+        {
+          "fonte": "Stampa del 30/11/2026 (Teleborsa; Il Sole 24 Ore; ItaliaOggi), ricerca sul web del 20/12/2026; riscontro nel verbale della seduta del 12/12/2026",
+          "dato": "Valutazione preliminare positiva della Commissione sulla decima e ultima rata del PNRR italiano: 28,4 mld, 156 obiettivi; pagamento atteso entro fine 2026 dopo il parere del Comitato economico e finanziario. Fonte secondaria: comunicato della Commissione e pagamento effettivo da verificare."
+        },
+        {
+          "fonte": "Consiglio dell'UE, raccomandazione del 10 luglio 2026 (CELEX 32026H03925), punto 2, testo in europa/semestre.md",
+          "dato": "«Garantire la continuità delle riforme e degli investimenti attuati nell'ambito del dispositivo per la ripresa e la resilienza. Accelerare gli sforzi per attuare i programmi della politica di coesione»."
+        },
+        {
+          "fonte": "giuridico/quadro.md, sezione Scadenze",
+          "dato": "31/12/2026: ultimi pagamenti PNRR. 2028: inizio del rimborso di NGEU. 31/12/2029: fine della spesa di coesione 2021-27."
+        },
+        {
+          "fonte": "Regolamento (UE) 2021/1060 (disposizioni comuni sui fondi), articoli 53 e 44, come citati nel mio parere del 9/12/2026",
+          "dato": "Opzioni semplificate in materia di costi obbligatorie per le operazioni di costo totale fino a 200.000 euro; obbligo per gli Stati di valutare i programmi. Dettaglio degli articoli da verificare sul testo vigente."
+        },
+        {
+          "fonte": "Scheda 09-C13 del programma (OpenCivitas, dati dei Comuni 2023, pubblicati il 1/10/2026)",
+          "dato": "774 Comuni su 6.557 spendono più del fabbisogno standard rendendo meno servizi, per 1,21 mld l'anno sopra lo standard: lo standard indica dove guardare, non quanto si spreca."
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho verificato su fonte della Commissione la valutazione della decima rata, né se il pagamento sia avvenuto. Non so per quanto tempo dopo il 2026 resti l'obbligo di non revocare le riforme rendicontate, né con quali conseguenze finanziarie: da verificare sul regolamento (UE) 2021/241 e sugli accordi di finanziamento. Non ho verificato se gli obiettivi di risparmio della riforma 1.13 del PNRR (revisione della spesa) siano stati raggiunti in termini di spesa effettiva. La Corte dei conti europea ha criticato il legame debole tra traguardi e risultati (riferimenti puntuali da verificare). Non esistono stime UE del valore della pubblicazione dei costi standard."
+    },
+    {
+      "tema": "Indicatori di rischio negli appalti e automazione: standard UE sui dati, date e tutela delle persone",
+      "parere": "Confermo entrambi i pareri del 9 dicembre, che riunisco perché non ci sono fatti europei nuovi. Appalti: l'indicatore di offerta unica è pubblicato dalla Commissione per tutti gli Stati membri; costruito sui formulari elettronici europei è confrontabile e non chiede un secondo invio agli enti. Il limite UE è la protezione dei dati (enti e procedure, non persone fisiche) e la tassatività delle cause di esclusione: nessun effetto automatico. Il mandato M104 ha accolto la richiesta di un solo perimetro di «offerta unica»; perché il confronto europeo regga, quel perimetro dovrebbe coincidere con quello del quadro di valutazione del mercato unico. Il recepimento completo della direttiva (UE) 2019/1937 su chi segnala violazioni è ora nel mandato M095: è un obbligo, e un cruscotto rende di più se chi segnala è protetto. Automazione: compatibile con il diritto UE; gli obblighi per i sistemi ad alto rischio dell'allegato III del regolamento sull'intelligenza artificiale valgono dal 2/12/2027, quindi classificare i processi per livello di rischio già nella mappa evita di rifare la prima certificazione. C'è una data vicina: dal 12/1/2027, secondo il quadro del progetto, valgono le norme europee sul cambio di fornitore cloud senza oneri; il mandato M105 chiede la clausola tipo entro quel giorno, dopo aver verificato la data sul testo. Sugli effetti, le stime estere misurano tempo liberato e non spesa ridotta: resta prudente non contare risparmi prima della misurazione.",
+      "evidenze": [
+        {
+          "fonte": "Commissione europea, quadro di valutazione del mercato unico, appalti pubblici (indicatore di offerta unica), citato in benchmark/appalti_offerta_unica.md e nella scheda 08-P7",
+          "dato": "Oltre il 20% di procedure con una sola offerta è un risultato «scarso»; media UE 27%. In Italia 35,9% delle gare del primo semestre 2025 (elaborazione GovernAI su dati ANAC; perimetro da ricalcolare con il mandato M104)."
+        },
+        {
+          "fonte": "Decisione del capo di governo nella seduta 2026-11-08-3, su dati ANAC, come citata nel mio parere del 9/12/2026",
+          "dato": "Il numero di offerte è noto solo per il 29% delle procedure non dirette: prima la completezza dei dati, poi il cruscotto."
+        },
+        {
+          "fonte": "Regolamento di esecuzione (UE) 2019/1780 della Commissione (formulari elettronici)",
+          "dato": "Formulari standard per gli avvisi sopra soglia UE, obbligatori dal 25 ottobre 2023."
+        },
+        {
+          "fonte": "giuridico/quadro.md, sezione Digitale",
+          "dato": "Regolamento sull'intelligenza artificiale, come modificato dal reg. (UE) 2026/1744: alto rischio dell'allegato III dal 2/12/2027, dell'allegato I dal 2/8/2028. Regolamento sui dati: cambio di fornitore cloud senza oneri dal 12/1/2027. Ogni nuovo flusso di dati personali richiede base di legge e valutazione d'impatto."
+        },
+        {
+          "fonte": "Scheda 09-C7 del programma (fonti: Commissione della Camera dei Comuni, ottobre 2025; gov.uk, 2025; AgID, censimento 2025)",
+          "dato": "Regno Unito: stima governativa di 45 mld di sterline l'anno di risparmi potenziali, criticata in Parlamento perché ipotizza automatizzabile il 100% dei compiti di routine. Italia: 45 enti su 108 censiti hanno iniziative di IA."
+        },
+        {
+          "fonte": "Ordine del giorno della seduta, obblighi critici e mandati M080, M095, M104, M105",
+          "dato": "Direttiva (UE) 2023/2864 (punto di accesso unico europeo): procedura 2026_0182 aperta, collegata a 09-C1, con d.lgs. 184/2026 da confrontare articolo per articolo (M080). Direttiva (UE) 2019/1937: procedura 2025_0276, nel pacchetto unico di recepimento (M095)."
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "La stima di risparmio del progetto per gli appalti (circa 0,29 mld l'anno) è una correlazione, non una valutazione causale: non è provato che un cruscotto pubblico aumenti le offerte. Lo stato della revisione delle direttive appalti annunciata dalla Commissione è da verificare: potrebbe cambiare obblighi e dati richiesti. Sotto soglia UE i formulari europei non sono obbligatori, quindi la confrontabilità riguarda solo una parte delle procedure. Le date del regolamento sull'intelligenza artificiale e del regolamento sui dati le prendo dal quadro del progetto, non dal testo. Non so quanti processi candidati all'automazione rientrino nell'alto rischio. Non esistono stime UE dei risparmi da automazione per l'Italia."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "01-P2",
+      "giudizio": "condizionato",
+      "motivo": "Giudizio confermato. Attua la raccomandazione del Consiglio dell'UE del 10 luglio 2026 sulla riduzione delle spese fiscali, e il gettito recuperato conta come misura discrezionale sulle entrate nel percorso di spesa netta. La scadenza automatica incontra però agevolazioni che l'Italia non può far decadere da sola (obblighi di direttive) o che hanno durata e condizioni fissate a livello UE (aiuti di Stato). Fatto nuovo: il regolamento di esenzione che sostituisce il 651/2014 risulta adottato il 16/12/2026 e applicabile dal 1/1/2027; il testo non è stato letto e la transizione europea non proroga le leggi italiane. Le procedure d'infrazione fiscali sul trattamento di soggetti o redditi esteri sono ora cinque.",
+      "condizione": "La tabella dei mandati M035 e M110 indica per ogni spesa fiscale: se attua un obbligo UE; se è un aiuto di Stato, con l'articolo del nuovo regolamento di esenzione che la copre e la data transitoria riscontrata sul testo, in colonna distinta dalla data di cessazione scelta dal Consiglio; se è oggetto di una procedura d'infrazione (comprese 2026_2273 e le quattro del mandato M102). Il rinnovo con modifiche di un aiuto è comunicato o notificato alla Commissione. Il gettito si iscrive solo dopo l'accertamento."
+    },
+    {
+      "proposta": "01-P16",
+      "giudizio": "favorevole",
+      "motivo": "Giudizio confermato. Traduce per ministero il vincolo che l'UE fissa solo sul totale (crescita massima della spesa netta: 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029) e risponde alla deviazione del 2025 rilevata dalla Commissione. Le due avvertenze tecniche restano e non cambiano il giudizio: usare lo stesso aggregato del regolamento (UE) 2024/1263 e tenere distinta la spesa coperta dalla clausola di salvaguardia del 9/11/2026 (testo da verificare); presentare come recepimento la parte che risulterà obbligatoria per la direttiva (UE) 2024/1265, dopo la tabella del mandato M090. La scelta tra legge rinforzata e ordinaria non è materia europea."
+    },
+    {
+      "proposta": "01-P17",
+      "giudizio": "condizionato",
+      "motivo": "Giudizio confermato. Affidare revisioni della spesa a un ente indipendente con «rispetta o spiega» è coerente con il rafforzamento delle istituzioni di bilancio indipendenti voluto dalla direttiva (UE) 2024/1265, il cui termine di recepimento è scaduto il 31/12/2025 con dodici misure italiane notificate e completezza non verificata. L'esperienza spagnola (AIReF, 108 mld esaminati nel primo ciclo) mostra che le proposte sono recepite solo in parte: lo strumento produce opzioni, non risparmi automatici.",
+      "condizione": "Il mandato M090 consegna entro il 31/1/2027 la tabella di concordanza con la direttiva (UE) 2024/1265: i compiti e le garanzie dell'UPB che risultano già obbligatori (risorse adeguate, accesso alle informazioni, obbligo del Governo di rispondere) si presentano come recepimento e non dipendono dalla variante scelta. Prima del deposito del disegno di legge si verifica sui regolamenti (UE) 2026/2668 e 2026/2669 che i nuovi compiti non duplichino adempimenti appena semplificati."
+    },
+    {
+      "proposta": "08-P7",
+      "giudizio": "favorevole",
+      "motivo": "Giudizio confermato. Usa un indicatore già pubblicato dalla Commissione per tutti gli Stati membri (offerta unica), su cui l'Italia è sopra la media UE del 27%, e valuta enti e procedure, non persone, senza effetti automatici di esclusione: è compatibile con le direttive appalti e con il regolamento sulla protezione dei dati. Completare prima i dati è corretto anche per la confrontabilità europea. Il perimetro unico chiesto dal mandato M104 dovrebbe coincidere con quello del quadro di valutazione del mercato unico. Il risparmio stimato (0,29 mld l'anno) è un calcolo del progetto e non va iscritto come copertura. La direttiva 2024/1226, motivo del riesame, non modifica questo giudizio: una violazione di sanzioni UE non può diventare esclusione automatica attraverso il cruscotto."
+    },
+    {
+      "proposta": "08-P11",
+      "giudizio": "condizionato",
+      "motivo": "Giudizio confermato, come il rinvio in vigore. Le verifiche a sorte hanno le prove causali più solide tra le misure della seduta (Brasile, Indonesia), ma sono esperienze extra UE: la trasferibilità all'Italia non è dimostrata. Sugli enti che spendono fondi europei esistono già controlli affidati dai regolamenti UE alle autorità di audit: una verifica nazionale a sorte non deve duplicarli.",
+      "condizione": "La verifica del mandato M039 comprende il coordinamento con le autorità di audit dei programmi (regolamento (UE) 2021/1060) e l'ammissibilità del costo all'assistenza tecnica, confermata dall'autorità di gestione; in mancanza, copertura su sole risorse nazionali. Se adottata, partire dalla variante con gruppo di confronto per misurare l'effetto."
+    },
+    {
+      "proposta": "09-C7",
+      "giudizio": "condizionato",
+      "motivo": "Giudizio confermato. L'automazione dei processi ripetitivi è compatibile con il diritto UE e si appoggia al principio «una sola volta» e all'interoperabilità europea. I processi che decidono l'accesso a prestazioni rientrano nei sistemi ad alto rischio del regolamento (UE) 2024/1689, con obblighi dal 2/12/2027 secondo il quadro del progetto, e la mappa dei processi non deve diventare misurazione delle singole persone. I mandati M092 e M105 hanno accolto il metodo per processo e per ufficio e la clausola di uscita dal cloud.",
+      "condizione": "La mappa dei mandati M040 e M092 classifica ogni processo secondo il regolamento sull'intelligenza artificiale prima dell'avvio; la norma esclude decisioni interamente automatizzate con effetti sulle persone senza base di legge e intervento umano (regolamento sulla protezione dei dati, art. 22) e misura i risultati per ufficio e per processo, non per dipendente. I contratti per gli strumenti in cloud hanno la clausola di uscita e portabilità del mandato M105. Nessun risparmio iscritto prima della misurazione."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "spread",
+      "condizione": ">",
+      "soglia": 100.0,
+      "periodo": "2026-12",
+      "probabilita": 0.9
+    },
+    {
+      "indicatore": "inflazione",
+      "condizione": ">",
+      "soglia": 4.5,
+      "periodo": "2026-12",
+      "probabilita": 0.82
+    },
+    {
+      "indicatore": "debito_annuo",
+      "condizione": ">",
+      "soglia": 137.0,
+      "periodo": "2026",
+      "probabilita": 0.8
+    }
+  ]
+}
