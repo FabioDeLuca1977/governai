@@ -1,0 +1,110 @@
+# Promesse dei governi precedenti, scelte con la regola temi/mantenute_precedenti_regola.md il 21 dicembre 2026.
+# Due letture separate (assistenti AI con il solo testo e la regola). Conte II: concordano su 10 caselle su 10.
+# Draghi: concordano su 6 caselle su 10; nelle altre 4 vale la frase che nel testo viene prima, l'altra è in `altra_lettura`.
+regola: temi/mantenute_precedenti_regola.md
+governi:
+- id: conte2
+  nome: Governo Conte II
+  fonte: Camera dei deputati, seduta 222 del 9 settembre 2019
+  testo: dati/raw/16_discorso_conte2.txt
+  impronta: 7f23333b97cd3ade2f353cf061df7be1b92431b9acb3c4600f3231a68e78fd30
+  promesse:
+  - tema: Lavoro e salari
+    frase: individuare una retribuzione giusta, il cosiddetto salario minimo
+    riga: 17
+  - tema: Tasse
+    frase: il nostro obiettivo prioritario è ridurre le tasse sul lavoro, il cosiddetto cuneo fiscale
+    riga: 17
+    dubbio: Precede di poche parole il salario minimo; si poteva leggere come tema Lavoro, ma la cosa cambiata è un'imposta. La riforma fiscale
+      alla riga 15 è troppo generica (semplificazione).
+  - tema: Sanità
+    frase: predisponendo un piano di assunzioni straordinarie di medici e infermieri
+    riga: 29
+    dubbio: 'Alla riga 19 c''è la riunificazione delle norme su disabilità e non autosufficienza («Occorre realizzare una razionale riunificazione
+      normativa della disciplina in materia di sostegno alla disabilità e alla non autosufficienza»): l''ho esclusa perché la disabilità non è
+      chiaramente nel tema Sanità.'
+  - tema: Scuola e università
+    frase: contrastare il precariato, attraverso lo strumento di concorsi ordinari e straordinari
+    riga: 5
+    dubbio: 'Formulata con «occorre»: indica lo strumento (concorsi straordinari) e si può controllare con un atto che li bandisce. Se non la
+      si considera concreta, la successiva è l''agenzia nazionale per la ricerca, stessa riga («l''istituzione di un''agenzia nazionale»).'
+  - tema: Giustizia e sicurezza
+    frase: una riforma del metodo di elezione dei membri del Consiglio superiore della magistratura
+    riga: 29
+    dubbio: Il CSM potrebbe essere letto come Istituzioni; la legge elettorale del CSM è legge ordinaria sulla giustizia.
+  - tema: Energia e ambiente
+    frase: Siamo determinati ad introdurre una normativa che non consenta più il rilascio di nuove concessioni di trivellazione per estrazione
+      di idrocarburi
+    riga: 9
+  - tema: Famiglia e natalità
+    frase: si adopererà con le regioni per azzerare totalmente le rette per la frequenza di asili nido e micro nidi
+    riga: 5
+    dubbio: '«con le regioni»: in parte dipende dalle Regioni, ma serve un finanziamento con legge dello Stato. Asili nido letti come servizio
+      alle famiglie, non come Scuola. Alternativa: l''assegno unico alla riga 19.'
+  - tema: Casa, trasporti e grandi opere
+    frase: questo Governo porterà a completamento il procedimento senza nessuno sconto per gli interessi privati
+    riga: 7
+    dubbio: 'Riguarda il procedimento sulle concessioni autostradali dopo il Ponte Morandi: «completare il procedimento» si controlla con un atto,
+      «senza nessuno sconto» no. Alternativa: la normativa organica per accelerare la ricostruzione nelle aree terremotate (riga 9).'
+  - tema: Immigrazione e cittadinanza
+    frase: Rivedremo la disciplina in materia di sicurezza alla luce delle osservazioni formulate dal Presidente della Repubblica
+    riga: 37
+    dubbio: 'Sta nel paragrafo sull''immigrazione e riguarda i decreti sicurezza; si potrebbe leggere come Giustizia e sicurezza (che però ha
+      già il CSM, prima nel testo). La «organica normativa» poco prima nella stessa riga è troppo generica. Alternativa: revisione della legge
+      sulla cittadinanza dei discendenti all''estero (riga 41), formulata in modo debole («appare meritevole»).'
+  - tema: Istituzioni e riforme della Costituzione
+    frase: ci adopereremo affinché la protezione dell'ambiente, delle biodiversità e - auspico - anche dello sviluppo sostenibile siano inseriti
+      tra i principi fondamentali del nostro sistema costituzionale
+    riga: 9
+    dubbio: La cosa cambiata è la Costituzione, ma il contenuto è ambientale. Se la si assegna a Energia e ambiente (che ha già le trivellazioni,
+      prima nel testo), per Istituzioni vale la riduzione del numero dei parlamentari alla riga 19 («chiedere l'inserimento nel primo calendario
+      utile della Camera dei deputati del disegno di legge costituzionale che prevede la riduzione del numero dei parlamentari»).
+- id: draghi
+  nome: Governo Draghi
+  fonte: Camera dei deputati, seduta 458 del 17 febbraio 2021
+  testo: dati/raw/16_discorso_draghi.txt
+  impronta: 30e5f3a0992468bd7bc8ad2f962f933f52441dd0f09ac94b384198596fd5895e
+  promesse:
+  - tema: Lavoro e salari
+    frase: è necessario migliorare gli strumenti esistenti, come l'assegno di riallocazione, rafforzando le politiche di formazione dei lavoratori
+      occupati e disoccupati
+    riga: 43
+    altra_lettura: 'Le due letture hanno preso due frasi della stessa riga: vale quella che viene prima. L''altra: rafforzare il personale dei
+      centri per l''impiego.'
+  - tema: Tasse
+    frase: va studiata una revisione profonda dell'Irpef con il duplice obiettivo di semplificare e razionalizzare la struttura del prelievo,
+      riducendo gradualmente il carico fiscale e preservando la progressività
+    riga: 82
+    dubbio: «va studiata» è debole; la si prende perché indica l'imposta (Irpef) e la direzione (riduzione graduale), controllabile con una legge.
+  - tema: Sanità
+    frase: abbiamo il dovere di renderle possibili in tutte le strutture disponibili, pubbliche e private
+    riga: 25
+    dubbio: 'Le vaccinazioni fuori dai luoghi specifici: concreta, ma «tutte le strutture» rende difficile il sì/no e l''organizzazione è in parte
+      regionale. Alternativa: riga 26, «rafforzare e ridisegnare la sanità territoriale, realizzando una forte rete di servizi di base (case della
+      comunità, ospedali di comunità, consultori, centri di salute mentale, centri di prossimità contro la povertà sanitaria)».'
+  - tema: Scuola e università
+    frase: null
+  - tema: Giustizia e sicurezza
+    frase: aumentare l'efficienza del sistema giudiziario civile, attuando e favorendo l'applicazione dei decreti di riforma in materia di insolvenza,
+      garantendo un funzionamento più efficiente dei tribunali, favorendo lo smaltimento dell'arretrato e una migliore gestione dei carichi di
+      lavoro, adottando norme procedurali più semplici
+    riga: 86
+    altra_lettura: 'Le due letture hanno preso due frasi della stessa riga: vale quella che viene prima. L''altra: norme procedurali più semplici
+      e copertura dei posti vacanti.'
+  - tema: Energia e ambiente
+    frase: Nelle prossime settimane rafforzeremo la dimensione strategica del Programma, in particolare con riguardo agli obiettivi riguardanti
+      la produzione di energia da fonti rinnovabili
+    riga: 68
+    altra_lettura: Una lettura ha preso questa frase, l'altra ha lasciato la casella vuota perché la frase parla di un programma e non di una
+      legge.
+  - tema: Famiglia e natalità
+    frase: null
+  - tema: Casa, trasporti e grandi opere
+    frase: null
+  - tema: Immigrazione e cittadinanza
+    frase: null
+  - tema: Istituzioni e riforme della Costituzione
+    frase: Agli uffici verrà chiesto di predisporre un piano di smaltimento dell'arretrato e comunicarlo ai cittadini.
+    riga: 84
+    altra_lettura: 'Le due letture hanno preso due frasi vicine: vale quella che viene prima. L''altra: assunzioni più rapide nella pubblica amministrazione
+      (riga 85).'

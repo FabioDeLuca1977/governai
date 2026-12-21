@@ -636,7 +636,36 @@ def promesse_mantenute() -> dict:
                          "atti": [{**x, "data": str(x["data"])} for x in p["atti"]], "indicatori": [valori(q) for q in p["indicatori"]],
                          "approfondimenti": approfondimenti["temi"].get(p["tema"], [])})
     assert [p["tema"] for p in promesse] == list(scelte), "le promesse non sono le dieci scelte"
-    return {"testi": d["testi"], "controllo": str(d["controllo"]), "approfonditi": str(approfondimenti["aggiornati"]), "governo": d["governo"], "link": prog["fonti"][0]["indirizzo"], "promesse": promesse}
+    return {"testi": d["testi"], "controllo": str(d["controllo"]), "approfonditi": str(approfondimenti["aggiornati"]), "governo": d["governo"], "link": prog["fonti"][0]["indirizzo"], "promesse": promesse,
+            "precedenti": promesse_precedenti()}
+
+
+def promesse_precedenti() -> dict:
+    """Promesse dei due governi prima di quello in carica (temi/mantenute_precedenti_regola.md): scelte, letture e testi verificati."""
+    t = RADICE / "temi"
+    f = [t / f"mantenute_precedenti_{n}.yaml" for n in ("scelte", "esiti", "sito")]
+    if not all(x.exists() for x in f):
+        return {}
+    scelte, esiti, sito = (yaml.safe_load(leggi(x)) for x in f)
+    governi = []
+    for gs in sito["governi"]:
+        sc = next(g for g in scelte["governi"] if g["id"] == gs["id"])
+        temi_sc = [p["tema"] for p in sc["promesse"] if p.get("frase")]
+        es = {p["tema"]: p for p in next(g for g in esiti["governi"] if g["id"] == gs["id"])["promesse"] if p["tema"] in temi_sc}
+        assert [p["tema"] for p in gs["promesse"]] == temi_sc == list(es), f"promesse diverse tra scelte, esiti e testi: {gs['id']}"
+        promesse = []
+        for p in gs["promesse"]:
+            frase = next(x["frase"] for x in sc["promesse"] if x["tema"] == p["tema"])
+            assert all(pezzo.strip() in frase for pezzo in p["frase"].split("[...]")), f"frase non presa dal discorso: {p['tema']}"
+            parti = []
+            for q in es[p["tema"]]["parti"]:
+                a, b = q["letture"]
+                assert {a, b} <= set(ESITI_MANTENUTE) | {"Non si può dire"}, f"esito sconosciuto: {p['tema']}"
+                parti.append(a if a == b else "Non si può dire")
+            casi = {combina_mantenute(list(c)) for c in itertools.product(*[ESITI_MANTENUTE if x == "Non si può dire" else [x] for x in parti])}
+            promesse.append({**p, "esito": casi.pop() if len(casi) == 1 else "Non si può dire"})
+        governi.append({**{k: v for k, v in gs.items() if k != "promesse"}, "promesse": promesse})
+    return {"testi": sito["testi"], "governi": governi}
 
 
 def infrastrutture() -> dict:

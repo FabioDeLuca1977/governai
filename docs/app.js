@@ -141,7 +141,7 @@
       if (b === "scenari") return ["temi/scenari.yaml", "dati/script/04m_scenari_2027.py", "dati/serie/04m_scenari_2027.csv", "dati/serie/04m_scenari_cifre.csv"];
       if (b === "pnrr") return ["temi/pnrr.yaml", "dati/script/04j_pnrr.py", "dati/serie/04j_pnrr_cifre.csv", "dati/serie/04j_crescita_dal_2019.csv", "dati/serie/07_disposition_time_pnrr.csv"];
       if (b === "infrastrutture") return ["temi/infrastrutture.yaml", "dati/script/04i_infrastrutture_settori.py", ...["opere_settori", "opere_avanzamento", "confronto_europeo", "cifre_trascritte"].map((n) => `dati/serie/04i_${n}.csv`), "dati/serie/04h_puntualita_rfi.csv", "dati/serie/04k_corrente_interrotta_2024.csv", "dati/serie/09f_opere_tempi.csv", "dati/serie/09f_opere_costi_varianti.csv"];
-      if (b === "mantenute") return ["temi/mantenute_regola.md", "temi/mantenute_esiti.yaml", "temi/mantenute_approfondimenti.yaml", "dati/serie/14_indicatori.csv", "dati/serie/14_gas_concessioni.csv", "dati/serie/14_gas_riepilogo.csv"];
+      if (b === "mantenute") return ["temi/mantenute_regola.md", "temi/mantenute_esiti.yaml", "temi/mantenute_approfondimenti.yaml", "dati/serie/14_indicatori.csv", "dati/serie/14_gas_concessioni.csv", "dati/serie/14_gas_riepilogo.csv", "temi/mantenute_precedenti_regola.md", "temi/mantenute_precedenti_scelte.yaml", "temi/mantenute_precedenti_esiti.yaml", "temi/mantenute_precedenti_sito.yaml", "dati/script/16_discorsi_fiducia.py"];
       if (b === "promesse") return ["temi/promesse_regola.md", "temi/promesse_scelte.yaml", "temi/promesse_esiti.yaml", "dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/13_proposte_camera.csv"];
       if (b === "sicurezza") return ["sicurezza_bes", "reati_denunciati_it", "reati_europa", "omicidi_vittime_it", "omicidi_dal_1993_it", "reati_province", "quota_denunce"].map((n) => `dati/serie/11_${n}.csv`);
       if (b === "fonti") return ["sistema/stato/fonti.json", "sistema/stato/ultima_sentinella.json"];
@@ -1844,6 +1844,21 @@
       <details class="tx-dettaglio"><summary>Gli atti e le fonti</summary><ul class="pv-leggi">${p.atti.map((a) => `<li><p><strong>${esc(a.nome)}.</strong> ${esc(a.cosa)}.</p><p class="nota">${dataBreve(a.data)}. ${ext(a.url, "Apri la fonte")}</p></li>`).join("")}${p.controlli.map((c) => `<li><p class="nota">${ext(c.url, esc(c.nome))}</p></li>`).join("")}</ul></details>
       ${p.manca ? `<p class="nota"><strong>Che cosa manca.</strong> ${esc(p.manca)}</p>` : ""}</li>`;
   }
+  const pmPrimaVoce = (p) => `<li class="card"><p class="etichetta">${esc(p.tema)}</p><h3>«${esc(pvFrase(p.frase))}»</h3>
+      <div class="pv-esito">${chip(PM_ESITI[p.esito])}</div><p>${esc(p.motivo)}</p>${p.nota ? `<p><strong>Da sapere.</strong> ${esc(p.nota)}</p>` : ""}
+      <p><strong>Dopo.</strong> ${esc(p.dopo)}</p>
+      <details class="tx-dettaglio"><summary>Leggi e documenti</summary><ul class="pv-leggi">${p.atti.map((a) => `<li><p class="nota">${ext(a.url, esc(a.nome))}</p></li>`).join("")}</ul></details></li>`;
+  function pmPrima() {
+    const P = PM.precedenti;
+    if (!P || !P.governi) return "";
+    const conta = (g) => Object.keys(PM_ESITI).map((k) => [k, g.promesse.filter((p) => p.esito === k).length]).filter(([, n]) => n).map(([k, n]) => `${n} ${(n > 1 ? { "Fatta": "fatte", "Fatta in parte": "fatte in parte", "Avviata": "avviate", "Fermata": "fermate", "Non fatta": "non fatte" }[k] : "") || k.toLowerCase()}`).join(", ");
+    return `<section class="blocco" id="pm-prima"><h2>E i governi prima?</h2><p>${esc(P.testi.intro)}</p>
+      <div class="avviso"><div class="avviso-titolo">${icona("info")}Il confronto non è alla pari</div><p>${esc(P.testi.attenzione)}</p></div>
+      ${P.governi.map((g) => `<details class="tx-dettaglio pm-perche"><summary>${esc(g.titolo)}: ${g.promesse.length} promesse (${conta(g)})</summary>
+        <p>${esc(g.periodo)} ${ext(g.fonte.url, esc(g.fonte.nome))}</p>${g.senza_promessa ? `<p class="nota">${esc(g.senza_promessa)}</p>` : ""}
+        <ul class="vc-elenco">${g.promesse.map(pmPrimaVoce).join("")}</ul></details>`).join("")}
+      <p class="nota">${esc(P.testi.dopo)} ${esc(P.testi.lettori)} ${ext(repo + "/blob/main/temi/mantenute_precedenti_regola.md", "Leggi la regola")}</p></section>`;
+  }
   function mantenuteVista() {
     if (!PM.promesse) return `${schedeDati("mantenute")}${vuoto("Promesse mantenute non ancora disponibili.")}`;
     const T = PM.testi;
@@ -1856,6 +1871,7 @@
       <div class="avviso"><div class="avviso-titolo">${icona("info")}Non è una pagella</div><p>${esc(T.non_pagella)}</p></div>
       <section class="blocco"><h2>Come abbiamo controllato</h2><p>${esc(T.lettori)} ${ext(repo + "/blob/main/temi/mantenute_regola.md", "Leggi la regola")}</p>
         <details class="tx-dettaglio"><summary>I limiti di questo controllo</summary><ul>${T.limiti.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details></section>
+      ${pmPrima()}
       <p class="nota">Come hanno votato i partiti sulle loro promesse: <a href="#/dati/promesse">Promesse e voti</a>.</p>`;
   }
 

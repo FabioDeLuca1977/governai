@@ -1,0 +1,867 @@
+# Esiti delle promesse dei governi Conte II e Draghi (regola: temi/mantenute_precedenti_regola.md), 21 dicembre 2026.
+# Letture A e B separate; esito «Non si può dire» dove non concordano. motivo_A/motivo_B sono i testi dei lettori, prima della verifica.
+# Verifica sui documenti ufficiali (21 dicembre 2026), correzioni da applicare ai testi:
+# - Conte II, energia: una sola proroga entro il 13/2/2021 (DL 162/2019 art. 12 c. 4-bis); quella al 30/9/2021 è della legge 21/2021, in vigore dal 2/3/2021.
+# - Conte II, sanità: 36.335 assunti al 31/10/2020 (Corte dei conti, memoria nov. 2020); 83.180 al 23/4/2021 (Rapporto coordinamento 2021, pp. 285-287).
+# - Conte II, scuola: le prove sono state fermate dal 5 novembre 2020 (DPCM 3/11/2020), non dal 4.
+# - Draghi, energia: rinnovabili da 4,0 a 5,9 mld (+1,9, quasi tutto biometano), non +5 mld; potenza circa 3,2-3,5 GW contro 4,5-5.
+# - Draghi, giustizia: la data del 15/7/2022 per il Codice della crisi l'ha fissata il DL 36/2022, art. 42.
+# - Copie non ufficiali sostituite: vedi verifica (bozza PNRR -> Senato Doc. XXVII n. 18; DPCM 12/11/2021 -> Gazzetta Ufficiale; decreto GOL -> GU n. 306/2021).
+controllo: '2026-12-21'
+regola: temi/mantenute_precedenti_regola.md
+governi:
+- id: conte2
+  nome: Governo Conte II
+  promesse:
+  - tema: Lavoro e salari
+    frase: individuare una retribuzione giusta, il cosiddetto salario minimo
+    esito: Non fatta
+    parti:
+    - nome: unica
+      letture:
+      - Non fatta
+      - Non fatta
+      esito: Non fatta
+      motivo_A: Al 13 febbraio 2021 non c'era nessuna legge sul salario minimo. Il disegno di legge della senatrice Catalfo (Senato n. 658, paga minima di 9 euro
+        l'ora) era fermo in commissione Lavoro del Senato e non è mai stato votato in aula.
+      motivo_B: Al 13 febbraio 2021 non c'era nessuna legge sul salario minimo. Il disegno di legge principale (Senato n. 658, prima firmataria Catalfo, che fu ministra
+        del Lavoro di questo governo) era fermo in commissione al Senato. Nessuna paga minima e nessun rinvio obbligatorio ai contratti è entrato in vigore.
+    prima:
+    - Il disegno di legge 658 era stato presentato nel 2018, durante il governo Conte I.
+    - Il disegno di legge 658 era stato presentato nel luglio 2018, durante il governo precedente.
+    dopo:
+    - Nessun governo successivo ha approvato un salario minimo per legge; il disegno di legge 658 è decaduto con la fine della legislatura nel 2022.
+    - Neanche i governi Draghi e Meloni hanno fatto una legge sul salario minimo per legge.
+    contesto:
+    - Dal marzo 2020 la pandemia ha occupato gran parte del lavoro del Parlamento.
+    - La pandemia, cominciata sei mesi dopo il giuramento, ha cambiato le priorità del Parlamento.
+    contro:
+    - 'Difficile sostenere un esito diverso: non c''è un atto in vigore né soldi stanziati.'
+    - 'Nessuna lettura ragionevole porta a un esito diverso: non c''è un atto in vigore e non ci sono soldi stanziati.'
+    atti:
+    - nome: Disegno di legge Senato n. 658 (XVIII legislatura)
+      data: 2018-07-12
+      cosa: Proposta di salario minimo orario di 9 euro; mai approvata da nessuna Camera
+      url: https://www.senato.it/legislature/18/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=50199
+    numeri:
+    - testo: Il disegno di legge 658 fissava la paga minima a 9 euro lordi l'ora (relazione INPS sui disegni di legge 310 e 658, 2019)
+      fonte: INPS, relazione in audizione
+      url: https://www.inps.it/content/dam/inps-site/pdf/allegati/2662KEY-ddl_310_658_inps_relazione.pdf
+  - tema: Tasse
+    frase: il nostro obiettivo prioritario è ridurre le tasse sul lavoro, il cosiddetto cuneo fiscale
+    esito: Fatta
+    parti:
+    - nome: unica
+      letture:
+      - Fatta
+      - Fatta
+      esito: Fatta
+      motivo_A: Dal 1° luglio 2020 i dipendenti con reddito fino a 28.000 euro ricevono 100 euro al mese in busta paga (trattamento integrativo), e chi guadagna tra
+        28.000 e 40.000 euro ha una detrazione in più. La legge di bilancio 2021 ha reso il taglio stabile. Secondo il Ministero dell'economia i beneficiari sono
+        circa 16 milioni, cioè la maggior parte dei dipendenti.
+      motivo_B: 'Dal 1° luglio 2020 i dipendenti con reddito fino a 28.000 euro hanno ricevuto 100 euro al mese in busta paga (1.200 euro l''anno dal 2021), e quelli
+        tra 28.000 e 40.000 euro una detrazione che scende fino a zero. La legge di bilancio 2021 ha reso stabile anche questa seconda parte. Secondo l''Ufficio parlamentare
+        di bilancio ne beneficiano più di 15 milioni di dipendenti, su circa 18 milioni di dipendenti in Italia: è la maggior parte.'
+    prima:
+    - 'Esisteva già il bonus di 80 euro (dal 2014) per circa 11,7 milioni di persone: il nuovo taglio lo ha sostituito e allargato.'
+    - 'Il governo precedente aveva il «bonus 80 euro» del 2014 (fino a 26.600 euro di reddito): il taglio del 2020 lo sostituisce e lo allarga.'
+    dopo:
+    - I governi Draghi e Meloni hanno aggiunto tagli ai contributi dei dipendenti; nel 2022 il trattamento integrativo è stato ridotto dalla riforma Irpef per i redditi
+      sopra 15.000 euro.
+    - I governi Draghi e Meloni hanno aggiunto altri tagli (riforma Irpef 2022, esonero contributivo dal 2022, poi reso stabile nel 2025).
+    contesto:
+    - Il taglio è partito nei mesi della pandemia.
+    - Il taglio è partito a luglio 2020, in piena pandemia.
+    contro:
+    - Si può dire che il taglio non riguarda chi guadagna più di 40.000 euro né i lavoratori autonomi, e che è stato fatto con un bonus e una detrazione e non con
+      un taglio dei contributi; ma la prova chiede la maggior parte dei dipendenti, e questo c'è.
+    - Si potrebbe dire «in parte» perché esclude chi guadagna meno di circa 8.000 euro (che già non paga Irpef) e chi supera 40.000 euro, e perché tocca solo l'Irpef
+      e non i contributi, che sono la parte più grande del cuneo.
+    atti:
+    - nome: Legge 160/2019, art. 1, comma 7
+      data: 2019-12-27
+      cosa: Crea un fondo di 3 miliardi per il 2020 e 5 miliardi dal 2021 per ridurre le tasse sul lavoro dipendente
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160
+    - nome: Decreto-legge 3/2020, convertito dalla legge 21/2020
+      data: 2020-02-05
+      cosa: Trattamento integrativo di 100 euro al mese fino a 28.000 euro e nuova detrazione fino a 40.000 euro, dal 1° luglio 2020
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-02-05;3
+    - nome: Legge 178/2020, art. 1, comma 8
+      data: 2020-12-30
+      cosa: Rende stabile dal 2021 la detrazione in più per i redditi tra 28.000 e 40.000 euro
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2020-12-30;178
+    numeri:
+    - testo: 'Beneficiari: da 11,7 milioni (bonus 80 euro) a circa 16 milioni di dipendenti (comunicato del Ministero dell''economia del 17 gennaio 2020, riportato
+        nel dossier)'
+      fonte: Camera dei deputati, dossier sul decreto-legge 3/2020; il numero viene dal Ministero dell'economia
+      url: https://documenti.camera.it/Leg18/Dossier/Pdf/D20003.Pdf
+    - testo: '100 euro al mese dal luglio 2020: 600 euro nel 2020, 1.200 euro l''anno dal 2021'
+      fonte: INPS, circolare 96 del 21 agosto 2020
+      url: https://servizi2.inps.it/CircolariZIP/Circolare%20numero%2096%20del%2021-08-2020.pdf
+    - testo: Oltre 15 milioni di lavoratori dipendenti beneficiano del taglio, con circa 450 euro l'anno in media (stima 2020)
+      fonte: Ufficio parlamentare di bilancio, audizione sul decreto-legge 3/2020, febbraio 2020
+      url: https://www.upbilancio.it/wp-content/uploads/2020/02/Audizione-Pisauro-cuneo-fiscale.pdf
+    - testo: Circa 18,1 milioni di occupati dipendenti nel quarto trimestre 2019
+      fonte: Istat, Il mercato del lavoro, IV trimestre 2019
+      url: https://www.istat.it/it/files//2020/03/Mercato-del-lavoro-IV-trim_2019.pdf
+  - tema: Sanità
+    frase: predisponendo un piano di assunzioni straordinarie di medici e infermieri
+    esito: Non si può dire
+    parti:
+    - nome: unica
+      letture:
+      - Fatta
+      - Fatta in parte
+      esito: Non si può dire
+      motivo_A: Con i decreti della pandemia (marzo e maggio 2020) lo Stato ha permesso e pagato assunzioni straordinarie di medici e infermieri, anche a tempo indeterminato
+        (per esempio gli infermieri di famiglia dal 2021). Secondo la Corte dei conti, a fine 2020 erano stati assunti oltre 36.000 operatori, tra cui 7.650 medici
+        e 16.570 infermieri; una parte (circa 8.800) a tempo indeterminato.
+      motivo_B: 'Con i decreti del 2020 lo Stato ha permesso e finanziato assunzioni straordinarie di medici e infermieri, e le persone sono state davvero reclutate.
+        Ma quasi tutti i medici hanno avuto contratti a tempo o incarichi: solo 1.350 su 21.414 sono stati assunti a tempo indeterminato. Per gli infermieri i posti
+        stabili sono stati 8.757 su 31.990. La regola dice: solo contratti a tempo, «in parte»; qui i contratti stabili ci sono, ma sono una piccola quota.'
+    prima:
+    - Il decreto-legge 35/2019 (governo Conte I) aveva già alzato il tetto di spesa per il personale sanitario.
+    - Il decreto-legge 35/2019 (governo Conte I) aveva già alzato il tetto di spesa per il personale sanitario.
+    dopo:
+    - La legge di bilancio 2022 (governo Draghi) ha permesso di stabilizzare il personale assunto durante il Covid; secondo la Corte dei conti l'effetto è stato limitato.
+    - I governi seguenti hanno previsto la stabilizzazione dei precari assunti nella pandemia (legge di bilancio 2022) e nuovi aumenti del tetto di spesa.
+    contesto:
+    - Il piano promesso nel settembre 2019 è stato realizzato in forma di emergenza, per la pandemia iniziata sei mesi dopo.
+    - 'Le assunzioni sono una risposta alla pandemia: senza la pandemia il piano annunciato nel 2019 avrebbe avuto un''altra forma.'
+    contro:
+    - 'Si può sostenere «Fatta in parte»: la maggior parte dei contratti era a tempo o di lavoro autonomo, e non c''è stato un piano ordinario e pluriennale come
+      promesso nel discorso.'
+    - 'Si può sostenere «Fatta», perché ci sono assunzioni stabili in tutte e due le categorie. Attenzione: i dati della Corte dei conti arrivano al 23 aprile 2021,
+      cioè due mesi dopo la fine del governo, e mescolano incarichi brevi e assunzioni.'
+    atti:
+    - nome: Decreto-legge 18/2020 (Cura Italia), artt. 1-2 bis
+      data: 2020-03-17
+      cosa: Fondi e deroghe per assumere e incaricare medici e infermieri durante l'emergenza
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-03-17;18
+    - nome: Decreto-legge 34/2020 (Rilancio), artt. 1-2
+      data: 2020-05-19
+      cosa: Infermieri di famiglia, con assunzione da dipendenti dal 2021, e personale per terapie intensive
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-05-19;34
+    numeri:
+    - testo: 'Assunzioni Covid nel 2020: 36.335 in tutto, 7.650 medici, 16.570 infermieri; circa 8.775 a tempo indeterminato e 14.723 a tempo determinato (somma dei
+        dati riportati)'
+      fonte: 'Corte dei conti, audizione sulla manovra di fine 2020, riportata da Quotidiano Sanità (giornale): documento della Corte non letto direttamente'
+      url: https://www.quotidianosanita.it/insights/assunzioni-covid-a-quota-tra-medici-infermieri-e-altri-operatori-della-sanit/
+    - testo: Quadro delle norme sul personale sanitario nell'emergenza
+      fonte: Camera dei deputati, temi dell'attività parlamentare
+      url: https://temi.camera.it/leg18/temi/misure-per-il-rafforzamento-del-personale-sanitario-nell-emergenza-coronavirus.html
+    - testo: '83.180 operatori reclutati per la pandemia: 21.414 medici (1.350 a tempo indeterminato) e 31.990 infermieri (8.757 a tempo indeterminato), dati al 23
+        aprile 2021'
+      fonte: Corte dei conti, Rapporto 2021 sul coordinamento della finanza pubblica, pp. 287-288, su dati del Ministero della Salute (copia del documento ufficiale)
+      url: https://www.money.it/IMG/pdf/volume_rcfp_2021.pdf
+  - tema: Scuola e università
+    frase: contrastare il precariato, attraverso lo strumento di concorsi ordinari e straordinari
+    esito: Avviata
+    parti:
+    - nome: a) concorso straordinario
+      letture:
+      - Avviata
+      - Avviata
+      esito: Avviata
+      motivo_A: Il concorso straordinario per la scuola secondaria è stato previsto da una legge di dicembre 2019 e bandito ad aprile 2020. Le prove scritte sono
+        iniziate a ottobre 2020, sono state sospese a novembre per il Covid e sono riprese solo dal 15 febbraio 2021, dopo la fine del governo. Al 13 febbraio 2021
+        nessun insegnante era stato assunto da questo concorso.
+      motivo_B: Il governo ha fatto la legge (decreto-legge 126/2019) e ha bandito il concorso straordinario per la scuola secondaria nell'aprile 2020. Le prove scritte
+        sono cominciate il 22 ottobre 2020 e sono state sospese il 4 novembre per la pandemia; sono ripartite il 15 febbraio 2021, dopo la fine del governo. Al 13
+        febbraio 2021 nessun insegnante era stato assunto con questo concorso.
+    - nome: b) concorsi ordinari
+      letture:
+      - Avviata
+      - Avviata
+      esito: Avviata
+      motivo_A: I concorsi ordinari per infanzia, primaria e secondaria sono stati banditi ad aprile 2020, ma al 13 febbraio 2021 le prove non si erano svolte.
+      motivo_B: I concorsi ordinari per infanzia, primaria e secondaria sono stati banditi nell'aprile 2020, ma al 13 febbraio 2021 le prove non erano ancora cominciate.
+        Nessun assunto.
+    prima:
+    - Il concorso straordinario per infanzia e primaria era già previsto dal decreto-legge 87/2018 (governo Conte I).
+    - Il governo Conte I aveva fatto un concorso straordinario per infanzia e primaria (decreto-legge 87/2018); le assunzioni del settembre 2020 venivano da graduatorie
+      già esistenti.
+    dopo:
+    - Con il governo Draghi le prove si sono concluse e dal settembre 2021 sono iniziate le assunzioni dalle graduatorie del concorso straordinario; i concorsi ordinari
+      si sono svolti tra il 2021 e il 2022.
+    - Con il governo Draghi le prove si sono concluse e dal 1° settembre 2021 ci sono state le prime assunzioni dal concorso straordinario; i concorsi ordinari sono
+      andati avanti nel 2021-2022.
+    contesto:
+    - La pandemia ha fatto rinviare e sospendere più volte le prove.
+    - La pandemia ha fermato le prove scritte a novembre 2020.
+    contro:
+    - Si può sostenere che il governo ha fatto quanto era in suo potere (legge, bandi, prime prove) e che il ritardo dipende dalla pandemia; ma la prova chiede insegnanti
+      assunti, e al 13 febbraio 2021 non c'erano.
+    - 'Difficile sostenere un esito diverso: i concorsi erano banditi, non conclusi. Si potrebbe discutere solo se chiamare «avviata» anche la parte b), dove le prove
+      non erano partite (ma l''atto e i soldi c''erano).'
+    atti:
+    - nome: Decreto-legge 126/2019, convertito dalla legge 159/2019, art. 1
+      data: 2019-10-29
+      cosa: Prevede il concorso straordinario per la scuola secondaria
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2019-10-29;126
+    - nome: Decreto dipartimentale 510 del 23 aprile 2020
+      data: 2020-04-23
+      cosa: Bando del concorso straordinario per la secondaria
+      url: https://www.provinz.bz.it/formazione-lingue/scuola-italiana/downloads/Decreto_Ministeriale_n._510_del_23-04-2020.pdf
+    - nome: Decreti dipartimentali n. 498 e 499 del Ministero dell'Istruzione (Gazzetta Ufficiale, 4ª serie speciale, n. 34)
+      data: 2020-04-21
+      cosa: Bandi dei concorsi ordinari per infanzia e primaria e per la secondaria
+      url: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio?dataPubblicazioneGazzetta=2020-04-28&numeroGazzetta=34
+    numeri:
+    - testo: Prove scritte residue del concorso straordinario fissate dal 15 al 19 febbraio 2021
+      fonte: 'Tecnica della Scuola (giornale di settore): calendario del Ministero'
+      url: https://www.tecnicadellascuola.it/concorso-straordinario-le-prove-rimanenti-dal-15-al-19-febbraio-10-candidati-per-aula
+    - testo: Le graduatorie del concorso straordinario 2020 sono state usate per le assunzioni dall'anno scolastico 2021/22
+      fonte: Orizzonte Scuola (giornale di settore)
+      url: https://www.orizzontescuola.it/immissioni-in-ruolo-docenti-da-concorso-straordinario-secondaria-2020-tutte-le-info/
+    - testo: 'Numero di insegnanti assunti dal concorso straordinario: dato ufficiale non trovato'
+      fonte: manca
+      url: ''
+    - testo: 'Prove scritte del concorso straordinario: iniziate il 22 ottobre 2020, sospese il 4 novembre 2020, riprese dal 15 al 19 febbraio 2021 (fonte giornalistica
+        di settore: manca un avviso ministeriale trovato)'
+      fonte: Orizzonte Scuola e Tecnica della Scuola, 2021
+      url: https://www.tecnicadellascuola.it/concorso-straordinario-nuove-prove-suppletive
+  - tema: Giustizia e sicurezza
+    frase: una riforma del metodo di elezione dei membri del Consiglio superiore della magistratura
+    esito: Non fatta
+    parti:
+    - nome: unica
+      letture:
+      - Non fatta
+      - Non fatta
+      esito: Non fatta
+      motivo_A: Il governo ha presentato alla Camera il 28 settembre 2020 un disegno di legge che cambiava anche l'elezione del CSM (Camera n. 2681, ministro Bonafede).
+        Al 13 febbraio 2021 era ancora in esame nella commissione Giustizia e non era stato votato da nessuna Camera.
+      motivo_B: Il governo ha presentato alla Camera il disegno di legge sulla riforma del Consiglio superiore della magistratura (n. 2681) il 28 settembre 2020.
+        La commissione Giustizia lo ha cominciato a esaminare, ma al 13 febbraio 2021 nessuna Camera l'aveva approvato. Il modo di eleggere il Consiglio era quello
+        vecchio.
+    prima:
+    - Dal 2019, dopo il caso delle nomine, il tema era in discussione.
+    - ''
+    dopo:
+    - 'Il governo Draghi ha riscritto il testo: è diventato la legge 71/2022 (riforma Cartabia), che ha cambiato il sistema di elezione del CSM.'
+    - Con il governo Draghi, e con le modifiche della ministra Cartabia, il testo è diventato la legge 71/2022 (giugno 2022).
+    contesto:
+    - Il disegno di legge è arrivato a pandemia in corso.
+    - Il governo è finito prima che la Camera votasse.
+    contro:
+    - Si potrebbe dire che il lavoro di Conte II è stato la base della legge del 2022; ma un disegno di legge non approvato non conta.
+    - Si potrebbe dire «avviata» perché il testo del governo c'era ed era in esame; ma la regola dice che un disegno di legge non approvato è «non fatta».
+    atti:
+    - nome: Disegno di legge Camera n. 2681 (XVIII legislatura)
+      data: 2020-09-28
+      cosa: Delega al governo per riformare l'ordinamento giudiziario e la legge elettorale del CSM; non approvato entro il 13 febbraio 2021
+      url: https://documenti.camera.it/Leg18/Dossier/Pdf/gi0141.Pdf
+    - nome: Legge 71/2022 (dopo)
+      data: 2022-06-17
+      cosa: Nuova legge elettorale del CSM, approvata con il governo Draghi
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-06-17;71
+    - nome: Disegno di legge Camera n. 2681 (XVIII legislatura)
+      data: 2020-09-28
+      cosa: Riforma dell'ordinamento giudiziario e del modo di eleggere il Consiglio superiore della magistratura; non approvato entro il 13 febbraio 2021
+      url: https://documenti.camera.it/_dati/leg18/lavori/stampati/pdf/18PDL0182360.pdf
+    numeri: []
+  - tema: Energia e ambiente
+    frase: Siamo determinati ad introdurre una normativa che non consenta più il rilascio di nuove concessioni di trivellazione per estrazione di idrocarburi
+    esito: Fatta in parte
+    parti:
+    - nome: unica
+      letture:
+      - Fatta in parte
+      - Fatta in parte
+      esito: Fatta in parte
+      motivo_A: 'Al 13 febbraio 2021 era in vigore una sospensione a tempo: erano bloccati i nuovi permessi di prospezione e di ricerca di petrolio e gas, in attesa
+        di un piano delle aree adatte (PiTESAI). Il governo Conte II l''ha prorogata due volte, fino al 30 settembre 2021. Non c''era però un divieto stabile, e la
+        sospensione non fermava le domande di concessione di estrazione già presentate.'
+      motivo_B: 'Non è stata fatta una legge che vieti per sempre nuove concessioni. C''era però un blocco a tempo: fino all''approvazione del piano delle aree idonee
+        non si potevano presentare nuove domande di concessione e i permessi di ricerca erano sospesi. Il governo Conte II ha allungato questo blocco con il decreto
+        «milleproroghe» di fine 2019 (termine portato a 24 mesi, cioè al 13 febbraio 2021). Le domande di concessione già presentate prima del 2019 non erano bloccate.'
+    prima:
+    - La sospensione era stata introdotta dal governo Conte I (decreto-legge 135/2018, articolo 11-ter, legge 12/2019).
+    - 'Il blocco era nato con il governo Conte I: decreto-legge 135/2018, art. 11-ter (legge 12/2019).'
+    dopo:
+    - Il piano PiTESAI è stato approvato il 28 dicembre 2021 (governo Draghi) e ha chiuso alcune aree; nel 2022 i governi Draghi e Meloni hanno favorito nuove estrazioni
+      di gas.
+    - Una nuova proroga al 30 settembre 2021 è arrivata con la legge 21/2021 del 26 febbraio 2021, dopo la fine del governo; il piano delle aree (PiTESAI) è stato
+      approvato dal governo Draghi il 28 dicembre 2021; il governo Meloni ha poi riaperto alle nuove estrazioni di gas.
+    contesto:
+    - La misura era a tempo e legata a un piano.
+    - La pandemia; il blocco era a scadenza fissa.
+    contro:
+    - 'Si può sostenere «Non fatta»: la sospensione era del governo precedente, riguardava i permessi di ricerca e non le concessioni di estrazione, e Conte II ha
+      solo spostato la scadenza. Chi legge «trivellazione» in senso largo può invece contare la sospensione come divieto a tempo.'
+    - 'Si può sostenere «Non fatta»: il governo Conte II ha solo prorogato una misura a tempo del governo precedente, senza la normativa stabile promessa. Il blocco
+      scadeva proprio l''ultimo giorno del governo.'
+    atti:
+    - nome: Decreto-legge 135/2018, art. 11-ter (legge 12/2019)
+      data: 2018-12-14
+      cosa: Sospende i nuovi permessi di prospezione e ricerca di idrocarburi fino al piano PiTESAI (governo Conte I)
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2018-12-14;135
+    - nome: Decreto-legge 162/2019, art. 12, comma 4-bis (legge 8/2020)
+      data: 2019-12-30
+      cosa: Porta il termine del piano e della sospensione da 18 a 24 mesi
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2019-12-30;162
+    - nome: Decreto-legge 183/2020, art. 12-ter (legge 21/2021)
+      data: 2020-12-31
+      cosa: Proroga il termine al 30 settembre 2021
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-12-31;183
+    numeri:
+    - testo: La sospensione riguarda i permessi di prospezione e ricerca, non le istanze di concessione di coltivazione già presentate né le estrazioni in corso
+      fonte: Ministero della transizione ecologica, relazione illustrativa del PiTESAI (2022)
+      url: https://unmig.mase.gov.it/wp-content/uploads/2022/02/PiTESAI-relazione-illustrativa.pdf
+    - testo: Il blocco «non riguarda le istanze di concessione di coltivazione già presentate né le attività di coltivazione in essere»; storia delle proroghe fino
+        al 30 settembre 2021
+      fonte: Ministero della Transizione ecologica, PiTESAI, relazione illustrativa (2022)
+      url: https://unmig.mase.gov.it/wp-content/uploads/2022/02/PiTESAI-relazione-illustrativa.pdf
+  - tema: Famiglia e natalità
+    frase: si adopererà con le regioni per azzerare totalmente le rette per la frequenza di asili nido e micro nidi
+    esito: Fatta in parte
+    parti:
+    - nome: unica
+      letture:
+      - Fatta in parte
+      - Fatta in parte
+      esito: Fatta in parte
+      motivo_A: 'Dal 2020 il bonus asilo nido è salito: fino a 3.000 euro l''anno per le famiglie con ISEE fino a 25.000 euro, 2.500 euro fino a 40.000 euro, 1.500
+        euro sopra. Per molte famiglie la retta è solo ridotta, non azzerata, e non per tutte.'
+      motivo_B: 'La legge di bilancio 2020 ha alzato il bonus nido: fino a 3.000 euro l''anno per le famiglie con ISEE fino a 25.000 euro, 2.500 euro fino a 40.000,
+        1.500 euro sopra. È un rimborso della retta, non un azzeramento: per molte famiglie copre solo una parte. Nessuna retta è stata azzerata per tutte le famiglie.'
+    prima:
+    - Il bonus nido esisteva dal 2017 (legge 232/2016), con 1.500 euro l'anno per tutti.
+    - Il bonus nido esisteva dal 2017 (legge 232/2016), con 1.000-1.500 euro l'anno.
+    dopo:
+    - I governi seguenti hanno mantenuto il bonus; il governo Meloni lo ha aumentato per alcune famiglie con un secondo figlio.
+    - Il governo Meloni ha alzato il bonus per i figli nati dal 2024 (fino a 3.600 euro), sempre come rimborso e non come nido gratuito per tutti.
+    contesto:
+    - 'La promessa diceva «con le regioni»: le rette le decidono soprattutto i Comuni.'
+    - 'Nel 2020 molti nidi sono stati chiusi per la pandemia: le famiglie che hanno ricevuto il bonus sono scese.'
+    contro:
+    - Si può sostenere «Fatta» per le famiglie a reddito basso dove la retta è sotto i 3.000 euro l'anno; ma la prova chiede nessuna retta per tutte le famiglie.
+    - Si potrebbe dire «Non fatta» perché la promessa era «azzerare totalmente» le rette e nessuna retta è stata azzerata per legge; oppure «Fatta in parte» come
+      qui, perché per le famiglie con ISEE basso il bonus massimo copre in molti casi gran parte della retta di un nido pubblico.
+    atti:
+    - nome: Legge 160/2019, art. 1, comma 343
+      data: 2019-12-27
+      cosa: Alza il bonus asilo nido a 3.000 o 2.500 euro secondo l'ISEE, dal 2020
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160
+    - nome: Legge 232/2016, art. 1, comma 355 (prima)
+      data: 2016-12-11
+      cosa: Istituisce il bonus nido da 1.000 euro (portato a 1.500 nel 2019)
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-12-11;232
+    numeri:
+    - testo: 'Numero di famiglie con il bonus nel 2020: dato ufficiale INPS non trovato in questa lettura'
+      fonte: manca
+      url: ''
+    - testo: Circa 272.000 bambini con il bonus nido nel 2020 (289.000 nel 2019); spesa di 197 milioni di euro nel 2020
+      fonte: Istat, Nidi e servizi integrativi per la prima infanzia, anno educativo 2019/2020, 4 novembre 2021
+      url: https://www.istat.it/it/files/2021/11/REPORT_ASILI-NIDO-2019-2020.pdf
+  - tema: Casa, trasporti e grandi opere
+    frase: questo Governo porterà a completamento il procedimento senza nessuno sconto per gli interessi privati
+    esito: Avviata
+    parti:
+    - nome: unica
+      letture:
+      - Avviata
+      - Avviata
+      esito: Avviata
+      motivo_A: Al 13 febbraio 2021 il procedimento su Autostrade per l'Italia non era chiuso. Il Consiglio dei ministri del 14 luglio 2020 aveva accettato le condizioni
+        proposte dalla società (accordo di massima, uscita della famiglia Benetton, 3,4 miliardi di risarcimento), ma l'atto firmato è del 14 ottobre 2021. Prima,
+        a fine 2019, una legge aveva cambiato le regole sulla revoca delle concessioni.
+      motivo_B: 'Il governo ha cambiato la legge sulle concessioni autostradali (decreto «milleproroghe» di fine 2019) e il 14 luglio 2020 il Consiglio dei ministri
+        ha accettato la proposta di Autostrade per l''Italia, con l''ingresso di Cassa depositi e prestiti, e ha avviato la definizione dell''accordo. Ma al 13 febbraio
+        2021 non c''era un atto finale firmato: né revoca, né accordo che chiudesse il procedimento.'
+    prima:
+    - Il procedimento di contestazione era stato aperto dal governo Conte I nell'agosto 2018, dopo il crollo del ponte Morandi.
+    - Il procedimento per grave inadempimento era stato aperto dal Ministero nell'agosto 2018, con il governo Conte I.
+    dopo:
+    - Il governo Draghi ha firmato l'accordo transattivo il 14 ottobre 2021 e approvato le modifiche alla concessione nel 2022; la società è passata a Cassa depositi
+      e prestiti e fondi nel maggio 2022.
+    - L'accordo che chiude il procedimento è stato firmato il 14 ottobre 2021 dal governo Draghi; Cassa depositi e prestiti ha poi comprato la società nel 2022.
+    contesto:
+    - La trattativa si è intrecciata con la vendita della società.
+    - Trattativa lunga, in parte durante la pandemia.
+    contro:
+    - Si può sostenere che la decisione politica del luglio 2020 ha di fatto chiuso il caso, e che l'accordo del 2021 la recepisce senza modifiche; ma la prova chiede
+      un atto finale firmato.
+    - Si potrebbe sostenere che la decisione politica del 14 luglio 2020 abbia già fissato tutte le condizioni poi firmate; ma la regola chiede un atto finale firmato,
+      e senza quello è un accordo di massima.
+    atti:
+    - nome: Decreto-legge 162/2019, art. 35 (legge 8/2020)
+      data: 2019-12-30
+      cosa: Cambia le regole su revoca e indennizzo delle concessioni autostradali
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2019-12-30;162
+    - nome: Accordo transattivo Ministero delle infrastrutture - Autostrade per l'Italia (dopo)
+      data: 2021-10-14
+      cosa: Chiude la contestazione e recepisce le condizioni del Consiglio dei ministri del 14 luglio 2020
+      url: https://www.mit.gov.it/node/16484
+    - nome: Comunicato del Consiglio dei ministri n. 56
+      data: 2020-07-14
+      cosa: Il governo valuta la proposta di Autostrade per l'Italia e avvia la definizione dell'accordo
+      url: https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-56/14932
+    numeri:
+    - testo: Risarcimento complessivo di 3,4 miliardi di euro, già concordato nel luglio 2020
+      fonte: Ministero delle infrastrutture, comunicato sull'accordo (ottobre 2021)
+      url: https://www.mit.gov.it/node/16484
+    - testo: L'accordo del 2021 prevede 3,4 miliardi di euro a carico della società e 13,6 miliardi di investimenti sulla rete
+      fonte: Ministero delle infrastrutture, comunicato del 15 ottobre 2021
+      url: https://www.mit.gov.it/node/16484
+  - tema: Immigrazione e cittadinanza
+    frase: Rivedremo la disciplina in materia di sicurezza alla luce delle osservazioni formulate dal Presidente della Repubblica
+    esito: Fatta
+    parti:
+    - nome: unica
+      letture:
+      - Fatta
+      - Fatta
+      esito: Fatta
+      motivo_A: Il decreto-legge 130/2020, convertito a dicembre 2020, ha cambiato i decreti sicurezza del 2018 e del 2019. Ha ripristinato il richiamo agli obblighi
+        costituzionali e internazionali e una protezione speciale (rilievi del Presidente sul decreto del 2018) e ha tolto le multe amministrative fino a un milione
+        di euro per le navi di soccorso (rilievi del Presidente dell'8 agosto 2019).
+      motivo_B: Il decreto-legge 130/2020, convertito a dicembre 2020, ha cambiato i decreti sicurezza proprio nei due punti indicati dal Presidente della Repubblica
+        nell'agosto 2019. Ha tolto le multe amministrative fino a un milione di euro per le navi che entrano nelle acque italiane, lasciando una sanzione penale minore
+        e escludendo i soccorsi fatti secondo le regole internazionali. Ha ristretto l'esclusione della «particolare tenuità del fatto» ai soli agenti di polizia,
+        non più a tutti i pubblici ufficiali.
+    prima:
+    - Il Presidente della Repubblica aveva scritto le sue osservazioni al governo nell'ottobre 2018 e nell'agosto 2019.
+    - Le osservazioni del Presidente erano sul decreto-legge 113/2018 (lettera di ottobre 2018) e sul decreto-legge 53/2019 (lettera dell'8 agosto 2019).
+    dopo:
+    - Il governo Meloni ha cambiato di nuovo le norme con il decreto-legge 1/2023 sulle navi di soccorso e il decreto-legge 20/2023 sulla protezione speciale.
+    - Il governo Meloni ha di nuovo cambiato le regole sulle navi di soccorso (decreto-legge 1/2023) e sulla protezione speciale (decreto-legge 20/2023).
+    contesto:
+    - Il decreto è arrivato più di un anno dopo il discorso.
+    - ''
+    contro:
+    - Si può dire che il decreto è andato oltre i rilievi del Presidente, o che li ha seguiti solo in parte (le navi possono ancora essere sanzionate, ora con una
+      norma penale); ma i punti indicati dal Presidente sono stati modificati.
+    - Si potrebbe discutere se la nuova sanzione penale (da 10.000 a 50.000 euro) risponda del tutto al dubbio sulla proporzionalità; ma la regola chiede solo che
+      la norma cambi nei punti indicati, e lo fa.
+    atti:
+    - nome: Decreto-legge 130/2020, convertito dalla legge 173/2020
+      data: 2020-10-21
+      cosa: 'Modifica i decreti sicurezza 113/2018 e 53/2019: protezione speciale, iscrizione all''anagrafe, sanzioni alle navi'
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-10-21;130
+    - nome: Lettera del Presidente della Repubblica sul decreto sicurezza bis
+      data: 2019-08-08
+      cosa: 'I due rilievi: multe sproporzionate e particolare tenuità esclusa per tutti i pubblici ufficiali'
+      url: https://www.quirinale.it/elementi/32100
+    numeri:
+    - testo: Osservazioni del Presidente dell'8 agosto 2019 su multe alle navi di soccorso e obbligo di soccorso in mare
+      fonte: Il Post (giornale) sulla lettera del Quirinale
+      url: https://www.ilpost.it/2019/08/08/decreto-sicurezza-bis-promulgato/
+    - testo: 'Verifica giornalistica: il governo ha cambiato i decreti sicurezza dopo 428 giorni'
+      fonte: Pagella Politica (fact-checking)
+      url: https://pagellapolitica.it/articoli/dopo-428-giorni-il-governo-ha-mantenuto-le-promesse-sui-decreti-sicurezza
+  - tema: Istituzioni e riforme della Costituzione
+    frase: ci adopereremo affinché la protezione dell'ambiente, delle biodiversità e - auspico - anche dello sviluppo sostenibile siano inseriti tra i principi fondamentali
+      del nostro sistema costituzionale
+    esito: Non fatta
+    parti:
+    - nome: unica
+      letture:
+      - Non fatta
+      - Non fatta
+      esito: Non fatta
+      motivo_A: 'Al 13 febbraio 2021 la tutela dell''ambiente non era nella Costituzione. Le proposte erano ancora in commissione al Senato: la prima approvazione
+        del Senato è del 9 giugno 2021, con il governo Draghi.'
+      motivo_B: Al 13 febbraio 2021 la modifica della Costituzione sulla tutela dell'ambiente era solo in esame nella commissione del Senato. Nessuno dei quattro
+        voti necessari era stato fatto. Una legge costituzionale non approvata in tutti i voti non è in vigore.
+    prima:
+    - Le proposte erano state presentate da parlamentari di più partiti dal 2018.
+    - ''
+    dopo:
+    - La legge costituzionale 1/2022 dell'11 febbraio 2022 (governo Draghi) ha cambiato gli articoli 9 e 41 della Costituzione.
+    - Con il governo Draghi il Senato l'ha approvata la prima volta il 9 giugno 2021 ed è diventata la legge costituzionale 1/2022 (11 febbraio 2022), che modifica
+      gli articoli 9 e 41.
+    contesto:
+    - Una legge costituzionale richiede due voti per ogni Camera; anche con il governo intero non sarebbe bastato meno di un anno.
+    - 'Le leggi costituzionali chiedono due voti per Camera a distanza di almeno tre mesi: un governo di 17 mesi aveva poco tempo.'
+    contro:
+    - Si può sostenere che il percorso era iniziato in commissione; ma la regola dice che una legge costituzionale non approvata in tutti i voti è «non fatta».
+    - Si potrebbe dire «avviata» per il lavoro in commissione; ma la regola comune della sezione 5 dice che una legge costituzionale non approvata in tutti i voti
+      è «non fatta».
+    atti:
+    - nome: Testo unificato Senato n. 83 e altri (XVIII legislatura)
+      data: 2021-06-09
+      cosa: Prima approvazione del Senato, dopo la fine del governo Conte II
+      url: https://www.senato.it/legislature/18/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=54547
+    - nome: Legge costituzionale 1/2022 (dopo)
+      data: 2022-02-11
+      cosa: Inserisce la tutela dell'ambiente, della biodiversità e degli ecosistemi negli articoli 9 e 41
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2022-02-11;1
+    numeri: []
+- id: draghi
+  nome: Governo Draghi
+  promesse:
+  - tema: Lavoro e salari
+    frase: è necessario migliorare gli strumenti esistenti, come l'assegno di riallocazione, rafforzando le politiche di formazione dei lavoratori occupati e disoccupati
+    esito: Fatta
+    parti:
+    - nome: a) assegno di ricollocazione
+      letture:
+      - Fatta
+      - Fatta
+      esito: Fatta
+      motivo_A: Il programma GOL (Garanzia di occupabilità dei lavoratori) è stato adottato con decreto del 5 novembre 2021, in vigore dal 27 dicembre 2021, e una
+        legge di fine 2021 ha portato i servizi dell'assegno di ricollocazione dentro GOL. Al 9 settembre 2022 oltre 175.000 persone avevano firmato un patto di servizio
+        nel programma.
+      motivo_B: 'Con il decreto del 5 novembre 2021 il governo ha adottato il programma GOL (Garanzia di occupabilità dei lavoratori), che dal 2022 ha preso il posto
+        dell''assegno di ricollocazione: dal 1° gennaio 2022 non si potevano più assegnare nuovi assegni ai percettori del reddito di cittadinanza. Il programma era
+        in uso: al 7 ottobre 2022 i centri per l''impiego avevano preso in carico 326.000 persone.'
+    - nome: b) formazione
+      letture:
+      - Fatta
+      - Fatta
+      esito: Fatta
+      motivo_A: 'GOL comprende percorsi di aggiornamento e di riqualificazione per i disoccupati: al 9 settembre 2022 circa il 40% dei partecipanti era stato indirizzato
+        a questi percorsi. Per gli occupati c''era il Fondo nuove competenze, nato nel 2020 e rifinanziato. Il Piano nazionale nuove competenze è stato adottato a
+        dicembre 2021.'
+      motivo_B: Il Piano nazionale nuove competenze (decreto del 14 dicembre 2021) è il programma nazionale di formazione per occupati e disoccupati, finanziato con
+        il PNRR. Per i disoccupati la formazione passa da GOL; per gli occupati dal Fondo nuove competenze, che a fine 2021 aveva approvato la formazione di circa
+        376.000 lavoratori.
+    prima:
+    - GOL era stato istituito dalla legge di bilancio 2021 del governo Conte II (legge 178/2020, comma 324), senza ancora le regole per farlo partire; il Fondo nuove
+      competenze è del 2020 (decreto-legge 34/2020, art. 88).
+    - Il programma GOL era stato istituito dalla legge di bilancio 2021 (governo Conte II), e il Fondo nuove competenze dal decreto-legge 34/2020 (governo Conte II).
+      Il governo Draghi li ha resi operativi e finanziati con il PNRR.
+    dopo:
+    - Con il governo Meloni GOL è proseguito e ha superato gli obiettivi del PNRR.
+    - Il governo Meloni ha mantenuto GOL e nuove edizioni del Fondo nuove competenze.
+    contesto:
+    - Il programma è finanziato dal PNRR con 4,4 miliardi fino al 2025.
+    - 'Fine anticipata: le dimissioni di luglio 2022, ma i due programmi erano già partiti.'
+    contro:
+    - 'Si può sostenere che GOL era già previsto da Conte II, e che al 22 ottobre 2022 non c''erano dati su quante persone avessero davvero iniziato un corso: in
+      questo caso la parte b) sarebbe «Avviata» e l''esito complessivo «Fatta in parte».'
+    - Per a) si può dire «in parte» perché GOL era stato creato per legge dal governo precedente e il limite all'assegno era già scritto nel 2019; per b) «in parte»
+      perché «presi in carico» non vuol dire formati, e il numero di persone che hanno finito un corso entro ottobre 2022 manca.
+    atti:
+    - nome: Legge 178/2020, art. 1, comma 324 (prima)
+      data: 2020-12-30
+      cosa: Istituisce il programma GOL
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2020-12-30;178
+    - nome: Decreto interministeriale del 5 novembre 2021 (Lavoro ed Economia)
+      data: 2021-11-05
+      cosa: Adotta il programma GOL; in Gazzetta Ufficiale il 27 dicembre 2021
+      url: https://www.regione.calabria.it/wp-content/uploads/2023/07/21_09_22_Nota-Anpal-GOL-1-2022-Focus-N-135_def.pdf
+    - nome: Decreto-legge 146/2021, art. 11-ter, comma 2 (legge 215/2021)
+      data: 2021-10-21
+      cosa: I servizi legati all'assegno di ricollocazione si svolgono dentro GOL
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2021-10-21;146
+    - nome: Decreto interministeriale 5 novembre 2021 (Gazzetta Ufficiale n. 306)
+      data: 2021-11-05
+      cosa: Adotta il programma GOL
+      url: https://www.gazzettaufficiale.it/eli/gu/2021/12/27/306/sg/pdf
+    - nome: Decreto interministeriale 14 dicembre 2021 (Gazzetta Ufficiale n. 307)
+      data: 2021-12-14
+      cosa: Adotta il Piano nazionale nuove competenze
+      url: https://www.lavoro.gov.it/stampa-e-media/Comunicati/Pagine/Piano-Nazionale-Nuove-Competenze-Orlando-ha-firmato-il-Decreto-di-adozione.aspx
+    numeri:
+    - testo: 'Partecipanti a GOL al 9 settembre 2022: oltre 175.000 (58,4% dell''obiettivo PNRR per il 2022); poco più della metà nel percorso di reinserimento, il
+        resto quasi tutto in aggiornamento o riqualificazione'
+      fonte: ANPAL, Focus n. 135, nota di monitoraggio GOL 1/2022
+      url: https://www.regione.calabria.it/wp-content/uploads/2023/07/21_09_22_Nota-Anpal-GOL-1-2022-Focus-N-135_def.pdf
+    - testo: Obiettivo di almeno 160.000 persone in formazione, di cui 60.000 sulle competenze digitali (comunicato del 21 settembre 2022)
+      fonte: Ministero del lavoro
+      url: https://www.lavoro.gov.it/priorita/pagine/pnrr-target-europeo-300mila-presi-in-carico-programma-gol-raggiunto-3-mesi-prima-della-scadenza
+    - testo: 'Lavoratori formati con il Fondo nuove competenze fino a ottobre 2022: dato ufficiale non trovato'
+      fonte: manca
+      url: ''
+    - testo: 326.000 persone prese in carico da GOL al 7 ottobre 2022 (obiettivo europeo di 300.000 per fine 2022)
+      fonte: Ministero del Lavoro, comunicato su nota di monitoraggio ANPAL
+      url: https://www.lavoro.gov.it/priorita/pagine/pnrr-target-europeo-300mila-presi-in-carico-programma-gol-raggiunto-3-mesi-prima-della-scadenza
+    - testo: 'Fondo nuove competenze: 6.710 aziende e 375.866 lavoratori nelle domande approvate al 31 dicembre 2021 (domande presentate fino a maggio 2021)'
+      fonte: ANPAL, allegato al comunicato del 1° febbraio 2022 (copia pubblicata da ANCE)
+      url: https://reggiocalabria.ance.it/wp-content/uploads/sites/39/2022/02/FNC_Allegato_CS-.1.2.2022.pdf
+  - tema: Tasse
+    frase: va studiata una revisione profonda dell'Irpef con il duplice obiettivo di semplificare e razionalizzare la struttura del prelievo, riducendo gradualmente
+      il carico fiscale e preservando la progressività
+    esito: Fatta
+    parti:
+    - nome: unica
+      letture:
+      - Fatta
+      - Fatta
+      esito: Fatta
+      motivo_A: 'La legge di bilancio 2022 ha cambiato l''Irpef dal 1° gennaio 2022: da cinque a quattro scaglioni, con aliquote 23%, 25%, 35% e 43%, e nuove detrazioni.
+        Le aliquote del secondo e del terzo scaglione sono scese; la tassa è rimasta progressiva.'
+      motivo_B: La legge di bilancio 2022 ha portato l'Irpef da cinque a quattro aliquote (23, 25, 35 e 43 per cento) e ha cambiato le detrazioni, dal 1° gennaio
+        2022. Le tasse sono scese di circa 7 miliardi l'anno, soprattutto per i redditi tra 15.000 e 50.000 euro. Le nuove aliquote erano già applicate in busta paga
+        prima della fine del governo.
+    prima:
+    - La legge di bilancio 2021 (Conte II) aveva creato un fondo per la riforma fiscale.
+    - ''
+    dopo:
+    - La legge delega sulla riforma fiscale del governo Draghi non è stata approvata; il governo Meloni ha portato gli scaglioni a tre dal 2024.
+    - Il governo Meloni ha ridotto ancora le aliquote a tre (23, 35, 43 per cento) dal 2024, e ha abbassato la seconda al 33 per cento dal 2026.
+    contesto:
+    - La legge di bilancio è stata approvata a dicembre 2021, prima delle dimissioni del luglio 2022.
+    - La legge delega per la riforma fiscale complessiva presentata dal governo non è stata approvata prima della fine anticipata della legislatura.
+    contro:
+    - Si può dire che non è la «revisione profonda» promessa (la legge delega è caduta con la fine anticipata della legislatura); ma la prova chiede nuove aliquote
+      in vigore con meno tasse, e ci sono.
+    - Si potrebbe dire «in parte» perché la «revisione profonda» (semplificazione dell'intero prelievo, legge delega) non è arrivata, e alcuni redditi tra 50.000
+      e 75.000 euro hanno avuto aliquote più alte; ma la prova chiede nuove aliquote in vigore con meno tasse, e ci sono.
+    atti:
+    - nome: Legge 234/2021, art. 1, commi 2-3
+      data: 2021-12-30
+      cosa: Nuovi scaglioni e aliquote Irpef e nuove detrazioni dal 2022
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-12-30;234
+    numeri:
+    - testo: Aliquote da cinque a quattro; minima (23%) e massima (43%) invariate; seconda aliquota dal 27% al 25%, terza giù di tre punti (dal 38% al 35%)
+      fonte: Ufficio parlamentare di bilancio, Flash n. 5/2021
+      url: https://www.upbilancio.it/wp-content/uploads/2021/12/Flash-5_2021_revisione-Irpef.pdf
+    - testo: 'Costo della revisione Irpef: 6,4 miliardi nel 2022 e circa 7 a regime; 5,8 miliardi per le aliquote'
+      fonte: Ufficio parlamentare di bilancio, Flash n. 5/2021, 20 dicembre 2021
+      url: https://www.upbilancio.it/wp-content/uploads/2021/12/Flash-5_2021_revisione-Irpef.pdf
+  - tema: Sanità
+    frase: abbiamo il dovere di renderle possibili in tutte le strutture disponibili, pubbliche e private
+    esito: Fatta
+    parti:
+    - nome: unica
+      letture:
+      - Fatta
+      - Fatta
+      esito: Fatta
+      motivo_A: 'Dal marzo 2021 i vaccini contro il Covid si potevano fare anche fuori dai centri vaccinali: dai medici di famiglia (accordo di febbraio 2021), in
+        farmacia (protocollo del 29 marzo 2021) e nelle aziende (protocollo del 6 aprile 2021). Sono stati usati davvero: per esempio, in meno di un mese le farmacie
+        di otto Regioni hanno fatto oltre 122.000 dosi.'
+      motivo_B: Il governo ha permesso le vaccinazioni contro il Covid in farmacia (decreto-legge 41/2021 e protocollo del 29 marzo 2021), dai medici di famiglia
+        e nei luoghi di lavoro (protocollo nazionale del 6 aprile 2021). Le vaccinazioni in farmacia e in azienda ci sono state davvero, anche se non in tutte le
+        Regioni allo stesso modo.
+    prima:
+    - La legge di bilancio 2021 (Conte II) aveva già permesso ai farmacisti di vaccinare, in via sperimentale per il 2021.
+    - La legge di bilancio 2021 (governo Conte II, art. 1, comma 471) aveva già previsto in prova le vaccinazioni in farmacia per il 2021; il decreto del governo
+      Draghi le ha estese al vaccino Covid e rese operative.
+    dopo:
+    - Le vaccinazioni in farmacia sono poi diventate stabili per altre vaccinazioni.
+    - Le farmacie hanno continuato a vaccinare (Covid e influenza) anche con il governo Meloni.
+    contesto:
+    - L'organizzazione concreta era delle Regioni, con tempi diversi.
+    - L'organizzazione concreta delle vaccinazioni è delle Regioni.
+    contro:
+    - Si può sostenere «Fatta in parte» perché la norma sui farmacisti era del governo precedente e l'uso è stato diverso da Regione a Regione; manca un dato nazionale
+      sulle dosi fatte fuori dai centri vaccinali.
+    - Si potrebbe dire «in parte» perché in alcune Regioni le farmacie non hanno mai cominciato e un dato nazionale ufficiale sulle dosi fatte in farmacia e in azienda
+      manca.
+    atti:
+    - nome: Legge 178/2020, art. 1, comma 471 (prima)
+      data: 2020-12-30
+      cosa: Permette ai farmacisti di vaccinare contro il Covid, in via sperimentale per il 2021
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2020-12-30;178
+    - nome: Protocollo d'intesa Governo, Regioni, Federfarma e Assofarm
+      data: 2021-03-29
+      cosa: Regole nazionali per le vaccinazioni Covid in farmacia
+      url: https://www.regione.calabria.it/wp-content/uploads/2022/12/protocollo-d'intesa-nazionale.pdf
+    - nome: Protocollo nazionale per i punti vaccinali nei luoghi di lavoro
+      data: 2021-04-06
+      cosa: Permette alle aziende di vaccinare i dipendenti
+      url: https://www.lavoro.gov.it/
+    - nome: Decreto-legge 41/2021, art. 20 (convertito dalla legge 69/2021)
+      data: 2021-03-22
+      cosa: Permette ai farmacisti formati di fare il vaccino contro il Covid nelle farmacie
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2021-03-22;41
+    - nome: Protocollo nazionale per i punti di vaccinazione nei luoghi di lavoro
+      data: 2021-04-06
+      cosa: Le imprese possono vaccinare i lavoratori in azienda
+      url: https://www.lavoro.gov.it/priorita/pagine/firmato-il-protocollo-per-le-vaccinazioni-nei-luoghi-di-lavoro-orlando-un-passo-in-avanti-nella-direzione-della-ripresa
+    numeri:
+    - testo: Oltre 122.000 dosi di vaccino Janssen fatte in farmacia in meno di un mese nelle otto Regioni partite per prime (2021)
+      fonte: Quotidiano Sanità (giornale)
+      url: https://www.quotidianosanita.it/studi-e-analisi/vaccinazioni-in-farmacia-un-servizio-in-pi-per-il-cittadino-che-sarebbe-un-grave-errore-non-rendere-permanente/
+    - testo: 'Dosi nazionali fatte in farmacia, dai medici di famiglia e in azienda fino al 22 ottobre 2022: dato ufficiale non trovato'
+      fonte: manca
+      url: ''
+    - testo: «Quasi 3 milioni» di vaccini Covid fatti in farmacia (dichiarazione del presidente della Federazione degli ordini dei farmacisti, parte interessata;
+        dato nazionale ufficiale mancante)
+      fonte: Quotidiano Sanità (giornale)
+      url: https://www.quotidianosanita.it/lavoro-e-professioni/covid-mandelli-fofi-quasi-milioni-di-vaccini-fatti-in-farmacia/
+  - tema: Scuola e università
+    frase: null
+  - tema: Giustizia e sicurezza
+    frase: aumentare l'efficienza del sistema giudiziario civile, attuando e favorendo l'applicazione dei decreti di riforma in materia di insolvenza, garantendo
+      un funzionamento più efficiente dei tribunali, favorendo lo smaltimento dell'arretrato e una migliore gestione dei carichi di lavoro, adottando norme procedurali
+      più semplici
+    esito: Fatta in parte
+    parti:
+    - nome: a) crisi d'impresa e insolvenza
+      letture:
+      - Fatta
+      - Fatta
+      esito: Fatta
+      motivo_A: Il Codice della crisi d'impresa e dell'insolvenza è entrato in vigore il 15 luglio 2022, dopo le modifiche del decreto legislativo 83/2022 che ha
+        recepito la direttiva europea sulla ristrutturazione.
+      motivo_B: Il Codice della crisi d'impresa, scritto nel 2019 e più volte rinviato, è entrato in vigore il 15 luglio 2022, con le modifiche del decreto legislativo
+        83/2022 del governo Draghi. Dal novembre 2021 era già usabile la «composizione negoziata» per le imprese in difficoltà.
+    - nome: b) processo civile
+      letture:
+      - Avviata
+      - Avviata
+      esito: Avviata
+      motivo_A: 'La legge delega 206/2021 è in vigore dal dicembre 2021 e il decreto legislativo 149/2022 è stato pubblicato il 17 ottobre 2022. Ma le nuove regole
+        del processo civile si applicavano solo dal 30 giugno 2023: al 22 ottobre 2022 non erano utilizzabili. Erano già in uso solo alcune norme della legge delega,
+        sulle cause di famiglia, dal 22 giugno 2022.'
+      motivo_B: La legge delega 206/2021 è del novembre 2021 e il decreto legislativo 149/2022 è uscito in Gazzetta il 17 ottobre 2022, ma le nuove regole del processo
+        si applicavano solo dal 30 giugno 2023. All'ultimo giorno del governo erano già applicabili soltanto alcune norme sui processi per famiglie e minori, dal
+        22 giugno 2022.
+    prima:
+    - Il Codice della crisi era stato scritto nel 2019 (governo Conte I) e rinviato più volte; la riforma del processo civile era partita come disegno di legge del
+      governo Conte II.
+    - Il Codice della crisi d'impresa è il decreto legislativo 14/2019 del governo Conte I.
+    dopo:
+    - La legge di bilancio 2023 (governo Meloni) ha anticipato la partenza del processo civile riformato al 28 febbraio 2023.
+    - Il governo Meloni ha anticipato l'applicazione della riforma del processo civile al 28 febbraio 2023 (legge 197/2022) e l'ha poi corretta nel 2024.
+    contesto:
+    - Riforme legate agli obiettivi del PNRR; il decreto sul processo civile è stato approvato dopo le dimissioni, per gli affari correnti.
+    - Le riforme della giustizia civile erano obiettivi del PNRR con scadenze europee.
+    contro:
+    - Si può sostenere «Fatta» anche per il processo civile, perché il decreto era pubblicato e in vigore prima del 22 ottobre e alcune norme erano già in uso; oppure
+      «Avviata» anche per l'insolvenza, perché il Codice era in gran parte del governo precedente.
+    - Per b) si può dire «Fatta» perché il decreto era in vigore prima del 22 ottobre 2022, o «Fatta in parte» per le norme su famiglie e minori già applicabili;
+      con la regola dell'«utilizzabile» resta «avviata». L'esito complessivo «Fatta in parte» non cambia.
+    atti:
+    - nome: Decreto legislativo 83/2022
+      data: 2022-06-17
+      cosa: Modifica il Codice della crisi d'impresa e lo fa entrare in vigore il 15 luglio 2022
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-06-17;83
+    - nome: Decreto legislativo 14/2019 (prima)
+      data: 2019-01-12
+      cosa: Codice della crisi d'impresa e dell'insolvenza
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14
+    - nome: Legge 206/2021
+      data: 2021-11-26
+      cosa: Delega per la riforma del processo civile; commi 27-36 applicati dal 22 giugno 2022
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-11-26;206
+    - nome: Decreto legislativo 149/2022, art. 35
+      data: 2022-10-10
+      cosa: Riforma del processo civile; effetto dal 30 giugno 2023
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-10-10;149
+    - nome: Decreto-legge 118/2021 (convertito dalla legge 147/2021)
+      data: 2021-08-24
+      cosa: Composizione negoziata della crisi d'impresa, dal 15 novembre 2021
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2021-08-24;118
+    numeri:
+    - testo: 'Durata media dei processi civili al 2022: non cercata in questa lettura (non decide l''esito)'
+      fonte: manca
+      url: ''
+  - tema: Energia e ambiente
+    frase: Nelle prossime settimane rafforzeremo la dimensione strategica del Programma, in particolare con riguardo agli obiettivi riguardanti la produzione di energia
+      da fonti rinnovabili
+    esito: Non si può dire
+    parti:
+    - nome: unica
+      letture:
+      - Fatta
+      - Fatta in parte
+      esito: Non si può dire
+      motivo_A: Il PNRR approvato dal governo il 30 aprile 2021 e dall'Unione europea il 13 luglio 2021 dà alla parte «energia rinnovabile, idrogeno, rete e mobilità
+        sostenibile» 23,78 miliardi, contro 18,22 miliardi della bozza di gennaio 2021. Secondo l'Osservatorio sui conti pubblici, circa 5 miliardi in più vanno proprio
+        alle rinnovabili.
+      motivo_B: 'Il PNRR approvato dall''Unione europea nel luglio 2021 mette sulle rinnovabili 5,9 miliardi, contro 4 miliardi della bozza di gennaio 2021. Ma la
+        crescita viene quasi tutta dal biometano (1,9 miliardi, nuovo); per l''elettricità da sole e vento i soldi restano circa 4 miliardi. E l''obiettivo in potenza
+        scende: la bozza di gennaio diceva 4,5-5 gigawatt in più al 2026, il piano finale circa 3,2 gigawatt (agrivoltaico, comunità energetiche, impianti in mare),
+        più il biometano.'
+    prima:
+    - La bozza del 12 gennaio 2021 (governo Conte II) aveva già una parte sulle rinnovabili, con obiettivi come 4,5-5 GW in più di potenza installata al 2026.
+    - La bozza di gennaio 2021 era del governo Conte II.
+    dopo:
+    - Il governo Meloni ha modificato il PNRR nel 2023, spostando fondi tra le misure, anche su energia (REPowerEU).
+    - 'Nel 2023 il governo Meloni ha rivisto il PNRR: ha tolto i soldi agli impianti innovativi in mare e ha aggiunto il capitolo REPowerEU.'
+    contesto:
+    - Il piano è stato riscritto in poche settimane per la scadenza europea.
+    - Il governo aveva poche settimane per riscrivere il piano (scadenza del 30 aprile 2021).
+    contro:
+    - 'Si può sostenere «Non si può dire»: le due versioni hanno parti fatte in modo diverso (la versione finale include anche la rete elettrica), e gli obiettivi
+      in potenza installata non sono scritti nello stesso modo, quindi il confronto sugli obiettivi non è diretto; solo i soldi sono più alti.'
+    - 'Si può sostenere «Fatta» guardando solo ai soldi (+1,9 miliardi) e alle semplificazioni per le autorizzazioni; oppure «Non fatta» guardando agli obiettivi
+      in gigawatt, che scendono. I due numeri vanno in direzioni opposte: per questo è il caso più incerto e si potrebbe scrivere «Non si può dire».'
+    atti:
+    - nome: Piano nazionale di ripresa e resilienza, versione finale
+      data: 2021-04-30
+      cosa: 'Missione 2, componente 2: energia rinnovabile, idrogeno, rete e mobilità sostenibile'
+      url: https://www.governo.it/sites/governo.it/files/PNRR_0.pdf
+    - nome: Decisione di esecuzione del Consiglio UE sul piano italiano
+      data: 2021-07-13
+      cosa: Approvazione europea del PNRR
+      url: https://commission.europa.eu/business-economy-euro/economic-recovery/recovery-and-resilience-facility/country-pages/italys-recovery-and-resilience-plan_en
+    - nome: Decisione di esecuzione del Consiglio dell'Unione europea sul PNRR dell'Italia
+      data: 2021-07-13
+      cosa: Approva il piano finale
+      url: https://data.consilium.europa.eu/doc/document/ST-10160-2021-INIT/it/pdf
+    - nome: Bozza di PNRR del 12 gennaio 2021, tabella della componente M2C2 (copia del testo del governo)
+      data: 2021-01-12
+      cosa: Fonti rinnovabili 4,00 miliardi; obiettivo +4,5-5 GW al 2026
+      url: https://international.unicatt.it/amministrazione-bozzaPNRR12.01.2021.pdf
+    numeri:
+    - testo: 'Bozza del 12 gennaio 2021: 18,22 miliardi per «energie rinnovabili, idrogeno e mobilità locale sostenibile»; obiettivo di 4,5-5 GW in più al 2026 dai
+        contributi alle rinnovabili'
+      fonte: Camera dei deputati, Servizio Studi e Servizio Bilancio, sintesi delle note tecniche del MEF sulla bozza (15 marzo 2021)
+      url: https://www.camera.it/temiap/2021/03/25/OCD177-4877.pdf
+    - testo: 'Versione finale: 23,78 miliardi per la componente M2C2 (dato della tabella del piano)'
+      fonte: Governo, PNRR finale
+      url: https://www.governo.it/sites/governo.it/files/PNRR_0.pdf
+    - testo: 'Rispetto al piano Conte: circa +5 miliardi per lo sviluppo delle rinnovabili e +2 miliardi per i trasporti verdi (6 maggio 2021)'
+      fonte: Osservatorio sui conti pubblici italiani, Università Cattolica (centro studi)
+      url: https://osservatoriocpi.unicatt.it/cpi-archivio-studi-e-analisi-il-piano-nazionale-di-ripresa-e-resilienza-il-piano-in-6-punti
+    - testo: 'Bozza di gennaio 2021: componente M2C2 18,22 miliardi; obiettivo +4,5-5 GW di rinnovabili al 2026'
+      fonte: Camera dei deputati, Servizio Studi, dossier sulla bozza di PNRR del 12 gennaio 2021, 15 marzo 2021
+      url: https://www.camera.it/temiap/2021/03/25/OCD177-4877.pdf
+    - testo: 'Piano finale: agrivoltaico 1.099 milioni, comunità energetiche 2.200, impianti innovativi 675, biometano 1.923,4 (totale circa 5,9 miliardi)'
+      fonte: Camera dei deputati, documentazione PNRR, energia
+      url: https://temi.camera.it/leg19/pnrr/politiche/OCD54-5/energia.html
+  - tema: Famiglia e natalità
+    frase: null
+  - tema: Casa, trasporti e grandi opere
+    frase: null
+  - tema: Immigrazione e cittadinanza
+    frase: null
+  - tema: Istituzioni e riforme della Costituzione
+    frase: Agli uffici verrà chiesto di predisporre un piano di smaltimento dell'arretrato e comunicarlo ai cittadini.
+    esito: Non si può dire
+    parti:
+    - nome: unica
+      letture:
+      - Non fatta
+      - Fatta in parte
+      esito: Non si può dire
+      motivo_A: Non ho trovato un atto nazionale che chieda agli uffici pubblici un piano per smaltire le pratiche arretrate e comunicarlo ai cittadini. Il PIAO,
+        piano unico di ogni amministrazione creato nel 2021, chiede di elencare le procedure da semplificare, non un piano dell'arretrato. I piani contro l'arretrato
+        riguardano solo la giustizia (ufficio per il processo).
+      motivo_B: Con il decreto del 12 novembre 2021 il governo ha dato soldi a Regioni e Province autonome per 1.000 esperti che aiutano gli uffici locali a smaltire
+        l'arretrato delle pratiche più complicate (ambiente, energia, edilizia, appalti). Ogni Regione ha dovuto approvare un piano territoriale, e i piani sono stati
+        pubblicati (per esempio il Lazio, 9 dicembre 2021). Però l'atto riguarda solo Regioni ed enti locali e solo alcune procedure, non tutti gli uffici pubblici.
+    prima:
+    - Niente di simile prima del governo.
+    - ''
+    dopo:
+    - Il PIAO è diventato obbligatorio dal 2022 e continua con i governi seguenti.
+    - Il programma dei 1.000 esperti è proseguito con i governi seguenti; il riparto è stato aggiornato nel 2026.
+    contesto:
+    - La frase del discorso era generica e non indicava lo strumento.
+    - Fine anticipata del governo a luglio 2022.
+    contro:
+    - Si può sostenere «Avviata» o «Fatta in parte» contando il PIAO (decreto-legge 80/2021, art. 6; regolamento e piano tipo del giugno 2022), che ogni amministrazione
+      pubblica online e che include la semplificazione delle procedure; oppure contando l'ufficio per il processo per l'arretrato dei tribunali.
+    - 'Si può sostenere «Avviata» o «Non fatta»: il discorso parlava di un piano chiesto «agli uffici» e comunicato ai cittadini, mentre questi piani regionali parlano
+      soprattutto di quanti esperti servono, e un atto generale per tutte le amministrazioni non risulta. Manca un dato nazionale su quanto arretrato è stato smaltito
+      entro ottobre 2022.'
+    atti:
+    - nome: Decreto-legge 80/2021, art. 6 (legge 113/2021)
+      data: 2021-06-09
+      cosa: Crea il PIAO, piano integrato di attività e organizzazione di ogni amministrazione
+      url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2021-06-09;80
+    - nome: Decreto ministeriale del 24 giugno 2022 sul piano tipo PIAO
+      data: 2022-06-24
+      cosa: Contenuto del PIAO; nessun piano dell'arretrato
+      url: https://funzionepubblica.gov.it/sites/funzionepubblica.gov.it/files/DM_PIAO_24_giugno_2022.pdf
+    - nome: Decreto del Presidente del Consiglio 12 novembre 2021 (Gazzetta Ufficiale n. 284 del 29 novembre 2021; copia della Regione Lazio)
+      data: 2021-11-12
+      cosa: Riparte oltre 320 milioni a Regioni e Province autonome per 1.000 esperti, per le procedure complesse e il recupero dell'arretrato
+      url: https://regione.lazio.it/sites/default/files/2022-02/DPCM-12-novembre-2021.pdf
+    - nome: Regione Lazio, delibera di giunta n. 900
+      data: 2021-12-09
+      cosa: Esempio di piano territoriale approvato e pubblicato
+      url: https://regione.lazio.it/sites/default/files/documentazione-concorsi/DGR%20900%202021.pdf
+    numeri:
+    - testo: 'Numero di amministrazioni con un piano dell''arretrato pubblicato: dato non esistente o non trovato'
+      fonte: manca
+      url: ''

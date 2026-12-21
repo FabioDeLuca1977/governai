@@ -1,0 +1,147 @@
+# Testi per il sito delle promesse dei due governi prima di quello in carica (pagina «Promesse mantenute?»).
+# Esiti: calcolati da sistema/esporta_web.py con le letture di temi/mantenute_precedenti_esiti.yaml.
+# Testi: scritti dopo la verifica sui documenti ufficiali del 21 dicembre 2026 (correzioni elencate in testa a mantenute_precedenti_esiti.yaml).
+# Come nel resto delle pagine di confronto, niente nomi di persone o di partiti: i governi si chiamano con le date.
+# «frase» è il pezzo mostrato sul sito; deve stare, tolti i [...], dentro la frase di temi/mantenute_precedenti_scelte.yaml.
+testi:
+  intro: "I due governi prima di quello di oggi non avevano un programma presentato agli elettori. Abbiamo preso allora gli impegni detti davanti al Parlamento nel discorso per chiedere la fiducia. Per ogni tema c'è la prima promessa concreta del discorso, come per il governo di oggi. L'esito guarda all'ultimo giorno di ogni governo."
+  attenzione: "Un discorso è più corto e più generico di un programma, quindi alcuni temi restano senza promessa. Per questo il confronto con il governo di oggi non è alla pari, e non diamo classifiche."
+  lettori: "Le promesse le hanno scelte due lettori AI separati. Altri due hanno dato gli esiti senza vedere il lavoro dell'altro, e un terzo ha controllato i fatti sui documenti ufficiali. Dove i due lettori non sono d'accordo, l'esito è «Non si può dire»."
+  dopo: "«Dopo» racconta che cosa è successo quando il governo era finito: non cambia l'esito."
+governi:
+- id: conte2
+  titolo: "Il governo dal 2019 al 2021"
+  periodo: "Dal 5 settembre 2019 al 13 febbraio 2021. Sei mesi dopo l'inizio è arrivata la pandemia."
+  fonte: {nome: "Discorso alla Camera, 9 settembre 2019", url: "https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0222/stenografico.htm"}
+  promesse:
+  - tema: Lavoro e salari
+    frase: "individuare una retribuzione giusta, il cosiddetto salario minimo"
+    motivo: "Nessuna legge sul salario minimo. Il disegno di legge al Senato è rimasto fermo in commissione."
+    dopo: "Neanche i due governi seguenti hanno fatto una legge sul salario minimo."
+    atti:
+    - {nome: "Disegno di legge Senato 658", url: "https://www.senato.it/legislature/18/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=50199"}
+  - tema: Tasse
+    frase: "ridurre le tasse sul lavoro, il cosiddetto cuneo fiscale"
+    motivo: "Dal luglio 2020 chi ha un reddito fino a 28.000 euro riceve 100 euro al mese; fino a 40.000 euro c'è una detrazione che cala man mano. Dal 2021 il taglio non ha scadenza. Secondo l'Ufficio parlamentare di bilancio ci guadagnano circa 15,4 milioni di persone rispetto al vecchio bonus da 80 euro."
+    nota: "C'era già il bonus da 80 euro, del 2014: il taglio lo ha allargato."
+    dopo: "Il governo seguente ha cambiato l'Irpef nel 2022; il governo di oggi ha rifatto il taglio in un altro modo dal 2025."
+    atti:
+    - {nome: "Decreto-legge 3/2020", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-02-05;3"}
+    - {nome: "Legge 178/2020, art. 1, comma 8", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2020-12-30;178"}
+    - {nome: "Ufficio parlamentare di bilancio, audizione del 2020", url: "https://www.upbilancio.it/wp-content/uploads/2020/02/Audizione-Pisauro-cuneo-fiscale.pdf"}
+  - tema: Sanità
+    frase: "un piano di assunzioni straordinarie di medici e infermieri"
+    motivo: "Con i decreti della pandemia lo Stato ha permesso e pagato assunzioni straordinarie. Secondo la Corte dei conti, a fine ottobre 2020 erano stati assunti 36.335 operatori: 7.650 medici e 16.570 infermieri, circa 8.800 a tempo indeterminato. Un lettore dice «Fatta»; l'altro «Fatta in parte», perché la maggior parte dei contratti era a tempo."
+    nota: "Sei mesi dopo l'inizio del governo è arrivata la pandemia: le assunzioni sono nate per l'emergenza."
+    dopo: "Ad aprile 2021 gli assunti erano 83.180, ma solo 1.350 medici e 8.757 infermieri a tempo indeterminato (Corte dei conti, rapporto 2021, pagine 285-287). Dal 2022 una legge ha permesso di rendere stabili i precari della pandemia."
+    atti:
+    - {nome: "Decreto-legge 18/2020", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-03-17;18"}
+    - {nome: "Decreto-legge 34/2020, articoli 1 e 2", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-05-19;34"}
+    - {nome: "Corte dei conti, memoria di novembre 2020", url: "https://www.corteconti.it/download?id=22750395-0278-4542-9aa3-92b37edc91ec"}
+  - tema: Scuola e università
+    frase: "contrastare il precariato, attraverso lo strumento di concorsi ordinari e straordinari"
+    motivo: "I concorsi sono stati banditi nell'aprile 2020. Le prove del concorso straordinario sono iniziate a ottobre 2020, poi sono state fermate dal 5 novembre per le regole contro il Covid. Alla fine del governo nessun insegnante era stato assunto con questi concorsi."
+    nota: "La pandemia ha fermato le prove."
+    dopo: "Con il governo seguente le prove sono finite e dal 1° settembre 2021 ci sono state le prime assunzioni."
+    atti:
+    - {nome: "Decreto-legge 126/2019", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2019-10-29;126"}
+    - {nome: "Bandi in Gazzetta Ufficiale, 28 aprile 2020", url: "https://www.gazzettaufficiale.it/eli/gu/2020/04/28/34/s4/html"}
+  - tema: Giustizia e sicurezza
+    frase: "una riforma del metodo di elezione dei membri del Consiglio superiore della magistratura"
+    motivo: "Il governo ha presentato il disegno di legge a settembre 2020, ma non è stato approvato."
+    dopo: "Con il governo seguente, dopo molte modifiche, è diventato la legge 71/2022."
+    atti:
+    - {nome: "Disegno di legge Camera 2681", url: "https://documenti.camera.it/_dati/leg18/lavori/stampati/pdf/18PDL0182360.pdf"}
+    - {nome: "Legge 71/2022 (dopo)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-06-17;71"}
+  - tema: Energia e ambiente
+    frase: "introdurre una normativa che non consenta più il rilascio di nuove concessioni di trivellazione per estrazione di idrocarburi"
+    motivo: "Non c'è stato un divieto per sempre. C'era un blocco a tempo, nato con il governo precedente, sui nuovi permessi per cercare petrolio e gas. Questo governo lo ha allungato fino al 13 febbraio 2021. Le domande di concessione già presentate e le estrazioni in corso non erano bloccate."
+    nota: "Si può sostenere «Non fatta»: è la proroga di un blocco a tempo deciso dal governo precedente."
+    dopo: "Una nuova proroga è arrivata a marzo 2021, con il governo seguente, che a dicembre 2021 ha approvato il piano delle aree dove si può estrarre."
+    atti:
+    - {nome: "Decreto-legge 135/2018, art. 11-ter", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2018-12-14;135"}
+    - {nome: "Decreto-legge 162/2019, art. 12, comma 4-bis", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2019-12-30;162"}
+    - {nome: "Camera, dossier sulla proroga", url: "https://documenti.camera.it/Leg18/Dossier/Pdf/D19162c.Pdf"}
+  - tema: Famiglia e natalità
+    frase: "azzerare totalmente le rette per la frequenza di asili nido e micro nidi"
+    motivo: "Le rette non sono state azzerate. Dal 2020 il bonus nido, cioè un rimborso della retta, sale secondo l'ISEE: fino a 3.000 euro l'anno per le famiglie con l'ISEE più basso."
+    nota: "Il bonus nido c'era già dal 2017, da 1.000 euro. La promessa diceva «con le regioni»."
+    dopo: "Il governo di oggi ha portato il bonus fino a 3.600 euro per i nati dal 2024, sempre come rimborso."
+    atti:
+    - {nome: "Legge 160/2019, art. 1, comma 343", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160"}
+  - tema: Casa, trasporti e grandi opere
+    frase: "porterà a completamento il procedimento"
+    motivo: "Si tratta delle concessioni autostradali dopo il crollo del ponte di Genova. A luglio 2020 il Consiglio dei ministri ha approvato un accordo di massima con la società concessionaria, ma alla fine del governo l'accordo non era ancora firmato."
+    nota: "«Senza nessuno sconto per gli interessi privati» è un giudizio: la regola non lo misura."
+    dopo: "L'accordo è stato firmato il 14 ottobre 2021, con il governo seguente. Nel 2022 lo Stato, tramite Cassa depositi e prestiti, ha comprato la società."
+    atti:
+    - {nome: "Decreto-legge 162/2019, art. 35", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2019-12-30;162"}
+    - {nome: "Ministero delle infrastrutture, accordo firmato (dopo)", url: "https://www.mit.gov.it/node/16484"}
+  - tema: Immigrazione e cittadinanza
+    frase: "Rivedremo la disciplina in materia di sicurezza alla luce delle osservazioni formulate dal Presidente della Repubblica"
+    motivo: "Il decreto-legge 130/2020 ha cambiato i decreti sicurezza nei punti indicati dal Presidente della Repubblica nell'agosto 2019: le multe alle navi che soccorrono le persone in mare e una regola sulle pene."
+    dopo: "Il governo di oggi ha cambiato di nuovo le regole sulle navi (decreto-legge 1/2023) e sulla protezione speciale (decreto-legge 20/2023)."
+    atti:
+    - {nome: "Decreto-legge 130/2020", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-10-21;130"}
+    - {nome: "Lettera del Presidente della Repubblica, 8 agosto 2019", url: "https://www.quirinale.it/elementi/32100"}
+  - tema: Istituzioni e riforme della Costituzione
+    frase: "la protezione dell'ambiente, delle biodiversità [...] tra i principi fondamentali del nostro sistema costituzionale"
+    motivo: "Alla fine del governo la proposta era ancora in esame in commissione al Senato: nessuno dei quattro voti necessari era stato fatto."
+    dopo: "Con il governo seguente è diventata la legge costituzionale 1/2022, che cambia gli articoli 9 e 41."
+    atti:
+    - {nome: "Legge costituzionale 1/2022 (dopo)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2022-02-11;1"}
+- id: draghi
+  titolo: "Il governo dal 2021 al 2022"
+  periodo: "Dal 13 febbraio 2021 al 22 ottobre 2022. Il Presidente del Consiglio si è dimesso a luglio 2022; il governo è restato in carica per gli affari correnti fino al governo nuovo."
+  fonte: {nome: "Discorso alla Camera, 17 febbraio 2021", url: "https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0458/stenografico.htm"}
+  senza_promessa: "Su scuola, famiglia, trasporti e immigrazione il discorso dà solo obiettivi generali, per esempio «rivedere il disegno del percorso scolastico annuale». Tutti e due i lettori hanno lasciato questi temi senza promessa."
+  promesse:
+  - tema: Lavoro e salari
+    frase: "migliorare gli strumenti esistenti, come l'assegno di riallocazione, rafforzando le politiche di formazione dei lavoratori occupati e disoccupati"
+    motivo: "Il programma GOL, del novembre 2021, prende il posto dell'assegno di ricollocazione e offre a chi cerca lavoro orientamento e corsi. Il Piano nuove competenze, di dicembre 2021, organizza la formazione. Al 7 ottobre 2022 le persone prese in carico erano 326.861; a settembre il 43% era nei percorsi di formazione."
+    nota: "Il salto tra settembre e ottobre 2022 viene in parte dall'aggiunta dei dati di tre Regioni. Manca il numero di chi ha finito un corso."
+    dopo: "Il governo di oggi ha mantenuto il programma."
+    atti:
+    - {nome: "Decreto del 5 novembre 2021 sul programma GOL, Gazzetta Ufficiale n. 306/2021", url: "https://www.gazzettaufficiale.it/eli/gu/2021/12/27/306/sg/pdf"}
+    - {nome: "Decreto-legge 146/2021, art. 11-ter", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2021-10-21;146"}
+    - {nome: "Ministero del lavoro, ottobre 2022", url: "https://www.lavoro.gov.it/priorita/pagine/pnrr-target-europeo-300mila-presi-in-carico-programma-gol-raggiunto-3-mesi-prima-della-scadenza"}
+  - tema: Tasse
+    frase: "va studiata una revisione profonda dell'Irpef [...] riducendo gradualmente il carico fiscale e preservando la progressività"
+    motivo: "Dal 2022 l'Irpef ha quattro aliquote invece di cinque: 23, 25, 35 e 43%. Secondo l'Ufficio parlamentare di bilancio le tasse calano di circa 7 miliardi l'anno."
+    nota: "La promessa diceva solo «va studiata»: è un impegno debole, ma il risultato c'è."
+    dopo: "Il governo di oggi è passato a tre aliquote dal 2024."
+    atti:
+    - {nome: "Legge 234/2021, art. 1, commi 2 e 3", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-12-30;234"}
+    - {nome: "Ufficio parlamentare di bilancio, Flash 5/2021", url: "https://www.upbilancio.it/wp-content/uploads/2021/12/Flash-5_2021_revisione-Irpef.pdf"}
+  - tema: Sanità
+    frase: "abbiamo il dovere di renderle possibili in tutte le strutture disponibili, pubbliche e private"
+    motivo: "La promessa riguarda i vaccini contro il Covid. Dalla primavera 2021 si potevano fare anche in farmacia, dai medici di famiglia e nei luoghi di lavoro, e sono stati fatti davvero. Un dato nazionale ufficiale sulle dosi fatte fuori dai centri vaccinali non l'abbiamo trovato."
+    dopo: "Le farmacie fanno ancora i vaccini contro Covid e influenza."
+    atti:
+    - {nome: "Decreto-legge 41/2021, art. 20", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2021-03-22;41"}
+    - {nome: "Protocollo per i luoghi di lavoro, 6 aprile 2021", url: "https://www.lavoro.gov.it/priorita/pagine/firmato-il-protocollo-per-le-vaccinazioni-nei-luoghi-di-lavoro-orlando-un-passo-in-avanti-nella-direzione-della-ripresa"}
+  - tema: Giustizia e sicurezza
+    frase: "aumentare l'efficienza del sistema giudiziario civile, attuando e favorendo l'applicazione dei decreti di riforma in materia di insolvenza [...] adottando norme procedurali più semplici"
+    motivo: "Il nuovo Codice della crisi d'impresa è in vigore dal 15 luglio 2022: questa parte è fatta. La riforma del processo civile è stata pubblicata il 17 ottobre 2022, ma si doveva applicare solo dal 30 giugno 2023: questa parte è avviata. Tutti e due i lettori sono d'accordo su tutte e due le parti."
+    nota: "Il Codice della crisi era stato scritto nel 2019 e rinviato più volte; questo governo lo ha corretto e fatto partire."
+    dopo: "Il governo di oggi ha anticipato la riforma del processo civile al 28 febbraio 2023."
+    atti:
+    - {nome: "Decreto legislativo 83/2022", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-06-17;83"}
+    - {nome: "Legge 206/2021", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-11-26;206"}
+    - {nome: "Decreto legislativo 149/2022", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-10-10;149"}
+  - tema: Energia e ambiente
+    frase: "rafforzeremo la dimensione strategica del Programma, in particolare con riguardo agli obiettivi riguardanti la produzione di energia da fonti rinnovabili"
+    motivo: "La promessa riguarda il PNRR. Rispetto alla bozza di gennaio 2021, i soldi per le rinnovabili salgono da 4,0 a 5,9 miliardi, ma quasi tutto l'aumento va al biometano. L'obiettivo di potenza scende: da 4,5-5 gigawatt in più a circa 3,2-3,5. Un lettore dice «Fatta», l'altro «Fatta in parte»."
+    nota: "Tutta la parte su energia, rete e mobilità sale da 18,2 a 23,8 miliardi, ma comprende anche treni e idrogeno."
+    dopo: "Nel 2023 il governo di oggi ha rivisto il PNRR e ha tolto i soldi agli impianti innovativi in mare."
+    atti:
+    - {nome: "Bozza del PNRR, gennaio 2021 (Senato, Doc. XXVII n. 18)", url: "https://www.parlamento.it/service/PDF/PDFServer/BGT/1199293.pdf"}
+    - {nome: "PNRR approvato, aprile 2021", url: "https://www.governo.it/sites/governo.it/files/PNRR_0.pdf"}
+    - {nome: "Camera, scheda sull'energia nel PNRR", url: "https://temi.camera.it/leg19/pnrr/politiche/OCD54-5/energia.html"}
+  - tema: Istituzioni e riforme della Costituzione
+    frase: "Agli uffici verrà chiesto di predisporre un piano di smaltimento dell'arretrato e comunicarlo ai cittadini."
+    motivo: "Riguarda le pratiche arretrate negli uffici pubblici. Un decreto di novembre 2021 ha pagato 1.000 esperti per aiutare Regioni e Comuni, e ogni Regione ha pubblicato un piano. Vale però solo per alcune pratiche, come ambiente, edilizia e appalti, e non per tutti gli uffici. Un lettore dice «Non fatta», l'altro «Fatta in parte»."
+    dopo: "Il programma dei 1.000 esperti è andato avanti con i governi seguenti."
+    atti:
+    - {nome: "Decreto del Presidente del Consiglio, 12 novembre 2021", url: "https://www.gazzettaufficiale.it/eli/id/2021/11/29/21A07051/sg"}
+    - {nome: "Decreto-legge 80/2021, art. 6", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2021-06-09;80"}
