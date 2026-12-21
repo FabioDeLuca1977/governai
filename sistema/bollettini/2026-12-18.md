@@ -102,6 +102,27 @@ Dettaglio: `programma/selezione_momento.md`.
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
 - ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
 
-## 6. Nota del livello AI
+## 6. Nota del livello AI (lunedì 21 dicembre 2026)
 
-Livello AI non eseguito: credenziali dell'API di Claude assenti (impostare la variabile d'ambiente ANTHROPIC_API_KEY).
+*Scritta dall'attività quotidiana di Claude, senza chiave API, sul bollettino più recente disponibile (18 dicembre): quello del 21 non era ancora stato generato.*
+
+**Cosa è successo**
+
+- Le cinque allerte sono le stesse del 18 dicembre: inflazione al 5,6%, debito al 139,9% del PIL, disoccupazione giovanile al 21,8%, fiducia dei consumatori a -24,9. Nessun ingresso e nessuna uscita.
+- I sette documenti nuovi non cambiano fondi né coperture: tre comunicati Istat (clima nelle città, fatturato, costruzioni), una pagina indice, un controllo della Corte dei conti sul Programma Scuola e competenze 2021-27 (avvisi per 3,12 miliardi su 3,78 di dotazione) e due pronunce su piccoli Comuni umbri. Nessuna modifica registrata.
+- Doppio controllo indipendente, quattro indicatori mai controllati prima, tutti concordi nella direzione. Spread: asta BTP a 10 anni al 4,33% (4,49% a ottobre, 3,44% un anno fa). PIL: per la Banca d'Italia l'attività estiva «avrebbe lievemente decelerato». Debito: 3.207 miliardi a giugno (+49 sul trimestre), 3.253 a ottobre. Produzione industriale: consumi elettrici industriali +0,3% sull'anno e -0,2% sul mese contro +1,0 e +0,2 dell'indicatore; sul mese il segno è opposto, ma entrambi sono vicini a zero e misurano cose diverse. Nessun controllo «diverso» sulla fonte originale.
+- Seduta d'ufficio del Consiglio: 36 decisioni, 30 adottate e 6 rinviate, nessuna variante sale. Cinque mandati chiusi e cinque nuovi.
+
+**Opzioni sostenibili per il momento**
+
+1. Confermare le varianti in vigore: nessuna copertura è certificata e il margine di spesa è nullo.
+2. Mettere al sicuro le tre norme che scadono il 31 dicembre (inversione contabile IVA, 1.350 contratti dell'Ufficio per il processo, continuità del trasporto locale), con un testo di riserva entro l'8 gennaio.
+3. Ricalcolare coperture e costi sul testo approvato della legge di bilancio 2027, usando l'inflazione media attesa e non il 5,6% di novembre.
+4. Sostegni ai redditi mirati e a termine, dentro le varianti già adottate e senza nuova spesa permanente.
+5. Dare un mandato alle due procedure d'infrazione nuove (2026_2273 e 2026_2270), che oggi non ne hanno.
+
+**Decisioni che spettano alle persone**
+
+- Se adeguare ai prezzi l'Assegno di inclusione: è una scelta di valori, oggi senza proposta né copertura.
+- Se seguire il motore, che con le allerte indica varianti più alte, o il Consiglio, che per la seconda settimana le tiene ferme.
+- Approvare o respingere le 23 bozze di verifica delle notizie in attesa: sei schede restano «da riverificare» finché le bozze non sono decise.

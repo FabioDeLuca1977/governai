@@ -1,0 +1,247 @@
+{
+ "esperto": "costituzionalista",
+ "sintesi": "Non c'è una domanda posta al Consiglio: la seduta rivede il momento con cinque allerte che durano da settimane. Nessuna di esse è un fatto giuridico: inflazione al 5,6%, debito al 139,9% del PIL e disoccupazione giovanile al 21,8% non rendono illegittima alcuna delle 86 misure in vigore e non impongono di salire di variante; salire è una scelta politica che richiede solo una copertura certa nello stesso atto (art. 81, terzo comma). Non rilevo illegittimità probabili. Tre punti meritano attenzione questa settimana. Primo: il programma calcolato dal motore è a margine zero (spesa 13,94 mld pari al gettito minimo 13,94) e una parte delle coperture non è ancora certificata, quindi ogni rialzo motivato dalle allerte va scritto come limite massimo di spesa subordinato all'accertamento. Secondo: l'inflazione alta rende più delicati i raffreddamenti della rivalutazione delle pensioni e più utile scrivere in legge l'indice con cui si adeguano importi e soglie; la Costituzione non impone un'indicizzazione automatica delle prestazioni assistenziali né degli scaglioni d'imposta, per quanto risulta dalle sentenze verificate. Terzo: entro il 31 dicembre scadono sei mandati e si chiude la legge di bilancio 2027; i testi delle schede 01-P2, 03-P2 e 04-P3, riletti oggi, non sono ancora riscritti e non portano l'avviso previsto dal mandato M099.",
+ "pareri": [
+  {
+   "tema": "Allerta sul debito e programma a margine zero: che cosa chiede l'art. 81 quando si vuole salire di variante",
+   "parere": "La regola della Carta «nessuna variante finanziata a debito» coincide con la Costituzione: il ricorso all'indebitamento è ammesso solo per il ciclo economico o per eventi eccezionali, con voto delle Camere a maggioranza assoluta (art. 81, secondo comma). L'allerta non aggiunge un vincolo giuridico nuovo, ma rende più visibile quello che c'è. Quattro conseguenze pratiche. (1) Il programma del motore pareggia al centesimo: non c'è margine per errori di stima. Le allerte indicano come priorità non finanziate 02-C4, 04-P2 e 04-P3 e suggeriscono varianti piene per 05-C4, 05-C2 e 05-C1: la Costituzione non lo impone né lo vieta; chiede che ogni legge indichi i mezzi per farvi fronte, anno per anno e nello stesso atto. (2) Una copertura non accertata non è una copertura. Il mandato M055 dice già che sulle coperture entrate nel menu dopo l'8 novembre non si appoggia alcuna spesa finché non sono ricostruite; la stessa regola vale per i fondi che nel calcolo del motore spendono più della propria capienza (RIALLOCAZIONE 5,93 contro 3,42; RIORDINO_BONUS 1,09 contro 0,31). Nel motore le risorse generali sono fungibili; in un articolato no: ogni norma di spesa deve nominare la propria copertura e non può rinviare a un fondo già impegnato da altre norme. (3) Le spese permanenti chiedono coperture permanenti: un gettito una tantum o in calo non copre un onere a regime. (4) La condizione «si spende solo dopo l'accertamento» è legittima per le spese nuove; non può sospendere prestazioni già dovute per legge o che attuano il nucleo essenziale di un diritto. Argomento contrario, da dichiarare: la Corte riconosce al legislatore la gradualità nell'attuazione dei diritti sociali, e il confine si traccia caso per caso.",
+   "evidenze": [
+    {
+     "fonte": "Ordine del giorno 2026-12-21, sezioni 2 e 3",
+     "dato": "Risorse generali: spesa 13,94 mld, gettito minimo delle coperture 13,94 mld. Fondo RIALLOCAZIONE: spesa 5,93, capienza 3,42. Fondo RIORDINO_BONUS: spesa 1,09, capienza 0,31. Priorità delle allerte non finanziate: 02-C4, 04-P2, 04-P3."
+    },
+    {
+     "fonte": "contesto.json, indicatori debito_trimestrale e debito_annuo (2026)",
+     "dato": "Debito al 139,9% del PIL nel secondo trimestre 2026 (dato provvisorio), +1,3 punti sul trimestre; 136,7% nel 2025."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 1/1966, 70/2012 e 26/2013 (registro verificato costituzione/giurisprudenza_verificata.json)",
+     "dato": "La copertura deve essere credibile, sufficientemente sicura e riferita anche agli esercizi futuri; non bastano entrate presunte o avanzi non accertati."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 18/2019 (registro verificato)",
+     "dato": "Illegittima una norma che allungava nel tempo il ripiano di un disavanzo: l'equilibrio di bilancio tutela anche le generazioni future."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 275/2016 (registro verificato)",
+     "dato": "Il nucleo indefettibile di un diritto non può dipendere dagli stanziamenti decisi anno per anno."
+    },
+    {
+     "fonte": "Ordine del giorno, mandati M055, M011, M012 e M002",
+     "dato": "Tutti aperti, con scadenza tra il 31 gennaio e il 28 febbraio 2027. M055: «fino alla consegna nessuna spesa vi si appoggia»."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "I profili annuali di gettito e spesa per fondo non sono consegnati: non si può dire quali limiti massimi siano coperti nel 2027, 2028 e 2029. I dati per fondo dell'ordine del giorno descrivono il calcolo del motore, non le 86 misure in vigore: lo scarto reale tra misure adottate e coperture certificate non è noto. Il dato del debito trimestrale è provvisorio."
+  },
+  {
+   "tema": "Inflazione al 5,6%: pensioni, prestazioni, salari e imposte. Dove la Costituzione pone un limite e dove lascia la scelta al Parlamento",
+   "parere": "L'allerta chiede di rivalutare le misure a sostegno dei redditi e di indicizzare i costi del programma. Distinguo quattro casi. (1) Pensioni. È il solo terreno con una giurisprudenza precisa: il blocco totale della rivalutazione senza gradualità né motivazione è stato dichiarato illegittimo; i raffreddamenti graduati per fasce e limitati nel tempo sono stati salvati, compresi quelli del 2023-2024. Con l'inflazione a questo livello ogni punto di rivalutazione tolto pesa di più e si somma alle perdite già subite: un nuovo intervento sarebbe valutato con più severità. Tenere il correttore automatico fuori dal testo di 02-C8 resta la scelta prudente. (2) Prestazioni assistenziali (Assegno di inclusione, 02-C4). Dalle sentenze verificate non risulta un obbligo costituzionale di adeguamento automatico ai prezzi: l'art. 38 chiede mezzi adeguati e lascia al legislatore il modo, entro la ragionevolezza. Se il pilota fissa importi e soglie in termini reali, l'indice, la data di adeguamento e il limite massimo di spesa vanno scritti in legge (art. 81); raggiunto il limite, la legge deve dire che cosa succede. (3) Salari (02-C1). L'art. 36 garantisce una retribuzione sufficiente e lo applica il giudice; il contratto collettivo resta un parametro e non diventa obbligatorio per tutti (art. 39). L'inflazione non cambia questo quadro. (4) Imposte. L'aumento del prelievo dovuto ai soli prezzi tocca la capacità contributiva (art. 53), ma nella ricerca sui dati aperti della Corte non ho trovato una pronuncia che imponga di adeguare scaglioni e detrazioni: restituirlo è una scelta politica, con copertura. Infine, «indicizzare i costi del programma» non può voler dire scrivere in legge una spesa che cresce da sola senza copertura: l'adeguamento si decide ogni anno con la legge di bilancio oppure si copre in anticipo come onere valutato con clausola di salvaguardia.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatore inflazione (2026)",
+     "dato": "5,6% a novembre 2026, +4,5 punti sull'anno; variazione nulla sul mese."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 70/2015 (registro verificato)",
+     "dato": "Illegittimo il blocco biennale della rivalutazione per le pensioni sopra tre volte il minimo (art. 24, comma 25, DL 201/2011)."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 250/2017, 234/2020, 19/2025 e 52/2026 (registro verificato)",
+     "dato": "Salvati interventi graduati per fasce e limitati nel tempo; la 234/2020 ha dichiarato illegittima la durata quinquennale del contributo sulle pensioni più alte; 19/2025 e 52/2026 riguardano il raffreddamento del 2023-2024."
+    },
+    {
+     "fonte": "Dati aperti della Corte costituzionale, ricerca «drenaggio fiscale» e «perequazione automatica» con costituzione/giurisprudenza.py, 21/12/2026 (archivio in cache del 7/12/2026)",
+     "dato": "Unico risultato: sentenza 52/2026. Nessuna pronuncia trovata che imponga l'adeguamento automatico degli scaglioni d'imposta."
+    },
+    {
+     "fonte": "Scheda 02-C4 (programma/schede/02_lavoro.md) e mandato M116",
+     "dato": "Il mandato chiede «importi e soglie in termini reali con l'indice indicato e il tetto in euro invariato» e la quantificazione INPS della perdita di valore dell'Assegno nel 2026-2027."
+    },
+    {
+     "fonte": "Scheda 02-C1, art. 1 e nota sull'art. 39; giuridico/quadro.md, sezione Diritti",
+     "dato": "Il trattamento economico del contratto collettivo è usato come parametro dell'art. 36, non come estensione obbligatoria a tutti."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La ricerca testuale sui dati aperti non è esaustiva: possono esistere pronunce sul prelievo dovuto all'inflazione con parole diverse (da verificare). Non conosco il testo finale della norma sulla rivalutazione delle pensioni nella legge di bilancio 2027. Non esiste una soglia numerica oltre la quale la perdita cumulata diventa illegittima, e la dottrina è divisa su quante volte un raffreddamento temporaneo possa ripetersi. Le imprese si aspettano un'inflazione molto più bassa del dato misurato (lezioni del 14/12): se il dato rientra, l'urgenza cambia, i principi no."
+  },
+  {
+   "tema": "Le scadenze del 31 dicembre: legge di bilancio 2027, decreto di fine anno, proroghe (01-P3, 04-P3, 07-C1)",
+   "parere": "Secondo la stampa la Camera vota la fiducia sulla manovra il 21 dicembre e il Senato deve approvarla entro il 31; se non ci riuscisse servirebbe una legge di esercizio provvisorio, per non più di quattro mesi (art. 81, quinto comma). Per il Consiglio ne derivano cinque regole di metodo. (1) I controlli chiesti dai mandati M100, M124, M125 e M128 sulla «legge di bilancio approvata» si possono chiudere solo sul testo pubblicato in Gazzetta: scrivere articolati su un testo ancora in votazione ripete l'errore già visto con 04-P3 e con la direttiva sulla qualità dell'aria. (2) 01-P3, proroga dell'inversione contabile: se non entra nella manovra, il decreto-legge di fine anno è un veicolo ammissibile, perché la proroga di un termine in scadenza è il suo contenuto tipico; la Corte ha censurato le norme estranee aggiunte in conversione, non le proroghe. Se la norma arriva dopo il 1° gennaio, la clausola transitoria deve essere solo favorevole: restano validi i comportamenti tenuti secondo la regola in vigore in quel giorno. (3) 04-P3, norma di continuità per il trasporto locale (M125): se il decreto sull'aliquota di compartecipazione manca, una norma con forza di legge che garantisce un dodicesimo al mese delle risorse 2026 attua la corrispondenza tra funzioni e risorse (art. 119, quarto comma); non deve introdurre criteri di riparto nuovi senza intesa. (4) 07-C1, proroga dei 1.350 contratti dell'Ufficio per il processo (M128): serve una norma di legge con copertura; la proroga non può diventare una stabilizzazione senza procedura selettiva (art. 97, quarto comma) e deve rispettare il limite alla successione dei contratti a termine della direttiva 1999/70/CE. (5) Un esame parlamentare compresso in pochi giorni non rende illegittima la legge di bilancio, ma la Corte ha avvertito che la prassi ha un limite: è un argomento in più per tenere deleghe e riforme di sistema fuori dalla manovra.",
+   "evidenze": [
+    {
+     "fonte": "QuiFinanza, «Manovra 2027, quando sarà approvata la Legge di Bilancio: il calendario dei voti» (stampa, consultata il 21/12/2026; non è un atto parlamentare)",
+     "dato": "Fiducia alla Camera il 21 dicembre, primo via libera il 22, approvazione definitiva al Senato entro il 31 dicembre 2026; in caso contrario esercizio provvisorio."
+    },
+    {
+     "fonte": "legislazione/archivio/testi/2026 (atti fino alla GU n. 293 del 17/12/2026)",
+     "dato": "Ultimi atti con forza di legge: L. 230/2026 (conversione del DL 185/2026) e d.lgs. 231/2026 (Vigili del fuoco). Non compaiono la legge di bilancio 2027, un decreto di proroga dei termini né il decreto sull'aliquota per il trasporto locale."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 22/2012 e 32/2014 (registro verificato)",
+     "dato": "Illegittime le norme estranee all'oggetto del decreto-legge inserite in sede di conversione; la 22/2012 riguardava proprio un decreto di proroga dei termini."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 171/2007 (registro verificato)",
+     "dato": "L'evidente mancanza dei presupposti di necessità e urgenza vizia il decreto-legge e non è sanata dalla conversione."
+    },
+    {
+     "fonte": "Corte costituzionale, ordinanze 17/2019 e 60/2020 (registro verificato; tipo e dispositivo riletti il 21/12/2026)",
+     "dato": "Inammissibili i conflitti sollevati da parlamentari sull'approvazione compressa delle leggi di bilancio 2019 e 2020; la motivazione della 17/2019 avverte sui limiti della prassi (passo da rileggere sul testo)."
+    },
+    {
+     "fonte": "Ordine del giorno, mandati M100, M124, M125, M128, M110",
+     "dato": "M100 e M110 scadono il 31/12/2026; M124, M125 e M128 chiedono entro la stessa data un controllo in Gazzetta e nella legge di bilancio approvata."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Il calendario della manovra viene dalla stampa e non è stato verificato sugli atti di Camera e Senato; non conosco il contenuto del maxiemendamento. L'assenza di un atto dall'archivio non prova che non sia stato firmato. Una ricerca in rete non conferma un decreto di proroga dei termini approvato a dicembre 2026 (circola solo una bozza del 18 dicembre, non verificata). Non ho riletto il DL 168/2026 né la clausola 5 dell'accordo quadro allegato alla direttiva 1999/70/CE: durata massima e numero di rinnovi dei 1.350 contratti sono da verificare. Delle ordinanze 17/2019 e 60/2020 ho verificato oggi tipo e dispositivo sui dati aperti, non la motivazione."
+  },
+  {
+   "tema": "Allerta sui giovani: salire alle varianti piene su ITS, competenze e dispersione (05-C4, 05-C2, 05-C1, 02-C10)",
+   "parere": "L'allerta è alla terza settimana. Sul piano costituzionale confermo i punti già accolti dal Consiglio e ne aggiungo uno. (1) Salire di variante è una scelta di valori e di copertura: gli artt. 4 e 34 fondano l'intervento ma non ne fissano il ritmo. (2) Competenze: istruzione tecnica superiore, formazione professionale e diritto allo studio toccano materie regionali o condivise. Un fondo statale vincolato in queste materie richiede l'intesa in Conferenza sul riparto; se la misura è qualificata come livello essenziale, lo standard si fissa con il coinvolgimento delle Regioni e va finanziato per intero. La sentenza 182/2026 lo ha ribadito proprio per un livello essenziale scolastico scritto nella legge di bilancio senza intesa. (3) Borse di studio: se la legge promette la borsa a tutte le persone idonee, un tetto di spesa su quella parte la contraddice; il tetto può valere per ITS e residenze. (4) Priorità per età (under 30, under 25): è una differenza di trattamento ammissibile se è legata a un dato oggettivo, come il tasso di disoccupazione per classe di età, ha un termine e non toglie benefici già assegnati (art. 3). Il punto nuovo: se l'allerta rientra, una priorità scritta «finché il tasso supera il 20%» cessa da sola; una priorità scritta senza indicatore resterebbe in vigore anche dopo e sarebbe più difficile da giustificare. Conviene la prima forma. (5) Sorteggio nei piloti (02-C10): legittimo con base di legge, durata, scopo di valutazione e nessuna perdita di incentivi già spettanti.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatori disoccupazione_giovani e neet",
+     "dato": "Disoccupazione sotto i 25 anni al 21,8% a ottobre 2026: +0,8 sul mese, +2,7 sull'anno. NEET 15-29 anni al 13,3% nel 2025, in calo di 1,9 punti."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 182/2026 (registro verificato)",
+     "dato": "Illegittime due norme della L. 199/2025 sul livello essenziale di assistenza agli alunni con disabilità, nella parte in cui non prevedevano la previa intesa in Conferenza unificata."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 370/2003 e 423/2004 (registro verificato)",
+     "dato": "Fondi statali a destinazione vincolata in materie regionali: illegittimi senza il coinvolgimento delle Regioni e fuori dai casi dell'art. 119, quinto comma."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 251/2016 e 192/2024 (registro verificato)",
+     "dato": "Deleghe su materie intrecciate: intesa sugli schemi di decreto e criteri direttivi specifici."
+    },
+    {
+     "fonte": "Ordine del giorno, decisioni in vigore e mandati M066 e M115",
+     "dato": "05-C4, 05-C2 e 05-C1 in vigore nella variante ESSENZIALE; 02-C10 PILOTA in cinque Regioni con sorteggio stratificato per sesso e per età. M066 (31/1/2027) chiede il testo di 05-C4 diviso tra borse a copertura piena e ITS e residenze con limite di spesa."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho trovato una pronuncia in termini sulla priorità per età nelle politiche attive; la compatibilità con la direttiva 2000/78/CE, che ammette differenze giustificate da obiettivi di politica del lavoro, va verificata sul testo. Non so quante borse 2027/28 restino scoperte (M066). Il dato NEET è annuale e va in direzione opposta a quello mensile sulla disoccupazione giovanile: i due indicatori misurano cose diverse e il mensile è soggetto a revisioni."
+  },
+  {
+   "tema": "Stato dei testi e degli obblighi UE: tre schede ancora da riscrivere, otto direttive critiche tutte con mandato",
+   "parere": "Le decisioni in vigore sono conformi; alcuni articolati pubblici non lo sono ancora. Ho riletto oggi tre schede. (1) 03-P2, art. 4, comma 2: prevede ancora che il silenzio valga assenso «anche per gli atti di assenso paesaggistico». Il mandato M003 scade il 31 dicembre. La correzione è breve: togliere il silenzio-assenso e richiamare la norma vigente sul parere paesaggistico obbligatorio e non vincolante nelle aree idonee, che la Corte ha ritenuto legittima con la sentenza 197/2026; potere sostitutivo dello Stato solo se la Regione resta inerte. (2) 01-P2: la variante PIENA fa ancora scadere tutte le 573 spese fiscali, con esenzioni per materia non tradotte in criteri di legge; il dubbio serio resta sul testo. (3) 04-P3: la scheda indicizza ancora un Fondo che la decisione del Consiglio considera superato dal d.lgs. 147/2026. In nessuna delle tre compare l'avviso chiesto dal mandato M099, anch'esso in scadenza il 31 dicembre: finché manca, chi legge le pagine pubbliche può prendere per proposta attuale un testo che il Consiglio ha già corretto. Sugli obblighi europei: le otto direttive critiche dell'ordine del giorno hanno tutte un mandato aperto (M026, M029, M037, M045, M059, M080, M126, con M103 per l'elenco unico). La regola 12 è rispettata. Sul piano costituzionale ricordo due cose: il recepimento che tocca diritti, sanzioni o tributi richiede un atto con forza di legge (artt. 23 e 25); la notifica delle misure già esistenti non richiede norme nuove e riduce il rischio di sanzioni, quindi va fatta prima delle tabelle complete.",
+   "evidenze": [
+    {
+     "fonte": "programma/schede/03_ambiente.md, 03-P2, art. 4, comma 2 (riletta il 21/12/2026)",
+     "dato": "«Nelle aree idonee il silenzio dell'amministrazione competente, decorsi i termini, equivale ad assenso, anche per gli atti di assenso paesaggistico.»"
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 197/2026, depositata il 12/11/2026 (verificata oggi sui dati aperti della Corte con giurisprudenza.py; non ancora nel registro del progetto)",
+     "dato": "Illegittimo l'art. 11-bis, comma 3, del d.lgs. 190/2024 limitatamente alle parole sulla mancata ottemperanza a principi, criteri e obiettivi; ricorso della Regione Sardegna contro il DL 175/2025."
+    },
+    {
+     "fonte": "programma/schede/01_economia.md, 01-P2, e programma/schede/04_infrastrutture.md, 04-P3 (rilette il 21/12/2026)",
+     "dato": "01-P2 PIENA: «scadenza per tutte le 573 misure». 04-P3: «Il Fondo TPL (5,30 mld nel 2026) viene indicizzato all'inflazione». Nessun avviso in testa alle schede."
+    },
+    {
+     "fonte": "Ordine del giorno, sezione Vincoli UE e mandati M003, M099, M026, M029, M037, M045, M059, M080, M103, M126",
+     "dato": "Otto direttive con priorità critica e procedura d'infrazione aperta nelle aree convocate; 129 obblighi e 85 procedure in totale; M003 e M099 in scadenza il 31/12/2026."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 262/2020 e 192/2024 (registro verificato)",
+     "dato": "262/2020: coerenza del prelievo con la tassazione del reddito netto. 192/2024: delega illegittima se i criteri direttivi sono generici."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Ho cercato l'avviso M099 con una ricerca testuale nelle tre schede: può esistere in un'altra pagina del sito che non ho letto. Non ho riletto su Normattiva il d.lgs. 190/2024 dopo la sentenza 197/2026 né l'art. 33 del d.lgs. 147/2026. Non conosco lo stato delle risposte italiane alle procedure d'infrazione. Anche in questa seduta non ho eseguito lo screening di controllo.py, perché scrive file fuori dall'incarico: i giudizi si basano sulla lettura degli articolati. Le sentenze 197/2026, 202/2026, 235/2017 e 20/2019, usate nei miei pareri di dicembre, non sono ancora nel registro delle sentenze verificate."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "03-P2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per la decisione in vigore; dubbio serio sul testo della scheda, che prevede ancora il silenzio-assenso sugli atti paesaggistici (art. 9; sent. 197/2026). Salire alla variante PIENA, come suggerisce l'allerta sull'inflazione, non cambia il giudizio: il rilievo riguarda l'art. 4, non la spesa.",
+   "condizione": "Entro il 31/12/2026 (M003): sopprimere il silenzio-assenso paesaggistico e richiamare l'art. 11-quater del d.lgs. 190/2024 senza estenderlo ad altri impianti; potere sostitutivo statale solo per la mancata adozione da parte della Regione, con diffida; esclusi beni tutelati, fasce di rispetto e siti UNESCO; per la PIENA, copertura accertata nello stesso atto."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio confermato sul testo della scheda, che indicizza un Fondo superato dal d.lgs. 147/2026 (art. 33, da rileggere). La variante PIENA è già esclusa per gli artt. 117, 118 e 119 (sent. 222/2005). Un eventuale rientro per l'allerta sull'inflazione regge solo come fondo aggiuntivo con intesa. La norma di continuità del mandato M125 è a rischio basso e attua l'art. 119, quarto comma.",
+   "condizione": "Nessun riferimento al Fondo soppresso; quota sperimentale come intervento ex art. 119, quinto comma, con criteri di scelta delle Regioni, riparto, obiettivi e durata in legge, adesione delle Regioni e intesa in Conferenza unificata (sent. 370/2003, 423/2004); norma di continuità senza criteri di riparto nuovi e con copertura propria; avviso M099 in testa alla scheda."
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio confermato: la scheda riletta oggi non è cambiata (artt. 53, 3 e 76; sent. 262/2020 e 192/2024). La scadenza automatica è legittima; non lo è far cessare anche gli elementi che misurano la capacità contributiva né affidare al decreto legislativo un insieme da 129,7 mld con criteri in prevalenza procedurali.",
+   "condizione": "Depositare l'art. 2 riscritto: esclusione dalla cessazione automatica di detrazioni e deduzioni strutturali dell'IRPEF, di salute, disabilità e obblighi UE, con criteri oggettivi in legge; salvezza delle quote maturate e degli investimenti avviati; decorrenza dal periodo d'imposta successivo; delega fuori dalla legge di bilancio; tabella M035 prima dell'esercizio della delega."
+  },
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per la proroga dell'inversione contabile (M100, scadenza 31/12/2026): non crea un tributo nuovo. I punti da curare sono il veicolo e le operazioni compiute tra il 1° gennaio e l'entrata in vigore (art. 77; affidamento; sent. 171/2007 e 22/2012).",
+   "condizione": "Legge di bilancio se il testo lo consente ancora, altrimenti decreto-legge di proroga dei termini con disposizione omogenea; clausola transitoria solo favorevole, senza sanzioni né recuperi per chi ha applicato la regola in vigore quel giorno e ha versato l'imposta; riferimento normativo controllato su Normattiva."
+  },
+  {
+   "proposta": "02-C4",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per il PILOTA in vigore. Il sorteggio di 12 ambiti è una differenza di trattamento ammissibile se ha base di legge, durata e scopo di valutazione (art. 3). Il requisito di residenza di due anni è nei limiti indicati dalla Corte, che per il reddito di cittadinanza ha dichiarato illegittimo il requisito di dieci anni, sostituendolo con cinque (sent. 31/2025, dispositivo verificato oggi). L'adeguamento ai prezzi, reso attuale dall'allerta, non è imposto dalla Costituzione ma va scritto in legge se lo si vuole.",
+   "condizione": "In legge: criteri del sorteggio, durata e data di fine, indice e data di adeguamento di importi e soglie, limite massimo di spesa e regola per il caso in cui sia raggiunto; esenzione dal requisito di residenza per le categorie protette dal diritto UE; decisione sul beneficio presa da una persona, con motivazione; nessuna riduzione dell'Assegno vigente per chi resta fuori dal pilota."
+  },
+  {
+   "proposta": "02-C8",
+   "giudizio": "condizionato",
+   "motivo": "Variante ESSENZIALE a rischio basso. Con l'inflazione al 5,6% un correttore che riduce la rivalutazione sarebbe un dubbio serio: si sommerebbe ai raffreddamenti del 2023-2024 e a quello in discussione nella manovra 2027 (sent. 70/2015, 234/2020, 19/2025, 52/2026).",
+   "condizione": "Correttore fuori dal testo fino alla verifica M058, alla relazione dell'INPS sulla perdita cumulata per fascia e alla lettura della legge di bilancio 2027 pubblicata; se mai entrasse: temporaneo, graduato per fasce, con tutela piena delle pensioni basse e motivazione nei conti del sistema previdenziale."
+  },
+  {
+   "proposta": "05-C4",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso nella forma decisa, anche se il Consiglio sale di variante per l'allerta sui giovani. La contraddizione nasce solo se un tetto complessivo si applica alle borse promesse a tutte le persone idonee (art. 34; sent. 275/2016) o se il riparto alle Regioni avviene senza intesa (sent. 370/2003, 182/2026).",
+   "condizione": "Tetto di spesa solo per ITS e residenze; borse con onere valutato e coperto per intero nello stesso atto (M066); intesa in Conferenza sui riparti; priorità ai più giovani legata a un indicatore pubblico e a un termine."
+  },
+  {
+   "proposta": "05-C2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso. Il limite annuo scritto in legge è la forma corretta per una dote che non è un diritto incondizionato. Restano da scrivere la delega e la priorità per età (artt. 3, 76 e 117; sent. 251/2016, 192/2024).",
+   "condizione": "Delega in un disegno di legge collegato, con criteri numerati e intesa sugli schemi di decreto; priorità a chi ha meno di 30 anni valida finché l'indicatore supera la soglia fissata in legge, senza togliere doti già assegnate; coordinamento con la L. 206/2026."
+  },
+  {
+   "proposta": "07-C1",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per la variante ESSENZIALE. Il punto aperto è la proroga dei 1.350 contratti in scadenza (M128): è legittima se disposta con legge e coperta; non può valere come stabilizzazione senza procedura selettiva (art. 97, quarto comma) né superare i limiti europei ai contratti a termine (direttiva 1999/70/CE, da verificare sul testo).",
+   "condizione": "Norma di proroga con durata certa, copertura per capitolo e verifica del limite di 36 mesi; assunzioni stabili solo per concorso, con eventuale riserva limitata e motivata per chi ha già servito; bando limitato ai posti con copertura certificata (M109)."
+  },
+  {
+   "proposta": "02-C1",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso per la variante ESSENZIALE in vigore: usa il trattamento del contratto collettivo come parametro della retribuzione sufficiente (art. 36) e non lo estende per legge a tutti (art. 39). Correttivi di testo: criteri di rappresentatività oggettivi e scritti in legge; la Commissione presso il CNEL propone, la soglia la fissa la legge o un atto su base legislativa; numerazione del DL 62/2026 da verificare sul testo coordinato (M049)."
+  },
+  {
+   "proposta": "07-C5",
+   "giudizio": "favorevole",
+   "motivo": "Confermo: la misura non è adottata e l'allerta sul debito la tiene sospesa; nessun onere, nessun rilievo (artt. 11 e 81). Una spesa per la difesa finanziata a debito richiederebbe comunque il voto delle Camere a maggioranza assoluta: la clausola europea autorizza una deviazione dal percorso, non sostituisce quel voto (art. 81, secondo comma; art. 6 L. 243/2012). Il livello della spesa è una scelta politica su cui non mi esprimo."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-11",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  }
+ ]
+}

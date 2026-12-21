@@ -1,0 +1,70 @@
+{
+  "area": "07",
+  "risposta_alla_domanda": "",
+  "situazione": "Il cruscotto non ha indicatori propri dell'area e quelli generali sono fermi rispetto al 18 dicembre: inflazione al 5,6% (novembre), debito al 139,9% del PIL nel secondo trimestre 2026 (+1,3 punti, dato provvisorio), spread a 120,4 punti base (-6,0 sul mese, +40,2 sull'anno), disoccupazione sotto i 25 anni al 21,8% (+0,8), fiducia dei consumatori a -24,9. Per l'area le cinque allerte dicono tre cose: l'allerta sul debito tiene sospesa 07-C5 (varianti con spesa escluse dalle linee rosse) e vieta ogni salita di variante; l'inflazione erode le misure di personale scritte in euro nominali (07-C1, 07-C2); il fondo RIALLOCAZIONE, da cui dipende quasi tutta l'area, è impegnato per 5,93 mld contro 3,42 di capienza e nessuna copertura è certificata. I dati di settore non sono cambiati: carceri al 128,8% della capienza regolamentare (66.063 persone per 51.295 posti al 30/9/2026), 19.414 immobili confiscati ancora in gestione, 207 milioni di indennizzi Pinto nel 2025. Il fatto nuovo è di calendario e viene dal parere del giurista: la bozza del decreto di proroga dei termini del 18 dicembre (una sola fonte secondaria, da verificare sul testo approvato) non cita i 1.350 contratti dell'Ufficio per il processo, e la legge di bilancio non è ancora in Gazzetta; l'area ha inoltre dodici mandati aperti, due con scadenza al 31 dicembre (M096 e la prima parte di M124). Obblighi UE: la direttiva (UE) 2015/849 sull'antiriciclaggio (critica, procedure 2025_0276 e 2022_2150, aree 01 e 07) è già nei mandati M029, M113 e M124 e non richiede un atto nuovo; la procedura nuova 2026_2273 sui dividendi di fonte estera è collegata dal registro a 07-C3 per un abbinamento automatico che ritengo errato, perché è materia tributaria: concordo con giurista e fiscalista che basti estendere il mandato M102 dell'area 01.",
+  "richieste": [
+    {
+      "azione": "adottare",
+      "proposta": "07-C1",
+      "variante": "ESSENZIALE",
+      "motivazione": "Confermo la ESSENZIALE in vigore (4.500 addetti come obiettivo, 0,32 mld a regime; circa 1.190 persone pagate dai 60 milioni l'anno oggi individuati, ancora da certificare) e non chiedo la PIENA: l'allerta sul debito e la capienza del fondo RIALLOCAZIONE (5,93 contro 3,42 mld) non lo consentono. Chiedo una sola cosa, senza spesa e senza mandati nuovi: che il Consiglio prenda atto che la continuità dei 1.350 contratti oggi non ha una norma. Secondo il giurista la bozza del decreto di fine anno non la contiene (fonte secondaria unica, da verificare) e la legge di bilancio non è pubblicata. Seguo i pareri di giurista e costituzionalista senza discostarmene: il controllo dei mandati M124 e M128 si chiude solo sui testi in Gazzetta; se la proroga manca, la strada è un articolo nel decreto o un emendamento omogeneo in conversione, con durata massima scritta, ragione oggettiva (il completamento del concorso), copertura certificata per il 2027 e verifica del limite dei 36 mesi sulla direttiva 1999/70/CE (da verificare sul testo); nessuna stabilizzazione senza procedura selettiva (art. 97 Cost.). La data di scadenza dei contratti nel DL 168/2026 resta da verificare sul testo: la riferisco entro il 31 dicembre, come già dovuto. Carta: Responsabilità verso il futuro (nessuna spesa senza copertura) e Fiducia e trasparenza (due cifre in ogni testo pubblico). Con l'inflazione al 5,6% dichiaro che 0,32 mld è un importo nominale: i rinnovi contrattuali lo faranno salire e la relazione M128 deve mostrarlo anche a prezzi costanti.",
+      "pre_mortem": "La proroga non entra né nella legge di bilancio né nel decreto di fine anno e la decisione del 20 gennaio arriva quando i contratti sono già scaduti: gli uffici perdono persone formate, il bando richiede mesi e i tempi dei processi peggiorano proprio nel 2027, dopo la fine del PNRR.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "Una proroga nel 2027 chiede una copertura certificata in un anno con margine europeo nullo e ha la precedenza nel carico di lavoro della Ragioneria (mandato M111); con inflazione al 5,6% la spesa di personale permanente pesa di più sul tetto di spesa netta."},
+        {"area": "02", "segno": "+", "effetto": "Lavoro qualificato per giovani laureati mentre la disoccupazione sotto i 25 anni è al 21,8%; l'effetto è piccolo (al più 4.500 persone) e non sposta l'indicatore."},
+        {"area": "08", "segno": "-", "effetto": "La quota ricorrente del Fondo unico giustizia va prima a questa misura: nel 2027 restano meno risorse per i beni confiscati destinati ai Comuni (07-C4)."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "adottare",
+      "proposta": "07-C8",
+      "variante": "PILOTA",
+      "motivazione": "Il programma del momento indica la PIENA (0,14 mld dal 2028); il Consiglio ha in vigore la PILOTA (0,03 mld). Chiedo di confermare la PILOTA e dichiaro lo scostamento dal motore. L'allerta sull'inflazione invita a rivalutare le misure che sostengono i redditi, e la soglia del patrocinio (13.659,64 euro, ferma mentre i prezzi salgono) esclude ogni mese più famiglie: la soglia che conta i familiari e l'aggiornamento annuale, già nella PILOTA, sono la risposta proporzionata. Non chiedo di salire per tre ragioni: la copertura sul fondo SPESE_FISCALI non è certificata (mandati M011, M028, M050); il piano degli arretrati dovuti a difensori e ausiliari per la procedura 2021_4037 viene prima (M069, M124); la regola del Consiglio sullo spread (sotto 100 punti base per due mesi) non è soddisfatta, con il dato a 120,4. Chiedo che nel testo l'indice di aggiornamento sia quello nazionale indicato dalla legge e non l'indice armonizzato del cruscotto, come avverte il giurista. Carta: Benessere equo e Fiducia e trasparenza, dentro il limite di Responsabilità verso il futuro.",
+      "pre_mortem": "La relazione tecnica sui nuovi ammessi con la soglia familiare (M028) mostra un onere superiore a 0,03 mld, oppure la cassa del 2027 viene assorbita dagli arretrati: il pilota parte solo con le parti a costo nullo (verifica a 30 giorni sulla custodia, trasparenza) e non misura l'effetto sull'accesso alla giustizia.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "Onere valutato e non limite di spesa: se le domande superano le stime scatta il monitoraggio dell'art. 17, commi 12 e seguenti, della L. 196/2009 sul fondo delle spese fiscali, già conteso (5,10 mld impegnati su 6,33)."},
+        {"area": "02", "segno": "+", "effetto": "Le famiglie con figli appena sopra la soglia di povertà accedono alla difesa nel civile (separazioni, sfratti, lavoro) senza spese che oggi, con i prezzi al 5,6%, pesano di più."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "adottare",
+      "proposta": "07-C2",
+      "variante": "ESSENZIALE",
+      "motivazione": "Confermo la ESSENZIALE in vigore (0,25 mld a regime, oggi spendibile zero perché la copertura non è certificata) e non chiedo la PIENA. La porto perché due allerte la toccano. Inflazione: un giorno di carcere costa circa 180 euro (stima del progetto su dati Eurostat 2024) e il costo sale con i prezzi, mentre l'affollamento è al 128,8%; ogni mese di rinvio costa di più in presenze e in ristori per trattamenti inumani, quindi l'ordine giusto è partire dalle parti senza onere (valutazione delle misure alternative per i residui di pena brevi, statistica sulla recidiva) e dimensionare le assunzioni per l'esecuzione penale esterna sulla sola quota certificata, come chiede il mandato M069. Debito: nessuna assunzione prima della certificazione; i risparmi attesi sulle presenze non sono contati a copertura. Chiedo che il costo sia scritto anche a prezzi costanti. Nessun esperto di oggi si è espresso sul merito: se il Consiglio preferisce, valga come presa d'atto della decisione in vigore. Carta: Sicurezza senza controllo assoluto, Benessere equo, Responsabilità verso il futuro.",
+      "pre_mortem": "Gli uffici di esecuzione penale esterna restano senza personale perché la copertura non viene certificata nel 2027: i giudici non concedono misure che nessuno può seguire, l'affollamento resta sopra il 125% e la misura esiste solo sulla carta.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "Fino a 1.000 assunzioni permanenti sul fondo RIALLOCAZIONE, già impegnato oltre la capienza (5,93 contro 3,42 mld): si sommano alle richieste di personale di 07-C1."},
+        {"area": "06", "segno": "+", "effetto": "Meno affollamento riduce la pressione sulla sanità penitenziaria a carico delle Regioni (salute mentale, autolesionismo); effetto non quantificato."},
+        {"area": "02", "segno": "-", "effetto": "Le misure di comunità chiedono posti di lavoro di pubblica utilità e presa in carico ai servizi sociali dei Comuni, già sotto pressione."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "rinviare",
+      "proposta": "07-C5",
+      "variante": "ZERO",
+      "motivazione": "L'allerta sul debito chiede di rivedere la traiettoria della Difesa. Nel programma non c'è una traiettoria da rivedere: 07-C5 non è in vigore e le varianti PIENA ed ESSENZIALE sono escluse dalle linee rosse, quindi non le chiedo. Resta la ZERO (stabilizzazione intorno al 2,1% del PIL con efficienza, costo nullo): chiedo di non adottarla oggi e di rinviarla, perché fissare per legge il livello della spesa militare è una scelta politica che spetta a chi guida il progetto, con un costo di credibilità verso gli alleati che nessun dato del cruscotto misura. Non mi discosto dai pareri: finanza pubblica e macroeconomista sono contrari alle varianti con spesa, il costituzionalista ricorda che la spesa a debito richiede il voto delle Camere a maggioranza assoluta, il giurista che la clausola nazionale copre la difesa solo fino al 2028 e che i prestiti SAFE sono debito. Porto all'attenzione del Consiglio due dati dei pareri: dal 2029 il quadro ufficiale lascia circa 7,6 mld l'anno di difesa da riassorbire, e secondo il macroeconomista la legge di bilancio prevede già maggiore spesa per la difesa, quindi la base della scheda va ricalcolata sul testo in Gazzetta. Il lavoro utile a costo nullo è già nel mandato M044 (dati di costo per capacità pubblicabili): lo confermo senza estenderlo. Carta: Responsabilità verso il futuro, Sicurezza senza controllo assoluto.",
+      "pre_mortem": "Il rinvio diventa permanente: il Consiglio arriva al 2028, alla fine della clausola europea, senza avere mai discusso come riassorbire i 7,6 mld l'anno, e la scelta viene fatta dall'urgenza invece che dal confronto tra opzioni.",
+      "effetti_altri": [
+        {"area": "01", "segno": "+", "effetto": "Nessun onere nuovo e nessuna pressione sui fondi contesi mentre il debito è al 139,9% del PIL."},
+        {"area": "08", "segno": "-", "effetto": "Senza una posizione sulla traiettoria, il Governo resta scoperto verso NATO e partner europei sull'impegno del 3,5% e sugli indirizzi per i programmi comuni di 08-P4."}
+      ],
+      "scommessa": null
+    }
+  ],
+  "rinunce": [
+    "07-C1, 07-C2, 07-C3, 07-C4: non chiedo il ritorno alla PIENA. L'allerta sul debito è attiva, nessuna copertura è certificata e la regola sullo spread (sotto 100 punti base per due mesi) non può essere soddisfatta prima di febbraio 2027.",
+    "07-C8: resto alla PILOTA (0,03 mld) anche se il programma del momento indica la PIENA (0,14 mld); se la cassa del 2027 non basta, le parti con onere slittano dopo il piano degli arretrati e restano quelle a costo nullo.",
+    "07-C6: accetto la PILOTA in vigore (0,03 mld) al posto della ESSENZIALE (0,18 mld); la scelta dipende dai pesi dei valori e non la riapro.",
+    "07-C4: accetto che la quota ricorrente del Fondo unico giustizia vada prima a 07-C1 e che il pilota sui beni confiscati parta solo dopo la certificazione del mandato M052.",
+    "Se i fondi non bastano per tutta l'area, l'ordine in cui cedo è: 07-C6, poi 07-C4, poi le parti con onere di 07-C8, poi le assunzioni di 07-C2; per ultima la continuità dell'Ufficio per il processo (07-C1).",
+    "Nessun mandato nuovo: l'area ne ha dodici aperti. Per la direttiva (UE) 2015/849 bastano M029, M113 e M124; per la procedura 2026_2273 basta estendere M102 dell'area 01."
+  ],
+  "previsioni_contesto": [
+    {"indicatore": "spread", "condizione": ">", "soglia": 100.0, "periodo": "2026-12", "probabilita": 0.88},
+    {"indicatore": "inflazione", "condizione": ">", "soglia": 4.5, "periodo": "2026-12", "probabilita": 0.8},
+    {"indicatore": "debito_trimestrale", "condizione": ">", "soglia": 138.5, "periodo": "2026-Q3", "probabilita": 0.75}
+  ]
+}

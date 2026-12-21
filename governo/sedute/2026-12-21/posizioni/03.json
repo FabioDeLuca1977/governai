@@ -1,0 +1,71 @@
+{
+ "area": "03",
+ "risposta_alla_domanda": "",
+ "situazione": "L'inflazione al 5,6% a novembre 2026 (+4,5 punti in un anno) nasce nella mia area: secondo il parere dell'esperto di lavoro l'inflazione di fondo è all'1,7% e l'energia regolamentata è a +62,8% (cifre ISTAT da riscontrare sul testo integrale). La causa di fondo è nota: il prezzo dell'elettricità lo fa il gas (PUN 2025 a 115,32 €/MWh, +6,3%), le rinnovabili coprono il 41,1% della domanda e nel 2025 si sono installati 7,19 GW contro i circa 9 necessari ogni anno. Con debito al 139,9% del PIL, fiducia dei consumatori a -24,9 e risorse generali in pareggio esatto (13,94 contro 13,94 mld), non chiedo spesa nuova: le cinque misure in vigore dell'area (03-P1, 03-P2 e 03-P4 ESSENZIALE, 03-P6 e 03-P7 ZERO) valgono circa 2,1 mld a regime e nessuna ha copertura certificata. Il lavoro utile di questa settimana è di testo e di calendario: il mandato M003 scade il 31 dicembre, gli obblighi UE critici dell'area (rinnovabili 2023/2413, efficienza 2023/1791, plastica 2019/904, acque potabili 2020/2184) hanno tutti un mandato aperto (M059, M126, M037, M071, M114) e non ne servono di nuovi. Sulle reti idriche il dato resta fermo al 2022 (42,4% di perdite) e il fondo di coesione che dovrebbe pagarle è impegnato per intero (2,00 su 2,00 mld) senza riprogrammazione approvata.",
+ "richieste": [
+  {
+   "azione": "modificare",
+   "proposta": "03-P2",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la ESSENZIALE in vigore (0,07 mld) e non seguo il motore, che indica la PIENA (0,15): la differenza poggia sul fondo RIALLOCAZIONE, impegnato per 5,93 mld contro 3,42 di capienza, e sulla base delle consulenze (59 milioni, mandato M121), dove 03-P2 è ultima nell'ordine di riparto. L'allerta sull'inflazione mette 03-P2 tra le priorità, ma accolgo il parere del macroeconomista: i contratti per differenza staccano il prezzo dell'elettricità dal gas nel medio periodo e non hanno effetto sulle bollette del 2027; non lo conto. Chiedo invece di chiudere oggi il mandato M003 con il testo, come indicano il costituzionalista e il giurista (parere condizionato). Nuovo art. 4, comma 2: «Nelle aree idonee i termini dei procedimenti sono perentori. Il parere paesaggistico è obbligatorio e non vincolante nei casi e nei modi previsti dalla norma vigente sulle aree idonee; decorso il termine l'amministrazione procedente decide comunque. Restano esclusi i beni tutelati, le relative fasce di rispetto e i siti UNESCO. Se la Regione non individua le aree idonee nel termine, lo Stato provvede in via sostitutiva previa diffida, ai sensi dell'art. 8 della legge 131/2003.» Il silenzio-assenso sugli atti paesaggistici è soppresso (art. 9 Cost.). Il richiamo puntuale all'art. 11-quater del d.lgs. 190/2024 e alla sentenza della Corte costituzionale 197/2026, indicati dal costituzionalista, è da verificare sul testo prima del deposito: non li ho riletti. In testa alla scheda va pubblicato l'avviso del mandato M099. Restano nel loro calendario i mandati M059 (direttiva rinnovabili) e M071 (mercato elettrico, notifica del regime e classificazione ISTAT). Carta: Responsabilità verso il futuro e Bellezza e patrimonio insieme, senza far pagare al paesaggio la fretta.",
+   "pre_mortem": "Tolto il silenzio-assenso, i tempi di autorizzazione restano lunghi perché la squadra tecnica da 60 persone non parte (copertura sulle consulenze insufficiente) e le Regioni non chiudono le aree idonee: le installazioni restano sotto i 9 GW l'anno.",
+   "effetti_altri": [
+    {"area": "09", "segno": "-", "effetto": "La quota di 0,05 mld su riallocazione attinge alla stessa base di consulenze (mandato M121) usata da 09-C1 e 08-P1: 03-P2 è ultima nell'ordine e può restare senza copertura, ma se la ottiene toglie margine agli altri."},
+    {"area": "08", "segno": "+", "effetto": "Il testo corretto riduce il rischio di contenzioso con le Regioni e si allinea al recepimento della direttiva 2023/2413 (procedure 2025_0228 e 2024_0232)."},
+    {"area": "01", "segno": "+", "effetto": "Nel medio periodo prezzi elettrici meno legati al gas per le imprese; nessun effetto nel 2027."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "modificare",
+   "proposta": "03-P6",
+   "variante": "ZERO",
+   "motivazione": "Confermo la ZERO in vigore (0,045 mld a regime, di cui 0,04 in tariffa) e non seguo il motore, che indica la ESSENZIALE (0,17): la differenza poggia sul gettito SAD non ancora accertato. È la misura che risponde all'allerta «inflazione in salita» nel punto giusto: il rincaro è nelle bollette di casa e la ZERO fissa in anticipo aiuti mirati ai clienti vulnerabili, il prezzo di gara per chi è ancora in maggior tutela e il divieto di sospensione d'inverno. Il macroeconomista è favorevole; il giurista è condizionato e accolgo la sua condizione come modifica del testo: l'onere trasferito sulle altre bollette è una prestazione imposta (art. 23 Cost.), quindi platea dei vulnerabili e limite massimo in euro per MWh vanno scritti in legge dopo la stima ARERA del mandato M051 (31 gennaio 2027); fino ad allora la parte tariffaria non parte. Aggiungo nel testo una regola coerente con la raccomandazione UE del 10 luglio 2026: ogni aiuto di crisi è temporaneo, mirato e conserva l'incentivo al risparmio; nessun taglio generale di accise o IVA sull'energia nasce da questa misura. Il testo va scritto come modifica espressa del DL 21/2026 (mandato M071). Carta: Equità e Benessere, perché nel 2022 luce e gas pesavano il 14,7% del reddito del decimo più povero e il 2,9% del più ricco.",
+   "pre_mortem": "La stima ARERA arriva tardi o mostra un risparmio piccolo per famiglia: la parte tariffaria slitta oltre l'inverno 2026-27 e la misura protegge solo sulla carta proprio nei mesi in cui l'inflazione annua resta sopra il 5%.",
+   "effetti_altri": [
+    {"area": "01", "segno": "-", "effetto": "L'onere della tutela dei vulnerabili (fino a 0,04 mld) passa sulle altre bollette, anche delle imprese: va dichiarato in euro per MWh."},
+    {"area": "02", "segno": "+", "effetto": "Protegge dal rincaro dell'energia i nuclei a basso reddito, che i sostegni al reddito in vigore (02-C1, 02-C4 PILOTA) non compensano."},
+    {"area": "06", "segno": "+", "effetto": "Niente sospensioni d'inverno e bonus automatico per gli apparecchi salvavita riducono i rischi per le persone fragili; l'ASL deve comunicare l'uso dell'apparecchio senza la diagnosi."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "modificare",
+   "proposta": "03-P1",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la ESSENZIALE in vigore (1,2 mld a regime sul fondo SAD) con il calendario del mandato M108, in deroga dichiarata al motore che oggi indica la ZERO. La ZERO lascerebbe i rincari del secondo blocco senza restituzione: sposterebbe i costi sui redditi bassi senza compensazione, cioè verso la linea rossa dell'Equità. Tutti i pareri (finanza pubblica, macroeconomista, europa) sono condizionati e concordi: non anticipare e non rinviare. Nel 2027, l'anno più debole per i consumi (+0,3% secondo la Banca d'Italia), nessun aumento tocca le famiglie; il gasolio delle imprese parte dal 1° luglio 2028, l'IVA sul gas domestico dal 1° luglio 2029 e solo se il gettito accertato paga il bonus dello stesso semestre. Chiedo tre precisazioni di testo, tutte prese dai pareri: (1) il bonus clima si paga solo sul gettito accertato a consuntivo, con riduzione automatica se è inferiore, e prima dei rincari per le famiglie; (2) la clausola di slittamento si lega a una media di sei mesi dei prezzi e non a un dato mensile; (3) nessuna concessione della quota settoriale (0,4 mld) finché il testo non indica una sola base europea verificata, perché dal 1° gennaio 2027 il Reg. 651/2014 non vale più per regimi nuovi: nuovo regolamento di esenzione (numero e articoli da verificare in Gazzetta UE), regolamento agricolo o de minimis con il limite di 300.000 euro in tre anni. Questa terza parte è il contenuto del mandato M051, che ha sostituito per questo punto il termine del M003. La riduzione dei sussidi dannosi è chiesta dalla raccomandazione UE n. 1 del 2026.",
+   "pre_mortem": "Il gettito SAD accertabile nel 2028-2030 (stima del mandato M002, non ancora consegnata) è molto sotto i 2,65 mld a regime del menu: il primo blocco non riempie l'accantonamento di 0,8 mld, il bonus esce ridotto e i rincari del 2029 arrivano con una restituzione poco visibile.",
+   "effetti_altri": [
+    {"area": "04", "segno": "-", "effetto": "Dal 1° luglio 2028 sale il costo del gasolio per autotrasporto e trasporto locale; la compensazione alla conversione delle flotte resta ferma finché manca la base europea sugli aiuti."},
+    {"area": "01", "segno": "-", "effetto": "Le imprese agricole, della pesca e dell'autotrasporto perdono agevolazioni mentre scadono anche spese fiscali di 01-P2: i due calendari vanno coordinati per non sommare due tagli sugli stessi settori."},
+    {"area": "02", "segno": "+", "effetto": "Bonus clima ai nuclei con ISEE fino a 15.000 euro e alle aree interne, pagato prima dei rincari."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "rinviare",
+   "proposta": "03-P3",
+   "variante": "ESSENZIALE",
+   "motivazione": "Il motore mette 03-P3 ESSENZIALE (0,60 mld) nel programma del momento; chiedo di non adottarla oggi. Due terzi della spesa (0,40 mld) poggiano sul fondo di coesione 2021-2027, che il programma impegna già per intero (2,00 su 2,00 mld) e che non è riprogrammato: secondo l'esperto di affari europei è una copertura dichiarata, non disponibile, finché non arriva la tabella del mandato M067 (28 febbraio 2027). Altri 0,17 mld sono tariffa dell'acqua: aumentarla mentre l'inflazione è al 5,6% e la fiducia è a -24,9 va contro l'indicazione dell'allerta sulla fiducia. Il rinvio non lascia scoperto l'obbligo europeo: per la direttiva 2020/2184 sulle acque potabili (procedura 2026_2038) e per la 2019/904 sulla plastica (procedura 2024_2053) resta il mandato M037, con la notifica delle misure nazionali già esistenti prima delle tabelle complete. Al rientro propongo di partire dalla PILOTA (0,12 mld, tre ambiti con perdite oltre il 50%) se il M067 mostra risorse libere con l'assenso delle Regioni. Carta: Responsabilità verso il futuro chiede di ridurre il 42,4% di perdite, ma anche di non promettere opere su fondi che non ci sono.",
+   "pre_mortem": "Il rinvio diventa abbandono: la coesione 2021-2027 si spende entro il 31 dicembre 2029 e, se la riprogrammazione arriva dopo metà 2027, i cantieri idrici non fanno in tempo; le perdite restano oltre il 40% e la prossima siccità si paga in emergenza.",
+   "effetti_altri": [
+    {"area": "04", "segno": "+", "effetto": "Non si aggiungono 0,40 mld di domanda a un fondo di coesione già saturo, su cui contano 04-P2 e 04-P3 (mandato M067)."},
+    {"area": "06", "segno": "-", "effetto": "Si rinviano gli investimenti che migliorano continuità e qualità dell'acqua potabile nel Mezzogiorno; resta solo il recepimento della direttiva 2020/2184 con l'area 06 (mandato M037)."},
+    {"area": "08", "segno": "-", "effetto": "La procedura 2026_2038 sulle acque potabili resta aperta finché la notifica del mandato M037 non è fatta: il rinvio della spesa non deve rallentare la notifica."}
+   ],
+   "scommessa": null
+  }
+ ],
+ "rinunce": [
+  "La variante PIENA di 03-P2 (0,15 mld) indicata dal motore: resto alla ESSENZIALE e, se la base delle consulenze del mandato M121 non basta, accetto che la squadra tecnica parta con meno di 60 persone.",
+  "La variante ESSENZIALE di 03-P6 (0,17 mld) e di 03-P7 (0,20 mld) indicate dal motore: restano alla ZERO finché il gettito SAD non è accertato.",
+  "Il rientro di 03-P5 (contratto agro-climatico) e delle quattro proposte robuste non decise 03-P8, 03-P9, 03-P10 e 03-P11 prima della scheda di rientro del mandato M074: non chiedo oggi nemmeno le varianti di sole regole.",
+  "Se il gettito SAD accertato è inferiore al previsto, cede per prima la compensazione settoriale di 03-P1 (0,4 mld) e solo dopo il bonus clima (0,8 mld).",
+  "Se alla prima seduta di gennaio la copertura di 03-P4 ESSENZIALE (0,8 mld) non è certificata, accetto la regola del 9 dicembre: discesa alla PILOTA (0,2 mld) fino alla certificazione."
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "inflazione", "condizione": ">", "soglia": 4.8, "periodo": "2026-12", "probabilita": 0.8},
+  {"indicatore": "inflazione", "condizione": "<", "soglia": 5.0, "periodo": "2027-03", "probabilita": 0.7},
+  {"indicatore": "produzione_industriale", "condizione": "<", "soglia": 95.5, "periodo": "2026-11", "probabilita": 0.78}
+ ]
+}

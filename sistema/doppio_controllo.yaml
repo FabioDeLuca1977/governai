@@ -112,6 +112,12 @@ indicatori:
       nome: "Risultati delle aste dei BTP decennali"
       link: https://www.dt.mef.gov.it/it/debito_pubblico/emissioni_titoli_di_stato_interni/risultati_aste/
       cosa: "Se lo spread sale, il rendimento alle aste dei BTP deve salire anche lui."
+      ultimo_controllo:
+        data: "2026-12-21"
+        esito: concorda
+        periodo: "asta BTP 10 anni del 27 novembre 2026 contro 29 ottobre 2026 e 27 novembre 2025; a dicembre nessuna asta decennale pubblicata"
+        nota: "Rendimento lordo all'asta 4,33% contro 4,49% (ottobre 2026) e 3,44% (novembre 2025): -0,16 sul mese e +0,89 sull'anno, come lo spread (-6,0 e +40,2 punti base). È un rendimento assoluto, non uno scarto sul Bund: conferma la direzione, non la misura."
+        fonte: https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/risultati_aste/risultati_aste_btp_10_anni/BTP-10-Anni-Risultati-Asta-27-30.11.2026.pdf
 
   pil_trimestrale:
     fonte_originale:
@@ -127,6 +133,12 @@ indicatori:
       nome: "Bollettino economico (valutazione della Banca d'Italia sul trimestre)"
       link: https://www.bancaditalia.it/pubblicazioni/bollettino-economico/index.html
       cosa: "La Banca d'Italia stima il PIL con modelli e indicatori propri: la sua lettura del trimestre deve andare nella stessa direzione."
+      ultimo_controllo:
+        data: "2026-12-21"
+        esito: concorda
+        periodo: "3° trimestre 2026 contro 2° trimestre 2026; valutazione uscita il 16 ottobre, prima della stima Istat; nessuna stima per il 4° trimestre"
+        nota: "Bollettino economico 4/2026: nel 2° trimestre il PIL è salito dello 0,2% e nei mesi estivi l'attività avrebbe lievemente decelerato, coerente con +0,2% poi +0,1%. Solo qualitativo: nessun numero per il 3° trimestre; previsione annua +0,9% nel 2026."
+        fonte: https://www.bancaditalia.it/pubblicazioni/bollettino-economico/2026-4/boleco-4-2026.pdf
 
   debito_trimestrale:
     indipendente:
@@ -134,6 +146,12 @@ indicatori:
       nome: "Debito e fabbisogno delle Amministrazioni pubbliche (mensile)"
       link: https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/index.html
       cosa: "Il debito lo calcola la Banca d'Italia: il dato mensile in euro deve andare nella stessa direzione del rapporto trimestrale."
+      ultimo_controllo:
+        data: "2026-12-21"
+        esito: concorda
+        periodo: "giugno 2026 contro marzo 2026 e giugno 2025 (debito in euro, dati 2026 provvisori)"
+        nota: "Debito a giugno 2026 3.207,2 miliardi contro 3.158,2 a marzo (+49,1) e 3.071,4 a giugno 2025 (+135,9): sale come l'indicatore (+1,3 e +2,3 punti di PIL). Dato più recente: 3.252,8 miliardi a ottobre 2026, ancora in aumento."
+        fonte: https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/2026-finanza-pubblica/statistiche_FPI_20260814.pdf
 
   produzione_industriale:
     fonte_originale:
@@ -149,6 +167,12 @@ indicatori:
       nome: "Rapporto mensile sul sistema elettrico: consumi elettrici industriali (IMCEI)"
       link: https://www.terna.it/it/sistema-elettrico/dispacciamento/dati-esercizio/rapporto-mensile
       cosa: "L'elettricità usata dalle imprese industriali è misurata dai contatori: deve andare nella stessa direzione della produzione."
+      ultimo_controllo:
+        data: "2026-12-21"
+        esito: concorda
+        periodo: "ottobre 2026 contro ottobre 2025 e settembre 2026"
+        nota: "Indice IMCEI di ottobre 2026: +0,3% sull'anno (+0,7% corretto per il calendario) e -0,2% sul mese, che Terna chiama stabile. L'indicatore segna +1,0 sull'anno e +0,2 sul mese: stessa direzione sull'anno; sul mese segno opposto ma entrambi vicini a zero."
+        fonte: https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df4b19f48273be.pdf
 
   fiducia_consumatori:
     indipendente:

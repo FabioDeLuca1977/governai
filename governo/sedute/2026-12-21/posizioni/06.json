@@ -1,0 +1,70 @@
+{
+  "area": "06",
+  "risposta_alla_domanda": "",
+  "situazione": "Il cruscotto non ha indicatori sanitari: le cinque allerte toccano la salute per via indiretta. Con l'inflazione al 5,6% a novembre (circa 3,1% in media nei primi undici mesi del 2026 secondo il fiscalista, 2,8% atteso nel 2027 secondo la Banca d'Italia) il Fondo sanitario, che il disegno di legge di bilancio porta a 146,3 mld nel 2027 e a 147,2 nel 2028, perde valore reale dal 2028 (crescita sotto 1 mld l'anno, cioè circa 0,6%) e il rapporto FSN/PIL scende dal 6,14% del 2026 al 5,98% del 2028 (calcolo GovernAI del dossier). La fiducia dei consumatori a -24,9 e la spesa pagata direttamente dalle famiglie (42,4 mld, 22,3% della spesa sanitaria corrente nel 2025) dicono che il rischio del momento è la rinuncia alle cure: i bisogni non soddisfatti sono saliti al 2,5% nel 2025 dall'1,9%. Il debito al 139,9% del PIL (+1,3 nel trimestre, dato provvisorio) e il programma a margine zero (13,94 mld di spesa su 13,94 di gettito minimo) non lasciano spazio: delle sette misure dell'area in vigore nessuna ha copertura certificata, e i pareri di finanza pubblica, macroeconomia e lavoro concordano che questa non è la seduta per salire di variante. Non mi discosto da nessun parere. Obblighi UE: la direttiva (UE) 2020/2184 sulle acque potabili (procedura 2026_2038, priorità critica) tocca anche la mia area ed è già nel mandato M037, a cui collaboro come deciso con il M113; non chiedo mandati nuovi. Ho sei mandati aperti (M017, M020, M021, M085, M107, M127 tra febbraio e marzo 2027): il lavoro utile è consegnarli.",
+  "richieste": [
+    {
+      "azione": "adottare",
+      "proposta": "06-C13",
+      "variante": "ZERO",
+      "motivazione": "Confermo la variante in vigore e dichiaro lo scarto dal motore, che indica ESSENZIALE (0,25 mld a regime). La misura è nel nucleo robusto e con la fiducia a -24,9 il ticket legato al reddito sarebbe la risposta più diretta alla rinuncia alle cure (Equità, Benessere). Ma la copertura è SF31 sul fondo delle spese fiscali, che regge 5,10 mld su gettito non certificato; il fiscalista ricorda che una detrazione abolita dal 2028 entra in cassa soprattutto nel 2029, quindi c'è un anno scoperto. Manca inoltre la consegna del mandato M020: senza la distribuzione per decile di chi perde la detrazione sui farmaci da banco non so dire se il saldo è progressivo. La ZERO (chiamata attiva e regole, 0,01 mld) parte subito e non consuma coperture. Salgo a ESSENZIALE solo dopo M020 e M011.",
+      "pre_mortem": "La chiamata attiva per gli screening parte senza centri di secondo livello sufficienti: più test positivi e attese più lunghe per la colonscopia, soprattutto nel Mezzogiorno, con perdita di fiducia nel programma.",
+      "effetti_altri": [
+        {"area": "01", "segno": "+", "effetto": "Nessuna nuova spesa appoggiata al fondo delle spese fiscali prima della riconciliazione M011 e della tabella M035."},
+        {"area": "02", "segno": "-", "effetto": "Le famiglie a basso reddito continuano a pagare il ticket fisso nel 2027, mentre i prezzi riducono il valore reale dei sostegni al reddito: la pressione si scarica sulle misure di inclusione."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "adottare",
+      "proposta": "06-C2",
+      "variante": "PILOTA",
+      "motivazione": "Confermo il pilota in vigore nei limiti del mandato M127: indennità nelle due Regioni del 2027, data di fine in legge, indennità non consolidabile, e partenza solo se il valutatore indipendente dichiara l'effetto rilevabile entro il 2029. L'Italia ha 6,9 infermiere e infermieri ogni 1.000 abitanti contro 9,2 della media OCSE: è il collo di bottiglia di ogni altra misura dell'area (Benessere, Apprendimento). Non chiedo ESSENZIALE (1,4 mld): il motore non la sceglie e la copertura su accise e spese fiscali non è certificata. Con i prezzi in salita i costi di personale vanno scritti anche a prezzi costanti sull'inflazione media attesa (2,8% nel 2027), come indica il macroeconomista, non sul 5,6% di novembre.",
+      "pre_mortem": "L'indennità sposta personale tra aziende della stessa Regione senza aumentare quello in servizio, e il confronto non riesce a distinguerlo; oppure il gettito accertato delle accise sul tabacco, a regime solo dal 2029, non paga il 2027 e il pilota slitta.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "Impegna 0,35 mld a regime su ACCISE_SALUTE e SPESE_FISCALI prima della certificazione: se il gettito accertato è più basso, la misura entra nella lista delle sospensioni del mandato M012."},
+        {"area": "05", "segno": "-", "effetto": "Le 5.000 borse chiedono posti e docenti nei corsi di infermieristica: se le domande non superano i posti, le borse non aumentano i laureati e pesano sugli atenei."},
+        {"area": "08", "segno": "-", "effetto": "Le Regioni escluse dal pilota possono contestare i criteri di scelta in Conferenza Stato-Regioni."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "rinviare",
+      "proposta": "06-C3",
+      "variante": "ESSENZIALE",
+      "motivazione": "Il motore la mette nel programma come ESSENZIALE (0,8 mld) ed è nel nucleo robusto, ma chiedo di rinviarla ancora, e lo dichiaro come scarto dal motore. Tre ragioni. Il costo va ricalcolato: il dato di partenza della scheda (66 sedi su 1.715) è superato dal rapporto Agenas al 30 giugno 2026 (1.283 su 1.802 con tutti i servizi, definizione da verificare) e il mandato M107 deve dire quante ore di medici e infermieri ci sono davvero per sede e quanto è già finanziato. La copertura non c'è: la PILOTA poggia sul fondo di coesione, impegnato per intero (2,00 su 2,00 mld) e non riprogrammato finché manca il M067, come segnala l'esperto di affari europei; la ESSENZIALE poggia su fondi non certificati. È una spesa permanente di personale con lo spread a 120,4 punti: il Consiglio ha chiesto la scheda di rientro con il mandato M074. Il rischio che dichiaro è reale: sedi costruite con il PNRR e costi di gestione scoperti (Responsabilità verso il futuro). Riporto la misura in seduta con M107 e M074 consegnati, entro marzo 2027.",
+      "pre_mortem": "Il rinvio dura oltre il 2027: le Regioni più deboli non riempiono le sedi, il personale assunto a termine con il PNRR esce e la misura, quando arriva, paga muri vuoti invece di servizi.",
+      "effetti_altri": [
+        {"area": "04", "segno": "-", "effetto": "Le opere PNRR sanitarie degli enti territoriali restano con costi di gestione ricorrenti non coperti: si aggiungono al censimento dei mandati M027 e M084."},
+        {"area": "02", "segno": "-", "effetto": "Senza Case della Comunità attive manca il punto unico di accesso per la valutazione della non autosufficienza (02-C5) e per l'integrazione con i servizi sociali dei Comuni."},
+        {"area": "01", "segno": "+", "effetto": "Nessuna nuova spesa permanente da 0,8 mld su coperture non certificate nel 2027."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "adottare",
+      "proposta": "06-C14",
+      "variante": "ZERO",
+      "motivazione": "Confermo la variante in vigore e dichiaro lo scarto dal motore, che indica ESSENZIALE (0,45 mld). La ZERO costa 0,01 mld ed è fatta di regole: limiti di perdita obbligatori sui conti di gioco online, flusso nazionale sulla salute mentale dei minori, sollievo per chi assiste dentro i fondi già previsti. Con la disoccupazione sotto i 25 anni al 21,8% (ma +1,5 punti in un anno sulla media di tre mesi, secondo l'esperto del lavoro) e la fiducia in calo, il disagio dei giovani e il gioco d'azzardo sono rischi che crescono nelle fasi di difficoltà economica: le regole sul gioco proteggono i redditi bassi senza spesa (Rispetto, Equità). La ESSENZIALE resta legata alla scheda di rientro del mandato M074 e a una copertura certificata sul fondo delle accise, che mostra capienza solo a regime (0,93 su 1,22 mld).",
+      "pre_mortem": "I limiti di perdita si aggirano con più conti o con operatori senza concessione, e il flusso sui minori resta incompleto perché le Regioni trasmettono i dati con definizioni diverse.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "I limiti di perdita possono ridurre il gettito erariale dei giochi online; l'effetto non è quantificato (da verificare con il Dipartimento delle finanze)."},
+        {"area": "05", "segno": "+", "effetto": "Il flusso nazionale sulla salute mentale dei minori dà alle scuole e ai servizi un dato comune su cui misurare la dispersione legata al disagio."},
+        {"area": "09", "segno": "-", "effetto": "Il nuovo flusso di dati sanitari sui minori richiede valutazione d'impatto e parere del Garante: lavoro aggiuntivo per gli uffici digitali."}
+      ],
+      "scommessa": null
+    }
+  ],
+  "rinunce": [
+    "Rinuncio a chiedere oggi il passaggio a ESSENZIALE di 06-C13 (0,25 mld) e di 06-C14 (0,45 mld), che il motore indica: restano ZERO fino alla certificazione delle coperture.",
+    "Rinuncio per il 2027 a 06-C5 (salute mentale al 5%), 06-C4 (budget di cura) e 06-C11 (dentista di base e ticket), in ogni variante: dipendono dai pesi dei valori e non hanno copertura.",
+    "Rinuncio ai piloti sul fondo di coesione che il motore indica (06-C8, 06-C9) e a 06-C10 PIENA finché il fondo, impegnato per 2,00 su 2,00 mld, non è riprogrammato con il mandato M067: le altre aree hanno la precedenza già decisa.",
+    "Se il gettito accertato delle accise non basta, accetto che 06-C2 PILOTA parta in una sola Regione o slitti al 2028, e che 06-C12 resti PILOTA.",
+    "Non chiedo mandati nuovi: prima consegno i sei aperti dell'area."
+  ],
+  "previsioni_contesto": [
+    {"indicatore": "inflazione", "condizione": ">", "soglia": 4.0, "periodo": "2027-01", "probabilita": 0.85},
+    {"indicatore": "fiducia_consumatori", "condizione": "<", "soglia": -22.0, "periodo": "2026-12", "probabilita": 0.78},
+    {"indicatore": "disoccupazione", "condizione": ">", "soglia": 6.2, "periodo": "2026-11", "probabilita": 0.8}
+  ]
+}

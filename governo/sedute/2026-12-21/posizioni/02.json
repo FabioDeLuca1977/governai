@@ -1,0 +1,71 @@
+{
+  "area": "02",
+  "risposta_alla_domanda": "",
+  "situazione": "Dal 18 dicembre non sono usciti dati nuovi sul lavoro (quelli di novembre arrivano il 7 gennaio 2027): la disoccupazione è al 6,5% (+0,8 punti in un anno) e quella sotto i 25 anni al 21,8% (+0,8 sul mese, +2,7 sull'anno), ma sulla media di tre mesi l'aumento annuo è di 1,5 punti e il 20% è stato superato in 15 degli ultimi 30 mesi: è un livello cronico più che un evento, come scrive l'esperto del lavoro, e lo leggo così. L'inflazione è al 5,6% ma viene dall'energia (inflazione di fondo 1,7%): le retribuzioni contrattuali reali sono circa il 10-11% sotto gennaio 2021 e l'Assegno di inclusione medio (672 euro) ha perso circa 21-22 euro al mese sulla media 2026; a prezzi fermi il tasso annuo resterebbe sopra il 3% fino a marzo 2027, mentre la media 2027 attesa è 2,8%. La fecondità continua a scendere (1,18 nel 2024 sul cruscotto, 1,14 nel 2025 secondo ISTAT) e la fiducia dei consumatori è a -24,9. Con il debito al 139,9% del PIL, risorse generali in pareggio esatto (13,94 contro 13,94 mld) e nessuna copertura certificata, non chiedo di salire di variante su nessuna misura: chiedo di confermare le decisioni in vigore e di rendere certe le consegne di gennaio e febbraio (M016, M058, M049, M115, M116). Obblighi UE dell'area: la direttiva (UE) 2024/869 su piombo e diisocianati (procedura 2026_0247, zero misure notificate) è già coperta dai mandati M087 (notifica entro il 31 gennaio 2027) e M024; la procedura 2026_4004 sui giudici tributari onorari è nella nota del M024. Non chiedo mandati nuovi: confermo le date e metto la notifica M087 prima di ogni altra consegna dell'area.",
+  "richieste": [
+    {
+      "azione": "adottare",
+      "proposta": "02-C4",
+      "variante": "PILOTA",
+      "motivazione": "Confermo la PILOTA in vigore (0,10 mld a termine, 12 ambiti sorteggiati) e non chiedo l'ESSENZIALE (1,5 mld) che l'allerta «inflazione alta» indica come priorità non finanziata: sarebbero 1,40 mld permanenti in più senza copertura certificata, con margine di spesa netta nullo e l'allerta sul debito attiva (regola FUT della Carta: nessuna variante a debito). Sono d'accordo con gli esperti di lavoro, finanza pubblica e macroeconomia: il rincaro è energia e la media 2027 attesa è 2,8%, non il 5,6% di novembre. Il valore dell'Equità resta servito in due modi: importi e soglie del pilota in termini reali, con l'indice nazionale (FOI senza tabacchi, media annua) scritto in legge e il tetto in euro invariato; e la quantificazione INPS del mandato M116 sulla perdita di valore dell'Assegno di inclusione (circa 21-22 euro al mese su 672 nella media 2026, 35-38 a fine anno), perché la scelta se adeguarlo ai prezzi, come già avviene per pensioni e Assegno unico, sia fatta apertamente e con i numeri prima della legge di bilancio 2028. L'assenza di un adeguamento automatico dell'Assegno è da verificare sulla norma. Accolgo le condizioni di costituzionalista e giurista: criteri del sorteggio, durata, data di fine e regola per il caso di tetto raggiunto in legge; esenzione dal requisito di residenza per le categorie protette dal diritto UE; nessuna riduzione dell'Assegno vigente per chi resta fuori dal pilota.",
+      "pre_mortem": "Il pilota non parte nel 2027 perché la copertura di 0,10 mld non viene certificata, oppure parte con un campione troppo piccolo per stimare adesione ed effetti sul lavoro; intanto l'Assegno di inclusione continua a perdere valore e il Consiglio arriva alla legge di bilancio 2028 senza la quantificazione INPS.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "Altro lavoro di certificazione per la Ragioneria (0,10 mld) in un calendario già pieno (M111); la quantificazione dell'adeguamento dell'Assegno di inclusione (stima indicativa 0,17-0,31 mld l'anno, non certificata) prepara una richiesta di spesa futura sotto un tetto nominale."},
+        {"area": "09", "segno": "+", "effetto": "Il sorteggio per ambiti e gli indicatori pubblici alimentano il registro delle valutazioni di 09-C1."},
+        {"area": "06", "segno": "+", "effetto": "Negli ambiti del pilota la presa in carico sociale può ridurre gli accessi impropri ai servizi sanitari; effetto non misurato."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "adottare",
+      "proposta": "02-C1",
+      "variante": "ESSENZIALE",
+      "motivazione": "Confermo l'ESSENZIALE decisa dal Consiglio (0,20 mld), in deroga al motore che indica la ZERO: la differenza dipende dai pesi dei valori, non da dati nuovi. Con retribuzioni contrattuali reali circa il 10-11% sotto gennaio 2021 e retribuzioni di fatto a +2,5% contro prezzi al 5,6%, una soglia fondata sui contratti più rappresentativi protegge i minimi più bassi quasi senza spesa pubblica (valori Rispetto ed Equità; lezione del 9 novembre sulle misure regolatorie). Non la presento come misura contro il carovita: riguarda circa 160 mila persone (stima di scheda, da verificare dopo il DL 62/2026) e non recupera un rincaro di energia. Accolgo le condizioni degli esperti: soglia e criterio di aggiornamento scritti in legge con l'indice nazionale indicato; criteri di rappresentatività oggettivi; la Commissione presso il CNEL propone e la legge fissa; nessuna estensione generale dei contratti (art. 39 Cost.); costo ricalcolato al netto del DL 62/2026 e testo coordinato con la L. 199/2025 (mandato M049); ispettori solo con copertura permanente certificata; coerenza con la direttiva (UE) 2022/2041 dopo lettura della sentenza della Corte di giustizia C-19/23 (da verificare); nessun passaggio alla PIENA prima della valutazione a 36 mesi.",
+      "pre_mortem": "La soglia resta sulla carta: senza ispettori con copertura certificata (sono 4.366, 219 in meno in un anno) i contratti sotto soglia continuano ad applicarsi; oppure il ricalcolo del M049 mostra che il DL 62/2026 finanzia già quasi tutto e la misura aggiunge poco.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "Costo del lavoro più alto per micro-imprese e settori a bassi salari, soprattutto nel Mezzogiorno, in una fase di PIL a +0,1%; 0,20 mld da coprire con voce propria."},
+        {"area": "05", "segno": "-", "effetto": "Rischio, piccolo ma non nullo, di meno ingressi dei più giovani nei settori interessati, con la disoccupazione sotto i 25 anni al 21,8%: va monitorata l'occupazione giovanile come chiede il macroeconomista."},
+        {"area": "04", "segno": "-", "effetto": "Possibile aumento dei costi negli appalti di servizi ad alta intensità di lavoro (pulizie, vigilanza, logistica) per le stazioni appaltanti."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "adottare",
+      "proposta": "02-C10",
+      "variante": "PILOTA",
+      "motivazione": "Confermo la PILOTA in vigore (0,08 mld a termine, cinque Regioni) e non seguo il motore sull'ESSENZIALE (0,37 mld permanenti). È la sola misura dell'area coerente con l'orizzonte dell'allerta sui giovani (51 mila occupati di 15-24 anni in meno in un anno), ma gli incentivi all'assunzione hanno effetti differiti e in parte non aggiuntivi, e con posti vacanti in calo (1,5%, -0,3 punti) cresce il rischio che chi è aiutato prenda il posto di un altro: rendere permanente la spesa prima del risultato del pilota ripeterebbe l'errore che la misura vuole correggere (valori Apprendimento e Responsabilità verso il futuro). Condizioni accolte dai pareri: criteri di scelta delle Regioni, sorteggio stratificato per sesso e per età, durata e data di fine in legge; disegno che misuri anche lo spostamento; formazione verificata prima del pagamento; una sola base europea per ciascun aiuto dal 1° gennaio 2027, dopo la fine del Reg. (UE) 651/2014 (nuovo regolamento di esenzione o de minimis, da verificare sul testo); leale collaborazione con le Regioni sull'apprendistato; copertura dei 0,03 mld del 2027 indicata per nome (mandato M115). Propongo che il monitoraggio trimestrale delle assunzioni includa i 25-34enni (tasso al 10,0%, +91 mila disoccupati) e che il cruscotto affianchi al dato mensile la media di tre mesi.",
+      "pre_mortem": "La legge di bilancio 2027 introduce un bonus giovani nazionale che contamina il gruppo di confronto, oppure la base europea dell'aiuto non è pronta al 1° gennaio e il pilota slitta di mesi: a fine 2028 non c'è una stima utilizzabile e la decisione sull'estensione torna a essere presa senza prove.",
+      "effetti_altri": [
+        {"area": "05", "segno": "+", "effetto": "Apprendistato con formazione verificata, complementare a ITS e competenze (05-C4, 05-C2)."},
+        {"area": "05", "segno": "-", "effetto": "Concorre con 05-C1, 05-C2 e 04-P3 per le stesse risorse riprogrammabili del Fondo sociale europeo plus (mandato M067), oggi impegnate per 2,00 mld su 2,00."},
+        {"area": "01", "segno": "-", "effetto": "Aiuto selettivo per cinque Regioni: richiede base europea verificata e interrogazione del registro nazionale degli aiuti; 0,03 mld nel 2027 da coprire sulle agevolazioni fiscali."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "rinviare",
+      "proposta": "02-C9",
+      "variante": "PILOTA",
+      "motivazione": "Il motore mette nel programma la PILOTA (0,03 mld a termine); il Consiglio l'ha rinviata e chiedo di confermare il rinvio alla prima seduta dopo la consegna della tabella del mandato M067 (28 febbraio 2027), non oltre il 30 aprile. Il merito è forte e cresce: circa 590 mila persone si rivolgono ai centri per l'impiego (34,8% dei disoccupati, +5,1 punti), i disoccupati da almeno dodici mesi sono 849 mila, GOL è chiuso e non è mai stato valutato con un gruppo di confronto. Ma l'unico ostacolo è la copertura: i fondi di coesione sono impegnati per 2,00 mld su 2,00 e la quota riprogrammabile non è nota; adottarla oggi vorrebbe dire appoggiarla a una copertura che non esiste (art. 81 Cost., regola FUT). Nel frattempo, senza spesa nuova, porto avanti l'analisi INPS-INAPP del mandato M088 sugli esiti a dodici mesi di GOL, con i limiti dichiarati. Stesso criterio per 02-C7 (Housing First, la misura rinviata con la prova sperimentale più solida) e per 02-C11: rientrano nella variante minima e al posto di spesa esistente, con la scheda del mandato M074, non in questa seduta.",
+      "pre_mortem": "Il rinvio dura troppo: finito il PNRR, operatori e percorsi di presa in carico si disperdono Regione per Regione e, quando la copertura arriva, il pilota deve ricostruire da zero ciò che voleva valutare; il costo di ogni mese di interruzione non è misurato.",
+      "effetti_altri": [
+        {"area": "05", "segno": "-", "effetto": "Senza politiche attive dopo GOL, chi esce da ITS e formazione trova meno accompagnamento al lavoro nei mesi del rinvio."},
+        {"area": "09", "segno": "-", "effetto": "I centri per l'impiego restano con sistemi e personale dimensionati sul PNRR senza un quadro stabile: rischio di servizi digitali finanziati e poi dismessi."},
+        {"area": "01", "segno": "+", "effetto": "Nessuna nuova spesa su fondi di coesione già impegnati per intero; la riprogrammazione del mandato M067 resta ordinata."}
+      ],
+      "scommessa": null
+    }
+  ],
+  "rinunce": [
+    "Rinuncio a chiedere l'ESSENZIALE di 02-C4 (1,5 mld) come risposta all'allerta sull'inflazione: resta la PILOTA finché non ci sono le stime del pilota, la copertura certificata e i mandati M011 e M012.",
+    "Rinuncio all'ESSENZIALE di 02-C10 (0,37 mld) e alla PIENA di 02-C7 (0,15 mld) indicate dal motore, e alla PIENA di 02-C13 (0,05 mld): 02-C13 resta ZERO, 02-C7 e 02-C11 restano rinviate.",
+    "Per 02-C2, la spesa più grande dell'area (2,0 mld): nessun impegno prima degli allegati M016 e M058; nel 2027 solo posti nido aggiuntivi rispetto a quelli già finanziati dalla L. 234/2021 e nei limiti certificati; il congedo paterno viene per ultimo, con limite di spesa annuo. Se i fondi non bastano cedo per primo il congedo, poi scendo verso la PILOTA (0,4 mld).",
+    "Per 02-C8: il correttore sulla rivalutazione delle pensioni resta fuori dal testo fino alla verifica M058 e alla relazione INPS; nessun risparmio su quella voce viene contato come copertura.",
+    "Se la copertura di 02-C1 non è certificata dopo il ricalcolo M049, accetto che gli ispettori aggiuntivi slittino e che resti la sola parte regolatoria a costo zero."
+  ],
+  "previsioni_contesto": [
+    {"indicatore": "disoccupazione_giovani", "condizione": ">", "soglia": 20.0, "periodo": "2026-11", "probabilita": 0.87},
+    {"indicatore": "inflazione", "condizione": ">", "soglia": 4.0, "periodo": "2027-01", "probabilita": 0.82},
+    {"indicatore": "fecondita", "condizione": "<", "soglia": 1.18, "periodo": "2025", "probabilita": 0.9}
+  ]
+}

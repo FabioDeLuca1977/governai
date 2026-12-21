@@ -47,14 +47,38 @@
   "dal": "2026-12-07",
   "impronta": "8a23732c5659e278"
  },
+ "https://leg16.camera.it/410?idSeduta=0562&tipo=stenografico": {
+  "dal": "2026-12-21",
+  "impronta": "d9e4c452ec34a3fc"
+ },
+ "https://leg16.camera.it/temiap/temi16/DOL0302.pdf": {
+  "dal": "2026-12-21",
+  "impronta": "\"12aa68-43fdb-48446f633a700\"|Thu, 15 Apr 2010 14:03:40 GMT|229064"
+ },
  "https://senato.it/show-doc?id=1391924&leg=19&part=doc_dc&tipodoc=Resaula": {
   "dal": "2026-12-07",
   "impronta": "e3b0c44298fc1c14"
+ },
+ "https://servizi2.inps.it/CircolariZIP/Circolare%20numero%2035%20del%2014-03-2012.pdf": {
+  "dal": "2026-12-21",
+  "impronta": "\"0d043ae41cd1:0\"|Wed, 14 Mar 2012 13:12:00 GMT|346624"
+ },
+ "https://servizi2.inps.it/CircolariZIP/Circolare%20numero%2062%20del%2004-04-2018.pdf": {
+  "dal": "2026-12-21",
+  "impronta": "\"766f1d97fecfd31:0\"|Mon, 09 Apr 2018 12:30:48 GMT|1667734"
+ },
+ "https://storia.camera.it/governi/iv-governo-berlusconi": {
+  "dal": "2026-12-21",
+  "impronta": "a47027b2ec5b9b51"
  },
  "https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en": {
   "cambiata_il": "2026-12-19",
   "dal": "2026-12-07",
   "impronta": "673b9b8a2da3b8ed"
+ },
+ "https://temi.camera.it/leg19/post/opzione-donna-2.html": {
+  "dal": "2026-12-21",
+  "impronta": "ae003bf0c34fd6a5"
  },
  "https://temi.camera.it/leg19DIL/temi/19_trattamento-previdenziale-parlamento-regioni.html": {
   "dal": "2026-12-07",
@@ -135,6 +159,10 @@
   "dal": "2026-12-07",
   "impronta": "39f3e177cb47755e"
  },
+ "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.pensioni-requisiti-aggiornati-per-il-2027-e-il-2028.html": {
+  "dal": "2026-12-21",
+  "impronta": "d25e237b652c10f1"
+ },
  "https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2024/": {
   "cambiata_il": "2026-12-19",
   "dal": "2026-12-07",
@@ -204,6 +232,10 @@
   "dal": "2026-12-07",
   "impronta": "|Fri, 13 Nov 2026 17:16:30 GMT|0"
  },
+ "https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Attivit--i/Spesa-soci/Attivita_di_previsione_RGS/2026/Ltdmlpdspess-2026.pdf": {
+  "dal": "2026-12-21",
+  "impronta": "|Mon, 19 Oct 2026 13:15:53 GMT|0"
+ },
  "https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Attivit--i/Spesa-soci/Attivita_di_previsione_RGS/2026/Rapporto-2026-n.27_Sintesi.pdf": {
   "dal": "2026-12-07",
   "impronta": "|Tue, 22 Sep 2026 11:41:15 GMT|0"
@@ -214,9 +246,9 @@
   "impronta": "\"48523-63747e4809403\"|Wed, 11 Jun 2025 08:49:36 GMT|296227"
  },
  "https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf": {
-  "cambiata_il": "2026-12-19",
+  "cambiata_il": "2026-12-21",
   "dal": "2026-12-07",
-  "impronta": "W/\"ee471-64e5220490cfd\"|Tue, 31 Mar 2026 13:41:36 GMT|"
+  "impronta": "W/\"ee471-64e5220490cfd\"|Tue, 31 Mar 2026 13:41:36 GMT|975985"
  },
  "https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf": {
   "cambiata_il": "2026-12-20",

@@ -1,0 +1,70 @@
+{
+  "area": "09",
+  "risposta_alla_domanda": "",
+  "situazione": "L'ordine del giorno non pone una domanda e nessuna delle cinque allerte nasce nella mia area: inflazione al 5,6% (novembre 2026), debito al 139,9% del PIL nel secondo trimestre (+1,3 punti, dato provvisorio), spread a 120,4 punti base, disoccupazione sotto i 25 anni al 21,8%. Per la PA e il digitale il fatto della settimana è di calendario: dal 1° gennaio 2027 il PNRR non paga più nulla e i canoni cloud di circa 13.000 enti migrati diventano spesa corrente, mentre il fabbisogno non è ancora misurato (mandati M009 e M105 aperti). Le risorse generali sono in pareggio esatto (13,94 contro 13,94 mld), il fondo RIALLOCAZIONE è impegnato per 5,93 mld su 3,42 di capienza e nessuna copertura è certificata: concordo con l'esperto di finanza pubblica che non è la seduta per salire di variante, anche dove il motore indica la PIENA (09-C1, 09-C7, 09-C6, 09-C9). L'indicatore seguito per 09-C5, le competenze digitali di base, risulta in `apprendimento/lezioni.md` al 51,12% (2026) contro una base di 54,27: si allontana dall'obiettivo, ma il confronto tra le due rilevazioni è da verificare prima di trarne conclusioni. Dichiaro un ritardo mio: il mandato M099 scade il 31 dicembre e, secondo il parere del costituzionalista, le schede 01-P2, 03-P2 e 04-P3 non portano ancora l'avviso con la decisione in vigore.",
+  "richieste": [
+    {
+      "azione": "adottare",
+      "proposta": "09-C4",
+      "variante": "ESSENZIALE",
+      "motivazione": "Confermo la variante in vigore (0,12 mld), in deroga al motore che indica ZERO. Dal 1° gennaio 2027 i canoni cloud ricadono sui bilanci degli enti (Reg. UE 2021/241, art. 24: pagamenti PNRR entro il 31 dicembre 2026, come ricorda l'esperto di affari europei): senza un presidio minimo sui servizi critici degli enti fragili si rischia di spegnere ciò che è stato costruito con 1,9 mld. La spesa resta subordinata al censimento M009 e all'elenco dei capitoli ICT M063; la parte senza costi parte subito: clausola tipo di uscita e portabilità entro il 12 gennaio 2027 (M105), con la data di applicazione del Reg. (UE) 2023/2854 da verificare sul testo. Valori della Carta: sicurezza senza controllo assoluto, responsabilità verso il futuro.",
+      "pre_mortem": "Il censimento dei canoni arriva tardi o incompleto e la quota di 0,12 mld viene ripartita senza conoscere il fabbisogno: troppo poco per gli enti fragili oppure a pioggia. In alternativa la Ragioneria non certifica le riduzioni dei capitoli ICT (M063) e la misura resta senza copertura.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "Spesa corrente nuova di 0,12 mld dentro un tetto di spesa netta senza margine; richiede la certificazione dei capitoli ICT ridotti (M063), che pesa sul carico di lavoro della Ragioneria (M111)."},
+        {"area": "06", "segno": "+", "effetto": "Continuità dei servizi cloud delle aziende sanitarie, prime nel censimento parziale dei canoni."},
+        {"area": "07", "segno": "-", "effetto": "I capitoli ICT ridotti devono restare distinti da quelli che coprono 07-C9: rischio di sovrapposizione sulla stessa fonte."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "adottare",
+      "proposta": "09-C5",
+      "variante": "ESSENZIALE",
+      "motivazione": "Confermo la variante in vigore (0,08 mld) e non chiedo la PIENA (0,22 mld) indicata dal motore: la proposta è robusta, ma la copertura non è certificata. La parte essenziale coincide con obblighi che non si pesano: registro e valutazione d'impatto dei sistemi di AI ad alto rischio (Reg. UE 2024/1689; calendario di applicazione per le amministrazioni da verificare sul testo vigente) e revisione umana delle decisioni (art. 14 della l. 132/2025). È prima nell'ordine di ripartizione del mandato M063. Il calo dell'indicatore sulle competenze digitali di base (51,12% contro 54,27) è una ragione per non scendere a ZERO, non una prova che la misura basti.",
+      "pre_mortem": "L'albo dei sistemi resta un adempimento formale: gli enti registrano pochi sistemi e l'uso non autorizzato di strumenti di AI continua fuori dal registro; la formazione si riduce a ore certificate senza effetto misurato sulle competenze.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "0,08 mld sui capitoli ICT delle amministrazioni centrali, non ancora certificati dalla Ragioneria."},
+        {"area": "07", "segno": "+", "effetto": "Regole comuni su registro e revisione umana anche per gli strumenti di AI usati negli uffici giudiziari."},
+        {"area": "02", "segno": "-", "effetto": "Le 24 ore di formazione obbligatoria richiedono un passaggio contrattuale con ARAN e sindacati: tempi non comprimibili."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "adottare",
+      "proposta": "09-C1",
+      "variante": "PILOTA",
+      "motivazione": "Confermo il PILOTA (0,012 mld) in deroga al motore che indica la PIENA (0,07 mld): la proposta dipende dai pesi dei valori e la sua copertura è la norma sulle consulenze del mandato M121, non ancora depositata. Alla proposta è collegato l'unico obbligo UE critico della mia area: direttiva (UE) 2023/2864 sul punto di accesso unico europeo, termine scaduto il 10 luglio 2025, procedura d'infrazione 2026_0182. L'obbligo ha già un mandato (M080, scadenza 15 febbraio 2027): chiedo che resti invariato e mi impegno a consegnare per prima la risposta alla messa in mora, poi la tabella di concordanza con il d.lgs. 184/2026, che non ho ancora letto per intero (completezza del recepimento: da verificare). Valori: fiducia e trasparenza.",
+      "pre_mortem": "Il registro delle analisi resta vuoto perché i ministeri non pubblicano dati e codice senza un obbligo di legge; oppure la lettura del d.lgs. 184/2026 mostra lacune che richiedono un atto con forza di legge e la procedura d'infrazione avanza prima che arrivi.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "La tabella di concordanza della direttiva 2023/2864 chiede lavoro agli uffici dell'area 01 nello stesso periodo delle consegne M011, M012 e M102."},
+        {"area": "08", "segno": "+", "effetto": "Il registro di 09-C1 ospita dati e calcoli delle schede di opzioni del mandato M053; la copertura è in comune con 08-P7 e 08-P1 nella norma sulle consulenze (M121), dove 09-C1 viene dopo 08-P7."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "rinviare",
+      "proposta": "09-C10",
+      "variante": "PILOTA",
+      "motivazione": "La proposta è robusta e non è mai stata decisa; il motore indica la PIENA (0,04 mld). Non la chiedo oggi: la scheda di rientro con variante minima, costo 2027-2029 e spesa esistente sostituita è dovuta con il mandato M074 entro il 28 febbraio 2027, e con lo spread a 120,4 punti la regola del Consiglio non consente nuova spesa permanente prima di febbraio. Chiedo che il rinvio abbia una data: decisione nella prima seduta dopo la consegna di M074, sulla sola variante PILOTA (0,01 mld) e solo se sostituisce spesa esistente per l'istruttoria dei bandi.",
+      "pre_mortem": "Il rinvio diventa permanente: M074 slitta con le altre certificazioni della Ragioneria e una misura robusta resta fuori dal programma senza che nessuno l'abbia mai respinta nel merito.",
+      "effetti_altri": [
+        {"area": "01", "segno": "+", "effetto": "Nessun onere nuovo nel 2027 fino alla scheda di rientro M074."},
+        {"area": "05", "segno": "-", "effetto": "I bandi per ricerca, borse e ITS restano con i tempi di istruttoria attuali per almeno un altro trimestre."},
+        {"area": "03", "segno": "-", "effetto": "Stesso effetto sui bandi per gli investimenti di conversione e per l'efficienza energetica."}
+      ],
+      "scommessa": null
+    }
+  ],
+  "rinunce": [
+    "Non chiedo nessuna delle varianti più alte indicate dal motore: 09-C1 PIENA, 09-C7 PIENA, 09-C6 PIENA, 09-C9, 09-C11, 09-C12, 09-C14 ESSENZIALE e 09-C15 ESSENZIALE restano come deciso (in tutto circa 0,7 mld a regime a cui rinuncio in questa seduta).",
+    "Se i fondi non bastano, la prima misura che cedo è 09-C8 (staffetta delle competenze), da ESSENZIALE (0,08 mld) a ZERO: il ricambio generazionale procede comunque con il turnover ordinario.",
+    "La seconda è 09-C3, da ESSENZIALE (0,22 mld) a PILOTA (0,04 mld) in poche Regioni, a condizione che il pilota copra i comuni sotto i 5.000 abitanti (5.522, il 69,9% del totale).",
+    "Per 09-C7 accetto che nel 2027 si impegnino non più di 0,02 mld e solo per processi con base di partenza rilevata, con la quota sui fondi di coesione sospesa fino alla consegna del mandato M067.",
+    "Non cedo la parte di 09-C5 che attua l'AI Act e la clausola di uscita di 09-C4: sono obblighi o misure senza costi."
+  ],
+  "previsioni_contesto": [
+    {"indicatore": "inflazione", "condizione": ">", "soglia": 4.5, "periodo": "2026-12", "probabilita": 0.85},
+    {"indicatore": "spread", "condizione": "<", "soglia": 115.0, "periodo": "2026-12", "probabilita": 0.8},
+    {"indicatore": "disoccupazione_giovani", "condizione": ">", "soglia": 20.0, "periodo": "2026-11", "probabilita": 0.8}
+  ]
+}

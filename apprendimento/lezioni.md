@@ -54,3 +54,13 @@
 - **La nota del lunedì si perde.** Il bollettino del giorno viene rigenerato dopo l'attività quotidiana e la sezione 6 torna al segnaposto: la nota del 7 dicembre non è più nel file. La nota andrebbe conservata in un file a parte e reinserita a ogni rigenerazione.
 - **Mandati aperti, schede vecchie.** L'opposizione conta 95 mandati aperti e nessuno chiuso, con schede pubbliche ancora nel testo censurato. I riesami confermano l'impianto ma non fanno avanzare le consegne: la regola nuova (un mandato nuovo solo chiudendone uno) va verificata tra un mese.
 - **Rassegna Atreju chiusa.** Nell'ultimo giorno non c'erano repliche fattuali delle opposizioni: le due bozze sono entrambe su frasi della maggioranza. Il pari trattamento va misurato sull'insieme dei dieci giorni.
+
+### 2026-12-21
+
+- **Un controllo indipendente uscito prima del dato è una previsione.** Il Bollettino della Banca d'Italia sul 3° trimestre è del 16 ottobre, due settimane prima della stima Istat: concorda, ma non è un riscontro. Il campo `periodo` dovrebbe dire sempre se la fonte è uscita prima o dopo il dato che controlla.
+- **Due indicatori, una sola fonte.** Spread e rendimento dei BTP si controllano sulla stessa asta del Tesoro, che dà un rendimento assoluto: per lo spread è un controllo debole. Servirebbe anche l'asta tedesca dello stesso mese, oppure dichiararlo.
+- **Vicino a zero la direzione non dice nulla.** Produzione industriale +0,2 sul mese, consumi elettrici -0,2: segni opposti, ma entrambi «stabili». Serve una soglia sotto la quale l'esito è «stabile», altrimenti il rumore produce divergenze finte.
+- **Il motore e il Consiglio tirano in direzioni diverse.** Con le allerte il motore indica varianti più alte; il Consiglio le ha tenute ferme, con 20 deroghe dichiarate su 30 adozioni. Quando la deroga diventa la regola, va rivista la regola: o le allerte non alzano le varianti senza una copertura certificata, o il Consiglio spiega una volta sola perché non le segue.
+- **Le scadenze di calendario contano più delle allerte.** I pareri e le posizioni di oggi convergono su tre norme che scadono il 31 dicembre, non sugli indicatori. Il bollettino non ha una sezione per le scadenze di legge dei mandati.
+- **Il bollettino del lunedì manca per la seconda volta.** Anche oggi la nota va sul bollettino del venerdì, e sarà cancellata alla prossima rigenerazione, come segnalato il 14/12.
+- **Coda delle notizie ferma sulle approvazioni.** 23 bozze in attesa e nessuna candidata utile: le sei riverifiche hanno già una bozza, quindi il lavoro del giorno è zero finché una persona non decide.

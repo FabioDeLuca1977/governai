@@ -1,0 +1,249 @@
+{
+ "esperto": "giurista",
+ "sintesi": "Non c'è una domanda posta al Consiglio: è la seduta ordinaria con cinque allerte. Per la mia materia nessuna allerta cambia un vincolo giuridico e nessuna delle 86 misure in vigore merita «illegittimità probabile». Il fatto giuridico della settimana è il calendario: al 21 dicembre la legge di bilancio 2027 non è ancora legge (secondo la stampa, fiducia alla Camera oggi e voto finale del Senato entro il 31) e il decreto-legge di proroga dei termini è una bozza del 18 dicembre, attesa in Consiglio dei ministri il 22. Quella bozza proroga l'inversione contabile IVA al 31 dicembre 2027 e non cita né gli addetti all'Ufficio per il processo né il trasporto locale: i controlli dovuti entro il 31 dicembre (mandati M100, M124, M125, M128) vanno fatti sui testi definitivi, e due di essi oggi non trovano la norma che cercano. Sull'inflazione: adeguare gli importi ai prezzi è legittimo solo con copertura scritta anno per anno, e l'indice che la legge italiana usa per pensioni e prestazioni non è quello del cruscotto (5,6%, indice armonizzato). Sul debito: la regola «nessuna variante a debito» coincide con l'art. 81 della Costituzione e con il margine europeo 2027, che resta nullo. Quanto rischio di copertura accettare per agire prima su giovani e redditi è una scelta di valori del Consiglio.",
+ "pareri": [
+  {
+   "tema": "Scadenze del 31 dicembre: manovra non ancora legge, decreto di proroga in bozza, due infrazioni nuove senza responsabile",
+   "parere": "Quattro punti. (1) Che cosa vale oggi come copertura. Finché la legge di bilancio 2027 non è pubblicata, nel 2027 non esiste alcuna riduzione di spesa o entrata «già scritta» su cui appoggiare le misure: il lavoro del mandato M111 (quota 2027 coperta da riduzioni già in legge) può partire solo dal testo definitivo. Se la legge non fosse approvata entro il 31 dicembre servirebbe l'esercizio provvisorio, per legge e per non più di quattro mesi; il calendario riferito dalla stampa lo rende improbabile. (2) Inversione contabile IVA (01-P3, M100). La bozza del decreto di proroga dei termini contiene, all'art. 3, la proroga al 31 dicembre 2027. Se il testo approvato la conferma, la scadenza del 31 dicembre 2026 è chiusa da una norma con forza di legge in vigore dal 1° gennaio e il mandato M100 si riduce a tre verifiche: che la proroga copra la disposizione giusta (art. 17 del DPR 633/1972 o art. 64, comma 8, del d.lgs. 10/2026), che la data sia dentro il limite della direttiva (UE) 2026/2653, e che resti da decidere solo la durata (2027 o 2030, come chiedeva il Consiglio). Non serve un secondo testo sulla stessa materia. (3) Ufficio per il processo e trasporto locale (07-C1, M124 e M128; M125). La bozza non cita né la proroga dei 1.350 contratti né una norma di continuità per il trasporto locale. Se non sono nella legge di bilancio, restano due strade: un articolo nel decreto prima dell'approvazione, o un emendamento in sede di conversione. La seconda è ammessa solo se l'emendamento è omogeneo all'oggetto del decreto (proroga di termini) e ha copertura propria: una proroga di contratti è omogenea, una norma che crea un riparto nuovo no. Per la proroga dei contratti oltre i 36 mesi resta da verificare il limite della direttiva 1999/70/CE: nel pubblico impiego non c'è conversione del rapporto, ma serve una ragione oggettiva e una durata massima scritta in legge. (4) Infrazioni. Il registro aggiunge quattro messe in mora nuove. Due hanno già un mandato (2026_2176 nel M102; 2026_2261 nel M059). Due non hanno responsabile: 2026_2273 sul regime fiscale dei dividendi di fonte estera e 2026_2270 sul recepimento incompleto della direttiva 2024/1619 sulle banche. La regola 12 chiede una misura o un mandato: basta estendere il M102 (area 01), senza aprirne uno nuovo. Resta la più esposta la direttiva 2022/362 sui pedaggi, già al ricorso ex art. 260 TFUE: la notifica del M045 (31 gennaio) viene prima di ogni altro lavoro dell'area 04.",
+   "evidenze": [
+    {
+     "fonte": "Certifico.com, «Decreto Milleproroghe 2027» (consultato il 21/12/2026; fonte secondaria, unica)",
+     "dato": "Bozza del 18/12/2026, 17 articoli, attesa al Consiglio dei ministri di martedì 22/12/2026; art. 3: debitore d'imposta IVA (inversione contabile) prorogato al 31/12/2027; art. 12: proroga di un anno della disciplina transitoria sulle causali dei contratti a termine; nessuna menzione di Ufficio per il processo né di trasporto pubblico locale."
+    },
+    {
+     "fonte": "QuiFinanza, «Manovra 2027, il calendario dei voti» (consultato il 21/12/2026; fonte di stampa)",
+     "dato": "Legge di bilancio in aula alla Camera dal 20/12/2026, voto di fiducia il 21/12 dalle 19, voto finale della Camera il 22/12, approvazione definitiva del Senato entro il 31/12; calendario dichiarato soggetto a modifiche."
+    },
+    {
+     "fonte": "Costituzione, artt. 77 e 81, quinto comma; Corte costituzionale, sentenza 22/2012",
+     "dato": "Decreto-legge solo in casi straordinari di necessità e urgenza; esercizio provvisorio per legge e non oltre quattro mesi; gli emendamenti in sede di conversione devono essere omogenei all'oggetto o alla finalità del decreto (la sentenza riguarda proprio un decreto di proroga dei termini)."
+    },
+    {
+     "fonte": "GovernAI, europa/archivio/atti.csv e ordine del giorno, voce 32026L2653",
+     "dato": "Direttiva (UE) 2026/2653 del Consiglio del 30/11/2026: proroga del meccanismo facoltativo di inversione contabile e del meccanismo di reazione rapida; GU L del 1/12/2026."
+    },
+    {
+     "fonte": "GovernAI, europa/infrazioni.csv (aggiornato al 18/12/2026) e mandati aperti nell'ordine del giorno",
+     "dato": "Procedure 2026_2273 e 2026_2270 registrate il 17/12/2026 come nuove, messa in mora ex art. 258 TFUE, area 01: nessun mandato le nomina. Procedura 2024_0161 (direttiva 2022/362): ricorso ex art. 260 TFUE."
+    },
+    {
+     "fonte": "Direttiva 1999/70/CE, accordo quadro, clausola 5; Corte di giustizia, sentenza Mascolo (C-22/13 e riunite, 2014)",
+     "dato": "Contro l'abuso dei contratti a termine servono ragioni oggettive, durata massima o numero massimo di rinnovi; il rinnovo per coprire fabbisogni stabili senza limiti è contrario alla clausola 5."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La bozza del decreto e il calendario della manovra vengono da una fonte di stampa ciascuno: non ho letto né il testo della bozza né gli atti parlamentari, e il testo può cambiare prima della Gazzetta. Non so se la legge di bilancio contenga già la proroga degli addetti o la norma sul trasporto locale. Non ho letto la direttiva 2026/2653: non conosco la data fino a cui consente la proroga. Non ho letto le lettere di messa in mora delle due procedure nuove né la data di scadenza dei 1.350 contratti (DL 168/2026, da verificare)."
+  },
+  {
+   "tema": "Inflazione: adeguare importi e costi ai prezzi è lecito, ma con copertura annua e con l'indice giusto",
+   "parere": "L'allerta chiede di rivalutare le misure a sostegno dei redditi e di indicizzare i costi del programma. In diritto contano cinque cose. (1) Un adeguamento automatico ai prezzi scritto in legge è un onere a spesa aperta: va quantificato e coperto per ogni anno nello stesso atto (art. 81, terzo comma; art. 17 della L. 196/2009). La forma più sicura per misure nuove è quella già decisa per il pilota 02-C4 (mandato M116): importi e soglie in termini reali, con l'indice indicato in legge e il tetto di spesa in euro invariato. Così l'inflazione riduce la platea o la durata, non crea spesa scoperta. (2) L'indice. Il 5,6% del cruscotto è l'indice armonizzato europeo; le leggi italiane agganciano pensioni, e di norma le altre prestazioni, all'indice ISTAT per le famiglie di operai e impiegati al netto dei tabacchi (per le singole prestazioni, da verificare). Il Consiglio ha già chiesto di ragionare su uno scenario centrale del 2,8% (mandato M112). Nessuna norma di adeguamento va scritta sul dato del cruscotto senza questo riscontro. (3) Prestazioni esistenti. Non c'è un obbligo costituzionale di adeguare ogni anno ai prezzi l'IRPEF o i sussidi; per l'Assegno di inclusione non risulta un adeguamento automatico (da verificare, è nel M116). Il limite è la ragionevolezza: una prestazione che garantisce il minimo vitale non può essere svuotata dall'inflazione per sole ragioni di bilancio. (4) Pensioni (02-C8 in vigore, ESSENZIALE). Con prezzi alti un correttore sulla rivalutazione è più esposto: la Corte ammette riduzioni solo graduate, temporanee, che risparmiano gli assegni bassi e sono motivate con dati. Il testo della scheda rispetta questi limiti (solo la quota oltre 6 volte il minimo, mai sotto il 50%, tre anni, attenuazione sopra il 4% di inflazione). (5) Livelli essenziali. Se i costi salgono e lo stanziamento resta fermo, il livello essenziale già in legge non si riduce di fatto: è il bilancio che si adegua, o è la legge che ridefinisce il livello in modo espresso. Sul lato europeo i tetti di crescita della spesa netta (1,9% nel 2027) sono nominali e non si adeguano da soli all'inflazione: ogni rivalutazione consuma margine, che per il 2027 è nullo.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatori e allerte (seduta del 21/12/2026)",
+     "dato": "Inflazione (HICP) 5,6% a novembre 2026, invariata sul mese, +4,5 punti sull'anno; allerte inflazione_alta e inflazione_in_salita con priorità a 02-C1, 02-C4, 04-P2, 04-P3, 03-P2, 01-P5."
+    },
+    {
+     "fonte": "Costituzione, art. 81, terzo comma; L. 196/2009, art. 17",
+     "dato": "Ogni legge che importa nuovi o maggiori oneri provvede ai mezzi per farvi fronte; copertura per ciascun anno e relazione tecnica con la quantificazione."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 70/2015, 250/2017 e 234/2020",
+     "dato": "Illegittimo il blocco totale della rivalutazione sopra tre volte il minimo senza motivazione (70/2015); legittimi i raffreddamenti graduati per fasce e temporanei (250/2017, 234/2020)."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 275/2016",
+     "dato": "«È la garanzia dei diritti incomprimibili ad incidere sul bilancio, e non l'equilibrio di questo a condizionarne la doverosa erogazione»."
+    },
+    {
+     "fonte": "programma/schede/02_lavoro.md, scheda 02-C8 (letta il 21/12/2026)",
+     "dato": "Correttore: rivalutazione della sola quota oltre 6 volte il minimo dal 75% al 50%, mai sotto il 50%, al 75% negli anni con inflazione oltre il 4%, durata massima 3 anni."
+    },
+    {
+     "fonte": "Ordine del giorno, mandati M112 e M116; giuridico/quadro.md, regole di bilancio UE",
+     "dato": "M112: scenario centrale con inflazione al 2,8% (ISTAT) «non il 5,6% di novembre». Tetti di crescita della spesa netta: 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho verificato oggi su ISTAT il valore dell'indice nazionale di novembre né perché differisca tanto da quello armonizzato del cruscotto. Non ho controllato su Normattiva, prestazione per prestazione, quale indice e quale meccanismo di adeguamento sia in vigore (Assegno di inclusione, Assegno unico, soglie ISEE). Non ho letto la sentenza della Corte costituzionale sul raffreddamento della rivalutazione 2023-2024 (n. 19/2025, da verificare). Se il regolamento (UE) 2024/1263 consenta di rivedere il piano per un'inflazione molto diversa dal previsto è da verificare sul testo."
+  },
+  {
+   "tema": "Debito in salita: la regola «nessuna variante a debito» è già diritto; fondi contesi e difesa",
+   "parere": "L'azione prevista dall'allerta coincide con tre vincoli già in vigore. (1) Costituzione. Il ricorso al debito è ammesso solo per gli effetti del ciclo o per eventi eccezionali, con voto delle Camere a maggioranza assoluta e piano di rientro. Inflazione alta e crescita allo 0,1% non sono, da sole, l'evento eccezionale della L. 243/2012. (2) Unione europea. Il bilancio 2027 è conforme solo grazie alla clausola nazionale e, secondo il parere della Commissione del 24 novembre che ho letto per la seduta del 12 dicembre, il saldo dopo tutta la flessibilità è zero: ogni euro permanente nuovo va compensato nello stesso anno con entrate decise per legge o con tagli effettivi. (3) Copertura misura per misura. Il programma del motore pareggia sulle risorse generali (13,94 contro 13,94), ma nei fondi contesi RIALLOCAZIONE è impegnato per 5,93 mld contro 3,42 e RIORDINO_BONUS per 1,09 contro 0,31. In diritto un pareggio complessivo non basta: ogni legge di spesa indica i propri mezzi, e una copertura a fondo incapiente è solo apparente. Le decisioni in vigore reggono perché il Consiglio ha subordinato la spesa alle certificazioni (mandati M011, M012, M055, M111); se oggi si alzasse una variante prima di quelle consegne, la misura andrebbe scritta con la clausola che ne sospende l'efficacia. Difesa. 07-C5 non è in vigore e le varianti con spesa sono escluse dalle linee rosse: non c'è una traiettoria del programma da rivedere. Resta un dato giuridico utile al Consiglio: la clausola nazionale copre la spesa per la difesa solo fino al 2028 e i prestiti europei per la difesa sono debito, non spazio di spesa; l'obiettivo NATO è un impegno politico e non una norma che obbliga il bilancio.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatori (seduta del 21/12/2026)",
+     "dato": "Debito 139,9% del PIL nel secondo trimestre 2026 (+1,3 sul trimestre, +2,3 sull'anno); PIL +0,1% nel terzo trimestre; spread 120,4 punti base a novembre."
+    },
+    {
+     "fonte": "Costituzione, art. 81, secondo e terzo comma; L. 243/2012, art. 6",
+     "dato": "Indebitamento solo per il ciclo o per eventi eccezionali (gravi recessioni, crisi finanziarie, calamità), previa autorizzazione delle Camere a maggioranza assoluta con piano di rientro."
+    },
+    {
+     "fonte": "Commissione europea, parere C(2026) 9508 del 24/11/2026 (letto per la seduta del 12/12/2026, non riletto oggi)",
+     "dato": "Spesa netta 2027 +3,3% contro un massimo dell'1,9%; deviazione 0,6% del PIL coperta per intero dalla flessibilità; saldo cumulato 0,0%."
+    },
+    {
+     "fonte": "Ordine del giorno del 21/12/2026, sezione 3 «Fondi contesi»",
+     "dato": "RIALLOCAZIONE: spesa 5,93 mld, capienza 3,42; RIORDINO_BONUS: 1,09 contro 0,31; SPESE_FISCALI: 5,10 contro 6,33; SAD: 0,89 contro 2,65; risorse generali 13,94 contro 13,94."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 26/2013",
+     "dato": "La copertura deve essere credibile, sufficientemente sicura, non arbitraria o irrazionale."
+    },
+    {
+     "fonte": "giuridico/quadro.md, regole di bilancio UE; GovernAI, europa/novita.md, decisione di esecuzione (UE) 2026/2606",
+     "dato": "Clausola nazionale per la difesa fino al 2028, tetto 1,5% del PIL; prestiti (SAFE) non creano spazio di spesa netta; la decisione 2026/2606 modifica l'assistenza finanziaria all'Italia a norma del Reg. (UE) 2025/1106."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non so quanta parte dello scarto nei fondi RIALLOCAZIONE e RIORDINO_BONUS riguardi misure in vigore e quanta solo il programma del motore: la tabella dell'ordine del giorno non lo distingue. Nessuna copertura è finora certificata dalla Ragioneria. Non ho letto la decisione 2026/2606 e non conosco l'importo dei prestiti per la difesa. Il dato sul debito del terzo trimestre non è ancora disponibile."
+  },
+  {
+   "tema": "Prezzi dell'energia e coperture che pesano sui consumatori: che cosa si può fare e con quali tempi",
+   "parere": "L'allerta chiede di verificare l'origine dell'inflazione e le misure sul prezzo dell'energia; quella sulla fiducia chiede di valutare i tempi delle coperture su IVA e accise. Il diritto lascia questi spazi. (1) Accise e IVA. Le accise sull'energia hanno solo minimi europei: aumenti e riduzioni sopra il minimo sono liberi e possono essere scaglionati. Le aliquote IVA ridotte su gas e combustibili fossili devono finire entro il 1° gennaio 2030: il calendario deciso per 03-P1 (mandato M108: IVA sul gas domestico dal 1° luglio 2029, al più tardi 1° gennaio 2030, e solo se il gettito paga il bonus dello stesso semestre) sta dentro il limite e rinviarlo fino a quella data è legittimo. Oltre no. Rinviare una copertura, però, toglie la copertura alla spesa che vi poggia nello stesso periodo: la spesa va rinviata insieme. (2) Prezzi al dettaglio. Un prezzo regolato dell'elettricità è ammesso per clienti vulnerabili e in povertà energetica; per altri solo in una crisi dichiarata dal Consiglio dell'Unione. La parte tariffaria di 03-P6 ZERO (clienti vulnerabili al prezzo di gara) rientra nel primo caso; l'onere caricato sulle altre bollette è una prestazione imposta e va fissato per legge nei criteri e nel limite massimo. (3) Contratti a lungo termine. I contratti per differenza bidirezionali sono obbligatori per il sostegno ai nuovi impianti dal 17 luglio 2027 e il regime va notificato (03-P2, mandato M071). La garanzia pubblica sui contratti di acquisto delle PMI (01-P5) è un aiuto: serve una base precisa nel nuovo regolamento di esenzione, nella disciplina CISAF o nel «de minimis». (4) Uno sconto generale sui prezzi dell'energia per le imprese di un settore è aiuto al funzionamento e va notificato; un taglio di accisa uguale per tutti non lo è.",
+   "evidenze": [
+    {
+     "fonte": "giuridico/quadro.md, sezioni IVA, accise e aiuti di Stato (verifica dell'8/11/2026)",
+     "dato": "Direttiva 2003/96/CE: solo minimi, aumenti liberi; aliquote IVA ridotte su combustibili fossili e gas da eliminare entro il 1/1/2030 (direttiva 2022/542); contratti per differenza bidirezionali obbligatori dal 17/7/2027 (Reg. 2024/1747)."
+    },
+    {
+     "fonte": "Direttiva (UE) 2019/944, art. 5, come modificata dalla direttiva (UE) 2024/1711 (testo non riletto oggi)",
+     "dato": "Interventi pubblici sui prezzi di fornitura ammessi per clienti vulnerabili o in povertà energetica; estensione temporanea a famiglie e PMI solo con crisi dei prezzi dichiarata dal Consiglio."
+    },
+    {
+     "fonte": "Ordine del giorno, mandati M051, M071 e M108; europa/scadenze.csv",
+     "dato": "M051: stima ARERA dell'onere in euro per MWh sulle altre bollette (31/1/2027). M071: procedura 2025_0148 sulla direttiva 2024/1711 e notifica del regime dei contratti per differenza. M108: date del secondo blocco dei sussidi dannosi."
+    },
+    {
+     "fonte": "Costituzione, art. 23; L. 212/2000, art. 3",
+     "dato": "Nessuna prestazione patrimoniale imposta se non in base alla legge; le norme tributarie non sono retroattive e gli adempimenti nuovi non scattano prima di sessanta giorni."
+    },
+    {
+     "fonte": "IEU Monitoring, comunicato della Commissione del 16/12/2026 sul nuovo regolamento generale di esenzione (consultato il 21/12/2026; fonte secondaria)",
+     "dato": "Regolamento adottato il 16/12/2026, in applicazione dal 1/1/2027; regole più flessibili per decarbonizzazione, mobilità pulita, lavoratori svantaggiati e formazione. Numero e pubblicazione in Gazzetta ufficiale non indicati."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non conosco la composizione dell'inflazione (quota di energia e alimentari): senza quel dato non si può dire se le misure sull'energia siano proporzionate, ed è materia del macroeconomista. Non ho riletto oggi gli articoli della direttiva 2019/944 modificata né il testo del nuovo regolamento di esenzione, di cui ancora non conosco numero e data di pubblicazione. Non so se una crisi dei prezzi sia stata dichiarata a livello europeo (non risulta negli atti degli ultimi 30 giorni dell'osservatorio). La stima ARERA del mandato M051 non è consegnata."
+  },
+  {
+   "tema": "Giovani: salire alle varianti piene richiede copertura, intesa con le Regioni e una base europea per gli incentivi",
+   "parere": "L'allerta chiede priorità alle varianti piene su ITS, competenze e dispersione (05-C4, 05-C2, 05-C1, oggi tutte ESSENZIALE). Confermo il parere del 16 dicembre, con ciò che è cambiato. (1) Copertura. Il passaggio alla piena aggiunge 1,27 mld l'anno di spesa in gran parte permanente (0,40 + 0,75 + 0,12): con margine europeo nullo e nessuna copertura certificata può essere deciso solo con riduzioni di spesa o entrate nello stesso atto, oppure come spesa a termine su fondi europei, che sono fuori dalla spesa netta ma richiedono la riprogrammazione d'intesa con le Regioni titolari (mandato M067, 28 febbraio). (2) Competenze. La formazione professionale è delle Regioni, l'istruzione è concorrente: un fondo statale vincolato in queste materie è legittimo solo come livello essenziale finanziato, come intervento speciale dell'art. 119, quinto comma, o con intesa sul riparto. Le borse di studio per le persone idonee hanno base propria nell'art. 34 e vengono prima. (3) Incentivi alle assunzioni (02-C10 PILOTA). L'apprendistato intreccia competenze statali e regionali e chiede leale collaborazione. Un incentivo limitato a cinque Regioni è selettivo e quindi aiuto: dal 1° gennaio la base può essere il nuovo regolamento di esenzione (lavoratori svantaggiati) o il «de minimis», una sola per ciascun aiuto. Il limite di età è una differenza di trattamento ammessa se giustificata da obiettivi di politica del lavoro e proporzionata. (4) Sperimentazioni. Sorteggio e gruppi di confronto sono compatibili con l'art. 3 se criteri, durata e data di fine stanno in legge. Quanto anticipare sui giovani a rischio di copertura è una scelta di valori, non di diritto.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatori, allerte e proposte_per_area (seduta del 21/12/2026)",
+     "dato": "Disoccupazione sotto i 25 anni 21,8% a ottobre 2026 (+0,8 sul mese, +2,7 sull'anno). Costi a regime: 05-C4 PIENA 0,85 ed ESSENZIALE 0,45; 05-C2 PIENA 1,20 ed ESSENZIALE 0,45; 05-C1 PIENA 0,25 ed ESSENZIALE 0,13 (mld l'anno)."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 370/2003, 423/2004 e 50/2005",
+     "dato": "Illegittimi i fondi statali a destinazione vincolata in materie regionali o concorrenti senza intesa; nell'apprendistato le competenze si intrecciano e vale la leale collaborazione."
+    },
+    {
+     "fonte": "Costituzione, artt. 34, 117 e 119, quinto comma; d.lgs. 68/2012",
+     "dato": "Diritto allo studio per capaci e meritevoli privi di mezzi; interventi speciali dello Stato per rimuovere squilibri in determinati territori."
+    },
+    {
+     "fonte": "Commissione europea, DG Concorrenza, domande e risposte sul nuovo regolamento di esenzione (consultate il 16/12/2026, non rilette oggi)",
+     "dato": "Sostegno al salario dei lavoratori svantaggiati fino a 24 mesi e al 65% dei costi; formazione: intensità di base 50% con maggiorazioni."
+    },
+    {
+     "fonte": "Direttiva 2000/78/CE, art. 6; Reg. (UE) 2023/2831",
+     "dato": "Le differenze di trattamento per età sono ammesse se oggettivamente giustificate da obiettivi di politica dell'occupazione; «de minimis» 300.000 euro in tre anni per impresa unica."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto la definizione di lavoratore svantaggiato nel testo del nuovo regolamento. Le risorse europee ancora riprogrammabili non sono note (M067). Non so se la legge di bilancio 2027 contenga un incentivo per i giovani che cambierebbe il gruppo di confronto del pilota. L'efficacia delle misure spetta agli esperti del lavoro; il dato mensile sugli under 25 è volatile."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "La proroga dell'inversione contabile IVA in scadenza il 31/12/2026 risulta nella bozza del decreto di proroga dei termini (art. 3, al 31/12/2027; fonte di stampa). Se confermata, la norma autonoma chiesta dal mandato M100 sarebbe un doppione; la durata più lunga decisa dal Consiglio (2030) resta possibile con una modifica successiva.",
+   "condizione": "Verificare sul testo pubblicato in Gazzetta che la proroga copra la disposizione applicabile dal 1° gennaio (art. 17 DPR 633/1972 o art. 64, c. 8, d.lgs. 10/2026) e stia nel limite della direttiva (UE) 2026/2653; solo se manca, depositare il testo del M100 con salvezza dei comportamenti in buona fede; nessun gettito usato come copertura."
+  },
+  {
+   "proposta": "07-C1",
+   "giudizio": "condizionato",
+   "motivo": "La misura è conforme, ma la continuità dei 1.350 contratti non risulta nella bozza del decreto di fine anno. Una proroga è omogenea a un decreto di proroga dei termini (sentenza 22/2012) solo se ha copertura propria; oltre i 36 mesi va verificata sulla direttiva 1999/70/CE.",
+   "condizione": "Entro il 31/12 riscontro sul testo definitivo di legge di bilancio e decreto (M124, M128); se la proroga manca, articolo o emendamento con durata massima, ragione oggettiva (completamento del concorso) e copertura certificata per il 2027; bando solo per i posti coperti nei tre anni (M109)."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "La misura non è in vigore e il rinvio non pone problemi. Il rischio giuridico immediato è un altro: dal 1° gennaio il finanziamento ordinario del trasporto locale dipende da un decreto sull'aliquota di compartecipazione che non risulta, e la bozza del decreto di fine anno non contiene una norma di continuità.",
+   "condizione": "Controllo entro il 31/12 su Gazzetta e legge di bilancio dopo rilettura dell'art. 33 del d.lgs. 147/2026 (M125); se manca, norma di continuità con forza di legge e copertura propria, senza criteri di riparto nuovi (che richiederebbero l'intesa); variante piena esclusa."
+  },
+  {
+   "proposta": "02-C1",
+   "giudizio": "condizionato",
+   "motivo": "Il salario minimo riferito ai contratti più rappresentativi è compatibile con gli artt. 36 e 39: il contratto è parametro della retribuzione sufficiente, non è esteso a tutti. Con prezzi in salita la soglia fissa in euro perde valore: il criterio di aggiornamento va scritto in legge, non rinviato a un decreto senza limiti.",
+   "condizione": "Soglia e criterio di aggiornamento in legge, con l'indice nazionale indicato; nessuna estensione generale dei contratti; costo ricalcolato al netto del DL 62/2026 e testo coordinato con la L. 199/2025 (M049); coerenza con la direttiva (UE) 2022/2041 dopo lettura della sentenza della Corte di giustizia C-19/23 (da verificare)."
+  },
+  {
+   "proposta": "02-C8",
+   "giudizio": "condizionato",
+   "motivo": "Il correttore della scheda rispetta i limiti della Corte costituzionale (sentenze 70/2015, 250/2017, 234/2020): colpisce solo la quota oltre 6 volte il minimo, è graduato, dura tre anni e si attenua con inflazione oltre il 4%. Con i prezzi attuali quella clausola diventa operativa e deve essere precisa.",
+   "condizione": "Indicare in legge l'indice su cui si misura il 4% (quello della perequazione, non l'indice armonizzato); relazione tecnica a ogni attivazione; nessun effetto sugli anni già maturati; verifica dell'Ufficio legislativo sulle tre sentenze (M058) prima del deposito."
+  },
+  {
+   "proposta": "02-C4",
+   "giudizio": "condizionato",
+   "motivo": "Il pilota con importi in termini reali e tetto di spesa in euro invariato è il modo corretto di rispondere all'inflazione senza spesa scoperta. Restano il requisito di residenza e la base legislativa del sorteggio.",
+   "condizione": "Criteri, 12 ambiti, durata e data di fine in legge; indice nazionale indicato nel testo; nessun requisito di residenza prolungata per le categorie protette dal diritto dell'Unione (Corte di giustizia, C-112/22) e proporzionato per gli altri; estensione oltre il pilota solo con copertura per ogni anno."
+  },
+  {
+   "proposta": "03-P6",
+   "giudizio": "condizionato",
+   "motivo": "Nella variante ZERO il prezzo di gara per i clienti vulnerabili rientra tra gli interventi ammessi dal diritto dell'Unione. L'onere trasferito sulle altre bollette è una prestazione imposta (art. 23 Cost.).",
+   "condizione": "Platea dei vulnerabili e limite massimo dell'onere in euro per MWh fissati in legge dopo la stima ARERA (M051); testo come modifica espressa del DL 21/2026 e con le disposizioni mancanti della direttiva 2024/1711 (M071)."
+  },
+  {
+   "proposta": "01-P5",
+   "giudizio": "condizionato",
+   "motivo": "La garanzia pubblica sui contratti di acquisto di energia rinnovabile delle PMI è un vantaggio selettivo per dimensione: è aiuto di Stato. Dal 1° gennaio 2027 il Reg. 651/2014 non è più utilizzabile per regimi nuovi.",
+   "condizione": "Base indicata per nome nel testo (articolo del nuovo regolamento di esenzione dopo lettura, oppure CISAF con notifica, oppure «de minimis» con registrazione nel Registro nazionale degli aiuti); premio di garanzia a prezzi di mercato o aiuto quantificato; nessuna riserva a favore di produttori nazionali."
+  },
+  {
+   "proposta": "05-C4",
+   "giudizio": "condizionato",
+   "motivo": "La ESSENZIALE in vigore è conforme. Il passaggio alla PIENA chiesto dall'allerta aggiunge spesa permanente (0,40 mld l'anno) senza copertura certificata e, per ITS e residenze, tocca materie regionali.",
+   "condizione": "Borse per tutte le persone idonee a copertura piena nello stesso atto (M066); ITS e residenze con limite massimo di spesa e intesa sul riparto; eventuale quota aggiuntiva solo a termine su fondi europei riprogrammati (M067)."
+  },
+  {
+   "proposta": "05-C2",
+   "giudizio": "condizionato",
+   "motivo": "Il conto personale intestato alle persone non è aiuto di Stato; lo diventa se il contributo passa alle imprese o a enti di formazione selezionati. La formazione professionale è competenza regionale. La PIENA (1,20 mld) non ha copertura certificata.",
+   "condizione": "Restare alla variante in vigore finché manca la certificazione; accreditamento degli enti con criteri aperti e non discriminatori; intesa in Conferenza sul riparto; per la formazione in azienda, base nel nuovo regolamento di esenzione o nel «de minimis»."
+  },
+  {
+   "proposta": "02-C10",
+   "giudizio": "condizionato",
+   "motivo": "Il pilota è spesa a termine e ha una base europea dal 1° gennaio 2027. Un incentivo limitato a cinque Regioni è selettivo; l'apprendistato richiede leale collaborazione con le Regioni (sentenza 50/2005).",
+   "condizione": "Criteri di scelta delle Regioni, sorteggio, durata e data di fine in legge; una sola base europea per ciascun aiuto, scelta dopo lettura della definizione di lavoratore svantaggiato; copertura dei 0,03 mld del 2027 indicata per nome (M115)."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.0,
+   "periodo": "2027-01",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-11",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "debito_trimestrale",
+   "condizione": ">",
+   "soglia": 138.5,
+   "periodo": "2026-Q3",
+   "probabilita": 0.76
+  }
+ ]
+}

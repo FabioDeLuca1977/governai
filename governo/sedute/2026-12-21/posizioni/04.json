@@ -1,0 +1,79 @@
+{
+ "area": "04",
+ "risposta_alla_domanda": "",
+ "situazione": "Dal 18 dicembre il cruscotto non ha dati nuovi: inflazione al 5,6% a novembre (+4,5 punti in un anno), disoccupazione sotto i 25 anni al 21,8% a ottobre, PIL del terzo trimestre a +0,1%, debito al 139,9% del PIL (+1,3 nel trimestre, dato provvisorio), spread medio di novembre a 120,4 punti base, fiducia dei consumatori a -24,9; le cinque allerte sono uno stato che dura da settimane, non un evento. L'allerta sull'inflazione indica 04-P2 e 04-P3 come priorità non finanziate, ma il programma del motore pareggia al centesimo (13,94 su 13,94 mld), i fondi di coesione sono a capienza piena (2,00 su 2,00) e nessuna copertura della mia area è certificata: 04-P2 PILOTA (0,14 mld a regime) è in vigore ma oggi può spendere zero, 04-P3 è rinviata. Il rischio più vicino per chi viaggia ogni giorno non è una misura del programma: dal 1° gennaio 2027 il finanziamento ordinario del trasporto locale (circa 5,26 mld l'anno) dipende da un decreto sull'aliquota di compartecipazione all'IRPEF che non risulta pubblicato, e secondo il giurista la bozza del decreto di proroga dei termini del 18 dicembre non contiene una norma di continuità (testo definitivo da verificare in Gazzetta, mandato M125). Sul fronte europeo la direttiva (UE) 2022/362 sui pedaggi dei veicoli pesanti resta in priorità critica, con la procedura 2024_0161 al ricorso ex art. 260 TFUE: è coperta dai mandati M045 (31 gennaio 2027) e M026, e la procedura 2026_0411 sulla prestazione energetica degli edifici, collegata a 04-P2, è al parere motivato (mandato M126, 15 gennaio). Dichiaro un ritardo mio: l'avviso in testa alla scheda 04-P3 chiesto dal mandato M099 entro il 31 dicembre non c'è ancora, come rileva il costituzionalista.",
+ "richieste": [
+  {
+   "azione": "rinviare",
+   "proposta": "04-P3",
+   "variante": "PILOTA",
+   "motivazione": "Confermo il rinvio deciso il 12 dicembre, anche se l'allerta sull'inflazione la indica come priorità. Non ci sono fatti nuovi: riaprirla costa da 0,62 a 1,17 mld su fondi di coesione già impegnati per intero, e i fondi disponibili pagano treni e autobus ma non l'abbonamento e le corse che il pilota deve provare (parere di finanza pubblica, che condivido). Il rientro resta legato alle tre prove del mandato M117 (28 febbraio 2027): fonte di circa 0,10 mld l'anno per abbonamento e corse nel 2028-2029, tre Regioni aderenti per iscritto con la base di corse 2026, mezzi consegnati entro metà 2029; se una manca lo dichiaro senza altro lavoro sul testo. Accolgo le condizioni di costituzionalista, giurista e macroeconomista per l'eventuale rientro: nessun riferimento al Fondo superato dal d.lgs. 147/2026 (art. 33, da rileggere), fondo aggiuntivo a termine ex art. 119, quinto comma, con intesa in Conferenza unificata, fine al 31 dicembre 2029 in legge, nessuna indicizzazione automatica: un eventuale adeguamento si lega ai costi effettivi del servizio (energia e personale) e alla media annua dei prezzi, non al 5,6% di un mese, e con limite massimo. La cosa che conta questa settimana è la continuità del finanziamento ordinario (Benessere ed Equità: senza corse il primo a perdere è chi non ha l'auto). Mi impegno su tre passi dentro il mandato M125, senza mandati nuovi: (1) il controllo si fa sui testi pubblicati in Gazzetta, non sulle bozze, e lo riferisco entro il 31 dicembre; (2) se la norma manca sia nella legge di bilancio sia nel decreto di fine anno, deposito entro l'8 gennaio il testo di continuità con forza di legge: un dodicesimo al mese delle risorse 2026 fino al decreto, con conguaglio, copertura propria e nessun criterio di riparto nuovo, da presentare come emendamento in sede di conversione solo se omogeneo all'oggetto del decreto, come avverte il giurista; (3) pubblico l'avviso M099 in testa alla scheda entro il 31 dicembre.",
+   "pre_mortem": "La norma di continuità non entra né nella manovra né nel decreto di fine anno e l'emendamento in conversione è dichiarato estraneo o resta senza copertura propria: a gennaio e febbraio le Regioni ricevono i trasferimenti in ritardo e tagliano corse sulle linee deboli prima che esista un dato pubblico per accorgersene. In subordine, a fine febbraio manca la fonte da 0,10 mld e il rinvio del pilota diventa definitivo.",
+   "effetti_altri": [
+    {"area": "01", "segno": "+", "effetto": "Nessun onere nuovo e nessuna pressione ulteriore su coesione e sussidi dannosi; non è un risparmio, perché quei fondi non erano confermati."},
+    {"area": "01", "segno": "-", "effetto": "Se serve la norma di continuità, la Ragioneria deve verificarne l'effetto di cassa (circa 0,44 mld al mese di risorse già previste) nei primi giorni di gennaio, dentro un carico di certificazioni già alto (mandato M111)."},
+    {"area": "02", "segno": "-", "effetto": "Nel 2027 nessun aiuto sul costo del trasporto per chi cerca lavoro senza auto, mentre la disoccupazione giovanile è al 21,8%."},
+    {"area": "03", "segno": "-", "effetto": "Nessuna riduzione aggiuntiva delle emissioni dei trasporti (31,2% del totale nazionale nel 2024) nel triennio."},
+    {"area": "08", "segno": "-", "effetto": "Una norma di continuità senza intesa regge solo se non introduce criteri di riparto nuovi: il confronto con le Regioni sull'aliquota di compartecipazione resta aperto."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "adottare",
+   "proposta": "04-P2",
+   "variante": "PILOTA",
+   "motivazione": "Confermo la PILOTA in vigore (0,14 mld a regime) e non chiedo la ESSENZIALE, benché l'allerta sull'inflazione e il motore la indichino come priorità non finanziata. Il bisogno è misurato e in crescita: il 22,3% di chi affitta a prezzo di mercato spende oltre il 40% del reddito per la casa (2025; 19,4% nel 2024, media UE 18,5%), e l'inflazione di oggi viene dall'energia, che pesa di più su chi ha redditi bassi (Benessere, Equità). Ma salire costa +0,34 mld permanenti senza copertura: il gettito di SF09 non è quantificato anno per anno (mandato M019, 28 febbraio 2027), la quota sulla coesione si impegna solo dopo la tabella M067 e la riprogrammazione approvata, la legge di bilancio 2027 non è ancora legge. Con il debito in salita vale la regola FUT: nessuna variante a debito. Accolgo le condizioni di finanza pubblica, giurista ed esperto di affari europei, tutte a costo nullo: limite massimo di spesa annuo e data di fine in legge; canoni, soglie e contributi scritti in termini reali con l'indice nazionale indicato in legge (non l'indice armonizzato del cruscotto) e tetto in euro invariato, così i prezzi riducono il numero di contratti e non creano spesa scoperta; spesa sulla coesione chiusa entro il 31 dicembre 2029 e nessun personale permanente; requisiti energetici del recupero degli alloggi coerenti con la direttiva (UE) 2024/1275 e numero minimo di alloggi sotto il quale il pilota non misura nulla, da consegnare con il mandato M126 entro il 15 gennaio. Mostro i costi anche a prezzi costanti, sull'inflazione media attesa del 2027 (2,8%), non come adeguamento automatico.",
+   "pre_mortem": "La relazione M019 mostra che SF09 va a regime solo dal 2029-2030 e la tabella M067 non trova capienza riprogrammabile: il pilota resta deciso ma a spendibile zero per tutto il 2027, mentre l'indicatore sugli affitti peggiora ancora. In subordine, il tetto in euro fermo con prezzi alti riduce contratti e alloggi sotto la soglia utile a misurare un effetto.",
+   "effetti_altri": [
+    {"area": "01", "segno": "-", "effetto": "Quando si attiva usa il gettito di SF09, che non resta disponibile per il deficit o per altre misure; una relazione tecnica in più per la Ragioneria (M019)."},
+    {"area": "01", "segno": "+", "effetto": "Nessuna salita di variante e nessuna indicizzazione automatica: zero pressione nuova sul tetto di spesa netta 2027."},
+    {"area": "02", "segno": "+", "effetto": "Nelle dieci città del pilota offre affitti più bassi a famiglie con redditi da lavoro modesti e riduce la pressione sulle misure di inclusione."},
+    {"area": "02", "segno": "-", "effetto": "Restando al PILOTA, la gran parte delle famiglie in affitto colpite dai prezzi non riceve nulla nel 2027."},
+    {"area": "03", "segno": "-", "effetto": "Lavoro comune anticipato al 15 gennaio sulla risposta al parere motivato per la direttiva 2024/1275 (mandato M126)."},
+    {"area": "08", "segno": "-", "effetto": "La quota sulla coesione richiede l'assenso delle Regioni titolari dei programmi e la modifica approvata dalla Commissione (M067)."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "adottare",
+   "proposta": "04-P8",
+   "variante": "ZERO",
+   "motivazione": "Confermo la ZERO in vigore (solo regole, costo zero) e la uso per rispondere all'obbligo critico della mia area, che non si pesa: la direttiva (UE) 2022/362 sui pedaggi dei veicoli pesanti ha il termine scaduto il 25 marzo 2024 e la procedura 2024_0161 è al ricorso ex art. 260 TFUE, quindi con rischio di sanzioni pecuniarie (regola 12). Non chiedo un mandato nuovo: esistono M045 (notifica delle misure nazionali già esistenti e tabella di concordanza, 31 gennaio 2027) e M026 (testo di recepimento con effetto distributivo dichiarato, 31 marzo 2027). Chiedo due precisazioni a costo nullo. (1) Ordine dei lavori: come ricorda il costituzionalista, la notifica delle misure esistenti non richiede norme nuove e riduce il rischio di sanzioni, quindi parte prima della tabella completa; prima di scrivere lo schema controllo Gazzetta e legge di delegazione europea, per non scrivere su un testo già superato (errore già fatto con 04-P3). Non ho verificato se esistono atti nazionali già notificati: da verificare. (2) Contenuto: il recepimento tocca tariffe a carico delle imprese, quindi serve un atto con forza di legge (art. 23 Cost.); la variazione dei pedaggi per classe di CO2 è una tariffa (fondo TARIFFE), non una copertura del programma, e con inflazione al 5,6% e fiducia dei consumatori a -24,9 va scritta a parità di introiti complessivi dove la direttiva lo consente (da verificare sul testo) e con calendario noto dodici mesi prima, coerente con la regola della ZERO che dal 2028 riserva la riduzione dei pedaggi a Euro VI e mezzi a zero emissioni. Valori: Responsabilità verso il futuro e Fiducia. Mi discosto dal motore solo dove non la sceglie nelle varianti di spesa: non chiedo la ESSENZIALE (0,08 mld).",
+   "pre_mortem": "La Corte di giustizia decide sul ricorso prima che il testo di recepimento sia in vigore, oppure la Commissione giudica insufficienti le misure esistenti notificate: la sanzione arriva comunque e il recepimento si fa in fretta, senza l'effetto distributivo dichiarato e con la protesta dell'autotrasporto.",
+   "effetti_altri": [
+    {"area": "03", "segno": "+", "effetto": "I pedaggi differenziati per CO2 rendono più convenienti i camion a zero emissioni senza spesa pubblica; lavoro comune sulla notifica (M045)."},
+    {"area": "01", "segno": "-", "effetto": "Se la differenziazione dei pedaggi alza il costo medio per i camion più vecchi, una parte passa sui prezzi dei trasporti e quindi sui prezzi al consumo, in un momento di inflazione alta; l'effetto non è stimato."},
+    {"area": "01", "segno": "+", "effetto": "Chiudere la procedura evita sanzioni che peserebbero sul bilancio senza alcun servizio in cambio."},
+    {"area": "08", "segno": "+", "effetto": "Una procedura al ricorso ex art. 260 TFUE in meno nell'elenco unico delle direttive critiche (M103)."},
+    {"area": "02", "segno": "-", "effetto": "I padroncini con un solo veicolo Euro V o più vecchio pagano di più dal 2028 senza un contributo al rinnovo, perché la variante è la ZERO."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "adottare",
+   "proposta": "04-P12",
+   "variante": "ZERO",
+   "motivazione": "Confermo la ZERO in vigore (0,005 mld l'anno) e mi discosto dal motore, che sceglie la ESSENZIALE (0,18 mld): è una proposta robusta, ma oggi non c'è copertura certificata e il margine è nullo. Con 04-P3 rinviata è l'unica misura del programma sul trasporto dei pendolari e diventa più utile proprio adesso: se nel 2027 la compartecipazione cresce meno dei costi di energia e personale, le corse si tagliano dove sono già poche (2.240 posti-km per abitante nei capoluoghi del Mezzogiorno contro 5.979 al Nord, ISTAT 2024, solo capoluoghi) e senza un dato pubblico per comune nessuno lo vede. La misura crea quel dato: corse-km effettuate e posti-km per abitante, con anno base 2026, definizioni in un allegato adottato d'intesa e fonte che non dipende da chi riceverà i fondi (verifica sui consuntivi dei contratti di servizio, mandato M125). Restano le precisazioni già accolte: obblighi verso le Regioni fondati sul coordinamento informativo e statistico e limitati a contenuto, formato e tempi dei dati; per la direttiva (UE) 2023/2661 solo le disposizioni mancanti dalla tabella di concordanza (M026). Valori: Fiducia e trasparenza, Equità territoriale.",
+   "pre_mortem": "Le Regioni, impegnate nel confronto sull'aliquota di compartecipazione, pubblicano i dati in ritardo o in formati non confrontabili e l'intesa sulle definizioni slitta oltre il 2027: l'anno base 2026 non esiste quando serve per giudicare i tagli o il rientro del pilota 04-P3.",
+   "effetti_altri": [
+    {"area": "09", "segno": "-", "effetto": "Lavoro in più su standard dei dati e punto di accesso nazionale; tabella di concordanza della direttiva 2023/2661 da scrivere insieme (M026)."},
+    {"area": "08", "segno": "-", "effetto": "Nuovi obblighi di pubblicazione per le Regioni e un'intesa in Conferenza unificata sulle definizioni."},
+    {"area": "06", "segno": "+", "effetto": "I tempi di accesso ai servizi per comune aiutano a scegliere dove avviare la sanità territoriale."},
+    {"area": "01", "segno": "-", "effetto": "0,005 mld l'anno su risorse generali a margine zero: va compensato nello stesso atto."}
+   ],
+   "scommessa": null
+  }
+ ],
+ "rinunce": [
+  "Rinuncio a chiedere oggi il rientro di 04-P3 e la salita di 04-P2 alla ESSENZIALE (0,48 mld), anche se sono le due priorità dell'allerta sull'inflazione: tornano solo con M117, M019 e M067 consegnati e con la legge di bilancio pubblicata. Rinuncio a ogni adeguamento automatico ai prezzi nelle misure della mia area.",
+  "Rinuncio anche in questa seduta a 04-P12 ESSENZIALE (0,18 mld) e a portare le tre robuste non decise (04-P10, 04-P11, 04-P13), benché il motore le includa: rientrano con la scheda del mandato M074, in variante minima e in sostituzione di spesa esistente. Dichiaro il costo: il contributo per l'affitto di 04-P10 è il rinvio che pesa di più sulle famiglie.",
+  "Se serve margine, 04-P4 può scendere da PIENA a ESSENZIALE (da 0,025 a 0,012 mld): libera circa 0,013 mld e copre lo 0,005 di 04-P12 ZERO.",
+  "Accetto che 04-P6 ESSENZIALE parta al ritmo della quota certificata, che 04-P1 e 04-P7 restino fuori finché il censimento (M084, M027) non dà una base di costo, e che 04-P9 e 04-P14 restino alla ZERO benché il motore porti 04-P9 alla PIENA.",
+  "Non rinuncio ai tempi degli obblighi europei (M045 al 31 gennaio, M126 al 15 gennaio, M026 al 31 marzo) né alla norma di continuità del trasporto locale (M125): non sono voci di spesa da graduare."
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "inflazione", "condizione": ">", "soglia": 4.5, "periodo": "2027-01", "probabilita": 0.78},
+  {"indicatore": "spread", "condizione": "<", "soglia": 115.0, "periodo": "2026-12", "probabilita": 0.8},
+  {"indicatore": "rendimento_btp", "condizione": "<", "soglia": 4.45, "periodo": "2026-12", "probabilita": 0.75}
+ ]
+}

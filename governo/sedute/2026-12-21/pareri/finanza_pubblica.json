@@ -1,0 +1,140 @@
+{
+  "esperto": "finanza_pubblica",
+  "sintesi": "Non c'è una domanda al Consiglio: è la revisione del lunedì, e per la mia materia dal 18 dicembre non è uscito nessun dato ufficiale nuovo. Le cinque allerte sono uno stato che dura da settimane, non un evento: debito al 139,9% del PIL nel secondo trimestre (provvisorio), rendimento decennale al 4,497% e spread a 120,4 punti a novembre; le quotazioni di stampa di dicembre danno lo spread intorno a 100 e il BTP al 4,18%, ma la regola del Consiglio (media mensile ufficiale sotto 100 per due mesi, più copertura certificata) non può essere soddisfatta prima di febbraio 2027. Le 86 misure in vigore valgono circa 10,1 mld a regime con coperture certificate pari a zero, e il margine di spesa netta è nullo fino al 2029: seguire per intero le allerte su giovani e prezzi costerebbe circa 3,6 mld permanenti che oggi non sono finanziabili. La legge di bilancio 2027 è al voto di fiducia alla Camera proprio oggi e deve ancora passare al Senato: le coperture del menu vanno ricalcolate sul testo approvato, quindi questa non è la seduta per salire di variante. Il lavoro utile di questa settimana è verificare le sei consegne che scadono il 31 dicembre, prima fra tutte la proroga dell'inversione contabile IVA; quanto peso dare a giovani, redditi colpiti dai prezzi o debito resta una scelta di valori del Consiglio.",
+  "pareri": [
+    {
+      "tema": "Mercati e debito: nessun dato ufficiale nuovo, il livello resta alto e la regola di rientro non è soddisfatta",
+      "parere": "Le serie del cruscotto sono ferme agli stessi valori del 18 dicembre: spread 120,4 punti base e rendimento 4,497% a novembre, debito 139,9% del PIL nel secondo trimestre. Le quotazioni di stampa di dicembre sono migliori e stabili: spread tra 99 e 104 punti dal 7 al 18 dicembre (100 in chiusura il 18), BTP decennale tra 4,13 e 4,22% (4,18% il 18). Per i conti la notizia buona è il rendimento, perché è il tasso a cui si rinnova il debito; ma resta circa 0,7 punti sopra novembre 2025 (3,459%). Due avvertenze. Primo: in autunno le quotazioni di stampa erano più basse della media mensile Eurostat, quindi uno spread di mercato a 100 non prova che la serie ufficiale di dicembre sia sotto 100; la regola del Consiglio chiede due mesi consecutivi sotto 100 nella serie ufficiale, e i dati di dicembre e gennaio saranno disponibili solo a febbraio 2027. Secondo: l'allerta sul debito confronta due trimestri consecutivi di una serie non destagionalizzata; il confronto corretto è sull'anno (+2,3 punti). Il dato del terzo trimestre, atteso da Eurostat a fine gennaio, dovrebbe scendere verso il 139% per stagionalità, e non andrà letto come miglioramento: un anno prima era al 137,1%. Il debito in euro a ottobre (3.252,8 mld) è un massimo, ma dei 41,2 mld di aumento mensile 17,3 sono liquidità accantonata dal Tesoro; per chiudere il 2026 al 138,1% indicato dal Governo deve scendere di circa 40 mld in due mesi (nel 2025 scese di circa 35): obiettivo possibile, senza margine. Conseguenza: l'azione prevista dall'allerta, nessuna variante finanziata a debito, è già la linea in vigore e va confermata; non c'è motivo tecnico né per allentarla né per irrigidirla oggi.",
+      "evidenze": [
+        {"fonte": "GovernAI, cruscotto (contesto.json della seduta), serie Eurostat, dicembre 2026", "dato": "Spread 120,4 pb a novembre 2026 (-6,0 sul mese, +40,2 sull'anno); rendimento decennale 4,497% (-0,183 sul mese, +1,038 sull'anno); debito 139,9% del PIL nel 2026-Q2 (provvisorio, +1,3 sul trimestre, +2,3 sull'anno); debito 136,7% e interessi 3,8% del PIL nel 2025."},
+        {"fonte": "ANSA (ripresa da Il Nordest) e SoldiOnline, 17-18 dicembre 2026; QuiFinanza, 7-16 dicembre 2026 (stampa, quotazioni di mercato, consultate il 21 dicembre)", "dato": "Spread a 100,8 punti in chiusura il 17 dicembre e a 100 il 18, con BTP decennale al 4,18%; tra il 7 e il 16 dicembre spread tra 99 e 104 punti e BTP tra 4,22% e 4,13%."},
+        {"fonte": "Banca d'Italia, Finanza pubblica: fabbisogno e debito, 15 dicembre 2026 (cifre dai resoconti Teleborsa e SoldiOnline)", "dato": "Debito delle amministrazioni pubbliche a ottobre 2026: 3.252,8 mld (3.211,6 a settembre); fabbisogno del mese 22,4 mld; disponibilità liquide del Tesoro +17,3 mld, a 58,3."},
+        {"fonte": "MEF, DPB 2027, Tab. III.1-2 e III.1-5; UPB, Audizione sul DPFP 2026, 12/10/2026 (in dati/verifiche/00_vincolo_bilancio.md)", "dato": "Debito programmatico 138,1% del PIL nel 2026 e 138,5% nel 2027; interessi 4,2% del PIL nel 2026 e 4,3% nel 2027; 4,6-4,7% nel 2029 secondo l'UPB."},
+        {"fonte": "GovernAI, verbale 2026-12-12-riesame-2026-12-07-riesame-2026-11-08 (regola del Consiglio e mio parere, su Eurostat irt_lt_mcby_m)", "dato": "Regola di rientro: media mensile dello spread sotto 100 punti base per due mesi consecutivi nella serie ufficiale, più copertura certificata, condizione per la sola spesa permanente aggiuntiva; divario Italia-Spagna da 42,7 punti a settembre a 60,9 a novembre."}
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "La media di dicembre della serie ufficiale non è uscita e non conosco lo scarto esatto tra quotazioni di stampa e serie Eurostat. Non sappiamo se il titolo di riferimento della serie sia cambiato in autunno (mandato M101, 10 gennaio 2027). Le cifre della Banca d'Italia vengono da resoconti di stampa, non dal bollettino letto da me. Il profilo del debito a fine anno dipende dalla gestione della liquidità del Tesoro e può differire dal 2025. Il margine prudenziale sugli interessi (M056) non è consegnato."
+    },
+    {
+      "tema": "Legge di bilancio 2027 ancora in votazione: margine di spesa netta zero e coperture del menu da ricalcolare sul testo approvato",
+      "parere": "Il quadro europeo non è cambiato: la crescita programmata della spesa netta al netto della clausola nazionale coincide con il tetto in ogni anno (1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029), la deviazione cumulata è circa lo 0,1% del PIL (2,4 mld) e la procedura per disavanzo eccessivo è sospesa, non chiusa. Ogni euro di spesa nuova va quindi compensato nello stesso anno da un'entrata decisa per legge o da un taglio effettivo; maggior gettito da inflazione o da adempimento non crea spazio sotto il tetto. La manovra non è ancora legge: secondo il calendario riportato dalla stampa il voto di fiducia alla Camera è oggi, il voto finale domani e il Senato deve approvare entro il 31 dicembre un testo non più modificabile. Rispetto al disegno di legge su cui è costruito il menu delle coperture sono cambiate almeno tre cose, tutte da riscontrare sul testo finale: la rateizzazione dei crediti Superbonus tolta (saldo netto da finanziare 2027 peggiore di circa 18,5 mld, senza effetti dichiarati su deficit e spesa netta), l'aumento IRES su banche e assicurazioni sostituito da un'indeducibilità recuperabile in sette rate (in larga parte gettito anticipato), lo stop riferito a circa 7.000 tagli di personale scolastico (che tocca la copertura RA60 del mandato M022). Conseguenza per questa seduta: nessuna decisione che si appoggi a coperture ricavate dal disegno di legge presentato; la prima seduta dopo la pubblicazione in Gazzetta dovrebbe avere all'ordine del giorno il ricalcolo, non nuove varianti. Il dato da proteggere resta il deficit 2026, stimato al 2,9%: da lì dipende la possibile chiusura della procedura in primavera, che comunque non libererebbe spesa.",
+      "evidenze": [
+        {"fonte": "Consiglio UE, raccomandazione del 10/7/2026 (CELEX 32026H03925), in europa/semestre.md", "dato": "Tetti di crescita della spesa netta: 1,3% nel 2025, 1,6% nel 2026, 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029; spesa netta cresciuta dell'1,5% nel 2025, «significativa deviazione»; procedura per i disavanzi eccessivi sospesa."},
+        {"fonte": "GovernAI, dati/verifiche/00_vincolo_bilancio.md, su UPB, Audizione sul DPFP 2026 (tab. 4.4) e MEF, DPB 2027 (Tab. III.1-1 e I.6-1)", "dato": "Programmato al netto della clausola pari al tetto in ogni anno 2026-2029; deviazione cumulata 0,1% del PIL, circa 2,4 mld; manovra 2027: impieghi 23,5 mld, coperture 10,3 mld; misure del solo 2027 da rinnovare per circa 12,6 mld l'anno (intervallo 10-14); dal 2029 circa 7,6 mld l'anno di difesa da riassorbire."},
+        {"fonte": "QuiFinanza, 17 dicembre 2026 (calendario dei voti, consultato il 21 dicembre)", "dato": "Camera in prima lettura: fiducia il 21 dicembre dalle 19, voto finale il 22; approvazione definitiva del Senato entro il 31 dicembre; disegno di legge da circa 26 mld; distribuzione dei crediti Superbonus ancora in discussione."},
+        {"fonte": "Camera dei deputati, Commissione Bilancio, bollettino del 10/12/2026 (A.C. 3174-bis, emendamento 37.43) e ANSA, 15/12/2026, come riportati nel mio parere del 12 dicembre", "dato": "Senza rateizzazione Superbonus: saldo netto da finanziare -18,5 mld nel 2027 e +2,05 l'anno nel 2028-2036; IRES banche: indeducibilità del 23% dei costi recuperabile in sette rate al posto dei tre punti di aliquota."},
+        {"fonte": "Commissione europea, parere sul DPB 2027, 24/11/2026 (resoconti di stampa già citati nel verbale del 12 dicembre)", "dato": "Spesa netta +3,3% contro un tetto dell'1,9%, scostamento di circa 15 mld coperto dalla clausola nazionale; deficit 2027 al 3,5% del PIL, 2,9% al netto della flessibilità."}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho letto il testo su cui è posta la fiducia né so se il calendario sarà rispettato; in caso contrario scatterebbe l'esercizio provvisorio. Non so quali emendamenti siano entrati nel testo finale né con quali saldi. Non ho letto il parere originale della Commissione, la raccomandazione del 9/11/2026 sulla clausola nazionale e i regolamenti (UE) 2026/2668 e 2026/2669. Il consuntivo del deficit 2026 arriva nella primavera 2027 e un decimale vale circa 2,3 mld."
+    },
+    {
+      "tema": "Coperture: 10,1 mld decisi, zero certificati; sei consegne scadono il 31 dicembre",
+      "parere": "Le 86 misure in vigore sommano 10,14 mld a regime (somma mia sulle varianti decise). Le più grandi sono 02-C2 (2,0), 03-P1 (1,2), 03-P4 e 02-C5 (0,8 ciascuna), 05-C2 e 05-C4 (0,45 ciascuna). Nessuna copertura è certificata dalla Ragioneria e la riserva per il risanamento (1,6 mld) è certificata per zero. Il programma del motore (16,63 mld) non è spazio disponibile: le risorse generali sono in pareggio esatto (13,94 contro 13,94), due fondi superano la capienza per 3,29 mld (RIALLOCAZIONE 5,93 contro 3,42; RIORDINO_BONUS 1,09 contro 0,31) e sulle coperture entrate dopo l'8 novembre, circa 3,4 mld, il Consiglio ha già deciso che nessuna spesa si appoggia finché non sono ricostruite (M055). I mandati aperti sono 84 e sei scadono il 31 dicembre: M003, M007, M096, M099, M100 e M110. Per i conti due contano più degli altri. M100: l'inversione contabile IVA scade il 31 dicembre 2026; se la proroga non entra nella legge di bilancio o in un decreto, dal 1° gennaio si perde un presidio antifrode e il gettito a rischio non è stimato. È la sola decisione di questa settimana che protegge entrate senza costare. M110: i regimi di aiuto fondati sul Reg. (UE) 651/2014 che finiscono a fine anno vanno prorogati uno per uno o lasciati cessare di proposito, non in blocco, coerentemente con 01-P2. Vale la regola decisa il 9 dicembre: la prima seduta di gennaio verifica la consegna e, se manca, la misura collegata torna alla variante senza costi o alla più piccola. Il primo vero riscontro sulle coperture resta il 31 gennaio 2027 (M002, M011, M016, M111).",
+      "evidenze": [
+        {"fonte": "GovernAI, contesto.json della seduta (campo deciso_dal_consiglio e mandati_aperti, somme mie)", "dato": "86 misure in vigore per 10,14 mld a regime; 84 mandati aperti, 6 con scadenza entro il 31/12/2026 e 20 con scadenza a gennaio 2027."},
+        {"fonte": "GovernAI, ordine del giorno della seduta, sezioni 2 e 3 (motore)", "dato": "Spesa del programma del momento 16,63 mld, di cui 13,94 su risorse generali, pari al gettito minimo (13,94); RIALLOCAZIONE 5,93 contro 3,42; RIORDINO_BONUS 1,09 contro 0,31; SPESE_FISCALI 5,10 contro 6,33; COESIONE_2127 2,00 contro 2,00."},
+        {"fonte": "GovernAI, ordine del giorno, mandati M055, M100 e M110", "dato": "M055: coperture del menu salite da 10,60 a circa 14,0 mld dopo l'8/11/2026, «fino alla consegna nessuna spesa vi si appoggia»; M100: norma di proroga al 31/12/2030 dell'inversione contabile IVA in scadenza il 31/12/2026, effetto sul gettito non stimato; M110: elenco dei regimi fondati sul Reg. (UE) 651/2014 in scadenza il 31/12/2026."},
+        {"fonte": "GovernAI, benchmark/verifica_coperture_rendiconto.md, 13/11/2026 (OpenBDAP-RGS, Rendiconto 2025), come riportato nel verbale del 12 dicembre", "dato": "21 riallocazioni verificate sul rendiconto: gettito minimo da 2,46 a 1,74 mld; misure decise su RIALLOCAZIONE 2,69 mld, di cui coperture a regime entro il 2029 per 0,68 mld."},
+        {"fonte": "giuridico/quadro.md (art. 81 Cost., art. 17 L. 196/2009; Reg. (UE) 2024/1263)", "dato": "Copertura per ogni anno nello stesso atto; risparmi contati solo ex post; gettito da recupero dell'evasione e residui non creano spazio sotto il tetto di spesa netta."}
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non so se le consegne del 31 dicembre siano state fatte, in particolare il primo elenco M110 atteso per il 22 dicembre e il testo M100, né se la proroga dell'inversione contabile sia già nel testo della manovra. Mancano il profilo annuale 2027-2029 per fondo (M012) e la riconciliazione con i 7,37 mld del Piano strutturale (M011). I costi delle schede sono stime GovernAI non validate dalla Ragioneria; la verifica sul rendiconto è del progetto e otto voci non sono controllabili con i dati disponibili. La tabella dei fondi descrive il programma del motore, non le misure in vigore."
+    },
+    {
+      "tema": "Allerte su prezzi e giovani: quanto costa seguirle e che cosa fa l'inflazione ai conti",
+      "parere": "Le allerte chiedono più spesa mentre quella sul debito chiede di non aggiungerne. Giovani: portare alla variante piena 05-C2, 05-C4 e 05-C1 costa 0,75, 0,40 e 0,12 mld, cioè 1,27 mld permanenti. Prezzi: salire all'essenziale su 02-C4 e 04-P2 costa 1,40 e 0,34 mld; riaprire 04-P3, rinviata il 12 dicembre, costa da 0,62 (pilota di scheda) a 1,17 mld (essenziale). Insieme sono tra 3,6 e 4,2 mld, più del doppio della riserva, senza un euro certificato; il motore stesso indica 02-C4, 04-P2 e 04-P3 come priorità non finanziate. Sull'inflazione servono tre precisazioni tecniche. (1) Entrate: con scaglioni e detrazioni fissi in euro l'inflazione aumenta il gettito IRPEF (drenaggio fiscale), ma non è un'entrata decisa per legge e non crea spazio sotto il tetto; restituirla è invece una misura discrezionale che va coperta. (2) Spesa: pensioni e prestazioni indicizzate si adeguano con ritardo, quindi una parte del costo arriva nel 2027-2028 dentro un tetto nominale dell'1,9% e dell'1,7%. (3) Debito: un PIL nominale più alto abbassa il rapporto nel breve, ma i rendimenti più alti e i titoli indicizzati aumentano la spesa per interessi; l'effetto netto è incerto. «Indicizzare i costi del programma» va quindi inteso come obbligo di mostrare i costi anche a prezzi costanti, non come adeguamento automatico: sotto un tetto nominale indicizzare una voce obbliga a tagliarne un'altra. Segnalo che il 5,6% di novembre non è lo scenario su cui dimensionare misure permanenti: l'ISTAT prevede il 2,8% per il 2027 e il Consiglio ha già chiesto la microsimulazione su quello scenario (M112). Le strade tecnicamente aperte restano tre: spesa a termine su fondi europei riprogrammati (capienza oggi piena, 2,00 su 2,00); sostituzione di pari importo nello stesso anno; destinazione più mirata a costo invariato. Quale delle tre, e se accettare che un tetto fermo in euro riduca i servizi in termini reali, è una scelta di valori.",
+      "evidenze": [
+        {"fonte": "GovernAI, contesto.json della seduta (allerte, varianti e deciso_dal_consiglio)", "dato": "05-C2: PIENA 1,20 contro ESSENZIALE 0,45 mld; 05-C4: 0,85 contro 0,45; 05-C1: 0,25 contro 0,13. 02-C4: ESSENZIALE 1,50 contro PILOTA 0,10; 04-P2: 0,48 contro 0,14; 04-P3 non in vigore: PILOTA 0,62, ESSENZIALE 1,17. Priorità delle allerte non finanziate dal motore: 02-C4, 04-P2, 04-P3."},
+        {"fonte": "GovernAI, cruscotto della seduta (Eurostat HICP e disoccupazione mensile)", "dato": "Inflazione 5,6% a novembre 2026 (+4,5 punti sull'anno, stabile sul mese); disoccupazione sotto i 25 anni 21,8% a ottobre 2026 (+0,8 sul mese, +2,7 sull'anno); fiducia dei consumatori -24,9 a novembre (-8,3 sull'anno); PIL +0,1% nel terzo trimestre."},
+        {"fonte": "GovernAI, ordine del giorno, mandato M112, e apprendimento/lezioni.md (nota del 14/12/2026)", "dato": "Scenario centrale della microsimulazione sul drenaggio fiscale 2027: inflazione al 2,8% (previsione ISTAT), «non il 5,6% di novembre»; le imprese si attendono il 2,6% contro il 5,6% misurato."},
+        {"fonte": "Reg. (UE) 2024/1263, come sintetizzato in giuridico/quadro.md e dati/verifiche/00_vincolo_bilancio.md", "dato": "La spesa netta è al netto delle sole misure discrezionali di entrata; il maggior gettito non deciso per legge riduce il deficit ma non crea spazio sotto il tetto."},
+        {"fonte": "GovernAI, verbale 2026-12-12-riesame-2026-12-07-riesame-2026-11-08 (decisioni)", "dato": "04-P3 rinviata; tetti annui di 05-C2 a 0,05, 0,15 e 0,20 mld nel 2027-2029; riserva per il risanamento 1,6 mld l'anno a regime, certificata per zero."}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non esiste nei documenti del progetto una stima ufficiale del drenaggio fiscale 2026-2027 né del costo dell'indicizzazione di pensioni e prestazioni con questa inflazione: da verificare (M112, M116). Non conosco la quota aggiornata di titoli di Stato indicizzati ai prezzi: da verificare sui dati del Tesoro. Il divario tra il 5,6% del cruscotto e le attese al 2,6-2,8% va controllato alla fonte. Il dato mensile sui giovani è campionario e volatile. Non sappiamo quante risorse europee siano davvero riprogrammabili (M067, fine febbraio). La letteratura è divisa sull'ampiezza degli effetti di politiche attive e formazione, che comunque arrivano dopo anni."
+    },
+    {
+      "tema": "Fiducia in calo e tempi delle coperture che pesano sui consumatori",
+      "parere": "L'allerta sulla fiducia chiede di valutare la tempistica delle coperture su IVA e accise. Sul piano dei conti il calendario già deciso è coerente con quell'indicazione: il secondo blocco dei sussidi dannosi parte dal 1° luglio 2028 per le imprese e dal 1° luglio 2029 per le voci a carico delle famiglie (IVA sul gas domestico), queste ultime solo se il gettito accertato paga il bonus dello stesso semestre. Nel 2027 non entra quindi in vigore, per decisione di questo Consiglio, alcun aumento a carico dei consumatori che non sia restituito. Rinviare ancora non è neutro: ogni slittamento sposta in avanti anche le spese che si appoggiano a quel gettito (03-P1 e le misure sul fondo SAD), e la direttiva IVA impone comunque la fine delle aliquote ridotte su gas e combustibili fossili entro il 1° gennaio 2030. Sul fondo delle accise per la salute il motore mostra capienza (0,93 mld di spesa contro 1,22 di gettito), ma è una stima a regime: con consumi in frenata il gettito di accise e IVA rende meno del previsto, e questo è un motivo in più per pagare le spese solo sul gettito accertato. Non vedo ragioni tecniche per anticipare né per ritardare le date fissate; se alleggerire il carico sui consumatori nel 2028-2029 a costo di ridurre il bonus clima è una scelta tra valori.",
+      "evidenze": [
+        {"fonte": "GovernAI, ordine del giorno, mandati M108 e M059", "dato": "Secondo blocco SAD in due scaglioni: dal 1° luglio 2028 gasolio delle imprese e voci fuori dalle bollette (al più tardi 1° luglio 2029); dal 1° luglio 2029 IVA sul gas domestico e voci a carico delle famiglie, solo se l'accertato paga il bonus dello stesso semestre (al più tardi 1° gennaio 2030); primo blocco accantonato fino a 0,8 mld per il bonus clima."},
+        {"fonte": "Direttiva 2006/112/CE come modificata dalla direttiva (UE) 2022/542, in giuridico/quadro.md", "dato": "Fine delle aliquote IVA ridotte su combustibili fossili e gas entro il 1/1/2030."},
+        {"fonte": "GovernAI, ordine del giorno, sezione 3 (fondi contesi)", "dato": "ACCISE_SALUTE: spesa 0,93 mld contro gettito 1,22; SAD: spesa 0,89 contro 2,65."},
+        {"fonte": "GovernAI, cruscotto della seduta (ISTAT, fiducia dei consumatori; Eurostat, PIL)", "dato": "Saldo di fiducia -24,9 a novembre 2026 (-1,7 sul mese, -8,3 sull'anno); PIL reale +0,1% nel terzo trimestre 2026."}
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non esiste ancora la stima validata del gettito SAD anno per anno 2027-2030 (M002, M108, 31 gennaio 2027) né l'elasticità dei consumi a queste accise nel contesto attuale. Non so quali aumenti di accise o IVA contenga la legge di bilancio 2027 nel testo finale, che si sommerebbero a quelli del programma. Il legame tra fiducia misurata e consumi effettivi è debole nel breve periodo e la letteratura non è concorde sulla sua forza."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "01-P3",
+      "giudizio": "favorevole",
+      "motivo": "Confermo l'ESSENZIALE in vigore e, soprattutto, la norma di proroga dell'inversione contabile IVA in scadenza il 31 dicembre 2026 (M100): è l'unica decisione di questa settimana che protegge entrate senza spesa. Il gettito a rischio non è stimato e non va iscritto a copertura: è un presidio, non una risorsa nuova."
+    },
+    {
+      "proposta": "02-C4",
+      "giudizio": "condizionato",
+      "motivo": "Confermo il PILOTA (0,10 mld a termine e con tetto), che risponde all'allerta sui prezzi senza spesa permanente. Sono contrario, per la sola finanziabilità, alla salita all'ESSENZIALE indicata dall'allerta: 1,40 mld permanenti in più senza copertura certificata e con margine di spesa netta nullo.",
+      "condizione": "Avvio solo con copertura certificata nell'anno; importi in termini reali dentro un tetto in euro invariato (M116); nessuna salita prima dei mandati M011 e M012 e del rientro dello spread secondo la regola del Consiglio."
+    },
+    {
+      "proposta": "04-P2",
+      "giudizio": "condizionato",
+      "motivo": "Confermo il PILOTA (0,14 mld). La salita all'ESSENZIALE (+0,34 mld) non ha oggi una copertura: il gettito di SF09 non è quantificato anno per anno.",
+      "condizione": "Relazione tecnica sul gettito 2027-2030 di SF09 a confronto con gli oneri (M019, 28 febbraio 2027); limite massimo di spesa annuo e data di fine in legge; nessun adeguamento automatico ai prezzi."
+    },
+    {
+      "proposta": "04-P3",
+      "giudizio": "condizionato",
+      "motivo": "Resta rinviata e non ci sono fatti nuovi che giustifichino il rientro: i fondi disponibili pagano i mezzi ma non l'abbonamento e le corse. Riaprirla oggi vale da 0,62 a 1,17 mld su fondi di coesione a capienza piena. Per i conti la priorità sul trasporto locale è la norma di continuità del finanziamento ordinario dal 1° gennaio 2027 (M125).",
+      "condizione": "Rientro solo con le tre prove del mandato M117 (fonte di circa 0,10 mld l'anno per abbonamento e corse nel 2028-2029, adesione scritta di tre Regioni, calendario dei mezzi entro metà 2029) e con fine al 31 dicembre 2029 in legge."
+    },
+    {
+      "proposta": "05-C2",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE con i tetti annui decisi. Sono contrario, per la sola finanziabilità, alla PIENA indicata dall'allerta giovani: 0,75 mld permanenti in più senza copertura certificata. A costo invariato si può destinare la dote prima a chi ha meno di 30 anni: è una scelta del Consiglio.",
+      "condizione": "Tetti di 0,05, 0,15 e 0,20 mld nel 2027-2029 scritti in legge; avvio dopo la conferma delle risorse europee riprogrammabili (M067); nessuna salita prima di M011 e M012."
+    },
+    {
+      "proposta": "05-C4",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE (0,45 mld) come tetto. Le borse per le persone idonee finora pagate dal PNRR sono un fabbisogno certo dal 2027/28 e vengono prima; la PIENA aggiunge 0,40 mld permanenti non finanziabili oggi.",
+      "condizione": "Voce di copertura indicata per nome nella legge di bilancio approvata e fabbisogno al netto dei fondi già in legge (M066, 31 gennaio 2027); ITS e residenze entro un limite massimo di spesa."
+    },
+    {
+      "proposta": "05-C1",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE (0,13 mld). La copertura sul calo degli alunni è incerta e può ridursi se la legge di bilancio ferma i tagli di personale scolastico riferiti dalla stampa.",
+      "condizione": "Quota nazionale solo dopo la certificazione di RA60 sul testo approvato della legge di bilancio (M022); quota europea con personale a termine fino al 2029 e dopo M067."
+    },
+    {
+      "proposta": "02-C2",
+      "giudizio": "condizionato",
+      "motivo": "È la spesa più grande in vigore (2,0 mld a regime) e la quota aggiuntiva oggi spendibile è zero: nessuna voce di copertura è certificata dopo l'esclusione di RB05, e RIORDINO_BONUS è oltre la capienza (1,09 contro 0,31).",
+      "condizione": "Nessun impegno prima degli allegati M016 e M058; solo posti aggiuntivi rispetto a quelli già finanziati dalla L. 234/2021; congedo per ultimo, con limite di spesa annuo nella stessa legge."
+    },
+    {
+      "proposta": "03-P1",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE con il calendario in due scaglioni, che già tiene conto dell'allerta sulla fiducia: nel 2027 nessun aumento a carico delle famiglie. È neutra sui saldi solo se il bonus segue il gettito accertato; un ulteriore rinvio sposterebbe in avanti anche le spese che vi si appoggiano.",
+      "condizione": "Bonus pagato solo sul gettito accertato a consuntivo, con riduzione automatica se inferiore; stima anno per anno 2027-2030 a regole ordinarie (M002, M108) prima di fissare importi e platee."
+    },
+    {
+      "proposta": "01-P2",
+      "giudizio": "favorevole",
+      "motivo": "Confermo la PIENA: è la sola leva di dimensione adeguata che conta anche sul tetto di spesa netta ed è chiesta dalla raccomandazione del Consiglio UE del 10/7/2026. Non è una risorsa aggiuntiva: i 7,37 mld sono già nel Piano strutturale e nessun gettito ulteriore è utilizzabile prima della riconciliazione (M011, M035). Le proroghe dei regimi in scadenza il 31 dicembre vanno decise una per una (M110)."
+    },
+    {
+      "proposta": "07-C5",
+      "giudizio": "contrario",
+      "motivo": "Contrario all'adozione in questa seduta, come indica anche l'allerta sul debito. La variante ESSENZIALE vale 9,1 mld e la PIENA 32, senza copertura nel programma; la clausola nazionale che esclude la difesa dal tetto è già usata per intero dal quadro ufficiale e finisce nel 2028, lasciando circa 7,6 mld l'anno da riassorbire dal 2029. La traiettoria della difesa è una scelta politica e un impegno internazionale: sul piano tecnico dico solo che oggi non è finanziabile dentro le regole del Consiglio."
+    }
+  ],
+  "previsioni_contesto": [
+    {"indicatore": "spread", "condizione": "<", "soglia": 115.0, "periodo": "2026-12", "probabilita": 0.85},
+    {"indicatore": "rendimento_btp", "condizione": "<", "soglia": 4.4, "periodo": "2026-12", "probabilita": 0.87},
+    {"indicatore": "debito_trimestrale", "condizione": "<", "soglia": 139.9, "periodo": "2026-Q3", "probabilita": 0.87}
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "area": "08",
+  "risposta_alla_domanda": "",
+  "situazione": "Le cinque allerte non aprono spazio per la mia area: debito al 139,9% del PIL nel secondo trimestre 2026 (+1,3 punti, dato provvisorio), spread a 120,4 punti base a novembre (40 sopra un anno fa), inflazione al 5,6%, PIL a +0,1% nel terzo trimestre, fiducia dei consumatori a -24,9. La procedura per disavanzo eccessivo è sospesa e non chiusa, il Consiglio dell'UE ha registrato nel 2025 una deviazione dal tetto di spesa netta (1,5% contro 1,3%) e il programma è a margine zero (13,94 mld di spesa contro 13,94 di gettito minimo): per questo non chiedo nessuna variante più costosa di quelle in vigore, anche dove il motore ne indica una più alta (08-P7, 08-P1, 08-P3, 08-P2, 08-P8, 08-P9). L'urgenza vera è di calendario europeo: 129 obblighi di recepimento e 85 procedure d'infrazione nelle aree convocate, 24 direttive in priorità critica secondo il parere dell'esperto di affari europei (21 con infrazione aperta, 3 scadute senza misure notificate), un ricorso ex art. 260 TFUE sui pedaggi (2024_0161), la fine del regolamento di esenzione 651/2014 e dei pagamenti PNRR il 31 dicembre. La direttiva critica che tocca anche la mia area, la 2019/904 sulla plastica (procedura 2024_2053), ha già il mandato M037: non chiedo mandati nuovi, ma che i mandati M113 e M103 siano eseguiti con le notifiche degli atti già in Gazzetta prima delle tabelle di concordanza, come indica l'esperto, e che la direttiva (UE) 2026/2727 sulla tutela consolare entri nell'elenco del M103 con termine di recepimento da verificare sul testo. Il fondo di coesione è impegnato per intero (2,00 su 2,00 mld) su risorse non ancora riprogrammate: finché non consegno la tabella del mandato M067 (28 febbraio 2027) quella copertura è dichiarata, non disponibile.",
+  "richieste": [
+    {
+      "azione": "adottare",
+      "proposta": "08-P4",
+      "variante": "PIENA",
+      "motivazione": "Confermo la variante in vigore, che coincide con la scelta del motore. Costa zero al bilancio nazionale e non iscrive nessun beneficio a copertura: è il modo corretto di trattare un negoziato deciso all'unanimità (artt. 311 e 312 TFUE). Con il debito al 139,9% del PIL e il rimborso del debito comune NGEU dal 2028 senza fonte decisa, rafforzare la sessione europea del Parlamento (L. 234/2012) e dichiarare la posizione italiana sulle risorse proprie serve i valori Responsabilità verso il futuro e Fiducia e trasparenza. Seguo il parere favorevole dell'esperto di affari europei, compreso l'avvertimento: il saldo netto con il bilancio UE (-4,1 mld nel 2025 sul solo quadro pluriennale, calcolo GovernAI) non dipende dal Governo e non va usato per misurare il successo della misura. Gli indirizzi su risorse proprie e programmi comuni per la difesa sono scelte politiche e restano al Consiglio.",
+      "pre_mortem": "Il negoziato sul quadro 2028-2034 si chiude con un compromesso al ribasso (la Presidenza ha già proposto 1.730,2 mld contro 1.763,1) e senza risorse proprie nuove: la posizione italiana resta sulla carta e la sessione europea diventa un rito senza effetti sul mandato negoziale.",
+      "effetti_altri": [
+        {"area": "01", "segno": "+", "effetto": "Posizione negoziale dichiarata sul rimborso NGEU dal 2028; nessun beneficio può però entrare tra le coperture."},
+        {"area": "07", "segno": "-", "effetto": "L'indirizzo verso programmi comuni per la difesa può limitare le scelte nazionali di acquisto; nessun effetto sulla traiettoria di spesa di 07-C5, che resta sospesa dall'allerta sul debito."},
+        {"area": "03", "segno": "-", "effetto": "Sostenere risorse proprie basate su ETS e CBAM può ridurre i proventi nazionali delle aste disponibili per la transizione interna; importo non stimato."},
+        {"area": "04", "segno": "-", "effetto": "Spendere capitale negoziale sulle risorse proprie invece che sulle quote nazionali può ridurre la dotazione di coesione dopo il 2027."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "adottare",
+      "proposta": "08-P7",
+      "variante": "ESSENZIALE",
+      "motivazione": "Confermo la variante in vigore (0,003 mld) e non chiedo la PIENA indicata dal motore (0,008 mld). La differenza è piccola, ma la copertura passa dal taglio delle consulenze delle amministrazioni centrali (base di 59 milioni, mandato M121, scadenza 31 gennaio 2027) e dai capitoli dell'ANAC ancora da certificare (mandato M104, 31 marzo 2027): con le coperture certificate pari a zero secondo l'esperto di finanza pubblica, salire ora vorrebbe dire appoggiare spesa su gettito non accertato. La misura serve Fiducia e trasparenza e Cittadinanza responsabile a un costo minimo; la quota di gare con offerta unica (35,9%, perimetro da ricalcolare su quattro semestri secondo il mandato M104) resta l'indicatore di partenza.",
+      "pre_mortem": "Il cruscotto esce con dati incompleti perché le stazioni appaltanti non alimentano la banca dati dell'ANAC, e con troppi enti classificati «non valutabili» l'indicatore di rischio non distingue nulla.",
+      "effetti_altri": [
+        {"area": "09", "segno": "-", "effetto": "Attinge per prima al taglio unico delle consulenze (mandato M121), davanti a 09-C1: se la base certificata è inferiore a 59 milioni, a 09-C1 resta meno."},
+        {"area": "07", "segno": "-", "effetto": "Carico di lavoro aggiuntivo per l'ANAC sugli stessi capitoli che coprono 07-C7 (allegato del mandato M052): va dichiarato che nessuna riduzione tocca vigilanza e tutela di chi segnala."},
+        {"area": "04", "segno": "+", "effetto": "Dati aperti completi sulle gare delle opere pubbliche, utili al censimento delle opere PNRR degli enti locali."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "adottare",
+      "proposta": "08-P1",
+      "variante": "PILOTA",
+      "motivazione": "Confermo la variante in vigore (0,006 mld) e non chiedo la PIENA indicata dal motore (0,035 mld). Due condizioni non sono ancora soddisfatte: la collocazione dell'ufficio fuori dall'UPB o con il parere favorevole del suo Consiglio (mandato M117, 28 febbraio 2027; gli uffici presso le Camere richiedono il loro consenso, art. 64 Cost.) e la copertura sul taglio delle consulenze, dove 08-P1 viene terza nell'ordine deciso (mandato M121). Con il debito in salita e il margine di spesa netta nullo, 0,035 mld di spesa permanente senza copertura certificata violerebbero la regola dell'allerta. Il pilota basta a produrre ciò che serve ora: lo schema-tipo delle schede di opzioni senza raccomandazione e la prima scheda (mandato M053, 31 marzo 2027), cioè Fiducia e trasparenza e Cittadinanza responsabile verificabili prima di spendere di più.",
+      "pre_mortem": "Il pilota produce schede che nessuna commissione parlamentare usa: senza la modifica dei regolamenti delle Camere il parere resta un esercizio interno e la legge non trova la maggioranza per passare alla variante successiva.",
+      "effetti_altri": [
+        {"area": "09", "segno": "-", "effetto": "Concorre con 09-C1 e 03-P2 sulla stessa base di consulenze (59 milioni, taglio non oltre il 25%); usa il registro di 09-C1 per dati e calcoli."},
+        {"area": "04", "segno": "-", "effetto": "La collocazione dell'ufficio va decisa nello stesso testo unico di 04-P4 (mandato M117): un ritardo su una delle due blocca anche l'altra."},
+        {"area": "01", "segno": "+", "effetto": "Schede di opzioni con costo e vincolo UE per le misure di bilancio, coerenti con il disegno di legge sulla L. 243/2012 (mandato M034)."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "adottare",
+      "proposta": "08-P3",
+      "variante": "ZERO",
+      "motivazione": "Confermo la variante in vigore a costo zero e non chiedo l'ESSENZIALE indicata dal motore (0,015 mld). La legge 180/2026 è in vigore dal 24 ottobre 2026 e, secondo il mandato M123, disciplina già il voto fuori sede: la scheda va riscritta senza l'articolo sul voto nel comune di domicilio e senza la copertura di 15 milioni, che oggi finanzierebbe una cosa in parte già prevista dalla legge (portata e decreti attuativi da verificare sul testo). La PIENA è esclusa dalle linee rosse (artt. 64, 70 e 138 Cost.) e non la chiedo. Quello che serve entro il 30 dicembre è l'avviso neutro con requisiti e termine ordinario del 31 dicembre 2026, senza indicazioni di voto: è Cittadinanza responsabile a costo nullo, e la scelta sulla formula elettorale resta politica.",
+      "pre_mortem": "L'avviso esce dopo il termine del 31 dicembre 2026 o con requisiti letti male sul testo della legge: chi vive fuori sede perde la finestra e la misura a costo zero non produce nessun effetto sull'affluenza.",
+      "effetti_altri": [
+        {"area": "09", "segno": "-", "effetto": "L'avviso in testa alla scheda 08-P3 è tra quelli dovuti entro il 31 dicembre con il mandato M099: lavoro in più nella stessa settimana."},
+        {"area": "07", "segno": "+", "effetto": "Nessun onere nuovo sul fondo elezioni del Ministero dell'interno rispetto alla variante con spesa."},
+        {"area": "05", "segno": "+", "effetto": "Informazione corretta a studentesse e studenti fuori sede sui requisiti per votare dove vivono."}
+      ],
+      "scommessa": null
+    }
+  ],
+  "rinunce": [
+    "Rinuncio a chiedere le varianti più alte indicate dal motore per 08-P7, 08-P1, 08-P3, 08-P2, 08-P8 e 08-P9: restano le varianti in vigore finché le coperture dei mandati M121, M104 e M052 non sono certificate.",
+    "08-P5 resta a ZERO: nessuna traiettoria di spesa permanente per l'aiuto allo sviluppo (1,13-4,5 mld) con il debito in salita e la deviazione già registrata sulla spesa netta, in linea con il parere dell'esperto di affari europei. L'aiuto resta allo 0,30% del reddito nazionale lordo (OCSE, dati preliminari 2025); se e quando riprendere è una scelta di valori del Consiglio.",
+    "08-P6 resta fuori dal programma: nessun voucher per l'export finché il testo non limita i costi ammissibili a fiere, studi e consulenze con una sola base europea verificata, e nessuna quota sul fondo di coesione prima della tabella del mandato M067.",
+    "08-P10 e 08-P11 restano non decise: non le ripropongo prima della consegna del mandato M039 (calcolo di potenza e poteri ispettivi) e dell'allegato del mandato M104.",
+    "Se la base delle consulenze certificata risulta inferiore ai 59 milioni, cedo la quota di 08-P1 a 09-C1 e mantengo solo quella di 08-P7.",
+    "Se il carico di lavoro di gennaio non regge tutte le consegne europee, do la precedenza alle notifiche alla Commissione (mandati M113 e M103) e dichiaro in ritardo, con una data, le tabelle di concordanza e lo schema-tipo del mandato M053."
+  ],
+  "previsioni_contesto": [
+    {"indicatore": "spread", "condizione": "<", "soglia": 115.0, "periodo": "2026-12", "probabilita": 0.8},
+    {"indicatore": "inflazione", "condizione": ">", "soglia": 4.5, "periodo": "2026-12", "probabilita": 0.8},
+    {"indicatore": "debito_trimestrale", "condizione": ">", "soglia": 138.5, "periodo": "2026-Q3", "probabilita": 0.75}
+  ]
+}

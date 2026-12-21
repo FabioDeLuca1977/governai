@@ -1,0 +1,76 @@
+{
+  "area": "05",
+  "risposta_alla_domanda": "",
+  "situazione": "L'allerta che tocca la mia area è la disoccupazione sotto i 25 anni: 21,8% a ottobre 2026 (+0,8 sul mese, +2,7 in dodici mesi). Seguo la lettura dell'economista del lavoro: il +0,8 è dentro l'oscillazione normale della serie, sulla media di tre mesi l'aumento annuo è di 1,5 punti (21,4% contro 19,9%) e il 20% è stato superato in 15 degli ultimi 30 mesi; è quindi un livello cronico, non un evento. I dati strutturali dicono la stessa cosa: NEET 15-29 al 13,3% nel 2025 (-1,9 punti, ma media UE 11,0%), laureati 25-34 al 31,1% contro il 44,8% UE, spesa in R&S scesa all'1,37% del PIL nel 2025 (base 1,41). Con debito al 139,9% del PIL, risorse generali in pareggio esatto (13,94 contro 13,94 mld), fondo di coesione saturo (2,00 su 2,00) e nessuna copertura certificata, non chiedo le varianti piene indicate dall'allerta (1,27 mld permanenti in più per 05-C4, 05-C2 e 05-C1): le misure della mia area agiscono in anni e non muovono il dato del 2027. Dal 1° gennaio 2027 il PNRR non paga più borse di studio né contratti di ricerca: è il rischio più vicino. Nessun obbligo UE in priorità critica riguarda l'area 05; la direttiva delegata (UE) 2025/1223 sulla formazione dei veterinari (termine 10/04/2027, nessuna misura notificata) è in priorità alta e va seguita. Stato dei miei mandati: M007 scade il 31 dicembre e il numero dei contratti coperti dal ponte non è ancora consegnato.",
+  "richieste": [
+    {
+      "azione": "modificare",
+      "proposta": "05-C4",
+      "variante": "ESSENZIALE",
+      "motivazione": "Confermo la ESSENZIALE (0,45 mld a regime) e non chiedo la PIENA indicata dall'allerta sui giovani: concordo con gli esperti di finanza pubblica, giurista e macroeconomista che 0,40 mld permanenti in più non hanno copertura certificata e non riducono la disoccupazione giovanile del 2027. Chiedo però di fissare oggi l'ordine interno della spesa, come indicano il costituzionalista e il mandato M066: (1) prima le borse per tutte le persone idonee, finora pagate in parte dal PNRR, con onere valutato e coperto per intero nello stesso atto, perché una borsa promessa a tutti gli idonei non può avere un tetto (art. 34 Cost.; sent. 275/2016, citata dal costituzionalista, da verificare sul testo); (2) poi ITS Academy e residenze, entro un limite massimo di spesa e con intesa in Conferenza sul riparto. La ragione è strutturale: laureati 25-34 al 31,1% contro il 44,8% UE; diplomati ITS occupati a un anno all'84% (INDIRE 2026). Valori della Carta: Apprendimento e cultura, Equità, Responsabilità verso il futuro. La voce di copertura va riscontrata per nome sul testo approvato della legge di bilancio 2027, che al 21 dicembre non è ancora legge.",
+      "pre_mortem": "La legge di bilancio approvata non contiene una voce che sostituisca la quota PNRR delle borse 2027/28: tornano gli idonei senza borsa in alcune Regioni e, per pagare le borse, la quota ITS si riduce sotto il minimo garantito proprio mentre l'allerta sui giovani chiede il contrario.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "0,22 mld poggiano sul fondo delle spese fiscali, già carico per 5,10 mld su gettito non certificato; chiede alla Ragioneria una certificazione in più entro il 31 gennaio (M066), dentro un carico di lavoro già ordinato dal mandato M111."},
+        {"area": "08", "segno": "-", "effetto": "0,10 mld sono sul fondo di coesione 2021-2027, saturo: la quota residenze compete con le altre misure nella tabella del mandato M067 e richiede l'assenso delle Regioni titolari."},
+        {"area": "02", "segno": "+", "effetto": "Più diplomati ITS con esiti occupazionali misurati aiutano l'incontro tra domanda e offerta per i giovani; nessun effetto atteso sul tasso del 2027."},
+        {"area": "04", "segno": "+", "effetto": "Le residenze su immobili pubblici dismessi riducono la pressione sugli affitti nelle città universitarie; effetto lento e non quantificato."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "modificare",
+      "proposta": "05-C2",
+      "variante": "ESSENZIALE",
+      "motivazione": "Confermo la ESSENZIALE con i tetti annui già decisi (0,05, 0,15 e 0,20 mld nel 2027-2029) e non chiedo la PIENA (0,75 mld permanenti in più, non finanziabili oggi secondo l'esperto di finanza pubblica). Chiedo una sola modifica a costo invariato, che gli esperti indicano come scelta del Consiglio: destinare la dote maggiorata prima a chi ha meno di 30 anni, finché la disoccupazione sotto i 25 anni, letta sulla media mobile di tre mesi, resta sopra il 20%, con un termine scritto in legge e senza togliere doti già assegnate (condizioni del costituzionalista: art. 3 Cost., indicatore pubblico, termine). È il solo modo di rispondere all'allerta senza spesa nuova. Dati: 21,8% a ottobre, 21,4% sulla media agosto-ottobre; oltre due NEET su tre cercano o vorrebbero lavorare; adulti in formazione al 10,8% contro il 13,7% UE. Valori: Apprendimento e cultura, Equità, Responsabilità verso il futuro. Restano fermi delega in disegno di legge collegato, intesa in Conferenza, accreditamento aperto degli enti, coordinamento con la L. 206/2026 (da verificare sul testo) e avvio solo dopo la tabella del mandato M067.",
+      "pre_mortem": "La priorità ai più giovani sposta la dote dagli adulti senza diploma (il 35% degli adulti è al livello 1 o sotto in comprensione dei testi, PIAAC), che sono il bersaglio originario; oppure la dote viene spesa in corsi brevi senza esito occupazionale perché l'offerta regionale accreditata non è pronta nel 2027.",
+      "effetti_altri": [
+        {"area": "02", "segno": "-", "effetto": "Sovrapposizione con politiche attive, fondi interprofessionali e pilota 02-C10 sugli stessi giovani: senza regia unica il gruppo di confronto del pilota 02-C10 viene inquinato; va coordinato nel mandato M115."},
+        {"area": "02", "segno": "+", "effetto": "Formazione certificata per NEET e giovani disoccupati che i centri per l'impiego possono proporre dopo la chiusura di GOL."},
+        {"area": "08", "segno": "-", "effetto": "0,15 mld sul fondo di coesione saturo: dipende dalla riprogrammazione del mandato M067 e dall'assenso delle Regioni; la spesa europea finisce il 31/12/2029."},
+        {"area": "09", "segno": "-", "effetto": "Il conto richiede l'integrazione con l'app IO e gli archivi INPS: lavoro in più sugli stessi capitoli ICT già ridotti (mandato M063)."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "modificare",
+      "proposta": "05-C1",
+      "variante": "ESSENZIALE",
+      "motivazione": "Confermo la ESSENZIALE (0,13 mld a regime, circa 750 scuole del decile più fragile) e rinuncio alla PIENA che il motore e l'allerta indicano (+0,12 mld). La modifica riguarda la copertura. La quota nazionale (0,10 mld su RIALLOCAZIONE) dipende dalla riduzione di organico per il calo degli alunni (RA60), e l'esperto di finanza pubblica segnala che la legge di bilancio in votazione fermerebbe circa 7.000 tagli di personale scolastico (notizia di stampa, da verificare sul testo approvato). Chiedo quindi: nel 2027 si impegna solo la prima annualità (0,02 mld); la quota nazionale parte dopo la certificazione di RA60 sul testo approvato (mandato M022, 28 febbraio 2027); la quota europea paga solo personale a termine fino al 2029 e dopo la tabella M067. Dati: abbandono precoce all'8,2% in media ma 10,1% nel Mezzogiorno, 13,7% nelle Isole e 44,1% tra i giovani arrivati in Italia dopo i 16 anni; matematica alla primaria in calo di circa 3 punti (INVALSI 2026, confrontabilità da verificare nel mandato M086). Valori: Equità, Apprendimento e cultura, Rispetto e diversità.",
+      "pre_mortem": "RA60 risulta già compresa nei conti tendenziali o cancellata dalla legge di bilancio: la quota nazionale non parte e le squadre restano fatte di personale a termine pagato dai fondi europei fino al 2029, cioè la stessa discontinuità dei progetti PNRR che la misura voleva superare.",
+      "effetti_altri": [
+        {"area": "01", "segno": "-", "effetto": "RIALLOCAZIONE spende già 5,93 mld contro 3,42 di capienza: anche 0,10 mld vanno certificati voce per voce (mandati M012 e M022) e pesano sul carico della Ragioneria."},
+        {"area": "08", "segno": "-", "effetto": "0,03 mld sul fondo di coesione saturo, da riprogrammare con le Regioni (M067)."},
+        {"area": "02", "segno": "+", "effetto": "Meno abbandoni nei gruppi a rischio significa meno NEET nel medio periodo; nessun effetto misurabile nel 2027."},
+        {"area": "06", "segno": "+", "effetto": "Le squadre di prossimità intercettano prima il disagio psicologico degli adolescenti e lo indirizzano ai servizi territoriali, che però ricevono più domanda."}
+      ],
+      "scommessa": null
+    },
+    {
+      "azione": "modificare",
+      "proposta": "05-C3",
+      "variante": "ZERO",
+      "motivazione": "Resto alla ZERO (0 mld): la ESSENZIALE costa 1,50 mld a regime su spese fiscali e sussidi dannosi non certificati e non la chiedo. Ma la spesa in R&S è scesa all'1,37% del PIL nel 2025 contro la base di 1,41 (UE 2,26%) e dal 1° gennaio 2027 il PNRR non paga più i contratti di ricerca a tempo determinato. Chiedo che la ZERO comprenda espressamente il decreto ponte del mandato M007, dentro i fondi PRIN e FIS esistenti e senza spesa nuova, con tre elementi scritti: numero di contratti coperti, selezione per valutazione positiva, data di fine. Dichiaro lo stato del mandato: scade il 31 dicembre e il numero non è consegnato, perché il totale nazionale dei contratti PNRR in scadenza non è disponibile da fonte ufficiale; il DM MUR 193/2026 cofinanzierebbe 1.694 contratti in tenure track (da verificare sul testo del decreto). Entro il 31 dicembre consegno ciò che è riscontrabile sul decreto e sugli stanziamenti PRIN/FIS; chiedo che il mandato si chiuda solo con il numero, raccolto da atenei ed enti di ricerca, senza aprirne uno nuovo. Valori: Innovazione, Apprendimento e cultura, Responsabilità verso il futuro.",
+      "pre_mortem": "Il ponte dentro PRIN e FIS toglie risorse ai bandi competitivi per i progetti nuovi: si conservano alcune centinaia di posizioni ma si finanziano meno ricerche, e senza il sentiero pluriennale della ESSENZIALE i contratti scadono di nuovo tra due anni con la R&S ancora sotto l'1,4% del PIL.",
+      "effetti_altri": [
+        {"area": "01", "segno": "+", "effetto": "Nessun onere nuovo: la misura resta dentro stanziamenti esistenti e non tocca il tetto di spesa netta."},
+        {"area": "03", "segno": "-", "effetto": "Meno fondi PRIN/FIS liberi per progetti nuovi, compresi quelli su energia e ambiente, negli anni del ponte."},
+        {"area": "06", "segno": "-", "effetto": "Stesso effetto sulla ricerca biomedica finanziata dai bandi competitivi: meno progetti nuovi finché dura il ponte."},
+        {"area": "09", "segno": "+", "effetto": "Il censimento dei contratti in scadenza per ateneo ed ente diventa un dato pubblico riusabile nel registro di 09-C1."}
+      ],
+      "scommessa": null
+    }
+  ],
+  "rinunce": [
+    "Le varianti PIENE di 05-C4, 05-C2 e 05-C1 indicate dall'allerta sui giovani (1,27 mld permanenti in più): non le chiedo finché non ci sono coperture certificate (mandati M011, M012, M022, M066, M067).",
+    "I piloti che il motore mette nel programma ma il Consiglio non ha deciso, 05-C8 biblioteche (0,03 mld), 05-C9 zaino culturale (0,02) e 05-C10 rete per la ricerca applicata (0,05): poggiano tutti sul fondo di coesione saturo (2,00 su 2,00) e non li chiedo prima della tabella M067.",
+    "La ESSENZIALE di 05-C14 indicata dal motore (0,60 mld sul fondo delle spese fiscali): resto alla ZERO, cioè fascicolo pubblico per edificio, borse pagate in tempo e regole.",
+    "Se i fondi non bastano, 05-C6 AI a scuola scende per prima dalla ESSENZIALE (0,08 mld su RIORDINO_BONUS, fondo che spende 1,09 contro 0,31 di capienza) alla ZERO: restano curricolo, regole e garanzia della decisione umana chiesta dall'AI Act; si rinvia la formazione finanziata dei docenti.",
+    "Ogni salita di 05-C11 e 05-C12 oltre il PILOTA e di 05-C13 oltre la ZERO fino alla certificazione di RA60 (M022) e al disegno dei piloti (M086).",
+    "La ESSENZIALE di 05-C3 (1,50 mld): la ricerca resta alla ZERO con il solo ponte dentro i fondi esistenti, pur con la R&S in calo all'1,37% del PIL."
+  ],
+  "previsioni_contesto": [
+    {"indicatore": "disoccupazione_giovani", "condizione": ">", "soglia": 20.0, "periodo": "2026-11", "probabilita": 0.85},
+    {"indicatore": "neet", "condizione": ">", "soglia": 12.5, "periodo": "2026", "probabilita": 0.7},
+    {"indicatore": "inflazione", "condizione": ">", "soglia": 4.5, "periodo": "2026-12", "probabilita": 0.8}
+  ]
+}
