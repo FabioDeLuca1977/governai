@@ -13,7 +13,7 @@ import json
 import re
 import subprocess
 import sys
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 
 import numpy as np
@@ -719,6 +719,88 @@ def scenari_anno() -> dict:
     return d
 
 
+CDP_RFI = "https://www.rfi.it/content/dam/rfi/chi-siamo/contratto-con-lo-stato/aggiornamento_2026/CdP-I_Agg_%202025%20Articolato%20e%20tabelle_signed.pdf"
+ENTI_FERROVIE = [("rete ferroviaria", "RFI"), ("trenitalia", "Trenitalia"), ("ferrovienord", "Ferrovienord"), ("trenord", "Trenord"), ("volturno", "Ente Autonomo Volturno (Campania)"),
+                 ("ferservizi", "Ferservizi (Gruppo FS)"), ("infrarail", "Infrarail (Gruppo FS)"), ("grandi stazioni", "Grandi Stazioni Rail (Gruppo FS)"), ("cotral", "Cotral (Lazio)"),
+                 ("arst", "ARST (Sardegna)"), ("circumetnea", "Ferrovia Circumetnea (Sicilia)")]
+# nomi brevi dei lavori e delle opere del contratto MIT-RFI (pagine rilette a mano, vedi benchmark/fonti_imprese_ferroviario.md)
+LAVORI_BREVI = {"P255": "Firenze, fermata Circondaria", "0362A": "Nodo di Verona est (cifre del solo lavoro)",
+                "1940": "Nodo di Udine: nuovo posto di movimento Cargnacco, piani dei binari di Udine, raddoppio della linea di cintura"}
+OPERE_SCOPERTE = {"AV-AC Salerno - Reggio Calabria completamento": "Alta velocità Salerno-Reggio Calabria, completamento", "Roma-Pescara completamento": "Roma-Pescara, completamento",
+                  "Completamento raddoppio asse ferroviario Pontremolese - 2^ fase": "Linea Pontremolese (Parma-La Spezia), raddoppio 2ª fase",
+                  "Velocizzazione e potenziamento linea ferroviaria Adriatica 2^ fase": "Linea Adriatica, 2ª fase", "Nuova linea Passo Corese-Rieti": "Nuova linea Passo Corese-Rieti",
+                  "Linea AV/AC Verona-Padova 3° lotto funzionale: Tratta Vicenza-Padova": "Alta velocità Vicenza-Padova",
+                  "Cintura di Torino e connessione al collegamento Torino- Lione completamento": "Cintura di Torino e collegamento alla Torino-Lione, completamento",
+                  "Completamento raddoppio Genova-Ventimiglia: tratta Andora-Finale Ligure": "Genova-Ventimiglia, raddoppio Andora-Finale Ligure"}
+
+
+def ferrovie() -> dict:
+    """Pagina «Lavorare con le ferrovie»: testi da temi/ferrovie.yaml, numeri da dati/serie/04l_*.csv (script 04l_ferroviario_imprese.py)."""
+    t, s = RADICE / "temi" / "ferrovie.yaml", RADICE / "dati" / "serie"
+    if not t.exists() or not (s / "04l_gare_ferroviarie_aperte.csv").exists():
+        return {}
+    S = lambda n: pd.read_csv(s / f"04l_{n}.csv", dtype={"codice": str})
+    it = lambda v, dec=0: f"{v:,.{dec}f}".replace(",", "@").replace(".", ",").replace("@", ".")
+    mesi = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+    giorno = lambda x: (lambda d: f"{d.day} {mesi[d.month - 1]} {d.year}")(date.fromisoformat(str(x)[:10]))
+    euro = lambda v: "non indicato" if pd.isna(v) else f"{it(v / 1e6, 1)} milioni".replace(",0 ", " ") if v >= 1e6 else f"{it(round(v, -3))} euro"
+    g, pros, opere, ass, pn = S("gare_ferroviarie_aperte"), S("contratto_rfi_prossime"), S("contratto_rfi_opere"), S("opere_gia_assegnate"), S("pnrr_ferrovie")
+    reg = pd.read_csv(s / "_registro_04l.csv")
+    data = str(reg.loc[reg.nome == "04l_gare_ferroviarie_aperte", "scaricato"].iloc[0])[:10]
+    d = yaml.safe_load(leggi(t))
+
+    gare = []
+    for r in g.sort_values("scadenza").itertuples():
+        note = []
+        if r.su_invito == "sì":
+            note.append("Entro questa data si chiede di partecipare: l'offerta viene dopo, su invito.")
+        if r.scadenze_lotti > 1:
+            note.append("Più lotti con scadenze diverse: questa è la prima.")
+        if (date.fromisoformat(r.scadenza) - date.fromisoformat(r.pubblicato)).days > 180:
+            note.append(f"Avviso pubblicato il {giorno(r.pubblicato)}: scadenza insolita, da controllare.")
+        if re.search(r"accordo quadro|\bAQ\b", r.oggetto, re.I):
+            note.append("Accordo quadro: l'importo è un tetto, non un ordine sicuro.")
+        oggetto = r.oggetto if len(r.oggetto) <= 190 else r.oggetto[:190].rsplit(" ", 1)[0] + "…"
+        gare.append({"scadenza": r.scadenza, "ente": next((n for k, n in ENTI_FERROVIE if k in r.ente.lower()), r.ente), "categoria": r.categoria,
+                     "tipo": r.tipo_acquisto if isinstance(r.tipo_acquisto, str) else r.categoria, "oggetto": oggetto, "link": r.link, "importo": euro(r.importo_stimato), "note": note})
+
+    def parte(r):
+        if r.codice == "P142":
+            return "Porto di Ravenna, 1ª fase" if "1^" in r.parte else "Porto di Ravenna, 2ª fase"
+        return LAVORI_BREVI.get(r.codice, re.sub(r"(\w)- ", r"\1-", r.parte).replace("AV Salerno-Reggio Calabria: ", "Alta velocità Salerno-Reggio Calabria, "))
+
+    pros.loc[pros.codice == "0362A", ["costo", "assegnati"]] = [550.0, 379.96]   # Verona est: cifre del singolo lavoro, contratto p. 82
+    attesa = [[parte(r), it(r.costo), it(r.assegnati), int(r.pagina)] for r in pros[pros.stato == "ITER"].sort_values("assegnati", ascending=False).itertuples()]
+    in_gara = []
+    for r in pros[pros.stato == "AN"].itertuples():
+        x = ass[ass.codice == r.codice]
+        if len(x):
+            x = x.iloc[0]
+            g_ = giorno(x.pubblicato)
+            esito = f"**Già assegnata**: {euro(x.valore_assegnato)}. [{'Esito dell' + chr(39) if g_.split()[0] in ('8', '11') else 'Esito del '}{g_}]({x.link})"
+        elif r.codice == "P239":
+            esito = "**Da verificare.** Su TED c'è l'esito di un lotto, [maggio 2025](https://ted.europa.eu/it/notice/-/detail/295931-2025). Il resto non lo abbiamo trovato."
+        else:
+            esito = "**Da verificare.** Su TED non abbiamo trovato né la gara né l'esito."
+        in_gara.append({"lavoro": parte(r), "pagina": int(r.pagina), "esito": esito})
+    senza = opere.set_index("opera").loc[list(OPERE_SCOPERTE)].reset_index().sort_values("costo", ascending=False)
+
+    it_ = pn[pn.gruppo == "Stato Fase Iter di Progetto"].set_index("voce")
+    val = pn[pn.gruppo == "Esito Ultima Validazione"].set_index("voce")
+    man = d["manovra"]
+    v = {"data": giorno(data), "gare": len(g), "fine_gennaio": int((g.scadenza <= f"{data[:4]}-01-31").sum() if data[5:7] == "01" else (g.scadenza <= f"{int(data[:4]) + 1}-01-31").sum()),
+         "costo": it(opere.costo.sum() / 1000), "assegnati": it(opere.assegnati.sum() / 1000), "in_gara": len(in_gara), "gia_assegnate": len(ass),
+         "manovra_totale": it(sum(x[1] + x[2] for x in man) / 1000, 1), "manovra_manut": it(sum(x[1] + x[2] for x in man[:2])),
+         "attesa": len(attesa), "senza_max": it((senza.assegnati / senza.costo).max() * 100), "cdp": CDP_RFI,
+         "qual": "https://www.rfi.it/it/fornitori-e-gare/qualificazione-operatori-economici",
+         "pnrr_progetti": int(it_.progetti.sum()), "pnrr_mld": it(it_.pnrr_mln.sum() / 1000, 1), "pnrr_conclusi": int(it_.progetti["Progetto con iter concluso"]),
+         "pnrr_nonval": int(val.progetti["Non validato"]), "pnrr_nonval_mld": it(val.pnrr_mln["Non validato"] / 1000, 1)}
+    testi = {k: x.format(**v) for k, x in d.items() if isinstance(x, str)}
+    return {**testi, "aggiornati": data, "cdp": CDP_RFI, "gare": gare, "attesa": attesa, "in_gara": in_gara,
+            "senza": [[OPERE_SCOPERTE[r.opera], it(r.costo), it(r.assegnati), int(r.pagina)] for r in senza.itertuples()],
+            "manovra": [[x[0], it(x[1]), it(x[2])] for x in man] + [["Totale", it(sum(x[1] for x in man)), it(sum(x[2] for x in man))]]}
+
+
 FASCE_COMUNI = [(1000, "fino a 1.000 abitanti"), (3000, "da 1.000 a 3.000 abitanti"), (5000, "da 3.000 a 5.000 abitanti"), (10000, "da 5.000 a 10.000 abitanti"),
                 (20000, "da 10.000 a 20.000 abitanti"), (60000, "da 20.000 a 60.000 abitanti"), (250000, "da 60.000 a 250.000 abitanti"), (10**9, "con più di 250.000 abitanti")]
 
@@ -1107,6 +1189,7 @@ def main() -> int:
         "infrastrutture": infrastrutture(),
         "pnrr": pnrr(),
         "scenari_anno": scenari_anno(),
+        "ferrovie": ferrovie(),
         "trappole": [{k: t.get(k) for k in ("id", "titolo", "domanda", "rischio", "controllo", "dove")}
                      for t in trappole.leggi_regole()["trappole"]],
         "governi": governi(),

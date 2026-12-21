@@ -1,0 +1,17 @@
+pagina,codice,parte,fase_finanziata,stato,tabella,opera,costo,assegnati,priorita,resto
+51,P101,Elettrificazione linea Empoli-Siena,RE,ITER,A,Potenziamento linea Empoli-Siena,353.71,353.71,0.0,0.0
+55,P216,Fermate Dora e Zappata,RE,AN,A,Completamento fermate SFM Torino,185.62,183.97,1.65,0.0
+56,P251,Collegamento porto di Augusta,RE,AN,A,Collegamento porto di Augusta,104.57,104.57,0.0,0.0
+63,P239,Tecnologie per la velocizzazione tratte prioritarie Orte-Falconara,RE,AN,A,Velocizzazione tratte Orte-Falconara,36.0,36.0,0.0,0.0
+66,P210A,Velocizzazione Terni-Rieti e adeguamento massa assiale Rieti- L'Aquila,RE,ITER,A,Potenziamento della linea Terni – Rieti – L’Aquila-Sulmona,236.98,64.53,9.31,163.14
+67,P248,Raddoppio Decimomannu-Villamassargia Lotto 2 Villa Speciosa- Polveriera,RE,AN,A,Raddoppio Decimomannu-Villamassargia,949.0,137.0,0.0,812.0
+68,0258_A,Chiusura anello di Roma lotto 1B Vigna Clara - Tor di Quinto,RE,ITER,A,Chiusura anello ferroviario di Roma,1245.79,117.78,266.04,861.97
+69,P142,"Porto di Ravenna 1^ fase: Soppressione P.L. via Canale Molinetto, adeguamento cavalcavia Teodorico, prolungamento del sottopassaggio pedonale di stazione e adeguamento collegamento esistente dorsale sinistra Candiano",RE,ITER,A,Porto di Ravenna,137.9,86.4,4.2,47.3
+69,P142,Porto di Ravenna 2^ fase: Potenziamento collegamenti esistenti dorsali sinistra e destra Candiano,RE,ITER,A,Porto di Ravenna,137.9,86.4,4.2,47.3
+70,0276A,Raddoppio Parma-Vicofertile,RE,ITER,A,Completamento raddoppio asse ferroviario Pontremolese - 1^ fase,508.0,359.91,148.09,0.0
+71,0297B,Nuova stazione Osimo,RE,ITER,A,Nodo di Falconara completamento,123.29,7.6,115.69,0.0
+71,1940,"Nuovo PM Cargnacco, PRG di Udine Centrale, PRG Udine C.le, PRG/ACC Udine Bivi (ex Udine Parco), raddoppio della linea di cintura tra PM VAT, bretella tra linea Gorizia e linea per Cervignano",RE,ITER,A,Nodo di Udine,340.48,180.13,0.0,160.35
+71,I107A,AV Salerno-Reggio Calabria: Lotti 1b+1c Romagnano - Praia,RE,ITER,A,AV-AC Salerno - Reggio Calabria,17486.68,12116.57,1016.24,4353.88
+71,I107A,AV Salerno-Reggio Calabria: Raddoppio Galleria Santomarco,RE,AN,A,AV-AC Salerno - Reggio Calabria,17486.68,12116.57,1016.24,4353.88
+75,P255,Fermata Circondaria,RE,ITER,A,Accessibilità alla nuova stazione AV di Belfiore,135.0,47.1,14.8,73.1
+82,0362A,Nodo di Verona est,RE,ITER,B,Linea AV/AC Verona-Padova 1° lotto funzionale: Tratta Verona-bivio Vicenza,3857.86,3687.82,170.04,0.0

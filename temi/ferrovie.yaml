@@ -1,0 +1,65 @@
+# Pagina «Lavorare con le ferrovie» (#/dati/ferrovie), per chi ha un'impresa.
+# Numeri da dati/serie/04l_*.csv (script dati/script/04l_ferroviario_imprese.py); verifica delle fonti in benchmark/fonti_imprese_ferroviario.md.
+# I segnaposto tra graffe ({gare}, {cdp}, ...) li riempie sistema/esporta_web.py; {cdp} è l'indirizzo del contratto MIT-RFI.
+intro: "Gare aperte, opere con i soldi e opere senza. Per chi ha un'impresa e vuole capire dove si muove il lavoro."
+breve: |
+  - **Il {data} c'erano {gare} gare aperte.** {fine_gennaio} scadono entro gennaio. Molte sono per ricambi e manutenzione, non solo per cantieri.
+  - **RFI, che gestisce i binari, affida lavori anche su invito.** Chi non è già qualificato non viene chiamato.
+  - **I soldi ci sono per meno della metà.** Il contratto tra Stato e RFI vale {costo} miliardi: ne sono assegnati {assegnati}.
+  - **Il contratto invecchia in fretta.** Delle {in_gara} opere che dà «in gara», almeno {gia_assegnate} sono già assegnate.
+  - **La manovra 2027 prevede {manovra_totale} miliardi in due anni.** Ma non è ancora legge.
+avviso: "Non è una consulenza. Vale solo l'avviso ufficiale: controllalo sempre prima di decidere."
+aperte: "Dalla gazzetta europea degli appalti (TED), dati del {data}. Gli importi sono stime di chi compra, senza IVA. Il link porta all'avviso ufficiale."
+aperte_nota: "Mancano le gare piccole, sotto le soglie europee, e quelle su invito. Abbiamo tolto i doppioni: se una gara è stata corretta, resta solo l'ultimo avviso. Le gare già scadute non vengono mostrate."
+invito: |
+  RFI può invitare solo imprese già qualificate, senza pubblicare prima il bando ([RFI, qualificazione]({qual}.html)). Vengono invitate tutte quelle qualificate nel giorno in cui parte la richiesta di offerta, se hanno i requisiti ([RFI, come qualificarsi]({qual}/Come-qualificarsi-e-abiltitarsi.html)). **Quando la gara parte, qualificarsi è tardi.**
+
+  ### Che cosa serve
+
+  - **Scegliere il settore.** Ci sono 12 elenchi per i [lavori]({qual}/lavori.html), 4 per i [servizi]({qual}/servizi.html) e 1 per le [forniture]({qual}/forniture.html). Per esempio: binari, impianti elettrici, segnalamento, opere civili, gallerie.
+  - **Pagare la pratica.** Di solito 2.000 euro più IVA la prima volta. Per i servizi di ingegneria 1.000, per i collaudatori 300.
+  - **Avere il rating di sostenibilità del Gruppo FS.** È obbligatorio per entrare e per restare. Il termine per chi era già iscritto era il 31 ottobre 2026: chi non lo ha rischia la sospensione. Ne sono esclusi alcuni liberi professionisti e studi associati. ([RFI, avviso del 26 giugno 2026]({qual}.html))
+  - **Dimostrare** conti solidi, capacità tecnica, qualità e sicurezza sul lavoro.
+
+  Le gare su invito di RFI sono sul [sito delle gare di RFI](https://www.gare.rfi.it/). Non copiamo l'elenco perché i diritti sono riservati.
+opere: "RFI può avviare una gara di lavori **solo se l'opera è pagata per intero** ([contratto, p. 41]({cdp}#page=41)). Per questo conta sapere quali opere hanno i soldi. La fonte è il contratto tra Ministero e RFI, aggiornamento 2025. L'avanzamento dei lavori è di giugno 2025."
+attesa_testo: "Sono {attesa} lavori che potrebbero andare in gara dopo le autorizzazioni. Salvo dove è scritto, i numeri sono dell'opera intera, non del singolo lavoro. Se i soldi assegnati sono molti meno del costo, il resto è ancora da trovare."
+in_gara_testo: "Abbiamo cercato queste opere su TED. Dove la gara è finita, per un'altra impresa resta la strada del subappalto o delle forniture a chi ha vinto."
+senza_testo: "Sono nel contratto, ma i fondi assegnati coprono al massimo il {senza_max}% del costo. Finché il resto non arriva, la gara per i lavori non può partire."
+senza_nota: "Abbiamo scelto otto linee grandi tra quelle più scoperte. Non è l'elenco completo."
+manovra_avviso: "**Non è ancora legge.** Il {data} la Camera la dava ancora all'esame della commissione Bilancio ([Camera, A.C. 3174-bis](https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis)). Le cifre sono quelle del testo del Governo e possono cambiare."
+# cifre trascritte dal disegno di legge di bilancio 2027 (A.C. 3174, art. 77 e relazione), in milioni
+manovra:
+  - ["Manutenzione straordinaria della rete", 600, 970]
+  - ["Sicurezza e tecnologia", 810, 640]
+  - ["Terzo valico dei Giovi, variante", 900, 700]
+  - ["Accesso al Brennero, circonvallazione di Trento", 300, 200]
+  - ["Napoli-Bari, raddoppi", 100, 70]
+  - ["Messina-Catania, tratta Giampilieri-Fiumefreddo", 80, 60]
+manovra_dopo: "Per un'impresa contano due cose. Manutenzione, sicurezza e tecnologia ricevono {manovra_manut} milioni, più della metà. E un decreto del Ministero dell'economia potrà spostare i soldi da un'opera ferroviaria all'altra. (Disegno di legge A.C. 3174, art. 77 e relazione)"
+pnrr: |
+  I dati sono **fermi al 13 giugno 2026**, prima della chiusura del Piano. Raccontano com'era, non com'è finita. ([Italia Domani, dati aperti, CC BY 4.0](https://www.italiadomani.gov.it/content/sogei-ng/it/it/catalogo-open-data.html))
+
+  - **{pnrr_progetti} progetti per {pnrr_mld} miliardi di PNRR.** A giugno solo {pnrr_conclusi} risultavano conclusi.
+  - **Poche occasioni nuove.** Su 2.893 righe di gara, 2.030 erano ordini dentro accordi già assegnati.
+  - **Dati da prendere con cautela.** {pnrr_nonval} progetti su {pnrr_progetti}, per {pnrr_nonval_mld} miliardi, risultavano «non validati» all'ultimo controllo.
+
+  Il quadro generale è nella pagina [PNRR](#/dati/pnrr).
+rischi: |
+  - **Paga soprattutto lo Stato.** Dei {assegnati} miliardi assegnati nel contratto, circa 90 vengono dal Ministero dell'economia. ([contratto, p. 41]({cdp}#page=41))
+  - **Se i prezzi salgono, le gare possono slittare.** Senza soldi in più per i rincari, RFI non può avviare nemmeno le gare delle opere già finanziate. ([contratto, p. 41]({cdp}#page=41))
+  - **Le autorizzazioni.** Finché mancano, la gara dei lavori non parte.
+  - **I soldi si possono spostare.** Lo prevede la manovra in discussione.
+consigli: |
+  Sono consigli nostri, non regole.
+
+  1. **Guarda le gare aperte** del tuo settore e le scadenze.
+  2. **Qualificati adesso**, se lavori su binari, impianti o opere civili.
+  3. **Segui le opere con i soldi**, non quelle solo annunciate.
+  4. **Se sei piccolo**, guarda gli esiti: chi ha vinto può aver bisogno di fornitori e subappalti.
+manca: |
+  - Quante gare su invito di RFI sono aperte oggi: il portale degli acquisti chiede l'accesso.
+  - Se altre opere sono andate avanti dopo giugno 2025: abbiamo cercato su TED, ma qualche gara può avere un altro nome.
+  - Le gare sotto le soglie europee e quelle di altre ferrovie regionali che non abbiamo controllato.
+  - Come è finito il PNRR ferroviario dopo giugno 2026.
+  - Le gare non si aggiornano ancora da sole: l'elenco è quello del {data}.

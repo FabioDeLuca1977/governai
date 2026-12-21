@@ -139,6 +139,7 @@
       if (b === "voti") return ["dati/serie/12_voti_camera.csv", "dati/serie/12_voti_camera_gruppi.csv", "dati/serie/12_voti_camera_tipi.csv", "dati/serie/12_voti_camera_buchi.csv"];
       if (b === "comune") return ["temi/comuni_regola.md", "temi/comuni.yaml", "dati/serie/15_comuni.csv"];
       if (b === "scenari") return ["temi/scenari.yaml", "dati/script/04m_scenari_2027.py", "dati/serie/04m_scenari_2027.csv", "dati/serie/04m_scenari_cifre.csv"];
+      if (b === "ferrovie") return ["temi/ferrovie.yaml", "dati/script/04l_ferroviario_imprese.py", ...["gare_ferroviarie_aperte", "contratto_rfi_opere", "contratto_rfi_prossime", "opere_gia_assegnate", "pnrr_ferrovie"].map((n) => `dati/serie/04l_${n}.csv`)];
       if (b === "pnrr") return ["temi/pnrr.yaml", "dati/script/04j_pnrr.py", "dati/serie/04j_pnrr_cifre.csv", "dati/serie/04j_crescita_dal_2019.csv", "dati/serie/07_disposition_time_pnrr.csv"];
       if (b === "infrastrutture") return ["temi/infrastrutture.yaml", "dati/script/04i_infrastrutture_settori.py", ...["opere_settori", "opere_avanzamento", "confronto_europeo", "cifre_trascritte"].map((n) => `dati/serie/04i_${n}.csv`), "dati/serie/04h_puntualita_rfi.csv", "dati/serie/04k_corrente_interrotta_2024.csv", "dati/serie/09f_opere_tempi.csv", "dati/serie/09f_opere_costi_varianti.csv"];
       if (b === "mantenute") return ["temi/mantenute_regola.md", "temi/mantenute_esiti.yaml", "temi/mantenute_approfondimenti.yaml", "dati/serie/14_indicatori.csv", "dati/serie/14_gas_concessioni.csv", "dati/serie/14_gas_riepilogo.csv", "temi/mantenute_precedenti_regola.md", "temi/mantenute_precedenti_scelte.yaml", "temi/mantenute_precedenti_esiti.yaml", "temi/mantenute_precedenti_sito.yaml", "dati/script/16_discorsi_fiducia.py"];
@@ -1954,6 +1955,61 @@
       <p class="nota">Dati raccolti il ${dataBreve(I.aggiornati)}. <a href="#/dati/pnrr">Vedi anche: il PNRR e i conti dello Stato</a>.</p>`;
   }
 
+  // ---------- Lavorare con le ferrovie (testi in temi/ferrovie.yaml, numeri da dati/serie/04l_*.csv) ----------
+  function ferrovieVista() {
+    const I = D.ferrovie || {};
+    if (!I.gare) return `${schedeDati("ferrovie")}${vuoto("Pagina sulle ferrovie non ancora disponibile.")}`;
+    const t = (x) => pmLink(md(x));
+    const tab = (id, nome, teste, righe) => `<div class="tabella-box"><table class="tabella a-card"${id ? ` id="${id}"` : ""}><caption class="vh">${esc(nome)}</caption><thead><tr>${teste.map((x) => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${righe.join("")}</tbody></table></div>`;
+    const riga = (teste, v, attr = "") => `<tr${attr}>${v.map((x, i) => `<td data-etichetta="${esc(teste[i])}"><div>${x}</div></td>`).join("")}</tr>`; // un solo blocco per cella: sul telefono la cella è flessibile
+    const cdp = (p, testo) => `<a href="${esc(I.cdp)}#page=${p}" target="_blank" rel="noopener">${esc(testo || `contratto, p. ${p}`)}</a>`;
+    const TG = ["Scadenza", "Chi compra", "Che cosa", "Importo stimato"];
+    const gare = I.gare.map((g) => riga(TG, [`<strong>${dataBreve(g.scadenza)}</strong>`, esc(g.ente), `<strong>${esc(g.tipo)}</strong><br><a href="${esc(g.link)}" target="_blank" rel="noopener">${esc(g.oggetto)}</a>${g.note.map((n) => `<br><span class="nota">${esc(n)}</span>`).join("")}`, esc(g.importo)], ` data-cat="${esc(g.categoria)}" data-scad="${esc(g.scadenza)}"`));
+    const cat = [...new Set(I.gare.map((g) => g.categoria))];
+    const TA = ["Lavoro", "Costo", "Soldi già assegnati", "Fonte"], TS = ["Opera", "Costo", "Assegnati", "Fonte"], TI = ["Lavoro", "Com'è andata"], TM = ["Per che cosa", "2027", "2028"];
+    return `${schedeDati("ferrovie")}
+      <p class="risposta">${esc(I.intro)}</p>
+      <section class="blocco if-testo"><h2>In breve</h2>${t(I.breve)}</section>
+      <div class="avviso"><div class="avviso-titolo">${icona("info")}Non è una consulenza</div><p>${esc(I.avviso)}</p></div>
+      <section class="blocco"><h2>Gare aperte</h2>${t(I.aperte)}
+        <div class="filtri-barra"><label class="campo largo">Cerca una parola<input type="search" id="fe-cerca" placeholder="es. rotaie, pulizia, Sicilia"></label>
+          <label class="campo">Tipo<select id="fe-tipo"><option value="">Tutti</option>${cat.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join("")}</select></label></div>
+        <p class="nota" id="fe-conto" role="status"></p>
+        ${tab("fe-gare", "Gare ferroviarie aperte", TG, gare)}
+        <p class="nota">${esc(I.aperte_nota)}</p></section>
+      <section class="blocco if-testo"><h2>Gare su invito: prima bisogna qualificarsi</h2>${t(I.invito)}</section>
+      <section class="blocco if-testo"><h2>Le opere: quali hanno i soldi</h2>${t(I.opere)}
+        <h3>In attesa di autorizzazione</h3>${t(I.attesa_testo)}
+        ${tab("", "Lavori in attesa di autorizzazione", TA, I.attesa.map(([l, c, a, p]) => riga(TA, [esc(l), `${c} milioni`, `${a} milioni`, cdp(p, `p. ${p}`)])))}
+        <h3>«In gara» secondo il contratto. Ma oggi?</h3>${t(I.in_gara_testo)}
+        ${tab("", "Opere date in gara dal contratto", TI, I.in_gara.map((x) => riga(TI, [`${esc(x.lavoro)}<br><span class="nota">${cdp(x.pagina)}</span>`, pmLink(md(x.esito))])))}
+        <h3>Grandi opere quasi senza soldi</h3>${t(I.senza_testo)}
+        ${tab("", "Opere quasi senza finanziamento", TS, I.senza.map(([o, c, a, p]) => riga(TS, [esc(o), `${c} milioni`, `${a} milioni`, cdp(p, `p. ${p}`)])))}
+        <p class="nota">${esc(I.senza_nota)}</p></section>
+      <section class="blocco if-testo"><h2>Che cosa cambia con la manovra 2027</h2><div class="avviso">${t(I.manovra_avviso)}</div>
+        ${tab("", "Soldi per le ferrovie nella manovra 2027", TM, I.manovra.map(([c, a, b], i) => riga(TM, i === I.manovra.length - 1 ? [`<strong>${esc(c)}</strong>`, `<strong>${a} milioni</strong>`, `<strong>${b} milioni</strong>`] : [esc(c), `${a} milioni`, `${b} milioni`])))}
+        ${t(I.manovra_dopo)}</section>
+      <section class="blocco if-testo"><h2>Com'è andato il PNRR sui binari</h2>${t(I.pnrr)}</section>
+      <section class="blocco if-testo"><h2>Chi paga e che cosa può fermare i lavori</h2>${t(I.rischi)}</section>
+      <section class="card blocco if-testo"><h2>Da dove partire</h2>${t(I.consigli)}</section>
+      <section class="blocco if-testo"><h2>Che cosa non sappiamo</h2>${t(I.manca)}</section>
+      <p class="nota">Dati raccolti il ${dataBreve(I.aggiornati)}. <a href="#/dati/infrastrutture">Vedi anche: le infrastrutture, settore per settore</a>.</p>`;
+  }
+  function montaFerrovie() {
+    const d = new Date(), oggi = [d.getFullYear(), String(d.getMonth() + 1).padStart(2, "0"), String(d.getDate()).padStart(2, "0")].join("-");
+    const tutte = $$("#fe-gare tbody tr"), vive = tutte.filter((r) => r.dataset.scad >= oggi), scadute = tutte.length - vive.length;
+    tutte.forEach((r) => { if (r.dataset.scad < oggi) r.hidden = true; });
+    const piano = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const filtra = () => {
+      const p = piano($("#fe-cerca").value).split(/\s+/).filter(Boolean), c = $("#fe-tipo").value;
+      let n = 0;
+      vive.forEach((r) => { const ok = (!c || r.dataset.cat === c) && p.every((w) => piano(r.textContent).includes(w)); r.hidden = !ok; n += ok; });
+      $("#fe-conto").textContent = `${n === 1 ? "1 gara" : `${n} gare`}${scadute ? `. Tolte ${scadute} già scadute.` : "."}${n ? "" : " Prova con un'altra parola."}`;
+    };
+    ["#fe-cerca", "#fe-tipo"].forEach((s) => $(s).addEventListener("input", filtra));
+    filtra();
+  }
+
   // ---------- Il tuo Comune (docs/comuni.json, scaricato solo qui; testi in temi/comuni.yaml, regola in temi/comuni_regola.md) ----------
   let CM = null;
   const cmPiano = (s) => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -2853,7 +2909,7 @@
   const GRUPPI_DATI = [
     ["Oggi", [["indicatori", "Indicatori", "#/dati", () => (D.indicatori || []).length], ["allerte", "Allerte", "#/dati/allerte", () => ALLERTE.length], ["obiettivi", "Obiettivi e risultati", "#/dati/obiettivi", () => (D.obiettivi || []).length], ["scenari", "Scenari 2027", "#/dati/scenari"], ["diario", "Diario quotidiano", "#/dati/diario"]]],
     ["Governi e promesse", [["mantenute", "Promesse mantenute?", "#/dati/mantenute"], ["promesse", "Promesse e voti", "#/dati/promesse"], ["governi", "Governi a confronto", "#/dati/governi"], ["verifica", "Verifica un confronto", "#/dati/verifica"], ["voti", "Voti alla Camera", "#/dati/voti"], ["storia", "50 anni di scelte", "#/dati/storia"]]],
-    ["Temi e luoghi", [["comune", "Il tuo Comune", "#/dati/comune"], ["infrastrutture", "Infrastrutture", "#/dati/infrastrutture"], ["pnrr", "PNRR", "#/dati/pnrr"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"]]],
+    ["Temi e luoghi", [["comune", "Il tuo Comune", "#/dati/comune"], ["infrastrutture", "Infrastrutture", "#/dati/infrastrutture"], ["pnrr", "PNRR", "#/dati/pnrr"], ["ferrovie", "Ferrovie per le imprese", "#/dati/ferrovie"], ["sicurezza", "Reati e sicurezza", "#/dati/sicurezza"]]],
     ["Fonti", [["fonti", "Stato delle fonti", "#/dati/fonti", () => ((D.fonti || {}).serie || []).length], ["controllo", "Doppio controllo", "#/dati/controllo"]]],
   ];
   const schedeDati = (k) => {
@@ -3793,6 +3849,7 @@
       else if (b === "comune") { html = comuneVista(); titolo = "Il tuo Comune"; }
       else if (b === "scenari") { html = scenariVista(); titolo = "Scenari 2027"; }
       else if (b === "pnrr") { html = pnrrVista(); titolo = "PNRR"; }
+      else if (b === "ferrovie") { html = ferrovieVista(); titolo = "Lavorare con le ferrovie"; }
       else if (b === "infrastrutture") { html = infrastruttureVista(); titolo = "Infrastrutture"; }
       else if (b === "mantenute") { html = mantenuteVista(); titolo = "Promesse mantenute?"; }
       else if (b === "promesse") { html = promesseVista(params); titolo = "Promesse e voti"; }
@@ -3844,6 +3901,7 @@
     if ($("#pv-lista")) montaPV();
     if ($("#tx-citta")) $("#tx-citta").addEventListener("change", (e) => { location.hash = txLink({ c: e.target.value }); });
     if ($("#cm")) comuneAvvia(params);
+    if ($("#fe-gare")) montaFerrovie();
     document.querySelectorAll("[data-pm]").forEach((b) => b.addEventListener("click", () => { const v = $("#pm-" + b.dataset.pm), h = v.querySelector("h3"); h.tabIndex = -1; v.scrollIntoView({ block: "start" }); h.focus({ preventScroll: true }); }));
     if ($("#pv-tema")) $("#pv-tema").addEventListener("change", (e) => { location.hash = "#/dati/promesse" + (e.target.value ? "?tema=" + e.target.value : ""); });
     if ($("#gv-sel")) $("#gv-sel").addEventListener("change", (e) => { const q = new URLSearchParams(location.hash.split("?")[1] || ""); q.set("g", e.target.value); location.hash = "#/dati/governi?" + q.toString(); });
