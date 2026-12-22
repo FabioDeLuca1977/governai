@@ -2,7 +2,7 @@
 
 *Aggiornato al 22/12/2026. Atti pubblicati nella Gazzetta ufficiale dell'UE, serie L, dal 22/11/2026; fonte: CELLAR (Ufficio delle pubblicazioni dell'UE). Generato da `europa/scarica_ue.py`: non modificare a mano.*
 
-In 30 giorni l'UE ha pubblicato **346 atti** nella serie L: 225 con impatto *informativo*, 109 con impatto *obbligo*, 10 con impatto *opportunità*, 2 con impatto *vincolo di bilancio*.
+In 30 giorni l'UE ha pubblicato **349 atti** nella serie L: 228 con impatto *informativo*, 109 con impatto *obbligo*, 10 con impatto *opportunità*, 2 con impatto *vincolo di bilancio*.
 
 Come leggere questa pagina:
 - **obbligo**: una direttiva da recepire con una legge o un decreto, oppure un regolamento o una decisione che si applica direttamente;
@@ -27,9 +27,9 @@ Elenco completo con stato e priorità in `europa/scadenze.csv`.
 
 ## 01 — Economia e imprese
 
-95 atti: 11 di rilevanza alta, 30 media, 54 bassa.
+96 atti: 11 di rilevanza alta, 30 media, 55 bassa.
 
-- **Direttiva 2026/2824** (16/12/2026, GU L del 22/12/2026) — Che modifica le direttive 2014/65/UE e (UE) 2022/2557 per quanto riguarda l’estensione alle piccole imprese a media capitalizzazione di determinate misure di attenuazione disponibili per le piccole e medie imprese ai fini della … · impatto: *obbligo*; proposte collegate: 01-P4, 08-P2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2824)
+- **Direttiva 2026/2824** (16/12/2026, GU L del 22/12/2026) — Che modifica le direttive 2014/65/UE e (UE) 2022/2557 per quanto riguarda l’estensione alle piccole imprese a media capitalizzazione di determinate misure di attenuazione disponibili per le piccole e medie imprese ai fini della … · impatto: *obbligo*; recepimento entro il **12/04/2028**; proposte collegate: 01-P4, 08-P2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2824)
 - **Regolamento 2026/2825** (16/12/2026, GU L del 18/12/2026) — Che modifica il regolamento (UE) 2024/1787, sulla riduzione delle emissioni di metano nel settore dell’energia per quanto riguarda il rinvio di determinati obblighi (Testo rilevante ai fini del SEE) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2825)
 - **Regolamento 2026/2704** (25/11/2026, GU L del 10/12/2026) — Che modifica i regolamenti (CE) n. 261/2004, (CE) n. 1107/2006, (UE) n. 1177/2010, (UE) n. 181/2011 e (UE) 2021/782 per quanto riguarda l’applicazione dei diritti dei passeggeri nell’Unione (Testo rilevante ai fini del SEE) · impatto: *obbligo*; proposte collegate: 02-C5, 04-P3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2704)
 - **Regolamento 2026/2697** (25/11/2026, GU L del 10/12/2026) — Relativo a un’interfaccia pubblica, connessa al sistema di informazione del mercato interno, per le dichiarazioni di distacco dei lavoratori e recante modifica del regolamento (UE) n. 1024/2012 · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2697)
@@ -76,7 +76,7 @@ Rilevanza media:
 
 ## 03 — Ambiente, energia e agricoltura
 
-142 atti: 10 di rilevanza alta, 45 media, 87 bassa.
+144 atti: 10 di rilevanza alta, 45 media, 89 bassa.
 
 - **Decisione 2026/2645** (16/12/2026, GU L del 21/12/2026) — Che modifica la decisione (UE) 2015/1814 per quanto riguarda l’invalidamento delle quote presenti nella riserva stabilizzatrice del mercato (Testo rilevante ai fini del SEE) · impatto: *obbligo*; proposte collegate: 03-P4 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2645)
 - **Regolamento 2026/2825** (16/12/2026, GU L del 18/12/2026) — Che modifica il regolamento (UE) 2024/1787, sulla riduzione delle emissioni di metano nel settore dell’energia per quanto riguarda il rinvio di determinati obblighi (Testo rilevante ai fini del SEE) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2825)
@@ -106,8 +106,9 @@ Rilevanza media:
 
 ## 04 — Infrastrutture e territori
 
-64 atti: 6 di rilevanza alta, 13 media, 45 bassa.
+66 atti: 7 di rilevanza alta, 13 media, 46 bassa.
 
+- **Direttiva 2026/2824** (16/12/2026, GU L del 22/12/2026) — Che modifica le direttive 2014/65/UE e (UE) 2022/2557 per quanto riguarda l’estensione alle piccole imprese a media capitalizzazione di determinate misure di attenuazione disponibili per le piccole e medie imprese ai fini della … · impatto: *obbligo*; recepimento entro il **12/04/2028**; proposte collegate: 01-P4, 08-P2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2824)
 - **Regolamento 2026/2704** (25/11/2026, GU L del 10/12/2026) — Che modifica i regolamenti (CE) n. 261/2004, (CE) n. 1107/2006, (UE) n. 1177/2010, (UE) n. 181/2011 e (UE) 2021/782 per quanto riguarda l’applicazione dei diritti dei passeggeri nell’Unione (Testo rilevante ai fini del SEE) · impatto: *obbligo*; proposte collegate: 02-C5, 04-P3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2704)
 - **Regolamento 2026/2697** (25/11/2026, GU L del 10/12/2026) — Relativo a un’interfaccia pubblica, connessa al sistema di informazione del mercato interno, per le dichiarazioni di distacco dei lavoratori e recante modifica del regolamento (UE) n. 1024/2012 · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2697)
 - **Regolamento 2026/2707** (30/11/2026, GU L del 08/12/2026) — Che fissa le possibilità di pesca per alcuni stock e gruppi di stock ittici applicabili nel Mar Baltico per il 2027 e che modifica il regolamento (UE) 2026/249 per quanto riguarda determinate possibilità di pesca in altre acque · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2707)
@@ -177,7 +178,7 @@ Rilevanza media:
 
 ## 07 — Giustizia, interno e difesa
 
-54 atti: 19 di rilevanza alta, 9 media, 26 bassa.
+55 atti: 19 di rilevanza alta, 9 media, 27 bassa.
 
 - **Regolamento 2026/2699** (25/11/2026, GU L del 21/12/2026) — Relativo alla competenza, alla legge applicabile, al riconoscimento e all’esecuzione delle misure e alla cooperazione in materia di protezione degli adulti · impatto: *obbligo*; proposte collegate: 02-C5, 05-C2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2699)
 - **Decisione 2026/2851** (18/12/2026, GU L del 21/12/2026) — Relativa a una misura di assistenza nell’ambito dello strumento europeo per la pace a sostegno dell’esercito della Repubblica di Macedonia del Nord · impatto: *obbligo*; proposte collegate: 07-C5 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2851)
@@ -212,9 +213,9 @@ Rilevanza media:
 
 ## 08 — Esteri, Europa e istituzioni
 
-142 atti: 28 di rilevanza alta, 21 media, 93 bassa.
+146 atti: 28 di rilevanza alta, 21 media, 97 bassa.
 
-- **Direttiva 2026/2824** (16/12/2026, GU L del 22/12/2026) — Che modifica le direttive 2014/65/UE e (UE) 2022/2557 per quanto riguarda l’estensione alle piccole imprese a media capitalizzazione di determinate misure di attenuazione disponibili per le piccole e medie imprese ai fini della … · impatto: *obbligo*; proposte collegate: 01-P4, 08-P2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2824)
+- **Direttiva 2026/2824** (16/12/2026, GU L del 22/12/2026) — Che modifica le direttive 2014/65/UE e (UE) 2022/2557 per quanto riguarda l’estensione alle piccole imprese a media capitalizzazione di determinate misure di attenuazione disponibili per le piccole e medie imprese ai fini della … · impatto: *obbligo*; recepimento entro il **12/04/2028**; proposte collegate: 01-P4, 08-P2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2824)
 - **Decisione 2026/2851** (18/12/2026, GU L del 21/12/2026) — Relativa a una misura di assistenza nell’ambito dello strumento europeo per la pace a sostegno dell’esercito della Repubblica di Macedonia del Nord · impatto: *obbligo*; proposte collegate: 07-C5 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2851)
 - **Decisione 2026/2850** (18/12/2026, GU L del 21/12/2026) — Relativa a una misura di assistenza nell’ambito dello strumento europeo per la pace per sostenere le forze armate giordane – esercito arabo · impatto: *obbligo*; proposte collegate: 07-C5 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2850)
 - **Direttiva 2026/2727** (14/12/2026, GU L del 16/12/2026) — Che modifica la direttiva (UE) 2015/637, sulle misure di coordinamento e cooperazione per facilitare la tutela consolare dei cittadini dell’Unione non rappresentati nei paesi terzi, e la direttiva (UE) 2019/997, che istituisce un documento … · impatto: *obbligo*; recepimento entro il **06/01/2029** · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2727)
@@ -260,7 +261,7 @@ Rilevanza media:
 
 ## 09 — PA e digitale
 
-27 atti: 2 di rilevanza alta, 9 media, 16 bassa.
+28 atti: 2 di rilevanza alta, 9 media, 17 bassa.
 
 - **Regolamento 2026/2697** (25/11/2026, GU L del 10/12/2026) — Relativo a un’interfaccia pubblica, connessa al sistema di informazione del mercato interno, per le dichiarazioni di distacco dei lavoratori e recante modifica del regolamento (UE) n. 1024/2012 · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2697)
 - **Decisione 2026/569** (19/11/2026, GU L del 02/12/2026) — Sulle norme di sicurezza per proteggere le informazioni classificate UE e che abroga la decisione 2013/488/UE · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D0569)
@@ -278,7 +279,7 @@ Rilevanza media:
 
 ## Senza area assegnata
 
-10 atti: 1 di rilevanza alta, 0 media, 9 bassa.
+9 atti: 1 di rilevanza alta, 0 media, 8 bassa.
 
 - **Decisione 2026/2690** (30/11/2026, GU L del 04/12/2026) — (titolo italiano non ancora disponibile) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2690)
 
