@@ -1,4 +1,4 @@
-# Coda della verifica delle notizie, 2026-12-21
+# Coda della verifica delle notizie, 2026-12-22
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
@@ -7,16 +7,18 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 - nessuna
 
-## Schede da riverificare (6)
+## Schede da riverificare (8)
 
+- `pensione-67-anni`: fonte cambiata, fonti cambiate: https://leg16.camera.it/410?idSeduta=0562&tipo=stenografico, https://leg16.camera.it/temiap/temi16/DOL0302.pdf (scadenza 2027-03-20)
 - `giovani-svogliati`: fonte cambiata, fonti cambiate: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_pt_a?geo=IT&age=Y15-24&sex=T, https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2, https://www.istat.it/comunicato-stampa/misure-di-produttivita-anni-1995-2024/ (scadenza 2027-03-07)
 - `parlamentari-piu-pagati`: fonte cambiata, fonti cambiate: https://www.bundestag.de/en/members/remuneration (scadenza 2027-03-07)
+- `immigrati-costano`: fonte cambiata, fonti cambiate: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.osservatorio-sugli-stranieri-i-dati-del-2024.html (scadenza 2027-03-07)
 - `reddito-poverta`: fonte cambiata, fonti cambiate: https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2024/, https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/ (scadenza 2027-03-07)
 - `sanita-tagliata`: fonte cambiata, fonti cambiate: https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf (scadenza 2027-03-07)
 - `tasse-piu-alte`: fonte cambiata, fonti cambiate: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en, https://www.istat.it/comunicato-stampa/pil-e-indebitamento-delle-ap-anni-2023-2025/ (scadenza 2027-03-07)
 - `superbonus`: fonte cambiata, fonti cambiate: https://www.istat.it/comunicato-stampa/superbonus-il-parere-eurostat-dopo-lo-scambio-di-informazioni-con-istat/, https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)
 
-## Bozze in attesa di approvazione (23)
+## Bozze in attesa di approvazione (24)
 
 - `atreju-101-miliardi-evasione`: ««101 miliardi frutto della lotta all'evasione» in quattro anni» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-180-mila-presenze`: «Atreju 2026 «festa dei record»: 180 mila presenze in dieci giorni» (2026-12-14, controllo: concorda_con_correzioni)
@@ -37,6 +39,7 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `atreju-tasse-diminuite`: ««Le tasse le abbiamo diminuite per tutti»: e «una maggiore pressione fiscale non significa un aumento delle tasse»» (2026-12-08, controllo: concorda_con_correzioni)
 - `giovani-svogliati`: «Le nuove generazioni sono svogliate, ed è per questo che l'Italia va così» (2026-12-08, controllo: concorda_con_correzioni)
 - `parlamentari-piu-pagati`: «I parlamentari italiani sono i più pagati d'Europa» (2026-12-16, controllo: concorda_con_correzioni)
+- `pensione-67-anni`: «Meloni ha portato la pensione a 67 anni, per uomini e donne» (2026-12-22, controllo: concorda)
 - `reddito-poverta`: «Il reddito di cittadinanza ha abolito la povertà» (2026-12-19, controllo: concorda)
 - `sanita-tagliata`: «Il governo ha tagliato la sanità» (2026-12-09, controllo: concorda_con_correzioni)
 - `superbonus`: «Il Superbonus ha fatto crescere l'Italia» / «Il Superbonus ha rovinato i conti pubblici» (2026-12-08, controllo: concorda_con_correzioni)

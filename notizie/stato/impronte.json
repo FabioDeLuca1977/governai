@@ -38,22 +38,24 @@
   "impronta": "5f8abaf0606ffe37"
  },
  "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1": {
-  "cambiata_il": "2026-12-17",
+  "cambiata_il": "2026-12-22",
   "dal": "2026-12-07",
-  "impronta": "9f97401bb316cf7c"
+  "impronta": "8eec1fe728134cf8"
  },
  "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2": {
-  "cambiata_il": "2026-12-17",
+  "cambiata_il": "2026-12-22",
   "dal": "2026-12-07",
-  "impronta": "8a23732c5659e278"
+  "impronta": "1479fad75b2e66f1"
  },
  "https://leg16.camera.it/410?idSeduta=0562&tipo=stenografico": {
+  "cambiata_il": "2026-12-22",
   "dal": "2026-12-21",
-  "impronta": "d9e4c452ec34a3fc"
+  "impronta": "826f62d2c67e35ed"
  },
  "https://leg16.camera.it/temiap/temi16/DOL0302.pdf": {
+  "cambiata_il": "2026-12-22",
   "dal": "2026-12-21",
-  "impronta": "\"12aa68-43fdb-48446f633a700\"|Thu, 15 Apr 2010 14:03:40 GMT|229064"
+  "impronta": "\"12cfc5-43fdb-48446f633a700\"|Thu, 15 Apr 2010 14:03:40 GMT|229064"
  },
  "https://senato.it/show-doc?id=1391924&leg=19&part=doc_dc&tipodoc=Resaula": {
   "dal": "2026-12-07",
@@ -152,8 +154,9 @@
   "impronta": "\"0x8DC2883C5CA792B\"|Thu, 08 Feb 2024 08:56:00 GMT|1672162"
  },
  "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.osservatorio-sugli-stranieri-i-dati-del-2024.html": {
+  "cambiata_il": "2026-12-22",
   "dal": "2026-12-07",
-  "impronta": "1579104c0380259d"
+  "impronta": "547f4363029d29d3"
  },
  "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.osservatorio-adi-e-sfl-i-dati-aggiornati-al-31-dicembre-2025.html": {
   "dal": "2026-12-07",
@@ -246,13 +249,13 @@
   "impronta": "\"48523-63747e4809403\"|Wed, 11 Jun 2025 08:49:36 GMT|296227"
  },
  "https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf": {
-  "cambiata_il": "2026-12-21",
+  "cambiata_il": "2026-12-22",
   "dal": "2026-12-07",
-  "impronta": "W/\"ee471-64e5220490cfd\"|Tue, 31 Mar 2026 13:41:36 GMT|975985"
+  "impronta": "W/\"ee471-64e5220490cfd\"|Tue, 31 Mar 2026 13:41:36 GMT|"
  },
  "https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf": {
-  "cambiata_il": "2026-12-20",
+  "cambiata_il": "2026-12-22",
   "dal": "2026-12-07",
-  "impronta": "W/\"3fbef-65082ccd141b8\"|Tue, 28 Apr 2026 10:36:12 GMT|261103"
+  "impronta": "W/\"3fbef-65082ccd141b8\"|Tue, 28 Apr 2026 10:36:12 GMT|"
  }
 }

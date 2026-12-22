@@ -1,10 +1,13 @@
 {
- "generato": "2026-12-21T09:35",
+ "generato": "2026-12-22T10:41",
  "schede": {
   "pensione-67-anni": {
-   "stato": "aggiornata",
+   "stato": "fonte_cambiata",
    "riverifica": "2027-03-20",
-   "fonti_cambiate": []
+   "fonti_cambiate": [
+    "https://leg16.camera.it/410?idSeduta=0562&tipo=stenografico",
+    "https://leg16.camera.it/temiap/temi16/DOL0302.pdf"
+   ]
   },
   "vitalizi-meloni": {
    "stato": "aggiornata",
@@ -30,9 +33,11 @@
    ]
   },
   "immigrati-costano": {
-   "stato": "aggiornata",
+   "stato": "fonte_cambiata",
    "riverifica": "2027-03-07",
-   "fonti_cambiate": []
+   "fonti_cambiate": [
+    "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.osservatorio-sugli-stranieri-i-dati-del-2024.html"
+   ]
   },
   "reddito-poverta": {
    "stato": "fonte_cambiata",
@@ -229,6 +234,14 @@
    "motivo": "Fonte cambiata: la sentinella segnala la pagina in inglese del Bundestag. È cambiata solo la pagina: rispetto alla copia archiviata del 28 ottobre 2026 sono diverse le voci dei menu e la data di stampa, non il testo sui compensi (11.833,47 euro). La stessa pagina contiene però due importi vecchi (11.227,20 euro e un rimborso di 4.725,48 euro), mentre quella in tedesco, stato luglio 2026, dà 11.833,47 e 5.467,27. Alla riapertura sono emerse due novità non legate alla segnalazione: la rinuncia del Bundestag all'aumento 2026 (10 luglio 2026) e la proroga del blocco alla Camera fino al 2028 (17 dicembre 2025), che correggono o completano la scheda.",
    "aggiorna": true,
    "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "pensione-67-anni",
+   "titolo": "Meloni ha portato la pensione a 67 anni, per uomini e donne",
+   "data": "2026-12-22",
+   "motivo": "Fonte cambiata: la sentinella segnala il file della Camera DOL0302.pdf (relazione 2009 della commissione di studio sulla sentenza C-46/07). È cambiata solo la prima parte dell'ETag del server, da 12aa68 a 12cfc5: le altre due parti (dimensione 0x43fdb = 278.491 byte e data del file) sono identiche, come Last-Modified (15 aprile 2010) e la lunghezza compressa (229.064 byte). Sui server Apache quella prima parte è il numero interno del file sul disco: cambia se il file viene ricopiato o servito da un'altra macchina, senza che cambi il contenuto. Stesso indirizzo, file raggiungibile (sei richieste, sempre risposta 200 e stessa impronta; SHA-256 del file scaricato oggi 46a0563a…be624f). Non abbiamo una copia precedente per il confronto byte per byte, ma dimensione e data uguali indicano lo stesso file. Riletto il testo: sentenza del 13 novembre 2008, causa C-46/07, 60 anni per le dipendenti pubbliche e 65 per gli uomini, commissione nominata dal ministro per la Pubblica amministrazione il 10 febbraio 2009: coincide con la scheda. Riaperte anche le altre fonti (Normattiva legge 183/2011 art. 5 e decreto-legge 201/2011 art. 24, portale storico della Camera, resoconto della seduta 562, circolari INPS 35/2012 e 62/2018, notizia INPS del 17 marzo 2026, pagina della Camera su Opzione donna, rapporto 2026 della Ragioneria, copia del programma di Fratelli d'Italia): tutte raggiungibili, numeri e date uguali a quelli pubblicati. Nessun fatto, numero o giudizio cambia. Cambiano solo la data della verifica, la scadenza (anticipata a metà gennaio per la legge di bilancio 2027) e i punti «da verificare».",
+   "aggiorna": true,
+   "controllo": "concorda"
   },
   {
    "id": "reddito-poverta",
