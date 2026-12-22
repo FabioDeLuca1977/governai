@@ -1,0 +1,5 @@
+scenario,petrolio_2027,gas_2027,pil_2027,prezzi_2027,pil_2028,prezzi_2028,potere_acquisto_2000_euro
+migliore,68,53,0.9,2.3,1.2,1.5,8
+base,83,68,0.7,2.8,0.9,1.7,-2
+difficile,98,89,0.3,3.7,0.4,1.9,-19
+grave,129,149,-0.6,6.1,-0.1,2.6,-64

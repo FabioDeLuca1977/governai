@@ -1,19 +1,24 @@
 {
- "data": "2026-12-18T12:20:21",
+ "data": "2026-12-22T10:04:43",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [
-  "nama_10_a10",
-  "nama_10_a10_e",
-  "nama_10_fcs",
-  "nama_10_gdp",
-  "nama_10_lp_ulc",
-  "namq_10_gdp",
-  "nrg_ind_ren"
+  "educ_uoe_grad02",
+  "hlth_cd_aro",
+  "une_rt_m"
  ],
  "file_aggiornati": [
+  "https://dati.camera.it/ocd/dump/atto-19.rdf.zip",
+  "https://dati.inail.it/opendata_files/downloads/daticoncadenzasemestraleinfortuni/Tabelle_nazionali_cadenza_semestrale.pdf",
   "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
-  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
-  "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf"
+  "https://unmig.mase.gov.it/wp-content/uploads/dati/produzione/produzione-2026.csv",
+  "https://www.camera.it/temiap/2025/07/08/OCD177-8213.pdf",
+  "https://www.camera.it/temiap/2025/07/14/OCD177-8245.pdf",
+  "https://www.camera.it/temiap/2025/11/18/OCD177-8602.pdf",
+  "https://www.camera.it/temiap/2026/02/04/OCD177-8791.pdf",
+  "https://www.camera.it/temiap/2026/06/30/OCD177-9089.pdf",
+  "https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf",
+  "https://www.de.mef.gov.it/modules/documenti_it/attivo_patrimonio/partecipazioni_2023/dati_partecipazioni_anno_2023.csv",
+  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv"
  ],
  "documenti_nuovi": [
   {
@@ -23,7 +28,7 @@
     "05",
     "06"
    ],
-   "documento": "https://www.istat.it/comunicato-stampa/dati-meteoclimatici-nelle-citta-anni-1971-2024/"
+   "documento": "https://www.istat.it/comunicato-stampa/nonni-e-nipoti-in-una-societa-piu-longeva/"
   },
   {
    "pagina": "ISTAT - Home e comunicati",
@@ -32,7 +37,7 @@
     "05",
     "06"
    ],
-   "documento": "https://www.istat.it/comunicato-stampa/fatturato-dellindustria-e-dei-servizi-ottobre-2026/"
+   "documento": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-novembre-2026/"
   },
   {
    "pagina": "ISTAT - Home e comunicati",
@@ -41,7 +46,7 @@
     "05",
     "06"
    ],
-   "documento": "https://www.istat.it/comunicato-stampa/produzione-nelle-costruzioni-ottobre-2026/"
+   "documento": "https://www.istat.it/documenti/microdati/"
   },
   {
    "pagina": "ISTAT - Home e comunicati",
@@ -50,7 +55,16 @@
     "05",
     "06"
    ],
-   "documento": "https://www.istat.it/documenti/tavole-di-dati/"
+   "documento": "https://www.istat.it/documenti/newsletter/"
+  },
+  {
+   "pagina": "ISTAT - Home e comunicati",
+   "aree": [
+    "02",
+    "05",
+    "06"
+   ],
+   "documento": "https://www.istat.it/documenti/notizia/"
   },
   {
    "pagina": "Corte dei conti",
@@ -58,7 +72,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=0f8b065e-7777-4d57-ace3-c1b7edb2adb3"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=0cabf50d-cbc9-46f4-a93f-3fd966b1769d"
   },
   {
    "pagina": "Corte dei conti",
@@ -66,7 +80,7 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=da8b8221-0a69-4d17-bea4-0186f81d082d"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=4ce1760e-58ad-44dc-9ccf-2b2b102d8c95"
   },
   {
    "pagina": "Corte dei conti",
@@ -74,26 +88,280 @@
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=e2548add-1251-451d-aac2-20e6946dea4f"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c0daf1d1-282f-4941-a94e-4c0177bfdac1"
+  },
+  {
+   "pagina": "Corte dei conti",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=cdd9d474-2aea-4ce0-8fc3-037d6269d8fc"
+  },
+  {
+   "pagina": "Corte dei conti",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "documento": "https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=ae79e1f2-262d-4e77-9118-cc59456bf079"
+  },
+  {
+   "pagina": "Corte dei conti",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "documento": "https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=cb0180ee-0299-4c21-9641-3d4ec3eb565b"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/sg"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-18&numeroGazzetta=97"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-21&numeroGazzetta=146"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-19&numeroGazzetta=146"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/regioni/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-19&numeroGazzetta=49"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-21&numeroGazzetta=296"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-21&numeroGazzetta=100"
   }
  ],
  "errori": [],
  "script": {
   "00_macro.py": "ok",
+  "00b_bilancio.py": "ok",
   "00c_congiuntura.py": "ok",
   "01_economia.py": "ok",
+  "02_lavoro.py": "ok",
+  "02b_giovani_neet.py": "ok",
+  "02c_giovani_ingresso_ai.py": "ok",
+  "02d_giovani_politiche.py": "ok",
+  "02e_lavoro_territori.py": "ok",
+  "02f_lavoro_salari.py": "ok",
+  "02g_lavoro_gruppi.py": "ok",
+  "02h_eta_pensione.py": "ok",
   "03_ambiente.py": "ok",
-  "03f_ambiente_redditi.py": "ok",
+  "03b_energia_territori.py": "ok",
+  "03c_energia_redditi.py": "ok",
+  "03d_energia_gruppi.py": "ok",
+  "03e_ambiente_territori.py": "ok",
+  "03f_ambiente_redditi.py": "ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\\u2264' in position 250: character maps to <undefined>",
+  "03g_ambiente_gruppi.py": "ok",
+  "03h_agricoltura_territori.py": "ok",
+  "03i_agricoltura_redditi.py": "ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\\u2265' in position 229: character maps to <undefined>",
   "03j_agricoltura_gruppi.py": "ok",
+  "04_infrastrutture.py": "ok",
+  "04b_casa_territori.py": "ok",
+  "04c_casa_redditi.py": "ok",
+  "04d_casa_gruppi.py": "ok",
+  "04e_trasporti_territori.py": "ok",
+  "04f_trasporti_redditi.py": "ok",
+  "04g_trasporti_gruppi.py": "ok",
+  "04h_ferrovie_ponti_opere.py": "ok",
+  "04i_infrastrutture_settori.py": "ok",
+  "04j_pnrr.py": "ok",
+  "04k_corrente_regioni.py": "ok",
+  "04l_ferroviario_imprese.py": "ok",
+  "04m_scenari_2027.py": "ok",
+  "05_istruzione.py": "ok",
+  "05b_scuola_territori.py": "ok",
+  "05c_scuola_famiglie.py": "ok",
+  "05d_scuola_gruppi.py": "ok",
+  "05e_universita_redditi.py": "ok",
+  "05f_insegnanti_territori.py": "ok",
+  "05g_edifici_adulti.py": "ok",
+  "06_salute.py": "ok",
+  "06b_sanita_territori.py": "ok",
+  "06c_sanita_accesso.py": "ok",
+  "06d_sanita_gruppi.py": "ok",
   "06e_sanita_spesa_privata.py": "ok",
+  "06f_sanita_prevenzione.py": "ok",
+  "06g_sanita_gruppi_cura.py": "ok",
+  "07_giustizia.py": "ok",
+  "07b_giustizia_territori.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "07c_giustizia_accesso.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "07d_giustizia_carcere.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "07e_giustizia_sla.py": "ok",
+  "08_esteri.py": "ok",
   "09_pa_digitale.py": "ok",
+  "09b_personale_rgs.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "09c_comuni_efficienza.py": "ok",
+  "09d_appalti_offerta_unica.py": "ok",
+  "09e_stanziamenti_non_spesi.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "09f_opere_scostamenti.py": "ok",
+  "09g_partecipate_tusp.py": "ok",
+  "09h_pa_territori.py": "ok",
+  "09i_pa_redditi.py": "ok",
+  "09j_pa_gruppi.py": "ok",
+  "10b_fisco_territori.py": "ok",
+  "10c_fisco_aliquote.py": "ok",
+  "10d_fisco_amministrazione.py": "ok",
+  "10e_fisco_lavoro_famiglie.py": "ok",
+  "10f_bollo_auto.py": "ok",
+  "10g_potere_acquisto_governi.py": "ok",
   "10h_carburanti.py": "ok",
+  "11_sicurezza.py": "ok",
+  "12_voti_camera.py": "ERRORE: AssertionError: decreti convertiti senza voto finale: ['AC 3199: Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 1']",
+  "13_proposte_camera.py": "ok",
+  "14_promesse_mantenute.py": "ok",
+  "15_comuni.py": "ok",
+  "16_discorsi_fiducia.py": "ok",
   "bm_benchmark.py": "ok"
  },
  "serie_cambiate": [
-  "03_quota_rinnovabili_red",
-  "bm_01_produttivita_ora",
-  "bm_03_rinnovabili_quota"
+  "00b_coesione_2127_attuazione",
+  "02c_temporanei_giovani",
+  "02h_eta_pensione_vecchiaia",
+  "04h_cifre_trascritte",
+  "04h_incrocio_puntualita",
+  "04h_puntualita_rfi",
+  "04i_cifre_trascritte",
+  "04i_confronto_europeo",
+  "04i_opere_avanzamento",
+  "04i_opere_settori",
+  "04j_crescita_dal_2019",
+  "04j_pnrr_cifre",
+  "04k_corrente_interrotta_2024",
+  "04l_contratto_rfi_opere",
+  "04l_contratto_rfi_prossime",
+  "04l_gare_ferroviarie_aperte",
+  "04l_opere_gia_assegnate",
+  "04l_pnrr_ferrovie",
+  "04m_scenari_2027",
+  "04m_scenari_cifre",
+  "08_aps_ocse_dac",
+  "09h_coesione_2127_pagamenti",
+  "09h_pa_digitale_comuni",
+  "09h_sintesi_regioni",
+  "09h_sintesi_regioni_correlazioni",
+  "09h_tempi_pagamento_comuni",
+  "09h_tempi_pagamento_comuni_piu_lenti_2025",
+  "09i_competenze_digitali_gruppo",
+  "09i_egov_per_gruppo",
+  "10e_rcauto_province",
+  "10h_carburanti_province",
+  "10h_carburanti_regioni",
+  "10h_carburanti_servito",
+  "13_proposte_camera",
+  "14_gas_riepilogo",
+  "15_comuni"
  ],
- "modalita": "mirato"
+ "modalita": "completo"
 }

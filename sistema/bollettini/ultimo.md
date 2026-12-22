@@ -1,21 +1,30 @@
-# Bollettino GovernAI — 2026-12-18
+# Bollettino GovernAI — 2026-12-22
 
-*Generato automaticamente da `sistema/pipeline.py` alle 12:43. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 10:39. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
-- Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: nama_10_a10, nama_10_a10_e, nama_10_fcs, nama_10_gdp, nama_10_lp_ulc, namq_10_gdp, nrg_ind_ren
-- File ufficiali aggiornati: 3
-- Serie cambiate e archiviate in `dati/storico/`: 03_quota_rinnovabili_red, bm_01_produttivita_ora, bm_03_rinnovabili_quota
-- Documenti nuovi sulle pagine osservate: 7
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/dati-meteoclimatici-nelle-citta-anni-1971-2024/
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/fatturato-dellindustria-e-dei-servizi-ottobre-2026/
-  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/produzione-nelle-costruzioni-ottobre-2026/
-  - ISTAT - Home e comunicati: https://www.istat.it/documenti/tavole-di-dati/
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=0f8b065e-7777-4d57-ace3-c1b7edb2adb3
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=da8b8221-0a69-4d17-bea4-0186f81d082d
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=e2548add-1251-451d-aac2-20e6946dea4f
+- Modalità di aggiornamento: **completo**
+- Dataset Eurostat aggiornati: educ_uoe_grad02, hlth_cd_aro, une_rt_m
+- File ufficiali aggiornati: 12
+- Serie cambiate e archiviate in `dati/storico/`: 00b_coesione_2127_attuazione, 02c_temporanei_giovani, 02h_eta_pensione_vecchiaia, 04h_cifre_trascritte, 04h_incrocio_puntualita, 04h_puntualita_rfi, 04i_cifre_trascritte, 04i_confronto_europeo, 04i_opere_avanzamento, 04i_opere_settori, 04j_crescita_dal_2019, 04j_pnrr_cifre, 04k_corrente_interrotta_2024, 04l_contratto_rfi_opere, 04l_contratto_rfi_prossime, 04l_gare_ferroviarie_aperte, 04l_opere_gia_assegnate, 04l_pnrr_ferrovie, 04m_scenari_2027, 04m_scenari_cifre, 08_aps_ocse_dac, 09h_coesione_2127_pagamenti, 09h_pa_digitale_comuni, 09h_sintesi_regioni, 09h_sintesi_regioni_correlazioni, 09h_tempi_pagamento_comuni, 09h_tempi_pagamento_comuni_piu_lenti_2025, 09i_competenze_digitali_gruppo, 09i_egov_per_gruppo, 10e_rcauto_province, 10h_carburanti_province, 10h_carburanti_regioni, 10h_carburanti_servito, 13_proposte_camera, 14_gas_riepilogo, 15_comuni
+- Documenti nuovi sulle pagine osservate: 19
+  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/nonni-e-nipoti-in-una-societa-piu-longeva/
+  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-novembre-2026/
+  - ISTAT - Home e comunicati: https://www.istat.it/documenti/microdati/
+  - ISTAT - Home e comunicati: https://www.istat.it/documenti/newsletter/
+  - ISTAT - Home e comunicati: https://www.istat.it/documenti/notizia/
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=0cabf50d-cbc9-46f4-a93f-3fd966b1769d
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=4ce1760e-58ad-44dc-9ccf-2b2b102d8c95
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c0daf1d1-282f-4941-a94e-4c0177bfdac1
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=cdd9d474-2aea-4ce0-8fc3-037d6269d8fc
+  - Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=ae79e1f2-262d-4e77-9118-cc59456bf079
+  - Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=cb0180ee-0299-4c21-9641-3d4ec3eb565b
+  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg
+  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/sg
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-18&numeroGazzetta=97
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-21&numeroGazzetta=146
+- Problemi: 03f_ambiente_redditi.py ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\u2264' in position 250: character maps to <undefined>; 03i_agricoltura_redditi.py ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\u2265' in position 229: character maps to <undefined>; 07b_giustizia_territori.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 07c_giustizia_accesso.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 07d_giustizia_carcere.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 09b_personale_rgs.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 09e_stanziamenti_non_spesi.py ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0); 12_voti_camera.py ERRORE: AssertionError: decreti convertiti senza voto finale: ['AC 3199: Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 1']
 
 ## 2. Cruscotto
 
@@ -78,51 +87,38 @@ Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-**7 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/dati-meteoclimatici-nelle-citta-anni-1971-2024/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/fatturato-dellindustria-e-dei-servizi-ottobre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/produzione-nelle-costruzioni-ottobre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/documenti/tavole-di-dati/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=0f8b065e-7777-4d57-ace3-c1b7edb2adb3 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=da8b8221-0a69-4d17-bea4-0186f81d082d → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=e2548add-1251-451d-aac2-20e6946dea4f → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+**19 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/nonni-e-nipoti-in-una-societa-piu-longeva/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-novembre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/documenti/microdati/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/documenti/newsletter/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/documenti/notizia/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=0cabf50d-cbc9-46f4-a93f-3fd966b1769d → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=4ce1760e-58ad-44dc-9ccf-2b2b102d8c95 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=c0daf1d1-282f-4941-a94e-4c0177bfdac1 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=cdd9d474-2aea-4ce0-8fc3-037d6269d8fc → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=ae79e1f2-262d-4e77-9118-cc59456bf079 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=cb0180ee-0299-4c21-9641-3d4ec3eb565b → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/sg → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-18&numeroGazzetta=97 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-21&numeroGazzetta=146 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-19&numeroGazzetta=146 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/regioni/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-19&numeroGazzetta=49 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-21&numeroGazzetta=296 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-21&numeroGazzetta=100 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 7, file 3, documenti nuovi 7, serie cambiate 3, errori 0
+- sentinella: sentinella: completo; Eurostat aggiornati 3, file 12, documenti nuovi 19, serie cambiate 36, errori 0
 - doppio controllo: {'confermato': 7}; revisioni registrate: 69
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1332 atti, 1332 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- europa: europa: 1292 atti GU L in archivio, 404 negli ultimi 30 giorni; 148 direttive con termine (24 critiche, 11 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
-- costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 597 previsioni, 0 verificate oggi, 42 verificate in totale
-- verifica sedute: 5 attive, 0 confermate, 5 da riesaminare; riesame accodato: 2026-12-18-riesame-2026-12-09-riesame-2026-11-08-3-sprechi-che-non-tornano.md
+- legislazione: archivio GU: 1393 atti, 1393 con testo; nuovi 61; testi scaricati 61; richieste 246; errori 0
+- europa: europa: 1317 atti GU L in archivio, 346 negli ultimi 30 giorni; 148 direttive con termine (24 critiche, 11 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
+- costituzione: 2 atti con forza di legge esaminati; con segnali alti 0
+- consiglio: 735 previsioni, 0 verificate oggi, 42 verificate in totale
+- verifica sedute: 6 attive, 1 confermate, 5 da riesaminare; riesame accodato: 2026-12-22-riesame-2026-12-11-riesame-2026-11-08-4-idee-dagli-altri-programmi.md
 - controlla.py: avvisi: 0  ->  bilancio.md
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
 - ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
-
-## 6. Nota del livello AI (lunedì 21 dicembre 2026)
-
-*Scritta dall'attività quotidiana di Claude, senza chiave API, sul bollettino più recente disponibile (18 dicembre): quello del 21 non era ancora stato generato.*
-
-**Cosa è successo**
-
-- Le cinque allerte sono le stesse del 18 dicembre: inflazione al 5,6%, debito al 139,9% del PIL, disoccupazione giovanile al 21,8%, fiducia dei consumatori a -24,9. Nessun ingresso e nessuna uscita.
-- I sette documenti nuovi non cambiano fondi né coperture: tre comunicati Istat (clima nelle città, fatturato, costruzioni), una pagina indice, un controllo della Corte dei conti sul Programma Scuola e competenze 2021-27 (avvisi per 3,12 miliardi su 3,78 di dotazione) e due pronunce su piccoli Comuni umbri. Nessuna modifica registrata.
-- Doppio controllo indipendente, quattro indicatori mai controllati prima, tutti concordi nella direzione. Spread: asta BTP a 10 anni al 4,33% (4,49% a ottobre, 3,44% un anno fa). PIL: per la Banca d'Italia l'attività estiva «avrebbe lievemente decelerato». Debito: 3.207 miliardi a giugno (+49 sul trimestre), 3.253 a ottobre. Produzione industriale: consumi elettrici industriali +0,3% sull'anno e -0,2% sul mese contro +1,0 e +0,2 dell'indicatore; sul mese il segno è opposto, ma entrambi sono vicini a zero e misurano cose diverse. Nessun controllo «diverso» sulla fonte originale.
-- Seduta d'ufficio del Consiglio: 36 decisioni, 30 adottate e 6 rinviate, nessuna variante sale. Cinque mandati chiusi e cinque nuovi.
-
-**Opzioni sostenibili per il momento**
-
-1. Confermare le varianti in vigore: nessuna copertura è certificata e il margine di spesa è nullo.
-2. Mettere al sicuro le tre norme che scadono il 31 dicembre (inversione contabile IVA, 1.350 contratti dell'Ufficio per il processo, continuità del trasporto locale), con un testo di riserva entro l'8 gennaio.
-3. Ricalcolare coperture e costi sul testo approvato della legge di bilancio 2027, usando l'inflazione media attesa e non il 5,6% di novembre.
-4. Sostegni ai redditi mirati e a termine, dentro le varianti già adottate e senza nuova spesa permanente.
-5. Dare un mandato alle due procedure d'infrazione nuove (2026_2273 e 2026_2270), che oggi non ne hanno.
-
-**Decisioni che spettano alle persone**
-
-- Se adeguare ai prezzi l'Assegno di inclusione: è una scelta di valori, oggi senza proposta né copertura.
-- Se seguire il motore, che con le allerte indica varianti più alte, o il Consiglio, che per la seconda settimana le tiene ferme.
-- Approvare o respingere le 23 bozze di verifica delle notizie in attesa: sei schede restano «da riverificare» finché le bozze non sono decise.

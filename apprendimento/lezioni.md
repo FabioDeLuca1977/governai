@@ -1,4 +1,4 @@
-# Lezioni apprese — aggiornate al 18/12/2026
+# Lezioni apprese — aggiornate al 22/12/2026
 
 *Parte generata da `apprendimento/valuta.py`. Il livello AI aggiunge sotto le sue interpretazioni.*
 
@@ -9,6 +9,7 @@
 - 01-P13 «Spesa in R&S delle imprese, % PIL»: 0.76 % PIL (2025) contro base 0.8
 - 05-C3 «Spesa totale in R&S, % PIL»: 1.37 % PIL (2025) contro base 1.41
 - 09-C5 «16-74enni con competenze digitali almeno di base»: 51.12 % (2026) contro base 54.27
+- 08-P5 «Quota APS spesa per rifugiati in Italia»: 18.88 % APS netto (2025) contro base 18.5
 
 ## Interpretazioni del livello AI
 

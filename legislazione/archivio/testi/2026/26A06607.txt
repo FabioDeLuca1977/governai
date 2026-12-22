@@ -1,0 +1,427 @@
+DECRETO 10 dicembre 2026
+Approvazione del Piano di sviluppo della rete elettrica di trasmissione nazionale 2025 predisposto dalla societa' Terna S.p.a.
+(GU Serie Generale n. 296 del 2026-12-21; https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06607/sg)
+
+IL MINISTRO DELL'AMBIENTE
+E DELLA SICUREZZA ENERGETICA
+
+Vista la legge 7 agosto 1990, n. 241, recante «Nuove norme in
+materia di procedimento amministrativo e di diritto di accesso ai
+documenti amministrativi», e successive modifiche e integrazioni;
+Visto il decreto legislativo 16 marzo 1999, n. 79, recante
+«Attuazione della direttiva 96/92/CE, recante norme comuni per il
+mercato interno dell'energia elettrica»;
+Visto il decreto del Ministro dell'industria, del commercio e
+dell'artigianato 25 giugno 1999, recante «Determinazione dell'ambito
+della rete elettrica di trasmissione nazionale», pubblicato nella
+Gazzetta Ufficiale della Repubblica italiana n. 151 del 30 giugno
+1999 e successive modifiche e integrazioni;
+Visto il decreto-legge 29 agosto 2003, n. 239, convertito, con
+modificazioni, dalla legge 27 ottobre 2003, n. 290, recante
+«Disposizioni urgenti per la sicurezza e lo sviluppo del sistema
+elettrico nazionale e per il recupero di potenza di energia
+elettrica», e successive modifiche e integrazioni (nel seguito,
+decreto-legge n. 239 del 2003);
+Visto il decreto del Presidente del Consiglio dei ministri 11
+maggio 2004, recante «Criteri, modalita' e condizioni per
+l'unificazione della proprieta' e della gestione della rete elettrica
+nazionale di trasmissione»;
+Vista la legge 23 agosto 2004, n. 239, recante «Riordino del
+settore energetico, nonche' delega al Governo per il riassetto delle
+disposizioni vigenti in materia di energia»;
+Visto il decreto del Ministro delle attivita' produttive 20 aprile
+2005, recante «Concessione alla societa' Gestore della rete di
+trasmissione nazionale S.p.a. delle attivita' di trasmissione e
+dispacciamento dell'energia elettrica nel territorio nazionale»;
+Visto il decreto del Ministro dello sviluppo economico 15 dicembre
+2010, recante «Modifica e aggiornamento della convenzione annessa
+alla concessione rilasciata alla societa' Terna per le attivita' di
+trasmissione e dispacciamento dell'energia elettrica nel territorio
+nazionale» pubblicato nella Gazzetta Ufficiale della Repubblica
+italiana n. 4 del 7 gennaio 2011 (nel seguito, decreto ministeriale
+15 dicembre 2010);
+Visto il decreto legislativo 3 aprile 2006, n. 152, recante «Norme
+in materia ambientale» e successive modifiche ed integrazioni (nel
+seguito, decreto legislativo n. 152 del 2006);
+Visto il decreto legislativo 3 marzo 2011, n. 28, recante
+«Attuazione della direttiva 2009/28/CE sulla promozione dell'uso
+dell'energia da fonti rinnovabili, relativa alla modifica e
+successiva abrogazione delle direttive 2001/77/CE e 2003/30/CE»;
+Visto il Piano nazionale integrato per l'energia e il clima (nel
+seguito, PNIEC) predisposto dall'Italia in attuazione del regolamento
+(UE) 2018/1999 del Parlamento europeo e del Consiglio dell'11
+dicembre 2018, trasmesso nella versione definitiva alla Commissione
+europea a inizio luglio 2024 e pubblicato sul sito internet del
+Ministero dell'ambiente e della sicurezza energetica;
+Visto il decreto-legge 1° marzo 2021, n. 22, convertito, con
+modificazioni, dalla legge 22 aprile 2021, n. 55 recante
+«Disposizioni urgenti in materia di riordino delle attribuzioni dei
+Ministeri» e, in particolare, l'art. 2 che ha istituito il Ministero
+della transizione ecologica attribuendo allo stesso, tra l'altro, le
+competenze in materia di energia gia' a qualunque titolo esercitate
+dal Ministero dello sviluppo economico;
+Visto il decreto-legge 11 novembre 2022, n. 173, convertito, con
+modificazioni, dalla legge 16 dicembre 2022, n. 204, recante
+«Disposizioni urgenti in materia di riordino delle attribuzioni dei
+Ministeri» e, in particolare, l'art. 4 che ha modificato la
+denominazione di «Ministero della transizione ecologica» in
+«Ministero dell'ambiente e della sicurezza energetica»;
+Visto il decreto legislativo 1° giugno 2011, n. 93, recante
+«Attuazione delle direttive 2009/72/CE, 2009/73/CE e 2008/92/CE
+relative a norme comuni per il mercato interno dell'energia
+elettrica, del gas naturale e ad una procedura comunitaria sulla
+trasparenza dei prezzi al consumatore finale industriale di gas e di
+energia elettrica, nonche' abrogazione delle direttive 2003/54/CE e
+2003/55/CE» (nel seguito, decreto legislativo n. 93 del 2011);
+Visto il decreto-legge 16 luglio 2020, n. 76, convertito con
+modificazioni, dalla legge 11 settembre 2020, n. 120, recante «Misure
+urgenti per la semplificazione e l'innovazione digitale»;
+Vista la legge 30 dicembre 2023, n. 214, recante «Legge annuale per
+il mercato e la concorrenza 2022» e in particolare l'art. 1, comma 1,
+lettera b), che sostituisce i commi 12 e 13 dell'art. 36 di cui al
+decreto legislativo n. 93 del 2011 (nel seguito, legge n. 214 del
+2023);
+Visto, in particolare, l'art. 36, commi 12 e 13, del decreto
+legislativo n. 93 del 2011, come da ultimo modificati dalla legge n.
+214 del 2023, ai sensi dei quali la societa' Terna S.p.a. (nel
+seguito, Terna) predispone ogni due anni, entro il 31 gennaio, un
+Piano decennale di sviluppo della rete di trasmissione nazionale (nel
+seguito, Piano di sviluppo), coerente con gli obiettivi in materia di
+fonti rinnovabili, di decarbonizzazione e di adeguatezza e sicurezza
+del sistema energetico stabiliti nel PNIEC e il Ministero
+dell'ambiente e della sicurezza energetica lo approva, previa
+acquisizione del parere delle regioni territorialmente interessate
+dagli interventi in programma, nonche' delle valutazioni formulate
+dall'Autorita' di regolazione del settore (nel seguito, ARERA),
+all'esito della consultazione pubblica;
+Visto il decreto legislativo 8 novembre 2021, n. 210, recante
+«Attuazione della direttiva (UE) 2019/944 del Parlamento europeo e
+del Consiglio, del 5 giugno 2019, relativa a norme comuni per il
+mercato interno dell'energia elettrica, nonche' disposizioni per
+l'adeguamento della normativa nazionale alle disposizioni del
+regolamento (UE) 2019/943 sul mercato interno dell'energia elettrica
+e del regolamento (UE) 2019/941 sulla preparazione ai rischi nel
+settore dell'energia elettrica»;
+Vista la legge costituzionale 7 novembre 2022, n. 2, recante
+«Modifica all'art. 119 della Costituzione, concernente il
+riconoscimento delle peculiarita' delle isole e il superamento degli
+svantaggi derivanti dall'insularita'», che ha inserito all'art. 119
+della Costituzione dopo il quinto comma il seguente: «La Repubblica
+riconosce le peculiarita' delle isole e promuove le misure necessarie
+a rimuovere gli svantaggi derivanti dall'insularita'»;
+Vista la nota prot. n. Gruppoterna/P20240075468 del 10 luglio 2024,
+acquisita con prot. MASE n. 138770 del 25 luglio 2024, con la quale
+Terna, sulla base del rapporto preliminare relativo ai possibili
+impatti ambientali significativi derivanti dall'attuazione del Piano
+di sviluppo relativo all'anno 2025 (nel seguito Piano di sviluppo
+2025), ha formalmente avviato, ai sensi dell'art. 13 del decreto
+legislativo n. 152 del 2006, la fase di consultazione con l'autorita'
+competente per la valutazione ambientale strategica (nel seguito,
+VAS) e con gli altri soggetti competenti in materia ambientale,
+finalizzata a definire la portata e il livello di dettaglio delle
+informazioni da includere nel Rapporto ambientale (nel seguito, RA),
+parte integrante del Piano, che ne accompagna l'intero processo di
+elaborazione e approvazione (fase di Scoping);
+Vista la nota prot. MASE n. 137476 del 24 luglio 2024, con la quale
+la Direzione generale valutazioni ambientali del Ministero
+dell'ambiente e della sicurezza energetica, in qualita' di autorita'
+competente per la VAS, ha comunicato la procedibilita' dell'istanza
+di avvio del procedimento preliminare di VAS sul Piano di sviluppo
+2025 e fornito indicazioni circa l'avvio della consultazione, ai
+sensi dell'art. 13 del decreto legislativo n. 152 del 2006;
+Vista la nota prot. MASE n. 199810 del 4 novembre 2024, con la
+quale l'autorita' competente per la VAS ha reso noto, ai sensi
+dell'art. 13 del decreto legislativo n. 152 del 2006, il parere n. 1
+del 30 settembre 2024 con il quale la Commissione VAS, relativamente
+alla consultazione del rapporto preliminare del Piano di sviluppo
+2025, ha dato indicazione sulle informazioni da includere nel
+Rapporto ambientale (parere di Scoping);
+Vista la nota prot. Terna/20250010814 del 27 gennaio 2025,
+acquisita con prot. MASE n. 14332 del 28 gennaio 2025, con la quale
+Terna ha trasmesso a questo Ministero il Piano di sviluppo 2025,
+predisposto ai sensi dell'art. 1-ter del decreto-legge n. 239 del
+2003 e successive modificazioni ed integrazioni, dell'art. 9 del
+decreto ministeriale 15 dicembre 2010 e dell'art. 36 del decreto
+legislativo n. 93 del 2011;
+Vista la nota prot. n. Gruppoterna/P20250031126 del 13 marzo 2025,
+acquisita con prot. MASE n. 50725 del 18 marzo 2025, con la quale
+Terna ha trasmesso a questo Ministero, in qualita' di autorita'
+procedente e ai soggetti competenti in materia ambientale,
+individuati dall'autorita' competente per la VAS, il Rapporto
+ambientale del Piano di sviluppo 2025 e la sintesi non tecnica, al
+fine di avviare la fase di consultazione di cui all'art. 13, comma 5
+e art. 14, del decreto legislativo n. 152 del 2006;
+Considerato che la Direzione generale mercati e infrastrutture
+energetiche del Ministero dell'ambiente e della sicurezza energetica,
+in qualita' di autorita' procedente, in data 21 marzo 2025, ha
+avviato la fase di consultazione pubblica, ai sensi dell'art. 14 del
+decreto legislativo n. 152 del 2006 e successive modificazioni ed
+integrazioni, con la pubblicazione del Piano di sviluppo 2025, del
+Rapporto ambientale e della sintesi non tecnica sul portale VAS del
+MASE, e che tale fase si e' conclusa in data 5 maggio 2025;
+Considerato che, con nota prot. n. Gruppoterna/P20250078876 del 30
+giugno 2025, acquisita con prot. MASE n. 124120 del 1° luglio 2025,
+Terna ha trasmesso all'autorita' competente per la VAS un documento
+integrativo volontario al Rapporto ambientale 2025, in risposta alle
+osservazioni pervenute durante la fase di consultazione;
+Visto il parere n. 391/2025/I/eel del 5 agosto 2025, con il quale
+l'ARERA ha espresso le sue valutazioni sullo schema di Piano di
+sviluppo 2025, con i seguenti termini e condizioni:
+1. preso atto che, per i seguenti interventi, non sono previste
+attivita' realizzative nell'orizzonte decennale del Piano:
+a) opera di interconnessione HVDC tra Italia e Slovenia,
+facente parte del piu' ampio intervento identificato con il codice
+200-I;
+b) intervento in valutazione 354-S «Interconnessione Isola del
+Giglio»;
+c) intervento in valutazione 630-S «Interconnessione Isola di
+Favignana»;
+d) intervento in valutazione 160-S «Nuova interconnessione 132
+kV Nava-S. Dalmas»;
+e) intervento 1-I «Incremento della capacita' di
+interconnessione con la Svizzera ai sensi della legge n. 99/2009»;
+f) intervento 167-P «Razionalizzazione Valchiavenna»;
+g) intervento in valutazione 205-S «Elettrodotto 380 kV
+Interconnessione Italia-Slovenia»;
+h) intervento in valutazione 206-S «Elettrodotto 380 kV
+Trasversale in Veneto»;
+i) interventi 563/1-P e 563/2-P «Dorsale ionica-tirrenica (HVDC
+Priolo-Rossano-Montecorvino-Latina)»;
+l) opera HVDC Fiumesanto-Montalto, ricompresa nell'intervento
+732-P;
+2. espresso valutazione favorevole sull'intervento
+«Interconnessione HVDC Italia-Montenegro», per il quale erano stati
+previsti approfondimenti nel precedente parere dell'ARERA, in
+considerazione delle stime aggiornate relative alla sua utilita' per
+il sistema elettrico;
+3. previsto che gli interventi «HVDC Milano-Montalto», codice
+355-P, «Dorsale Adriatica HVDC Foggia-Forli'», codice 447-P, l'opera
+«SardinianLink», ricompresa nell'intervento 732-P, e
+l'interconnessione «Nuovo HVDC Italia-Grecia», codice 554-P, per i
+quali e' previsto il riconoscimento delle spese preliminari alla
+realizzazione nell'ambito della cosiddetta approvazione a due fasi,
+non siano oggetto di approvazione;
+4. rilasciato il nulla osta all'approvazione dello schema di
+Piano di sviluppo 2025, ad esclusione delle opere e degli interventi
+di cui ai precedenti punti 1 e 3, e all'ulteriore condizione che:
+a) la valutazione sull'intervento di interconnessione
+Italia-Tunisia, codice 601-I, sia subordinata alle disposizioni e ai
+limiti di inclusione dei costi nelle tariffe definiti dalla
+deliberazione 176/2020/R/eel del 21 maggio 2020;
+b) la valutazione sull'intervento SA.CO.I.3
+Sardegna-Corsica-Italia Continentale, codice 301-P, sia subordinata
+alle disposizioni e ai limiti di inclusione dei costi nelle tariffe
+definiti dalla deliberazione 416/2024/R/eel del 17 ottobre 2024;
+5. confermato quali parti integranti e prioritarie del Piano di
+sviluppo 2025 i seguenti progetti promossi da soggetti diversi da
+Terna S.p.a.:
+a) PCI codice 2.4 «Interconnessione Somplago (IT)-Würmlach
+(AT)»;
+b) «Interconnessione AC 110 kV Redipuglia (IT)-Vrtojba (SI)»;
+c) «Interconnessione AC 110-132 kV Dekani (SI)-Zaule (IT)»;
+6. richiesto a Terna S.p.a., con riferimento al rapporto 2026 di
+avanzamento del Piano di sviluppo 2025, di chiarire lo stato di
+avanzamento:
+a) dell'intervento 412-P «Interventi sulla rete AT per la
+raccolta della produzione rinnovabile tra Campania e Molise»;
+b) dell'intervento 433-P «Rimozione derivazione rigida S.
+Angelo»;
+7. richiesto a Terna S.p.a., con riferimento ai successivi piani
+di sviluppo:
+a) di attribuire elevata priorita', per quanto fattibile alla
+luce delle ricorrenti complessita' autorizzative, ai progetti di
+interconnessione con Francia, Svizzera e Austria, in considerazione
+dell'utilita' di realizzare nuova capacita' di trasporto su tali
+frontiere;
+b) di identificare chiaramente le attivita' previste, con
+particolare riferimento alle localizzazioni e alle caratteristiche
+tecniche, per l'intervento 1-I «Incremento della capacita' di
+interconnessione con la Svizzera ai sensi della legge n. 99/2009» e
+per gli interventi allo studio «Corridoio Nord-Sud
+Italia-Svizzera-Germania» e «Galleria di Base del Brennero»;
+Visto il decreto del Ministro dell'ambiente e della sicurezza
+energetica, di concerto con il Ministro della cultura, 13 gennaio
+2026, n. 12 (nel seguito decreto 13 gennaio 2026), con il quale
+l'autorita' competente per la VAS ha emanato il parere motivato di
+VAS sul Piano di sviluppo 2025, con condizioni, raccomandazioni e
+suggerimenti sul Piano stesso e sul relativo Rapporto ambientale, con
+allegati il parere della Commissione tecnica di verifica dell'impatto
+ambientale VIA-VAS n. 117 del 6 ottobre 2025, registrato al prot.
+MASE n. 0015036 del 16 ottobre 2025, e il parere tecnico di
+competenza della Direzione generale archeologia belle arti e
+paesaggio del Ministero della cultura, acquisito con prot. MASE n.
+0115948 del 18 giugno 2025;
+Vista la nota prot. Gruppoterna/P20260021889 del 17 febbraio 2026
+acquisita con prot. MASE n. 33895 del 17 febbraio 2026, con la quale
+Terna, in riferimento al provvedimento di VAS, ha trasmesso
+all'autorita' competente per la VAS il documento integrativo al
+Rapporto ambientale «Addendum al RA Piano di sviluppo 2025»;
+Vista la nota prot. MASE n. 46206 del 2 marzo 2026, con la quale
+l'autorita' procedente ha invitato le amministrazioni regionali ad
+esprimere il proprio parere sul Piano di sviluppo 2025, ai sensi
+dell'art. 36, comma 12, del decreto legislativo n. 93 del 2011;
+Vista la nota acquisita con prot. MASE n. 84351 del 20 aprile 2026,
+con la quale Terna S.p.a. ha trasmesso all'autorita' procedente e
+all'ARERA istanza di integrazione del Piano decennale di sviluppo
+della rete elettrica di trasmissione nazionale 2025, relativa ai
+progetti «Interconnessione 380 kV Italia-Austria (Le Cave-Ahrental)»
+e «Interconnessione 220 kV Italia-Austria (Somplago-Würmlach)»,
+formulando, con riferimento al primo progetto, anche una richiesta di
+riconoscimento dei costi preliminari;
+Considerato che l'istanza di integrazione presentata da Terna e'
+intervenuta successivamente al parere dell'ARERA n. 391/2025/I/eel
+del 5 agosto 2025 e al parere motivato di valutazione ambientale
+strategica di cui al decreto 13 gennaio 2026;
+Ritenuto pertanto di procedere con un'istruttoria dedicata
+interessando l'autorita' competente e le amministrazioni territoriali
+rilevanti in relazione ai progetti oggetto della richiesta di
+integrazione di Terna, al fine di assorbire le relative valutazioni
+nell'ambito del medesimo processo di approvazione del Piano di
+sviluppo 2025;
+Vista la nota prot. MASE n. 106080 del 19 maggio 2026, con la quale
+l'autorita' procedente ha informato la Regione autonoma
+Friuli-Venezia Giulia dell'istanza di integrazione relativa al
+progetto «Interconnessione 220 kV Italia-Austria
+(Somplago-Würmlach)», invitandola a far pervenire eventuali
+osservazioni entro dieci giorni dalla trasmissione della nota;
+Vista la nota prot. MASE n. 106086 del 19 maggio 2026, con la quale
+l'autorita' procedente ha informato la Provincia autonoma di
+Bolzano-Alto Adige dell'istanza di integrazione relativa al progetto
+«Interconnessione 380 kV Italia-Austria (Le Cave-Ahrental)»,
+invitandola a far pervenire eventuali osservazioni entro dieci giorni
+dalla trasmissione della nota;
+Considerato che non sono pervenute osservazioni da parte delle
+amministrazioni territoriali interessate dai progetti cui fa
+riferimento l'istanza di integrazione del Piano di sviluppo 2025;
+Vista la nota acquisita con prot. MASE n. 116242 del 1° giugno
+2026, con la quale Terna S.p.a. ha trasmesso l'istanza di
+integrazione anche all'autorita' competente per la VAS, chiedendo di
+esprimersi in merito all'eventuale necessita' di sottoporre a
+verifica di assoggettabilita' a valutazione ambientale strategica le
+modifiche apportate al Piano di sviluppo 2025 con i due interventi
+sopra richiamati, rispetto a quanto gia' valutato nell'ambito del
+parere motivato di cui al decreto 13 gennaio 2026;
+Vista la nota prot. MASE n. 0136812 del 30 giugno 2026, con la
+quale l'Autorita' competente per la VAS ha ritenuto che
+l'integrazione proposta da Terna S.p.a. non introduca modifiche
+sostanziali rispetto al quadro gia' esaminato nell'ambito della
+valutazione ambientale strategica del Piano di sviluppo 2025 e non
+determini ulteriori effetti ambientali significativi e, pertanto,
+sulla base delle informazioni disponibili, non ha ravvisato la
+necessita' di sottoporre l'integrazione a verifica di
+assoggettabilita' a valutazione ambientale strategica, fermo restando
+il rispetto degli eventuali ulteriori adempimenti autorizzativi e
+ambientali previsti dalla normativa vigente;
+Visto il parere n. 237/2026/I/eel reso dall'ARERA il 2 luglio 2026,
+con il quale l'ARERA ha rilasciato il nulla osta all'approvazione del
+progetto «Interconnessione 220 kV Italia-Austria (Somplago-Würmlach)»
+e, con riferimento al progetto «Interconnessione 380 kV
+Italia-Austria (Le Cave-Ahrental)», tenuto conto delle interlocuzioni
+con Terna, ha attestato che lo stesso rimane in valutazione e che non
+sono previste attivita' realizzative nell'orizzonte decennale di
+piano, fatta salva la possibilita' di proporre tale intervento come
+progetto pianificato nei futuri piani di sviluppo;
+Considerato altresi' che con il citato parere n. 237/2026/I/eel
+l'ARERA ha richiesto a Terna S.p.a. di trasmettere alla medesima
+autorita' entro il 31 gennaio 2027 gli aggiornamenti informativi
+relativi ai progetti Somplago-Würmlach e Le Cave-Ahrental, secondo
+quanto specificato nel medesimo parere;
+Vista la nota prot. MASE n. 153188 del 17 luglio 2026, con la quale
+l'autorita' procedente, ai fini dell'art. 15, comma 2, del decreto
+legislativo n. 152 del 2006, ha avviato il confronto con l'autorita'
+competente per la VAS, alla luce del parere motivato di cui al
+decreto 13 gennaio 2026 e della valutazione delle integrazioni al
+Rapporto ambientale sottoposte da Terna, convocando una riunione,
+tenutasi in data 22 luglio 2026 e proseguita il 30 luglio 2026, con
+la partecipazione dei rappresentanti del Ministero della cultura;
+Vista la nota prot. MASE n. 211703 del 12 ottobre 2026, con la
+quale l'autorita' procedente ha trasmesso all'autorita' competente
+per la VAS e al Ministero della cultura, il verbale della riunione
+svoltasi ai fini della collaborazione istituzionale di cui all'art.
+15, comma 2, del decreto legislativo n. 152 del 2006;
+Considerato che, nell'ambito del predetto confronto istituzionale,
+le amministrazioni hanno concordato in particolare le indicazioni
+metodologiche di cui Terna dovra' tener conto nelle successive fasi
+progettuali dei singoli interventi di sviluppo;
+Considerato che l'autorita' procedente ha predisposto, ai sensi
+dell'art. 17 del decreto legislativo n. 152 del 2006, tenuto conto
+degli esiti del predetto confronto istituzionale, la dichiarazione di
+sintesi, come condivisa con l'autorita' competente per la VAS e il
+Ministero della cultura, che illustra in che modo le considerazioni
+ambientali siano state integrate nel Piano di sviluppo 2025, nonche'
+le modalita' per ulteriori integrazioni e le misure adottate in
+merito al monitoraggio di cui all'art. 18 del decreto legislativo n.
+152 del 2006;
+Vista la nota prot. MASE n. 215881 del 16 ottobre 2026, con la
+quale l'autorita' procedente ha trasmesso all'autorita' competente
+per la VAS e al Ministero della cultura la dichiarazione di sintesi;
+Ritenuto, in merito ai progetti di interconnessione con le Isole
+inseriti nel Piano di sviluppo 2025 come progetti in valutazione per
+i quali non sono previste attivita' realizzative nell'orizzonte
+decennale del Piano, di raccomandare a Terna un riesame dei medesimi,
+qualora intervengano modifiche degli scenari di riferimento o delle
+esigenze del sistema elettrico, nell'ambito dei successivi Piani di
+sviluppo, affinche' si tenga conto del principio costituzionale di
+cui all'art. 119 introdotto dalla legge costituzionale 7 novembre
+2022, n. 2, relativo al riconoscimento delle peculiarita' delle isole
+e al superamento degli svantaggi derivanti dall'insularita';
+Ritenuto, per quanto sopra esposto, di recepire le valutazioni
+dell'ARERA sul Piano di sviluppo 2025 contenute nel parere n.
+391/2025/I/eel reso il 5 agosto 2025, nonche' le valutazioni della
+medesima autorita' sulla successiva proposta di integrazione al Piano
+di sviluppo 2025, di cui al parere n. 237/2026/I/eel reso il 2 luglio
+2026;
+Preso atto dei pareri delle regioni sottoelencati:
+nota acquisita con prot. MASE n. 93561 del 1° maggio 2026 della
+Giunta regionale della Regione Veneto;
+nota acquisita con prot. MASE n. 101875 del 13 maggio 2026 della
+Direzione generale enti locali montagna, risorse energetiche,
+utilizzo risorsa idrica della Regione Lombardia;
+nota acquisita con prot. MASE n. 70782 del 31 marzo 2026 della
+Direzione generale di area sviluppo economico della Regione Liguria;
+nota acquisita con prot. MASE n. 72388 del 2 aprile 2026 del
+Dipartimento sviluppo economico della Regione Puglia;
+nota acquisita con prot. MASE n. 185425 dell'8 settembre 2026 del
+Dipartimento regionale dell'energia della Regione Siciliana;
+Considerata la coerenza del Piano di sviluppo proposto per l'anno
+2025 con gli obiettivi e i contenuti dati dalla legge, oltre che con
+gli obiettivi in materia di fonti rinnovabili, di decarbonizzazione e
+di adeguatezza e sicurezza del sistema energetico stabiliti nel
+PNIEC;
+Ritenuto, pertanto, di adottare il provvedimento di approvazione
+del Piano di sviluppo 2025, essendosi favorevolmente conclusa
+l'istruttoria del procedimento;
+
+Decreta:
+
+Art. 1
+
+1. E' approvato il Piano di sviluppo della rete elettrica di
+trasmissione nazionale relativo all'anno 2025 predisposto dalla
+societa' Terna S.p.a., nonche' la successiva proposta di
+integrazione, nei limiti e tenuto conto delle prescrizioni e delle
+raccomandazioni riportate in premessa.
+
+Art. 2
+
+1. Il presente decreto acquista efficacia il giorno successivo a
+quello della sua pubblicazione nella Gazzetta Ufficiale della
+Repubblica italiana.
+2. Il presente decreto unitamente al Piano di sviluppo 2025 e alla
+documentazione oggetto dell'istruttoria, ivi compresa la
+documentazione relativa al parere motivato di cui al decreto 13
+gennaio 2026, la dichiarazione di sintesi e le misure adottate in
+merito al monitoraggio, e' altresi' pubblicato sul sito istituzionale
+del Ministero dell'ambiente e della sicurezza energetica.
+
+Art. 3
+
+1. Avverso la presente approvazione e' ammesso ricorso
+giurisdizionale al Tribunale amministrativo regionale competente o,
+in alternativa, ricorso straordinario al Capo dello Stato, nel
+termine, rispettivamente, di sessanta e centoventi giorni dalla data
+di pubblicazione del presente decreto nella Gazzetta Ufficiale della
+Repubblica italiana.
+Roma, 10 dicembre 2026
+
+Il Ministro: Pichetto Fratin

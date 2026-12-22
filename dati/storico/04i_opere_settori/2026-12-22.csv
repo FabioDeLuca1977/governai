@@ -1,0 +1,13 @@
+settore,costo,disponibili,mancano,coperti_pct
+Ferrovie,253414,133836,119578,52.8
+Strade e autostrade,172985,121654,51331,70.3
+Metropolitane e tram,65110,52007,13103,79.9
+Porti e interporti,20525,16006,4519,78.0
+Ponte sullo Stretto,13532,14312,-780,105.8
+Aeroporti,8128,5323,2805,65.5
+Ciclovie,2639,618,2021,23.4
+Mo.S.E.,6689,6689,0,100.0
+Acqua,5529,4803,726,86.9
+Energia,2382,2382,0,100.0
+Edilizia pubblica,2138,1807,331,84.5
+Altre,686,700,-14,102.0
