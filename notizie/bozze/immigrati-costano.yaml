@@ -1,0 +1,122 @@
+id: immigrati-costano
+tipo: notizia
+titolo: "Gli immigrati costano allo Stato più di quanto versano, e ci rubano il lavoro"
+tema: Immigrazione e conti pubblici
+data: "2026-12-23"
+riverifica: "2027-03-23"
+giudizio: fuorviante
+in_breve: >-
+  Le stime disponibili danno un saldo leggermente positivo: circa 45 miliardi tra tasse e contributi contro
+  circa 44 di spese (anno 2024). Il saldo però è piccolo, è una stima di una fondazione privata e dipende dal metodo:
+  un conto ufficiale e aggiornato dello Stato non l'abbiamo trovato. Sul lavoro, gli studi non trovano una perdita media di posti o di
+  salario per chi è nato in Italia; trovano però più concorrenza per chi fa lavori simili a quelli dei nuovi arrivati.
+  Gli stranieri guadagnano in media un terzo in meno, quasi tutto perché fanno lavori e contratti peggiori.
+fatti:
+  - testo: "Entrate fiscali e contributive attribuite agli stranieri: 45,0 miliardi, di cui 26,5 di contributi sociali. Spesa pubblica attribuita: 44,0 miliardi, di cui 19,4 di protezione sociale, 8,3 di scuola e 5,7 di sanità. Saldo: circa +1 miliardo."
+    tipo: stima
+    fonte: "Fondazione Leone Moressa, Rapporto sull'economia dell'immigrazione 2026, sintesi ufficiale (tabella con metodo del costo medio, anno 2024; elaborazione su dati MEF, ISTAT e INPS)"
+    link: https://www.fondazioneleonemoressa.org/new/wp-content/uploads/2026/10/Executive-Summary-2026-FLM_ita.pdf
+  - testo: "Il metodo conta. L'OCSE fa tre calcoli per l'Italia (media 2006-2018): il saldo dei nati all'estero è +1,9% del PIL contando solo tasse e prestazioni individuali, +1,5% aggiungendo i servizi pubblici divisi per abitante, +0,6% se si divide per abitante anche la spesa per beni come la difesa. È sempre positivo e sopra la media dei paesi OCSE. Se si contano anche i figli nati in Italia scende a +1,5%, +1,1% e +0,2%."
+    fonte: "OCSE, International Migration Outlook 2021, capitolo 4, tabelle 4.1 e 4.2 (riga ITA)"
+    link: https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/10/international-migration-outlook-2021_ea4f9277/29f23e9d-en.pdf
+  - testo: "Uno studio su dati europei del 1996-2010 trova che, quando gli immigrati aumentano, i lavoratori del paese si spostano verso mansioni più complesse. Il numero totale dei loro posti di lavoro non cala. Con il doppio degli immigrati le retribuzioni medie salirebbero dello 0,7%. Lo studio riguarda l'Europa, non solo l'Italia."
+    tipo: stima
+    fonte: "Banca d'Italia, Temi di discussione n. 886, ottobre 2012 (sintesi in italiano)"
+    link: https://www.bancaditalia.it/pubblicazioni/temi-discussione/2012/2012-0886/index.html
+  - testo: "Secondo la rassegna degli studi fatta dalla Banca d'Italia, l'effetto complessivo dell'immigrazione su occupazione e salari dei nativi è vicino a zero. Nel breve periodo chi ha competenze simili a quelle dei nuovi arrivati, compresi gli immigrati già presenti, può avere più concorrenza. Con arrivi di lavoratori poco qualificati i risultati degli studi sono contrastanti, e alcuni trovano effetti negativi."
+    fonte: "Banca d'Italia, Questioni di economia e finanza n. 923, aprile 2025, paragrafo sugli effetti dell'immigrazione"
+    link: https://www.bancaditalia.it/pubblicazioni/qef/2025-0923/QEF_923_25_ITA.pdf
+  - testo: "Nel settore privato non agricolo, nel 2022, gli immigrati guadagnano in un anno il 33% in meno dei nativi. A parità di contratto, qualifica, comune e tipo di impresa la differenza scende al 4,1%. L'81% degli immigrati è operaio, contro il 49% dei nativi; lavorano più spesso in imprese a basso valore aggiunto."
+    fonte: "Banca d'Italia, Questioni di economia e finanza n. 923, aprile 2025, paragrafo 3.3 e figura 8 (dati INPS su circa 106.000 imprese)"
+    link: https://www.bancaditalia.it/pubblicazioni/qef/2025-0923/QEF_923_25_ITA.pdf
+  - testo: "Negli archivi INPS del 2025 ci sono 4.767.519 stranieri: l'85,9% sono lavoratori attivi, l'8,8% pensionati, il 5,3% riceve un sostegno al reddito come la disoccupazione. Nel 2024 erano 4.611.267, con l'86,3% di lavoratori e l'8,2% di pensionati. Oggi versano contributi e ricevono poche pensioni, ma una parte dei contributi diventerà pensione in futuro."
+    fonte: "INPS, Osservatorio sugli stranieri, dati 2016-2025 (10 dicembre 2026) e dati del 2024 (1 dicembre 2025)"
+    link: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sugli-stranieri-pubblicati-i-dati-2016-2025.html
+  - testo: "I dipendenti stranieri del settore privato sono 3,6 milioni nel 2025, con una retribuzione media di circa 17.500 euro l'anno: circa 19.600 fuori dall'agricoltura, 10.700 in agricoltura, 10.000 nel lavoro domestico."
+    fonte: "INPS, Osservatorio sugli stranieri, dati 2016-2025 (10 dicembre 2026)"
+    link: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sugli-stranieri-pubblicati-i-dati-2016-2025.html
+  - testo: "Accoglienza: nel 2025 il programma del Ministero dell'Interno su immigrazione e accoglienza ha avuto stanziamenti definitivi per circa 2,6 miliardi (2,3 all'inizio dell'anno). Il dossier riporta che è stato impegnato il 97% delle risorse e pagato nell'anno il 77,9% degli impegni, ma non precisa se queste due quote riguardano il solo programma dell'Interno o l'intera missione, condivisa con altri due ministeri. Nel 2023 gli stanziamenti definitivi erano 2,25 miliardi."
+    fonte: "Camera dei deputati, Servizio studi, dossier sul Rendiconto 2025 e Assestamento 2026, I Commissione (17 luglio 2026), che riassume la relazione della Corte dei conti; per il 2023 il dossier AC0259 del 16 luglio 2024"
+    link: https://documenti.camera.it/leg19/dossier/pdf/AC0510.pdf
+  - testo: "Chi decide: quanti stranieri possono entrare per lavoro lo fissa il governo con un decreto del Presidente del Consiglio (il «decreto flussi»). Sono 452.000 ingressi per il 2023-2025 (decreto del 27 settembre 2023) e 497.550 per il 2026-2028 (decreto del 2 ottobre 2025, Gazzetta Ufficiale n. 240 del 15 ottobre 2025). Solo l'11% dei nuovi permessi è per lavoro; il 51% è per protezione e motivi umanitari, il 32% per famiglia. I soldi dell'accoglienza sono nel bilancio dello Stato, proposto dal governo e approvato dal Parlamento."
+    fonte: "D.P.C.M. 27 settembre 2023 (in Banca d'Italia, Questioni di economia e finanza n. 923, tabella 2); D.P.C.M. 2 ottobre 2025, Gazzetta Ufficiale n. 240 del 15 ottobre 2025, con i numeri nella nota del Ministero del Lavoro del 16 ottobre 2025; quote dei permessi dalla sintesi del Rapporto 2026 della Fondazione Leone Moressa, che arrotonda gli ingressi 2026-2028 a 497.500"
+    link: https://www.fondazioneleonemoressa.org/new/wp-content/uploads/2026/10/Executive-Summary-2026-FLM_ita.pdf
+manca:
+  - "Chi sono «gli immigrati»: lavoratori residenti da anni, richiedenti asilo e irregolari hanno conti molto diversi. Le stime parlano a volte di cittadini stranieri, a volte di nati all'estero: non sono lo stesso gruppo."
+  - "Il costo dell'accoglienza, la voce più citata, è solo una parte del bilancio complessivo: circa 2,6 miliardi stanziati nel 2025, contro 44 miliardi di spesa totale attribuita agli stranieri nella stima Moressa."
+  - "Il saldo dipende più dal reddito e dall'età che dalla cittadinanza: chi è giovane e lavora versa più di quanto riceve, chi guadagna poco versa poco."
+  - "Il tempo: oggi gli stranieri sono giovani e ricevono poche pensioni. I pensionati stranieri negli archivi INPS sono già saliti da 378.645 nel 2024 a 417.269 nel 2025."
+  - "La demografia: tra il 2005 e il 2023 la crescita dell'occupazione in Italia è venuta dai lavoratori nati all'estero (Banca d'Italia, QEF n. 923)."
+  - "Il lavoro nero non è nei dati INPS e fiscali: lì non si versano né tasse né contributi."
+punti_di_vista:
+  - chi: Di mercato
+    testo: "L'immigrazione conviene se è scelta sui bisogni delle imprese: ingressi regolari per lavoro più semplici, permessi per competenze, decisioni rapide sulle domande d'asilo."
+  - chi: Sociale
+    testo: "Il punto debole sono salari bassi e lavoro nero, che danneggiano stranieri e italiani: corsi di lingua, riconoscimento dei titoli, lotta al caporalato, contratti applicati davvero."
+  - chi: Istituzionale, attento alla sicurezza
+    testo: "Senza controllo dei confini e delle regole la fiducia cala anche con i conti in pareggio: distinguere asilo e lavoro, rimpatri effettivi, e un bilancio ufficiale annuale dell'immigrazione con metodo dichiarato."
+valori: [RIS, SIC, EQU, FUT]
+domande:
+  - "Quando leggi un costo, è il costo totale o una sola voce? E le entrate sono contate?"
+  - "Il numero parla di cittadini stranieri, di nati all'estero o di richiedenti asilo?"
+  - "Il problema è l'immigrazione in sé, o il lavoro nero e i salari bassi?"
+da_verificare:
+  - "Non abbiamo trovato un saldo ufficiale e aggiornato tra entrate e spese per gli stranieri pubblicato da MEF, ISTAT o Ufficio parlamentare di bilancio: non possiamo escludere che esista. La Banca d'Italia (QEF n. 923) cita stime dell'INPS del 2017 con un effetto positivo sui conti pubblici: non le abbiamo lette. Il dato di 45 e 44 miliardi è una stima della Fondazione Leone Moressa; l'ultima stima OCSE si ferma al 2018."
+  - "Accoglienza 2025: le quote di impegni e pagamenti vengono dal dossier della Camera, che riassume la Corte dei conti; non abbiamo letto la relazione originale della Corte. Il dossier non dice in modo chiaro se il 97% e il 77,9% riguardano il programma del Ministero dell'Interno o l'intera missione, e usa la parola «missione» anche per i 2,3 e 2,6 miliardi che attribuisce al programma dell'Interno: vanno controllati sulla relazione della Corte. Il programma comprende anche voci diverse dall'accoglienza, come i rapporti con le confessioni religiose. L'importo esatto pagato per la sola accoglienza resta da trovare."
+  - "L'idea che gli immigrati aiutino soprattutto il lavoro degli italiani più istruiti e delle donne, scritta nella versione precedente, non è nella sintesi dello studio n. 886 che abbiamo letto: l'abbiamo tolta finché non troviamo lo studio che la sostiene per l'Italia."
+  - "Uno studio della Banca d'Italia del 2026 su immigrazione e crescita nei paesi OCSE è citato dalla stampa: non l'abbiamo ancora trovato né letto."
+fonti:
+  - [https://www.fondazioneleonemoressa.org/new/wp-content/uploads/2026/10/Executive-Summary-2026-FLM_ita.pdf, "Fondazione Leone Moressa, sintesi del Rapporto 2026"]
+  - [https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/10/international-migration-outlook-2021_ea4f9277/29f23e9d-en.pdf, "OCSE, International Migration Outlook 2021"]
+  - [https://www.bancaditalia.it/pubblicazioni/temi-discussione/2012/2012-0886/index.html, "Banca d'Italia, Temi di discussione n. 886 (2012)"]
+  - [https://www.bancaditalia.it/pubblicazioni/qef/2025-0923/index.html, "Banca d'Italia, Questioni di economia e finanza n. 923 (2025)"]
+  - [https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sugli-stranieri-pubblicati-i-dati-2016-2025.html, "INPS, Osservatorio sugli stranieri, dati 2016-2025"]
+  - [https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.osservatorio-sugli-stranieri-i-dati-del-2024.html, "INPS, Osservatorio sugli stranieri, dati del 2024"]
+  - [https://documenti.camera.it/leg19/dossier/pdf/AC0510.pdf, "Camera dei deputati, dossier sul Rendiconto 2025, I Commissione"]
+  - [https://documenti.camera.it/leg19/dossier/pdf/AC0259.pdf, "Camera dei deputati, dossier sul Rendiconto 2023, I Commissione"]
+  - [https://www.gazzettaufficiale.it/eli/id/2025/10/15/25A05656/sg, "Gazzetta Ufficiale, D.P.C.M. 2 ottobre 2025: flussi di ingresso 2026-2028"]
+  - [https://lavoro.gov.it/priorita/pagine/flussi-2026-2028-pubblicato-il-decreto-da-oltre-497mila-ingressi, "Ministero del Lavoro, i numeri del decreto flussi 2026-2028"]
+  - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo1.md, "La nostra ricerca completa"]
+correzioni:
+  - "7 dic 2026: cifre Moressa verificate sulla sintesi ufficiale (anno d'imposta 2024); corretto il dato OCSE, che per l'Italia è positivo (+0,6/+1,9% del PIL), non vicino allo zero; aggiunti dati INPS e accoglienza."
+  - "23 dic 2026: dati INPS aggiornati al 2025 (lavoratori attivi 85,9%, pensionati 8,8%; per il 2024 i valori esatti erano 86,3% e 8,2%). Accoglienza aggiornata al 2025 (circa 2,6 miliardi stanziati). Corretto il riassunto dello studio n. 886 della Banca d'Italia: riguarda l'Europa e non parla di italiani più istruiti e donne. Aggiunti il link e i numeri dello studio n. 923 e chi decide gli ingressi. Giudizio invariato."
+
+# solo nella bozza
+motivo: "Fonte cambiata: sono cambiate la pagina della Banca d'Italia sullo studio n. 886 e la notizia INPS sull'Osservatorio stranieri 2024; nel frattempo l'INPS ha pubblicato i dati del 2025 (10 dicembre 2026)."
+controllo:
+  esito: concorda_con_correzioni
+  note: >-
+    Secondo controllo indipendente, 23 dicembre 2026. Ho aperto tutti i link dei fatti e delle fonti: si aprono tutti
+    (la pagina GitHub ha risposto al secondo tentativo). Ho confrontato numeri e date con le fonti.
+    CORRISPONDONO: Fondazione Moressa 2026 (45,0 e 44,0 miliardi, saldo +1,0, contributi 26,5, protezione sociale 19,4,
+    scuola 8,3, sanità 5,7, tabella 2024 a costo medio; permessi 11%, 51%, 32%). OCSE 2021, tabella 4.1 riga ITA
+    (1,87, 1,48, 0,57; medie 1,56, 0,88, -0,16) e tabella 4.2 (1,50, 1,11, 0,20), media 2006-2018. Banca d'Italia,
+    Temi di discussione n. 886, ottobre 2012: dati dell'Unione europea 1996-2010, +0,7% delle retribuzioni medie con il
+    doppio degli immigrati, nessun calo del numero complessivo di posti; la sintesi non parla di istruiti e donne.
+    Banca d'Italia, Questioni di economia e finanza n. 923, aprile 2025: effetti vicini a zero, concorrenza per chi ha
+    competenze simili, divario del 33% che scende al 4,1%, 81% di operai contro 49%, circa 106.000 imprese, anno 2022,
+    452.000 ingressi 2023-2025 con D.P.C.M. 27 settembre 2023. INPS: notizia del 10 dicembre 2026 (4.767.519; 85,9%;
+    8,8%; 5,3%; 3,6 milioni di dipendenti privati; 17.500, 19.600, 10.700 e 10.000 euro; 417.269 pensionati) e notizia
+    del 1 dicembre 2025 (4.611.267; 86,3%; 8,2%; 378.645 pensionati). Camera, dossier del 17 luglio 2026 (circa 2,6
+    miliardi, da 2,3; 97%; 77,9%) e dossier del 16 luglio 2024 (2,25 miliardi).
+    CORREZIONI FATTE: 1) Decreto flussi 2026-2028: la bozza scriveva 497.500, che è la cifra arrotondata della sintesi
+    Moressa; l'atto ne prevede 497.550 (164.850 + 165.850 + 166.850). Corretto il numero, aggiunti gli estremi dell'atto
+    (D.P.C.M. 2 ottobre 2025, Gazzetta Ufficiale n. 240 del 15 ottobre 2025) e due link nelle fonti; aggiunto nel testo
+    anche l'atto del 2023-2025. I tre numeri annuali li ho letti nella nota del Ministero del Lavoro del 16 ottobre
+    2025; sulla pagina della Gazzetta ho verificato titolo, data e numero, non il testo degli articoli.
+    2) Accoglienza: il dossier della Camera dà 97% e 77,9% subito dopo una frase sulla «Missione» e non dice se
+    riguardano il programma dell'Interno o l'intera missione. La bozza li attribuiva al programma senza riserve: ora il
+    fatto dice che il dossier non lo precisa, e la voce in «da verificare» lo ripete. Anche i 2,3 miliardi iniziali
+    nel dossier sono detti «della Missione»; li ho lasciati al programma perché 2,6 miliardi è il 69,8% della missione
+    intera, quindi 2,3 e 2,6 non possono essere il totale della missione. Resta da controllare sulla relazione della
+    Corte dei conti. 3) Saldo ufficiale: «non esiste» era più netto di quanto le fonti permettano (non si dimostra con
+    una ricerca, e lo stesso studio n. 923 cita stime INPS del 2017 sull'effetto sui conti pubblici). Attenuato in
+    «non ne abbiamo trovato» sia in «da verificare» sia nella frase di «in breve».
+    GIUDIZIO: concordo con «fuorviante». Le due stime disponibili (una privata, una dell'OCSE) danno un saldo positivo
+    ma piccolo e dipendente dal metodo; sul lavoro la rassegna della Banca d'Italia non trova un danno medio ma segnala
+    effetti negativi per alcuni gruppi, e la bozza lo dice. Il giudizio non poggia su dati «da verificare».
+    REGOLE: nessun nome di persona; tre punti di vista; nessuna frase copiata oltre 15 parole; nessuna parte politica
+    nominata. OSSERVAZIONI NON CORRETTE: la frase di «in breve» sul terzo in meno di guadagno vale per i dipendenti
+    privati non agricoli del 2022, non per tutti gli stranieri; il fatto sul lavoro nero in «manca» non ha una fonte
+    propria; la voce «23 dic 2026» in «correzioni» non cita le tre correzioni di questo controllo, che riguardano solo
+    testo nuovo di questa bozza.

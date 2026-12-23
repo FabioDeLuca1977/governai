@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-22T14:15",
+ "generato": "2026-12-23T11:38",
  "schede": {
   "pensione-67-anni": {
    "stato": "fonte_cambiata",
@@ -230,10 +230,26 @@
    "controllo": "concorda_con_correzioni"
   },
   {
+   "id": "euro-prezzi-raddoppiati",
+   "titolo": "Con l'euro i prezzi sono raddoppiati",
+   "data": "2026-12-23",
+   "motivo": "Fonte cambiata: la pagina della Banca d'Italia sui Temi di discussione n. 532 ha un'impronta diversa. Sono cambiati menu, piè di pagina e avviso sui cookie (lo stesso giorno risultano cambiate tutte le pagine della Banca d'Italia che seguiamo); titolo, autori, data e file dello studio sono gli stessi della copia del 2019 su Internet Archive. Non abbiamo una copia del 7 dicembre per un confronto diretto. Riletto il testo completo dello studio: sostiene il fatto citato. Ricontrollati tutti i numeri sulle fonti: tabella ISTAT e stima 0,2-0,8 punti confermate; salari reali confermati (−5,2%, +14,5%, +20,1%). Giudizio invariato. Correzioni: le bollette non sono «salite meno», luce e gas sono più che raddoppiati dal 2002 (Eurostat); il caffè «davvero raddoppiato» non ha una fonte ufficiale e passa tra i punti da verificare; le case nel 2000-2008 sono a +42% reale e non +43% (dato OCSE rivisto); lo studio del 2003 è di due ricercatori e non una stima ufficiale dei due enti; «circa 7%» l'anno nel 2021-2023 diventa 6,7%. Aggiunti: indice europeo (+59,6%), prezzi per voce, chi ha fissato il cambio, riquadro della BCE del 2002.",
+   "aggiorna": true,
+   "controllo": "concorda"
+  },
+  {
    "id": "giovani-svogliati",
    "titolo": "Le nuove generazioni sono svogliate, ed è per questo che l'Italia va così",
    "data": "2026-12-08",
    "motivo": "Fonte cambiata: Eurostat ha ripubblicato la tabella nama_10_pc il 7 dicembre 2026. Riaperta l'8 dicembre: i valori usati dalla scheda sono uguali a quelli controllati il 7 dicembre (Italia 30.630 euro nel 2000, 31.510 nel 2008, 32.680 nel 2023, 33.260 nel 2025 provvisorio; crescita 0,35% e 0,24% l'anno). Giudizio invariato. Riaperte anche le altre tabelle Eurostat (interessi, istruzione, contratti a termine, NEET, laureati): numeri confermati.",
+   "aggiorna": true,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "immigrati-costano",
+   "titolo": "Gli immigrati costano allo Stato più di quanto versano, e ci rubano il lavoro",
+   "data": "2026-12-23",
+   "motivo": "Fonte cambiata: sono cambiate la pagina della Banca d'Italia sullo studio n. 886 e la notizia INPS sull'Osservatorio stranieri 2024; nel frattempo l'INPS ha pubblicato i dati del 2025 (10 dicembre 2026).",
    "aggiorna": true,
    "controllo": "concorda_con_correzioni"
   },

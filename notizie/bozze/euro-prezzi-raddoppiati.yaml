@@ -1,0 +1,124 @@
+id: euro-prezzi-raddoppiati
+tipo: notizia
+titolo: "Con l'euro i prezzi sono raddoppiati"
+tema: Prezzi e salari
+data: "2026-12-23"
+riverifica: "2027-03-23"
+giudizio: falso
+in_breve: >-
+  Dal 2002 al 2025 i prezzi sono saliti del 51% secondo l'indice ISTAT usato per le rivalutazioni, e del 60% secondo
+  l'indice europeo: circa il 2% l'anno, non il 100%. Negli ultimi undici anni di lira erano saliti quasi altrettanto,
+  il 47%, in metà del tempo. Alcune voci sono salite molto più della media: luce e gas sono più che raddoppiati,
+  ristoranti e bar sono a +76%. Altre sono salite poco o sono scese, come vestiti e telefonia. Sulla sensazione di
+  impoverimento pesano anche i salari, che in termini reali sono sotto il livello del 2000, e le case, salite molto
+  tra il 2000 e il 2008.
+tabella_titolo: "Quanto sono saliti i prezzi"
+tabella:
+  - ["Periodo", "Aumento totale", "All'anno"]
+  - ["1990-2001 (lira)", "47,3%", "3,6%"]
+  - ["2002-2025 (euro)", "51,4%", "1,8%"]
+  - ["2021-2023 (energia)", "13,9%", "6,7%"]
+tabella_fonte: >-
+  Nostro calcolo sui coefficienti ISTAT per rivalutare i valori monetari (indice FOI senza tabacchi), edizione
+  1861-2025: 2,285 per il 1990, 1,551 per il 2001, 1,514 per il 2002, 1,165 per il 2021, 1,023 per il 2023.
+fatti:
+  - testo: "Dal 2002 al 2025 i prezzi al consumo sono saliti del 51,4%, cioè dell'1,8% l'anno in media. Dal 1990 al 2001, con la lira, erano saliti del 47,3%, cioè del 3,6% l'anno."
+    fonte: "ISTAT, coefficienti annuali 1861-2025 (indice FOI senza tabacchi); le percentuali sono un nostro calcolo sui coefficienti"
+    link: https://www.istat.it/wp-content/uploads/2026/01/coefficienti_annuali_1861_2025.pdf
+  - testo: "Con l'indice europeo dei prezzi (IPCA), che comprende anche i tabacchi, l'aumento dal 2002 al 2025 è del 59,6%, cioè del 2,1% l'anno. Anche con questa misura i prezzi non sono raddoppiati."
+    fonte: "Eurostat, serie prc_hicp_aind, indice generale per l'Italia, medie annue (77,9 nel 2002 e 124,3 nel 2025); serie aggiornata il 6 febbraio 2026"
+    link: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?geo=IT&unit=INX_A_AVG&coicop=CP00&coicop=CP111&coicop=CP1111&coicop=CP01&coicop=CP03&coicop=CP08&coicop=CP045&sinceTimePeriod=2000"
+  - testo: "Le voci non si sono mosse insieme. Dal 2002 al 2025: elettricità, gas e altri combustibili +141%; ristoranti e bar +76%; alimentari e bevande analcoliche +73%; abbigliamento e scarpe +25%; comunicazioni −56%."
+    fonte: "Eurostat, serie prc_hicp_aind, voci CP045, CP1111, CP01, CP03 e CP08 per l'Italia; nostro calcolo sulle medie annue"
+    link: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?geo=IT&unit=INX_A_AVG&coicop=CP00&coicop=CP111&coicop=CP1111&coicop=CP01&coicop=CP03&coicop=CP08&coicop=CP045&sinceTimePeriod=2000"
+  - testo: "Il cambio di 1.936,27 lire per un euro lo ha fissato il Consiglio dell'Unione europea il 31 dicembre 1998, su proposta della Commissione e sentita la Banca centrale europea. Vale dal 1° gennaio 1999. I prezzi in euro, invece, li hanno fissati negozi e imprese: nessuna legge li ha raddoppiati."
+    fonte: "Banca centrale europea, comunicato del 31 dicembre 1998 sui tassi di conversione dell'euro"
+    link: https://www.ecb.europa.eu/press/pr/date/1998/html/pr981231_2.en.html
+  - testo: "Tra gennaio e ottobre 2002 i prezzi sono saliti del 2,4%. Di questi, tra 0,2 e 0,8 punti vengono dagli arrotondamenti dopo il cambio di moneta, più circa 0,1 punti per gli alimentari freschi. Sulla media del 2002 (inflazione al 2,5%) l'effetto è tra 0,1 e 0,5 punti. L'effetto è stato un po' più forte nei servizi e si è visto quasi solo nei negozi tradizionali, non nella grande distribuzione."
+    fonte: "Studio di due ricercatori di ISTAT e Banca d'Italia, «L'euro ha creato inflazione?», marzo 2003, su circa 90.000 prezzi al mese; le opinioni sono degli autori e non impegnano i due enti"
+    link: https://www.istat.it/it/files/2018/07/2003_9-1.pdf
+  - testo: "Nell'area dell'euro, nella prima metà del 2002, l'inflazione misurata è scesa dal 2,7% all'1,7%, mentre quella percepita saliva. Per la Banca centrale europea non c'erano prove di un effetto importante del cambio di moneta sui prezzi in generale. Sono però saliti più del solito alcuni servizi, come ristoranti, parrucchieri e lavanderie."
+    fonte: "Banca centrale europea, Bollettino mensile di luglio 2002, riquadro 2"
+    link: https://www.ecb.europa.eu/pub/pdf/other/mb200207_focus02.en.pdf
+  - testo: "Dal 2002 molti consumatori hanno percepito aumenti molto più alti di quelli misurati. In Italia il divario è stato più forte e più lungo che nella media dell'area dell'euro e si è ridotto solo nella prima metà del 2004. Lo studio non trova prove che l'ISTAT abbia sottostimato l'inflazione: sono saliti di più proprio i prodotti comprati più spesso e, secondo gli autori, sulla percezione i rincari pesano più dei ribassi."
+    fonte: "Banca d'Italia, Temi di discussione n. 532, dicembre 2004; le opinioni sono degli autori e non impegnano la Banca"
+    link: https://www.bancaditalia.it/pubblicazioni/temi-discussione/2004/2004-0532/index.html
+  - testo: "Dal 2000 al 2025 la retribuzione reale per dipendente è scesa del 5,2% in Italia. Nello stesso periodo è salita del 14,5% in Germania, del 20,1% in Francia e del 5,0% in Spagna."
+    fonte: "Nostro calcolo su Eurostat: redditi da lavoro per dipendente (nama_10_lp_ulc, voce D1_SAL_PER) divisi per i prezzi dei consumi delle famiglie (nama_10_gdp, voce P31_S14); dati aggiornati il 23 dicembre 2026"
+    link: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&geo=DE&geo=FR&geo=ES&na_item=D1_SAL_PER&unit=EUR"
+    tipo: stima
+  - testo: "Le case non entrano nell'indice dei prezzi al consumo. In Italia, tra il 2000 e il 2008, i loro prezzi sono saliti del 76%, cioè del 42% oltre l'inflazione. Dal 2008 al 2025 i prezzi reali sono scesi del 29%."
+    fonte: "OCSE, indicatori sui prezzi delle abitazioni (Analytical house prices indicators), Italia, dati annuali; nostro calcolo sugli indici"
+    link: "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MPD,DSD_AN_HOUSE_PRICES@DF_HOUSE_PRICES,1.0/ITA.A..?startPeriod=1998"
+manca:
+  - "Singoli prodotti e media: chi guarda bollette, bar e spesa vede aumenti più forti della media. Ma il paniere comprende anche vestiti, telefonia, tecnologia e auto, saliti meno o scesi."
+  - "Chi ha deciso che cosa: l'Unione europea ha fissato il cambio; i prezzi li hanno decisi i venditori; l'ISTAT li misura. Gli arrotondamenti del 2002 ci sono stati, soprattutto nei negozi tradizionali e nei servizi, ma valgono meno di un punto."
+  - "Il potere d'acquisto: in Italia i salari reali sono sotto il livello del 2000, mentre in Germania e in Francia sono saliti. E tra il 2000 e il 2008 le case sono salite molto più dei prezzi al consumo."
+  - "Il cambio giusto è 1.936,27 lire per euro, non 2.000: arrotondare aggiunge da solo il 3,2%. E chi confronta con l'ultimo prezzo in lire che ricorda somma gli aumenti di più anni."
+  - "Il salto più forte dell'era euro non è il 2002 ma il 2021-2023, per la crisi dell'energia. Nel 2021 luce e gas erano a +66% rispetto al 2002: il raddoppio è arrivato nel 2022 (Eurostat)."
+punti_di_vista:
+  - chi: Difendere i salari
+    testo: "Il nodo è che i salari non hanno seguito i prezzi: contratti rinnovati in tempo, legati meglio all'inflazione e alla produttività."
+  - chi: Più concorrenza
+    testo: "Dove i prezzi salgono di più, servizi locali, energia, assicurazioni, aprire i mercati, rafforzare l'Antitrust e pubblicare confronti dei prezzi."
+  - chi: Misurare meglio
+    testo: "Pubblicare in modo più visibile l'inflazione per tipo di famiglia e per i beni comprati spesso, così il dato ufficiale è più vicino all'esperienza delle persone."
+valori: [EQU, FID, BEN]
+proposte: [02-C1]
+domande:
+  - "Quali prezzi ricordi meglio: quelli che paghi ogni giorno o quelli che paghi una volta l'anno? Che effetto ha sulla tua impressione?"
+  - "Il post parla di tutti i prezzi o di un solo prodotto? E dice quanto è cambiato lo stipendio nello stesso periodo?"
+da_verificare:
+  - "Il caffè al bar, l'esempio più citato: non abbiamo letto una serie ufficiale del prezzo della tazzina dal 2001 a oggi. Il dato ufficiale che abbiamo è la voce «ristoranti e bar» nel suo insieme, +76% dal 2002. Un singolo locale o una singola città possono avere fatto di più."
+  - "Nessuno studio recente misura quanta parte del divario tra inflazione percepita e misurata dipenda da salari e case: lo studio della Banca d'Italia dice solo che possono avere avuto un ruolo rilevante."
+  - "I coefficienti ISTAT arrivano al 2025. Quelli con la media del 2026 escono di norma a gennaio: alla prossima verifica la tabella va aggiornata."
+  - "La serie Eurostat prc_hicp_aind risulta aggiornata il 6 febbraio 2026: alla prossima verifica va controllato se Eurostat l'ha sostituita con una serie più recente."
+  - "Il regolamento europeo n. 2866/98 che fissa il cambio non siamo riusciti ad aprirlo sul sito EUR-Lex (la pagina non si carica in modo automatico). Data, cambio e chi ha deciso vengono dal comunicato della Banca centrale europea dello stesso giorno."
+fonti:
+  - ["https://www.istat.it/wp-content/uploads/2026/01/coefficienti_annuali_1861_2025.pdf", "ISTAT, coefficienti di rivalutazione 1861-2025"]
+  - ["https://www.istat.it/it/files/2018/07/2003_9-1.pdf", "ISTAT e Banca d'Italia, studio del 2003 sugli arrotondamenti"]
+  - ["https://www.bancaditalia.it/pubblicazioni/temi-discussione/2004/2004-0532/index.html", "Banca d'Italia, inflazione percepita e misurata"]
+  - ["https://www.bancaditalia.it/pubblicazioni/temi-discussione/2004/2004-0532/tema_532.pdf", "Banca d'Italia, Temi di discussione n. 532, testo completo"]
+  - ["https://www.ecb.europa.eu/pub/pdf/other/mb200207_focus02.en.pdf", "Banca centrale europea, inflazione percepita, luglio 2002"]
+  - ["https://www.ecb.europa.eu/press/pr/date/1998/html/pr981231_2.en.html", "Banca centrale europea, i tassi di conversione dell'euro"]
+  - ["https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo2.md", "La nostra ricerca completa"]
+
+# solo nella bozza
+motivo: >-
+  Fonte cambiata: la pagina della Banca d'Italia sui Temi di discussione n. 532 ha un'impronta diversa. Sono cambiati
+  menu, piè di pagina e avviso sui cookie (lo stesso giorno risultano cambiate tutte le pagine della Banca d'Italia
+  che seguiamo); titolo, autori, data e file dello studio sono gli stessi della copia del 2019 su Internet Archive.
+  Non abbiamo una copia del 7 dicembre per un confronto diretto. Riletto il testo completo dello studio: sostiene
+  il fatto citato. Ricontrollati tutti i numeri sulle fonti: tabella ISTAT e stima 0,2-0,8 punti confermate; salari
+  reali confermati (−5,2%, +14,5%, +20,1%). Giudizio invariato. Correzioni: le bollette non sono «salite meno»,
+  luce e gas sono più che raddoppiati dal 2002 (Eurostat); il caffè «davvero raddoppiato» non ha una fonte ufficiale
+  e passa tra i punti da verificare; le case nel 2000-2008 sono a +42% reale e non +43% (dato OCSE rivisto); lo studio
+  del 2003 è di due ricercatori e non una stima ufficiale dei due enti; «circa 7%» l'anno nel 2021-2023 diventa 6,7%.
+  Aggiunti: indice europeo (+59,6%), prezzi per voce, chi ha fissato il cambio, riquadro della BCE del 2002.
+controllo:
+  esito: concorda
+  note: >-
+    Secondo controllo indipendente del 23 dicembre 2026. Aperti tutti i 12 link di fatti e fonti: rispondono tutti
+    (ISTAT, Eurostat, BCE 1998 e 2002, studio 2003, Banca d'Italia pagina e testo completo, OCSE, GitHub).
+    Rifatti i calcoli dai dati scaricati. ISTAT: coefficienti 2,285 (1990), 1,551 (2001), 1,514 (2002), 1,165 (2021),
+    1,023 (2023) confermati; ne escono 47,3% e 3,6% l'anno, 51,4% e 1,8% l'anno, 13,9% e 6,7% l'anno. Eurostat
+    prc_hicp_aind (aggiornata il 6 febbraio 2026): indice generale 77,9 e 124,3, cioè +59,6% e 2,1% l'anno; luce e
+    gas (CP045) 67,0 nel 2002, 111,2 nel 2021, 206,1 nel 2022, 161,8 nel 2025, cioè +141% al 2025, +66% al 2021 e
+    raddoppio nel 2022; ristoranti e bar (CP1111) +76,4%; alimentari +73,4%; abbigliamento +24,6%; comunicazioni
+    −56,0%. Salari reali (nama_10_lp_ulc diviso il deflatore P31_S14 di nama_10_gdp, unità PD15_EUR, entrambe
+    aggiornate il 23 dicembre 2026): Italia −5,2%, Germania +14,5%, Francia +20,1%, Spagna +5,0%. OCSE: case
+    2000-2008 +75,9% nominale e +42,4% reale; 2008-2025 −29,0% reale. Comunicato BCE del 31 dicembre 1998:
+    cambio 1936,27 adottato dal Consiglio UE su proposta della Commissione e sentita la BCE, in vigore dal
+    1° gennaio 1999. Studio del marzo 2003: 2,4% tra gennaio e ottobre, 0,2-0,8 punti, 0,1 per gli alimentari
+    freschi, 0,1-0,5 sulla media 2002 (2,5%), circa 90.000 prezzi, servizi e negozi tradizionali, opinioni dei soli
+    autori: tutto confermato. Riquadro BCE di luglio 2002 e Temi di discussione n. 532 (dicembre 2004): confermati.
+    Nessuna correzione al testo: non ho trovato numeri o date diversi dalle fonti. Il giudizio «falso» segue dai
+    fatti: con nessuno dei due indici i prezzi sono raddoppiati, e la bozza dice quali voci invece lo sono. Regole
+    del metodo rispettate: nessun nome di persona, nessuna parte politica coinvolta, tre punti di vista, dati senza
+    fonte primaria (caffè al bar, regolamento 2866/98) messi tra i punti da verificare, nessuna frase copiata.
+    Due osservazioni che non cambiano l'esito. Primo: per i salari reali il link porta solo ai redditi per
+    dipendente; il deflatore (nama_10_gdp, P31_S14) è citato nella fonte ma non ha un link suo, e chi vuole rifare
+    il conto deve cercarlo. Secondo: «+141%» per luce e gas dipende dall'anno di partenza (dal 2001 è +134%) e
+    dal 2022 al 2025 la voce è scesa da 206 a 162: resta vero che è più che raddoppiata. Esito di
+    `approva.py --controlla` prima di questo campo: «il secondo controllo non concorda (esito: mancante)», cioè
+    mancava solo il controllo.

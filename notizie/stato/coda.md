@@ -1,4 +1,4 @@
-# Coda della verifica delle notizie, 2026-12-22
+# Coda della verifica delle notizie, 2026-12-23
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
@@ -19,7 +19,7 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `superbonus`: fonte cambiata, fonti cambiate: https://www.bancaditalia.it/pubblicazioni/qef/2024-0860/, https://www.bancaditalia.it/pubblicazioni/qef/2024-0903/, https://www.istat.it/comunicato-stampa/superbonus-il-parere-eurostat-dopo-lo-scambio-di-informazioni-con-istat/, https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)
 - `euro-prezzi-raddoppiati`: fonte cambiata, fonti cambiate: https://www.bancaditalia.it/pubblicazioni/temi-discussione/2004/2004-0532/index.html (scadenza 2027-03-07)
 
-## Bozze in attesa di approvazione (24)
+## Bozze in attesa di approvazione (26)
 
 - `atreju-101-miliardi-evasione`: ««101 miliardi frutto della lotta all'evasione» in quattro anni» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-180-mila-presenze`: «Atreju 2026 «festa dei record»: 180 mila presenze in dieci giorni» (2026-12-14, controllo: concorda_con_correzioni)
@@ -38,7 +38,9 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `atreju-pnrr-209-miliardi`: ««Ho portato all'Italia i 209 miliardi» del PNRR» (2026-12-13, controllo: concorda_con_correzioni)
 - `atreju-sbarchi-rimpatri`: ««Sbarchi ridotti del 70%, rimpatri quasi raddoppiati»» (2026-12-08, controllo: concorda_con_correzioni)
 - `atreju-tasse-diminuite`: ««Le tasse le abbiamo diminuite per tutti»: e «una maggiore pressione fiscale non significa un aumento delle tasse»» (2026-12-08, controllo: concorda_con_correzioni)
+- `euro-prezzi-raddoppiati`: «Con l'euro i prezzi sono raddoppiati» (2026-12-23, controllo: concorda)
 - `giovani-svogliati`: «Le nuove generazioni sono svogliate, ed è per questo che l'Italia va così» (2026-12-08, controllo: concorda_con_correzioni)
+- `immigrati-costano`: «Gli immigrati costano allo Stato più di quanto versano, e ci rubano il lavoro» (2026-12-23, controllo: concorda_con_correzioni)
 - `parlamentari-piu-pagati`: «I parlamentari italiani sono i più pagati d'Europa» (2026-12-16, controllo: concorda_con_correzioni)
 - `pensione-67-anni`: «Meloni ha portato la pensione a 67 anni, per uomini e donne» (2026-12-22, controllo: concorda)
 - `reddito-poverta`: «Il reddito di cittadinanza ha abolito la povertà» (2026-12-19, controllo: concorda)
@@ -48,6 +50,8 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 ## Verificate di recente da altri (possibili candidate, da scegliere per diffusione e rilevanza pubblica)
 
+- 2026-12-22 · IDMO, Osservatorio italiano sui media digitali · War in Ukraine, elections in Spain, crisis in Poland: disinformation exploits them all to pursue its usual goals — https://www.idmo.it/2026/12/22/war-in-ukraine-elections-in-spain-crisis-in-poland-disinformation-exploits-them-all-to-pursue-its-usual-goals/
+- 2026-12-22 · IDMO, Osservatorio italiano sui media digitali · La metà che manca — https://www.idmo.it/2026/12/22/la-meta-che-manca/
 - 2026-12-18 · Open Fact-checking · Il selfie tra Giorgia Meloni e il leader egiziano al Sisi al G20 è fatto con l’IA — https://www.open.online/2026/12/18/meloni-al-sisi-selfie-g20-ia-fact-check/
 - 2026-12-15 · Open Fact-checking · Il video dell’anziano che consegna il pane ai bambini a Gaza è generato con l’IA — https://www.open.online/2026/12/15/video-pane-bambini-macerie-ia-fact-check/
 - 2026-12-15 · Open Fact-checking · La strage di Odessa non è opera di nazisti e infiltrati protetti dalla Cia — https://www.open.online/2026/12/15/strage-odessa-sentenza-corte-europea-cia-fact-check/
@@ -60,5 +64,3 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - 2026-12-11 · Open Fact-checking · L’inesistente avvertimento di Xi Jinping a Rutte sul conflitto in Ucraina — https://www.open.online/2026/12/11/xi-jinping-ultimatum-rutte-nato-fact-check/
 - 2026-12-11 · Open Fact-checking · Questo grafico su Zelensky non risulta pubblicato da The Economist — https://www.open.online/2026/12/11/zelensky-19-giorni-ucraina-grafico-economist-fact-check/
 - 2026-12-11 · Open Fact-checking · Il video di Susan Dell “rettiliana” e il naso che si allunga è opera dell’IA — https://www.open.online/2026/12/11/susan-dell-bambina-tira-naso-video-ia-rettiliani-fact-check/
-- 2026-12-11 · IDMO, Osservatorio italiano sui media digitali · Disney, Google e Yahoo tra i 141 grandi marchi che convogliano risorse pubblicitarie sulle content farm prodotte con l’intelligenza artificiale — https://www.idmo.it/2026/12/11/disney-google-e-yahoo-tra-i-141-grandi-marchi-che-convogliano-risorse-pubblicitarie-sulle-content-farm-prodotte-con-lintelligenza-artificiale/
-- 2026-12-10 · IDMO, Osservatorio italiano sui media digitali · La Russia prende di mira i candidati pro-Ucraina alle presidenziali francesi con 230 affermazioni false — https://www.idmo.it/2026/12/10/la-russia-prende-di-mira-i-candidati-pro-ucraina-alle-presidenziali-francesi-con-230-affermazioni-false/
