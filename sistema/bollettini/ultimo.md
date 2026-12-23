@@ -1,15 +1,24 @@
-# Bollettino GovernAI — 2026-12-22
+# Bollettino GovernAI — 2026-12-23
 
-*Generato automaticamente da `sistema/pipeline.py` alle 14:12. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 11:36. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
-- Dataset Eurostat aggiornati: nama_10_a10, nama_10_gdp, une_rt_m
-- File ufficiali aggiornati: 4
-- Serie cambiate e archiviate in `dati/storico/`: obi_aps_quota_rifugiati
-- Documenti nuovi sulle pagine osservate: 0
-- Problemi: 14_promesse_mantenute.py ERRORE: requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='bdap-opendata.rgs.mef.gov.it', port=443): Max retries exceeded with url: /SpodCkanApi/api/3/action/package_search?q=rendiconto%20pubblicat
+- Dataset Eurostat aggiornati: nama_10_a10, nama_10_fcs, nama_10_gdp, nama_10_lp_ulc, namq_10_gdp
+- File ufficiali aggiornati: 9
+- Serie cambiate e archiviate in `dati/storico/`: 04h_cifre_trascritte, 10h_carburanti_province, 10h_carburanti_regioni, 10h_carburanti_servito
+- Documenti nuovi sulle pagine osservate: 10
+  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/commercio-estero-extra-ue-novembre-2026/
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=1d6639af-80aa-4456-b878-0db900f98a6a
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=6f33b5b3-7461-4999-ba3e-3ccb5faa7a03
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=93dd9ab9-d2d4-4cf8-bbae-0f282cef7a41
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=d5054661-f60a-4ba3-85c4-778ca6ce8350
+  - Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=d64db16d-6f6e-4370-92d7-45bd5d1cf4c7
+  - Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/22/26E07021/s4
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-22&numeroGazzetta=98
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-22&numeroGazzetta=147
+  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-22&numeroGazzetta=297
 
 ## 2. Cruscotto
 
@@ -72,18 +81,28 @@ Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-Nessuna revisione necessaria.
+**10 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/commercio-estero-extra-ue-novembre-2026/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=1d6639af-80aa-4456-b878-0db900f98a6a → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=6f33b5b3-7461-4999-ba3e-3ccb5faa7a03 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=93dd9ab9-d2d4-4cf8-bbae-0f282cef7a41 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=d5054661-f60a-4ba3-85c4-778ca6ce8350 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=d64db16d-6f6e-4370-92d7-45bd5d1cf4c7 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: http://www.gazzettaufficiale.it/eli/id/2026/12/22/26E07021/s4 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-22&numeroGazzetta=98 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-22&numeroGazzetta=147 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-22&numeroGazzetta=297 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 3, file 4, documenti nuovi 0, serie cambiate 1, errori 0
-- doppio controllo: {'confermato': 6, 'non_raggiungibile': 1}; revisioni registrate: 69
+- sentinella: sentinella: mirato; Eurostat aggiornati 5, file 9, documenti nuovi 10, serie cambiate 4, errori 0
+- doppio controllo: {'confermato': 7}; revisioni registrate: 69
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1393 atti, 1393 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- europa: europa: 1320 atti GU L in archivio, 349 negli ultimi 30 giorni; 149 direttive con termine (24 critiche, 11 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
+- legislazione: archivio GU: 1426 atti, 1426 con testo; nuovi 33; testi scaricati 33; richieste 140; errori 0
+- europa: europa: 1320 atti GU L in archivio, 349 negli ultimi 30 giorni; 149 direttive con termine (24 critiche, 11 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 24
 - costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
 - consiglio: 735 previsioni, 0 verificate oggi, 42 verificate in totale
-- verifica sedute: 6 attive, 1 confermate, 5 da riesaminare; riesame accodato: 2026-12-22-riesame-2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine.md
+- verifica sedute: 6 attive, 1 confermate, 5 da riesaminare; riesame accodato: 2026-12-23-riesame-2026-12-12-riesame-2026-12-07-riesame-2026-11-08.md
 - controlla.py: avvisi: 0  ->  bilancio.md
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md

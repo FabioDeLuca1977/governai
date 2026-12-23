@@ -1,23 +1,22 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-23",
  "fonti": {
-  "cellar_gu_l": "ok: 3 atti nuovi dal 2026-12-15",
+  "cellar_gu_l": "ok: 0 atti nuovi dal 2026-12-15",
   "cellar_testi": "0/0 testi di direttive",
-  "cellar_direttive": "ok: 152 direttive con termine tra 2023-12-22 e 2028-12-22",
-  "cellar_proposte": "ok: 57 proposte dal 2026-10-23",
+  "cellar_direttive": "ok: 152 direttive con termine tra 2023-12-23 e 2028-12-23",
+  "cellar_proposte": "ok: 55 proposte dal 2026-10-24",
   "cellar_semestre": "ok: 17 documenti",
-  "cellar_testo_csr": "ok (riscaricato)",
   "ecfin_edp": "ok: 9 passaggi",
   "eurinfra": "ok: 85 procedure (il sito dichiara 85)",
   "dpe_aggiornamenti": "ok: 10 aggiornamenti"
  },
- "ultima_esecuzione": "2026-12-22T14:11:59",
+ "ultima_esecuzione": "2026-12-23T11:35:41",
  "archivio": {
   "atti_gu_l": 1320,
   "dal": "2026-09-09",
   "direttive_monitorate": 152,
   "proposte_ue": 112,
-  "testi": 1
+  "testi": 9
  },
  "totali": {
   "novita_30g": 349,

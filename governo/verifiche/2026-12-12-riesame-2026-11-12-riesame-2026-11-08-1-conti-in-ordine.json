@@ -1,13 +1,12 @@
 {
  "seduta": "2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine",
- "verificata": "2026-12-22",
- "eta_giorni": 10,
+ "verificata": "2026-12-23",
+ "eta_giorni": 11,
  "esito": "da riesaminare",
  "motivi": [
   "nuovo obbligo UE critico: 32023L2864 (termine 2025-07-10)",
   "le regole del sistema sono cambiate dalla seduta (vedi catena di integrità)"
  ],
  "note": [],
- "titolo": "Riesame: Riesame: Conti in ordine senza tagliare i servizi essenziali",
- "riesame_accodato": "2026-12-22-riesame-2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine.md"
+ "titolo": "Riesame: Riesame: Conti in ordine senza tagliare i servizi essenziali"
 }

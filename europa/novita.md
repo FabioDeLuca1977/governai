@@ -1,6 +1,6 @@
 # Novità dall'Unione europea — ultimi 30 giorni
 
-*Aggiornato al 22/12/2026. Atti pubblicati nella Gazzetta ufficiale dell'UE, serie L, dal 22/11/2026; fonte: CELLAR (Ufficio delle pubblicazioni dell'UE). Generato da `europa/scarica_ue.py`: non modificare a mano.*
+*Aggiornato al 23/12/2026. Atti pubblicati nella Gazzetta ufficiale dell'UE, serie L, dal 23/11/2026; fonte: CELLAR (Ufficio delle pubblicazioni dell'UE). Generato da `europa/scarica_ue.py`: non modificare a mano.*
 
 In 30 giorni l'UE ha pubblicato **349 atti** nella serie L: 228 con impatto *informativo*, 109 con impatto *obbligo*, 10 con impatto *opportunità*, 2 con impatto *vincolo di bilancio*.
 

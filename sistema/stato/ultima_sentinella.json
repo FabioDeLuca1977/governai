@@ -1,32 +1,160 @@
 {
- "data": "2026-12-22T13:45:32",
+ "data": "2026-12-23T11:22:40",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [
   "nama_10_a10",
+  "nama_10_fcs",
   "nama_10_gdp",
-  "une_rt_m"
+  "nama_10_lp_ulc",
+  "namq_10_gdp"
  ],
  "file_aggiornati": [
+  "https://dati.camera.it/ocd/dump/atto-19.rdf.zip",
   "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
-  "https://unmig.mase.gov.it/wp-content/uploads/dati/produzione/produzione-2026.csv",
   "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
-  "https://www.istat.it/wp-content/uploads/2026/10/Serie-storiche-SETTEMBRE-retribuzioni-2026.xlsx"
+  "https://www.camera.it/temiap/2026/02/04/OCD177-8791.pdf",
+  "https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf",
+  "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv",
+  "https://www.istat.it/storage/misura-comune/10b-Servizi-sociali-per-abitante.xlsx",
+  "https://www.istat.it/storage/misura-comune/4-Istruzione.xlsx",
+  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv"
  ],
- "documenti_nuovi": [],
+ "documenti_nuovi": [
+  {
+   "pagina": "ISTAT - Home e comunicati",
+   "aree": [
+    "02",
+    "05",
+    "06"
+   ],
+   "documento": "https://www.istat.it/comunicato-stampa/commercio-estero-extra-ue-novembre-2026/"
+  },
+  {
+   "pagina": "Corte dei conti",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=1d6639af-80aa-4456-b878-0db900f98a6a"
+  },
+  {
+   "pagina": "Corte dei conti",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=6f33b5b3-7461-4999-ba3e-3ccb5faa7a03"
+  },
+  {
+   "pagina": "Corte dei conti",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=93dd9ab9-d2d4-4cf8-bbae-0f282cef7a41"
+  },
+  {
+   "pagina": "Corte dei conti",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=d5054661-f60a-4ba3-85c4-778ca6ce8350"
+  },
+  {
+   "pagina": "Corte dei conti",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "documento": "https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=d64db16d-6f6e-4370-92d7-45bd5d1cf4c7"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "http://www.gazzettaufficiale.it/eli/id/2026/12/22/26E07021/s4"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/concorsi/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-22&numeroGazzetta=98"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-22&numeroGazzetta=147"
+  },
+  {
+   "pagina": "Gazzetta Ufficiale",
+   "aree": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-22&numeroGazzetta=297"
+  }
+ ],
  "errori": [],
  "script": {
   "00_macro.py": "ok",
   "00c_congiuntura.py": "ok",
-  "02_lavoro.py": "ok",
-  "02f_lavoro_salari.py": "ok",
+  "01_economia.py": "ok",
+  "03_ambiente.py": "ok",
   "03j_agricoltura_gruppi.py": "ok",
+  "04h_ferrovie_ponti_opere.py": "ok",
   "04j_pnrr.py": "ok",
+  "06e_sanita_spesa_privata.py": "ok",
   "09_pa_digitale.py": "ok",
   "10h_carburanti.py": "ok",
-  "14_promesse_mantenute.py": "ERRORE: requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='bdap-opendata.rgs.mef.gov.it', port=443): Max retries exceeded with url: /SpodCkanApi/api/3/action/package_search?q=rendiconto%20pubblicat"
+  "13_proposte_camera.py": "ok",
+  "15_comuni.py": "ok",
+  "bm_benchmark.py": "ok"
  },
  "serie_cambiate": [
-  "obi_aps_quota_rifugiati"
+  "04h_cifre_trascritte",
+  "10h_carburanti_province",
+  "10h_carburanti_regioni",
+  "10h_carburanti_servito"
  ],
  "modalita": "mirato"
 }
