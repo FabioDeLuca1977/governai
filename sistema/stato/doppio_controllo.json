@@ -787,11 +787,8 @@
     "ente": "Istat",
     "nome": "Indice della produzione industriale (base 2021), totale industria, destagionalizzato",
     "pagina": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0600IND,1.0/IND_PRODUCTION",
-    "edizioni": {},
-    "esito": "confermato",
-    "periodo_fonte": "2026-10",
-    "valore_fonte": 94.4,
-    "differenza": 0.0,
+    "esito": "non_raggiungibile",
+    "dettaglio": "nessun dato con il filtro dichiarato",
     "data": "2026-12-24"
    }
   },
@@ -920,7 +917,8 @@
   }
  },
  "riepilogo": {
-  "confermato": 7
+  "confermato": 6,
+  "non_raggiungibile": 1
  },
  "revisioni_totali": 69
 }

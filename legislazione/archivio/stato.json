@@ -66,13 +66,13 @@
   "2026-12-22#297",
   "2026-12-23#298"
  ],
- "ultima_esecuzione": "2026-12-24T09:11:37",
+ "ultima_esecuzione": "2026-12-24T14:01:11",
  "ultima": {
-  "fascicoli_nuovi": 1,
-  "atti_nuovi": 21,
+  "fascicoli_nuovi": 0,
+  "atti_nuovi": 0,
   "da_normattiva": 0,
-  "testi_scaricati": 21,
-  "richieste": 81,
+  "testi_scaricati": 0,
+  "richieste": 2,
   "errori": []
  },
  "totale_atti": 1447,

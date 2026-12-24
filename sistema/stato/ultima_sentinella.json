@@ -1,102 +1,28 @@
 {
- "data": "2026-12-24T09:00:40",
+ "data": "2026-12-24T13:34:25",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [],
  "file_aggiornati": [
-  "https://dati.camera.it/ocd/dump/atto-19.rdf.zip",
-  "https://unmig.mase.gov.it/wp-content/uploads/dati/produzione/produzione-2026.csv",
-  "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
-  "https://www.camera.it/temiap/2025/07/08/OCD177-8213.pdf",
-  "https://www.camera.it/temiap/2025/07/14/OCD177-8245.pdf",
-  "https://www.camera.it/temiap/2025/11/18/OCD177-8602.pdf",
-  "https://www.camera.it/temiap/2026/06/30/OCD177-9089.pdf",
-  "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv",
-  "https://www.istat.it/storage/misura-comune/10b-Servizi-sociali-per-abitante.xlsx",
-  "https://www.istat.it/storage/misura-comune/4-Istruzione.xlsx",
-  "https://www.istat.it/wp-content/uploads/2026/10/Serie-storiche-SETTEMBRE-retribuzioni-2026.xlsx",
-  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
+  "https://mit.gov.it/nfsmitgov/files/media/normativa/2026-07/m_inf.A866FAA.REG_DECRETI_R_.0000337.17-12-2025.pdf",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
  "documenti_nuovi": [
   {
-   "pagina": "ISTAT - Home e comunicati",
-   "aree": [
-    "02",
-    "05",
-    "06"
-   ],
-   "documento": "https://www.istat.it/notizia/concorso-internazionale-islp-per-poster-statistici-2026-2027/"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
+   "pagina": "Corte dei conti",
    "aree": [
     "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
+    "04"
    ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/contratti/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-23&numeroGazzetta=147"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/corte_costituzionale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-23&numeroGazzetta=51"
-  },
-  {
-   "pagina": "Gazzetta Ufficiale",
-   "aree": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "08",
-    "09"
-   ],
-   "documento": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-23&numeroGazzetta=298"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=b2a74af7-9ba7-4886-b595-2425917bf671"
   }
  ],
- "errori": [],
- "script": {
-  "02_lavoro.py": "ok",
-  "02f_lavoro_salari.py": "ok",
-  "03e_ambiente_territori.py": "ok",
-  "06c_sanita_accesso.py": "ok",
-  "07c_giustizia_accesso.py": "ERRORE: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "09_pa_digitale.py": "ok",
-  "10c_fisco_aliquote.py": "ok",
-  "10h_carburanti.py": "ok",
-  "13_proposte_camera.py": "ok",
-  "14_promesse_mantenute.py": "ok",
-  "15_comuni.py": "ok"
- },
- "serie_cambiate": [
-  "10h_carburanti_europa",
-  "10h_carburanti_province",
-  "10h_carburanti_regioni",
-  "10h_carburanti_servito",
-  "10h_carburanti_settimane",
-  "13_proposte_camera"
+ "errori": [
+  "ISTAT - Home e comunicati: ConnectTimeout"
  ],
+ "script": {
+  "04e_trasporti_territori.py": "ok",
+  "10c_fisco_aliquote.py": "ok"
+ },
+ "serie_cambiate": [],
  "modalita": "mirato"
 }

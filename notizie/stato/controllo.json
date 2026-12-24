@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-24T09:15",
+ "generato": "2026-12-24T14:09",
  "schede": {
   "pensione-67-anni": {
    "stato": "fonte_cambiata",
@@ -25,8 +25,7 @@
     "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2",
     "https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html",
     "https://www.bancaditalia.it/pubblicazioni/interventi-governatore/integov2026/20260115-panetta/index.html",
-    "https://www.bancaditalia.it/pubblicazioni/qef/2018-0422/index.html",
-    "https://www.istat.it/comunicato-stampa/misure-di-produttivita-anni-1995-2024/"
+    "https://www.bancaditalia.it/pubblicazioni/qef/2018-0422/index.html"
    ]
   },
   "parlamentari-piu-pagati": {
@@ -48,9 +47,7 @@
    "stato": "fonte_cambiata",
    "riverifica": "2027-03-07",
    "fonti_cambiate": [
-    "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.osservatorio-adi-e-sfl-i-dati-aggiornati-al-31-dicembre-2025.html",
-    "https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2024/",
-    "https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/"
+    "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.osservatorio-adi-e-sfl-i-dati-aggiornati-al-31-dicembre-2025.html"
    ]
   },
   "sanita-tagliata": {
@@ -64,8 +61,7 @@
    "stato": "fonte_cambiata",
    "riverifica": "2027-03-07",
    "fonti_cambiate": [
-    "https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en",
-    "https://www.istat.it/comunicato-stampa/pil-e-indebitamento-delle-ap-anni-2023-2025/"
+    "https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en"
    ]
   },
   "superbonus": {
@@ -74,7 +70,6 @@
    "fonti_cambiate": [
     "https://www.bancaditalia.it/pubblicazioni/qef/2024-0860/",
     "https://www.bancaditalia.it/pubblicazioni/qef/2024-0903/",
-    "https://www.istat.it/comunicato-stampa/superbonus-il-parere-eurostat-dopo-lo-scambio-di-informazioni-con-istat/",
     "https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf",
     "https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf"
    ]
