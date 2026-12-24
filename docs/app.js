@@ -602,7 +602,7 @@
       </ul>
 
       <section class="parere-home" aria-labelledby="t-parere">
-        <div><p class="etichetta">Il governo di oggi, con i dati</p><h2 id="t-parere">Chiedi un parere sul governo in carica</h2><p class="nota">Rispondiamo solo con dati ufficiali: confronto con i governi dal 1979 e con Francia, Germania e Spagna, dati di oggi e atti commentati.</p></div>
+        <div><p class="etichetta">Il governo di oggi, con i dati</p><h2 id="t-parere">Chiedi un parere sul governo in carica</h2><p class="nota">Rispondiamo solo con dati ufficiali: confronto con i governi dal 1979 e con Francia, Germania e Spagna, dati di oggi e atti commentati.</p><p><a href="domande.html">Vuoi un numero preciso o un confronto tra Paesi? Fai una domanda ai dati</a></p></div>
         <div><form class="parere-form" id="parere-form" role="search"><label class="vh" for="parere-q">La tua domanda sul governo di oggi</label><div class="parere-riga"><input id="parere-q" name="q" type="search" maxlength="160" placeholder="Es.: il bollo auto, a che punto è?" autocomplete="off"><button class="btn primario" type="submit">${icona("search")}Chiedi</button></div></form>
         <div class="parere-chip" role="group" aria-label="Temi pronti">${ARGOMENTI.map((x) => `<a class="btn s" href="#/parere?t=${x.id}">${esc(x.t)}</a>`).join("")}</div></div>
       </section>
@@ -3365,7 +3365,7 @@
     const testa = `<p class="etichetta sez-etichetta">Il governo di oggi, con i dati</p>`;
     if (!q && !A) return `${testa}<h1>Chiedi un parere sul governo di oggi</h1>
       <p class="risposta">Scrivi un tema o scegline uno: rispondiamo solo con i dati già pubblicati nel sito, confrontando il governo in carica con i governi dal 1979 e con Francia, Germania e Spagna.</p>
-      ${modulo}<div class="parere-chip" role="group" aria-label="Temi pronti">${chipArg}</div>${parereMetodo()}`;
+      ${modulo}<div class="parere-chip" role="group" aria-label="Temi pronti">${chipArg}</div><p class="sezione"><a class="btn" href="domande.html">${icona("arrow-right")}Vuoi un numero preciso? Fai una domanda ai dati</a></p>${parereMetodo()}`;
     // ricerca libera negli atti dell'Osservatorio, nelle notizie e nelle proposte
     const parole = normTesto(q).split(" ").filter((w) => w.length >= 4 && !PAROLE_VUOTE.has(w));
     const gruppi = parole.map((w) => (SINONIMI[w] || [w.length > 6 ? w.slice(0, w.length - 2) : w]));
@@ -3423,7 +3423,7 @@
       : `<div class="avviso info"><div class="avviso-titolo">${icona("download")}Su questo argomento non abbiamo ancora scaricato dati</div><p>Ogni argomento della politica deve poggiare su dati ufficiali scaricati da uno script ripetibile. Su ${esc(titoloDom)} non ne abbiamo ancora: chiedili. In pochi minuti, nella tua richiesta, un programma risponde con le fonti ufficiali che ha trovato (leggi in Gazzetta Ufficiale, disegni di legge, dati aperti delle amministrazioni, Istat). Poi il livello AI scrive lo script che scarica i dati e li aggiunge al sito dopo un controllo.</p><p><a class="btn s" href="${esc(linkDati(sogg || q))}" target="_blank" rel="noopener">${icona("download")}Chiedi di scaricare i dati<span class="vh"> (si apre in una nuova scheda)</span></a></p></div>`;
     const domanda = q.replace(/[?!.\s]+$/, "");
     return `${testa}<h1>${statoQ && attiTrovati.length ? `${esc(domanda.charAt(0).toUpperCase() + domanda.slice(1))}?` : A ? `${esc(A.t)}: com'è andato il governo di oggi?` : `Com'è andato il governo di oggi su ${esc(titoloDom)}?`}</h1>
-      ${modulo}<details class="parere-altri"><summary>Altri temi pronti (${ARGOMENTI.length})${A ? ` · ora: ${esc(A.t)}` : ""}</summary><div class="parere-chip" role="group" aria-label="Altri temi">${chipArg}</div></details>
+      ${modulo}${q ? `<p><a href="domande.html#q=${encodeURIComponent(q)}">Vuoi un numero preciso? Fai la stessa domanda ai dati</a></p>` : ""}<details class="parere-altri"><summary>Altri temi pronti (${ARGOMENTI.length})${A ? ` · ora: ${esc(A.t)}` : ""}</summary><div class="parere-chip" role="group" aria-label="Altri temi">${chipArg}</div></details>
       ${inBreveAtti}${verdetto}
       ${righe.length ? `<section class="sezione" aria-labelledby="pr-gov"><div class="sezione-testa"><h2 id="pr-gov">Indicatore per indicatore</h2><a href="#/dati/governi?g=${esc(ult)}">Tutti gli indicatori del governo</a></div>
         <p class="nota" style="margin-top:-8px">Posto tra i governi dal 1979, calcolato sulla differenza con la media di Francia, Germania e Spagna (1° = il migliore). Dati annuali ufficiali fino al 2025.</p>
