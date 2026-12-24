@@ -1,45 +1,45 @@
 data,dove,carburante,prezzo_self,ricalcolato
-2026-12-23,Abruzzo,gasolio,2.134,2.1364
-2026-12-23,Abruzzo,benzina,1.874,1.8742
-2026-12-23,Basilicata,gasolio,2.131,2.1325
-2026-12-23,Basilicata,benzina,1.892,1.8926
-2026-12-23,Calabria,gasolio,2.14,2.1401
-2026-12-23,Calabria,benzina,1.878,1.8767
-2026-12-23,Campania,gasolio,2.106,2.1086
-2026-12-23,Campania,benzina,1.861,1.8614
-2026-12-23,Emilia Romagna,gasolio,2.126,2.1273
-2026-12-23,Emilia Romagna,benzina,1.861,1.8614
-2026-12-23,Friuli Venezia Giulia,gasolio,2.134,2.1362
-2026-12-23,Friuli Venezia Giulia,benzina,1.872,1.8729
-2026-12-23,Lazio,gasolio,2.126,2.129
-2026-12-23,Lazio,benzina,1.869,1.87
-2026-12-23,Liguria,gasolio,2.13,2.1306
-2026-12-23,Liguria,benzina,1.865,1.8655
-2026-12-23,Lombardia,gasolio,2.115,2.1174
-2026-12-23,Lombardia,benzina,1.853,1.8542
-2026-12-23,Marche,gasolio,2.127,2.1305
-2026-12-23,Marche,benzina,1.867,1.8686
-2026-12-23,Molise,gasolio,2.144,2.1456
-2026-12-23,Molise,benzina,1.887,1.8878
-2026-12-23,Piemonte,gasolio,2.125,2.1267
-2026-12-23,Piemonte,benzina,1.859,1.8599
-2026-12-23,Puglia,gasolio,2.119,2.121
-2026-12-23,Puglia,benzina,1.872,1.8721
-2026-12-23,Sardegna,gasolio,2.137,2.1381
-2026-12-23,Sardegna,benzina,1.876,1.8766
-2026-12-23,Sicilia,gasolio,2.13,2.1294
-2026-12-23,Sicilia,benzina,1.872,1.8692
-2026-12-23,Toscana,gasolio,2.13,2.1297
-2026-12-23,Toscana,benzina,1.872,1.8704
-2026-12-23,Umbria,gasolio,2.136,2.1361
-2026-12-23,Umbria,benzina,1.878,1.8773
-2026-12-23,Valle d'Aosta,gasolio,2.146,2.1455
-2026-12-23,Valle d'Aosta,benzina,1.875,1.8754
-2026-12-23,Veneto,gasolio,2.118,2.1211
-2026-12-23,Veneto,benzina,1.856,1.8559
-2026-12-23,Bolzano,gasolio,2.142,2.1427
-2026-12-23,Bolzano,benzina,1.882,1.8827
-2026-12-23,Trento,gasolio,2.132,2.1343
-2026-12-23,Trento,benzina,1.868,1.8684
-2026-12-23,Autostrade,gasolio,2.162,
-2026-12-23,Autostrade,benzina,1.91,
+2026-12-24,Abruzzo,gasolio,2.133,2.1345
+2026-12-24,Abruzzo,benzina,1.874,1.8735
+2026-12-24,Basilicata,gasolio,2.13,2.1306
+2026-12-24,Basilicata,benzina,1.891,1.8918
+2026-12-24,Calabria,gasolio,2.139,2.1382
+2026-12-24,Calabria,benzina,1.878,1.8759
+2026-12-24,Campania,gasolio,2.105,2.1061
+2026-12-24,Campania,benzina,1.861,1.8603
+2026-12-24,Emilia Romagna,gasolio,2.125,2.1259
+2026-12-24,Emilia Romagna,benzina,1.861,1.8605
+2026-12-24,Friuli Venezia Giulia,gasolio,2.133,2.134
+2026-12-24,Friuli Venezia Giulia,benzina,1.872,1.8723
+2026-12-24,Lazio,gasolio,2.125,2.1266
+2026-12-24,Lazio,benzina,1.868,1.8683
+2026-12-24,Liguria,gasolio,2.129,2.13
+2026-12-24,Liguria,benzina,1.864,1.8649
+2026-12-24,Lombardia,gasolio,2.114,2.1162
+2026-12-24,Lombardia,benzina,1.854,1.8539
+2026-12-24,Marche,gasolio,2.126,2.1273
+2026-12-24,Marche,benzina,1.866,1.8672
+2026-12-24,Molise,gasolio,2.141,2.1435
+2026-12-24,Molise,benzina,1.886,1.8867
+2026-12-24,Piemonte,gasolio,2.124,2.1249
+2026-12-24,Piemonte,benzina,1.858,1.859
+2026-12-24,Puglia,gasolio,2.118,2.1189
+2026-12-24,Puglia,benzina,1.872,1.8712
+2026-12-24,Sardegna,gasolio,2.135,2.1368
+2026-12-24,Sardegna,benzina,1.875,1.8758
+2026-12-24,Sicilia,gasolio,2.128,2.128
+2026-12-24,Sicilia,benzina,1.871,1.8686
+2026-12-24,Toscana,gasolio,2.129,2.1286
+2026-12-24,Toscana,benzina,1.871,1.8701
+2026-12-24,Umbria,gasolio,2.133,2.1344
+2026-12-24,Umbria,benzina,1.877,1.8761
+2026-12-24,Valle d'Aosta,gasolio,2.142,2.1455
+2026-12-24,Valle d'Aosta,benzina,1.872,1.8754
+2026-12-24,Veneto,gasolio,2.117,2.1191
+2026-12-24,Veneto,benzina,1.856,1.8556
+2026-12-24,Bolzano,gasolio,2.141,2.142
+2026-12-24,Bolzano,benzina,1.882,1.8824
+2026-12-24,Trento,gasolio,2.132,2.1324
+2026-12-24,Trento,benzina,1.868,1.8677
+2026-12-24,Autostrade,gasolio,2.162,
+2026-12-24,Autostrade,benzina,1.911,
