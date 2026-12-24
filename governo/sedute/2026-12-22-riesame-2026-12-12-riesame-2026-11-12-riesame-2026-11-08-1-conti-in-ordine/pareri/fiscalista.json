@@ -1,0 +1,206 @@
+{
+ "esperto": "fiscalista",
+ "sintesi": "Alla domanda del Consiglio: confermo il parere del 12 dicembre, nessuno dei due motivi del riesame cambia la parte tributaria del piano 2027-2029. La direttiva (UE) 2023/2864 sul punto di accesso unico europeo non è una norma fiscale: riguarda il formato e la trasmissione di informazioni finanziarie già pubbliche, non tocca il gettito e non crea né consuma coperture; delle regole cambiate non risulta nulla che riguardi le entrate. Il piano regge solo su entrate decise per legge, iscritte al minimo e riconciliate con i 7,37 mld del Piano strutturale; recupero di evasione e drenaggio fiscale vanno al saldo. Il fatto nuovo è di calendario: la Camera ha approvato la legge di bilancio 2027 il 22 dicembre e, secondo la stampa specializzata, il testo contiene la proroga al 31 dicembre 2030 dell'inversione contabile IVA (art. 1, comma 135); manca il voto del Senato, atteso tra il 28 e il 30 dicembre. Se il testo passa senza modifiche ed è pubblicato entro fine anno, il vuoto dal 1° gennaio non c'è e la norma di un articolo del mandato M100 non serve: resta il riscontro sul testo in Gazzetta. Lo spread a dicembre è intorno a 100 punti base nelle quotazioni giornaliere: la regola di rientro non è comunque soddisfatta e la spesa netta europea esclude gli interessi, quindi non si apre spazio.",
+ "pareri": [
+  {
+   "tema": "Motivi del riesame: che cosa cambia per le entrate del piano 2027-2029",
+   "parere": "Nulla nel contenuto. (1) La direttiva (UE) 2023/2864 modifica direttive sui mercati finanziari per alimentare un portale europeo di informazioni: non contiene norme su imposte, basi imponibili o aliquote. Per la materia tributaria è neutra; il solo rischio per i conti è la sanzione per il ritardo, e il lavoro (risposta alla messa in mora, tabella di concordanza) è già nel mandato M136. Non va usata per cambiare la variante di alcuna misura. (2) Restano le regole del 12 dicembre: gettito al valore minimo, solo dopo la norma con relazione tecnica, nessuna spesa su gettito non accertato. Le risorse generali sono in pareggio esatto e due fondi hanno spesa sopra il gettito minimo (RIALLOCAZIONE e RIORDINO_BONUS): basta una copertura stimata male per rompere l'equilibrio. (3) La legge di bilancio 2027 è stata approvata dalla Camera il 22 dicembre e non ancora dal Senato. Il menu delle coperture è costruito sul testo di ottobre: dopo la pubblicazione in Gazzetta vanno ricalcolate almeno SF01, SF02, SF11 e AS03 e aggiornata la tabella delle 573 spese fiscali (mandati M035 e M055), prima di ogni altra decisione. (4) Spread: le quotazioni giornaliere di dicembre stanno tra 99 e 104 punti base. È un dato migliore di novembre, ma la regola di rientro chiede due mesi consecutivi sotto 100 sulla media mensile della serie del cruscotto, e in ogni caso gli interessi sono fuori dalla spesa netta: un rendimento più basso migliora il saldo, non autorizza spesa né riduzioni d'imposta.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, europa/scadenze.csv ed europa/infrazioni.csv (dati EUR-Lex ed EUR-Infra), aggiornati al 24/12/2026",
+     "dato": "Direttiva (UE) 2023/2864: termine 10/7/2025; procedura 2026_0182 alla messa in mora (art. 258 TFUE), direzione generale FISMA; 2 misure italiane notificate, l'ultima il 20/10/2026; il d.lgs. 28/2026 ne dichiara il recepimento nel titolo"
+    },
+    {
+     "fonte": "ordine_del_giorno.md della seduta, sezione 3 e mandati M056, M136",
+     "dato": "Risorse generali: spesa 13,94 mld, gettito minimo 13,94. RIALLOCAZIONE: spesa 5,93, gettito 3,42. RIORDINO_BONUS: 1,09 contro 0,31. SPESE_FISCALI: 5,10 contro 6,33. SAD: 0,89 contro 2,65. Rientro: spread sotto 100 punti base per due mesi consecutivi"
+    },
+    {
+     "fonte": "Stampa: agenzia Dire, Quotidiano Nazionale e Milano Finanza del 22/12/2026; QuiFinanza, calendario dei voti (da riscontrare sugli atti parlamentari)",
+     "dato": "Legge di bilancio 2027: fiducia alla Camera il 21/12 (216 sì, 134 no, 4 astenuti), voto finale il 22/12 con 210 sì e 139 no; esame del Senato atteso tra il 28 e il 30 dicembre"
+    },
+    {
+     "fonte": "contesto.json, indicatori (Eurostat); stampa finanziaria (QuiFinanza, SoldiOnline, 3-16/12/2026) per le quotazioni giornaliere",
+     "dato": "Spread medio di novembre 2026: 120,4 punti base (-6,0 sul mese, +40,2 sull'anno); rendimento decennale 4,497%. Quotazioni giornaliere di dicembre: tra 99 e 104 punti; rendimento del BTP decennale circa 4,13% il 16/12"
+    },
+    {
+     "fonte": "UPB, Audizione sul DDL di bilancio 2027, 12/11/2026, p. 34, 52, 76 e 88 (PDF letto per il parere del 12 dicembre, non riletto oggi)",
+     "dato": "Se l'effetto sulla spesa netta è quello indicato dal Governo, la manovra usa tutto lo spazio 2027-2029. Forfetario fino a 100.000 euro: minori entrate per 263 mln nel 2027 e 323 a regime. Oltre il 60% del gettito aggiuntivo 2027 dalle imprese (4,2 mld) è transitorio"
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho letto la lettera di messa in mora della procedura 2026_0182 né confrontato i due decreti con la direttiva: affermo solo che non è materia tributaria. Non conosco il testo approvato dalla Camera: le misure fiscali citate sono quelle del disegno di legge di ottobre e possono essere cambiate. Le quotazioni giornaliere dello spread vengono dalla stampa e non coincidono per forza con la media mensile della serie Eurostat usata dal cruscotto, su cui pende anche il dubbio sul titolo di riferimento (mandato M101). Non so quali regole del sistema siano cambiate oltre a quanto riferito nel verbale del 22 dicembre."
+  },
+  {
+   "tema": "IVA: la proroga dell'inversione contabile è nel testo della manovra approvato dalla Camera (01-P3, mandati M100, M132 e M001)",
+   "parere": "Aggiorno il parere del 12 dicembre, quando una proroga nazionale non risultava. Secondo la stampa specializzata, l'art. 1, comma 135, del disegno di legge di bilancio 2027 modifica il comma 8 dell'art. 64 del testo unico IVA (d.lgs. 10/2026) e porta dal 31 dicembre 2026 al 31 dicembre 2030 il termine dell'inversione contabile per cellulari, console, tablet, laptop, microprocessori, quote di emissione, certificati su gas ed energia e cessioni di gas ed energia ai rivenditori. La data coincide con il limite della direttiva (UE) 2026/2653. Tre conseguenze tecniche. (1) Se il Senato approva senza modifiche e la legge è pubblicata entro il 31 dicembre, non c'è alcun giorno di regime ordinario: la norma di un solo articolo del mandato M100 non va depositata, perché un secondo testo sullo stesso comma creerebbe solo incertezza. Il mandato si chiude con il riscontro del comma sul testo in Gazzetta. (2) Il rischio residuo è di calendario: una modifica al Senato o l'esercizio provvisorio. Solo in quel caso serve il decreto-legge, con la clausola che fa salvi i comportamenti in buona fede. (3) La proroga conserva uno strumento già in uso: evita una perdita, non dà gettito nuovo e non è una copertura. Restano invariati gli altri due punti: lo split payment è prorogato al 30 giugno 2029 dalla decisione (UE) 2026/1728, con relazione dell'Italia entro il 30 settembre 2027; i settori nuovi della variante PIENA richiedono ancora la deroga dell'art. 395 (mandato M001). Per il d.lgs. 227/2026 sull'IVA digitale il registro segnava ancora zero notifiche al 22 dicembre: il termine del mandato M113 è il 31 dicembre.",
+   "evidenze": [
+    {
+     "fonte": "ItaliaOggi, 22/12/2026, «Manovra 2027, per il reverse charge temporaneo ci sono quattro anni in più» (da riscontrare sul testo in Gazzetta)",
+     "dato": "Art. 1, comma 135, del ddl bilancio 2027: dal 1° gennaio 2027 modifica l'art. 64, comma 8, del d.lgs. 10/2026; il regime dell'art. 64, comma 6, lettere da e) a i), si applica fino al 31/12/2030 invece che fino al 31/12/2026"
+    },
+    {
+     "fonte": "ItaliaOggi, 22/12/2026; europa/novita.md (EUR-Lex, CELEX 32026L2653)",
+     "dato": "Direttiva (UE) 2026/2653 del 30/11/2026: differisce al 31/12/2030 la validità delle misure temporanee degli artt. 199-bis e 199-ter della direttiva 2006/112/CE"
+    },
+    {
+     "fonte": "ANCE, luglio 2026, sulla decisione di esecuzione (UE) 2026/1728 del 10/7/2026 (citata nel parere del 12 dicembre; testo non letto su EUR-Lex)",
+     "dato": "Split payment dal 1/7/2026 al 30/6/2029; relazione dell'Italia entro il 30/9/2027 su rimborsi ed efficacia"
+    },
+    {
+     "fonte": "MEF, Relazione sull'economia non osservata e sull'evasione 2026 (via schede 01-P3 e area 11)",
+     "dato": "Gap IVA 2023: 34,4 mld, +3,6 mld sul 2022; propensione al gap 20,3%"
+    },
+    {
+     "fonte": "MEF, Dipartimento delle finanze, Bollettino delle entrate tributarie n. 296, ottobre 2026 (letto per il parere del 12 dicembre)",
+     "dato": "IVA da split payment gennaio-ottobre 2026: 15.981 mln (+6,3%) su 147.530 mln di IVA totale (+4,5%)"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto il comma sul testo approvato dalla Camera né la direttiva 2026/2653 su EUR-Lex: la fonte è un solo articolo di stampa specializzata, coerente con le notizie sugli emendamenti. Non so se il Senato approverà senza modifiche né la data di pubblicazione. Non esiste una stima pubblica del gettito protetto dall'inversione contabile in questi settori. Non so se il decreto di fine anno approvato dal Consiglio dei ministri il 22 dicembre contenga norme tributarie rilevanti."
+  },
+  {
+   "tema": "Drenaggio fiscale: stima ufficiale confermata, non è copertura (mandato M112)",
+   "parere": "Confermo il parere del 12 dicembre, senza dati nuovi alla fonte. ISTAT stima il drenaggio in 6,5 mld nel 2026, 5,4 nel 2027 (inflazione al 2,8%) e 3,5 nel 2028. La misura corretta è la media annua dei prezzi: nei primi undici mesi del 2026 la media dei tassi mensili è 3,15%, vicina al 3,4% usato da ISTAT per il 2026; il 5,6% di novembre è il dato di un mese e vale solo come scenario alto. Dal 2021, in media, sotto i 20.000 euro le riforme hanno più che compensato il drenaggio; la perdita cade sopra quella soglia, tra 32.000 e 48.000 euro per i dipendenti secondo l'UPB, e sui pensionati. Due conseguenze tecniche restano ferme. Il maggior gettito da drenaggio non è deciso per legge: non crea spazio sulla spesa netta e non copre nulla. Restituirlo è invece una riduzione d'imposta decisa per legge e va compensata dentro il tetto. A chi restituire (a chi ha perso di più o ai redditi più bassi) è una scelta di valori che spetta al Consiglio. Le soglie in euro delle misure in vigore, come l'ISEE della quota studio di 01-P8, perdono valore reale ogni anno e vanno espresse anche a prezzi costanti.",
+   "evidenze": [
+    {
+     "fonte": "ISTAT, Audizione sul DDL di bilancio 2027, 11/11/2026, p. 14-15 (PDF letto per il parere del 12 dicembre)",
+     "dato": "Drenaggio: 6,5 mld nel 2026, 5,4 nel 2027, 3,5 nel 2028, comprese le addizionali locali. Tra 2021 e 2027: saldo dei dipendenti +50 euro annui, pensionati oltre -350"
+    },
+    {
+     "fonte": "UPB, Audizione sul DDL di bilancio 2027, 12/11/2026, p. 66 (PDF letto per il parere del 12 dicembre)",
+     "dato": "Dipendenti: prelievo inferiore di 1,5-2,5 punti al sistema 2021 indicizzato tra circa 11.000 e 32.000 euro; superiore tra 32.000 e 48.000, fino a circa 3 punti a 40.000 euro"
+    },
+    {
+     "fonte": "Eurostat, HICP Italia, serie dati/serie/00c_inflazione_annua.csv, letta oggi; media calcolata dall'esperto",
+     "dato": "Settembre 4,2%, ottobre 5,6%, novembre 5,6%; media semplice dei tassi annui gennaio-novembre 2026: 3,15%"
+    },
+    {
+     "fonte": "giuridico/quadro.md, Reg. (UE) 2024/1263 e raccomandazione del Consiglio del 10/7/2026",
+     "dato": "Tetti di crescita della spesa netta: 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029; creano spazio solo nuove entrate decise per legge o tagli effettivi"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Manca la distribuzione per decile di famiglia: ISTAT e UPB lavorano per contribuente e classe di reddito, con perimetri diversi che non si sommano. Se i prezzi dell'energia restano alti, la media 2027 può superare il 2,8%. Non so se il testo della manovra approvato dalla Camera abbia cambiato aliquote o detrazioni IRPEF rispetto a quello valutato a novembre. In letteratura c'è disaccordo tra chi considera il drenaggio un aumento d'imposta non votato e chi un'entrata legittima in fase di consolidamento: è una scelta di valori."
+  },
+  {
+   "tema": "Definizioni agevolate nella manovra e procedure d'infrazione tributarie: due rischi per il gettito fuori dai conti",
+   "parere": "Due punti, entrambi senza novità certe. (1) Definizioni agevolate. Il 12 dicembre risultavano segnalati due emendamenti: chiusura agevolata delle liti pendenti e recupero dei decaduti dalla rottamazione quater. Non ho trovato l'esito nel testo approvato dalla Camera il 22 dicembre: va letto sul testo, come chiede il mandato M100. Il giudizio tecnico non cambia: sono entrate una tantum, che non valgono per la spesa netta, e la ripetizione delle sanatorie premia chi aspetta. Se sono entrate nella legge, contraddicono l'impegno di 01-P12 in vigore e il Consiglio deve dichiararlo; una legge ordinaria non può vietarle per il futuro, quindi l'impegno vale come dichiarazione pubblica verificabile. (2) Procedure d'infrazione tributarie. Quattro contestano un trattamento fiscale diverso per soggetti o redditi esteri: 2026_4015 (imposta sostitutiva sugli interessi pagati a non residenti), 2026_2176 (riserve tecniche delle assicurazioni vita estere), 2026_2170 (PIR) e 2026_2273 (dividendi di fonte estera). Quando la Corte di giustizia accerta una discriminazione, lo Stato cambia la norma e rimborsa l'imposta riscossa, con interessi, nei termini nazionali: minor gettito futuro e rimborsi sul passato che oggi non sono in nessun conto del piano. Sono già tutte nel mandato M132: non serve un mandato nuovo, ma il profilo annuale del mandato M012 dovrebbe riportare una riga, anche solo a intervallo, per questo rischio. La parità si ottiene estendendo il trattamento favorevole o togliendolo a tutti: la seconda via non perde gettito, ed è una scelta di politica tributaria del Consiglio.",
+   "evidenze": [
+    {
+     "fonte": "Stampa specializzata (soluzionialdebito.it, 1-9/12/2026), da verificare sul fascicolo della Camera A.C. 3174-bis",
+     "dato": "Emendamento 10.023 (liti pendenti) segnalato per il voto; emendamento 41.013 (decaduti dalla rottamazione quater) riammesso in parte il 24/11/2026; esito non riportato"
+    },
+    {
+     "fonte": "MEF, Relazione sull'economia non osservata e sull'evasione 2026 (via programma/schede/11_evasione.md e dossier 01)",
+     "dato": "Tax gap 2023: 107,9-112,8 mld; imposte dichiarate e non versate circa 17% del totale"
+    },
+    {
+     "fonte": "MEF, Dipartimento delle finanze, Bollettino delle entrate tributarie n. 296, ottobre 2026 (letto per il parere del 12 dicembre)",
+     "dato": "Incassi da accertamento e controllo gennaio-ottobre 2026: 13.899 mln, +8,4%; è cassa recuperata, non misura della riduzione dell'evasione"
+    },
+    {
+     "fonte": "GovernAI, europa/infrazioni.csv (fonte EUR-Infra), aggiornato al 24/12/2026; ordine del giorno, mandato M132",
+     "dato": "Procedure 2026_4015, 2026_2176, 2026_2170 e 2026_2273 in fase di messa in mora ex art. 258 TFUE; la 2026_2273 è indicata come nuova"
+    },
+    {
+     "fonte": "Corte di giustizia UE, sentenza 19/11/2009, C-540/07, Commissione/Italia; sentenza 9/11/1983, causa 199/82, San Giorgio",
+     "dato": "Italia condannata per la tassazione più alta dei dividendi in uscita rispetto a quelli interni; il diritto al rimborso dei tributi riscossi in violazione del diritto dell'Unione discende dal diritto dell'Unione"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "L'esito dei due emendamenti: non l'ho trovato e non l'ho verificato sugli atti. Manca una valutazione controfattuale ufficiale delle rottamazioni italiane dal 2016: l'effetto sull'adempimento è ricavato in gran parte da altri Paesi o da condoni più vecchi. Delle procedure conosco solo i titoli: non ho letto le lettere di messa in mora, non so quali anni e quali norme siano contestati, e una messa in mora non è una condanna. Gettito a rischio e rimborsi non sono stimati."
+  },
+  {
+   "tema": "Sequenza delle coperture sui consumi e tempi di cassa delle spese fiscali",
+   "parere": "Confermo. Prima le coperture progressive e a gettito rapido, poi quelle sui prezzi, con la restituzione già in pagamento nello stesso periodo: il calendario deciso (primo scaglione dal 1° luglio 2028, voci a carico delle famiglie dal 1° luglio 2029, termine ultimo 1° gennaio 2030) è coerente con l'inflazione al 5,6% e con la fiducia in calo, e rispetta il limite europeo sull'IVA del gas. Non vedo ragioni tecniche per anticiparlo né per rinviarlo ancora: le accise sono fissate in euro per unità e con questa inflazione perdono valore reale ogni anno. Tre cautele di calcolo. La base dei sussidi dannosi va presa a regole ordinarie, non sull'incasso 2026 delle accise sui carburanti, sceso anche per riduzioni temporanee di aliquota (mandato M108). Una detrazione abolita dal periodo d'imposta 2028 dà gettito soprattutto nel 2029, con la dichiarazione: le spese appoggiate a FN01, FN02, SF06 e SF31 che partono prima hanno un anno scoperto, da dichiarare nel profilo del mandato M012. La revisione del catasto (SF13) è un'entrata dal 2030 e FN03 va a regime nel 2032: non vanno contate per intero nel 2027-2029.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatori",
+     "dato": "Inflazione 5,6% a novembre 2026 (+4,5 punti sull'anno); fiducia dei consumatori -24,9 (-1,7 sul mese, -8,3 sull'anno)"
+    },
+    {
+     "fonte": "MEF, Dipartimento delle finanze, Bollettino delle entrate tributarie n. 296, ottobre 2026 (letto per il parere del 12 dicembre)",
+     "dato": "Accisa sugli oli minerali gennaio-ottobre 2026: 18.960 mln, -8,7%. Accisa sul gas naturale: 2.330 mln, +15,4%"
+    },
+    {
+     "fonte": "programma/coperture_menu.md e coperture_menu.csv",
+     "dato": "SAD12 (IVA gas): 0,25-0,32 mld netti, effetto regressivo; SF13: 0,80-1,50 mld con 3-4 anni di attuazione; FN01 0,55-0,70 mld e FN02 0,25-0,32 mld con anno di regime 2029; FN03 a regime nel 2032"
+    },
+    {
+     "fonte": "Benedek, De Mooij, Keen, Wingender, «Estimating VAT Pass Through», IMF Working Paper 15/214, 2015; Benzarti e altri, Journal of Political Economy, 2020",
+     "dato": "Nell'area euro le variazioni dell'aliquota ordinaria IVA si trasferiscono sui prezzi quasi per intero, quelle delle aliquote ridotte per circa il 30%; i prezzi reagiscono agli aumenti circa il doppio che alle riduzioni"
+    },
+    {
+     "fonte": "giuridico/quadro.md, direttiva 2006/112/CE modificata dalla 2022/542",
+     "dato": "Aliquote IVA ridotte su combustibili fossili e gas da eliminare entro il 1/1/2030"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Quanta parte di accise e IVA passi sui prezzi finali in Italia oggi: le stime variano molto tra studi e tra prodotti. Manca una microsimulazione per famiglia che sommi drenaggio, detrazioni abolite e rincari (mandato M112). La quota delle detrazioni abolite che passa dai sostituti d'imposta già nell'anno, e anticipa la cassa, non è stimata. La stima ufficiale del gettito dei sussidi dannosi (mandato M002) non è arrivata. Non so se la legge di bilancio approvata dalla Camera abbia già usato alcune di queste voci."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Confermo. È lo strumento centrale: entrata decisa per legge, valida sulla spesa netta e chiesta dalla raccomandazione UE del 10 luglio 2026. Non è una risorsa in più rispetto ai 7,37 mld del Piano strutturale, e la manovra in approvazione aggiunge e proroga spese fiscali mentre il piano conta di ridurle.",
+   "condizione": "Gettito iscritto solo a cessazione effettiva e dopo la riconciliazione dei mandati M011, M035 e M050. Tabella delle 573 spese fiscali aggiornata alla legge di bilancio 2027 pubblicata in Gazzetta, con le voci nuove e prorogate in evidenza. Decorrenza dal periodo d'imposta successivo e calendario pubblicato in anticipo (L. 212/2000)."
+  },
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "La variante ESSENZIALE agisce su frodi e crediti falsi senza deroghe europee. Rispetto al 12 dicembre la scadenza dell'inversione contabile risulta coperta dal comma 135 della manovra approvata dalla Camera, ma la legge non è ancora definitiva.",
+   "condizione": "Riscontro del comma sul testo pubblicato in Gazzetta e chiusura del mandato M100 senza un secondo testo; decreto-legge con salvezza dei comportamenti in buona fede solo se la legge slitta o il comma cambia. Nessun gettito da adempimento iscritto come copertura. Variante PIENA solo dopo la deroga dell'art. 395 per i settori che ne hanno ancora bisogno (mandato M001)."
+  },
+  {
+   "proposta": "01-P12",
+   "giudizio": "favorevole",
+   "motivo": "Confermo. La variante ZERO in vigore contiene ciò che conta ora e non costa: nessuna nuova definizione agevolata e valutazione del concordato preventivo biennale prima del rinnovo. Va letto sul testo della manovra l'esito dei due emendamenti sulle sanatorie: se approvati, il Consiglio deve dichiarare il contrasto con l'impegno in vigore."
+  },
+  {
+   "proposta": "01-P10",
+   "giudizio": "favorevole",
+   "motivo": "Confermo. Il PILOTA in tre settori con gruppo di confronto misura rendimento netto e falsi positivi prima di estendere l'analisi del rischio; il gettito atteso resta fuori dalle coperture. Salire alla variante indicata dal motore prima dei risultati toglierebbe la possibilità di misurare."
+  },
+  {
+   "proposta": "01-P8",
+   "giudizio": "condizionato",
+   "motivo": "Abolire le detrazioni minori del 19% semplifica ed è progressivo solo se la quota studio compensa le famiglie con ISEE basso. Il gettito delle detrazioni abolite dal 2028 arriva in cassa soprattutto nel 2029, mentre la quota studio si paga dal 2028; la soglia ISEE in euro perde valore reale con questa inflazione.",
+   "condizione": "Stessa legge per FN01, FN02, FN03 e quota studio; profilo di cassa 2028-2029 dichiarato nel mandato M012 con la copertura dell'anno scoperto; microsimulazione per famiglia e uscita graduale dalla soglia ISEE prima del voto (mandato M112); FN03 iscritta con il profilo crescente."
+  },
+  {
+   "proposta": "01-P27",
+   "giudizio": "favorevole",
+   "motivo": "Favorevole alla variante ZERO in vigore: rende pubblici drenaggio e aliquota marginale effettiva senza spesa, e può partire dalle stime ISTAT e UPB già disponibili, calcolate sulla media annua dei prezzi e non sul dato di novembre. Le varianti con spesa sono riduzioni d'imposta decise per legge: vanno coperte dentro il tetto di spesa netta e non prima della consegna del mandato M112."
+  },
+  {
+   "proposta": "03-P1",
+   "giudizio": "condizionato",
+   "motivo": "La restituzione forfettaria ai redditi bassi conserva il segnale di prezzo e corregge la regressività. I valori del Catalogo dei sussidi dannosi sono teorici, a comportamento invariato, e il margine del fondo SAD oggi compensa altri fondi in difetto.",
+   "condizione": "Erogazione solo su gettito accertato (mandati M002 e M108), calcolato a regole ordinarie e non sull'incasso delle accise 2026. Restituzione pagata nello stesso semestre del rincaro. Nessuno sconto d'accisa per categoria; quota per le imprese sospesa finché non è verificata la base europea che sostituisce il regolamento 651/2014 dal 2027 (mandati M051 e M110)."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": "<",
+   "soglia": 112.0,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.8,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "fiducia_consumatori",
+   "condizione": "<",
+   "soglia": -22.0,
+   "periodo": "2026-12",
+   "probabilita": 0.75
+  }
+ ]
+}

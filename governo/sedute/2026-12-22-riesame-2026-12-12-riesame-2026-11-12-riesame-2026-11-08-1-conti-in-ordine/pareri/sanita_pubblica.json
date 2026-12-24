@@ -1,0 +1,187 @@
+{
+ "esperto": "sanita_pubblica",
+ "sintesi": "Alla domanda del Consiglio: confermo il parere del 12 dicembre. Il piano per i conti resta compatibile con i servizi sanitari solo se non usa il Fondo sanitario nazionale (FSN) come fonte di risparmio oltre a RA06, già decisa con le sue clausole. I due motivi del riesame non toccano la sanità: la direttiva (UE) 2023/2864 riguarda il punto di accesso unico europeo per le informazioni finanziarie (aree 01 e 09, mandato M136) e non ha contenuto sanitario; gli indicatori del cruscotto sono gli stessi del 12 dicembre. Il fatto nuovo è un altro: il 22 dicembre la Camera ha approvato la legge di bilancio 2027, che ora è al Senato, e secondo la stampa di settore il testo aggiunge al FSN 510 milioni l'anno nel 2027-2028 e 260 dal 2029. Con queste cifre, ancora da verificare sul testo definitivo, il FSN 2027 cresce di circa il 2,7% e resta quasi fermo in termini reali; il calo reale si sposta al 2028 (+0,6% nominale). Quasi tutto l'aumento è però già destinato per legge (pronto soccorso, tariffe ospedaliere, prestazioni aggiuntive) e il testo cambia le norme su payback e tetti farmaceutici: la copertura RA05 e il testo di 06-C6 vanno ricalcolati. Confermo le varianti in vigore nell'area 06; quanto proteggere la sanità rispetto ad altre spese dentro il tetto di spesa netta resta una scelta di valori del Consiglio.",
+ "pareri": [
+  {
+   "tema": "Motivi del riesame: che cosa cambia per la sanità",
+   "parere": "Nulla nelle decisioni. La direttiva (UE) 2023/2864 non riguarda la sanità e ha già un mandato (M136). Gli obblighi europei che toccano l'area 06 sono altri, e hanno già un mandato: acque potabili (direttiva 2020/2184, procedura 2026_2038, mandati M037 e M113), piombo e diisocianati nei luoghi di lavoro (direttiva 2024/869, procedura 2026_0247, mandati M087 e M024), pacchetto farmaceutico (mandato M021). Sono recepimenti a invarianza di spesa: non creano fabbisogno sul FSN, ma i controlli sulle acque e sull'esposizione dei lavoratori ricadono sui dipartimenti di prevenzione delle aziende sanitarie, che non devono essere compressi dal tetto RA06. Sullo spread vale quanto scritto il 12 dicembre: 120,4 punti base a novembre, regola di rientro non soddisfatta, quindi nessun impegno sanitario permanente che una correzione costringerebbe a ritirare. Se una correzione servisse, l'ordine meno dannoso resta: prezzi dei beni non sanitari e governo della spesa farmaceutica, poi appropriatezza; mai tetti uniformi sul personale.",
+   "evidenze": [
+    {
+     "fonte": "europa/scadenze.csv del progetto (aggiornato al 24/12/2026)",
+     "dato": "Direttiva 2023/2864: aree 01 e 09, proposta collegata 09-C1, procedura 2026_0182. Direttive critiche con l'area 06 tra le competenti: 2020/2184 (termine 12/1/2026, procedura 2026_2038, 2 misure italiane notificate) e 2024/869 (termine 9/4/2026, procedura 2026_0247, nessuna misura notificata)"
+    },
+    {
+     "fonte": "Cruscotto GovernAI (contesto.json della seduta)",
+     "dato": "Spread a 120,4 punti base a novembre 2026 (-6,0 sul mese, +40,2 sull'anno); debito al 139,9% del PIL nel secondo trimestre 2026; inflazione al 5,6% a novembre. Valori identici a quelli della seduta del 12 dicembre"
+    },
+    {
+     "fonte": "Ufficio parlamentare di bilancio, Focus tematico n. 3 del 31/3/2026, «Pubblico e privato in sanità» (come riportato in notizie/bozze/sanita-tagliata.yaml)",
+     "dato": "Dipendenti del SSN: circa 46.500 in meno tra il 2009 e il 2017, 64.800 in più tra il 2018 e il 2024"
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho letto la catena di integrità per sapere quali regole del sistema sono cambiate: se riguardano il modo in cui il motore tratta le allerte, le varianti indicate per l'area 06 potrebbero cambiare senza che cambino i dati. Non conosco la media di dicembre dello spread. Non so quante persone dei dipartimenti di prevenzione servano per i controlli richiesti dalle due direttive: nessuna fonte del progetto lo quantifica."
+  },
+  {
+   "tema": "Finanziamento del SSN dopo il voto della Camera sulla legge di bilancio 2027",
+   "parere": "Aggiorno i numeri del 12 dicembre. Secondo la stampa di settore, il testo approvato dalla Camera il 22 dicembre aggiunge al FSN 510 milioni l'anno nel 2027 e nel 2028 e 260 dal 2029, oltre all'aumento già nel disegno di legge. Se il Senato conferma, il FSN 2027 sale a circa 146,8 mld: +2,7% sul 2026, contro un deflatore dei consumi previsto al 2,8%. La perdita reale del 2027, che avevo stimato in 0,4 punti, si riduce a circa 0,1 punti (circa 0,15 mld). Il problema del 2028 resta uguale: +0,6% nominale, quindi oltre un punto di calo reale con qualunque inflazione vicina al 2%. In rapporto al PIL la discesa è confermata: circa 6,13% nel 2027 e 6,00% nel 2028. Due cautele. Primo, l'aumento è quasi tutto vincolato: le risorse che le Regioni possono usare liberamente sarebbero 628 milioni su 2.865 nel 2027; il resto paga indennità di pronto soccorso, tariffe dei ricoveri e prestazioni aggiuntive. Il margine per assorbire rinnovi contrattuali e prezzi è quindi minore di quanto dica il totale. Secondo, sale di tre punti il tetto di spesa per il privato accreditato: è spesa dentro il FSN, non in aggiunta. La conclusione pratica non cambia: il FSN non ha margine per altre riduzioni a copertura, e il piano 2027-2029 dovrebbe mostrarlo anche a prezzi costanti.",
+   "evidenze": [
+    {
+     "fonte": "Agenzia Dire, 22/12/2026 (aggiornato il 23/12), e Quotidiano Nazionale, 22/12/2026 (fonti secondarie)",
+     "dato": "Camera: legge di bilancio 2027 approvata con 210 sì e 139 no dopo la fiducia; il testo passa al Senato, voto finale atteso il 28-29 dicembre. Il titolo di Dire riporta 201 sì: la cifra dei voti è da verificare sugli atti della Camera"
+    },
+    {
+     "fonte": "Quotidiano Sanità, 21/12/2026, sul testo A.C. 3174-bis-A/R approvato in Commissione Bilancio il 20/12 (fonte secondaria)",
+     "dato": "Incremento del FSN: 2.355 mln nel 2027 più 510 dell'emendamento governativo 34.03; 510 mln in più anche nel 2028 e 260 dal 2029. Risorse non vincolate per le Regioni nel 2027: 128 + 500 mln. Indennità di pronto soccorso +380 mln l'anno dal 2027; tariffe dei ricoveri per acuti +500 mln l'anno; prestazioni aggiuntive 300 mln nel 2027; tetto del privato accreditato +3 punti dal 2027; stabilizzazioni prorogate al 31/12/2027"
+    },
+    {
+     "fonte": "Serie dati/serie/06_fsn_pil.csv (DDL bilancio 2027, art. 69; Camera dei deputati su dati Corte dei conti)",
+     "dato": "FSN a legislazione vigente: 142,90 mld nel 2026, 143,90 nel 2027, 144,80 nel 2028; incremento del DDL iniziale 2.365 mln nel 2027 e 2.352 nel 2028; PIL tendenziale 2.393,6 mld nel 2027 e 2.459,4 nel 2028"
+    },
+    {
+     "fonte": "Calcolo mio sulle fonti precedenti",
+     "dato": "FSN 2027 circa 146,77 mld (+2,7% sul 2026; 6,13% del PIL); FSN 2028 circa 147,65 mld (+0,6%; 6,00% del PIL). Tra la serie del progetto e l'articolo c'è uno scarto di 10 mln sull'incremento di base, che non cambia le percentuali"
+    },
+    {
+     "fonte": "ISTAT, Nota sull'andamento e prospettive dell'economia italiana 2026-2027, 11/11/2026 (come riportata nei pareri della seduta dell'11 dicembre)",
+     "dato": "Deflatore dei consumi delle famiglie +3,3% nel 2026 e +2,8% nel 2027"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La legge non è ancora approvata in via definitiva né pubblicata: le cifre vengono da articoli di stampa sul testo della Commissione e vanno verificate sul testo in Gazzetta. Non ho letto l'emendamento 34.03 né la sua copertura. Il deflatore dei consumi non è quello della sanità, che dipende da contratti, farmaci ed energia. Non so quanta parte dei 500 milioni per le tariffe e dell'aumento del tetto per il privato si traduca in prestazioni in più e quanta in prezzi più alti per le stesse prestazioni. La base 2029 del FSN non è verificata."
+  },
+  {
+   "tema": "Risparmi sanitari certificabili: RA05 va ricalcolata, RA06 resta con le sue clausole",
+   "parere": "Confermo la sequenza accolta dal Consiglio, con una correzione. RA05 (0,16 mld) contava sull'abrogazione della riduzione del payback farmaceutico prevista dall'art. 71 del disegno di legge. Nel testo votato dalla Camera, secondo la stampa di settore, il meccanismo legato agli investimenti è rinviato al 2028 con un fondo di 160 milioni l'anno, e c'è una riduzione del payback 2026 di 160 milioni compensata alle Regioni dallo Stato. Se è così, nel 2027 non c'è una norma da abrogare che liberi 0,16 mld: la copertura vale zero per il 2027 e va ricalcolata dal 2028 sul testo definitivo. È il caso previsto dal Consiglio il 12 dicembre («se quell'articolo cade la copertura vale zero»). RA06 resta certificabile alla stima minima di 0,20 mld solo con le clausole del mandato M017: tetto alla sola spesa non sanitaria, riduzione del FSN dopo il consuntivo, verifica dei LEA. Con prezzi in salita, un tetto nominale su energia, pulizie, mense e manutenzioni può tradursi in meno servizi di supporto invece che in acquisti migliori. Budget unico del farmaco e biosimilari si accertano solo a consuntivo. Appropriatezza, prevenzione e ricoveri evitati non vanno mai a bilancio: liberano capacità, non cassa.",
+   "evidenze": [
+    {
+     "fonte": "Quotidiano Sanità, 21/12/2026, sul testo A.C. 3174-bis-A/R (fonte secondaria)",
+     "dato": "Payback 2026 ridotto di 160 mln per tutte le aziende, con compensazione alle Regioni; payback legato agli investimenti rinviato al 2028 con un fondo di 160 mln l'anno; tetto degli acquisti diretti dall'8,8% al 9% dal 2028 (circa 300 mln l'anno); tetto dei dispositivi medici al 4,7% dal 2027 e contributo statale di 350 mln l'anno dal 2028 al 2031 per gli sforamenti 2019-2023"
+    },
+    {
+     "fonte": "programma/coperture_menu.md",
+     "dato": "RA05: abrogazione della riduzione del payback (DDL art. 71), 0,16 mld; RA06: tetto alla spesa non sanitaria del SSN con riduzione del FSN, 0,20-0,40 mld, con intesa Stato-Regioni"
+    },
+    {
+     "fonte": "AIFA, monitoraggio della spesa farmaceutica gennaio-dicembre 2025, consuntivo (serie dati/serie/06_aifa_spesa_farmaceutica_2025.csv)",
+     "dato": "Acquisti diretti oltre il tetto per 4,77 mld; ripiano a carico delle aziende del 50%, 2,38 mld"
+    },
+    {
+     "fonte": "Bandiera, Prat e Valletti, American Economic Review, 2009",
+     "dato": "Negli acquisti standardizzati della PA italiana circa quattro quinti dello spreco stimato sono inefficienza e non corruzione"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto il testo dell'art. 71 come votato: la descrizione viene da un articolo di stampa, che non cita l'articolo per numero, e la corrispondenza con RA05 è una mia lettura da verificare. La forchetta di RA06 è una stima GovernAI: mancano i dati Consip o ANAC sullo scarto tra prezzi pagati e prezzi di riferimento (mandato M017). Lo studio del 2009 usa dati di circa vent'anni fa. Il ripiano contabilizzato può differire da quello incassato, per il contenzioso."
+  },
+  {
+   "tema": "Case della Comunità e personale: nessun dato nuovo, una misura nazionale in più",
+   "parere": "Sulle Case della Comunità non c'è nulla di nuovo dal 12 dicembre: 1.283 sedi su 1.802 sono dichiarate complete al 30 giugno 2026, ma le ore e le persone per sede non sono pubblicate. Il rinvio di 06-C3 al 31 marzo 2027, con il mandato M107, resta fondato. Sul personale c'è un fatto nuovo: la manovra votata dalla Camera non contiene, a quanto riportato, l'indennità generale da 500 milioni di cui si discuteva a novembre, ma un'indennità di pronto soccorso da 380 milioni l'anno e la proroga delle stabilizzazioni al 31 dicembre 2027, senza un piano di assunzioni con risorse proprie. Per il pilota 06-C2 questo ha due conseguenze. L'indennità del pilota va scritta come differenza rispetto a quella di pronto soccorso per chi la riceve, per non pagare due volte. E un'indennità nazionale che parte il 1° gennaio 2027 in tutti i pronto soccorso cambia la permanenza in servizio anche nelle aziende di confronto: il calcolo dell'effetto rilevabile chiesto dal mandato M127 deve tenerne conto.",
+   "evidenze": [
+    {
+     "fonte": "Agenas, Report nazionale DM 77/2022, I semestre 2026 (presentato il 25/11/2026, letto sull'originale per la seduta del 12 dicembre)",
+     "dato": "1.802 Case della Comunità programmate; 1.283 con tutti i servizi obbligatori (71%); nelle 187 sedi da completare presenza medica nel 23% e infermieristica nel 31%"
+    },
+    {
+     "fonte": "Quotidiano Sanità, 21/12/2026, sul testo A.C. 3174-bis-A/R (fonte secondaria)",
+     "dato": "Indennità di pronto soccorso: +380 mln l'anno dal 1° gennaio 2027 (114 per la dirigenza medica, 266 per il comparto); stabilizzazioni prorogate al 31/12/2027; nessun piano straordinario di assunzioni con risorse dedicate"
+    },
+    {
+     "fonte": "OCSE, Health at a Glance 2025 (dato 2023)",
+     "dato": "6,9 infermieri ogni 1.000 abitanti contro 9,2 della media OCSE"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non so se l'indennità generale da 500 milioni sia stata respinta, assorbita o solo non citata dall'articolo. Il numero di medici e infermieri in servizio e le ore per sede nelle Case della Comunità non sono pubblicati. Non sappiamo quante persone usano le sedi, né se sono diminuiti gli accessi al pronto soccorso. Sull'effetto delle indennità sulla permanenza in servizio le prove sono limitate e per lo più straniere; sugli effetti dell'assistenza primaria in équipe sulla spesa totale la letteratura resta divisa."
+  },
+  {
+   "tema": "Che cosa rinviare e che cosa no",
+   "parere": "Il motore indica ancora per l'area 06 varianti più costose di quelle in vigore: 06-C3, 06-C13 e 06-C14 nella ESSENZIALE, 06-C12 nella PIENA, più 06-C8, 06-C9 e 06-C10. Nessun fatto nuovo giustifica di salire prima delle certificazioni: il fondo RIALLOCAZIONE è impegnato per 5,93 mld contro 3,42 di capienza e RA05 probabilmente vale meno di quanto scritto. Il rinvio ha un costo sanitario, soprattutto per prevenzione e soglie di volume, e va trattato come rinvio con data. La manovra tocca la prevenzione in modo limitato: estende il vaccino HPV gratuito fino a 30 anni senza fondi nuovi e non risulta contenere nulla sulla chiamata attiva per l'antinfluenzale degli over 65, che resta decidibile a parte con il mandato M085, in tempo per la campagna 2027-28. Per le liste d'attesa la manovra finanzia prestazioni aggiuntive per il solo 2027: aumenta i volumi per un anno ma non cambia l'organizzazione delle prenotazioni, che è l'oggetto di 06-C1 ZERO. Se il Consiglio dovesse scegliere una sola estensione a certificazione avvenuta, screening e vaccini con chiamata attiva e soglie di volume hanno prove di efficacia più solide della gestione delle Case della Comunità.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json e ordine del giorno della seduta",
+     "dato": "Varianti in vigore: 06-C1, 06-C6, 06-C13 e 06-C14 ZERO; 06-C2 e 06-C12 PILOTA; 06-C3 non adottata. RIALLOCAZIONE: spesa 5,93 mld, capienza 3,42. ACCISE_SALUTE: spesa 0,93, gettito 1,22"
+    },
+    {
+     "fonte": "Quotidiano Sanità, 21/12/2026, sul testo A.C. 3174-bis-A/R (fonte secondaria)",
+     "dato": "Vaccino HPV gratuito fino a 30 anni dentro la quota annua già prevista di 238 mln; prestazioni aggiuntive per 300 mln nel 2027; contributo una tantum di 300 euro agli over 75 con pensione fino a 28.000 euro, 1.645 mln nel 2027, fuori dal FSN"
+    },
+    {
+     "fonte": "Eurostat, vaccinazione antinfluenzale over 65 (serie dati/serie/06f_antinfluenzale_65_ue.csv e benchmark/sanita2_prevenzione.md)",
+     "dato": "Italia 52,5% (2025), Spagna 59,7% (2025), Portogallo 67,5% (2024), Danimarca 75,6% (2024)"
+    },
+    {
+     "fonte": "Agenas, Programma nazionale esiti 2025 (come riportato nella scheda 06-C12; il totale è una stima)",
+     "dato": "Circa 30.000 pazienti l'anno operati di tumore in ospedali sotto le soglie di volume"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "I costi delle varianti sono stime GovernAI, non ufficiali. Il costo sanitario di un anno di rinvio non è quantificato. Non conosciamo i tempi per la colonscopia dopo un test positivo Regione per Regione (mandato M020) né l'onere della chiamata attiva per i vaccini (mandato M085). L'articolo letto può non citare tutte le norme sulla prevenzione contenute nel testo. Le soglie precise di volume e l'effetto della concentrazione sull'accesso nelle aree interne sono discussi in letteratura."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "06-C1",
+   "giudizio": "favorevole",
+   "motivo": "Giudizio confermato sulla variante ZERO in vigore: agisce sull'organizzazione delle prenotazioni senza costi e non dipende dai conti. I 300 milioni di prestazioni aggiuntive della manovra valgono per il solo 2027 e non la sostituiscono. Le varianti finanziate restano premature senza dodici mesi di dati della Piattaforma nazionale. Nessun beneficio va contato come risparmio."
+  },
+  {
+   "proposta": "06-C2",
+   "giudizio": "condizionato",
+   "motivo": "Giudizio confermato sulla variante PILOTA: agisce sul vincolo reale, il personale, ed è a termine. Fatto nuovo: la manovra votata dalla Camera introduce, a quanto riportato, un'indennità di pronto soccorso da 380 milioni l'anno dal 2027 e proroga le stabilizzazioni. Una misura nazionale che parte insieme al pilota ne confonde la misura.",
+   "condizione": "Data di fine e indennità non consolidabile scritte nella norma; indennità del pilota espressa come differenza rispetto a quelle del testo definitivo della legge di bilancio 2027; calcolo dell'effetto rilevabile (mandato M127) rifatto tenendo conto dell'indennità nazionale nelle aziende di confronto, e pilota non avviato se l'effetto non è rilevabile; copertura confermata anno per anno dalla Ragioneria."
+  },
+  {
+   "proposta": "06-C3",
+   "giudizio": "condizionato",
+   "motivo": "Giudizio confermato: la ESSENZIALE (0,8 mld a regime) resta da rinviare. 1.283 sedi sono dichiarate complete, ma non sappiamo con quante persone e quante ore. È spesa permanente senza copertura certificata, e parte del costo di gestione può essere già nel FSN.",
+   "condizione": "Rientro in Consiglio solo con i dati del mandato M107 (31/3/2027) sulle ore effettive di medici e infermieri per sede; costo ricalcolato al netto di quanto già finanziato, compreso l'aumento del FSN del testo definitivo; fondi legati alle ore documentate e non ai servizi dichiarati; copertura certificata diversa da RA06."
+  },
+  {
+   "proposta": "06-C6",
+   "giudizio": "condizionato",
+   "motivo": "Giudizio confermato sulla variante ZERO: i tetti separati non governano la spesa (acquisti diretti oltre il tetto per 4,77 mld nel 2025). La manovra votata dalla Camera mantiene i tetti separati e ne alza uno dal 2028, e modifica il payback: il testo della misura e la copertura RA05 vanno riscritti sul testo definitivo.",
+   "condizione": "Testo coordinato con la legge di bilancio 2027 pubblicata in Gazzetta; RA05 contata zero per il 2027 finché la Ragioneria non la ricalcola; risparmi contati solo dopo l'accertamento annuale AIFA-MEF e fuori dal profilo 2027-2029 del mandato M012; nessuna riduzione delle quote per la prevenzione per compensare gli sforamenti."
+  },
+  {
+   "proposta": "06-C12",
+   "giudizio": "favorevole",
+   "motivo": "Giudizio confermato sulla PILOTA in vigore (0,015 mld): esiti pubblici per ospedale e soglie per pancreas e retto hanno prove solide e costo minimo. L'estensione alla chirurgia del seno è la prima da esaminare quando i fondi saranno certificati. Vanno monitorati distanza e accesso delle persone anziane e delle aree interne."
+  },
+  {
+   "proposta": "06-C13",
+   "giudizio": "condizionato",
+   "motivo": "La variante ZERO è corretta finché SF31 non è certificata e non si conosce la capacità dei centri di secondo livello. La ESSENZIALE (0,25 mld) resta la candidata più solida dell'area per efficacia attesa, limitatamente a screening e vaccini; il colloquio di prevenzione ha prove deboli. La manovra non risulta coprire la chiamata attiva per l'antinfluenzale.",
+   "condizione": "Riesame alla consegna del mandato M020 (28/2/2027), con inviti estesi solo dove i tempi della colonscopia dopo un test positivo sono adeguati; decisione separata sull'antinfluenzale dopo la stima del mandato M085; ticket e detrazioni solo con la distribuzione per reddito."
+  },
+  {
+   "proposta": "06-C14",
+   "giudizio": "condizionato",
+   "motivo": "Giudizio confermato sulla variante ZERO: limiti di perdita sul gioco online, dati sulla salute mentale dei minori, sollievo dentro i fondi esistenti. La ESSENZIALE (0,45 mld) crea un diritto permanente alla psicoterapia senza il personale che lo eroghi.",
+   "condizione": "Restare alla ZERO; psicoterapia nei livelli essenziali solo con gettito accertato del contributo sul gioco e piano del personale concordato con le Regioni; base di legge e parere del Garante per il flusso di dati sui minori."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2027-01",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-12",
+   "probabilita": 0.78
+  },
+  {
+   "indicatore": "interessi",
+   "condizione": ">",
+   "soglia": 3.8,
+   "periodo": "2026",
+   "probabilita": 0.8
+  }
+ ]
+}

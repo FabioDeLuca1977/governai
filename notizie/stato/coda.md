@@ -1,4 +1,4 @@
-# Coda della verifica delle notizie, 2026-12-23
+# Coda della verifica delle notizie, 2026-12-24
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
@@ -7,16 +7,17 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 - nessuna
 
-## Schede da riverificare (8)
+## Schede da riverificare (9)
 
 - `pensione-67-anni`: fonte cambiata, fonti cambiate: https://leg16.camera.it/410?idSeduta=0562&tipo=stenografico, https://leg16.camera.it/temiap/temi16/DOL0302.pdf, https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.pensioni-requisiti-aggiornati-per-il-2027-e-il-2028.html (scadenza 2027-03-20)
-- `giovani-svogliati`: fonte cambiata, fonti cambiate: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_pt_a?geo=IT&age=Y15-24&sex=T, https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2 (scadenza 2027-03-07)
+- `giovani-svogliati`: fonte cambiata, fonti cambiate: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_pt_a?geo=IT&age=Y15-24&sex=T, https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2, https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html, https://www.bancaditalia.it/pubblicazioni/interventi-governatore/integov2026/20260115-panetta/index.html, https://www.bancaditalia.it/pubblicazioni/qef/2018-0422/index.html, https://www.istat.it/comunicato-stampa/misure-di-produttivita-anni-1995-2024/ (scadenza 2027-03-07)
 - `parlamentari-piu-pagati`: fonte cambiata, fonti cambiate: https://www.bundestag.de/en/members/remuneration (scadenza 2027-03-07)
-- `immigrati-costano`: fonte cambiata, fonti cambiate: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.osservatorio-sugli-stranieri-i-dati-del-2024.html (scadenza 2027-03-07)
-- `reddito-poverta`: fonte cambiata, fonti cambiate: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.osservatorio-adi-e-sfl-i-dati-aggiornati-al-31-dicembre-2025.html (scadenza 2027-03-07)
+- `immigrati-costano`: fonte cambiata, fonti cambiate: https://www.bancaditalia.it/pubblicazioni/temi-discussione/2012/2012-0886/index.html, https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.osservatorio-sugli-stranieri-i-dati-del-2024.html (scadenza 2027-03-07)
+- `reddito-poverta`: fonte cambiata, fonti cambiate: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.osservatorio-adi-e-sfl-i-dati-aggiornati-al-31-dicembre-2025.html, https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2024/, https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/ (scadenza 2027-03-07)
 - `sanita-tagliata`: fonte cambiata, fonti cambiate: https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf (scadenza 2027-03-07)
-- `tasse-piu-alte`: fonte cambiata, fonti cambiate: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en (scadenza 2027-03-07)
-- `superbonus`: fonte cambiata, fonti cambiate: https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)
+- `tasse-piu-alte`: fonte cambiata, fonti cambiate: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en, https://www.istat.it/comunicato-stampa/pil-e-indebitamento-delle-ap-anni-2023-2025/ (scadenza 2027-03-07)
+- `superbonus`: fonte cambiata, fonti cambiate: https://www.bancaditalia.it/pubblicazioni/qef/2024-0860/, https://www.bancaditalia.it/pubblicazioni/qef/2024-0903/, https://www.istat.it/comunicato-stampa/superbonus-il-parere-eurostat-dopo-lo-scambio-di-informazioni-con-istat/, https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)
+- `euro-prezzi-raddoppiati`: fonte cambiata, fonti cambiate: https://www.bancaditalia.it/pubblicazioni/temi-discussione/2004/2004-0532/index.html (scadenza 2027-03-07)
 
 ## Bozze in attesa di approvazione (26)
 
