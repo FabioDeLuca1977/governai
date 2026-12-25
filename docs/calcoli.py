@@ -63,6 +63,8 @@ VUOTE = set("""a ad agli ai al all alla alle allo anche ancora anni anno avere a
  cioe salve ciao grazie favore piacere buongiorno com puo possibile investe investono investiamo pesa pesano li trovi trovo lavoratore lavoratori situazione elevato elevata elevati elevate principali tassi europa dato medi hanno sapete sai conosci dirmi direi quindi allora insomma oltre almeno davanti dietro migliore migliori peggiore peggiori posizionata posizionato piazza trova trovano fosse fossero siano facendo""".split())
 DEBOLI = {"prezzi", "economia", "pil", "ricchezza", "abitanti", "rifiuti", "contributi", "salute", "ospedali", "luce", "corrente", "bollette", "popolazione", "crescita", "cresce", "crescono", "cresciamo", "guadagna", "guadagnano"}
 CUMULA = {"prezzi", "aumento dei prezzi", "crescita dei prezzi", "carovita", "costo della vita", "rincari", "pil", "economia", "crescita", "crescita del pil", "crescita economica", "prodotto interno lordo"}
+LIVELLO = {"prezzi", "carovita", "costo della vita", "rincari", "pil", "economia", "prodotto interno lordo"}  # «i prezzi sono saliti» parla dei prezzi, «l'inflazione è salita» parla del tasso
+CONFRONTO = r"piu|meno|maggior[ei]?|minor[ei]?|alt[oaie]|bass[oaie]"
 OPERAZIONI = {"valore": "Quanto vale", "variazione": "Quanto è cambiato", "cumulata": "Quanto è cresciuto in tutto", "classifica": "Classifica dei Paesi UE", "quando": "Quando è stato più alto o più basso"}
 DATI = {}
 
@@ -137,7 +139,9 @@ def capisci(domanda, anno_oggi=2026):
         return no("Chiedi del futuro. Qui ci sono solo numeri già misurati, non previsioni.", "futuro", misure=[s[0] for s in scelte])
     if re.search(r"\b(e giusto|giusto|sbagliato|dovremmo|dovrebbe|bisogna|bene|male|votare|voto|conviene|corretto|onest\w+|bravo|brava|bravi)\b", q):
         return no("Chiedi un giudizio. I conti non possono darlo: posso mostrarti i numeri per farti un'idea.", "giudizio", misure=[s[0] for s in scelte])
-    if re.search(r"\b(collegament\w+|correlazion\w+|legame|legat[oaie]|relazione|rapporto tra)\b", q):
+    if re.search(r"\b(collegament\w+|correlazion\w+|legam[ei]|legat[oaie]|relazione|rapporto tra|nesso|influisc\w+|influenz\w+|c entra\w*)\b", q) \
+            or re.search(rf"^(?!qual)(?:e vero che )?(?:(?:nei|negli|i|gli) (?:paesi|stati)|chi|dove|piu|meno)\b.*\b(?:{CONFRONTO})\b.* (?:anche|pure|allora|poi) .*\b(?:{CONFRONTO})\b", q) \
+            or re.search(rf"^(?!qual)(?:e vero che )?(?:nei|negli|i|gli) (?:paesi|stati) (?:con|che|dove|in cui)\b.*\b(?:{CONFRONTO})\b(?!.* (?:e|o|ma|oppure) ).+ .*\b(?:{CONFRONTO})\b", q):
         return no("Chiedi se due cose sono legate tra loro. Confrontare due numeri non basta per dirlo: servono studi. Posso mostrarteli uno per volta.", "legame", misure=[s[0] for s in scelte])
     if any(int(y) > anno_oggi for y in re.findall(r"\b20\d\d\b", q)):
         return no("Chiedi del futuro. Qui ci sono solo numeri già misurati, non previsioni.", "futuro", misure=[s[0] for s in scelte])
@@ -239,7 +243,7 @@ def capisci(domanda, anno_oggi=2026):
         basso = m["verso"] > 0
     elif re.search(r"\b(meglio|miglior[ei])\b", r) and m["verso"]:
         basso = m["verso"] < 0
-    molti = re.search(r"\b(chi|paese|paesi|stato con|stati con|dove|classifica|posto|posizione|d europa|in europa|dell ue|paesi europei|dell unione europea|al mondo|tra i paesi)\b", r)
+    molti = re.search(r"\b(chi|paese|paesi|stato con|stati con|dove|classifica|posto|posizione|d europa|in europa|dell ue|paesi europei|dell unione europea|al mondo|tra i paesi)\b", r) or re.search(r"\bqual[ei] economi[ae]\b", q)
     sup = re.search(r"\b(piu|meno|maggior[ei]?|minor[ei]?|massim[oa]|minim[oa]|prim[oaie]|ultim[oaie]|meglio|peggio|miglior[ei]|peggior[ei]|classifica|posto|posizione)\b", q)
     veri = [g for g in paesi if g != "UE"]
     if re.search(r"\b(quando|in che anno|in quale anno|record)\b", r) and da is None:
@@ -266,8 +270,26 @@ def capisci(domanda, anno_oggi=2026):
     if mis_perc and re.search(r"\b(quanti|quante)\b", q) and op in ("valore", "variazione"):
         note.append("Ho il dato in percentuale, non il numero di persone.")
     classifica_var = op == "classifica" and bool(da or (segno and not re.search(r"\b(alt[oaie]|bass[oaie])\b", r)))
+    tasso = False
+    if op == "classifica" and mis in ("inflazione", "crescita"):
+        # sono già variazioni sull'anno prima: «i prezzi aumentano di più» è la classifica dell'ultimo anno, «sono aumentati di più» la somma degli anni
+        tasso = bool(segno) and frase not in LIVELLO
+        if not tasso and da is None and (a is not None or not re.search(r"\b(aumentat|cresciut|salit|rialzat|sces|calat|diminuit|abbassat|ridott)[oaie]\b", r)):
+            classifica_var = False
+            basso = (segno == -1) != basso
+        elif tasso:
+            note.append("Qui confronto il tasso, cioè quanto è diventato più veloce o più lento l'aumento. " + ("Per sapere dove i prezzi sono aumentati di più in tutto, scrivi «prezzi» al posto di «inflazione»." if mis == "inflazione" else "Per sapere quale economia è cresciuta di più in tutto, scrivi «PIL» al posto di «crescita»."))
     if classifica_var and da is None:
-        da = partenza()
+        if a is not None:
+            da = a - 1
+            note.append(f"Hai scritto un solo anno: confronto il {a} con l'anno prima.")
+        else:
+            da = partenza()
+    if classifica_var:  # «sceso di meno» parte da chi è salito di più o sceso di meno
+        basso = (segno == -1) != basso
+        segno = -1 if basso else 1
+    elif op == "classifica" and mis in ("inflazione", "crescita"):
+        segno = 0
     if a is not None and a > ultimo:
         note.append(f"Il {a} non c'è ancora: uso l'ultimo dato, il {ultimo}.")
         a = ultimo
@@ -284,7 +306,7 @@ def capisci(domanda, anno_oggi=2026):
         r = togli("euro", r)
     r = re.sub(rf"\b(?:{SU}|{GIU}|{CAMBIA})\b", " ", r)
     ignorate = [w for w in dict.fromkeys(r.split()) if w not in VUOTE and not w.isdigit() and len(w) > 1]
-    ric = {"misura": mis, "op": op, "paesi": paesi[:6], "da": da, "a": a, "basso": basso, "segno": segno,
+    ric = {"misura": mis, "op": op, "paesi": paesi[:6], "da": da, "a": a, "basso": basso, "segno": segno, "tasso": tasso,
            "sino": bool(segno and op == "variazione" and len(paesi) == 1 and not re.search(r"\b(quant[oaie]|come|quando|di quanto)\b", q))}
     return {"stato": "conferma" if ignorate else "ok", "ignorate": ignorate, "note": note, "richiesta": ric}
 
@@ -362,6 +384,19 @@ def calcola(ric, anno_oggi=2026):
 
     colonne, righe, frase, altre = [], [], "", []
     v = lambda g, y: D[g][y][0]  # noqa: E731
+    pct = lambda x: ("+" if round(x, 1) > 0 else "") + num(x, 1) + "%"  # noqa: E731
+
+    def in_tutto(g):
+        """Aumento di tutti gli anni messi insieme; None se manca un anno."""
+        f = 1.0
+        for y in range(da + 1, a + 1):
+            if y not in D[g]:
+                return None
+            f *= 1 + v(g, y) / 100
+        return (f - 1) * 100
+
+    def moltiplica(g, tot):
+        return f"{nome(g)}: " + " × ".join(num(1 + v(g, y) / 100, 3) for y in range(da + 1, a + 1)) + f" = {num(1 + tot / 100, 3)}, cioè {pct(tot)}"
     if op == "quando":
         g = paesi[0]
         s = sorted((v(g, y), y) for y in D[g])
@@ -381,27 +416,48 @@ def calcola(ric, anno_oggi=2026):
     elif op == "cumulata":
         r = {}
         for g in list(gruppo):
-            anni = range(da + 1, a + 1)
-            manca = [y for y in anni if y not in D[g]]
-            if manca:
+            r[g] = in_tutto(g)
+            if r[g] is None:
+                del r[g]
                 avvisi.append(f"{nome(g)}: mancano degli anni, non posso calcolare il totale.")
                 gruppo.remove(g)
-                continue
-            f = 1.0
-            for y in anni:
-                f *= 1 + v(g, y) / 100
-            r[g] = (f - 1) * 100
         if not r:
             return {"ok": False, "frase": "Mancano gli anni per fare questo conto.", "avvisi": avvisi}
         ord_ = sorted(r, key=lambda g: -r[g])
         cosa = "I prezzi" if ric["misura"] == "inflazione" else "L'economia (PIL, tolta l'inflazione)"
-        pct = lambda x: ("+" if round(x, 1) > 0 else "") + num(x, 1) + "%"  # noqa: E731
         frase = (f"{cosa} {dove(ord_[0])}: {pct(r[ord_[0]])} in tutto tra il {da} e il {a}." if len(ord_) == 1 else
                  f"{cosa}: di più {dove(ord_[0])}, {pct(r[ord_[0]])} in tutto tra il {da} e il {a}. " + lista([f"{nome(g)} {pct(r[g])}" for g in ord_[1:]]) + ".")
-        conto = [f"{nome(g)}: " + " × ".join(num(1 + v(g, y) / 100, 3) for y in range(da + 1, a + 1)) + f" = {num(1 + r[g] / 100, 3)}, cioè {pct(r[g])}" for g in ord_]
+        conto = [moltiplica(g, r[g]) for g in ord_]
         conto.insert(0, "Moltiplico le variazioni di ogni anno, perché gli aumenti si sommano uno sull'altro.")
         colonne, righe = ["Paese", f"In tutto, {da}-{a}"], [[nome(g), pct(r[g])] for g in ord_]
         paesi = ord_
+    elif op == "classifica" and var and ric["misura"] in ("inflazione", "crescita") and not ric.get("tasso"):
+        r = {g: in_tutto(g) for g in gruppo}
+        gruppo = [g for g in gruppo if r[g] is not None]
+        paesi = [g for g in paesi if g in gruppo]
+        if not gruppo:
+            return {"ok": False, "frase": "Mancano gli anni per fare questo conto.", "avvisi": avvisi}
+        basso = ric["segno"] == -1 if ric.get("segno") else bool(ric.get("basso"))
+        ord_ = sorted(gruppo, key=lambda g: r[g] if basso else -r[g])
+        posto = {}
+        for i, g in enumerate(ord_):
+            posto[g] = posto[ord_[i - 1]] if i and pct(r[ord_[i - 1]]) == pct(r[g]) else i + 1
+        primi = [g for g in ord_ if posto[g] == 1]
+        su = r[ord_[0]] > 0
+        cosa = "i prezzi" if ric["misura"] == "inflazione" else "l'economia"
+        verbo = ("sono aumentati" if su else "sono scesi") if ric["misura"] == "inflazione" else ("è cresciuta" if su else "è scesa")
+        frase = f"{lista([nome(g) for g in primi])}: qui {cosa} {verbo} di {'più' if su != basso else 'meno'}, {pct(r[ord_[0]])} in tutto tra il {da} e il {a}."
+        for g in paesi:
+            if g not in primi:
+                altre.append(f"{nome(g)}: {pct(r[g])}, {posto[g]}° posto su {len(ord_)}, partendo dall'aumento più {'piccolo' if basso else 'grande'}.")
+        if "UE" in D and in_tutto("UE") is not None:
+            altre.append(f"Unione europea: {pct(in_tutto('UE'))}.")
+        fuori = [nome(g) for g in PAESI if g != "UE" and g not in gruppo]
+        if fuori:
+            avvisi.append(f"Senza dato, fuori dalla classifica: {lista(fuori)}.")
+        conto = ["Per ogni Paese moltiplico le variazioni di ogni anno, perché gli aumenti si sommano uno sull'altro. Poi metto in ordine i risultati."] + [moltiplica(g, r[g]) for g in dict.fromkeys(primi[:1] + paesi)]
+        colonne, righe = ["Posto", "Paese", f"In tutto, {da}-{a}"], [[f"{posto[g]}°", nome(g), pct(r[g])] for g in ord_]
+        paesi = list(dict.fromkeys(primi[:1] + paesi + (["UE"] if "UE" in D else [])))
     elif op == "classifica":
         chiave = {g: diff(v(g, da), v(g, a), m)[0] if var else v(g, a) for g in gruppo}
         basso = ric.get("segno") == -1 if var and ric.get("segno") else ric.get("basso")
