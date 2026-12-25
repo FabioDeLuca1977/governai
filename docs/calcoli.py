@@ -209,6 +209,9 @@ def capisci(domanda, anno_oggi=2026):
     elif re.search(r"\b(prima del covid|prima della pandemia|dal covid|dalla pandemia|covid|pandemia)\b", r):
         da = 2019
         note.append("Uso il 2019 come ultimo anno prima della pandemia.")
+    elif re.search(r"\bultimo anno\b", r) and re.search(rf"\b(?:{SU}|{GIU}|{CAMBIA})\b", r):
+        da = ultimo - 1
+        note.append(f"L'ultimo anno con i dati è il {ultimo}: lo confronto con il {ultimo - 1}.")
     elif re.search(r"\banno scorso\b", r):
         a = anno_oggi - 1
     if gov and not anni:
@@ -246,11 +249,16 @@ def capisci(domanda, anno_oggi=2026):
     molti = re.search(r"\b(chi|paese|paesi|stato con|stati con|dove|classifica|posto|posizione|d europa|in europa|dell ue|paesi europei|dell unione europea|al mondo|tra i paesi)\b", r) or re.search(r"\bqual[ei] economi[ae]\b", q)
     sup = re.search(r"\b(piu|meno|maggior[ei]?|minor[ei]?|massim[oa]|minim[oa]|prim[oaie]|ultim[oaie]|meglio|peggio|miglior[ei]|peggior[ei]|classifica|posto|posizione)\b", q)
     veri = [g for g in paesi if g != "UE"]
-    if re.search(r"\b(quando|in che anno|in quale anno|record)\b", r) and da is None:
+    quale_anno = re.search(r"\b((che|quale|qual e|qual e stato|quale e stato|e stato) (l )?anno|anno (peggiore|migliore|nero|record|d oro|piu|con (il|la|piu|meno)))\b", r) and sup and (not segno or mis in ("inflazione", "crescita"))
+    if da is None and a is None and segno and mis not in ("inflazione", "crescita") and re.search(r"\b(quando|(in )?(che|quale) anno|l anno (in cui|con|che))\b", r):
+        return no("Chiedi in quale anno il dato è cambiato. Posso dirti in quale anno è stato più alto o più basso, oppure quanto è cambiato tra due anni.", "quando", misure=[mis])
+    if (re.search(r"\b(quando|in che anno|in quale anno|record)\b", r) or quale_anno) and da is None:
         op = "quando"
     elif molti and sup and len(veri) < 2 and not re.search(r"\b(media)\b", r):
         op = "classifica"
         paesi = veri or ["IT"]
+        if re.search(r"\b(ultim[ioae]|fanalino)\b(?! (ann|dat|mes))", r) and m["verso"] >= 0 and not segno and not re.search(r"\b(alt[oaie]|bass[oaie]|peggio\w*|meglio|miglior\w*|prim[ioae])\b", r):
+            basso = True  # «siamo ultimi per occupazione»: si parte dal valore più basso
     elif cambia:
         op = "cumulata" if mis in ("inflazione", "crescita") and frase in CUMULA else "variazione"
     else:
