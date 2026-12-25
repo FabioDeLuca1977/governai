@@ -1,0 +1,241 @@
+{
+ "esperto": "costituzionalista",
+ "sintesi": "Risposta alla domanda del riesame, partendo dal mio parere del 12 dicembre (scritto il 16). Nessuno dei due motivi cambia un parametro costituzionale e non rilevo illegittimità probabili nelle 86 misure in vigore. Primo motivo: la direttiva (UE) 2023/2864 sul punto di accesso unico europeo non è un obbligo nuovo né scoperto. È attuata dal d.lgs. 25 settembre 2026, n. 184, in Gazzetta dal 15 ottobre; nel registro del progetto era già «critica», con la stessa procedura d'infrazione e le stesse due misure notificate, anche il 16 dicembre; ha già un mandato (M136). Non servono né un decreto-legge né una nuova delega: restano la risposta alla messa in mora e la tabella di concordanza. Secondo motivo: tra i file che la catena di integrità tratta come regole, dal 16 dicembre è cambiato solo europa/uscite.py, che prepara i dati per il sito; Carta, regolamento, ruoli e parametri dell'esame costituzionale sono identici. Confermo quindi i giudizi del 12 dicembre e li aggiorno su tre fatti: 04-P3 e 07-C5 oggi non sono in vigore e 03-P2 è scesa alla variante ZERO; le schede 01-P2, 03-P2 e 04-P3, rilette oggi, contengono ancora i testi da correggere e non portano l'avviso del mandato M099, che scade il 31 dicembre; la legge di bilancio 2027 e gli atti di fine anno non sono nell'archivio della Gazzetta del progetto, fermo al 21 dicembre, quindi nessun controllo «sul testo approvato» si può chiudere oggi.",
+ "pareri": [
+  {
+   "tema": "Motivo del riesame n. 1: direttiva (UE) 2023/2864 (punto di accesso unico europeo). Obbligo già attuato con decreto legislativo, non nuovo",
+   "parere": "Gli obblighi europei si rispettano (art. 117, primo comma), ma questo è già stato adempiuto con un atto con forza di legge. Ne derivano quattro conseguenze. (1) Mancano i presupposti dell'art. 77 per un decreto-legge e non serve una nuova delega: una seconda norma sullo stesso oggetto creerebbe solo incertezza. (2) Il lavoro utile è quello del mandato M136: leggere la lettera di messa in mora, rispondere nel termine fissato dalla Commissione, costruire la tabella di concordanza su entrambi i decreti indicati dal mandato. (3) Punto che il 23 dicembre avevo lasciato aperto e che oggi ho letto: le note al decreto riportano l'art. 31, comma 5, della L. 234/2012, che consente disposizioni integrative e correttive entro ventiquattro mesi dall'entrata in vigore del decreto, nel rispetto degli stessi criteri direttivi. Le eventuali lacune hanno quindi un veicolo ordinario già disponibile, senza nuova delega; resta da verificare che la norma sia vigente in quel testo su Normattiva. (4) Il recepimento resta fuori da 09-C1, che è un registro pubblico di analisi e non un atto di attuazione. Tre profili di legittimità del decreto, tutti a rischio basso. Termine della delega (art. 76): l'art. 22 della L. 91/2025 dà dodici mesi dall'entrata in vigore della legge e il decreto è del 25 settembre 2026; la tenuta dipende dalla proroga di tre mesi che l'art. 31, comma 3, della L. 234/2012 prevede quando il termine per i pareri parlamentari scade a ridosso del termine di delega. La deliberazione preliminare è del 2 luglio 2026, quindi la proroga è plausibile, ma va controllata sulle date di trasmissione alle Camere (il mandato M136 lo chiede). Decorrenza passata (art. 7, comma 1: Consob organismo di raccolta «a decorrere dal 10 luglio 2026»): è una norma organizzativa che riproduce una data dei regolamenti europei e non impone obblighi o sanzioni retroattive ai privati; il segnale dello screening è un falso positivo. Copertura (art. 10): clausola di invarianza, credibile solo se la relazione tecnica dimostra che le autorità svolgono i nuovi compiti con le risorse esistenti. Argomento contrario, da dichiarare: la Commissione può ritenere il recepimento incompleto o tardivo anche con un decreto in vigore, e una procedura per mancata comunicazione può arrivare al parere motivato se la risposta tarda. Il registro segnala inoltre due termini della direttiva (10 luglio 2025 e 10 gennaio 2026): la tabella deve coprirli entrambi.",
+   "evidenze": [
+    {
+     "fonte": "Gazzetta Ufficiale, Serie generale n. 240 del 15/10/2026 (legislazione/archivio/testi/2026/26G00202.txt, letto in parte il 25/12/2026)",
+     "dato": "Decreto legislativo 25 settembre 2026, n. 184: «Recepimento della direttiva (UE) 2023/2864» e adeguamento ai regolamenti (UE) 2023/2859 e 2023/2869. Dieci articoli. Deliberazione preliminare del 2/7/2026, definitiva del 16/9/2026. Art. 10: clausola di invarianza finanziaria."
+    },
+    {
+     "fonte": "L. 234/2012, art. 31, commi 3 e 5, e L. 91/2025, art. 22, come riportati nelle note al d.lgs. 184/2026",
+     "dato": "Art. 31, comma 3: i termini di delega sono prorogati di tre mesi se il termine per il parere parlamentare scade nei trenta giorni precedenti o dopo. Comma 5: disposizioni integrative e correttive entro ventiquattro mesi dall'entrata in vigore di ciascun decreto. Art. 22: delega da esercitare entro dodici mesi, senza nuovi oneri."
+    },
+    {
+     "fonte": "europa/scadenze.csv, riga 32023L2864 (aggiornato al 24/12/2026), ed europa/infrazioni.csv",
+     "dato": "Termine 10/7/2025; procedura 2026_0182, messa in mora ex art. 258 TFUE per mancato recepimento; 2 misure italiane notificate, l'ultima il 20/10/2026; altri termini segnalati: 10/7/2025 (art. 17.2) e 10/1/2026 (art. 17.1); proposta collegata 09-C1."
+    },
+    {
+     "fonte": "Stesso file nella versione del 16/12/2026 (storia del progetto) e contesto.json delle due sedute",
+     "dato": "Il 16 dicembre la riga era già «critica», con la stessa procedura e 2 misure notificate. Nel contesto di oggi entra tra le otto direttive elencate al posto della 2019/1937."
+    },
+    {
+     "fonte": "Screening automatico costituzione/esami/gu/26G00202.md (non è un parere)",
+     "dato": "Dieci articoli esaminati: nessun segnale alto, due medi (art. 1, per parole contenute nelle note; art. 7, decorrenza anteriore all'entrata in vigore)."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 340/2007 e 192/2024 (registro verificato costituzione/giurisprudenza_verificata.json)",
+     "dato": "Il decreto legislativo non può andare oltre principi e criteri della delega; la delega richiede criteri direttivi specifici."
+    },
+    {
+     "fonte": "Ordine del giorno, mandato M136 (scadenza 15/2/2027)",
+     "dato": "Lettura della messa in mora entro il 10/1/2027 e risposta nel termine della Commissione; tabella di concordanza su d.lgs. 28/2026 e d.lgs. 184/2026; verifica del termine della delega; lacune in un decreto correttivo o nella legge di delegazione europea, «mai dentro 09-C1»."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho letto per intero il decreto né l'ho confrontato con la direttiva: non so se restino disposizioni da recepire. Il d.lgs. 28/2026 citato dal mandato M136 non è nell'archivio del progetto, che parte dal 9 ottobre 2026: non l'ho letto. Le norme della L. 234/2012 e della L. 91/2025 le ho lette nelle note al decreto, non su Normattiva; la data di entrata in vigore della L. 91/2025 è da verificare. Non conosco il contenuto della lettera di messa in mora né il termine per rispondere. Il numero delle misure notificate viene dal registro del progetto, non da una lettura diretta di EUR-Lex fatta oggi."
+  },
+  {
+   "tema": "Motivo del riesame n. 2: «le regole del sistema sono cambiate». Che cosa è cambiato davvero e che effetto ha sui giudizi",
+   "parere": "Nessun effetto sui giudizi di legittimità. Ho confrontato, nella storia del progetto, i file che la catena di integrità tratta come regole tra la versione in cui è stato chiuso il verbale del 12 dicembre (16 dicembre) e quella di oggi: è cambiato solo europa/uscite.py, con 18 righe aggiunte e 2 tolte. Non sono cambiati la Carta dei valori, il regolamento del Consiglio, i ruoli, l'elenco degli esperti, il motore, i parametri e le istruzioni dell'esame costituzionale. Il riesame è dovuto, perché il regolamento lo prevede a ogni cambio delle regole registrato dalla catena, ma sul piano giuridico la seduta del 12 dicembre e quella di oggi si decidono con le stesse regole. Anche il primo motivo ha un'origine tecnica: il contesto elenca otto direttive critiche su 129 obblighi; la 2023/2864 è entrata nell'elenco perché ne è uscita la 2019/1937 sulla tutela di chi segnala violazioni. Su questo c'è un fatto da riscontrare: nel registro di oggi la riga della 2019/1937 non c'è più, e la procedura 2025_0276 vi compare come mancato recepimento della direttiva (UE) 2024/1640 sull'antiriciclaggio. Il mandato M095 collega invece quella procedura alla 2019/1937. Prima di lavorare sul mandato va verificato sulla fonte ufficiale quale direttiva riguarda la procedura: è lo stesso errore di metodo già visto, scrivere su un quadro non controllato. Segnalo i due fatti senza proporre modifiche al sistema: decidere se la verifica debba distinguere un obbligo nuovo da uno già trattato spetta a chi guida il progetto. Per il Consiglio la conseguenza pratica è una: confermare le decisioni in vigore dichiarando che nessuna regola sostanziale è mutata.",
+   "evidenze": [
+    {
+     "fonte": "Storia del progetto (git), confronto tra la versione 1d84c32 del 16/12/2026 e quella del 25/12/2026 sui file elencati in integrita/catena.py (REGOLE)",
+     "dato": "Un solo file cambiato: europa/uscite.py, 18 righe aggiunte e 2 tolte."
+    },
+    {
+     "fonte": "contesto.json della seduta del 12 dicembre (aggiornato al 16/12/2026) e della seduta di oggi (aggiornato al 24/12/2026), campo europa.obblighi_in_scadenza",
+     "dato": "Otto direttive in entrambi gli elenchi; unica entrata 32023L2864, unica uscita 32019L1937; obblighi totali oggi 129."
+    },
+    {
+     "fonte": "europa/scadenze.csv ed europa/infrazioni.csv (24/12/2026), a confronto con la versione del 16/12/2026",
+     "dato": "Il 16 dicembre la 2019/1937 era «critica», con procedura 2025_0276 e 2 misure notificate; oggi la riga non è nel file. La procedura 2025_0276 è descritta come mancato recepimento della direttiva (UE) 2024/1640."
+    },
+    {
+     "fonte": "Ordine del giorno, mandato M095 (scadenza 31/1/2027)",
+     "dato": "Chiede di inserire la direttiva (UE) 2019/1937 nel pacchetto unico di recepimento, indicando la procedura d'infrazione 2025_0276."
+    },
+    {
+     "fonte": "governo/regolamento.md, sezione «Verifica continua e riesame»",
+     "dato": "Il riesame rifà la stessa seduta con le stesse regole e i dati di oggi; ogni ruolo dichiara che cosa cambia e perché."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Ho confrontato i file della storia del progetto, non l'impronta registrata nel verbale del 12 dicembre: se il verbale fosse stato chiuso su una versione diversa, il confronto andrebbe rifatto. Non so perché la riga della 2019/1937 sia uscita dal registro (recepimento completato, procedura archiviata o correzione dell'abbinamento): da verificare sulla banca dati delle infrazioni. Non ho verificato se la funzione modificata in europa/uscite.py sia usata per costruire il contesto delle sedute."
+  },
+  {
+   "tema": "Paesaggio e rinnovabili (03-P2): decisione conforme, scheda pubblica ancora con il silenzio-assenso",
+   "parere": "Confermo il giudizio del 12 dicembre e lo aggiorno. La sentenza 197/2026, riverificata oggi sui dati aperti della Corte, ha ritenuto legittimo nelle aree idonee il parere paesaggistico obbligatorio e non vincolante, ha cancellato il potere sostitutivo dello Stato per il caso in cui la Regione abbia legiferato senza rispettare principi o obiettivi (lì lo Stato deve impugnare la legge regionale, art. 127) e ha dichiarato illegittima la norma sugli impianti in attività libera nelle zone dei siti UNESCO. Tre fatti nuovi. (1) La misura in vigore è scesa alla variante ZERO: restano le sole regole, senza oneri. (2) Secondo il mandato M133 il testo dell'art. 4, comma 2, senza silenzio-assenso sugli atti paesaggistici è stato presentato e adottato in seduta: la decisione è a rischio basso. (3) La scheda pubblica, riletta oggi, contiene ancora la frase censurata e la sintesi parla ancora di «silenzio-assenso effettivo». Il dubbio serio riguarda quindi solo il testo pubblicato e si chiude con la pubblicazione, attesa entro il 15 gennaio 2027. Un punto da curare nella riscrittura: anche il comma 1 della scheda («in mancanza provvede lo Stato in via sostitutiva») va letto nei limiti fissati dalla Corte, cioè solo per la mancata individuazione delle aree, con diffida e termine (art. 8 della L. 131/2003, art. 120). Argomento contrario, da dichiarare: la pronuncia decide un ricorso della Regione Sardegna e non esamina gli impianti in autorizzazione unica; per quelli il parere resta regolato dalla norma ordinaria.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenza 197/2026, decisa il 7/10/2026 e depositata il 12/11/2026 (verificata il 25/12/2026 con costituzione/giurisprudenza.py sui dati aperti; non è ancora nel registro del progetto)",
+     "dato": "Punto 1 del dispositivo: illegittimo l'art. 11-bis, comma 3, del d.lgs. 190/2024 limitatamente alle parole sulla mancata ottemperanza a principi, criteri e obiettivi. Punto 2: illegittima la norma che ha introdotto l'art. 11-quinquies. Gli altri punti e la motivazione li ho letti il 16 dicembre, non oggi."
+    },
+    {
+     "fonte": "programma/schede/03_ambiente.md, 03-P2, sintesi e art. 4 (riletta il 25/12/2026)",
+     "dato": "Testo invariato: «Nelle aree idonee il silenzio dell'amministrazione competente, decorsi i termini, equivale ad assenso, anche per gli atti di assenso paesaggistico»."
+    },
+    {
+     "fonte": "Ordine del giorno, mandato M133 (scadenza 15/1/2027) e contesto.json, decisioni_vigenti",
+     "dato": "Testo senza silenzio-assenso adottato in seduta; restano il controllo sull'art. 11-quater del d.lgs. 190/2024 e sulla sentenza e la pubblicazione della scheda. Variante in vigore: ZERO."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto il testo di 03-P2 adottato in seduta: il giudizio di rischio basso sulla decisione si fonda sulla descrizione del mandato M133. Non ho riletto su Normattiva il testo vigente del d.lgs. 190/2024 dopo la sentenza. Altri giudizi su norme simili possono seguire in via incidentale."
+  },
+  {
+   "tema": "Art. 81 a fine anno: nessun motivo del riesame apre spazio di spesa, e la legge di bilancio 2027 non è ancora verificabile",
+   "parere": "Confermo il parere del 12 dicembre. La regola «copertura nello stesso atto, certa e per anno» non dipende né dallo spread né dai motivi di questo riesame. I conti del motore sono gli stessi: risorse generali a margine zero, due fondi con spesa superiore alla capienza, allerta sul debito attiva. Quattro punti fermi. (1) Una salita di variante si scrive solo come limite massimo di spesa per anno, con copertura nominata nella stessa legge ed efficacia subordinata all'accertamento; un atto amministrativo non autorizza spesa nuova. (2) La regola unica decisa il 12 dicembre (dopo il 28 febbraio 2027 ogni misura da 0,20 mld in su scende alla variante che la quota certificata può pagare) è legittima come impegno del Consiglio; se una legge fosse già in vigore, la riduzione richiederebbe una norma o una clausola già scritta in quella legge. (3) La condizione di copertura può fermare spese nuove, non prestazioni già dovute né il nucleo incomprimibile dei diritti: il Consiglio lo ha già scritto («restano fuori i fondi già in legge, i diritti già dovuti, gli obblighi europei») e va mantenuto nei testi di 05-C4, 02-C5 e 07-C2. (4) I mandati M100, M124, M138 e M139 chiedono controlli «nella legge di bilancio pubblicata» entro il 31 dicembre. Nell'archivio del progetto la legge di bilancio 2027, un decreto di proroga dei termini e il decreto sull'aliquota di compartecipazione per il trasporto locale non compaiono: quei controlli si chiudono solo sul testo in Gazzetta. Se la legge non fosse approvata entro il 31 dicembre servirebbe l'esercizio provvisorio, per non più di quattro mesi (art. 81, quinto comma). Per i due decreti-legge preparati in riserva (continuità del trasporto locale, proroga dei 1.350 contratti dell'Ufficio per il processo) valgono i limiti dell'art. 77: contenuto omogeneo, copertura per capitolo, e per la proroga dei contratti una ragione oggettiva e il rispetto del limite dei 36 mesi. La norma di continuità con un dodicesimo al mese e nessun criterio di riparto nuovo attua la corrispondenza tra funzioni e risorse delle Regioni (art. 119, quarto comma) ed è a rischio basso. Argomento contrario, da dichiarare: la Corte riconosce al legislatore la gradualità nell'attuare i diritti sociali, e il confine con il nucleo essenziale si decide caso per caso. La scelta tra tenere ferme le varianti e salire resta politica.",
+   "evidenze": [
+    {
+     "fonte": "Ordine del giorno, sezioni 2 e 3",
+     "dato": "Spesa delle misure scelte dal motore 16,63 mld, di cui 13,94 su risorse generali; gettito minimo delle coperture 13,94. RIALLOCAZIONE 5,93 contro 3,42; RIORDINO_BONUS 1,09 contro 0,31. Sono dati del programma calcolato dal motore, non delle misure in vigore."
+    },
+    {
+     "fonte": "contesto.json, indicatori (serie del cruscotto)",
+     "dato": "Debito 139,9% del PIL nel 2026-Q2 (provvisorio, +1,3 sul trimestre); spread 120,4 punti base a novembre 2026 (-6,0 sul mese, +40,2 sull'anno); inflazione 5,6% a novembre."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 1/1966, 70/2012 e 26/2013 (registro verificato)",
+     "dato": "La copertura deve essere credibile anche per gli esercizi futuri; non bastano entrate solo presunte."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 275/2016 e 182/2026 (registro verificato)",
+     "dato": "275/2016: il nucleo indefettibile di un diritto non dipende dagli stanziamenti annuali. 182/2026: illegittime norme su un livello essenziale scolastico scritte senza previa intesa in Conferenza unificata."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 171/2007 e 22/2012 (registro verificato)",
+     "dato": "L'evidente mancanza dei presupposti vizia il decreto-legge e la legge di conversione; sono illegittime le norme estranee inserite in sede di conversione."
+    },
+    {
+     "fonte": "legislazione/archivio/indice.csv e testi/2026 (ultima Gazzetta registrata: n. 296 del 21/12/2026), ricerca del 25/12/2026",
+     "dato": "Ultimi atti con forza di legge: L. 234/2026 e L. 235/2026, conversioni di decreti-legge. Nessun atto su bilancio 2027, proroga di termini o compartecipazione per il trasporto locale."
+    },
+    {
+     "fonte": "Verbale 2026-12-12-riesame-2026-12-07-riesame-2026-11-08, risposta del Consiglio, e ordine del giorno, mandati M138 e M139",
+     "dato": "Regola unica sulle varianti dopo il 28/2/2027, con l'esclusione di fondi già in legge, diritti già dovuti e obblighi europei. M138: 5.259,6 milioni l'anno per il trasporto locale, un dodicesimo al mese fino al decreto. M139: decisione sulla proroga dei 1.350 contratti entro il 12/1/2027."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non conosco lo stato dell'iter della legge di bilancio 2027 al 25 dicembre né il suo testo: da verificare sugli atti di Camera e Senato e in Gazzetta. L'assenza di un atto dall'archivio non prova che non esista. I profili annuali di gettito e spesa per fondo (M012, M055) non sono consegnati. Non c'è una pronuncia della Corte in termini su clausole di salita o discesa di variante scritte in questa forma. Non ho riletto oggi l'art. 33 del d.lgs. 147/2026 né il DL 168/2026."
+  },
+  {
+   "tema": "Testi non ancora riscritti e obblighi UE in scadenza a fine anno (01-P2, 04-P3, M099, M096, M113)",
+   "parere": "Le decisioni in vigore sono conformi; alcuni articolati pubblici non lo sono ancora. Ho riletto oggi i passi rilevanti. (1) 01-P2: l'art. 2 fa ancora cessare «ciascuna spesa fiscale censita», compresi gli elementi che misurano la capacità contributiva; il dubbio serio resta sul testo (artt. 53, 3 e 76) ed è superabile con la riformulazione già decisa. (2) 04-P3: non è in vigore; la scheda indicizza ancora un Fondo che il Consiglio considera soppresso dal 2027. Per l'eventuale rientro vale la forma già indicata; un trasferimento statale vincolato in materia regionale senza intesa né titolo dell'art. 119, quinto comma, sarebbe un'illegittimità probabile. (3) In nessuna delle schede rilette compare l'avviso del mandato M099, che scade il 31 dicembre: non è un vizio di legittimità, è un limite di trasparenza che il verbale deve dichiarare. (4) Direttive già attuate ma non ancora notificate: per il registro di oggi la 2024/1260 (confisca, d.lgs. 186/2026) e la 2024/2881 (qualità dell'aria, d.lgs. 229/2026) hanno ancora zero misure notificate; le notifiche dei mandati M096 (31 dicembre) e M113 (15 gennaio) non richiedono norme nuove e sono l'adempimento più urgente e a costo zero. Con la 2023/2864 i casi di direttiva trattata come scoperta quando un decreto esisteva già sono almeno cinque: la regola scritta nel mandato M113, controllare Gazzetta e legge di delegazione prima di ogni nuovo schema, va applicata anche dalla verifica che apre i riesami. (5) Resta fermo che ciò che tocca diritti, sanzioni o tributi si recepisce con un atto con forza di legge (artt. 23 e 25) e che un decreto-legge «salva-infrazioni» regge solo se omogeneo.",
+   "evidenze": [
+    {
+     "fonte": "programma/schede/01_economia.md, 01-P2, art. 2 (riletta il 25/12/2026)",
+     "dato": "Testo invariato: «Ciascuna spesa fiscale censita nel rapporto di cui all'articolo 21, comma 11-bis, della legge 31 dicembre 2009, n. 196, cessa di avere efficacia al termine del quinto periodo d'imposta successivo»."
+    },
+    {
+     "fonte": "programma/schede/04_infrastrutture.md, 04-P3 (riletta il 25/12/2026), e contesto.json",
+     "dato": "Testo invariato: «Il Fondo TPL (5,30 mld nel 2026) viene indicizzato all'inflazione». Proposta non in vigore; variante PIENA esclusa dalle linee rosse con richiamo alla sentenza 222/2005."
+    },
+    {
+     "fonte": "Storia del progetto (git), cartella programma/schede",
+     "dato": "Ultima modifica alle schede: 7/12/2026. Nessuna dopo le decisioni del 12 dicembre."
+    },
+    {
+     "fonte": "europa/scadenze.csv (24/12/2026), righe 32024L1260 e 32024L2881",
+     "dato": "2024/1260: termine 23/11/2026, nessuna misura italiana notificata. 2024/2881: termine 11/12/2026, nessuna misura italiana notificata."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 262/2020, 192/2024, 222/2005, 370/2003 e 423/2004 (registro verificato)",
+     "dato": "Coerenza con la tassazione del reddito netto; delega con criteri direttivi specifici; trasporto locale materia regionale e fondi statali vincolati illegittimi senza intesa."
+    },
+    {
+     "fonte": "Ordine del giorno, mandati M099, M096, M113, M114, M035 e M117",
+     "dato": "M099 e M096 scadono il 31/12/2026; M113 il 15/1/2027; M114, M035 e M117 il 28/2/2027. Mandati aperti nel contesto: 84, contro 92 nel contesto della seduta del 12 dicembre."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "L'avviso M099 l'ho cercato con una ricerca testuale in tre file di schede: può esistere in un'altra pagina. Non so se le notifiche dei due decreti siano partite e non ancora registrate. Quali delle 573 spese fiscali siano elementi strutturali del tributo non è verificato voce per voce (M035). Non ho confrontato i decreti di attuazione con le direttive articolo per articolo. Non ho riletto oggi l'art. 33 del d.lgs. 147/2026."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "09-C1",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso per la variante PILOTA in vigore. È la proposta a cui il registro collega la direttiva (UE) 2023/2864, ma la misura non è e non deve diventare un atto di recepimento: la direttiva è attuata dal d.lgs. 184/2026 e il lavoro residuo è nel mandato M136. Correttivi di testo, già chiesti dal mandato M137: nessun articolo dichiari effetti di attuazione della direttiva; l'accesso dei valutatori ai dati amministrativi abbia una base di legge."
+  },
+  {
+   "proposta": "03-P2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per la decisione in vigore (variante ZERO, testo senza silenzio-assenso adottato in seduta secondo il mandato M133; sentenza 197/2026 riverificata oggi). Dubbio serio ancora aperto sulla scheda pubblica, che il 25/12/2026 contiene la formula sul silenzio-assenso paesaggistico (art. 9).",
+   "condizione": "Pubblicare entro il 15/1/2027 la scheda riscritta, sintesi compresa: parere paesaggistico obbligatorio e non vincolante nei soli casi della norma vigente sulle aree idonee; beni tutelati, fasce di rispetto e siti UNESCO esclusi; potere sostitutivo dello Stato solo per la mancata adozione da parte della Regione, previa diffida, mai per leggi regionali ritenute non conformi. Prima della pubblicazione, controllo sul testo vigente dell'art. 11-quater del d.lgs. 190/2024. Fino ad allora, avviso M099 in testa alla scheda."
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio confermato sul testo (artt. 53, 3 e 76; sent. 262/2020 e 192/2024). La decisione del Consiglio esclude dalla cessazione automatica lavoro, pensione, famiglia, salute, disabilità e obblighi europei, ma la scheda riletta oggi fa ancora cessare tutte le spese fiscali censite. I motivi del riesame non toccano questo giudizio.",
+   "condizione": "Depositare l'art. 2 riscritto: esclusione dalla cessazione automatica, non dalla valutazione, degli elementi che misurano la capacità contributiva; criteri oggettivi in legge per esclusioni e rinvii; decorrenza dal periodo d'imposta successivo e salvezza di quote maturate e investimenti avviati; criteri direttivi su che cosa il Governo può fare alla scadenza; disegno di legge collegato, fuori dalla legge di bilancio; tabella M035 prima dell'esercizio della delega; avviso M099 entro il 31/12/2026."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Oggi la misura non è in vigore: il giudizio vale per l'eventuale rientro (mandato M117). Dubbio serio sul testo della scheda, che indicizza un Fondo considerato soppresso dal 2027 (d.lgs. 147/2026, art. 33, da rileggere). Diventa illegittimità probabile solo se si ricrea un trasferimento statale vincolato in materia regionale senza intesa né titolo dell'art. 119, quinto comma (sent. 222/2005, 370/2003, 423/2004). La norma di continuità del mandato M138 è a rischio basso.",
+   "condizione": "Per il rientro: fondo aggiuntivo ex art. 119, quinto comma, con criteri di scelta delle Regioni, riparto, obiettivi, durata e clausola di non sostituzione scritti in legge, adesione delle Regioni, intesa in Conferenza unificata, copertura certificata nello stesso atto, nessun riferimento al Fondo soppresso. Per la continuità: norma con forza di legge, copertura propria e nessun criterio di riparto nuovo."
+  },
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per la norma di proroga dell'inversione contabile (M100): non crea un tributo nuovo e cambia solo chi versa l'imposta. Restano da curare il veicolo, se si usa il decreto-legge (art. 77; sent. 171/2007 e 22/2012), e gli effetti sulle operazioni tra il 1° gennaio e l'entrata in vigore. Nell'archivio della Gazzetta del progetto, fermo al 21 dicembre, la proroga non risulta: questo non prova che manchi.",
+   "condizione": "Verificare sul testo pubblicato della legge di bilancio 2027 e del decreto di fine anno se la proroga esiste già, prima di depositarne una nuova. Se manca: decreto-legge omogeneo, motivato con l'imminenza del vuoto normativo; clausola transitoria solo favorevole, che faccia salvi i comportamenti tenuti secondo la norma in vigore in quel momento, senza sanzioni né recuperi se l'imposta è stata versata; riferimento normativo controllato su Normattiva."
+  },
+  {
+   "proposta": "05-C4",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso nella forma decisa il 12 dicembre: borse con onere valutato e coperto per intero, limite massimo solo per ITS e residenze, «spendibile zero» riferito ai soli fondi aggiuntivi. La contraddizione rinasce se nel testo il tetto complessivo si applica anche alle borse qualificate come livello essenziale (art. 34; sent. 275/2016).",
+   "condizione": "Depositare il testo in due parti (M066), con la copertura delle borse indicata per nome nello stesso atto, al netto dei fondi già stanziati; intesa in Conferenza sui riparti (sent. 370/2003, 182/2026); l'ordine di cessione deciso (prima le residenze, poi i posti ITS sopra la quota minima) scritto in legge e non lasciato a un atto amministrativo."
+  },
+  {
+   "proposta": "05-C2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso. Il tetto annuo in legge è la forma corretta per una dote che non è un diritto incondizionato. Restano da scrivere nel testo le condizioni già accolte sulla delega e sulla priorità per età (artt. 3, 76 e 117; sent. 251/2016, 192/2024).",
+   "condizione": "Delega in un disegno di legge collegato, con criteri numerati, pareri parlamentari e intesa in Conferenza sugli schemi; priorità a chi ha meno di 30 anni legata a un indicatore pubblico, con criterio oggettivo e termine finale, senza togliere doti già assegnate; base europea sugli aiuti verificata sul nuovo regolamento prima di usarla."
+  },
+  {
+   "proposta": "02-C10",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per il PILOTA in vigore. Il sorteggio è una differenza di trattamento ammissibile se ha base di legge, durata e scopo di valutazione (art. 3). La formazione nell'apprendistato tocca la competenza regionale.",
+   "condizione": "In legge: criteri di scelta delle cinque Regioni, metodo di assegnazione, indicatore, durata e data di fine; accordo con le Regioni aderenti; nessuna perdita di incentivi già spettanti; copertura nello stesso atto; una sola base europea per ciascun aiuto (M115)."
+  },
+  {
+   "proposta": "02-C8",
+   "giudizio": "condizionato",
+   "motivo": "Variante ESSENZIALE a rischio basso: l'obbligo di copertura interna al sistema è un autovincolo in legge ordinaria, derogabile da leggi successive. Il correttore resterebbe un dubbio serio attenuato se entrasse nel testo, tanto più con un nuovo raffreddamento della rivalutazione in discussione nella manovra 2027, il cui testo approvato non è ancora verificabile (sent. 70/2015, 234/2020, 19/2025, 52/2026).",
+   "condizione": "Correttore fuori dal testo fino alla verifica M058, alla relazione dell'INPS sulla perdita cumulata per fascia e alla lettura della legge di bilancio 2027 pubblicata; indice di riferimento della clausola scritto in legge; eventuali compiti dell'UPB solo nel disegno di legge a maggioranza assoluta (M034; sent. 88/2014)."
+  },
+  {
+   "proposta": "07-C5",
+   "giudizio": "favorevole",
+   "motivo": "Confermo: il rinvio non crea oneri ed è compatibile con gli artt. 11 e 81; le varianti con spesa sono escluse dalle linee rosse. La clausola europea autorizza una deviazione, non sostituisce il voto delle Camere a maggioranza assoluta per una spesa a debito (art. 81, secondo comma; art. 6 della L. 243/2012). Il livello della spesa per la difesa è una scelta politica su cui non mi esprimo."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-11",
+   "probabilita": 0.78
+  }
+ ]
+}

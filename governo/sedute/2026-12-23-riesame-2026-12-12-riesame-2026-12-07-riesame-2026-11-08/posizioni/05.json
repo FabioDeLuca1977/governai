@@ -1,0 +1,79 @@
+{
+ "area": "05",
+ "risposta_alla_domanda": "Confermo la posizione del 12 dicembre e le decisioni in vigore per la mia area, che oggi sono quelle dei verbali del 18, 21 e 22 dicembre. Nessuno dei due motivi del riesame tocca scuola, università, ricerca o cultura. Primo motivo: la direttiva (UE) 2023/2864 sul punto di accesso unico europeo riguarda informazioni finanziarie, è assegnata alle aree 01 e 09, ha già due decreti in Gazzetta secondo giurista e costituzionalista e un mandato (M136). Non chiedo misure né mandati. Secondo motivo: secondo il costituzionalista è cambiato solo un file che prepara le pagine sull'Europa; Carta, regolamento e ruoli sono gli stessi. Seguo tutti gli esperti: i dati del cruscotto sono identici al 12 dicembre (giovani 21,8%, spread 120,4 punti, inflazione 5,6%), le coperture certificate restano zero e non chiedo nessuna variante più alta, neppure quelle indicate dall'allerta sui giovani (1,27 mld l'anno permanenti secondo l'esperto di finanza pubblica). Che cosa aggiorno rispetto al 12 dicembre. (1) 05-C4: allora scrivevo che, se le borse costano di più, cedono prima le residenze e poi gli ITS. L'opposizione ha mostrato che nel 2027-2028 le residenze sono già rinviate e quindi a cedere sarebbero gli ITS. Accetto l'ordine deciso dal Consiglio: borse a copertura piena, poi quota minima in euro agli ITS, residenze per ultime. (2) 05-C2: il 12 dicembre scrivevo che la base sugli aiuti di Stato «si può ora verificare». Il giurista oggi abbassa la certezza da alta a media, perché il nuovo regolamento di esenzione non è riscontrato sulla Gazzetta dell'Unione. Mi correggo: per la parte alle imprese vale il «de minimis» finché il testo non è letto. (3) 05-C2, priorità per età: i verbali del 21 e del 22 dicembre dicono due cose diverse, e chiedo una regola sola (vedi richiesta). (4) Mandati: M007 è stato chiuso e sostituito da M134. Della prima parte, dovuta il 31 dicembre, ho la lettura del decreto del Ministero dell'università 193/2026 (1.694 contratti cofinanziati fino al 50%, 50 mln l'anno dal 2027). Lo stanziamento PRIN e FIS del 2027 è da verificare: la legge di bilancio è stata approvata dalla Camera il 22 dicembre e non è in Gazzetta. Nessuno dei quattro mandati dell'area (M022, M066, M086, M134) è consegnato; due scadono il 31 gennaio. (5) Calo degli alunni: la cancellazione del taglio di circa 7.000 posti resta una notizia di stampa da verificare sul testo pubblicato; fino ad allora quella copertura vale zero. Obblighi europei: nessuna direttiva critica e nessuna procedura d'infrazione è collegata alle proposte dell'area. La direttiva delegata (UE) 2025/1223 sulla formazione dei veterinari (termine 10 aprile 2027, nessuna misura notificata), che segnalavo il 12 dicembre, è ora nell'elenco del mandato M113: non serve altro.",
+ "situazione": "I dati dell'area sono gli stessi del 12 dicembre. La disoccupazione sotto i 25 anni è al 21,8% a ottobre 2026 (+0,8 sul mese, +2,7 sull'anno): il salto di un mese sta dentro il rumore della serie, che si muove spesso di un punto, ma il tasso è sopra il 20% da giugno e l'allerta è fondata; il dato di novembre esce il 7 gennaio 2027. I NEET di 15-29 anni erano al 13,3% nel 2025 (-1,9 punti), dato annuale che precede il peggioramento. Le undici misure in vigore dell'area valgono 1,63 mld a regime (somma mia delle varianti del contesto), ma la quota aggiuntiva certificata e spendibile oggi è zero: RIALLOCAZIONE è a 5,93 mld contro 3,42 e COESIONE_2127 a 2,00 su 2,00. La spesa in ricerca è scesa all'1,37% del PIL nel 2025 (dato preliminare) dall'1,41%. L'urgenza è di calendario più che di indicatori: dal 1° gennaio 2027 il PNRR non paga più la sua quota di borse di studio né i contratti di ricerca a termine, e la legge di bilancio 2027 non è ancora in Gazzetta.",
+ "richieste": [
+  {
+   "azione": "adottare",
+   "proposta": "05-C4",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la variante in vigore e non chiedo la PIENA (0,85 mld), che l'allerta sui giovani indica ma che non ha copertura: l'esperto di finanza pubblica conta 0,40 mld permanenti in più. Accetto l'ordine interno scritto dal Consiglio, che corregge la mia formula del 12 dicembre: prima le borse per tutte le persone idonee, con onere valutato e coperto per intero nello stesso atto (art. 34 Cost.; sentenza 275/2016), poi la quota minima in euro per gli ITS Academy, per ultime le residenze; limiti di 0,30, 0,40 e 0,45 mld. Seguo la condizione del costituzionalista: l'ordine di cessione va scritto in legge e non lasciato a un atto amministrativo, e il testo va depositato in due parti (M066, 31 gennaio 2027). È la misura dell'area più esposta al calendario: dal 1° gennaio il PNRR non paga più la sua quota di borse. La voce di copertura si riscontra sul testo della manovra in Gazzetta; il fabbisogno scoperto oggi è da verificare. La ragione è strutturale: persone laureate di 25-34 anni al 31,1% contro il 44,8% UE (Apprendimento e cultura, Equità, Futuro).",
+   "pre_mortem": "La legge di bilancio pubblicata non contiene una voce che sostituisca la quota PNRR delle borse, oppure il fabbisogno di M066 arriva dopo i bandi regionali 2027/28: tornano le persone idonee senza borsa e la quota certificata, assorbita dalle borse, non lascia agli ITS neppure la quota minima.",
+   "effetti_altri": [
+    {"area": "01", "segno": "-", "effetto": "La copertura piena delle borse è una spesa che non si riduce in proporzione se il riordino delle spese fiscali rende meno del previsto; chiede alla Ragioneria una certificazione in più a gennaio, quando il carico è già alto (M111)."},
+    {"area": "02", "segno": "-", "effetto": "I posti ITS sopra la quota minima sono la parte che cede: nel 2027 nessun contributo misurabile alla disoccupazione giovanile."},
+    {"area": "04", "segno": "+", "effetto": "Le residenze vengono per ultime e nel 2027-2028 non usano la quota di 0,10 mld di COESIONE_2127."},
+    {"area": "08", "segno": "-", "effetto": "I riparti del Fondo integrativo e del Fondo ITS richiedono l'intesa in Conferenza con le Regioni, con tempi più lunghi."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "adottare",
+   "proposta": "05-C1",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la variante in vigore: 0,13 mld a regime, circa 750 scuole tra le più fragili, limiti di 0,02 mld nel 2027 e 0,08 nel 2028 e nel 2029 sul Fondo sociale europeo, personale a termine fino al 31 dicembre 2029, avvio solo dopo la tabella dei fondi riprogrammabili (M067, 28 febbraio 2027). Il programma del momento e l'allerta sui giovani indicano la PIENA (0,25 mld): la deroga resta motivata dall'art. 81, e l'esperto di finanza pubblica conferma che la copertura sul calo degli alunni vale oggi zero se la manovra ha tolto la riduzione dell'organico (stampa, da verificare in Gazzetta). Dichiaro un limite: l'ipotesi che i docenti tutor vengano dall'organico esistente senza spesa nuova, registrata nel verbale del 22 dicembre, non è verificata e non la uso come copertura; la porto con la certificazione M022. L'avviso in testa alla scheda, dovuto entro il 31 dicembre (M099), oggi manca: fornisco il testo all'area 09. Il bisogno è lo stesso: abbandono all'8,2% in media, 13,7% nelle Isole, 44,1% tra chi è arrivato in Italia a 16-24 anni (Equità, Apprendimento e cultura).",
+   "pre_mortem": "M067 mostra che il Fondo sociale europeo libero non basta o le Regioni titolari non danno l'assenso: la misura non parte nell'anno scolastico 2027/28. Se parte, nel 2030 finiscono i fondi europei e, senza una voce nazionale, le squadre si sciolgono quando arrivano i primi risultati della valutazione.",
+   "effetti_altri": [
+    {"area": "01", "segno": "-", "effetto": "Dal 2030 serve una voce nazionale che oggi non c'è, oppure la legge deve dire che le squadre finiscono."},
+    {"area": "02", "segno": "-", "effetto": "Circa 750 scuole fragili in meno rispetto alla PIENA: meno prevenzione dell'abbandono e, negli anni, più giovani da recuperare con le politiche del lavoro; sullo stesso fondo concorre con 02-C9 e 02-C10."},
+    {"area": "04", "segno": "-", "effetto": "Usa fino a 0,08 mld di COESIONE_2127, fondo già impegnato per intero."},
+    {"area": "08", "segno": "-", "effetto": "Richiede la riprogrammazione del Fondo sociale europeo con l'assenso delle Regioni (M067)."},
+    {"area": "09", "segno": "-", "effetto": "Il sistema di allerta precoce richiede valutazione d'impatto sui dati e conformità all'AI Act; l'avviso sulla scheda va pubblicato entro il 31 dicembre."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "modificare",
+   "proposta": "05-C2",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la ESSENZIALE con i tetti in legge di 0,05, 0,15 e 0,20 mld nel 2027-2029 e nessuna spesa prima della conferma delle risorse europee (M067); non chiedo la PIENA (1,20 mld), su cui l'esperto di finanza pubblica resta contrario. Chiedo due precisazioni di testo, senza costo. Primo: i due verbali in vigore non coincidono sulla priorità per età. Il 21 dicembre il Consiglio non l'ha accolta, perché toglie spazio agli adulti senza diploma (il 35% degli adulti è al livello 1 o sotto in comprensione dei testi); il 22 dicembre l'ha confermata e ha rinviato la ripartizione alla tabella del 31 gennaio. Propongo una regola sola: la priorità a chi ha meno di 30 anni ed è senza lavoro o senza diploma resta come criterio, legata all'indicatore pubblico (oggi 21,8%, soglia 20%) e con termine finale in legge, come chiede il costituzionalista; si applica solo dopo la tabella del mandato M134 e con una quota minima per gli adulti senza diploma scritta nello stesso testo; fino ad allora nessuna dote è assegnata per età. Secondo: correggo ciò che scrivevo il 12 dicembre sugli aiuti di Stato. Il giurista non ha riscontrato il nuovo regolamento di esenzione sulla Gazzetta dell'Unione: per la formazione in azienda la base resta il «de minimis» finché l'articolo pertinente non è letto. Il conto intestato alle persone resta distinto. Si forma il 10,8% degli adulti contro il 13,7% UE (Apprendimento e cultura, Equità).",
+   "pre_mortem": "La tabella del 31 gennaio non arriva o mostra che la priorità per età esaurisce il tetto di 0,05 mld del 2027: il Consiglio rinvia di nuovo, le due regole restano entrambe scritte e, quando il Fondo sociale europeo è confermato, il conto non può erogare perché manca il criterio.",
+   "effetti_altri": [
+    {"area": "02", "segno": "+", "effetto": "Una regola unica sulla priorità per età si coordina con il sorteggio per età del pilota 02-C10 (M115) ed evita criteri diversi sulle stesse persone."},
+    {"area": "02", "segno": "-", "effetto": "La precedenza a chi ha meno di 30 anni riduce la dote disponibile per i lavoratori adulti; la quota minima per gli adulti senza diploma limita a sua volta quella per i giovani."},
+    {"area": "04", "segno": "-", "effetto": "Usa fino a 0,15 mld di COESIONE_2127 fino al 2029, in concorrenza con le altre misure sulla coesione."},
+    {"area": "01", "segno": "-", "effetto": "Con il «de minimis» le imprese più grandi che formano molti dipendenti raggiungono presto il massimale: meno adesioni finché la base sul nuovo regolamento non è verificata."},
+    {"area": "09", "segno": "-", "effetto": "Lo sviluppo del conto su app IO e lo scambio di dati con INPS e Regioni hanno costi fissi anche con una platea piccola."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "adottare",
+   "proposta": "05-C3",
+   "variante": "ZERO",
+   "motivazione": "Confermo la ZERO, senza spesa nuova, con il ponte per chi fa ricerca con contratti PNRR dentro i fondi PRIN e FIS esistenti, nella forma decisa: solo persone con contratto in scadenza nel 2026 e valutazione positiva, fino all'esito della selezione e non oltre il 31 dicembre 2027, con numero massimo di contratti e quota sottratta ai bandi scritti nel decreto. Non chiedo la ESSENZIALE (1,50 mld), che non ha copertura certificata. Stato del mandato M134 alla prima scadenza del 31 dicembre: il decreto del Ministero dell'università 193/2026 è letto (1.694 contratti di ricercatore a tempo determinato cofinanziati fino al 50%, 50 mln l'anno dal 2027, 11,3 nel 2026); lo stanziamento PRIN e FIS del 2027 è da verificare, perché si legge solo sulla legge di bilancio pubblicata. Chiedo che questa parte sia consegnata entro cinque giorni dalla pubblicazione in Gazzetta, senza un mandato nuovo. Il ponte non è gratuito: lo pagano i bandi per i progetti nuovi. Il numero nazionale dei contratti in scadenza, compresi enti di ricerca e figure che il decreto non copre, arriva il 31 gennaio 2027. La spesa in ricerca è all'1,37% del PIL; la raccomandazione europea n. 3 del 2026 chiede di migliorare il percorso dei ricercatori (Innovazione, Futuro).",
+   "pre_mortem": "Il decreto ponte non esiste al 1° gennaio, perché manca il numero ufficiale dei contratti o perché le regole di PRIN e FIS non consentono di pagare proroghe (da verificare): i contratti finiscono e una parte delle persone lascia la ricerca o l'Italia prima della selezione.",
+   "effetti_altri": [
+    {"area": "01", "segno": "+", "effetto": "Nessuna spesa nuova: il ponte usa fondi esistenti e ha un tetto e una data di fine."},
+    {"area": "01", "segno": "-", "effetto": "Senza nuovi fondi la ricerca pubblica non recupera il calo e pesa sull'innovazione delle imprese, la cui spesa in ricerca è allo 0,76% del PIL."},
+    {"area": "06", "segno": "-", "effetto": "Il ponte toglie risorse ai bandi ordinari, anche a quelli biomedici."}
+   ],
+   "scommessa": null
+  }
+ ],
+ "rinunce": [
+  "Nessuna variante piena dell'allerta sui giovani (05-C4 a 0,85 mld, 05-C2 a 1,20, 05-C1 a 0,25): 1,27 mld l'anno che non chiedo finché mancano le certificazioni e la regola sullo spread non è soddisfatta.",
+  "05-C4: se i fondi non bastano cedono prima le residenze, poi i posti ITS sopra la quota minima. Non cedo le borse per le persone idonee.",
+  "05-C2: nessuna dote assegnata per età prima della tabella del 31 gennaio; se il Fondo sociale europeo confermato da M067 non basta per 05-C1 e 05-C2 insieme, cede prima la parte di 05-C2 oltre la dote per chi è senza lavoro o senza diploma.",
+  "05-C5: l'avvio resta a settembre 2028 e il Fondo vale quanto rende la copertura; nel 2027 parte solo la norma quadro, senza costi. Tra le spese dell'area è la prima che si rinvia ancora.",
+  "05-C11 e 05-C12: se la Ragioneria certifica zero sul calo degli alunni, i piloti non partono su quella voce e non chiedo coperture sostitutive. Resta fermo il sostegno dovuto per legge agli alunni con disabilità.",
+  "05-C7: accetto che nel 2027 parta solo la prima quota (0,03 mld) e che le successive aspettino il divario di partenza e l'effetto minimo rilevabile. 05-C6: senza il vincolo sulla Carta del docente resta la ZERO.",
+  "05-C13 e 05-C14 restano a ZERO e 05-C8, 05-C9 e 05-C10 restano rinviate, anche se il programma del momento le indica o le include in varianti più alte.",
+  "Nessun mandato nuovo per l'area: uso quelli aperti (M022, M066, M067, M086, M134)."
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "disoccupazione_giovani", "condizione": ">", "soglia": 19.5, "periodo": "2027-01", "probabilita": 0.78},
+  {"indicatore": "inflazione", "condizione": ">", "soglia": 4.5, "periodo": "2027-01", "probabilita": 0.8},
+  {"indicatore": "neet", "condizione": "<", "soglia": 13.8, "periodo": "2026", "probabilita": 0.72}
+ ]
+}

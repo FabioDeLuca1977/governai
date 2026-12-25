@@ -1,0 +1,239 @@
+{
+ "esperto": "finanza_pubblica",
+ "sintesi": "Risposta alla domanda: confermo il parere del 12 dicembre e le decisioni in vigore; nessuno dei due motivi del riesame cambia i conti. La direttiva (UE) 2023/2864 sul punto di accesso unico europeo si recepisce senza spesa, ha già due decreti in Gazzetta e un compito affidato (M136): l'unico rischio di bilancio è la sanzione per il ritardo; il cambio delle regole, secondo i verbali del 22 dicembre, riguarda un file che prepara le pagine sull'Europa e non le regole di bilancio. I dati ufficiali del cruscotto sono gli stessi del 12 dicembre (spread 120,4 punti e rendimento 4,497% a novembre, debito al 139,9% del PIL, inflazione al 5,6%, PIL +0,1%); i fatti nuovi, da fonti di stampa, vanno verso la prudenza: la BCE ha alzato i tassi il 17 dicembre, il BTP decennale è risalito al 4,32% e lo spread di mercato a 106 punti il 23 dicembre, la manovra è stata approvata dalla Camera il 22 dicembre senza la rateizzazione dei crediti Superbonus e il voto del Senato non è ancora riscontrato. Rispetto al 12 dicembre le misure in vigore sono scese da 87 a 86 e da circa 10,8 a circa 9,9 mld a regime, per un rinvio e tre discese di variante: non è un risparmio, perché le coperture certificate restano zero. Seguire le allerte su giovani e inflazione resta non finanziabile oggi (da 1,27 mld in su di spesa permanente); quanto pesare giovani, redditi colpiti dai prezzi e debito è una scelta di valori del Consiglio, ma sul piano tecnico ogni aumento richiede una rinuncia di pari importo nello stesso anno.",
+ "pareri": [
+  {
+   "tema": "I due motivi del riesame: direttiva (UE) 2023/2864 e cambio delle regole. Effetto sui conti",
+   "parere": "Nessuno dei due motivi apre o chiude spazio di bilancio. La direttiva chiede che informazioni già pubbliche di società e intermediari finanziari arrivino a un portale europeo in formato leggibile da una macchina: è un adempimento di formato, non una spesa del programma. Tre conseguenze. (1) Il recepimento è a invarianza di spesa e non giustifica una variante più alta di 09-C1, a cui il sistema collega la direttiva per parole chiave. (2) Il solo rischio finanziario è la sanzione: per le direttive legislative non comunicate la Commissione può chiedere alla Corte una somma forfettaria o una penalità già con il primo ricorso; la procedura 2026_0182 è alla messa in mora, il primo passo. Rispondere nel termine e notificare bene ciò che esiste costa zero. (3) Il compito esiste già: mandato M136, con lettura della lettera entro il 10 gennaio 2027 e tabella di concordanza entro il 15 febbraio. L'obbligo non è nuovo nei fatti: il termine è scaduto il 10 luglio 2025 e il Consiglio lo ha già esaminato in più sedute di dicembre. Sulle regole: i verbali del 22 dicembre accertano che è cambiato un solo file di preparazione delle pagine sull'Europa; nessun deficit, copertura per ogni anno nello stesso atto e risparmi contati solo a consuntivo sono regole immutate. Segnalo un costo di metodo: è un altro esame della stessa domanda senza una certificazione nuova. La prima data in cui i conti possono cambiare è il 31 gennaio 2027 (M002, M011, M016, M111); prima, un riesame può solo confermare e sottrae tempo alle consegne.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, europa/scadenze.csv ed europa/infrazioni.csv (da EUR-Lex ed EUR-Infra), aggiornati al 24/12/2026",
+     "dato": "Direttiva (UE) 2023/2864: termine 10/7/2025 (art. 17, par. 2) e 10/1/2026 (art. 17, par. 1); procedura 2026_0182, messa in mora ex art. 258 TFUE; 2 misure nazionali notificate, l'ultima il 20/10/2026; aree 01 e 09; proposta collegata dal sistema: 09-C1."
+    },
+    {
+     "fonte": "GovernAI, verbale 2026-12-22-riesame-2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine (risposta del Consiglio)",
+     "dato": "Due decreti in Gazzetta dichiarano l'attuazione (d.lgs. 28/2026 e d.lgs. 184/2026), articoli non ancora confrontati con la direttiva. Regole: cambiato un solo file che produce le pagine sull'Europa; il controllo confronta gli otto obblighi mostrati in seduta e non tutti i 129."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, mandato M136",
+     "dato": "Area 01, scadenza 15/2/2027: lettera di messa in mora letta e riferita entro il 10/1/2027, risposta nel termine fissato dalla Commissione, tabella di concordanza su entrambi i decreti; eventuali lacune in un decreto correttivo o nella legge di delegazione europea, mai dentro 09-C1."
+    },
+    {
+     "fonte": "Trattato sul funzionamento dell'UE, art. 260, par. 3",
+     "dato": "Per la mancata comunicazione delle misure di attuazione di una direttiva legislativa la Commissione può chiedere somma forfettaria o penalità già con il ricorso per inadempimento."
+    },
+    {
+     "fonte": "contesto.json della seduta (proposte e decisioni vigenti)",
+     "dato": "09-C1: PILOTA in vigore a 0,012 mld; il motore indica la PIENA a 0,07 mld."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto la direttiva, i due decreti né la lettera di messa in mora: non so quali disposizioni la Commissione ritenga mancanti né il termine per rispondere. L'importo della possibile sanzione non è calcolato (metodo della Commissione: da verificare). Eventuali costi informatici di Consob e delle altre autorità di raccolta: da verificare nelle relazioni tecniche dei decreti. Il contenuto del cambio di regole lo riprendo dai verbali: non ho controllato io la catena di integrità."
+  },
+  {
+   "tema": "Spread, tassi e debito: i dati ufficiali sono fermi, i fatti nuovi sono sfavorevoli",
+   "parere": "Il cruscotto è identico a quello del 12 dicembre: spread 120,4 punti e rendimento 4,497% nella media di novembre, debito al 139,9% del PIL nel secondo trimestre (provvisorio). Confermo quindi la lettura di allora: l'allerta sullo spread è rientrata perché si è fermata la salita, non perché il livello sia tornato quello di un anno fa (+40,2 punti), e il rialzo di ottobre non era solo italiano. Dopo il 12 dicembre sono cambiati tre fatti, tutti da stampa. (1) Il 17 dicembre la BCE ha alzato i tassi di 25 punti base, terzo rialzo del 2026: pesa subito sui titoli a breve e a tasso variabile, più lentamente sul resto del debito. (2) Il miglioramento di inizio mese si è in parte fermato: BTP decennale dal 4,13% del 14-16 dicembre al 4,32% del 23, spread di mercato da circa 100 a 106,2 punti. (3) Il debito in euro di ottobre era a 3.252,8 mld, già noto il 12 dicembre. Conseguenze. La regola del Consiglio (media mensile ufficiale sotto 100 punti per due mesi consecutivi, più copertura certificata) non è soddisfatta e non può esserlo prima di febbraio 2027; con quotazioni di dicembre tra 99 e 106 e una serie ufficiale che a novembre è risultata più alta delle quotazioni, è più probabile che dicembre resti sopra 100. Per gli interessi conta il rendimento, non lo spread: se Bund e BTP salgono insieme lo spread può scendere mentre il costo del debito aumenta. Non propongo di cambiare la soglia; quando sarà soddisfatta, lo sblocco di spesa permanente va letto insieme al margine prudenziale sugli interessi (M056), calcolato sui tassi successivi al rialzo della BCE. Sul debito: il +1,3 trimestrale viene da una serie non destagionalizzata, il confronto corretto è sull'anno (+2,3 punti); il dato del terzo trimestre dovrebbe scendere per stagionalità e non andrà letto come un miglioramento. Per chiudere il 2026 al 138,1% indicato dal Governo il debito deve scendere di circa 40 mld tra ottobre e dicembre: possibile, senza margine.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, cruscotto (contesto.json della seduta; Eurostat irt_lt_mcby_m e debito trimestrale)",
+     "dato": "Spread 120,4 pb a novembre 2026 (-6,0 sul mese, +40,2 sull'anno); rendimento decennale 4,497% (+1,038 sull'anno); debito 139,9% del PIL nel 2026-Q2 (provvisorio, +1,3 sul trimestre, +2,3 sull'anno); debito 2025 al 136,7%; interessi 2025 al 3,8% del PIL."
+    },
+    {
+     "fonte": "Eurostat, irt_lt_mcby_m, consultato il 16 dicembre 2026 (già nel mio parere del 12 dicembre; spread sulla Germania)",
+     "dato": "Punti base a settembre, ottobre e novembre 2026. Italia: 88,9, 126,4, 120,4. Francia: 96,7, 147,4, 151,7. Spagna: 46,2, 65,0, 59,5."
+    },
+    {
+     "fonte": "SoldiOnline e QuiFinanza, 7-23 dicembre 2026 (stampa, quotazioni di mercato; ricerca del 25 dicembre)",
+     "dato": "Spread tra 99 e 106,2 punti; 23 dicembre: spread 106,2, BTP decennale 4,32%, Bund 3,26%; 14 e 16 dicembre: BTP 4,13%. Nessun dato trovato per il 24 dicembre."
+    },
+    {
+     "fonte": "BCE, decisioni del 17 dicembre 2026 (da resoconti di stampa riportati nel verbale del 22 dicembre, non riletti)",
+     "dato": "Tassi di riferimento +25 punti base; tasso sui depositi al 2,75%; terzo rialzo del 2026."
+    },
+    {
+     "fonte": "Banca d'Italia, Finanza pubblica: fabbisogno e debito, 15 dicembre 2026 (cifre da resoconti di stampa), e MEF, DPB 2027 (dati/serie/00b_quadro_programmatico.csv), calcolo mio",
+     "dato": "Debito a ottobre 2026: 3.252,8 mld, +41,2 sul mese, di cui 17,3 di maggiore liquidità. Obiettivo 2026: 138,1% di un PIL nominale di 2.326,2 mld, cioè circa 3.212 mld. Debito programmatico: 138,5% (2027), 137,9% (2028), 136,6% (2029)."
+    },
+    {
+     "fonte": "Commissione europea, previsioni d'autunno 2026 (resoconti di stampa già citati il 12 dicembre)",
+     "dato": "Interessi da 96,9 mld nel 2026 a 104,8 nel 2027; debito al 138,8% nel 2027."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La media di dicembre della serie ufficiale non è uscita e lo scarto tra serie e quotazioni di stampa è ricavato da pochi giorni. Non so se il titolo di riferimento della serie sia cambiato in autunno (M101, 10 gennaio 2027). Non ho letto il comunicato della BCE né il bollettino della Banca d'Italia. L'effetto del rialzo della BCE sugli interessi 2027 non è quantificato: dipende dalla quota di titoli a breve e a tasso variabile e dalle emissioni, da verificare con il MEF; le previsioni della Commissione sono precedenti al rialzo. Il dato di debito di novembre (atteso a metà gennaio) non c'è. Pochi giorni di quotazioni in salita non fanno una tendenza: la variazione mensile mediana dello spread è 7 punti."
+  },
+  {
+   "tema": "Legge di bilancio 2027 e regole europee: margine zero, testo non ancora in Gazzetta",
+   "parere": "Il quadro europeo non è cambiato: al netto della clausola per difesa ed energia la spesa netta programmata coincide con il tetto in ognuno dei tre anni (1,9%, 1,7%, 1,5%). Ogni euro nuovo va compensato nello stesso anno da un'entrata decisa per legge o da un taglio effettivo; gettito da inflazione o da recupero dell'evasione riduce il deficit ma non crea spazio. La manovra è stata approvata dalla Camera il 22 dicembre; il voto del Senato era atteso il 28-29 dicembre e a oggi, 25 dicembre, non è riscontrato. Finché la legge non è pubblicata, per il 2027 non esiste una riduzione di spesa «già scritta» su cui appoggiare una misura, e il menu delle coperture resta costruito sul disegno di legge di ottobre: la prima seduta dopo la pubblicazione dovrebbe ricalcolare le coperture, non aggiungere varianti. La mancata rateizzazione dei crediti Superbonus peggiora il saldo netto da finanziare 2027 di circa 18,5 mld: secondo il Governo non tocca deficit e spesa netta, ma aumenta le emissioni di titoli proprio mentre i tassi salgono; il costo per interessi non è quantificato da fonte ufficiale (stima mia del 12 dicembre: 0,6-0,8 mld su un anno intero, da verificare). Il dato da proteggere resta il deficit 2026 (2,9% programmato): da lì dipende la possibile chiusura della procedura europea in primavera, che comunque non libererebbe spesa. Per i conti, le scadenze di calendario pesano più delle allerte: continuità del finanziamento del trasporto locale dal 1° gennaio (5.259,6 milioni l'anno), proroga dei 1.350 contratti dell'Ufficio per il processo che scadono il 31 gennaio, proroga dell'inversione contabile IVA. Sono servizi ed entrate che esistono: vanno riscontrati sul testo pubblicato prima di ogni misura nuova e, se richiedono copertura, questa viene prima delle altre.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, dati/serie/00b_spesa_netta_percorso.csv (DPB 2027 e raccomandazioni del Consiglio UE)",
+     "dato": "Tetti di crescita della spesa netta: 1,9% (2027), 1,7% (2028), 1,5% (2029); programmato al netto della clausola: 1,9%, 1,7%, 1,5%; programmato lordo 2027: 3,3%."
+    },
+    {
+     "fonte": "Consiglio UE, raccomandazione del 10 luglio 2026 (CELEX 32026H03925), in europa/semestre.md e ordine del giorno",
+     "dato": "Procedura per disavanzo eccessivo sospesa, non chiusa; nel 2025 spesa netta +1,5% contro un massimo dell'1,3%."
+    },
+    {
+     "fonte": "Agenzia Dire, News Istruzione, Il Sussidiario, Finanza e Fisco, 22 dicembre 2026 (stampa; ricerca del 25 dicembre)",
+     "dato": "Camera: voto finale il 22 dicembre, 210 sì e 139 no; manovra da circa 26 mld; atto al Senato A.S. 2132; via libera definitivo atteso entro il 31 dicembre, voto del Senato non ancora riscontrato."
+    },
+    {
+     "fonte": "Camera dei deputati, Commissione Bilancio, bollettino del 10 dicembre 2026 (A.C. 3174-bis, emendamento 37.43), già citato il 12 dicembre",
+     "dato": "Senza rateizzazione Superbonus: saldo netto da finanziare 2027 peggiore di circa 18,5 mld, migliore di circa 2,05 mld l'anno dal 2028 al 2036; interessi non quantificati."
+    },
+    {
+     "fonte": "MEF, DPB 2027 (dati/serie/00b_quadro_programmatico.csv)",
+     "dato": "Indebitamento netto: 2,9% del PIL (2026), 3,4% (2027), 3,2% (2028), 2,3% (2029)."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, mandati M138, M139, M100",
+     "dato": "Trasporto locale: 5.259,6 milioni l'anno, circa 438 al mese, norma di continuità non riscontrata; 1.350 contratti dell'Ufficio per il processo, decisione del Consiglio entro il 12 gennaio 2027; proroga dell'inversione contabile IVA con effetto sul gettito non stimato."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto il testo approvato dalla Camera né i saldi finali: contributo di banche e assicurazioni, personale scolastico, pensioni, eventuali sanatorie sono da verificare in Gazzetta. Non so se il Senato rispetterà il calendario; in caso contrario scatta l'esercizio provvisorio. Non so se continuità del trasporto locale, proroga dei contratti e proroga dell'inversione contabile siano nel testo o nel decreto di fine anno. Non ho letto il parere originale della Commissione sul DPB. Il consuntivo del deficit 2026 arriva nella primavera 2027."
+  },
+  {
+   "tema": "Coperture: circa 9,9 mld decisi, zero certificati",
+   "parere": "Rispetto al 12 dicembre le misure in vigore sono 86 (erano 87) e sommano circa 9,9 mld a regime (erano circa 10,8): 04-P3 è rinviata, 03-P2 e 09-C4 sono alla variante senza costi, 07-C4 è al pilota, e il pilota 06-C2 parte nel 2028. Non è un risparmio: sono cifre nominali che poggiavano su coperture inesistenti. Le coperture certificate dalla Ragioneria restano zero e la riserva di 1,6 mld è certificata per zero. Il programma del motore (16,63 mld, 112 proposte) non è spazio disponibile: le risorse generali sono in pareggio esatto (13,94 contro 13,94), due fondi superano la capienza (RIALLOCAZIONE 5,93 contro 3,42; RIORDINO_BONUS 1,09 contro 0,31) e sulle coperture entrate nel menu dopo l'8 novembre nessuna spesa si appoggia finché non sono ricostruite (M055). Due voci sono scese ancora nelle sedute del 22 dicembre: il taglio delle consulenze ha un tetto di 14,75 milioni su una base verificata di 59, e la copertura di 0,16 mld legata al payback farmaceutico vale zero per il 2027. L'ordine di affidabilità resta: agevolazioni fiscali cessate per legge, al valore minimo; tagli a capitoli indicati uno per uno; efficienze solo a consuntivo; mai evasione recuperata, entrate da inflazione o una tantum. Il grosso può venire solo dalle spese fiscali, e fino a 7,37 mld quel gettito è già contato nel Piano strutturale. Se le consegne del 31 gennaio non arrivano, la conseguenza tecnica è ridurre i nomi delle varianti, non prorogare l'attesa.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json della seduta, decisioni_vigenti e costi delle varianti (somma mia)",
+     "dato": "86 misure in vigore per 9,90 mld a regime; le più grandi: 02-C2 (2,0), 03-P1 (1,2), 03-P4 e 02-C5 (0,8 ciascuna), 05-C2 e 05-C4 (0,45 ciascuna), 04-P6 (0,42)."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, sezioni 2 e 3",
+     "dato": "Programma del momento 16,63 mld, 112 proposte su 127; risorse generali 13,94 contro 13,94; RIALLOCAZIONE 5,93 contro 3,42; RIORDINO_BONUS 1,09 contro 0,31; SPESE_FISCALI 5,10 contro 6,33; COESIONE_2127 2,00 contro 2,00."
+    },
+    {
+     "fonte": "GovernAI, verbale 2026-12-22-riesame-2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine",
+     "dato": "Riserva al deficit 1,6 mld l'anno a regime, certificata per zero; consulenze: base 59 milioni, taglio massimo 14,75; copertura payback 0,16 mld contata zero per il 2027; riallocazioni a regime entro il 2029: circa 0,68 mld, 0,52 senza il payback (somme dell'opposizione, non certificate)."
+    },
+    {
+     "fonte": "GovernAI, benchmark/verifica_coperture_rendiconto.md, 13 novembre 2026 (OpenBDAP-RGS, Rendiconto 2025), già citata",
+     "dato": "21 riallocazioni: gettito minimo da 2,46 a 1,74 mld."
+    },
+    {
+     "fonte": "contesto.json, mandati_aperti (conteggio mio)",
+     "dato": "84 mandati aperti: 4 scadono il 31/12/2026, 22 a gennaio 2027, 31 a febbraio, 19 a marzo."
+    },
+    {
+     "fonte": "giuridico/quadro.md, art. 81 Cost. e art. 17 L. 196/2009",
+     "dato": "Copertura per ogni anno nello stesso atto; risparmi contati solo ex post."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Nessuna stima è validata dalla Ragioneria: costi delle schede e verifica sul rendiconto sono lavoro di GovernAI. La somma di 9,9 mld è il valore a regime delle varianti, non la spesa attesa nel 2027, che con i limiti decisi è molto più bassa e oggi vicina a zero. Mancano il profilo annuale per fondo (M012), la riconciliazione con i 7,37 mld (M011), la tabella delle spese fiscali (M035). Non so se le quattro consegne del 31 dicembre siano state fatte né se la Ragioneria abbia le persone per le certificazioni (M111, 15 gennaio)."
+  },
+  {
+   "tema": "Allerte su giovani e inflazione: quanto costa seguirle oggi",
+   "parere": "Le allerte attive chiedono più spesa mentre quella sul debito chiede di non aggiungerne. Aggiorno i conti alle varianti in vigore. Giovani: portare alla piena 05-C2, 05-C4 e 05-C1 costa 0,75, 0,40 e 0,12 mld, in tutto 1,27 mld permanenti senza copertura certificata (cifra invariata dal 12 dicembre). Inflazione: salire dal pilota all'essenziale su 02-C4 e 04-P2 costa 1,40 e 0,34 mld; 04-P3 non è più in vigore e il rientro varrebbe da 0,62 (pilota) a 1,17 mld (essenziale). Insieme, tra 3,6 e 4,2 mld circa, da due a quasi tre volte la riserva. Restano tre strade tecniche: spesa a termine su fondi europei riprogrammati, con capienza oggi piena (2,00 su 2,00) e fine nel 2029; sostituzione con un'altra misura di pari importo nello stesso anno; destinazione più mirata a costo invariato, come la dote di 05-C2 prima a chi ha meno di 30 anni. «Indicizzare i costi del programma» va letto come obbligo di mostrare i costi a prezzi costanti, non come adeguamento automatico: con prezzi attesi al 2,8% nel 2027 e un tetto all'1,9%, tenere fermo in euro un servizio significa ridurlo di quasi un punto in termini reali, e indicizzarne uno obbliga a tagliarne un altro. Quanto proteggere e che cosa per primo è una scelta di valori. Sul piano tecnico segnalo solo che ITS e formazione danno effetti dopo anni e non vanno presentati come rimedio al tasso del 2027, e che sugli effetti delle politiche attive la letteratura è divisa.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json della seduta, allerte, varianti e decisioni vigenti",
+     "dato": "05-C2: PIENA 1,20 contro ESSENZIALE 0,45 mld; 05-C4: 0,85 contro 0,45; 05-C1: 0,25 contro 0,13. 02-C4: ESSENZIALE 1,50 contro PILOTA 0,10; 04-P2: 0,48 contro 0,14; 04-P3: non decisa, PILOTA 0,62, ESSENZIALE 1,17. Priorità delle allerte non finanziate nel motore: 02-C4, 04-P2, 04-P3."
+    },
+    {
+     "fonte": "Cruscotto della seduta (Eurostat)",
+     "dato": "Disoccupazione sotto i 25 anni 21,8% a ottobre 2026 (+0,8 sul mese, +2,7 sull'anno); NEET 15-29 al 13,3% nel 2025 (-1,9); inflazione 5,6% a novembre 2026 (+4,5 sull'anno); fiducia dei consumatori -24,9 (-8,3 sull'anno)."
+    },
+    {
+     "fonte": "GovernAI, verbale del 22 dicembre sui conti e mandato M112",
+     "dato": "Scenario centrale per il 2027: prezzi +2,8% (ISTAT; Banca d'Italia il 18 dicembre indica lo stesso valore, da stampa); tetti di 05-C2: 0,05, 0,15 e 0,20 mld nel 2027-2029."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, sezione 3",
+     "dato": "COESIONE_2127: spesa 2,00 contro capienza 2,00."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non sappiamo quante risorse europee siano davvero riprogrammabili (M067, 28 febbraio). Il dato mensile sui giovani è campionario e volatile. Il divario tra il 5,6% misurato e il 2,8% previsto non l'ho controllato alla fonte: se l'inflazione restasse alta più a lungo la perdita reale sotto tetti fermi sarebbe maggiore, e dipende dai prezzi specifici di ogni servizio. I costi sono quelli delle schede, non validati dalla Ragioneria."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "05-C2",
+   "giudizio": "condizionato",
+   "motivo": "Confermo l'ESSENZIALE con i tetti annui decisi. Resto contrario, per la sola finanziabilità, alla salita alla PIENA indicata dall'allerta giovani: 0,75 mld permanenti in più senza copertura certificata.",
+   "condizione": "Tetti di 0,05, 0,15 e 0,20 mld nel 2027-2029 scritti in legge; nessuna spesa prima della conferma delle risorse europee (M067); nessuna salita prima di M011, M012 e del rientro dello spread secondo la regola."
+  },
+  {
+   "proposta": "05-C4",
+   "giudizio": "condizionato",
+   "motivo": "Confermo l'ESSENZIALE come tetto (0,45 mld a regime). Dal 1° gennaio il PNRR non paga più la sua quota di borse: la voce di copertura va riscontrata sul testo della manovra in Gazzetta. La PIENA aggiunge 0,40 mld permanenti non finanziabili oggi.",
+   "condizione": "Fabbisogno delle borse al netto dei fondi già in legge (M066); borse a copertura piena nello stesso atto, ITS e residenze entro un limite massimo di spesa; salita solo con fondi europei a termine o sostituzione di pari importo nello stesso anno."
+  },
+  {
+   "proposta": "05-C1",
+   "giudizio": "condizionato",
+   "motivo": "Confermo l'ESSENZIALE (0,13 mld). Il motore indica la PIENA (0,25), ma la copertura sul calo degli alunni vale oggi zero se la manovra ha tolto la riduzione dell'organico (stampa, da verificare in Gazzetta).",
+   "condizione": "Quota europea solo dopo la tabella dei fondi riprogrammabili (M067), con personale a termine fino al 31/12/2029; quota nazionale solo dopo la certificazione sul testo pubblicato (M022)."
+  },
+  {
+   "proposta": "02-C2",
+   "giudizio": "condizionato",
+   "motivo": "È la spesa più grande in vigore (2,0 mld a regime); il fondo RIORDINO_BONUS ha capienza 0,31 contro 1,09 di spesa nel programma del motore. Confermo la correzione al mio parere del 7 dicembre: la quota aggiuntiva dei nidi nel 2027 può spendere zero.",
+   "condizione": "Nel 2027 solo i posti già finanziati da norme in vigore; posti aggiuntivi dopo gli allegati della Ragioneria (M016, M058), pagati a posto attivato; congedo per ultimo, con limite di spesa annuo nella stessa legge."
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Confermo la PIENA: è l'unica leva di dimensione adeguata che vale anche sul tetto di spesa netta. È però il metodo per ottenere i 7,37 mld già nel Piano strutturale, non una risorsa aggiuntiva; M011 e M035 non sono consegnati.",
+   "condizione": "Base ricalcolata sulla legge di bilancio 2027 pubblicata; nessun gettito contato prima della riconciliazione (M011, M035, M050); regimi in scadenza il 31 dicembre decisi uno per uno (M110); gettito non riallocato al deficit."
+  },
+  {
+   "proposta": "03-P1",
+   "giudizio": "condizionato",
+   "motivo": "Confermo l'ESSENZIALE con il calendario in due scaglioni: è neutra sui saldi solo se il bonus segue il gettito accertato. La stima del gettito non è arrivata, quindi oggi la misura può spendere zero.",
+   "condizione": "Bonus pagato solo sul gettito accertato a consuntivo, con riduzione automatica se è inferiore e senza integrazioni da altri fondi; stima anno per anno a regole ordinarie (M002, M108) prima di fissare importi e platee."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Cambia lo stato rispetto al 12 dicembre: la misura è rinviata e non vedo fatti nuovi che giustifichino il rientro. Vale da 0,62 a 1,17 mld, i fondi di coesione sono impegnati per intero e pagano mezzi, non gestione. Per i conti viene prima la continuità del finanziamento ordinario del trasporto locale dal 1° gennaio 2027.",
+   "condizione": "Rientro solo con le tre prove del mandato M117 e dopo la verifica del mandato M138; fondo a termine fino al 31/12/2029 con limite massimo annuo in legge; nessun adeguamento automatico ai prezzi."
+  },
+  {
+   "proposta": "02-C4",
+   "giudizio": "favorevole",
+   "motivo": "Confermo il PILOTA: 0,10 mld l'anno a regime, a termine e con tetto in euro. Fornisce i dati su adesione e costi necessari per la relazione tecnica della variante da 1,5 mld. Segue l'allerta sull'inflazione senza impegnare spesa permanente; la spesa 2027 parte comunque solo con copertura certificata nell'anno.",
+   "condizione": ""
+  },
+  {
+   "proposta": "09-C1",
+   "giudizio": "condizionato",
+   "motivo": "La direttiva 2023/2864, che il sistema collega a questa proposta e che ha fatto scattare il riesame, si recepisce senza spesa e non giustifica una variante più alta. Confermo il PILOTA (0,012 mld); la PIENA indicata dal motore (0,07 mld) non ha copertura certificata.",
+   "condizione": "Recepimento fuori dalla misura e a invarianza di spesa (M136); spesa del pilota solo dopo la norma sulle consulenze certificata dalla Ragioneria (M121), sulla base verificata di 59 milioni; fino ad allora personale e strumenti esistenti."
+  },
+  {
+   "proposta": "07-C5",
+   "giudizio": "contrario",
+   "motivo": "Contrario alle varianti PIENA (32,0 mld) ed ESSENZIALE (9,1 mld), per la sola finanziabilità senza deficit: la clausola europea autorizza la deviazione ma non la copre, è già usata per intero e finisce nel 2028. Nessuna obiezione al rinvio in vigore. Quanto spendere per la difesa è una scelta di valori del Consiglio e del Parlamento.",
+   "condizione": ""
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "rendimento_btp",
+   "condizione": "<",
+   "soglia": 4.4,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "debito_trimestrale",
+   "condizione": "<",
+   "soglia": 139.5,
+   "periodo": "2026-Q3",
+   "probabilita": 0.8
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "esperto": "macroeconomista",
+ "sintesi": "Risposta alla domanda: confermo il parere del 12 dicembre, con tre aggiornamenti e due correzioni. I due motivi del riesame non cambiano il quadro macroeconomico: la direttiva (UE) 2023/2864 sul punto di accesso unico europeo è un obbligo di recepimento a invarianza di spesa, già affidato al mandato M136, senza effetti misurabili su domanda, prezzi o conti; le regole nuove sulla lettura dei numeri le applico qui a ogni allerta. I dati ufficiali del cruscotto sono gli stessi del 12 dicembre (inflazione 5,6%, spread 120,4 punti nella media di novembre, PIL +0,1%, debito 139,9% provvisorio, giovani 21,8%). I fatti nuovi sono tre: la BCE il 17 dicembre ha alzato i tassi di 0,25 punti; la Banca d'Italia il 18 dicembre stima per il 2027 inflazione al 2,8%, PIL +0,7% e consumi delle famiglie +0,3%; lo spread di mercato, rimasto intorno a 100 punti fino al 21 dicembre, è risalito a 106 il 23 dicembre con il BTP al 4,32% (dati di stampa). Le cinque allerte restano fondate come stati, non come eventi del mese: restano adatti sostegni mirati e a termine su bollette e redditi bassi, nessuna stretta oltre il percorso concordato nel 2027, nessuna nuova spesa permanente senza copertura certificata. Quanto peso dare a giovani e redditi bassi rispetto alla prudenza sul debito è una scelta di valori del Consiglio.",
+ "pareri": [
+  {
+   "tema": "Che cosa è cambiato dal 12 dicembre: motivi del riesame, fatti nuovi e mie correzioni",
+   "parere": "(1) Obbligo UE: la direttiva 2023/2864 riguarda la pubblicazione di informazioni finanziarie in un punto unico europeo. Per la mia materia conta solo che la risposta alla messa in mora parta nei termini (mandato M136): non è un motivo per cambiare varianti o coperture. (2) Regole cambiate: applico i controlli sui numeri alle cinque allerte. Rumore: le variazioni di un mese di giovani (+0,8), fiducia (-1,7) e spread (-6,0) stanno dentro l'oscillazione normale delle serie; i segnali solidi sono quelli a dodici mesi (+2,7 punti, -8,3 punti, +40,2 punti base). Base: l'inflazione al 5,6% si confronta con l'1,1% di un anno prima. Dato provvisorio e stagionale: il debito al 139,9% è provvisorio e il +1,3 sul trimestre è in parte stagionale; il dato che informa è +2,3 punti in dodici mesi. Confronto europeo: vedi i pareri su spread e inflazione. (3) Correzioni al mio parere del 12 dicembre. Scrivevo che l'esito della riunione della BCE non era noto: il rialzo c'è stato ed era atteso. Il mio calcolo meccanico dava un'inflazione media 2027 intorno al 3,2%: la stima ufficiale più recente è 2,8%, ed è quella da usare come scenario centrale, come già fa il mandato M112 che ha sostituito il M013. I mandati M023, M064 e M004 che citavo sono stati sostituiti da M115 e M116. (4) Conclusione: nessun dato di oggi giustifica di alzare o abbassare le varianti in vigore.",
+   "evidenze": [
+    {
+     "fonte": "Cruscotto GovernAI (contesto.json della seduta, fonte Eurostat) e serie locali dati/serie/00c_*.csv aggiornate il 23 dicembre 2026; elaborazione del macroeconomista",
+     "dato": "Inflazione 5,6% a novembre (+4,5 punti sull'anno); disoccupazione 6,5% e sotto i 25 anni 21,8% a ottobre (+0,8 sul mese, +2,7 sull'anno); spread 120,4 punti a novembre (-6,0 sul mese, +40,2 sull'anno); fiducia -24,9 (-1,7 sul mese, -8,3 sull'anno); debito 139,9% nel secondo trimestre, provvisorio (+1,3 sul trimestre, +2,3 sull'anno). Deviazione standard delle variazioni mensili: 2,7 punti per la fiducia, 1,1 per la disoccupazione giovanile; variazione mensile mediana dello spread 7 punti."
+    },
+    {
+     "fonte": "BCE, decisione di politica monetaria del 17 dicembre 2026 (letta per il parere del 21 dicembre; non riletta oggi)",
+     "dato": "Tassi alzati di 0,25 punti; tasso sui depositi al 2,75%."
+    },
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche per l'economia italiana, 18 dicembre 2026, tavole 1 e 2 (lette sul testo il 21 dicembre; non rilette oggi)",
+     "dato": "PIL +0,9% nel 2026 e +0,7% nel 2027; consumi delle famiglie +1,0% e +0,3%; IPCA 3,4% nel 2026, 2,8% nel 2027 (a ottobre 2,4%), 1,7% nel 2028; BTP decennale ipotizzato al 4,4% nel 2027, 4,6% nel 2028, 4,8% nel 2029."
+    },
+    {
+     "fonte": "europa/scadenze.csv e mandato M136 di GovernAI (ordine del giorno, sezione 4)",
+     "dato": "Direttiva (UE) 2023/2864: termine 10/07/2025, procedura 2026_0182 in messa in mora; tabella di concordanza entro il 15 febbraio 2027, risposta alla Commissione nel termine indicato dalla lettera."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho letto la lettera di messa in mora della procedura 2026_0182 e non so se comporti un rischio di sanzione: da verificare. Non so quali regole del sistema siano cambiate oltre a quelle sulla lettura dei numeri. Le proiezioni della Banca d'Italia usano dati fino al 1° dicembre. I dati mensili di dicembre (prezzi, fiducia, rendimenti) e quelli di novembre sul lavoro non sono ancora usciti."
+  },
+  {
+   "tema": "Spread: il livello resta sopra la soglia e a fine dicembre risale",
+   "parere": "Confermo: è rientrata l'allerta, che misura la variazione di un mese, non il livello. Aggiungo un dato nuovo. Fino al 21 dicembre le chiusure di mercato erano tra 99 e 104 punti; il 22 e il 23 dicembre lo spread è salito a 105 e 106 punti e il BTP decennale al 4,32%, il valore più alto del mese tra quelli che ho trovato. Nello stesso giorno sono saliti anche Bund e titoli francesi: il movimento è in parte comune, come a ottobre. Sono dati di stampa di due sedute con scambi ridotti: non li leggo come tendenza. Tre conseguenze. La regola di rientro del Consiglio (media mensile ufficiale sotto 100 punti per due mesi consecutivi) non è soddisfatta e non può esserlo prima di febbraio 2027; se lo scarto tra serie ufficiale e chiusure di mercato visto a novembre (oltre dieci punti) si ripete, dicembre resta sopra 100 e il primo rientro possibile slitta a marzo. La soglia non va modificata prima della risposta al mandato M101, che scade il 10 gennaio. Nessuna variante sale per effetto del rientro dell'allerta. Dichiaro il mio limite: il mio punteggio di Brier è 0,179 su 5 previsioni, per una previsione sullo spread sbagliata di 0,4 punti; sulle soglie strette di questa serie la mia affidabilità è bassa.",
+   "evidenze": [
+    {
+     "fonte": "Eurostat, rendimenti decennali criterio di Maastricht (dati/serie/00c_rendimenti_decennali.csv, aggiornata il 23 dicembre 2026)",
+     "dato": "Italia 4,362% a settembre, 4,680% a ottobre, 4,497% a novembre 2026. Spread sul Bund: 88,9, 126,4, 120,4 punti base. Dicembre non ancora pubblicato."
+    },
+    {
+     "fonte": "Eurostat, irt_lt_mcby_m, consultato il 16 dicembre 2026 per il parere precedente (non riletto oggi)",
+     "dato": "Spread sul Bund, settembre → ottobre → novembre: Francia 96,7 → 147,4 → 151,7; Spagna 46,2 → 65,0 → 59,5. Divario Italia-Spagna: 42,7 → 61,4 → 60,9 punti."
+    },
+    {
+     "fonte": "Soldionline, 23 dicembre 2026, ore 18:37 (articolo letto il 25 dicembre; dato di stampa)",
+     "dato": "Spread in chiusura a 106,2 punti (104,7 in apertura); BTP decennale 4,32%, Bund 3,26%, titolo francese 4,7%. Chiusura del 22 dicembre: 105 punti (dalla sintesi di ricerca, articolo non letto)."
+    },
+    {
+     "fonte": "QuiFinanza e Soldionline, 7-21 dicembre 2026 (dati di stampa, dai miei pareri del 12 e 22 dicembre)",
+     "dato": "Spread a 99 punti il 7 dicembre, 100 il 10, 104 l'11, 101-102 tra il 14 e il 16, 100 il 18, 101 il 21; BTP tra 4,11% e 4,22%."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non conosco la causa del rialzo del 22-23 dicembre: l'articolo letto non la indica. Lo scarto tra serie ufficiale e quotazioni di stampa è stato osservato in un solo mese e non è spiegato. Non ho gli spread di dicembre di Spagna e Francia sulla serie ufficiale. Quanta parte del premio italiano dipenda dalle scelte di bilancio non è stimabile in modo affidabile: la letteratura è divisa tra chi dà più peso ai fondamentali e chi al clima dei mercati (De Grauwe e Ji 2013)."
+  },
+  {
+   "tema": "Inflazione: origine nelle bollette, discesa attesa nel 2027, che cosa indicizzare",
+   "parere": "Confermo la diagnosi del 12 dicembre: il divario con l'area dell'euro (5,6% contro 3,7%) viene quasi tutto dall'energia, e soprattutto da elettricità e gas delle case; l'inflazione di fondo è all'1,7% e le retribuzioni crescono meno dei prezzi. È uno shock di costo importato, non un eccesso di domanda: non c'è una spirale tra salari e prezzi, c'è una perdita di potere d'acquisto. Aggiorno l'orizzonte. Per dicembre il calcolo meccanico sull'indice dà un tasso annuo ancora intorno al 5,4-5,5%; la discesa comincia in primavera, quando escono dal confronto i rincari di aprile 2026. La media 2027 attesa è 2,8% secondo la Banca d'Italia, con uno scenario avverso al 3,7% e uno severo al 6,1% legati al gas. Indicazioni tecniche: i costi del programma per il 2027 si rivalutano sulla media annua attesa, con intervallo, mai sul 5,6% di un mese; per gli importi fissi come l'Assegno di inclusione conta la perdita già avvenuta sul livello dei prezzi, che non si recupera quando il tasso scende (mandato M116). Sconti generali sull'energia costano molto, vanno di più a chi consuma di più e sostengono i prezzi mentre la BCE alza i tassi; aiuti mirati e a termine colpiscono il punto giusto. Con il tetto di spesa netta all'1,9% e prezzi attesi al 2,8%, un fondo fermo in euro nel 2027 è una riduzione reale di quasi un punto: che cosa proteggere per primo è una scelta del Consiglio.",
+   "evidenze": [
+    {
+     "fonte": "ISTAT, Prezzi al consumo, dati definitivi di novembre 2026, 16 dicembre 2026 (letto per il parere del 12 dicembre; non riletto oggi)",
+     "dato": "IPCA +5,6% sull'anno; beni energetici +32,7%; inflazione di fondo +1,7% (da +2,0%); servizi +2,5%; alimentari, cura della casa e della persona +2,2%; inflazione acquisita per il 2026 +3,3%."
+    },
+    {
+     "fonte": "Eurostat, prc_hicp_minr e prc_hicp_iw, consultati il 16 dicembre 2026; elaborazione del macroeconomista (peso × variazione annua)",
+     "dato": "Novembre, Italia e area dell'euro: energia +32,4% e +18,1%, con pesi 10,9% e 9,0%. Contributi: energia 3,54 punti in Italia e 1,63 nell'area; alimentari 0,67 e 0,32; resto 1,36 e 1,73. A ottobre elettricità, gas e combustibili domestici spiegavano 1,47 punti su 1,59 di divario energetico."
+    },
+    {
+     "fonte": "Eurostat, indice IPCA Italia (dati/serie/02_hicp_it.csv, aggiornato il 24 dicembre 2026); elaborazione del macroeconomista",
+     "dato": "Indice 131,6 a novembre 2026 e 124,9 a dicembre 2025. A prezzi fermi il tasso annuo di dicembre è 5,4%; con la variazione media tra novembre e dicembre del 2024 e 2025 (+0,1%) è 5,5%. L'indice è salito da 126,3 a 128,4 tra marzo e aprile 2026."
+    },
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche, 18 dicembre 2026 (non rilette oggi); ISTAT, Il mercato del lavoro, III trimestre 2026, 11 dicembre 2026",
+     "dato": "IPCA 2,8% nel 2027 e 1,7% nel 2028; IPCA di fondo 2,0% e 2,2% nel 2026 e 2027; scarti sull'inflazione 2027: +0,9 punti nello scenario avverso, +3,3 in quello severo. Retribuzioni per unità di lavoro +2,5% sull'anno nel terzo trimestre 2026."
+    },
+    {
+     "fonte": "Raccomandazione del Consiglio UE del 21 gennaio 2025 (giuridico/quadro.md)",
+     "dato": "Crescita massima della spesa netta: 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho riverificato oggi i prezzi di gas e petrolio (l'11 dicembre il gas era a 76-78 euro per MWh, dato di stampa, sopra i 60 ipotizzati a ottobre dalla Banca d'Italia). Il calcolo su dicembre non incorpora variazioni dell'energia nel mese. La scomposizione dice dove sta il divario, non perché: tariffe, contratti al dettaglio e peso del gas nel prezzo elettrico non sono separati. La letteratura non è concorde sulla velocità con cui i costi dell'energia passano agli altri prezzi. Non esiste un deflatore unico dei servizi pubblici: l'erosione reale per servizio va stimata dalla Ragioneria."
+  },
+  {
+   "tema": "Lavoro e fiducia: due allerte fondate, ma da leggere con due fonti",
+   "parere": "Lavoro: nessun dato nuovo dal 12 dicembre (novembre esce il 7 gennaio 2027). Confermo la lettura: il tasso totale sale soprattutto perché più persone prima inattive cercano lavoro, mentre tra i 15 e i 24 anni gli occupati calano davvero (-51 mila in un anno). Il 21,8% riguarda i soli giovani attivi: sul totale della fascia i disoccupati sono circa 4,6 su 100. Il confronto europeo conferma un peggioramento italiano: in un anno +2,7 punti contro +0,5 nell'area dell'euro. Le varianti piene su ITS e competenze agiscono in anni, non sul 2027: resta coerente usare piloti a termine e valutati. Fiducia: segnalo una divergenza tra fonti che il 12 dicembre non avevo visto. Il saldo della Commissione europea usato dal cruscotto scende a novembre (-24,9 da -23,2); l'indice ISTAT dello stesso mese sale (91,3 da 90,3), in tutte le componenti. Sul mese quindi le due fonti dicono cose opposte ed entrambe le variazioni sono piccole; l'allerta poggia sul calo a dodici mesi del saldo europeo (-8,3 punti), che è ampio. La fiducia delle imprese ISTAT invece cala (93,9 da 96,5). Per il Consiglio: l'allerta resta un segnale di rischio sui consumi, coerente con la previsione di consumi a +0,3% nel 2027 e con il rinvio al 2028 delle coperture che alzano i prezzi al consumo, ma il dato di un mese non va usato come prova di un peggioramento in corso.",
+   "evidenze": [
+    {
+     "fonte": "ISTAT, Occupati e disoccupati, ottobre 2026 (dati provvisori), 2 dicembre 2026 (letto per il parere del 12 dicembre; non riletto oggi)",
+     "dato": "Su ottobre 2025: occupati +152 mila, disoccupati +207 mila, inattivi 15-64 anni -400 mila. 15-24 anni: 975 mila occupati (-51 mila sull'anno) e 272 mila disoccupati (+29 mila); incidenza dei disoccupati sulla popolazione 4,6%."
+    },
+    {
+     "fonte": "Eurostat, disoccupazione mensile (dati/serie/00c_disoccupazione_mensile.csv); elaborazione del macroeconomista",
+     "dato": "Under 25 in Italia: 19,1% a ottobre 2025, 21,0% a settembre e 21,8% a ottobre 2026; area dell'euro 15,2% → 15,7% in un anno. Totale Italia: 5,7% a ottobre 2025, 6,5% a ottobre 2026."
+    },
+    {
+     "fonte": "Commissione europea, indagine presso i consumatori (dati/serie/00c_fiducia_consumatori.csv, aggiornata il 23 dicembre 2026)",
+     "dato": "Italia: -16,6 a novembre 2025, -23,2 a ottobre e -24,9 a novembre 2026; minimo della serie dal 2021: -27,8. Area dell'euro: -17,9 a ottobre e -16,9 a novembre 2026."
+    },
+    {
+     "fonte": "ISTAT, Fiducia dei consumatori e delle imprese, novembre 2026, comunicato del 30 novembre 2026 (letto il 25 dicembre)",
+     "dato": "Clima di fiducia dei consumatori da 90,3 a 91,3; clima economico da 82,9 a 83,6, personale da 93,0 a 94,2, corrente da 88,7 a 89,5, futuro da 92,3 a 93,7. Indice composito delle imprese da 96,5 a 93,9. Prossima diffusione: 30 dicembre 2026."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho il valore dell'indice ISTAT di novembre 2025: se anche la fonte nazionale mostri un calo sull'anno è da verificare. Le due indagini usano domande e ponderazioni diverse e non so quale preveda meglio i consumi. I dati sul lavoro di ottobre sono provvisori e le variazioni degli aggregati non sono flussi individuali. Non so perché più persone cerchino lavoro, né quanto pesi la fine del PNRR sull'occupazione giovanile."
+  },
+  {
+   "tema": "Debito, interessi e intonazione di bilancio nel 2027",
+   "parere": "Confermo: nessuna variante a debito e nessuna stretta oltre il percorso concordato. Il 2027 è l'anno più debole del triennio per i consumi, la politica monetaria già stringe e una correzione aggiuntiva non agirebbe sulla causa dell'inflazione. Sugli interessi: se la media di novembre restasse, i 31,5 punti di spread sopra settembre costerebbero circa 1,1 miliardi il primo anno, 2,3 il secondo e 4,0 il terzo. Le ipotesi tecniche della Banca d'Italia di dicembre sono più basse di quelle di ottobre (4,4% contro 4,8% nel 2027) ma in salita anno dopo anno, e il BTP al 4,32% del 23 dicembre è già vicino a quel livello: un eventuale risparmio da tassi non è una copertura, perché non è deciso per legge e può invertirsi. Il costo medio del debito nel 2027 è circa uguale alla crescita nominale attesa (intorno al 3%), quindi il rapporto debito/PIL scende solo con l'avanzo primario. Confermo il margine prudenziale sugli interessi del mandato M056, calcolato sul rendimento e non sullo spread; la sua dimensione è una scelta del Consiglio. Il programma ha margine zero sulle risorse generali (spesa 13,94 miliardi, gettito minimo 13,94) e una parte delle coperture è ancora da certificare (mandati M011, M012, M055): per questo ogni spesa permanente nuova va compensata nello stesso atto e nello stesso anno.",
+   "evidenze": [
+    {
+     "fonte": "Banca d'Italia, audizione sul Documento programmatico di finanza pubblica, 12 ottobre 2026, tramite Teleborsa; elaborazione del macroeconomista sul PIL di dati/serie/00b_quadro_programmatico.csv",
+     "dato": "Un aumento di 100 punti base della curva costa 0,15 punti di PIL il primo anno, 0,3 il secondo, 0,5 il terzo. PIL nominale 2.400,6 miliardi nel 2027, 2.472,6 nel 2028, 2.536,9 nel 2029. Applicato a 31,5 punti: 1,1, 2,3 e 4,0 miliardi."
+    },
+    {
+     "fonte": "Cruscotto GovernAI (contesto.json, fonte Eurostat) e dati/serie/00c_debito_trimestrale.csv",
+     "dato": "Debito 137,6% del PIL nel secondo trimestre 2025 e 139,9% nel secondo trimestre 2026 (provvisorio); 136,7% nel 2025; interessi 3,8% del PIL e saldo -3,1% nel 2025."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, sezioni 2 e 3 (motore di GovernAI)",
+     "dato": "Risorse generali: spesa 13,94 miliardi, gettito minimo delle coperture 13,94. Fondo RIALLOCAZIONE: spesa 5,93 contro capienza 3,42; RIORDINO_BONUS: 1,09 contro 0,31."
+    },
+    {
+     "fonte": "Finanza e Fisco e Dire, 22-23 dicembre 2026 (dati di stampa, dalla ricerca del 25 dicembre; articoli non letti per intero)",
+     "dato": "La Camera ha approvato il 22 dicembre il disegno di legge di bilancio 2027-2029 con 210 voti a favore e 139 contrari; il testo è al Senato (A.S. 2132). Approvazione definitiva: da verificare."
+    },
+    {
+     "fonte": "FMI, Blanchard e Leigh, «Growth Forecast Errors and Fiscal Multipliers», Working Paper 13/1, 2013",
+     "dato": "Nelle correzioni europee dei primi anni della crisi gli effetti sul PIL sono stati maggiori di quelli ipotizzati nelle previsioni."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non conosco i rendimenti usati dal MEF nel quadro programmatico né il testo finale della legge di bilancio 2027. La stima degli interessi vale per uno spostamento di tutta la curva che dura tre anni; l'effetto reale dipende dalle emissioni del 2027. Il debito del terzo trimestre in rapporto al PIL non è ancora nella serie. La letteratura è divisa sull'ampiezza dei moltiplicatori in fase di stagnazione (Auerbach e Gorodnichenko 2012 li trovano più alti, Ramey e Zubairy 2018 no) e su quanto una correzione credibile riduca i rendimenti in un Paese ad alto debito."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "03-P6",
+   "giudizio": "favorevole",
+   "motivo": "Confermo per la variante ZERO in vigore. Il divario di inflazione sta nelle bollette di casa: aiuti mirati ai clienti vulnerabili, definiti in anticipo, colpiscono il punto giusto e costano meno di sconti generali, che sosterrebbero i prezzi mentre la BCE alza i tassi. Il risparmio effettivo per famiglia va misurato dall'ARERA (mandato M051).",
+   "condizione": ""
+  },
+  {
+   "proposta": "03-P2",
+   "giudizio": "condizionato",
+   "motivo": "Confermo. Elettricità e gas domestici spiegano quasi tutto il divario energetico con l'area dell'euro; i contratti per differenza possono ridurre la dipendenza del prezzo elettrico dal gas, ma nel medio periodo.",
+   "condizione": "Non contare effetti sull'inflazione del 2027; chiarire con ISTAT la classificazione contabile prima dell'avvio (mandato M071)."
+  },
+  {
+   "proposta": "01-P5",
+   "giudizio": "condizionato",
+   "motivo": "Confermo per la variante ESSENZIALE in vigore. Protegge le PMI dalla volatilità dell'energia, ma contratti lunghi firmati in una fase di prezzi alti possono fissare un costo elevato per anni, e la garanzia pubblica è una passività potenziale.",
+   "condizione": "Prezzo dei contratti confrontato con le quotazioni a termine e non con il prezzo del giorno, tetto di esposizione in legge e accantonamento prudente."
+  },
+  {
+   "proposta": "03-P1",
+   "giudizio": "condizionato",
+   "motivo": "Confermo per la variante ESSENZIALE in vigore. La restituzione sostiene i redditi bassi, ma il secondo blocco alza i prezzi di gasolio e gas. Con l'inflazione attesa al 2,8% nel 2027 e uno scenario avverso al 3,7%, anticiparlo aggraverebbe lo shock; il calendario in due scaglioni dal 2028 è coerente con la discesa attesa.",
+   "condizione": "Mantenere le date e lo slittamento del mandato M108 e pagare il bonus solo su gettito accertato, prima dei rincari a carico delle famiglie."
+  },
+  {
+   "proposta": "02-C4",
+   "giudizio": "favorevole",
+   "motivo": "Confermo per la sola variante PILOTA in vigore. Il sostegno ai redditi più bassi ha in genere l'effetto più alto sui consumi per euro speso e a questa scala non muove i prezzi. Gli importi in termini reali con tetto in euro invariato (mandato M116) evitano un'indicizzazione automatica senza copertura. Le varianti più ampie sarebbero spesa permanente senza copertura certificata.",
+   "condizione": ""
+  },
+  {
+   "proposta": "02-C10",
+   "giudizio": "condizionato",
+   "motivo": "Confermo per la variante PILOTA in vigore. Tra i 15 e i 24 anni l'occupazione cala: un pilota a termine sul primo lavoro è coerente con il dato. La sua scala non può muovere il tasso nazionale e con domanda debole cresce il rischio di finanziare assunzioni che si farebbero comunque.",
+   "condizione": "Avvio solo con gruppo di confronto sorteggiato, effetto minimo rilevabile dichiarato e data di fine in legge (mandato M115)."
+  },
+  {
+   "proposta": "07-C5",
+   "giudizio": "contrario",
+   "motivo": "Il giudizio riguarda le varianti PIENA ed ESSENZIALE, oggi non adottate ed escluse dalle linee rosse: spesa permanente a debito con debito al 139,9% del PIL, allerta sul debito attiva e rendimenti ipotizzati in salita dal 4,4% al 4,8% nel 2027-2029. La clausola nazionale sospende il giudizio europeo sulla deviazione, non il costo di finanziarla. La letteratura sui moltiplicatori della spesa militare è divisa; la scelta tra sicurezza e sostenibilità è politica.",
+   "condizione": ""
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.88
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.9,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-11",
+   "probabilita": 0.82
+  }
+ ]
+}

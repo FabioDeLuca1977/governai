@@ -1,0 +1,219 @@
+{
+ "esperto": "giurista",
+ "sintesi": "Risposta alla domanda. I due motivi del riesame non cambiano alcun vincolo giuridico e nessuna misura in vigore merita «illegittimità probabile». Primo motivo: la direttiva (UE) 2023/2864 sul punto di accesso unico europeo non è un obbligo scoperto. La attuano due decreti legislativi già in Gazzetta (28/2026 e 184/2026), il registro conta due misure notificate e il Consiglio ha già aperto il 22 dicembre il mandato M136: l'atto dovuto è la risposta alla messa in mora con la prova che il recepimento è completo, senza spesa e senza un mandato nuovo. Secondo motivo: dalla seduta del 12 dicembre la catena di integrità registra come regola cambiata un solo file, il modulo che produce le pagine dell'osservatorio europeo; regolamento, Carta, ruoli e quadro giuridico sono gli stessi. Rispetto al mio parere del 12 dicembre aggiorno i fatti. La legge di bilancio 2027 è stata approvata dalla Camera il 22 dicembre ma al 25 dicembre non è legge; il decreto di proroga dei termini non risulta in Gazzetta e la proroga dell'inversione contabile IVA non è riscontrata; la direttiva sulla confisca risulta ancora senza misure notificate. Correggo inoltre un punto di metodo: la sentenza 197/2026 sul paesaggio, che il 12 dicembre ho usato come letta, non è nell'elenco delle pronunce verificate del progetto e va trattata come «da verificare» fino al controllo del mandato M133. Tra la priorità ai giovani chiesta dall'allerta e la prudenza sui conti la scelta resta di valori e spetta al Consiglio.",
+ "pareri": [
+  {
+   "tema": "Motivi del riesame: la direttiva (UE) 2023/2864 è già attuata; le regole giuridiche non sono cambiate",
+   "parere": "Primo motivo. Il registro europeo segnala la direttiva come obbligo «nuovo» e «critico» perché ha un termine scaduto (10 luglio 2025) e una procedura d'infrazione aperta (2026_0182, messa in mora). Per questa seduta è nuovo solo nel senso che il 12 dicembre non era nell'elenco; nel merito il Consiglio lo tratta dall'8 novembre e il 22 dicembre ha affidato all'area 01 il mandato M136 e all'area 09 il mandato M137. Gli atti italiani sono due e si sommano: il d.lgs. 28/2026 e il d.lgs. 184/2026. Ne derivano quattro conseguenze. (1) Non serve una misura nuova né una spesa: l'atto dovuto è la risposta alla messa in mora nel termine fissato dalla lettera della Commissione, con la tabella di concordanza articolo per articolo su entrambi i decreti. (2) La regola 12 del regolamento è già rispettata dai mandati aperti: un altro mandato sarebbe un doppione. Il Consiglio può limitarsi a confermarli. (3) Se la tabella mostra lacune, si colmano con un decreto correttivo, se la delega lo consente, o con la legge di delegazione europea; non dentro 09-C1, che è un pilota di trasparenza e non un atto di recepimento. (4) L'effetto sui conti è solo eventuale: se la procedura arrivasse alla Corte di giustizia per mancata comunicazione delle misure, la Commissione potrebbe chiedere sanzioni pecuniarie già con il primo ricorso. Oggi la procedura è alla prima fase e le misure risultano notificate: il rischio è basso e si riduce rispondendo nei termini. Segnalo un difetto del registro, non del diritto: è almeno la sesta volta che un obbligo «critico» arriva in seduta come scoperto e risulta attuato da un decreto in Gazzetta. Secondo motivo. Tra la registrazione della seduta del 12 dicembre e oggi la catena indica un solo file di regole cambiato, europa/uscite.py, il 20 dicembre. Non sono cambiati il regolamento del Consiglio, la Carta, i ruoli, la rubrica né il motore: questo parere aggiorna i fatti, non il diritto.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, europa/scadenze.csv (aggiornato al 24/12/2026), riga 32023L2864; europa/infrazioni.csv, riga 2026_0182",
+     "dato": "Termine di recepimento 10/7/2025 (annotato sull'art. 17, par. 2); altro termine 10/1/2026 (art. 17, par. 1); misure italiane notificate: 2, ultima il 20/10/2026; procedura 2026_0182 per mancato recepimento, messa in mora ex art. 258 TFUE, rilevata l'8/11/2026; aree 01 e 09; proposta collegata 09-C1."
+    },
+    {
+     "fonte": "Gazzetta Ufficiale, Serie generale n. 53 del 5/3/2026 (d.lgs. 9 febbraio 2026, n. 28) e n. 240 del 15/10/2026 (d.lgs. 25 settembre 2026, n. 184); estremi riscontrati il 23/12/2026 per il mio parere nella seduta 2026-12-22 sulle idee degli altri programmi",
+     "dato": "Il d.lgs. 28/2026 recepisce le direttive (UE) 2023/2864 e 2024/790, in vigore dal 6/3/2026; il d.lgs. 184/2026 è intitolato al recepimento della direttiva (UE) 2023/2864 e all'adeguamento ai regolamenti (UE) 2023/2859 e 2023/2869, in vigore dal 30/10/2026."
+    },
+    {
+     "fonte": "Ordine del giorno di questa seduta, mandati M136 (area 01) e M137 (area 09), aperti il 22/12/2026",
+     "dato": "M136: lettura della messa in mora e riferimento al Consiglio entro il 10/1/2027, risposta nel termine della Commissione, tabella di concordanza su entrambi i decreti entro il 15/2/2027, lacune colmate «mai dentro 09-C1». M137: parte tecnica su formati e trasmissione dei dati entro il 31/1/2027."
+    },
+    {
+     "fonte": "GovernAI, integrita/catena.jsonl, eventi successivi alla seduta 2026-12-12-riesame-2026-12-07-riesame-2026-11-08 (evento n. 237 del 16/12/2026), campo «regole_cambiate»",
+     "dato": "Un solo evento con regole cambiate: n. 258 del 20/12/2026, file europa/uscite.py. Nessuna modifica registrata a governo/regolamento.md, 01_carta_valori.md, ruoli, rubrica o motore."
+    },
+    {
+     "fonte": "TFUE, artt. 258 e 260, par. 3",
+     "dato": "Per la mancata comunicazione delle misure di attuazione di una direttiva legislativa la Commissione può chiedere alla Corte una somma forfettaria o una penalità già con il ricorso per inadempimento."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Dei due decreti ho riscontrato titolo, estremi e data di entrata in vigore, non gli articoli: non so se il recepimento è completo né se la delega consente un decreto correttivo. Non ho letto la lettera di messa in mora: non ne conosco la data né il termine di risposta. Che le due misure notificate siano proprio questi decreti è una deduzione dalle date. Anche oggi (25/12/2026) il testo della direttiva su EUR-Lex non era consultabile: il contenuto dei due termini dell'art. 17 e le date di applicazione per fasi restano da verificare sul testo. Della modifica al modulo europeo conosco il nome del file, non il contenuto."
+  },
+  {
+   "tema": "Legge di bilancio e scadenze del 31 dicembre: che cosa risulta al 25 dicembre",
+   "parere": "Il 12 dicembre scrivevo che la manovra non era ancora approvata. Oggi la Camera l'ha votata (22 dicembre) e il testo è al Senato come atto n. 2132; l'approvazione definitiva non risulta. Conseguenze giuridiche. (1) Finché la legge non è pubblicata, per il 2027 non esiste alcuna riduzione di spesa o entrata «già scritta» su cui appoggiare le misure: le verifiche dei mandati M111, M124, M138 e M139 si fanno sul testo in Gazzetta. Se il Senato non approvasse entro il 31 dicembre servirebbe l'esercizio provvisorio, per legge e per non più di quattro mesi; il calendario riferito dalla stampa lo rende poco probabile. (2) Inversione contabile IVA (01-P3, mandato M100). Il decreto di proroga dei termini risulta approvato dal Consiglio dei ministri ma non pubblicato; la proroga era nella bozza del 18 dicembre e non compare nel comunicato secondo la stampa di settore. In diritto conta solo il testo in Gazzetta: finché manca, il testo di riserva del mandato M100 resta dovuto. Se la norma non arriva entro il 31 dicembre, dal 1° gennaio nei settori interessati l'IVA torna dovuta da chi vende; una norma successiva può ripristinare la regola solo per il futuro e deve far salvi i comportamenti tenuti in buona fede. (3) Confisca (07-C4, mandato M096). Il registro riporta ancora zero misure notificate per la direttiva (UE) 2024/1260, a oltre un mese dal termine del 23 novembre, benché il d.lgs. 186/2026 risulti in vigore. La mancata comunicazione è una violazione autonoma; la notifica è un atto amministrativo senza costi. Resta la consegna più semplice e più esposta. (4) Ufficio per il processo e trasporto locale (mandati M139 e M138). Se proroga dei 1.350 contratti e norma di continuità non sono nella legge di bilancio né nel decreto, restano un decreto-legge a gennaio oppure un emendamento in conversione, ammesso solo se omogeneo all'oggetto del decreto e con copertura propria. La proroga di contratti a termine deve indicare la ragione oggettiva e rispettare il limite di durata; un riparto nuovo delle risorse del trasporto locale richiederebbe l'intesa con le Regioni. (5) Regimi di aiuto in scadenza (M110) e avvisi (M099; M123 entro il 30 dicembre): nel registro dei mandati nessuna delle consegne di fine anno risulta chiusa. Con 84 mandati aperti non ne servono di nuovi: serve chiudere questi.",
+   "evidenze": [
+    {
+     "fonte": "Finanza e Fisco, «Legge di Bilancio 2027. Via libera della Camera, il testo passa al Senato», e agenzia Dire del 22/12/2026 (fonti di stampa, da ricerca del 25/12/2026)",
+     "dato": "La Camera ha approvato il disegno di legge di bilancio 2027 il 22/12/2026 con 210 voti favorevoli e 139 contrari; il testo è al Senato come A.S. n. 2132. Nessuna fonte trovata conferma l'approvazione definitiva."
+    },
+    {
+     "fonte": "PMI.it, articolo sul decreto di proroga dei termini (esito di ricerca del 25/12/2026; pagina non consultabile direttamente) e Certifico.com, bozza del 18/12/2026 (fonte secondaria già citata nei pareri del 22/12)",
+     "dato": "Decreto approvato dal Consiglio dei ministri, al 23/12/2026 non pubblicato in Gazzetta; l'inversione contabile IVA non compare nel comunicato. Nella bozza del 18/12 la proroga era all'art. 3, fino al 31/12/2027."
+    },
+    {
+     "fonte": "GovernAI, europa/scadenze.csv (24/12/2026), riga 32024L1260",
+     "dato": "Termine 23/11/2026; stato «termine scaduto, nessuna misura italiana notificata»; misure notificate: 0; nessuna procedura d'infrazione indicata."
+    },
+    {
+     "fonte": "GovernAI, governo/mandati.csv (letto il 25/12/2026)",
+     "dato": "84 mandati aperti e 55 chiusi. Aperti con scadenza 31/12/2026: M096, M099, M100, M110. Scadenze successive più vicine: M139 (8/1/2027), M101 (10/1/2027), M113 e M133 (15/1/2027)."
+    },
+    {
+     "fonte": "Costituzione, artt. 77 e 81, terzo e quinto comma; L. 196/2009, art. 17; Corte costituzionale, sentenze 22/2012, 26/2013 e 370/2003 (verificate nel progetto)",
+     "dato": "Copertura per ogni legge di spesa, anno per anno; esercizio provvisorio solo per legge e per non più di quattro mesi; norme aggiunte in conversione omogenee all'oggetto del decreto; criteri di riparto di fondi statali in materie regionali con il coinvolgimento delle Regioni."
+    },
+    {
+     "fonte": "L. 212/2000, artt. 3 e 10",
+     "dato": "Le norme tributarie non hanno effetto retroattivo; non sono dovute sanzioni a chi si è conformato in buona fede a una disciplina incerta."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto il testo approvato dalla Camera né quello del decreto di proroga: i fatti di calendario vengono da stampa e siti di settore e possono essere superati in poche ore. L'assenza di un tema nei resoconti non prova che manchi nel testo. Non so se il d.lgs. 186/2026 sia stato notificato dopo l'ultimo aggiornamento del registro. Non ho letto la direttiva (UE) 2026/2653 e non conosco la data fino a cui consente la proroga dell'inversione contabile. La data di scadenza dei 1.350 contratti sul testo del DL 168/2026 e il limite di durata applicabile sono da verificare (mandato M139)."
+  },
+  {
+   "tema": "Aiuti di Stato: nuovo regolamento di esenzione adottato, ma numero e testo non riscontrati sulla Gazzetta dell'Unione",
+   "parere": "Confermo la sostanza del parere del 12 dicembre e ne abbasso la certezza da alta a media, perché in nove giorni non sono riuscito a riscontrare l'atto sulla Gazzetta ufficiale dell'Unione. Che cosa regge. La Commissione ha comunicato l'adozione del nuovo regolamento generale di esenzione il 16 dicembre, con applicazione dal 1° gennaio 2027 al posto del Reg. (UE) 651/2014. Secondo la nota dei servizi della Commissione sulle disposizioni transitorie, i regimi già esentati restano coperti fino al 30 giugno 2027 come regola generale e fino al 31 dicembre 2027 per i regimi fiscali e gli aiuti regionali. Quattro regole pratiche per il programma. (1) I regimi nuovi (02-C10, quota settoriale di 03-P1, parte alle imprese di 05-C2, garanzia di 01-P5) possono indicare la base nel regolamento nuovo solo dopo la lettura dell'articolo pertinente; fino ad allora la base sicura è il «de minimis». (2) Un regolamento europeo non proroga le leggi italiane: i regimi comunicati con durata fino al 31 dicembre 2026 hanno bisogno di una norma nazionale e di una comunicazione alla Commissione. È l'oggetto del mandato M110 e la legge di bilancio è l'ultimo veicolo ordinario. (3) Nella tabella M035 di 01-P2 il limite europeo va scritto sulle due date transitorie, distinte per tipo di regime, e tenuto separato dalla data di cessazione scelta dal Consiglio, come già deciso. (4) La compatibilità con gli aiuti di Stato è una condizione di legittimità della spesa, non una copertura. Gli aiuti che non rientrano in un'esenzione vanno notificati e non si pagano prima della decisione della Commissione.",
+   "evidenze": [
+    {
+     "fonte": "Commissione europea, DG Concorrenza, pagina sulla revisione del regolamento generale di esenzione e «Note on transitional provisions» (lette il 16/12/2026 per il parere del 12 dicembre; non rilette oggi)",
+     "dato": "Adozione il 16/12/2026, applicazione dal 1/1/2027. Regimi esentati dal Reg. 651/2014 attuabili fino al 30/6/2027; regimi fiscali e aiuti regionali fino al 31/12/2027. La nota dichiara di non essere vincolante; la durata del regime la decide lo Stato e non si estende da sola."
+    },
+    {
+     "fonte": "Eutekne, «Approvato il nuovo regolamento GBER per gli aiuti di Stato», 19/12/2026 (fonte secondaria, unica su numero e durata)",
+     "dato": "Numero indicato: 2026/2814; validità fino al 2034. Entrambi i dati: da verificare sulla Gazzetta ufficiale dell'Unione."
+    },
+    {
+     "fonte": "TFUE, art. 108, par. 3; Reg. (UE) 2023/2831",
+     "dato": "Obbligo di notifica e divieto di dare esecuzione all'aiuto prima della decisione della Commissione; «de minimis» fino a 300.000 euro in tre anni per impresa unica."
+    },
+    {
+     "fonte": "Ordine del giorno di questa seduta, mandati M110, M035 e M051",
+     "dato": "M110: elenco dei regimi italiani fondati sul Reg. 651/2014 che finiscono il 31/12/2026 e riscontro delle date transitorie, entro il 31/12/2026. M051: base giuridica verificata per la quota settoriale di 03-P1 entro il 31/1/2027."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto il testo del nuovo regolamento e non ne ho riscontrato numero, pubblicazione e data di entrata in vigore su fonte ufficiale. Non so quali categorie copra, con quali soglie, né la definizione di lavoratore svantaggiato che serve a 02-C10. Le date transitorie vengono da una nota informale dei servizi, non dagli articoli. Non so quali regimi italiani scadano il 31 dicembre né se la legge di bilancio li proroghi: l'elenco del mandato M110 non risulta consegnato."
+  },
+  {
+   "tema": "Paesaggio e rinnovabili (03-P2): decisione corretta, scheda ancora vecchia, sentenza 197/2026 da riscontrare",
+   "parere": "Devo allineare due miei pareri. Il 12 dicembre, in questa catena di sedute, ho ritirato la condizione più rigida su 03-P2 richiamando la sentenza 197/2026 della Corte costituzionale come letta sul sito della Corte. Il 23 dicembre, in un'altra seduta, ho rilevato che quella sentenza e l'art. 11-quater del d.lgs. 190/2024 non sono nell'elenco delle pronunce verificate del progetto. La regola più prudente è la seconda: finché il controllo del mandato M133 (15 gennaio 2027) non è consegnato, il contenuto che ho attribuito alla sentenza vale come «da verificare» e non va citato nella scheda pubblica. Questo non riapre la decisione. Il testo dell'art. 4, comma 2, adottato dal Consiglio il 21 dicembre regge anche senza quella sentenza, perché non introduce regole nuove sul paesaggio: fissa termini perentori, rinvia al parere paesaggistico obbligatorio e non vincolante «nei soli casi previsti dalla norma vigente», esclude beni tutelati, fasce di rispetto e siti UNESCO e prevede il potere sostitutivo dello Stato solo previa diffida. Fuori dai casi già previsti dalla legge resta l'autorizzazione paesaggistica ordinaria. Il problema aperto è un altro: la scheda pubblica, riletta oggi, contiene ancora il silenzio-assenso sugli atti paesaggistici, nella sintesi e all'art. 4, e non ha l'avviso in testa chiesto dal mandato M099, che scade il 31 dicembre. Chi legge oggi il programma trova una norma che il Consiglio ha scartato per contrasto con l'art. 9 della Costituzione.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, programma/schede/03_ambiente.md, scheda 03-P2 (letta il 25/12/2026)",
+     "dato": "Sintesi: «silenzio-assenso effettivo». Art. 4, comma 2: nelle aree idonee il silenzio «equivale ad assenso, anche per gli atti di assenso paesaggistico». Nessun avviso in testa alla scheda."
+    },
+    {
+     "fonte": "Ordine del giorno di questa seduta, mandato M133 (area 03, scadenza 15/1/2027)",
+     "dato": "Il testo dell'art. 4, comma 2, senza silenzio-assenso sugli atti paesaggistici è stato adottato in seduta; restano il controllo sul testo dell'art. 11-quater del d.lgs. 190/2024 e della sentenza 197/2026 e la pubblicazione della scheda riscritta."
+    },
+    {
+     "fonte": "GovernAI, costituzione/giurisprudenza_verificata.json (cercato il 25/12/2026)",
+     "dato": "L'elenco delle pronunce verificate non contiene la sentenza 197/2026."
+    },
+    {
+     "fonte": "Mio parere del 12/12/2026 in questa catena di sedute, tema «Paesaggio e rinnovabili»",
+     "dato": "Riferiva: questioni sull'art. 11-quater non fondate; parere «obbligatorio e non vincolante» per gli interventi degli allegati A e B in aree idonee; illegittimi l'art. 11-bis, comma 3, in parte, e l'art. 11-quinquies. Contenuto non registrato tra le verifiche del progetto: da verificare."
+    },
+    {
+     "fonte": "giuridico/quadro.md, sezione Diritti; L. 131/2003, art. 8",
+     "dato": "Paesaggio (art. 9 Cost.): niente silenzio-assenso. Poteri sostitutivi: diffida e procedura dell'art. 8."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Oggi non ho riletto la sentenza 197/2026 né il testo vigente del d.lgs. 190/2024 su Normattiva: non posso confermare né smentire il contenuto riferito il 12 dicembre. Non ho una sentenza verificata specifica sul silenzio-assenso paesaggistico: il contrasto con l'art. 9 viene dal quadro giuridico del programma. Non so quale disciplina si applichi al parere paesaggistico nell'autorizzazione unica dei grandi impianti."
+  },
+  {
+   "tema": "Spread, livelli essenziali e giovani: conferme",
+   "parere": "Confermo senza modifiche i punti del 12 dicembre; i dati del cruscotto sono gli stessi di allora. Spread. Non è un parametro di legge: il suo calo non è una copertura ai sensi dell'art. 81 e non crea spazio sul tetto europeo, perché gli interessi sono fuori dalla spesa netta. La regola di rientro del Consiglio (sotto 100 punti per due mesi consecutivi nella serie ufficiale) non è soddisfatta; è un autovincolo politico legittimo come condizione in più per avviare spese nuove, non può sospendere prestazioni che attuano livelli essenziali o diritti già maturati. Margine europeo. Nel 2027 la conformità regge solo grazie alla clausola nazionale e il saldo dopo tutta la flessibilità è zero: ogni euro di spesa permanente nuova va compensato nello stesso anno da un'entrata decisa per legge o da un taglio effettivo. Metodo del riesame. Le decisioni in vigore sono le 86 del verbale del 22 dicembre sui conti, non quelle del 12 dicembre di questa catena: il testo di oggi deve confermare le decisioni in vigore e indicare una per una le modifiche, per non riportare in vita varianti già cambiate. Le varianti del motore non vanno adottate in blocco: nel programma calcolato i fondi RIALLOCAZIONE e RIORDINO_BONUS risultano spesi oltre la capienza, e una copertura incapiente non rispetta l'art. 81. Giovani. L'allerta chiede le varianti piene di ITS, competenze e dispersione. Il diritto indica un ordine, non una cifra: prima le borse alle persone idonee, che hanno base nell'art. 34 della Costituzione; poi la spesa a termine, che può passare dal Fondo sociale europeo plus con l'intesa delle Regioni ed è fuori dalla spesa netta; la spesa permanente solo con copertura nello stesso atto. Quanto rischio di copertura accettare per agire prima è una scelta di valori.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json di questa seduta, indicatori",
+     "dato": "Spread 120,4 punti base a novembre 2026 (-6,0 sul mese, +40,2 sull'anno); rendimento decennale 4,497%; debito 139,9% del PIL nel secondo trimestre 2026 (dato provvisorio); disoccupazione sotto i 25 anni 21,8% a ottobre 2026 (+2,7 sull'anno)."
+    },
+    {
+     "fonte": "Commissione europea, parere C(2026) 9508 del 24/11/2026 sul documento programmatico di bilancio (letto per il parere del 12/12/2026)",
+     "dato": "Spesa netta 2027 +3,3% contro un massimo dell'1,9%; deviazione pari allo 0,6% del PIL coperta dalla flessibilità per difesa ed energia; saldo cumulato 0,0%."
+    },
+    {
+     "fonte": "Ordine del giorno di questa seduta, sezioni «Decisioni in vigore» e «Fondi contesi»",
+     "dato": "86 misure in vigore dal verbale 2026-12-22 sui conti in ordine. Programma del motore: RIALLOCAZIONE spesa 5,93 mld contro capienza 3,42; RIORDINO_BONUS 1,09 contro 0,31; risorse generali 13,94 pari al gettito minimo 13,94."
+    },
+    {
+     "fonte": "Costituzione, artt. 34 e 81; Corte costituzionale, sentenze 275/2016, 169/2017, 62/2020 e 195/2024 (verificate nel progetto)",
+     "dato": "275/2016: è la garanzia dei diritti incomprimibili a incidere sul bilancio e non il contrario. 169/2017 e 62/2020: la spesa per i livelli essenziali di assistenza è costituzionalmente necessaria. 195/2024: illegittimo recuperare risorse destinate a sanità e diritti sociali."
+    },
+    {
+     "fonte": "Reg. (UE) 2024/1263, art. 2; giuridico/quadro.md",
+     "dato": "Programmi UE e cofinanziamento nazionale esclusi dalla spesa netta; tetti di crescita 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029; spesa di coesione 2021-2027 fino al 31/12/2029."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Il dato dello spread di dicembre nella serie ufficiale non è disponibile e non è chiarito se il titolo di riferimento della serie sia cambiato (mandato M101). Non esiste una sentenza su una clausola di spesa legata allo spread: il limite che indico è una deduzione dalla sentenza 275/2016. Le risorse del Fondo sociale europeo plus ancora riprogrammabili non sono note (mandato M067). Nessuna copertura risulta certificata dalla Ragioneria. Il parere della Commissione è costruito sul progetto di ottobre e non tiene conto degli emendamenti."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "09-C1",
+   "giudizio": "condizionato",
+   "motivo": "La misura è conforme e non è lo strumento per l'obbligo che ha motivato il riesame: la direttiva (UE) 2023/2864 è già attuata dai d.lgs. 28/2026 e 184/2026. Un secondo recepimento dentro il pilota creerebbe due discipline dello stesso obbligo.",
+   "condizione": "Nessun articolo di 09-C1 dichiara effetti di attuazione della direttiva (verifica del mandato M137); risposta alla messa in mora 2026_0182 nel termine della lettera della Commissione (M136); eventuali lacune colmate con decreto correttivo o legge di delegazione europea; accesso dei valutatori ai dati con base di legge."
+  },
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "L'inversione contabile IVA scade il 31/12/2026. Il decreto di proroga dei termini risulta approvato ma non pubblicato e la proroga, presente nella bozza, non è riscontrata. Senza norma in Gazzetta, dal 1° gennaio cambia il debitore d'imposta nei settori interessati.",
+   "condizione": "Riscontro sul testo in Gazzetta che la proroga copra la disposizione applicabile dal 1° gennaio e stia nel limite della direttiva (UE) 2026/2653, da leggere; solo se manca, deposito del testo di riserva del mandato M100, con effetto per il futuro e salvezza dei comportamenti in buona fede; nessun gettito contato come copertura."
+  },
+  {
+   "proposta": "07-C4",
+   "giudizio": "condizionato",
+   "motivo": "Confermo: la misura è organizzazione e spesa, non recepimento. Al 24 dicembre il registro riporta ancora zero misure notificate per la direttiva (UE) 2024/1260, benché il d.lgs. 186/2026 risulti in vigore: la mancata comunicazione è una violazione autonoma e rimediare non costa.",
+   "condizione": "Notifica del d.lgs. 186/2026 entro il 31/12/2026 (mandato M096), dopo aver verificato sul testo che ne dichiari l'attuazione; norme di 07-C4 coordinate con quel decreto senza duplicarlo; aiuti alle aziende confiscate entro il «de minimis»; somme da confische e vendite anticipate non contate come copertura."
+  },
+  {
+   "proposta": "03-P2",
+   "giudizio": "condizionato",
+   "motivo": "Il testo dell'art. 4, comma 2, adottato il 21 dicembre supera il rilievo sull'art. 9 Cost. La scheda pubblica contiene ancora il silenzio-assenso e la sentenza 197/2026, che avevo richiamato il 12 dicembre, non è tra le pronunce verificate del progetto.",
+   "condizione": "Avviso in testa alla scheda entro il 31/12/2026 (M099) e scheda riscritta entro il 15/1/2027 (M133); nessuna citazione della sentenza 197/2026 prima del controllo sul testo; parere non vincolante solo nei casi già previsti dalla legge vigente; potere sostitutivo solo previa diffida; regime dei contratti per differenza notificato."
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Confermo: è un'entrata decisa per legge, crea spazio di spesa netta ed è chiesta dalle raccomandazioni 2026. Il limite europeo dei regimi di aiuto va scritto sulle date transitorie del nuovo regolamento, non più su una data unica.",
+   "condizione": "Criteri, esclusioni e calendario nella legge delega (art. 76 Cost., sentenza 192/2024); nella tabella M035 regimi fiscali e regionali distinti dagli altri, con date da riscontrare sul testo del nuovo regolamento (M110); base ricalcolata sulla legge di bilancio pubblicata; salvezza delle quote maturate; nessuna spesa sul fondo prima dei mandati M011, M035 e M050."
+  },
+  {
+   "proposta": "03-P1",
+   "giudizio": "condizionato",
+   "motivo": "La riduzione dei sussidi dannosi è un'entrata decisa per legge. Per la quota alle imprese la base europea può venire dal nuovo regolamento di esenzione, che però non ho potuto leggere né riscontrare su fonte ufficiale.",
+   "condizione": "Quota settoriale sospesa finché la base non è indicata per articolo (mandato M051), oppure scritta nel «de minimis» o nel regolamento agricolo; nessuna compensazione del costo corrente del carburante senza base verificata; calendario e limiti dei rincari in legge (art. 23 Cost.); bonus nei limiti del gettito accertato."
+  },
+  {
+   "proposta": "02-C10",
+   "giudizio": "condizionato",
+   "motivo": "Il pilota è spesa a termine e risponde all'allerta sui giovani senza aprire spesa permanente. La base europea può essere il «de minimis» o il nuovo regolamento, ma un'età giovane da sola non prova che si rientri nella categoria dei lavoratori svantaggiati.",
+   "condizione": "Norma primaria con criteri di scelta delle Regioni, sorteggio, durata e data di fine; una sola base europea per ciascun aiuto, scelta dopo lettura della definizione nel nuovo regolamento; registrazione nel Registro nazionale degli aiuti; copertura 2027 certificata (mandato M115)."
+  },
+  {
+   "proposta": "07-C1",
+   "giudizio": "condizionato",
+   "motivo": "La proroga dei contratti dell'Ufficio per il processo fino all'ingresso dei nuovi assunti è compatibile con le regole sul lavoro a termine solo se ha una ragione oggettiva e un limite di durata; quando costa, vuole la copertura nello stesso atto. Né la legge di bilancio né il decreto di fine anno risultano contenerla.",
+   "condizione": "Riscontro in Gazzetta entro il 31/12/2026; se manca, articolo per decreto-legge con durata massima, ragione oggettiva, numero di persone prorogabili entro il limite verificato sulla direttiva 1999/70/CE e copertura per capitolo certificata dalla Ragioneria (mandato M139); assunzioni stabili solo per concorso (art. 97 Cost.)."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-11",
+   "probabilita": 0.82
+  },
+  {
+   "indicatore": "spread",
+   "condizione": "<",
+   "soglia": 115.0,
+   "periodo": "2026-12",
+   "probabilita": 0.78
+  }
+ ]
+}

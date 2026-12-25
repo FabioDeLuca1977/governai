@@ -1,0 +1,209 @@
+{
+  "esperto": "lavoro_welfare",
+  "sintesi": "Risposta alla domanda: nessuno dei due motivi del riesame cambia una decisione nella mia materia, e confermo il parere del 12 dicembre con gli aggiornamenti del 21. La direttiva (UE) 2023/2864 sul punto di accesso unico europeo tocca l'area lavoro in un solo punto, i fondi pensione, e ho verificato sul testo in Gazzetta che quel punto è già recepito: l'art. 1, comma 5, del d.lgs. 184/2026 inserisce l'art. 18-ter nel d.lgs. 252/2005, con obbligo di trasmissione dal 10 gennaio 2030, COVIP come organismo di raccolta e clausola di invarianza finanziaria. È un adempimento informativo, senza effetti su prestazioni, adesioni o conti: non serve una misura dell'area 02, basta il riscontro di COVIP già previsto dal mandato M136. I dati del lavoro sono gli stessi del 12 dicembre (disoccupazione 6,5% e under 25 al 21,8% a ottobre; i dati di novembre escono il 7 gennaio 2027): l'aumento dei disoccupati viene soprattutto da persone uscite dall'inattività, con l'eccezione dei 15-24enni che perdono anche occupati. L'inflazione al 5,6% è quasi tutta energia (di fondo 1,7%) e nessuna misura in vigore dell'area la compensa; nessuna copertura è certificata e la legge di bilancio 2027 non risulta ancora in Gazzetta. Confermo tutte le varianti in vigore dell'area 02; le scadenze che contano ora sono quelle dei mandati e dell'obbligo UE davvero scoperto dell'area, la direttiva 2024/869.",
+  "pareri": [
+    {
+      "tema": "Il nuovo obbligo UE critico (direttiva 2023/2864) e i fondi pensione: verificato sul testo, già recepito",
+      "parere": "Il 22 dicembre, in un'altra seduta, avevo scritto che il legame tra questa direttiva e i fondi pensione era «un ricordo da verificare». L'ho verificato sul testo del decreto archiviato dal progetto. Il d.lgs. 25 settembre 2026, n. 184, all'art. 1, comma 5, modifica il d.lgs. 252/2005 sulla previdenza complementare: aggiunge la definizione di ESAP e inserisce l'art. 18-ter, intitolato al recepimento dell'art. 14 della direttiva, che modifica la direttiva 2016/2341 sugli enti pensionistici. Dal 10 gennaio 2030 i fondi pensione negoziali, le società che gestiscono fondi aperti e i fondi preesistenti con soggettività giuridica trasmettono alla COVIP, designata organismo di raccolta, le informazioni che già oggi devono rendere pubbliche, in formato estraibile e con metadati (denominazione, identificativo della persona giuridica, dimensione, tipo di informazione, presenza di dati personali). L'art. 10 dichiara l'invarianza finanziaria. Conseguenze per la mia materia: (1) nessun effetto su prestazioni, contributi, adesioni o spesa pubblica; l'onere è organizzativo, a carico dei fondi e della COVIP, e non è stimato; (2) nessuna misura dell'area 02 è necessaria e la direttiva non giustifica alcun cambio di variante; (3) la parte previdenziale non sembra essere quella contestata per ritardo, perché il suo termine di applicazione è il 2030; ma non ho letto la lettera di messa in mora, quindi il motivo della procedura 2026_0182 resta da verificare; (4) il riscontro di COVIP chiesto dal mandato M136 può limitarsi a confermare che l'art. 18-ter copre l'art. 14 della direttiva e che l'Autorità ha il tempo e i mezzi per il 2030. Il secondo motivo del riesame, il cambio delle regole, secondo il verbale del 22 dicembre riguarda un solo file che produce le pagine sull'Europa: non tocca alcuna evidenza della mia materia.",
+      "evidenze": [
+        {
+          "fonte": "D.lgs. 25 settembre 2026, n. 184, G.U. n. 240 del 15 ottobre 2026 (legislazione/archivio/testi/2026/26G00202.txt), art. 1, comma 5, e art. 10; letto dall'esperto",
+          "dato": "Nuovo art. 18-ter del d.lgs. 252/2005: recepimento dell'art. 14 della direttiva (UE) 2023/2864, che modifica la direttiva 2016/2341; obbligo di trasmissione dal 10 gennaio 2030; COVIP organismo di raccolta ai sensi dell'art. 2, punto 2), del reg. (UE) 2023/2859; clausola di invarianza finanziaria"
+        },
+        {
+          "fonte": "europa/scadenze.csv (aggiornato al 24/12/2026), 32023L2864",
+          "dato": "Termine 10/7/2025 (art. 17.2) e 10/1/2026 (art. 17.1); 2 misure italiane notificate, ultima il 20/10/2026; procedura 2026_0182 in messa in mora; aree 01 e 09; proposta collegata 09-C1"
+        },
+        {
+          "fonte": "Ordine del giorno, mandato M136 (area 01, scadenza 15/2/2027)",
+          "dato": "Tabella di concordanza su d.lgs. 28/2026 e d.lgs. 184/2026 «con la parte sui fondi pensione se la direttiva la prevede»; «l'area 02 fornisce il riscontro di COVIP»"
+        },
+        {
+          "fonte": "Verbale 2026-12-22-riesame-2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine, premessa del capo di governo",
+          "dato": "Regole: è cambiato un solo file che produce le pagine sull'Europa; il controllo confronta gli otto obblighi mostrati in seduta e non tutti i 129, quindi una direttiva già nota che sale in elenco sembra nuova"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Ho letto il decreto italiano, non il testo della direttiva su EUR-Lex: non ho confrontato parola per parola l'art. 18-ter con l'art. 14 della direttiva, che è il compito della tabella di concordanza. Non ho letto il d.lgs. 28/2026 né la lettera di messa in mora: non so quale parte la Commissione contesti. Non conosco il costo di adeguamento per i fondi pensione più piccoli né lo stato dei sistemi della COVIP."
+    },
+    {
+      "tema": "Mercato del lavoro: nessun dato nuovo dal 12 dicembre, lettura confermata",
+      "parere": "Le serie sono ferme a ottobre 2026; ISTAT pubblica novembre il 7 gennaio 2027. Confermo quindi la lettura del 12 dicembre, con le cautele aggiunte il 21. (1) L'aumento della disoccupazione viene nel saldo soprattutto dall'inattività: tra maggio e ottobre disoccupati +218 mila, occupati -16 mila, inattivi -244 mila. Non è una perdita generale di posti, ma l'occupazione non cresce da giugno, i posti vacanti calano e chi si è messo a cercare in gran parte non ha ancora trovato. (2) Fanno eccezione i 15-24enni, che in un anno perdono 51 mila occupati; l'aumento più grande dei disoccupati è però tra i 25-34enni (+91 mila) e tra le donne (+118 mila), che l'allerta del cruscotto non vede. (3) Il 21,8% degli under 25 è un numero mensile molto variabile: sulla media agosto-ottobre l'aumento in un anno è di 1,5 punti e non di 2,7, e la soglia del 20% è stata superata in 15 degli ultimi 30 mesi. Il livello è cronico, la direzione degli ultimi cinque mesi è reale. Conseguenza tecnica invariata: le misure indicate dall'allerta (ITS, competenze, dispersione) agiscono in anni; lo strumento più pertinente al tipo di disoccupazione che osserviamo è l'aiuto a trovare lavoro (02-C9), che resta senza copertura. Non attribuisco l'aumento della ricerca di lavoro a una causa: la perdita di reddito reale delle famiglie è un'ipotesi compatibile, non una prova.",
+      "evidenze": [
+        {
+          "fonte": "ISTAT, Occupati e disoccupati, dati provvisori ottobre 2026, 2 dicembre 2026, prospetti 1, 4, 5 e 7 (letto per il parere del 12 dicembre)",
+          "dato": "Maggio-ottobre 2026: occupati da 24.330 a 24.314 mila, disoccupati da 1.455 a 1.673 mila, inattivi 15-64 da 12.271 a 12.027 mila. In un anno: 15-24 anni occupati -51 mila, tasso 21,8% (+2,7 punti); 25-34 anni disoccupati +91 mila, tasso 10,0% (+1,6); donne disoccupate +118 mila, occupate -10 mila"
+        },
+        {
+          "fonte": "Eurostat, disoccupazione mensile destagionalizzata (dati/serie/00c_disoccupazione_mensile.csv, ultimo mese 2026-10, file aggiornato il 23/12/2026), elaborazione dell'esperto",
+          "dato": "Under 25: 21,4% ad agosto, 21,0% a settembre, 21,8% a ottobre 2026 (media 21,4%) contro una media di 19,9% negli stessi mesi del 2025; sopra il 20% in 15 mesi su 30 tra maggio 2024 e ottobre 2026"
+        },
+        {
+          "fonte": "ISTAT, Il mercato del lavoro, III trimestre 2026, 11 dicembre 2026",
+          "dato": "Flussi verso la disoccupazione: +2,3 punti dall'inattività, +0,2 dall'occupazione; posti vacanti 1,5% (-0,3 punti); ricorso al centro pubblico per l'impiego 34,8% dei disoccupati (+5,1 punti); disoccupati da almeno 12 mesi 849 mila"
+        },
+        {
+          "fonte": "ISTAT, nota metodologica del comunicato mensile di ottobre 2026",
+          "dato": "Intervallo di confidenza al 95% del tasso di disoccupazione totale non destagionalizzato: circa ±0,3 punti"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "I dati di ottobre sono provvisori e in questa sessione non ho consultato il sito ISTAT: mi baso sulle serie archiviate dal progetto e sui comunicati letti il 12 dicembre. I saldi non seguono le singole persone. ISTAT non pubblica l'errore campionario delle serie destagionalizzate per età. Non sappiamo quanti dei 51 mila giovani occupati in meno siano tornati a studiare, né perché più persone cercano lavoro. Il dato NEET 2026 non esiste ancora."
+    },
+    {
+      "tema": "Inflazione, salari e sostegni ai più poveri (02-C1, 02-C4): la perdita è avvenuta, le misure in vigore non la recuperano",
+      "parere": "Confermo. L'indice europeo è al 5,6% a novembre, ma l'inflazione di fondo risulta all'1,7% e il rincaro è energia: non c'è una rincorsa tra prezzi e salari, c'è una perdita di potere d'acquisto. Le retribuzioni di fatto crescono del 2,5% in un anno; quelle contrattuali reali erano a -10,2% a settembre rispetto a gennaio 2021 e, a minimi invariati, sarebbero circa a -11% a novembre (mio calcolo: indice dei prezzi 131,6 contro 130,3). A prezzi fermi al livello di novembre il tasso annuo resterebbe sopra il 3% fino a marzo 2027 per il solo confronto con i mesi bassi di inizio 2026, e la media 2027 sarebbe circa 2,5%: l'allerta è uno stato che dura, non la prova che i prezzi salgono ancora. Per indicizzare i costi del programma l'ordine di grandezza è la media annua, non il 5,6%. Sulle misure: 02-C1 ESSENZIALE agisce sui minimi più bassi (circa 160 mila persone secondo la scheda) e non è una misura contro il carovita; 02-C4 PILOTA produce stime, non protezione, e nel 2027 può spendere zero. Chi riceve l'Assegno di inclusione ha perso in media nel 2026 circa 21-22 euro al mese su 672, e circa 35-38 euro a fine anno sui dodici mesi; pensioni e Assegno unico si adeguano ai prezzi per legge, l'Assegno di inclusione a quanto risulta no. Adeguarlo non è una proposta del programma e non la avanzo: segnalo che non adeguarlo equivale a una riduzione reale non deliberata e che la quantificazione INPS del mandato M116 è ciò che permette al Consiglio di scegliere con i numeri. È una scelta di valori.",
+      "evidenze": [
+        {
+          "fonte": "Eurostat, HICP Italia, indice 2015=100 (dati/serie/02_hicp_it.csv, aggiornato il 24/12/2026), elaborazione dell'esperto",
+          "dato": "Indice 132,0 a ottobre e 131,6 a novembre 2026; a indice fermo il tasso annuo sarebbe 6,5% a gennaio 2027, 5,9% a febbraio, 4,2% a marzo, 2,5% ad aprile; trascinamento sulla media 2027 circa +2,5% (calcolo del 21 dicembre, non rifatto oggi)"
+        },
+        {
+          "fonte": "ISTAT, Prezzi al consumo, dati definitivi novembre 2026, 16 dicembre 2026 (letto in sintesi il 21 dicembre; da riscontrare sul comunicato integrale)",
+          "dato": "IPCA +5,6% annuo, -0,3% sul mese; inflazione di fondo +1,7%; energetici regolamentati +62,8%, non regolamentati +30,6%; inflazione acquisita per il 2026 +3,3%"
+        },
+        {
+          "fonte": "Elaborazione GovernAI su ISTAT, retribuzioni contrattuali, ed Eurostat (dati/serie/02_retribuzioni_contrattuali_reali.csv, ultimo mese 2026-09)",
+          "dato": "Indice delle retribuzioni contrattuali 113,5; in termini reali -8,4% ad agosto e -10,2% a settembre 2026 su gennaio 2021"
+        },
+        {
+          "fonte": "ISTAT, Il mercato del lavoro, III trimestre 2026, 11 dicembre 2026, prospetto 1",
+          "dato": "Retribuzioni di fatto per unità di lavoro +2,5% in un anno; costo del lavoro +2,8%"
+        },
+        {
+          "fonte": "INPS, Osservatorio ADI-SFL, luglio 2026 (dossier dell'area 02); calcolo dell'esperto",
+          "dato": "690 mila nuclei a giugno 2026, importo medio 672 euro al mese; perdita reale di circa 21-22 euro al mese sulla media 2026 (inflazione 3,1-3,3%) e di circa 35-38 a novembre sui dodici mesi"
+        },
+        {
+          "fonte": "Banca d'Italia, proiezioni del 18 dicembre 2026, come riportate nel verbale del 22 dicembre 2026 (fonte di stampa, non riletta sull'originale)",
+          "dato": "Per il 2027: inflazione 2,8%, PIL +0,7%, consumi +0,3%; da verificare"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "L'assenza di un adeguamento automatico dell'Assegno di inclusione viene da stampa specializzata: non l'ho verificata sul DL 48/2023 né sulla legge di bilancio 2027, che non risulta ancora pubblicata. Non ho un indice dei prezzi per le famiglie a bassa spesa: con un rincaro di energia è probabile che per loro l'inflazione sia più alta, ma la cifra è da verificare. Le retribuzioni contrattuali di ottobre-dicembre escono a fine gennaio. Il calcolo a prezzi fermi è un'aritmetica, non una previsione. La platea di 02-C1 dopo il DL 62/2026 è da verificare. Sugli effetti occupazionali dei minimi salariali la letteratura è divisa: prevalgono stime piccole, ma ottenute in fasi di crescita."
+    },
+    {
+      "tema": "Pensioni (02-C8, 02-C3): posizioni confermate; la manovra non è ancora legge",
+      "parere": "Confermo quanto scritto il 12 dicembre. L'aggancio all'aspettativa di vita è giustificato dalle proiezioni della Ragioneria e non dipende dall'inflazione. Il correttore sulle pensioni più alte resta correttamente fuori dal testo: la sua clausola di tutela («oltre il 4% di inflazione») non indica né l'indice né il periodo, e con la rivalutazione provvisoria 2027 al 3,2% non scatterebbe pur con l'indice di riferimento al 5,2% a novembre; inoltre si sommerebbe al raffreddamento che il disegno di legge di bilancio già prevede sopra quattro volte il minimo. Due aggiornamenti. (1) Secondo il verbale del 22 dicembre la Camera ha approvato la manovra il 22 dicembre e il Senato vota il 28-29: finché il testo non è in Gazzetta, le fasce dell'art. 55 sono da considerare non definitive e nessuna norma di coordinamento (su 02-C8, e sul congedo dentro 02-C2) si può scrivere. (2) Una parte del rincaro di fine 2026 entrerà nella rivalutazione 2028 attraverso la media 2027: il costo per il bilancio si sposta sull'anno in cui maturano le prime coperture del programma. È un dato per i mandati M012 e M056, non un motivo per cambiare le regole. Per 02-C3 resta in vigore la variante senza costi; l'art. 5, comma 1, ripete una norma vigente e va tolto (mandato M049). Il nuovo obbligo di trasparenza dei fondi pensione verso il punto di accesso unico europeo dal 2030 è coerente con il monitoraggio COVIP-INPS chiesto per 02-C3, ma non lo sostituisce: riguarda documenti dei fondi, non adesioni e contribuzione media. Quanto chiedere alle pensioni alte è una scelta di valori.",
+      "evidenze": [
+        {
+          "fonte": "RGS, Le tendenze di medio-lungo periodo del sistema pensionistico e socio-sanitario, aggiornamento 2026 (dossier dell'area 02)",
+          "dato": "Spesa pensionistica 15,2% del PIL nel 2025; picco 17,1%; 18,0% senza aggancio all'aspettativa di vita"
+        },
+        {
+          "fonte": "ItaliaOggi, 26 novembre 2026, sul decreto interministeriale del 13 novembre 2026 (fonte secondaria; decreto da verificare)",
+          "dato": "Rivalutazione provvisoria delle pensioni per il 2027: 3,2%"
+        },
+        {
+          "fonte": "GovernAI, costituzione/esami/AC3174_manovra_2027.md, art. 55 del disegno di legge di bilancio 2027 (testo non definitivo)",
+          "dato": "Rivalutazione 2027: 100% fino a 4 volte il minimo, poi 85, 53, 47, 37 e 32%"
+        },
+        {
+          "fonte": "Scheda 02-C8, art. 3 (programma/schede/02_lavoro.md)",
+          "dato": "Quota oltre 6 volte il minimo rivalutata al 50%, al 75% se l'inflazione supera il 4%; indice e periodo non indicati"
+        },
+        {
+          "fonte": "Verbale 2026-12-22-riesame-2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine (notizie di stampa riportate, non rilette)",
+          "dato": "Manovra approvata dalla Camera il 22 dicembre 2026; voto del Senato il 28-29 dicembre; da verificare"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho letto il testo della manovra approvato dalla Camera né il decreto sulla rivalutazione: le fasce possono essere cambiate. Non conosco l'indice FOI medio annuo definitivo del 2026. Manca la relazione INPS sulla perdita cumulata dei raffreddamenti dal 2023 e la stima della Ragioneria sulla maggiore spesa pensionistica 2028. I commi della L. 199/2025 sull'adesione automatica non sono stati verificati su Normattiva. Non ci sono dati COVIP su adesioni e rinunce dopo l'avvio."
+    },
+    {
+      "tema": "L'obbligo UE davvero scoperto dell'area lavoro è un altro: direttiva 2024/869, zero misure notificate",
+      "parere": "Il riesame è stato aperto per una direttiva che per la parte previdenziale è già recepita. L'obbligo critico dell'area 02 senza alcuna misura notificata resta la direttiva (UE) 2024/869 sui valori limite di esposizione a piombo e diisocianati: termine scaduto il 9 aprile 2026, procedura 2026_0247 in messa in mora, zero misure italiane al 24 dicembre. È un atto a contenuto vincolato e senza oneri rilevanti per il bilancio pubblico; la notifica delle norme nazionali esistenti (mandato M087, 31 gennaio 2027) non costa e riduce il rischio di aggravamento della procedura, quindi non c'è ragione tecnica per attendere la scadenza del mandato; lo schema di decreto segue con il mandato M024. Gli altri punti sono invariati: la direttiva 2024/2831 sul lavoro tramite piattaforme è scaduta il 2 dicembre con una sola misura notificata, di completezza non verificata, e contiene una presunzione di subordinazione che una ricognizione di norme esistenti potrebbe non coprire; la direttiva 2024/2841 sulla carta europea della disabilità, collegata a 02-C5, scade il 5 giugno 2027 senza misure notificate. Suggerisco, come già fatto dall'esperto di valutazione secondo il verbale del 22 dicembre, che il controllo dei riesami guardi tutti gli obblighi e non solo quelli mostrati in seduta: altrimenti lo stesso obbligo già coperto riapre le sedute, mentre quelli scoperti non le aprono.",
+      "evidenze": [
+        {
+          "fonte": "europa/scadenze.csv (aggiornato al 24/12/2026), 32024L0869",
+          "dato": "Termine 9/4/2026 (259 giorni fa); 0 misure italiane notificate; procedura 2026_0247 in messa in mora; aree 02, 03, 06; nessuna proposta collegata"
+        },
+        {
+          "fonte": "europa/scadenze.csv, 32024L2831",
+          "dato": "Termine 2/12/2026; 1 misura notificata il 18/11/2026; completezza non verificata; priorità media"
+        },
+        {
+          "fonte": "europa/scadenze.csv, 32024L2841",
+          "dato": "Termine 5/6/2027 (163 giorni); nessuna misura notificata; priorità alta; collegata a 02-C5 e 04-P13"
+        },
+        {
+          "fonte": "Ordine del giorno, mandati M087, M024, M049, M115, M116, M016, M058, M088",
+          "dato": "Mandati dell'area 02 aperti con scadenze tra il 31/1/2027 e il 30/4/2027; nessuno risulta chiuso"
+        },
+        {
+          "fonte": "contesto.json, infrazioni dell'area 02",
+          "dato": "Procedura 2026_4004 sulle condizioni di lavoro dei giudici tributari onorari: messa in mora; nota sullo stato della risposta dentro il mandato M024"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non ho verificato se esista una delega in vigore per la direttiva 2024/869 né lo stato della risposta italiana alla messa in mora. Non ho letto la misura notificata per la direttiva 2024/2831. Non so quanti lavoratori e imprese siano esposti oltre i nuovi valori limite: il costo di adeguamento per le imprese non è stimato. La completezza delle notifiche per le direttive 2022/2041, 2023/970 e 2019/1158 non è verificata dall'Osservatorio."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "02-C10",
+      "giudizio": "condizionato",
+      "motivo": "Favorevole alla PILOTA in vigore; non seguirei il motore sull'ESSENZIALE (0,37 mld permanenti). Tra i 15-24enni calano anche gli occupati, quindi il bersaglio è giusto, ma gli effetti degli incentivi sui giovani sono differiti e in parte non aggiuntivi, e con posti vacanti in calo cresce il rischio di spostamento. Il 21,8% non giustifica l'urgenza: sulla media di tre mesi l'aumento in un anno è di 1,5 punti.",
+      "condizione": "Nessuna estensione prima del primo risultato della valutazione; sorteggio stratificato per sesso e per età sotto e sopra i 25 anni; disegno che misuri anche lo spostamento; base europea degli aiuti verificata dopo la scadenza del reg. (UE) 651/2014; copertura 2027 certificata (mandato M115)."
+    },
+    {
+      "proposta": "02-C9",
+      "giudizio": "condizionato",
+      "motivo": "Il merito resta forte: l'aumento dei disoccupati viene soprattutto dall'inattività e il ricorso ai centri per l'impiego sale al 34,8% (+5,1 punti), con GOL chiuso e mai valutato con un gruppo di confronto. L'ostacolo è la copertura: fondi di coesione impegnati per 2,00 mld su 2,00. Il rinvio deciso dal Consiglio è coerente con i dati.",
+      "condizione": "Solo PILOTA (0,03 mld a termine) e solo con risorse riprogrammabili dimostrate dalla tabella del mandato M067 e assenso delle Regioni; disegno che misuri anche lo spostamento; analisi INPS-INAPP del mandato M088 nei tempi, con i limiti dichiarati."
+    },
+    {
+      "proposta": "02-C1",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE decisa dal Consiglio. Retribuzioni di fatto a +2,5% e retribuzioni contrattuali reali a -10,2% confermano la perdita di potere d'acquisto, ma la soglia agisce sui minimi più bassi (circa 160 mila persone secondo la scheda) e non recupera un rincaro fatto di energia. Con occupazione ferma, applicarla solo dove manca un contratto adeguato limita il rischio per le micro-imprese.",
+      "condizione": "Testo come modifica espressa dell'art. 7 del DL 62/2026 e costo ricalcolato al netto di quanto già finanziato (mandato M049); ispettori solo con copertura permanente certificata; non presentarla come misura contro il carovita; nessun passaggio alla PIENA prima della valutazione a 36 mesi."
+    },
+    {
+      "proposta": "02-C4",
+      "giudizio": "condizionato",
+      "motivo": "Confermo la PILOTA; sul piano tecnico sono contrario a salire all'ESSENZIALE come risposta all'allerta: sarebbe spesa permanente da 1,5 mld decisa su uno shock in buona parte temporaneo e prima delle stime su adesione ed effetti sul lavoro. Nel 2027 il pilota non protegge nessuno dai prezzi.",
+      "condizione": "Importi e soglie in termini reali con l'indice scritto nel testo; calcolo di potenza sul numero di nuclei atteso a fine pilota; secondo braccio solo se il campione basta; quantificazione INPS del mandato M116 sulla media annua e a fine anno, consegnata nei tempi."
+    },
+    {
+      "proposta": "02-C8",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE e non la PIENA indicata dal motore. L'aggancio all'aspettativa di vita è giustificato dalle proiezioni (picco al 17,1% del PIL, 18,0% senza). Il correttore si sommerebbe al raffreddamento previsto dalla manovra, e la sua clausola oltre il 4% non indica indice e periodo.",
+      "condizione": "Correttore fuori dal testo fino alla relazione INPS sulla perdita cumulata e all'esito del mandato M058; se rientra, indice (FOI senza tabacchi, media annua) e periodo scritti nella clausola; coordinamento con l'art. 55 della legge di bilancio solo sul testo pubblicato in Gazzetta."
+    },
+    {
+      "proposta": "02-C3",
+      "giudizio": "condizionato",
+      "motivo": "Confermo la variante senza costi. Il nuovo obbligo europeo sui fondi pensione (art. 18-ter del d.lgs. 252/2005, dal 2030) è già in legge, non costa allo Stato e non richiede modifiche alla proposta. L'art. 5, comma 1, ripete una norma vigente; la perequazione ridotta come copertura delle varianti con spesa produce una perdita reale permanente non quantificata.",
+      "condizione": "Testo senza l'art. 5, comma 1, dopo verifica della L. 199/2025 su Normattiva (mandato M049); monitoraggio COVIP-INPS su adesioni, rinunce e contribuzione media; nessun passaggio a varianti con spesa senza fasce graduate, durata limitata e relazione INPS."
+    },
+    {
+      "proposta": "02-C2",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE. Più donne cercano lavoro (118 mila disoccupate in più, occupate ferme) e i servizi per l'infanzia sono una delle condizioni per trovarlo e tenerlo: su questo le evidenze sono solide, sull'effetto sulle nascite sono deboli e lente. La quota aggiuntiva oggi può spendere zero; crescono solo i fondi già in legge.",
+      "condizione": "Nel 2027 misurare i posti davvero attivati con i fondi già in legge, ambito per ambito (mandati M016 e M058); quota aggiuntiva solo per posti in più e nei limiti certificati; costi di personale a prezzi costanti sulla media annua dei prezzi; norma di coordinamento sul congedo scritta solo sul testo della manovra in Gazzetta."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "disoccupazione",
+      "condizione": ">",
+      "soglia": 6.2,
+      "periodo": "2027-01",
+      "probabilita": 0.78
+    },
+    {
+      "indicatore": "disoccupazione_giovani",
+      "condizione": ">",
+      "soglia": 20.0,
+      "periodo": "2027-01",
+      "probabilita": 0.75
+    },
+    {
+      "indicatore": "neet",
+      "condizione": ">",
+      "soglia": 12.5,
+      "periodo": "2026",
+      "probabilita": 0.72
+    }
+  ]
+}
