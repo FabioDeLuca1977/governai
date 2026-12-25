@@ -1,18 +1,14 @@
 # Bollettino GovernAI — 2026-12-25
 
-*Generato automaticamente da `sistema/pipeline.py` alle 10:13. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 13:42. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
 - Dataset Eurostat aggiornati: nessuno
-- File ufficiali aggiornati: 5
-- Serie cambiate e archiviate in `dati/storico/`: 10h_carburanti_province, 10h_carburanti_regioni, 10h_carburanti_servito, 13_proposte_camera
-- Documenti nuovi sulle pagine osservate: 4
-  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=94c8ba03-4029-4d70-b899-93f51b19101b
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=148
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=299
-  - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=101
+- File ufficiali aggiornati: 3
+- Serie cambiate e archiviate in `dati/storico/`: nessuna
+- Documenti nuovi sulle pagine osservate: 0
 
 ## 2. Cruscotto
 
@@ -55,43 +51,20 @@
 
 ## 4. Programma del momento
 
-Il programma di riferimento (tutte le coperture, nucleo robusto prima) costa **16,34 mld/anno**; il programma adattato al momento costa **16,63 mld/anno**. Entrambi sono finanziati senza deficit.
-
-**Differenze rispetto al riferimento** (effetto delle allerte):
-
-- 01-P14: PILOTA → esclusa
-- 01-P28: PIENA → ZERO
-- 01-P5: ESSENZIALE → PIENA
-- 03-P2: ESSENZIALE → PIENA
-- 03-P3: esclusa → ESSENZIALE
-- 06-C4: PILOTA → esclusa
-- 09-C2: PIENA → ZERO
-
-**Cambiamenti rispetto al bollettino precedente:**
-
-- nessuno
-
-Dettaglio: `programma/selezione_momento.md`.
+Non ricalcolato: nessun dato nuovo e nessuna nuova allerta.
 
 ## 5. Revisione AI richiesta
 
-**4 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=94c8ba03-4029-4d70-b899-93f51b19101b → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/parte_seconda/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=148 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=299 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
-- [documento_nuovo] Gazzetta Ufficiale: https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=101 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+Nessuna revisione necessaria.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 5, documenti nuovi 4, serie cambiate 4, errori 0
+- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 3, documenti nuovi 0, serie cambiate 0, errori 0
 - doppio controllo: {'confermato': 7}; revisioni registrate: 69
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
-- legislazione: archivio GU: 1467 atti, 1467 con testo; nuovi 20; testi scaricati 20; richieste 94; errori 0
+- legislazione: archivio GU: 1467 atti, 1467 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
 - europa: europa: 1344 atti GU L in archivio, 343 negli ultimi 30 giorni; 147 direttive con termine (24 critiche, 11 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
 - costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 846 previsioni, 0 verificate oggi, 42 verificate in totale
-- verifica sedute: 6 attive, 3 confermate, 3 da riesaminare
-- controlla.py: avvisi: 0  ->  bilancio.md
-- decidi.py: -> esito.md, esito_proposte.csv
-- ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
-- ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
+- consiglio: 900 previsioni, 0 verificate oggi, 42 verificate in totale
+- verifica sedute: 6 attive, 4 confermate, 2 da riesaminare
+- modelli non ricalcolati: nessun dato nuovo e nessuna nuova allerta
