@@ -1,0 +1,177 @@
+{
+ "esperto": "costituzionalista",
+ "sintesi": "Risposta alla domanda del riesame: il motivo di oggi («le regole del sistema sono cambiate») non tocca né l'ordine di precedenza tra i cinque servizi né alcun giudizio di legittimità del 18 dicembre. Ho controllato la catena di integrità: dalla seduta del 18 dicembre l'unica regola cambiata è il file che genera la pagina Europa (nomi semplici per direttive e procedure, 20 dicembre); regolamento, ruoli, motore e criteri di decisione hanno la stessa impronta. Confermo quindi i tre punti di fondo: livelli essenziali e diritti incomprimibili prima della gara sul «risultato per euro»; giustizia, digitale e scuola statale con sola legge dello Stato, sanità territoriale, nidi e trasporto locale con intesa; copertura certa, per anno e nella stessa legge. Il fatto nuovo è il calendario: al 24 dicembre (GU n. 299) in Gazzetta non ci sono la legge di bilancio 2027, il decreto sull'aliquota per il trasporto locale né una proroga dei 1.350 contratti dell'Ufficio per il processo, e restano cinque giorni utili prima del 1° gennaio. Il Consiglio ha già corretto il 25 dicembre il criterio della proroga (data di fine in legge, non oltre il 31 dicembre 2027, concorso nel 2027): è la forma che l'art. 97 richiede. Non rilevo illegittimità probabili nelle varianti in vigore. Sul confronto con gli altri Paesi europei non ho competenza.",
+ "pareri": [
+  {
+   "tema": "Motivo del riesame: quale regola è cambiata e che cosa comporta per la legittimità delle decisioni",
+   "parere": "Il motivo va controllato prima di decidere, come ho fatto il 18 dicembre per la direttiva 2024/1226. (1) Il fatto. Nella catena di integrità l'impronta delle regole è cambiata una sola volta dopo la seduta del 18 dicembre: il 20 dicembre, con la modifica del file che produce la pagina Europa del sito («nomi semplici per 129 direttive e 85 procedure»). È una regola di presentazione, non di decisione: non cambiano regolamento del Consiglio, ruoli, motore, pesi dei valori, linee rosse né lo screening costituzionale. (2) La conseguenza. Nessun parametro costituzionale dipende da quella modifica; i giudizi sulle proposte restano quelli del 18 dicembre, aggiornati solo dove sono cambiati i fatti (Gazzetta e mandati). (3) Un'avvertenza di metodo, che riguarda la mia materia solo di riflesso. Questa è la quarta seduta sulla stessa domanda in sei settimane, e la seconda aperta da un motivo che non porta fatti nuovi per le misure (il 18 dicembre un obbligo europeo già attuato, oggi una regola di presentazione). Un riesame non è neutro: ogni seduta riscrive mandati e scadenze, e la certezza di ciò che è in vigore è un valore anche giuridico (affidamento, chiarezza degli atti). Segnalo il dato; quale modifica debba aprire un riesame è una scelta del Consiglio, non mia. Argomento contrario, che riconosco: la regola «ogni cambio di regole riapre le sedute» è ciò che rende riproducibili i verbali, e un filtro sbagliato potrebbe far passare in silenzio un cambio che conta. (4) Resta aperto il lavoro deciso il 18 dicembre sulla direttiva 2024/1226: verifica del termine della delega del d.lgs. 211/2025, lettura della messa in mora e tabella di concordanza (mandato M124, 31 gennaio 2027). Fino ad allora confermo: recepimento esistente, completezza non provata, nessuna norma penale dentro gli atti sui servizi (art. 25, secondo comma; art. 76).",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, integrita/catena.jsonl (letta oggi, voci dal n. 243 al n. 279)",
+     "dato": "Seduta del 18 dicembre registrata il 19/12 (n. 243) con radice delle regole dd97e088; il 20/12 (n. 258) evento «sistema», regola cambiata: europa/uscite.py, nota «Pagina Europa semplificata: nomi semplici per 129 direttive e 85 procedure»; nuova radice c2a67af8, invariata fino al 25/12 (n. 279). Nessun'altra regola cambiata nel periodo."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, sezione 0 e sezione «Riesame»",
+     "dato": "Unico motivo del riesame: «le regole del sistema sono cambiate dalla seduta (vedi catena di integrità)». Catena dei riesami sulla stessa domanda: 8 novembre, 8 dicembre, 18 dicembre, 23 dicembre 2026."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, mandato M124 (area 07, scadenza 31 gennaio 2027)",
+     "dato": "Per il d.lgs. 211/2025: date di trasmissione dello schema alle Camere e verifica del termine della delega (art. 5 L. 91/2025 e art. 31 L. 234/2012), lettura della messa in mora 2025_0229, tabella di concordanza della direttiva (UE) 2024/1226 con priorità a sanzioni agli enti, prescrizione, giurisdizione, strumenti investigativi e dati statistici."
+    },
+    {
+     "fonte": "GovernAI, europa/scadenze.csv (aggiornato al 25/12/2026; dati EUR-Lex e EUR-Infra)",
+     "dato": "32024L1226: stato invariato rispetto al 18 dicembre (una misura notificata il 10 gennaio 2026, d.lgs. 211/2025; procedura 2025_0229 aperta). 32024L1260: ancora «termine scaduto, nessuna misura italiana notificata»."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Ho letto la catena, non il contenuto della modifica al file europa/uscite.py riga per riga: mi baso sulla nota registrata e sul nome del file. Non so se la regola che apre i riesami distingua tra regole di decisione e regole di presentazione. Sul d.lgs. 211/2025 restano tutti i limiti del 18 dicembre: nessun confronto articolo per articolo con la direttiva, termine della delega da verificare, motivo per cui la procedura resta aperta non noto."
+  },
+  {
+   "tema": "Fine anno senza legge di bilancio in Gazzetta: che cosa succede il 1° gennaio a trasporto locale e Ufficio per il processo",
+   "parere": "Al 24 dicembre (GU n. 299) nell'archivio della Gazzetta del progetto non compaiono la legge di bilancio 2027, un decreto-legge di fine anno, il decreto sull'aliquota di compartecipazione per il trasporto locale né una proroga dei 1.350 contratti. Secondo la stampa citata nel verbale del 25 dicembre la Camera ha approvato la manovra il 22 dicembre e il Senato vota il 28-29: dato non verificato da me su fonte parlamentare. Tre conseguenze. (1) Se la legge di bilancio non è pubblicata entro il 31 dicembre, la spesa è possibile solo con l'esercizio provvisorio, che va autorizzato per legge e per non più di quattro mesi (art. 81, quinto comma), per dodicesimi. L'esercizio provvisorio però paga ciò che il bilancio prevede: non crea il titolo per pagare il trasporto locale se dal 2027 il Fondo è sostituito da una compartecipazione la cui aliquota non è fissata, e non proroga contratti a termine. (2) Trasporto locale. Se il 1° gennaio manca l'aliquota, le Regioni hanno una funzione di competenza residuale senza la risorsa corrispondente (art. 119, quarto comma; sent. 163/2025). La norma di continuità del mandato M138 (un dodicesimo al mese delle risorse 2026 fino al decreto, con conguaglio e nessun criterio di riparto nuovo) è la forma corretta: serve forza di legge; i presupposti del decreto-legge sono difendibili per un servizio pubblico essenziale che perde la fonte a data certa (art. 77); l'assenza di criteri nuovi evita la necessità dell'intesa sul riparto (sent. 222/2005). Il mandato distingue bene i due casi: se le somme sono già iscritte e manca solo il titolo per pagarle, la norma non ha oneri nuovi; se non sono iscritte, la copertura va indicata per capitolo nello stesso atto. (3) Ufficio per il processo. La decisione del 25 dicembre ha corretto il difetto che segnalavo: la proroga ha una data di fine in legge, non oltre il 31 dicembre 2027, vale solo sotto i 36 mesi, non è una stabilizzazione, e il concorso si pubblica nel 2027 (art. 97; sent. 293/2009 e 37/2015). Due punti restano da scrivere nel testo: la copertura per anno senza contare quote del Fondo unico giustizia già usate dal DL 168/2026 (art. 81, terzo comma; sent. 70/2012 e 26/2013), e, se la copertura non basta per tutti, un criterio di scelta delle persone prorogate fissato in legge, oggettivo e uguale per situazioni uguali (art. 3). Il criterio indicato dal mandato M139 («a partire dagli uffici con l'arretrato minore») riguarda gli uffici ed è ragionevole perché legato allo scopo della misura; dentro lo stesso ufficio serve un criterio per le persone, altrimenti la scelta resta discrezionale. Tra il 12 gennaio (decisione) e il 31 gennaio (scadenza) restano diciannove giorni: bastano per un decreto-legge, non per una legge ordinaria.",
+   "evidenze": [
+    {
+     "fonte": "Archivio della Gazzetta Ufficiale del progetto (legislazione/archivio/indice.csv, atti fino alla GU n. 299 del 24 dicembre 2026), ricerca di oggi su titoli e testi",
+     "dato": "Dal 18 al 24 dicembre due sole leggi: L. 18 dicembre 2026, n. 234 (conversione del DL 190/2026, sicurezza pubblica e criminalità minorile) e L. 21 dicembre 2026, n. 235 (conversione del DL 193/2026, autotrasporto, agricoltura e pesca), entrambe nella GU n. 296 del 21 dicembre. Nessun atto di dicembre con «compartecipazione», «trasporto pubblico locale», «bilancio di previsione dello Stato» o «proroga di termini» nel titolo; nessun testo dal 18 dicembre che citi «aliquota di compartecipazione» o «ufficio per il processo»."
+    },
+    {
+     "fonte": "Verbale 2026-12-23-riesame-2026-12-12-riesame-2026-12-07-riesame-2026-11-08 (seduta chiusa il 25 dicembre), decisioni 07-C1 e 04-P3",
+     "dato": "07-C1: proroga con data di fine scritta nel testo, non oltre il 31 dicembre 2027, solo sotto i 36 mesi; dal 2028 la quota ricorrente paga per primi i vincitori del concorso; fonte individuata circa 60 milioni l'anno, non certificata; undici mesi di proroga per tutti circa 62,6 milioni (calcolo del ministro, da verificare). 04-P3 rinviata; finanziamento ordinario del trasporto locale 5.259,6 milioni l'anno, circa 438 al mese; al 24 dicembre né decreto sull'aliquota né norma di continuità in Gazzetta."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, mandati M138 e M139",
+     "dato": "M138: riscontro entro il 31 dicembre 2026; se decreto e norma mancano, testo della norma di continuità entro il 4 gennaio 2027. M139: riscontro entro il 31 dicembre; testo e relazione tecnica entro l'8 gennaio; il Consiglio decide entro il 12 gennaio 2027."
+    },
+    {
+     "fonte": "DL 29 settembre 2026, n. 168, art. 1, nel testo coordinato con la L. 27 novembre 2026, n. 218 (letto per il parere dell'8 dicembre)",
+     "dato": "Proroga fino al 31 gennaio 2027 per 1.350 addetti con meno di 36 mesi di servizio, in deroga all'art. 19 del d.lgs. 81/2015; 5,69 mln nel 2027, coperti con il Fondo unico giustizia."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 222/2005, 293/2009, 37/2015, 70/2012 e 26/2013 (registro verificato del progetto, riscontrato oggi); sentenza 163/2025 (verificata sui dati aperti per il parere dell'8 dicembre, non presente nel registro)",
+     "dato": "222/2005: illegittimo il riparto di risorse statali per il trasporto locale senza intesa. 293/2009 e 37/2015: il concorso pubblico è la regola, le deroghe sono eccezionali e motivate. 70/2012 e 26/2013: illegittime coperture con entrate non accertate e spese continuative senza copertura negli anni successivi. 163/2025: trasporto pubblico locale materia regionale residuale."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "L'assenza degli atti è accertata solo sull'archivio del progetto fino al 24 dicembre: il testo della legge di bilancio approvato dalla Camera non l'ho letto e può contenere sia la norma di continuità sia la proroga. Non ho verificato su fonte parlamentare le date del voto. Non ho letto su Normattiva l'art. 33 del d.lgs. 147/2026: non so se preveda già una clausola per il 2027 né se le somme siano iscritte nel fondo per la compartecipazione. Non so se nel disegno di legge di bilancio il Fondo per il trasporto locale compaia ancora, e quindi se un esercizio provvisorio lo pagherebbe. La compatibilità di una proroga con la direttiva 1999/70/CE è materia del giurista."
+  },
+  {
+   "tema": "Livelli essenziali, riparto di competenze e copertura: conferma, senza fatti nuovi",
+   "parere": "Confermo i tre punti che il Consiglio ha accolto l'8 e il 18 dicembre. (1) I livelli essenziali già in legge e i diritti incomprimibili (LEA con i tempi massimi di attesa, 33% di posti nido per ambito, sostegno agli alunni con disabilità) si finanziano prima e non gareggiano sul risultato per euro; il criterio vale per il modo di garantirli e per la spesa discrezionale (sent. 275/2016, 169/2017, 62/2020). (2) Giustizia, servizi digitali e scuola statale si decidono con legge dello Stato; sanità territoriale, nidi e trasporto locale richiedono in più l'intesa su standard e riparto (sent. 182/2026). Gli obblighi di dati verso Regioni e Comuni si fondano sul coordinamento informativo e statistico (art. 117, secondo comma, lett. r) e si limitano a contenuto, formato e tempi. (3) Ogni salita di variante si scrive come limite massimo di spesa per anno, con copertura nella stessa legge ed efficacia subordinata all'accertamento: è la forma conforme all'art. 81. Lo spread non è un parametro costituzionale; la regola del Consiglio (nessuna salita finché non resta sotto 100 punti per due mesi) è una scelta di prudenza legittima, non un obbligo giuridico. I conti del motore sono identici al 18 dicembre: risorse generali in pareggio esatto e due fondi impegnati oltre la capienza; ogni spesa appoggiata a una copertura non accertata è, in senso giuridico, scoperta. Il punto debole resta quello dichiarato dal capo di governo: le decisioni reggono nella forma riscritta, ma i testi non sono depositati; il mio giudizio riguarda le condizioni, non gli articoli.",
+   "evidenze": [
+    {
+     "fonte": "Ordine del giorno della seduta, sezioni 1, 2 e 3",
+     "dato": "Risorse generali: spesa 13,94 mld pari al gettito minimo 13,94. RIALLOCAZIONE: spesa 5,93 contro capienza 3,42. RIORDINO_BONUS: 1,09 contro 0,31. Debito 139,9% del PIL nel 2026-Q2 (provvisorio); spread 120,4 punti base a novembre 2026. Indicatori del cruscotto invariati rispetto al 18 dicembre."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 182/2026, 275/2016, 169/2017, 62/2020, 70/2012 e 26/2013 (registro verificato del progetto, costituzione/giurisprudenza_verificata.json, riscontrato oggi)",
+     "dato": "182/2026 (depositata il 3 novembre 2026): illegittime norme sui livelli essenziali per gli alunni con disabilità senza previa intesa. 275/2016, 169/2017, 62/2020: priorità e garanzia della spesa per i diritti incomprimibili e i LEA. 70/2012 e 26/2013: copertura credibile, anche per gli esercizi futuri."
+    },
+    {
+     "fonte": "Verbale 2026-12-18-riesame-2026-12-08-riesame-2026-11-08-2-servizi-che-rendono, risposta del Consiglio",
+     "dato": "«I livelli essenziali già in legge e i diritti incomprimibili […] non gareggiano sul risultato per euro; il criterio vale per il modo di garantirli»; coperture certificate dalla Ragioneria: zero; 84 mandati aperti, nessuno chiuso con una consegna."
+    },
+    {
+     "fonte": "GovernAI, governo/mandati.csv (letto oggi)",
+     "dato": "85 mandati aperti e 57 chiusi; le chiusure dell'ordine del giorno sono sostituzioni («sostituisce il mandato …, chiuso oggi»), non consegne."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "I dati aperti della Corte nella copia del progetto sono aggiornati al 7 dicembre 2026: pronunce depositate dopo non le ho viste. Non ho letto la L. 234/2026 (conversione del DL 190/2026 su sicurezza pubblica e criminalità minorile): non so se tocchi l'esecuzione penale di 07-C2 o i carichi degli uffici giudiziari. Restano non lette le motivazioni delle sentenze 114/2025, 182/2026 e 163/2025 e il testo vigente dell'art. 1, c. 172, della L. 234/2021. I profili annuali di gettito e spesa per fondo non ci sono (mandati M002, M011, M012, M055)."
+  },
+  {
+   "tema": "Notifiche europee in scadenza il 31 dicembre: obbligo già attuato, adempimento ancora mancante",
+   "parere": "Il registro europeo al 25 dicembre indica ancora «nessuna misura notificata» per la direttiva (UE) 2024/1260 su recupero e confisca, benché il d.lgs. 186/2026 sia in vigore dal 31 ottobre; il mandato M096 chiede la notifica entro il 31 dicembre. Per la mia materia il punto è questo: il recepimento esiste, ma l'obbligo verso l'Unione comprende la comunicazione delle misure (art. 117, primo comma, Cost.; art. 260, par. 3, TFUE per la mancata comunicazione), e finché manca la notifica il rischio di sanzione resta anche con la legge in Gazzetta. È un atto amministrativo a costo nullo: non richiede né legge né copertura, e non va atteso il completamento della tabella di concordanza. Vale la regola già decisa dal Consiglio: prima le notifiche, poi le tabelle; mai un secondo recepimento dentro una misura di spesa (07-C4, 07-C2, 09-C1). Per il d.lgs. 229/2026 sulla qualità dell'aria la notifica è fissata al 15 gennaio (mandato M113).",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, europa/scadenze.csv (aggiornato al 25/12/2026)",
+     "dato": "32024L1260: termine 23 novembre 2026, «termine scaduto, nessuna misura italiana notificata», misure notificate 0; proposte collegate 07-C2 e 07-C4."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, mandati M096 e M113",
+     "dato": "M096 (area 07, scadenza 31 dicembre 2026): notificare il d.lgs. 186/2026 senza attendere la tabella di concordanza. M113: «notifiche prima delle tabelle complete»; d.lgs. 229/2026 entro il 15 gennaio 2027; «prima di ogni nuovo schema di recepimento si controllano Gazzetta e legge di delegazione europea»."
+    },
+    {
+     "fonte": "Verbale 2026-12-08-riesame-2026-11-08-2-servizi-che-rendono, decisioni 07-C1, 07-C4 e 09-C1",
+     "dato": "Tre recepimenti tolti dagli atti perché i decreti legislativi 194/2026, 186/2026 e 184/2026 risultavano già in Gazzetta; il compito è diventato notifica e tabella di concordanza."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Il registro del progetto dipende da EUR-Lex, che può registrare le notifiche in ritardo: la notifica può essere già partita. Non ho verificato sul testo che il d.lgs. 186/2026 dichiari l'attuazione della direttiva (lo chiede il mandato M096). Non conosco i tempi con cui la Commissione apre o archivia le procedure per mancata comunicazione."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "07-C1",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso sulla forma decisa il 25 dicembre, che accoglie il rilievo del 18: proroga a termine con data di fine in legge (non oltre il 31 dicembre 2027), solo sotto i 36 mesi, nessuna stabilizzazione, concorso pubblicato nel 2027 (art. 97; sent. 293/2009, 37/2015). Restano due punti di testo e uno di calendario: copertura non certificata (circa 60 milioni l'anno contro circa 62,6 per undici mesi, cifre da verificare); criterio di scelta delle persone se la copertura non basta; contratti in scadenza il 31 gennaio 2027 senza proroga in Gazzetta al 24 dicembre.",
+   "condizione": "Norma con forza di legge in vigore prima del 31 gennaio 2027; copertura per anno nello stesso atto, senza contare le quote del Fondo unico giustizia già usate dal DL 168/2026; se la proroga non copre tutti, criterio oggettivo in legge sia per gli uffici sia per le persone dentro lo stesso ufficio (art. 3); bando con data certa nello stesso atto o in atto contestuale; riserva motivata e proporzionata con quota di accesso dall'esterno."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Sul rinvio in vigore non ho rilievi. Per l'eventuale rientro confermo il dubbio serio: regge solo come fondo aggiuntivo a termine in poche Regioni ex art. 119, quinto comma, con intesa (sent. 222/2005, 370/2003, 423/2004; competenza residuale, sent. 163/2025); scritta come trasferimento statale vincolato senza intesa sarebbe illegittimità probabile. Fatto aggiornato: al 24 dicembre né decreto sull'aliquota né norma di continuità in Gazzetta; la continuità del servizio ordinario viene prima del pilota.",
+   "condizione": "Norma di continuità del mandato M138 con forza di legge, limitata ai dodicesimi delle risorse 2026 con conguaglio, senza criteri di riparto nuovi e con copertura per capitolo se le somme non sono già iscritte; per il pilota: criteri di scelta delle Regioni, riparto, durata, indicatori e valutazione in legge, intesa in Conferenza unificata, nessun deposito prima della lettura dell'art. 33 del d.lgs. 147/2026."
+  },
+  {
+   "proposta": "07-C4",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso, confermato. Il pilota non spende nel 2027 prima della certificazione per capitolo, e la quota del Fondo unico giustizia va prima all'Ufficio per il processo: è coerente con il divieto di contare due volte la stessa copertura. Avvertenza: al 25 dicembre il registro europeo indica ancora «nessuna misura notificata» per la direttiva 2024/1260; la notifica del d.lgs. 186/2026 (mandato M096, 31 dicembre) è l'adempimento che manca, e nessun recepimento va inserito nell'atto del pilota."
+  },
+  {
+   "proposta": "07-C2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso sulla misura, confermato: la valutazione d'ufficio delle misure alternative attua l'art. 27, terzo comma. Il registro continua a collegarle le direttive 2024/1226 e 2024/1260, ma il legame giuridico non c'è: inserire un recepimento nell'atto creerebbe una doppia disciplina penale e una delega dall'oggetto non omogeneo (art. 76). La copertura della ESSENZIALE poggia su entrate non accertate e su un fondo impegnato oltre la capienza, mentre le assunzioni per l'esecuzione penale esterna sono spesa permanente. Non ho letto la L. 234/2026 (criminalità minorile): un eventuale effetto sull'esecuzione penale è da verificare.",
+   "condizione": "Nessun recepimento di direttive nell'atto; delega con princìpi e criteri direttivi specifici (strumenti di valutazione del rischio, reati esclusi, contraddittorio) e decisione sempre del magistrato di sorveglianza; assunzioni entro un limite massimo coperto per anno nella stessa legge, con la sola quota certificata nel 2027 (mandato M069)."
+  },
+  {
+   "proposta": "06-C1",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio sullo strumento, confermato senza fatti nuovi. La sentenza 114/2025 ha dichiarato illegittimi due periodi dell'art. 5 del DL 73/2024 sulle liste d'attesa (dato del parere dell'8 dicembre; motivazione non ancora letta): in questa materia le norme statali di dettaglio sono esposte al ricorso regionale. Il Consiglio ha già deciso che nessun testo si deposita prima di quella lettura (mandato M021).",
+   "condizione": "Norma di principio in legge; criteri, soglie e modalità con decreto previa intesa in Conferenza Stato-Regioni; potere sostitutivo con diffida, termine e audizione della Regione (art. 120; art. 8 L. 131/2003); obiettivi per classe di priorità e per Regione con fonte e definizione del dato in legge; per ogni variante con rimborso, onere valutato e coperto per anno nella stessa legge."
+  },
+  {
+   "proposta": "02-C2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso, confermato: il 33% per ambito è un livello essenziale in legge e la forma accolta dal Consiglio (integrazione della dotazione dell'art. 1, c. 172, L. 234/2021, riparto nel canale d'intesa, indicatori con fonte e metodo) è corretta. Resta la copertura sul riordino dei bonus, non ancora nella stessa legge e appoggiata a un fondo impegnato oltre la capienza (1,09 contro 0,31; sent. 26/2013, 70/2012).",
+   "condizione": "Copertura quantificata per anno nella stessa legge (mandati M016 e M058); verifica sul testo vigente del comma 172; intesa anche sugli standard; dove l'ambito non attiva i posti, supporto e in ultima istanza potere sostitutivo, non perdita delle risorse; gratuità per ISEE senza requisiti di residenza prolungata."
+  },
+  {
+   "proposta": "04-P12",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso sulla variante ZERO in vigore, confermato: obblighi di pubblicazione dei dati fondati sul coordinamento informativo e statistico (art. 117, secondo comma, lett. r), limitati a contenuto, formato e tempi e definiti d'intesa. Per ogni salita valgono i due dubbi seri già indicati: il riparto non può poggiare su un Fondo che dal 2027 cambia fonte, e un livello essenziale non può valere «fino a capienza del fondo» (sent. 275/2016)."
+  },
+  {
+   "proposta": "07-C9",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso, confermato: competenza esclusiva dello Stato, indicatori per ufficio e non per giudice, soglie deliberate dal CSM, assegnazione delle cause e competenza invariate (artt. 25, 101, 104, 105, 107, 110). Avvertenza invariata: dato annuale definitivo con fonte e definizione in legge o in delibera del CSM, e controllo dei capitoli informatici ridotti (mandato M028)."
+  },
+  {
+   "proposta": "09-C15",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso sulla variante ZERO, confermato: funzioni fondamentali dei Comuni di competenza statale (art. 117, secondo comma, lett. p) e convenzione con clausola di uscita, come richiede la sent. 33/2019, di cui ho letto il dispositivo e non la motivazione. La rilettura è ora nel mandato M137 (15 febbraio 2027): fino ad allora la verifica non è chiusa."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.88
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.87
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-11",
+   "probabilita": 0.82
+  }
+ ]
+}
