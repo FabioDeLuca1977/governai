@@ -823,9 +823,7 @@
    "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=299",
    "https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=101"
   ],
-  "https://eur-lex.europa.eu/oj/direct-access.html": [
-   "https://eur-lex.europa.eu/statistics/statistics.html"
-  ]
+  "https://eur-lex.europa.eu/oj/direct-access.html": []
  },
  "ultimo_completo": "2026-12-22",
  "serie": {
@@ -1202,7 +1200,7 @@
   "04k_corrente_interrotta_2024": "a80cc4f54a008e9dcd104d3df888c457bb01e92de0a4b6f426a9050a4f2be6f0",
   "04l_contratto_rfi_opere": "c742056d2e1a01a63f427d302c7fe1eedaade1b3677ccf4624e698f6d03099fa",
   "04l_contratto_rfi_prossime": "88018584f8fc4be89c6432bdf3a3303667d002e281293f09af13f4e16ed09de8",
-  "04l_gare_ferroviarie_aperte": "36ff51f3ae950710b9ca75d2308384db329d69bfa9fed1ddcf65d6aba8d82fa6",
+  "04l_gare_ferroviarie_aperte": "02aa3613dde89da3cf1c5b1594cecd63d0290cf6f1f1cb44ab57efe28227d13f",
   "04l_opere_gia_assegnate": "f9d0aeaca578b437f2c5b61d70e4d162799a5ed326fa35bf44821fd6f0c03479",
   "04l_pnrr_ferrovie": "6b4ce543e72b66e4650dce9f5397bfab8ba7dd7f0cee1fe7225ca21ae4e34715",
   "04m_scenari_2027": "365755e7cf7818d6b2ab53bc2505646eeadf2b5793e24c0000bb2bf7c3e36b77",

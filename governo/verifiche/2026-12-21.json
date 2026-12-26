@@ -2,8 +2,10 @@
  "seduta": "2026-12-21",
  "verificata": "2026-12-26",
  "eta_giorni": 5,
- "esito": "confermata",
- "motivi": [],
+ "esito": "da riesaminare",
+ "motivi": [
+  "le regole del sistema sono cambiate dalla seduta (vedi catena di integrità)"
+ ],
  "note": [],
  "titolo": "Seduta d'ufficio del lunedì: revisione del momento con le allerte attive (inflazione al 5,6%, debito in salita, disoccupazione giovanile al 21,8%, fiducia dei consumatori in calo)"
 }

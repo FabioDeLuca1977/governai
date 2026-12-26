@@ -1,15 +1,14 @@
 # Bollettino GovernAI — 2026-12-26
 
-*Generato automaticamente da `sistema/pipeline.py` alle 09:53. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 13:06. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
 - Dataset Eurostat aggiornati: nessuno
-- File ufficiali aggiornati: 3
-- Serie cambiate e archiviate in `dati/storico/`: 10h_carburanti_province, 10h_carburanti_regioni, 10h_carburanti_servito
-- Documenti nuovi sulle pagine osservate: 1
-  - EUR-Lex - Gazzetta ufficiale UE: https://eur-lex.europa.eu/statistics/statistics.html
+- File ufficiali aggiornati: 0
+- Serie cambiate e archiviate in `dati/storico/`: 04l_gare_ferroviarie_aperte
+- Documenti nuovi sulle pagine osservate: 0
 
 ## 2. Cruscotto
 
@@ -72,19 +71,18 @@ Dettaglio: `programma/selezione_momento.md`.
 
 ## 5. Revisione AI richiesta
 
-**1 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] EUR-Lex - Gazzetta ufficiale UE: https://eur-lex.europa.eu/statistics/statistics.html → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+Nessuna revisione necessaria.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 3, documenti nuovi 1, serie cambiate 3, errori 0
+- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 0, documenti nuovi 0, serie cambiate 1, errori 0
 - doppio controllo: {'confermato': 7}; revisioni registrate: 69
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
 - legislazione: archivio GU: 1467 atti, 1467 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- europa: europa: 1344 atti GU L in archivio, 336 negli ultimi 30 giorni; 148 direttive con termine (24 critiche, 12 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 24
+- europa: europa: 1344 atti GU L in archivio, 336 negli ultimi 30 giorni; 147 direttive con termine (24 critiche, 12 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 27; ERRORI: dpe_aggiornamenti
 - costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 900 previsioni, 0 verificate oggi, 42 verificate in totale
-- verifica sedute: 6 attive, 4 confermate, 2 da riesaminare
+- consiglio: 945 previsioni, 0 verificate oggi, 42 verificate in totale
+- verifica sedute: 6 attive, 0 confermate, 6 da riesaminare; riesame accodato: 2026-12-26-riesame-2026-12-22-riesame-2026-12-11-riesame-2026-11-08-4-idee-dagli-altri-programmi.md
 - controlla.py: avvisi: 0  ->  bilancio.md
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md

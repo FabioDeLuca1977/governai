@@ -1,12 +1,10 @@
 {
- "generato": "2026-12-26T09:54",
+ "generato": "2026-12-26T13:08",
  "schede": {
   "pensione-67-anni": {
    "stato": "fonte_cambiata",
    "riverifica": "2027-03-20",
    "fonti_cambiate": [
-    "https://leg16.camera.it/410?idSeduta=0562&tipo=stenografico",
-    "https://leg16.camera.it/temiap/temi16/DOL0302.pdf",
     "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.pensioni-requisiti-aggiornati-per-il-2027-e-il-2028.html"
    ]
   },
