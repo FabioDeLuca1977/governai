@@ -13,7 +13,7 @@ import json
 import re
 import subprocess
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 import numpy as np
@@ -788,7 +788,7 @@ def ferrovie() -> dict:
     it_ = pn[pn.gruppo == "Stato Fase Iter di Progetto"].set_index("voce")
     val = pn[pn.gruppo == "Esito Ultima Validazione"].set_index("voce")
     man = d["manovra"]
-    v = {"data": giorno(data), "gare": len(g), "fine_gennaio": int((g.scadenza <= f"{data[:4]}-01-31").sum() if data[5:7] == "01" else (g.scadenza <= f"{int(data[:4]) + 1}-01-31").sum()),
+    v = {"data": giorno(data), "gare": len(g), "entro_mese": int((g.scadenza <= (date.fromisoformat(data) + timedelta(days=30)).isoformat()).sum()),
          "costo": it(opere.costo.sum() / 1000), "assegnati": it(opere.assegnati.sum() / 1000), "in_gara": len(in_gara), "gia_assegnate": len(ass),
          "manovra_totale": it(sum(x[1] + x[2] for x in man) / 1000, 1), "manovra_manut": it(sum(x[1] + x[2] for x in man[:2])),
          "attesa": len(attesa), "senza_max": it((senza.assegnati / senza.costo).max() * 100), "cdp": CDP_RFI,

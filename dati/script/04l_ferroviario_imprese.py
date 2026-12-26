@@ -1,6 +1,8 @@
 """Pagina «Per le imprese», prova sul ferroviario: gare aperte (TED), opere RFI (contratto MIT-RFI), PNRR ferroviario.
 
 Uso:  python 04l_ferroviario_imprese.py            gare aperte e contratto RFI (meno di un minuto)
+      Gira ogni mattina con la sentinella (sistema/config.yaml, parametri.ogni_giorno). Le gare si aggiornano sempre;
+      il contratto RFI si rilegge solo se ci sono PyMuPDF e il PDF, altrimenti restano le serie già salvate.
       python 04l_ferroviario_imprese.py --pnrr X   anche il PNRR; X è la copia di PNRR_Progetti.csv (317 MB, si scarica a mano)
 
 Se un totale del contratto non torna con quello stampato nel documento, lo script si ferma.
@@ -12,7 +14,6 @@ import time
 from datetime import date
 
 import pandas as pd
-import pymupdf
 import requests
 
 from fonti import HEADERS, salva, scarica
@@ -140,6 +141,7 @@ def leggi_parti(parti, p, codice, stati, w, y0, y1, ordina):
 
 def contratto():
     """Legge le tabelle per posizione delle parole: l'estrazione riga per riga sposta gli stati di una riga."""
+    import pymupdf  # PyMuPDF: c'è sul computer, non sui server di GitHub
     d = pymupdf.open(scarica(CDP, "04l_contratto_mit_rfi_2025.pdf"))
     numero = re.compile(r"^-?\d{1,3}(\.\d{3})*,\d{1,2}$")
     f = lambda s: float(s.replace(".", "").replace(",", "."))
@@ -205,12 +207,18 @@ def pnrr(percorso: str) -> pd.DataFrame:
 
 
 if __name__ == "__main__":
-    o, prossime, parti = contratto()
-    salva(o, "04l_contratto_rfi_opere", "MIT-RFI, contratto di programma 2022-2026, aggiornamento 2025", CDP, "milioni di euro; tabelle A e B, totali controllati con la Tavola 1", AREA)
-    salva(prossime, "04l_contratto_rfi_prossime", "MIT-RFI, contratto di programma 2022-2026, aggiornamento 2025", CDP, "parti finanziate fino ai lavori, ancora in autorizzazione o in gara; importi dell'intera opera", AREA)
-    print(parti.groupby(["fase_finanziata", "stato"]).size().to_string())
     g = gare()
+    if len(g) < 10:  # di solito sono più di 50: un elenco così corto è un guasto di TED, non una notizia
+        raise SystemExit(f"solo {len(g)} gare: troppo poche, resta l'elenco precedente")
     salva(g, "04l_gare_ferroviarie_aperte", "TED, gazzetta europea degli appalti", TED, f"gare con scadenza dal {OGGI}; importi stimati senza IVA", AREA)
     salva(esiti(), "04l_opere_gia_assegnate", "TED, gazzetta europea degli appalti", TED, "esiti per opere che il contratto dà ancora in gara; senza nomi di imprese", AREA)
+    try:
+        o, prossime, parti = contratto()
+    except (ImportError, requests.RequestException) as e:
+        print(f"contratto RFI non riletto ({e.__class__.__name__}): restano le serie già salvate")
+    else:
+        salva(o, "04l_contratto_rfi_opere", "MIT-RFI, contratto di programma 2022-2026, aggiornamento 2025", CDP, "milioni di euro; tabelle A e B, totali controllati con la Tavola 1", AREA)
+        salva(prossime, "04l_contratto_rfi_prossime", "MIT-RFI, contratto di programma 2022-2026, aggiornamento 2025", CDP, "parti finanziate fino ai lavori, ancora in autorizzazione o in gara; importi dell'intera opera", AREA)
+        print(parti.groupby(["fase_finanziata", "stato"]).size().to_string())
     if "--pnrr" in sys.argv:
         salva(pnrr(sys.argv[sys.argv.index("--pnrr") + 1]), "04l_pnrr_ferrovie", "Italia Domani, progetti del PNRR (CC BY 4.0)", PNRR, "componente M3C1; dati estratti il 13/06/2026", AREA)

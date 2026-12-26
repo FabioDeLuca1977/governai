@@ -104,6 +104,7 @@ pagine:
 # --- Parametri ---------------------------------------------------------------------
 parametri:
   rieseguire_tutto_ogni_giorni: 7   # rilancio completo degli script anche senza segnali di aggiornamento
+  ogni_giorno: ["04l"]               # script da rilanciare ogni mattina: 04l = gare ferroviarie aperte (TED)
   soglia_variazione_rilevante: 0.05  # variazione relativa di un indicatore annuo che richiede revisione AI
   governo_riesame_giorni: 90         # oltre questa età una seduta del Consiglio si riesamina comunque
   governo_soglia_riesame: 0.15       # variazione relativa di un indicatore che fa riesaminare una seduta

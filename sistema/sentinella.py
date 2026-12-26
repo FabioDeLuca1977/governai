@@ -213,6 +213,8 @@ def main() -> int:
     if completo:
         da_lanciare = sorted(p for p in SCRIPT.glob("*.py") if p.name != "fonti.py")
     else:
+        # aree che cambiano ogni giorno senza un file da sorvegliare (es. 04l: gare aperte su TED)
+        aree |= set(conf.get("parametri", {}).get("ogni_giorno", []))
         da_lanciare = sorted({s for s in (script_area(x) for x in aree) if s})
     esito["modalita"] = "completo" if completo else ("mirato" if da_lanciare else "nessun aggiornamento")
 
