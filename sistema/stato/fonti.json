@@ -283,7 +283,7 @@
   "https://dati.anticorruzione.it/opendata/download/dataset/cig-2025/filesystem/cig_csv_2025_04.zip": "||269",
   "https://dati.anticorruzione.it/opendata/download/dataset/cig-2025/filesystem/cig_csv_2025_05.zip": "||269",
   "https://dati.anticorruzione.it/opendata/download/dataset/cig-2025/filesystem/cig_csv_2025_06.zip": "||269",
-  "https://dati.camera.it/ocd/dump/atto-19.rdf.zip": "\"14714001-1d6d46-6636174c04880\"|Thu, 24 Dec 2026 13:48:02 GMT|1928518",
+  "https://dati.camera.it/ocd/dump/atto-19.rdf.zip": "\"14714001-1d6c45-6637587077400\"|Fri, 25 Dec 2026 13:44:48 GMT|1928261",
   "https://dati.camera.it/ocd/dump/votazione-19.rdf.zip": "\"14714024-3b5fbb-661a7d9df80c0\"|Wed, 02 Dec 2026 14:56:43 GMT|3891131",
   "https://dati.inail.it/opendata_files/downloads/daticoncadenzasemestraleinfortuni/Tabelle_nazionali_cadenza_semestrale.pdf": "\"2088f8687-1b3a83-662e8928454ec\"|Fri, 18 Dec 2026 13:34:50 GMT|1784451",
   "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/ALUCORSOINDCLASTA20242520250831.csv": "||5708520",
@@ -400,7 +400,7 @@
   "https://www.mef.gov.it/export/sites/MEF/inevidenza/2026/article_00393/Italys-DBP-2027.pdf": "W/\"624677-1792054861521\"|Thu, 15 Oct 2026 09:01:01 GMT|624677",
   "https://www.mim.gov.it/documents/20182/8426729/Principali+dati+della+scuola+-+Focus+avvio+anno+scolastico+2024-2025.pdf": "|Fri, 20 Sep 2024 08:56:48 GMT|1760480",
   "https://www.mim.gov.it/documents/20182/8938897/Focus_Alunni+con+disabilit%C3%A0+aa.ss.202122_202223.pdf": "|Tue, 21 Jan 2025 13:47:35 GMT|2398413",
-  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv": "\"3c2939-6637080995655\"|Fri, 25 Dec 2026 07:45:05 GMT|3942713",
+  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv": "\"3c42c7-663849e5e5ece\"|Sat, 26 Dec 2026 07:45:04 GMT|3949255",
   "https://www.money.it/IMG/pdf/KklyftQr6Lt4gPbV6GZ11hD2XcCbJBLRyMLDRxeC.pdf": "\"6a2bba19-1262bb\"|Fri, 12 Jun 2026 07:49:45 GMT|1204923",
   "https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf": "\"0x8DE06405E9D5D60\"|Wed, 08 Oct 2025 07:57:46 GMT|4185609",
   "https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2026-en.pdf": "\"0x8DEDC3FD4B4D873\"|Tue, 07 Jul 2026 15:53:04 GMT|10177392",
@@ -413,7 +413,7 @@
   "https://www.salute.gov.it/new/sites/default/files/imported/C_17_pubblicazioni_3523_allegato.pdf": "|Fri, 02 Jan 1970 08:00:00 GMT|",
   "https://www.snpambiente.it/wp-content/uploads/2026/10/consumo_suolo_2026_dati_principali-1.xlsx": "|Tue, 27 Oct 2026 07:50:08 GMT|1725572",
   "https://www.uil.it/documents/Analisi%20Uil%20su%20attuazione%20Decreto%20Flussi.pdf": "\"cfdc7d87e1dedc1:0\"|Fri, 08 May 2026 11:55:13 GMT|188578",
-  "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf": "\"2a72f0-61b526de1b38b\"|Thu, 20 Jun 2024 13:38:25 GMT|2781936",
+  "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf": "W/\"2a72f0-61b526de1b38b\"|Thu, 20 Jun 2024 13:38:25 GMT|2781936",
   "https://www.welforum.it/wp-content/uploads/2020/02/Seconda-Relazione-Parlamento-legge-112-2016_Ludovisi_RS-17gen20.pdf": "|Tue, 04 Feb 2020 15:22:18 GMT|512604",
   "https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.zip": "\"fb23c-65021cb5a584e\"|Thu, 23 Apr 2026 14:52:16 GMT|1028668",
   "https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.zip?d=1615465800": "\"fb23c-65021cb5a584e\"|Thu, 23 Apr 2026 14:52:16 GMT|1028668"
@@ -823,7 +823,9 @@
    "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=299",
    "https://www.gazzettaufficiale.it/gazzetta/unione_europea/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=101"
   ],
-  "https://eur-lex.europa.eu/oj/direct-access.html": []
+  "https://eur-lex.europa.eu/oj/direct-access.html": [
+   "https://eur-lex.europa.eu/statistics/statistics.html"
+  ]
  },
  "ultimo_completo": "2026-12-22",
  "serie": {
@@ -1515,9 +1517,9 @@
   "10g_pressione_fiscale_voci": "73233ac101adf2e38a3b5932d6178ce1e20e8e3cf931adf3551207e938b49727",
   "10g_reddito_reale_famiglie": "da9da4e167f199b19da25d8fd4baf14bd0d9d3b75483bc7bfa410cf34b8b78c7",
   "10h_carburanti_europa": "b631c98f6ff02bcf79148ceea9b20ae663f6be37daeaa6478662a3a147f15c55",
-  "10h_carburanti_province": "7dcc8a7d98441b5cb9f91883fd5e2a247a5a51b60fd830e2c131bceff5e44b9f",
-  "10h_carburanti_regioni": "7ac6dbc72cb7dc95d8ac92a4f38ba749c716f2fe526a01fa052cefdc392ac320",
-  "10h_carburanti_servito": "2e36f64d8ed9293c7e6281173004450ef6fd4486871ee4f8b70a13dcc05f00c5",
+  "10h_carburanti_province": "de22fa8846337cb173239315820d47b468194b6ca394a93b6a090e5650d01bee",
+  "10h_carburanti_regioni": "ca3ea99bc3def15715c29147875900762a89af7b95522fa6b20ea9dd206cfda8",
+  "10h_carburanti_servito": "8a3bb9a498e81b4eef6f4c44f0001c873138cd19ab5cbcf281858fdbc518f63f",
   "10h_carburanti_settimane": "1952824903d62af4c795bed4031bf5a8ec716f1a886b7489bb7ba08aa4b7ca6b",
   "10h_prezzi_consumo_mensili": "edf69a4bc092337f935d34cd5627d598cda66ce2931aae961b94152e3b8651d1",
   "11_omicidi_dal_1993_it": "97c8c559c94022e7636960b9b5511049571811cff7d93640ee009689ef57b70b",

@@ -1,19 +1,35 @@
 {
- "data": "2026-12-25T13:25:21",
+ "data": "2026-12-26T09:47:09",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [],
  "file_aggiornati": [
-  "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
-  "https://www.istat.it/wp-content/uploads/2026/10/SR-Spese-2025_Tavole-allegate.xlsx",
+  "https://dati.camera.it/ocd/dump/atto-19.rdf.zip",
+  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
- "documenti_nuovi": [],
+ "documenti_nuovi": [
+  {
+   "pagina": "EUR-Lex - Gazzetta ufficiale UE",
+   "aree": [
+    "00",
+    "01",
+    "03",
+    "08",
+    "09"
+   ],
+   "documento": "https://eur-lex.europa.eu/statistics/statistics.html"
+  }
+ ],
  "errori": [],
  "script": {
-  "06e_sanita_spesa_privata.py": "ok",
   "10c_fisco_aliquote.py": "ok",
-  "10h_carburanti.py": "ok"
+  "10h_carburanti.py": "ok",
+  "13_proposte_camera.py": "ok"
  },
- "serie_cambiate": [],
+ "serie_cambiate": [
+  "10h_carburanti_province",
+  "10h_carburanti_regioni",
+  "10h_carburanti_servito"
+ ],
  "modalita": "mirato"
 }
