@@ -1,0 +1,248 @@
+{
+ "esperto": "giurista",
+ "sintesi": "Risposta alla domanda del riesame. Il motivo di oggi è che «le regole del sistema sono cambiate»: dopo la registrazione della seduta del 18 dicembre (evento n. 254 della catena di integrità) risultano cambiati due file, il modulo che compone le pagine dell'osservatorio europeo (europa/uscite.py, 20 dicembre) e il file dei parametri (sistema/config.yaml, 26 dicembre), dove è stata aggiunta una sola riga che fa rilanciare ogni mattina lo script delle gare ferroviarie. Nessuna delle due modifiche tocca regolamento, Carta, ruoli, rubrica, motore, soglie del riesame o quadro giuridico: in diritto non cambia nulla e nessuna proposta passa a «illegittimità probabile». Sulla domanda originale confermo il parere del 18 dicembre: uno spreco non ritorna solo se la regola sta in una fonte che una legge di bilancio non può cambiare in silenzio (L. 243/2012, regolamenti parlamentari, obblighi dell'Unione), e tutti i giudizi restano «condizionato» perché nessun testo è stato depositato. Aggiorno i fatti: al 27 dicembre la legge di bilancio 2027 è stata approvata dalla sola Camera e non è legge; il nuovo regolamento europeo di esenzione sugli aiuti di Stato risulta adottato il 16 dicembre ma numero e testo non sono riscontrati sulla Gazzetta dell'Unione; il registro europeo collega ancora la direttiva 2024/1226 a misure con cui non ha rapporto; tre consegne scadono il 31 dicembre (M096, M099, M100) e di nessuna c'è traccia negli atti che ho potuto leggere.",
+ "pareri": [
+  {
+   "tema": "Motivo del riesame: quali regole sono cambiate dal 18 dicembre e che effetto hanno in diritto",
+   "parere": "Nessun effetto. La seduta del 18 dicembre è stata registrata nella catena il 20 dicembre (evento n. 254). Da allora all'ultimo evento (n. 285 del 27 dicembre) due soli eventi hanno il campo «regole_cambiate» non vuoto. (1) Evento n. 258 del 20 dicembre, file europa/uscite.py: aggiunge nomi semplici per direttive e procedure nelle pagine del sito; la funzione che prepara l'ordine del giorno del Consiglio non è modificata. È la stessa modifica che ha già fatto riaprire le altre tre sedute. (2) Evento n. 283 del 26 dicembre, file sistema/config.yaml: ho letto la differenza, è una riga aggiunta tra i parametri («ogni_giorno», con lo script 04l delle gare ferroviarie aperte) che decide quali dati si scaricano ogni mattina. Le righe vicine che contano per il Consiglio, cioè l'età massima di una seduta (90 giorni) e la soglia di variazione degli indicatori che fa scattare il riesame (15%), sono identiche. Regolamento del Consiglio, Carta, ruoli, rubrica, motore e parametri del controllo costituzionale non compaiono tra i file cambiati. Tre conseguenze. La regola 12 non chiede nulla di nuovo, perché nessun obbligo dell'Unione è entrato o uscito per effetto di queste modifiche. Le decisioni del 18 dicembre non hanno un vizio sopravvenuto: il riesame serve solo ad aggiornare i fatti, e vanno confermate le misure in vigore, che oggi sono le 86 del verbale del 23 dicembre sui servizi. Infine un rilievo di metodo, che è una scelta di disegno e spetta alle persone del progetto: il file dei parametri contiene insieme regole di decisione e impostazioni tecniche di scarico dei dati, quindi ogni ritocco tecnico fa riaprire tutte le sedute; questo è il terzo riesame della stessa seduta in diciotto giorni, e ognuno aggiunge carico agli stessi uffici senza una decisione da prendere, contro il vincolo della domanda di non creare nuova burocrazia.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, integrita/catena.jsonl (letto il 27/12/2026), eventi dal n. 254 al n. 285",
+     "dato": "Evento n. 254 del 20/12/2026: seduta 2026-12-18-riesame-2026-12-09-riesame-2026-11-08-3-sprechi-che-non-tornano. Eventi successivi con regole cambiate: n. 258 del 20/12/2026 (europa/uscite.py) e n. 283 del 26/12/2026 (sistema/config.yaml). Tutti gli altri: elenco vuoto."
+    },
+    {
+     "fonte": "Deposito del progetto, modifica 9234a14 del 26/12/2026 a sistema/config.yaml (differenza letta il 27/12/2026)",
+     "dato": "Una riga aggiunta nella sezione parametri: «ogni_giorno: [\"04l\"]», script da rilanciare ogni mattina (gare ferroviarie aperte). Invariati governo_riesame_giorni (90) e governo_soglia_riesame (0,15)."
+    },
+    {
+     "fonte": "Deposito del progetto, modifica 65bf2f1 del 20/12/2026 a europa/uscite.py (statistica della differenza riletta il 27/12/2026; contenuto letto per il parere del 26/12)",
+     "dato": "18 righe aggiunte e 2 tolte: nuova funzione nomi_semplici() per il sito; la funzione dell'ordine del giorno del Consiglio non è toccata."
+    },
+    {
+     "fonte": "governo/regolamento.md, sezione «Verifica continua e riesame», e integrita/catena.py (elenco REGOLE)",
+     "dato": "Il riesame scatta se cambiano le regole secondo la catena di integrità; tra i file contati come regole ci sono sistema/config.yaml ed europa/uscite.py."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "La catena registra i nomi dei file cambiati: non ho ricalcolato le impronte degli altri file di regole per controllare che siano davvero identici. Non ho verificato che cosa faccia lo script 04l né se i suoi dati entrino in qualche indicatore usato dal Consiglio: dal nome e dalla nota riguarda le gare ferroviarie, materia dell'area 04, non convocata. Se un parametro tecnico debba contare tra le regole che riaprono le sedute non è una questione giuridica."
+  },
+  {
+   "tema": "Durata delle regole, revisione della spesa e valutazione ex post: quale fonte le protegge dal cambio di governo",
+   "parere": "Confermato senza modifiche. Una legge ordinaria non vincola le leggi successive; le regole permanenti reggono in tre sedi: la L. 243/2012 per tetti di spesa e funzioni dell'Ufficio parlamentare di bilancio (modifica solo espressa e a maggioranza assoluta), i regolamenti di Camera e Senato per le regole di procedura (voto separato per superare un tetto, voto per misura sui rinnovi delle spese fiscali, conseguenza della valutazione mancante), gli obblighi dell'Unione già vigenti (percorso di spesa netta del Reg. 2024/1263; quadri di bilancio della direttiva 2011/85/UE come modificata dalla 2024/1265). Non serve una legge costituzionale e le regole non possono stare nella legge di bilancio. Solo ciò che è davvero recepimento della direttiva 2024/1265 gode della protezione europea: la parola «recepimento» si usa dopo la tabella di concordanza del mandato M090 (31/1/2027), come deciso. La revisione annuale ha già una base nel ciclo di bilancio (L. 196/2009, art. 22-bis) e va resa vincolante con i tetti, senza una procedura parallela. La base zero ha un limite preciso: la legge di bilancio azzera e riassegna solo la spesa rimodulabile; le spese che nascono da diritti soggettivi o da obblighi di legge si riducono solo modificando la legge sostanziale. La conseguenza della valutazione mancante può scriverla solo ciascuna Camera nel proprio regolamento e non può toccare la validità della legge approvata: può riguardare la durata dell'autorizzazione di spesa, se scritta nella legge stessa, o l'ammissibilità del rifinanziamento. Un fatto di calendario conferma perché la sede conta: al 27 dicembre la legge di bilancio 2027 è stata approvata dalla sola Camera (22 dicembre) e non è legge; nessuna riduzione di spesa per il 2027 è quindi «già scritta», e per la legge un risparmio esiste solo dopo la riduzione dello stanziamento e l'accertamento a consuntivo (L. 196/2009, art. 17). Limite da ripetere: la legge rinforzata protegge dalla deroga nascosta, non da una maggioranza assoluta che la modifica apertamente; quanto debba essere rigido il vincolo è una scelta di valori che spetta al Consiglio.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenza 88/2014 (registro verificato del progetto, costituzione/giurisprudenza_verificata.json)",
+     "dato": "Giudizio sulla L. 243/2012, legge di attuazione dell'art. 81, sesto comma, Cost., approvata a maggioranza assoluta."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 129/1981 e 120/2014 (registro verificato del progetto)",
+     "dato": "Autonomia organizzativa e contabile delle Camere: uffici e procedure presso le Camere richiedono il loro consenso e la modifica dei regolamenti."
+    },
+    {
+     "fonte": "GovernAI, europa/scadenze.csv (aggiornato al 27/12/2026; dati EUR-Lex), voce 32024L1265",
+     "dato": "Termine 31/12/2025, scaduto da 361 giorni; 12 misure italiane notificate, ultima il 30/10/2026; completezza non verificata; nessuna procedura d'infrazione registrata; proposte collegate 01-P16 e 01-P17."
+    },
+    {
+     "fonte": "Ordine del giorno di questa seduta, mandati M033, M034, M038, M090, M104",
+     "dato": "Tetti indicativi con atto del Governo (M033, 31/3/2027); disegno di legge unico di modifica della L. 243/2012 (M034, 30/4/2027); proposte di modifica dei regolamenti parlamentari (M038, 31/3/2027); tabella di concordanza della direttiva 2024/1265 (M090, 31/1/2027). Nessuno risulta consegnato."
+    },
+    {
+     "fonte": "Il Post, «La Camera ha approvato la legge di bilancio: ora manca il Senato», 22/12/2026; agenzia Dire, 22/12/2026 (fonti di stampa, ricerca del 27/12/2026)",
+     "dato": "Camera: voto finale del 22/12/2026 con 210 sì e 139 no, dopo la fiducia; testo al Senato (A.S. 2132), che deve approvarlo entro il 31 dicembre. Nessuna fonte trovata conferma l'approvazione definitiva."
+    },
+    {
+     "fonte": "Scheda 09-C12 (bilancio federale del Canada 1995; National Audit Office 2007) e scheda 01-P17 (note di Hacienda sulle revisioni AIReF)",
+     "dato": "Canada, revisione dei programmi 1994-1999: spesa riesaminata -18,9% in tre anni, ma occupazione pubblica tornata ai livelli precedenti nel 2003. Regno Unito, programma Gershon: dimostrato il 26% delle efficienze dichiarate. Spagna: 108 mld esaminati nel 2018-2021, proposte recepite solo in parte."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Quali delle 12 misure notificate coprano davvero gli obblighi della direttiva 2024/1265: nessuna tabella di concordanza è stata consegnata. Il contenuto dei Reg. (UE) 2026/2668 e 2026/2669 non è verificato sul testo. La quota del bilancio dello Stato oggi rimodulabile (mandato M033) non è nota: è il dato che decide quanto può valere ogni revisione. Il testo vigente dell'art. 22-bis della L. 196/2009 è da verificare su Normattiva. Non ho letto il resoconto del Senato: il sito non era consultabile e lo stato della legge di bilancio viene dalla stampa. La forma giuridica dei tetti in Svezia e Paesi Bassi resta da verificare su fonte primaria. La letteratura è divisa tra chi ritiene decisive le regole e chi la volontà politica. I regolamenti parlamentari non sono sindacabili dalla Corte: la loro osservanza dipende dalle Presidenze."
+  },
+  {
+   "tema": "Clausole di scadenza sulle spese fiscali (01-P2) e aiuti di Stato: il nuovo regolamento di esenzione a quattro giorni dalla fine del vecchio",
+   "parere": "La scadenza programmata è legittima; restano ferme le correzioni già decise: criteri e calendario nella delega (art. 76 Cost.; Corte cost. 192/2024), decorrenza dal periodo d'imposta successivo e salvezza di rate, crediti e investimenti avviati (L. 212/2000, art. 3), elenco delle agevolazioni che attuano obblighi dell'Unione o sono aiuti di Stato. Aggiorno e correggo il punto sugli aiuti. Il Reg. (UE) 651/2014 si applica fino al 31/12/2026, cioè per altri quattro giorni. Il nuovo regolamento generale di esenzione risulta adottato dalla Commissione il 16 dicembre, con applicazione dal 1° gennaio 2027: oggi lo riportano più fonti di settore, ma una sola ne indica il numero (2026/2814) e la durata fino al 2034, e io non l'ho riscontrato sulla Gazzetta ufficiale dell'Unione. Il 18 dicembre avevo scritto che i regimi già esentati restano coperti fino al 30/6/2027: secondo la nota dei servizi della Commissione sulle disposizioni transitorie, letta per un altro parere, quella è la regola generale, mentre per i regimi fiscali e gli aiuti regionali il termine sarebbe il 31/12/2027. È il termine che interessa 01-P2, ma viene da una nota dichiarata non vincolante e va letto sugli articoli. Quattro regole pratiche, invariate nella sostanza. (1) Nessun richiamo al regolamento nuovo in un testo prima della lettura dell'articolo pertinente; fino ad allora la base sicura per i regimi nuovi è il «de minimis». (2) Un regolamento europeo non proroga le leggi italiane: un'agevolazione che finisce il 31 dicembre 2026 per durata propria ha bisogno di una norma nazionale, e l'ultimo veicolo ordinario è la legge di bilancio, che non è ancora legge. Il Consiglio ha già deciso che si proroga o si lascia cessare regime per regime, non in blocco: è la prima applicazione concreta della clausola di scadenza. (3) Nella tabella del mandato M035 il limite europeo e la data scelta dal Consiglio restano in due colonne distinte, e la scadenza nazionale non può essere posteriore a quella europea (mandato M140, che ha sostituito M110). (4) Un rinnovo votato senza base europea valida è un aiuto illegale, con obbligo di recupero presso i beneficiari: la scheda che accompagna il voto di rinnovo deve contenere la verifica sugli aiuti. La regola del rinnovo per misura con copertura resta un autovincolo finché non entra nei regolamenti parlamentari (mandato M038) o nell'art. 21 della L. 196/2009.",
+   "evidenze": [
+    {
+     "fonte": "Eutekne, «Approvato il nuovo regolamento GBER per gli aiuti di Stato», 19/12/2026; Informazione Fiscale e CMS Law, note sul nuovo regolamento (fonti secondarie, ricerca del 27/12/2026)",
+     "dato": "Adozione della Commissione il 16/12/2026; sostituisce il Reg. (UE) 651/2014 dal 1/1/2027; periodo transitorio di almeno sei mesi, differenziato per categorie di aiuti. Numero 2026/2814 e validità fino al 2034 indicati dalla sola Eutekne: da verificare su EUR-Lex."
+    },
+    {
+     "fonte": "Commissione europea, DG Concorrenza, nota sulle disposizioni transitorie (letta il 16/12/2026 per il parere sulla prima seduta; non riletta oggi)",
+     "dato": "Regimi esentati dal Reg. 651/2014 attuabili fino al 30/6/2027; regimi fiscali e aiuti regionali fino al 31/12/2027. La nota dichiara di non essere vincolante; la durata del regime la decide lo Stato e non si estende da sola."
+    },
+    {
+     "fonte": "Reg. (UE) 651/2014, testo consolidato, artt. 58, par. 4, e 59 (letti per il parere del 12/12/2026)",
+     "dato": "Applicazione fino al 31/12/2026; al termine, i regimi esentati restano esentati per un periodo transitorio di sei mesi."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 192/2024 (registro verificato del progetto)",
+     "dato": "Illegittimità di deleghe prive di principi e criteri direttivi sufficientemente specifici."
+    },
+    {
+     "fonte": "MEF, Rapporto annuale sulle spese fiscali 2025 (citato nella scheda 01-P2) e Raccomandazione del Consiglio del 10/07/2026 (europa/semestre.md)",
+     "dato": "573 spese fiscali erariali per 129,7 mld nel 2026; riordino iscritto nel Piano strutturale per 7,37 mld; tra le raccomandazioni 2026: ridurre spese fiscali e sussidi ambientalmente dannosi."
+    },
+    {
+     "fonte": "Ordine del giorno di questa seduta, mandati M140, M035 e M099; programma/schede/01_economia.md (scheda 01-P2 letta il 27/12/2026)",
+     "dato": "M140 (area 01): entro il 31/12/2026 elenco, anche parziale, dei regimi fondati sul Reg. 651/2014 che finiscono a fine anno; entro il 15/1/2027 elenco dei regimi cessati con proposta scritta per ciascuno e riscontro delle date transitorie. M035: tabella delle 573 spese fiscali entro il 28/2/2027. La scheda 01-P2 non ha in testa l'avviso con la decisione in vigore chiesto dal mandato M099 (31/12/2026)."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto il testo del nuovo regolamento e non ne ho riscontrato numero, pubblicazione e data di entrata in vigore su fonte ufficiale. Non so quali categorie copra, con quali soglie, né come siano scritti gli articoli transitori: le due date vengono da una nota informale. Non so quali regimi italiani scadano il 31 dicembre né se la legge di bilancio all'esame del Senato li proroghi: l'elenco del mandato M140 non risulta consegnato. Quante delle 573 agevolazioni siano regimi di aiuto e quante derivino da obblighi dell'Unione: il censimento non esiste. Se gli sgravi contributivi gestiti dall'INPS rientrino nel perimetro. Le esperienze di Germania, Paesi Bassi e Canada sulle clausole di scadenza non sono documentate con fonte primaria negli archivi del progetto."
+  },
+  {
+   "tema": "Appalti, costi standard e automazione: trasparenza sugli enti, non sulle persone",
+   "parere": "Confermato; il Consiglio il 18 dicembre ha accolto i punti che avevo posto. Indicatori di rischio e costi standard sono di competenza statale (tutela della concorrenza e coordinamento informativo dei dati, art. 117, secondo comma, lett. e ed r, Cost.): lo Stato può obbligare tutti gli enti a trasmettere e pubblicare dati confrontabili, ma non può vincolare la destinazione dei risparmi su risorse proprie degli enti (art. 119 Cost.; Corte cost. 370/2003 e 423/2004). L'indicatore di rischio è un atto di conoscenza: nessun effetto automatico su esclusioni, sanzioni o valutazione delle imprese, contraddittorio dell'ente, soglia minima di casi e aggregazione negli enti piccoli, valutazione d'impatto e parere del Garante. È accolto anche il principio che un'indagine o una condanna per violazione delle misure restrittive dell'Unione non diventa un indicatore del cruscotto: gli obblighi di verifica delle stazioni appaltanti verso i soggetti sanzionati derivano dai regolamenti europei e restano interi. L'automazione è consentita (L. 241/1990, art. 3-bis; d.lgs. 36/2023, art. 30) a tre condizioni: regola conoscibile, decisione finale imputabile a un funzionario, non discriminazione (GDPR, art. 22; L. 132/2025; AI Act, alto rischio dell'allegato III dal 2/12/2027). La misura dei risultati riguarda processi e uffici; i registri che tracciano il singolo sono controllo a distanza (L. 300/1970, art. 4; d.lgs. 196/2003, art. 114). La modifica decisa il 18 dicembre per 09-C7 (base di partenza di almeno dodici mesi; misura congiunta di tempi, arretrato ed errori; dati solo per processo e per ufficio; impegni 2027 solo per processi con base rilevata) è giuridicamente corretta e riduce il rischio di identificare le persone, a una condizione: che anche la rilevazione degli errori resti per processo e per ufficio e non per operatore, altrimenti rientra dalla finestra il controllo individuale che il vincolo della domanda esclude. La separazione delle norme su valutazione individuale e uffici disciplinari da 09-C6 (mandato M122) resta corretta. Tutto questo è ancora principio accolto e non testo: metodo ed elenco degli indicatori sono attesi per il 31 marzo 2027.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenze 370/2003 e 423/2004 (registro verificato del progetto)",
+     "dato": "Illegittimità di fondi statali a destinazione vincolata in materie di competenza regionale."
+    },
+    {
+     "fonte": "Controllo giuridico del progetto su 08-P7 e 09-C7 (giuridico/conformita_COS_nuove.csv, letto per il parere del 18/12)",
+     "dato": "08-P7 condizionato: soglia minima di casi e aggregazione per gli enti piccoli, valutazione d'impatto e parere del Garante; il cruscotto attua il monitoraggio dell'art. 83 della direttiva 2014/24/UE. 09-C7 condizionato: serve una delega con criteri (Corte cost. 192/2024); risparmi solo ex post."
+    },
+    {
+     "fonte": "contesto.json di questa seduta (deciso_dal_consiglio) e verbale del 18 dicembre 2026, tabella delle decisioni",
+     "dato": "08-P7 ESSENZIALE, 09-C7 ESSENZIALE, 09-C6 ZERO, 09-C13 PILOTA, 08-P2 ZERO, 01-P2 PIENA, 01-P16 PIENA, 01-P17 ESSENZIALE; 09-C12 e 08-P11 rinviate. Per 08-P7: «un'indagine o una condanna per violazione delle sanzioni europee non diventa un indicatore del cruscotto»."
+    },
+    {
+     "fonte": "ANAC, Banca dati nazionale dei contratti pubblici, elaborazione del progetto (verbale dell'8 novembre)",
+     "dato": "Primo semestre 2025: 35,9% delle gare con una sola offerta (media UE 27%); numero di offerte noto solo per il 29% delle procedure non dirette."
+    },
+    {
+     "fonte": "Consiglio di Stato, sez. VI, sentenze n. 2270/2019 e n. 8472/2019 (estremi da verificare su giustizia-amministrativa.it)",
+     "dato": "Decisioni amministrative algoritmiche ammesse a condizione di conoscibilità, non esclusività della decisione automatica e non discriminazione."
+    },
+    {
+     "fonte": "Ordine del giorno di questa seduta, mandati M129, M122, M130 e M104",
+     "dato": "M129 (31/3/2027): metodo di misura AgID-Funzione pubblica validato dalla Ragioneria, dati solo per processo e per ufficio. M122 (31/3/2027): elenco nazionale degli indicatori con soglia minima concordata con il Garante, norme sul rapporto di lavoro in testo separato. M130 (30/4/2027): disegno del pilota 09-C13 e verifica dell'art. 6 del d.lgs. 216/2010. M104 (31/3/2027): un solo perimetro di «offerta unica» per 08-P7."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Se la misura congiunta di tempi, arretrato ed errori si possa costruire senza dati individuali: dipende dal metodo non ancora pubblicato. Il tasso di falsi positivi del cruscotto non è misurato. Le sentenze 401/2007, 36/2004 e 417/2005 non sono nel registro verificato del progetto e non le cito come verificate; gli estremi delle sentenze del Consiglio di Stato non sono riscontrati su fonte ufficiale. Il rapporto tra misure restrittive e cause di esclusione dagli appalti va letto sui regolamenti sanzionatori e sul d.lgs. 36/2023. La procedura dell'art. 6 del d.lgs. 216/2010 richiamata in 09-C13 è da verificare."
+  },
+  {
+   "tema": "Obblighi UE nelle aree convocate e consegne che scadono il 31 dicembre",
+   "parere": "Il quadro europeo non è cambiato per effetto delle regole modificate: nelle aree convocate il contesto conta 94 obblighi di recepimento e 40 procedure d'infrazione, e nessun obbligo critico nuovo è il motivo di questo riesame. Tre punti restano fermi dal 18 dicembre. (1) Direttiva (UE) 2024/1226 sulle misure restrittive: risulta attuata dal d.lgs. 211/2025 e ciò che manca (lettura della messa in mora 2025_0229, risposta, tabella di concordanza) è nel mandato M124 dell'area 07, con scadenza 31/1/2027. Confermo: nessun atto di recepimento nuovo e nessun mandato nuovo. Ma il registro la collega ancora a 07-C2 in un file e la procedura a 07-C1 nell'altro: finché l'abbinamento non è corretto, lo stesso obbligo può riaprire sedute senza nulla da decidere. Lo stesso vale per la procedura nuova 2026_2273 sui dividendi di fonte estera, materia tributaria già nel mandato M132 dell'area 01, che il registro attribuisce anche all'area 07 e collega a 07-C3. (2) Direttiva (UE) 2024/1260 sulla confisca: il registro riporta ancora zero misure notificate a 34 giorni dal termine, benché il d.lgs. 186/2026 risulti in vigore secondo i verbali; il mandato M096 chiede la notifica entro il 31 dicembre. La mancata comunicazione è una violazione autonoma, per le direttive legislative la Commissione può chiedere sanzioni pecuniarie già con il primo ricorso, e rimediare non costa: è il caso più chiaro di spesa evitabile senza alcun servizio in cambio, che il Consiglio ha già indicato come unico legame tra questi obblighi e la domanda. (3) Consegne di fine anno. Scadono il 31 dicembre i mandati M096 (notifica), M099 (avvisi in testa alle schede non riscritte: la scheda 01-P2, riletta oggi, non lo ha) e M100 (proroga dell'inversione contabile IVA). Per la regola fissata dal capo di governo il 18 dicembre, il mandato scaduto compare in testa al verbale della prima seduta di gennaio con ufficio, causa e nuova data: in diritto è una regola interna del Consiglio, legittima, e la sua forza sta solo nell'essere applicata la prima volta senza eccezioni. Non servono mandati nuovi: gli aperti sono 85.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, europa/scadenze.csv ed europa/infrazioni.csv (aggiornati al 27/12/2026; fonti EUR-Lex ed EUR-Infra)",
+     "dato": "32024L1226: termine 20/5/2025 (scaduto da 586 giorni), una misura notificata il 10/1/2026 (d.lgs. 211/2025), procedura 2025_0229 alla messa in mora, proposta collegata 07-C2 in un file e 07-C1 nell'altro. 32024L1260: termine 23/11/2026, «termine scaduto, nessuna misura italiana notificata», proposte collegate 07-C2 e 07-C4."
+    },
+    {
+     "fonte": "contesto.json di questa seduta, sezione europa (aggiornata al 27/12/2026)",
+     "dato": "94 obblighi e 40 procedure nelle aree 01, 07, 08, 09; procedura 2026_2273 («netto frontiera» dei dividendi di fonte estera) marcata «nuova», aree 01 e 07, proposta collegata 07-C3."
+    },
+    {
+     "fonte": "Ordine del giorno di questa seduta, mandati M124, M096, M099, M100, M132; governo/mandati.csv (letto il 27/12/2026)",
+     "dato": "M124 (area 07, 31/1/2027): messa in mora 2025_0229, risposta e tabella di concordanza della direttiva 2024/1226. M096, M099 e M100: scadenza 31/12/2026, tutti aperti. In totale 85 mandati aperti e 59 chiusi."
+    },
+    {
+     "fonte": "Normattiva, d.lgs. 30 dicembre 2025, n. 211 (consultato il 19/12/2026; non riletto oggi)",
+     "dato": "Dichiara nel titolo l'attuazione della direttiva (UE) 2024/1226; G.U. n. 6 del 9/1/2026; in vigore dal 24/1/2026; delega: L. 91/2025, art. 5."
+    },
+    {
+     "fonte": "TFUE, artt. 258 e 260, par. 3; Corte di giustizia UE, Grande Sezione, C-543/17, Commissione/Belgio, 8 luglio 2019 (estremi non riletti oggi)",
+     "dato": "Sanzioni pecuniarie già con la prima sentenza per mancata comunicazione delle misure di attuazione di una direttiva legislativa, anche quando la comunicazione è solo parziale."
+    },
+    {
+     "fonte": "Verbale del 18 dicembre 2026, «Risposta del Consiglio» e «Indirizzo del capo di governo»",
+     "dato": "«Una procedura lasciata avanzare può finire in una sanzione pecuniaria, cioè spesa senza alcun servizio»; il mandato scaduto compare in testa al verbale della prima seduta di gennaio con ufficio responsabile, causa e nuova data non oltre quindici giorni."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Lo stato di procedure e notifiche è quello del registro del progetto al 27 dicembre, non riletto sulla banca dati della Commissione: una notifica degli ultimi giorni potrebbe non comparire. Non ho letto nessuna lettera della Commissione né confrontato il d.lgs. 211/2025 e il d.lgs. 186/2026 con le direttive articolo per articolo: la completezza del recepimento resta da verificare. Non so se i mandati in scadenza il 31 dicembre siano stati svolti senza che il registro lo riporti: vedo solo che risultano aperti e che la scheda 01-P2 non ha l'avviso. L'importo di un'eventuale sanzione non è quantificabile oggi."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "La clausola di scadenza è legittima e chiesta dalla raccomandazione del Consiglio del 10/07/2026. Il testo riscritto non è depositato e la scheda non ha l'avviso del mandato M099. Il Reg. (UE) 651/2014 scade tra quattro giorni; il regolamento successivo risulta adottato il 16/12/2026 ma non è riscontrato sulla Gazzetta dell'Unione.",
+   "condizione": "Testo della delega con criteri e calendario per gruppi dopo la consegna del mandato M035; per ogni agevolazione che è aiuto di Stato, base europea e data di fine in colonna distinta dalla data scelta dal Consiglio (M140), con scadenza nazionale non posteriore; nessun richiamo al nuovo regolamento di esenzione prima del riscontro su EUR-Lex di numero, articoli e norme transitorie; scheda di rinnovo con verifica sugli aiuti di Stato; regola del voto per misura nei regolamenti parlamentari o nell'art. 21 della L. 196/2009."
+  },
+  {
+   "proposta": "01-P16",
+   "giudizio": "condizionato",
+   "motivo": "La variante PIENA, nella L. 243/2012, è la sola collocazione resistente a una legge di bilancio. La direttiva (UE) 2024/1265 ha il termine scaduto il 31/12/2025 e 12 misure notificate di completezza non verificata: una parte dei tetti può essere obbligo europeo già dovuto, ma non lo si può scrivere prima della tabella di concordanza. La regola delle tre condizioni per salire di variante, decisa il 18 dicembre, è un criterio interno del Consiglio e non pone problemi giuridici.",
+   "condizione": "Disegno di legge distinto dalla legge di bilancio, a maggioranza assoluta e con modifica espressa della L. 243/2012 (M034); tabella M090 che distingue le norme di recepimento da quelle di scelta nazionale; stesso aggregato del Reg. 2024/1263; salvezza di oneri inderogabili e livelli essenziali; procedura di superamento nei regolamenti di Camera e Senato; verifica del costituzionalista sul contenuto riservato alla legge rinforzata."
+  },
+  {
+   "proposta": "01-P17",
+   "giudizio": "condizionato",
+   "motivo": "Revisioni indipendenti e obbligo di risposta del Governo sono compatibili con l'art. 81 Cost. e con il diritto dell'Unione sulle istituzioni di bilancio indipendenti. Ogni nuova funzione dell'UPB richiede modifica espressa della L. 243/2012 e il consenso delle Camere (Corte cost. 129/1981 e 120/2014). La risposta scritta del Governo alle valutazioni già esistenti (mandato M091) non richiede norme.",
+   "condizione": "Un solo testo sull'UPB a maggioranza assoluta, con intesa preventiva degli Uffici di presidenza e dopo il testo unico del mandato M117; parte dovuta per la direttiva 2024/1265 presentata come recepimento solo dopo la tabella M090; lettura dei Reg. (UE) 2026/2668 e 2026/2669 prima del deposito; accesso ai dati con finalità determinate, pseudonimizzazione e valutazione d'impatto; nessun risparmio contabile prima del taglio degli stanziamenti."
+  },
+  {
+   "proposta": "08-P7",
+   "giudizio": "condizionato",
+   "motivo": "Strumento e competenza corretti (legge statale, ANAC, banca dati nazionale; attua il monitoraggio dell'art. 83 della direttiva 2014/24/UE). Il Consiglio ha accolto che nessun indicatore sui soggetti sanzionati entra nel cruscotto. Restano i rischi di identificabilità delle persone negli enti piccoli e dei dati personali e segreti commerciali nel repository.",
+   "condizione": "Nessun effetto automatico su esclusioni, sanzioni o valutazione delle imprese; soglia minima di casi e aggregazione per gli enti piccoli; valutazione d'impatto e parere del Garante; segreti commerciali fatti salvi; clausola di adeguamento per Regioni ed enti locali; un solo perimetro dell'indicatore e copertura per capitolo secondo il mandato M104."
+  },
+  {
+   "proposta": "09-C7",
+   "giudizio": "condizionato",
+   "motivo": "L'automazione con decisione umana e risparmi contati solo ex post è conforme; il testo deciso il 18 dicembre aggiunge una base di almeno dodici mesi e la misura congiunta di tempi, arretrato ed errori, per processo e per ufficio. Manca ancora il metodo pubblicato, da cui dipende se si trattano dati dei singoli dipendenti, in particolare nella rilevazione degli errori.",
+   "condizione": "Delega depositata come atto autonomo con oggetto, criteri e termine (M040); metodo di misura con soli dati di processo e di ufficio, anche per gli errori (M129), oppure parere preventivo del Garante e procedura dell'art. 4 della L. 300/1970; divieto di uso disciplinare scritto in legge; obbligo per lo Stato, adesione o intesa per Regioni ed enti locali; classificazione di ogni sistema secondo l'AI Act prima dell'avvio."
+  },
+  {
+   "proposta": "09-C6",
+   "giudizio": "condizionato",
+   "motivo": "Gli indicatori di servizio per ufficio calcolati dai sistemi informativi sono legittimi e necessari per certificare i risparmi. Le norme su valutazione individuale, insufficiente rendimento e uffici disciplinari toccano il rapporto di lavoro e il vincolo della domanda sulla sorveglianza dei singoli: la separazione in un testo distinto (mandato M122) è corretta. La variante ZERO in vigore, una direttiva a costo nullo, non richiede norme.",
+   "condizione": "In questo testo solo indicatori e cruscotto, con soglia minima di aggregazione concordata con il Garante e celle piccole oscurate; nessuna decisione automatizzata sulle persone; testo separato per la parte sul rapporto di lavoro, nel rispetto delle materie riservate alla contrattazione (d.lgs. 165/2001, art. 40) e delle garanzie del procedimento disciplinare."
+  },
+  {
+   "proposta": "09-C13",
+   "giudizio": "condizionato",
+   "motivo": "La pubblicazione degli scostamenti dal fabbisogno standard è competenza statale e non lede l'autonomia; il pilota con piano facoltativo e premio rispetta l'art. 119 Cost. Un obbligo di legge sulla destinazione del risparmio di risorse proprie del Comune sarebbe un vincolo non consentito (Corte cost. 370/2003 e 423/2004).",
+   "condizione": "Destinazione del risparmio solo come indirizzo o condizione del premio, con criteri fissati in legge; contraddittorio con il Comune prima di ogni pubblicazione nominativa e dicitura che lo scostamento non è un accertamento di spreco; criteri oggettivi di scelta dei 30 Comuni; intesa per le Regioni a statuto speciale; procedura dell'art. 6 del d.lgs. 216/2010 verificata (mandato M130)."
+  },
+  {
+   "proposta": "08-P2",
+   "giudizio": "condizionato",
+   "motivo": "Nella variante ZERO in vigore il protocollo e la clausola valutativa nei disegni di legge governativi sono legittimi e non richiedono norme nuove, ma restano un autovincolo. La conseguenza per la valutazione mancante può essere scritta solo dalle Camere nei loro regolamenti. Il Reg. (UE) 2026/2668, collegato a questa proposta, non è ancora stato letto sul testo.",
+   "condizione": "Proposte di modifica dei regolamenti depositate come atti di iniziativa parlamentare (M038, integrato da M104), con conseguenza limitata a durata dell'autorizzazione di spesa o ammissibilità del rifinanziamento e senza effetti sulla validità della legge; coordinamento con la L. 246/2005 senza duplicazioni; lettura del Reg. 2026/2668 prima del deposito."
+  },
+  {
+   "proposta": "09-C12",
+   "giudizio": "condizionato",
+   "motivo": "La misura non è in vigore e il rinvio non pone problemi giuridici. Alla ripresa restano sensibili la precedenza sui concorsi (art. 97 Cost.), la collocazione in disponibilità dopo due rifiuti e il fatto che le funzioni attribuite per legge si chiudono solo con legge, fuori dalla legge di bilancio. L'incrocio con le uscite attese per età, accolto il 18 dicembre, è ammissibile come dato di programmazione.",
+   "condizione": "Funzioni di legge chiuse con collegato e non con legge di bilancio; precedenza limitata a profili equivalenti, salvi concorsi banditi e graduatorie vigenti; criteri oggettivi e mai l'età come criterio di scelta delle persone; funzioni imposte dal diritto dell'Unione riorganizzabili ma non soppresse; Regioni, enti locali e SSN solo con intesa."
+  },
+  {
+   "proposta": "08-P11",
+   "giudizio": "condizionato",
+   "motivo": "Il sorteggio pubblico è un criterio imparziale coerente con l'art. 97 Cost. Poteri ispettivi nuovi presso enti territoriali richiedono una legge; non è ancora verificato quali poteri abbiano già i servizi ispettivi della Ragioneria (mandato M039, non consegnato). Il rinvio resta la scelta giuridicamente prudente.",
+   "condizione": "Base di legge verificata prima dell'avvio; per Regioni ed enti regionali verifica limitata a risorse statali e dell'Unione, salvo intesa; coordinamento con le autorità di audit dei fondi europei per evitare doppi controlli; rapporti senza dati personali e dopo il contraddittorio."
+  },
+  {
+   "proposta": "07-C2",
+   "giudizio": "favorevole",
+   "motivo": "Mi esprimo solo sul legame con gli obblighi europei: il registro abbina ancora a questa misura la direttiva (UE) 2024/1226, che definisce reati per la violazione delle misure restrittive, mentre 07-C2 riguarda le misure di comunità e l'esecuzione penale esterna. L'abbinamento è automatico e senza contenuto, come il Consiglio ha già riconosciuto il 18 dicembre: la variante ESSENZIALE in vigore non va modificata per questo motivo e nessuna norma sulla direttiva va inserita nel suo atto, che avrebbe altrimenti un oggetto non omogeneo. Sul merito della misura non do un giudizio in questa seduta."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "spread",
+   "condizione": "<",
+   "soglia": 112.0,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "disoccupazione",
+   "condizione": "<",
+   "soglia": 7.0,
+   "periodo": "2026-12",
+   "probabilita": 0.88
+  }
+ ]
+}
