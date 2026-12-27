@@ -1,26 +1,26 @@
 {
- "data": "2026-12-27T09:00:09",
+ "data": "2026-12-27T12:55:23",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [],
  "file_aggiornati": [
-  "https://dati.camera.it/ocd/dump/atto-19.rdf.zip",
+  "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
+  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
   "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
-  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
+  "https://www.de.mef.gov.it/modules/documenti_it/attivo_patrimonio/partecipazioni_2023/dati_partecipazioni_anno_2023.csv",
+  "https://www.istat.it/wp-content/uploads/2026/10/SR-Spese-2025_Tavole-allegate.xlsx",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
  "documenti_nuovi": [],
  "errori": [],
  "script": {
+  "03f_ambiente_redditi.py": "ok",
   "04l_ferroviario_imprese.py": "ok",
+  "06e_sanita_spesa_privata.py": "ok",
   "09_pa_digitale.py": "ok",
+  "09g_partecipate_tusp.py": "ok",
   "10c_fisco_aliquote.py": "ok",
-  "10h_carburanti.py": "ok",
-  "13_proposte_camera.py": "ok"
+  "10h_carburanti.py": "ok"
  },
- "serie_cambiate": [
-  "10h_carburanti_province",
-  "10h_carburanti_regioni",
-  "10h_carburanti_servito"
- ],
+ "serie_cambiate": [],
  "modalita": "mirato"
 }

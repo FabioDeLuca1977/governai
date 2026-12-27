@@ -1,13 +1,13 @@
 # Bollettino GovernAI — 2026-12-27
 
-*Generato automaticamente da `sistema/pipeline.py` alle 09:06. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 13:14. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
 - Dataset Eurostat aggiornati: nessuno
-- File ufficiali aggiornati: 4
-- Serie cambiate e archiviate in `dati/storico/`: 10h_carburanti_province, 10h_carburanti_regioni, 10h_carburanti_servito
+- File ufficiali aggiornati: 6
+- Serie cambiate e archiviate in `dati/storico/`: nessuna
 - Documenti nuovi sulle pagine osservate: 0
 
 ## 2. Cruscotto
@@ -51,23 +51,7 @@
 
 ## 4. Programma del momento
 
-Il programma di riferimento (tutte le coperture, nucleo robusto prima) costa **16,34 mld/anno**; il programma adattato al momento costa **16,63 mld/anno**. Entrambi sono finanziati senza deficit.
-
-**Differenze rispetto al riferimento** (effetto delle allerte):
-
-- 01-P14: PILOTA → esclusa
-- 01-P28: PIENA → ZERO
-- 01-P5: ESSENZIALE → PIENA
-- 03-P2: ESSENZIALE → PIENA
-- 03-P3: esclusa → ESSENZIALE
-- 06-C4: PILOTA → esclusa
-- 09-C2: PIENA → ZERO
-
-**Cambiamenti rispetto al bollettino precedente:**
-
-- nessuno
-
-Dettaglio: `programma/selezione_momento.md`.
+Non ricalcolato: nessun dato nuovo e nessuna nuova allerta.
 
 ## 5. Revisione AI richiesta
 
@@ -75,15 +59,12 @@ Nessuna revisione necessaria.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 4, documenti nuovi 0, serie cambiate 3, errori 0
+- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 6, documenti nuovi 0, serie cambiate 0, errori 0
 - doppio controllo: {'confermato': 7}; revisioni registrate: 69
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
 - legislazione: archivio GU: 1467 atti, 1467 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- europa: europa: 1344 atti GU L in archivio, 324 negli ultimi 30 giorni; 148 direttive con termine (24 critiche, 12 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 24
+- europa: europa: 1344 atti GU L in archivio, 324 negli ultimi 30 giorni; 147 direttive con termine (24 critiche, 12 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
 - costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 945 previsioni, 0 verificate oggi, 42 verificate in totale
-- verifica sedute: 6 attive, 0 confermate, 6 da riesaminare; riesame accodato: 2026-12-27-riesame-2026-12-22-riesame-2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine.md
-- controlla.py: avvisi: 0  ->  bilancio.md
-- decidi.py: -> esito.md, esito_proposte.csv
-- ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
-- ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
+- consiglio: 984 previsioni, 0 verificate oggi, 42 verificate in totale
+- verifica sedute: 6 attive, 1 confermate, 5 da riesaminare; riesame accodato: 2026-12-27-riesame-2026-12-23-riesame-2026-12-12-riesame-2026-12-07-riesame-2026-11-08.md
+- modelli non ricalcolati: nessun dato nuovo e nessuna nuova allerta
