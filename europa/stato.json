@@ -1,32 +1,31 @@
 {
- "aggiornato": "2026-12-26",
+ "aggiornato": "2026-12-27",
  "fonti": {
   "cellar_gu_l": "ok: 0 atti nuovi dal 2026-12-19",
   "cellar_testi": "0/0 testi di direttive",
-  "cellar_direttive": "ok: 150 direttive con termine tra 2023-12-26 e 2028-12-26",
-  "cellar_proposte": "ok: 54 proposte dal 2026-10-27",
+  "cellar_direttive": "ok: 151 direttive con termine tra 2023-12-27 e 2028-12-27",
+  "cellar_proposte": "ok: 51 proposte dal 2026-10-28",
   "cellar_semestre": "ok: 17 documenti",
-  "cellar_testo_csr": "ok (riscaricato)",
   "ecfin_edp": "ok: 9 passaggi",
   "eurinfra": "ok: 85 procedure (il sito dichiara 85)",
-  "dpe_aggiornamenti": "errore: ConnectTimeout"
+  "dpe_aggiornamenti": "ok: 10 aggiornamenti"
  },
- "ultima_esecuzione": "2026-12-26T13:05:59",
+ "ultima_esecuzione": "2026-12-27T09:05:35",
  "archivio": {
   "atti_gu_l": 1344,
   "dal": "2026-09-09",
-  "direttive_monitorate": 150,
+  "direttive_monitorate": 151,
   "proposte_ue": 112,
-  "testi": 1
+  "testi": 9
  },
  "totali": {
-  "novita_30g": 336,
-  "scadenze": 147,
+  "novita_30g": 324,
+  "scadenze": 148,
   "scadenze_per_priorita": {
    "critica": 24,
    "alta": 12,
    "media": 93,
-   "bassa": 18
+   "bassa": 19
   },
   "infrazioni_aperte": 85,
   "infrazioni_mancato_recepimento": 20,
@@ -35,9 +34,9 @@
  "per_area": {
   "01": {
    "nome": "Economia e imprese",
-   "novita_30g": 87,
-   "novita_30g_alta": 10,
-   "obblighi_30g": 33,
+   "novita_30g": 82,
+   "novita_30g_alta": 9,
+   "obblighi_30g": 30,
    "opportunita_30g": 3,
    "vincoli_bilancio_30g": 2,
    "direttive_in_scadenza_12m": 13,
@@ -48,9 +47,9 @@
   },
   "02": {
    "nome": "Lavoro, welfare e famiglia",
-   "novita_30g": 25,
-   "novita_30g_alta": 4,
-   "obblighi_30g": 9,
+   "novita_30g": 23,
+   "novita_30g_alta": 3,
+   "obblighi_30g": 7,
    "opportunita_30g": 0,
    "vincoli_bilancio_30g": 0,
    "direttive_in_scadenza_12m": 4,
@@ -61,10 +60,10 @@
   },
   "03": {
    "nome": "Ambiente, energia e agricoltura",
-   "novita_30g": 131,
+   "novita_30g": 127,
    "novita_30g_alta": 11,
-   "obblighi_30g": 49,
-   "opportunita_30g": 2,
+   "obblighi_30g": 48,
+   "opportunita_30g": 1,
    "vincoli_bilancio_30g": 0,
    "direttive_in_scadenza_12m": 12,
    "direttive_scadute_senza_misure": 1,
@@ -74,9 +73,9 @@
   },
   "04": {
    "nome": "Infrastrutture e territori",
-   "novita_30g": 63,
+   "novita_30g": 62,
    "novita_30g_alta": 7,
-   "obblighi_30g": 19,
+   "obblighi_30g": 18,
    "opportunita_30g": 1,
    "vincoli_bilancio_30g": 0,
    "direttive_in_scadenza_12m": 9,
@@ -87,9 +86,9 @@
   },
   "05": {
    "nome": "Istruzione, ricerca e cultura",
-   "novita_30g": 19,
-   "novita_30g_alta": 6,
-   "obblighi_30g": 11,
+   "novita_30g": 18,
+   "novita_30g_alta": 5,
+   "obblighi_30g": 10,
    "opportunita_30g": 2,
    "vincoli_bilancio_30g": 0,
    "direttive_in_scadenza_12m": 2,
@@ -100,7 +99,7 @@
   },
   "06": {
    "nome": "Salute",
-   "novita_30g": 73,
+   "novita_30g": 71,
    "novita_30g_alta": 2,
    "obblighi_30g": 26,
    "opportunita_30g": 0,
@@ -126,9 +125,9 @@
   },
   "08": {
    "nome": "Esteri, Europa e istituzioni",
-   "novita_30g": 122,
+   "novita_30g": 118,
    "novita_30g_alta": 17,
-   "obblighi_30g": 28,
+   "obblighi_30g": 26,
    "opportunita_30g": 5,
    "vincoli_bilancio_30g": 1,
    "direttive_in_scadenza_12m": 2,
@@ -139,7 +138,7 @@
   },
   "09": {
    "nome": "PA e digitale",
-   "novita_30g": 28,
+   "novita_30g": 27,
    "novita_30g_alta": 3,
    "obblighi_30g": 11,
    "opportunita_30g": 0,

@@ -1,15 +1,26 @@
 {
- "data": "2026-12-26T12:43:36",
+ "data": "2026-12-27T09:00:09",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [],
- "file_aggiornati": [],
+ "file_aggiornati": [
+  "https://dati.camera.it/ocd/dump/atto-19.rdf.zip",
+  "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
+  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
+  "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
+ ],
  "documenti_nuovi": [],
  "errori": [],
  "script": {
-  "04l_ferroviario_imprese.py": "ok"
+  "04l_ferroviario_imprese.py": "ok",
+  "09_pa_digitale.py": "ok",
+  "10c_fisco_aliquote.py": "ok",
+  "10h_carburanti.py": "ok",
+  "13_proposte_camera.py": "ok"
  },
  "serie_cambiate": [
-  "04l_gare_ferroviarie_aperte"
+  "10h_carburanti_province",
+  "10h_carburanti_regioni",
+  "10h_carburanti_servito"
  ],
  "modalita": "mirato"
 }

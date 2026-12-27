@@ -1,7 +1,7 @@
 {
  "seduta": "2026-12-21",
- "verificata": "2026-12-26",
- "eta_giorni": 5,
+ "verificata": "2026-12-27",
+ "eta_giorni": 6,
  "esito": "da riesaminare",
  "motivi": [
   "le regole del sistema sono cambiate dalla seduta (vedi catena di integrità)"
