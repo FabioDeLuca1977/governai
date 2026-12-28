@@ -1,0 +1,217 @@
+{
+  "esperto": "giurista",
+  "sintesi": "Risposta alla domanda del riesame. Il solo motivo è il cambio di regole registrato nella catena di integrità: dal 23 dicembre risulta modificato un solo file, sistema/config.yaml (evento del 26/12 sulla pagina delle ferrovie per le imprese). Regolamento del Consiglio, Carta, ruoli e quadro giuridico sono invariati, quindi nessun vincolo giuridico è diverso dal 22 dicembre e confermo il mio parere di allora sui sette punti. Cambia il calendario: al 28 dicembre l'ultima Gazzetta Ufficiale è la n. 299 del 24 dicembre e non contiene né la legge di bilancio 2027 (approvata dalla Camera il 22 dicembre e all'esame del Senato come A.S. 2132, secondo la stampa) né il decreto di proroga dei termini (approvato dal Consiglio dei ministri il 22 dicembre, secondo la stampa, ma non pubblicato). Restano tre giorni per le consegne del 31 dicembre e nessuna risulta chiusa: il registro europeo segna ancora zero misure notificate per la direttiva sulla confisca e le schede 01-P2, 02-C3, 03-P2 e 04-P3 hanno ancora i testi scartati, senza avviso in testa. Nessuna variante in vigore merita il giudizio di illegittimità probabile.",
+  "pareri": [
+    {
+      "tema": "Motivo del riesame: le regole cambiate non toccano alcun vincolo giuridico",
+      "parere": "Il riesame scatta perché la radice delle regole nella catena è cambiata dopo la seduta del 22 dicembre. Ho controllato gli eventi successivi alla registrazione di quella seduta (23/12): uno solo dichiara regole cambiate, quello del 26 dicembre, e il file è sistema/config.yaml, per l'aggiornamento della pagina sulle gare ferroviarie e della manovra 2027 al voto della Camera. Non è una regola del Consiglio. L'ultima modifica registrata del regolamento è del 9 novembre; Carta, quadro giuridico, ruoli ed elenco delle sentenze verificate non hanno modifiche dal 22 dicembre. Ne derivano due conseguenze. (1) Le decisioni del 22 dicembre si riesaminano con le stesse regole e gli stessi parametri: artt. 9, 23, 53, 76, 81, 117 e 119 Cost. e obblighi europei. (2) Un riesame che parte da un file di configurazione non è un fatto nuovo e non giustifica da solo il cambio di alcuna variante: cambiano solo i fatti di calendario, che tratto sotto. Sul primo motivo del riesame precedente, la direttiva (UE) 2023/2864, il Consiglio ha accolto le mie condizioni (mandato M136: guida all'area 01, tabella di concordanza su entrambi i decreti, lettura della lettera di messa in mora entro il 10 gennaio, lacune mai dentro 09-C1). Il registro al 28 dicembre è identico: due misure notificate, procedura 2026_0182 alla messa in mora.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, integrita/catena.jsonl (eventi dal 23 al 28/12/2026, letti il 28/12/2026)",
+          "dato": "Un solo evento con regole cambiate dopo la registrazione della seduta del 22 dicembre: n. 283 del 26/12/2026, file sistema/config.yaml, nota «Ferrovie per le imprese: le gare aperte si aggiornano ogni mattina; manovra 2027 aggiornata al voto della Camera del 22/12»."
+        },
+        {
+          "fonte": "GovernAI, storia delle modifiche di governo/regolamento.md, 01_carta_valori.md, giuridico/quadro.md, governo/ruoli e costituzione/giurisprudenza_verificata.json",
+          "dato": "Nessuna modifica dal 22/12/2026; ultima modifica del regolamento del Consiglio: 9/11/2026. L'elenco delle sentenze verificate ne conta 81."
+        },
+        {
+          "fonte": "Ordine del giorno, mandati M136 (area 01, scadenza 15/2/2027) e M137 (area 09)",
+          "dato": "M136: lettura della lettera di messa in mora 2026_0182 entro il 10/1/2027 e risposta nel termine che fissa; tabella di concordanza sui d.lgs. 28/2026 e 184/2026; lacune in decreto correttivo o legge di delegazione europea, «mai dentro 09-C1»."
+        },
+        {
+          "fonte": "GovernAI, europa/scadenze.csv (aggiornato al 28/12/2026), riga 32023L2864",
+          "dato": "Termine 10/7/2025; misure italiane notificate: 2, ultima il 20/10/2026; procedura 2026_0182, messa in mora ex art. 258 TFUE. Nessuna variazione rispetto al 22/12."
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Ho letto la nota dell'evento e il nome del file cambiato, non il contenuto della modifica riga per riga. Sulla direttiva 2023/2864 valgono i limiti del 22 dicembre: ho verificato titoli ed estremi dei due decreti, non gli articoli; non ho letto la lettera di messa in mora né la legge di delega; che le due misure notificate siano proprio quei due decreti resta una deduzione dalle date."
+    },
+    {
+      "tema": "Scadenze di legge del 31 dicembre: che cosa risulta al 28 dicembre",
+      "parere": "Restano tre giorni e i due atti da cui dipendono quasi tutte le consegne non sono in Gazzetta. (1) Legge di bilancio 2027: secondo la stampa la Camera l'ha approvata il 22 dicembre e il testo è al Senato (A.S. 2132); non ho trovato conferma del voto finale. Se la legge non è approvata entro il 31 dicembre, l'art. 81, quinto comma, Cost. ammette l'esercizio provvisorio solo per legge e per non più di quattro mesi. Fino alla pubblicazione, per il 2027 non esiste alcuna riduzione di spesa «già scritta» su cui appoggiare le misure (M111) e i controlli dei mandati M124, M138, M143 e M144 non si possono chiudere. (2) Decreto di proroga dei termini: più testate lo danno approvato dal Consiglio dei ministri il 22 dicembre; al 24 dicembre non è pubblicato. Un decreto-legge vale dalla pubblicazione: fino ad allora la proroga dell'inversione contabile IVA (M100), la proroga dei 1.350 contratti dell'Ufficio per il processo (M143) e una norma di continuità per il trasporto locale (M138) non esistono per il diritto. Una sola testata cita l'inversione contabile tra i contenuti, senza descriverla; su trasporto locale e Ufficio per il processo non ho trovato nulla. I testi di riserva restano quindi dovuti nelle date fissate (4 e 8 gennaio); se il decreto pubblicato contiene già le norme, i testi di riserva sarebbero doppioni e basta dichiararlo. (3) Confisca (M096): il registro al 28 dicembre segna ancora zero misure notificate per la direttiva 2024/1260, a 35 giorni dal termine. La mancata comunicazione è una violazione autonoma; la notifica del d.lgs. 186/2026 non costa e non dipende dalla tabella di concordanza. (4) Aiuti di Stato (M140): il Reg. (UE) 651/2014 cessa il 31 dicembre. Dato nuovo, da una sola fonte secondaria: il regolamento che lo sostituisce prevederebbe un periodo transitorio di almeno sei mesi, diverso per categoria di aiuti, in cui continuano ad applicarsi le regole precedenti. Se il testo lo conferma, i regimi esistenti non decadono il 1° gennaio; non vale per i regimi che finiscono per durata propria, che richiedono una norma nazionale. Il regolamento non è nell'archivio del progetto degli atti della serie L aggiornato al 28 dicembre: finché non è letto, resta la cautela decisa il 22 dicembre (quote sospese o dentro il «de minimis»). (5) Avvisi (M099, M123): l'avviso sul voto fuori sede è dovuto entro il 30 dicembre, perché il termine ordinario della l. 180/2026 scade il 31; pubblicato dopo, non serve a chi doveva presentare la domanda.",
+      "evidenze": [
+        {
+          "fonte": "Gazzetta Ufficiale, pagina iniziale consultata il 28/12/2026; GovernAI, legislazione/archivio (ultima esecuzione 28/12/2026)",
+          "dato": "Ultima Serie generale: n. 299 del 24/12/2026. Atti con forza di legge pubblicati dal 19 al 24 dicembre: L. 18/12/2026, n. 234 e L. 21/12/2026, n. 235 (conversioni dei DL 190 e 193/2026). Nessuna legge di bilancio, nessun decreto-legge sui termini."
+        },
+        {
+          "fonte": "Finanza e Fisco, FIRSTonline, Dire (ricerca del 28/12/2026; fonti di stampa)",
+          "dato": "Camera: approvazione del disegno di legge di bilancio 2027 il 22/12/2026 e trasmissione al Senato lo stesso giorno (A.S. n. 2132); voto finale del Senato atteso entro il 31 dicembre. Le cifre dei voti non coincidono tra le fonti. Approvazione definitiva non riscontrata."
+        },
+        {
+          "fonte": "Dire, Ipsoa, Quotidianopiù, PMI.it (ricerca del 28/12/2026; fonti di stampa)",
+          "dato": "Decreto-legge «Disposizioni urgenti in materia di termini normativi» approvato dal Consiglio dei ministri del 22/12/2026; al 23/12 non pubblicato. Inversione contabile citata da una sola fonte, senza contenuto."
+        },
+        {
+          "fonte": "GovernAI, europa/scadenze.csv (28/12/2026), riga 32024L1260",
+          "dato": "Termine 23/11/2026; giorni al termine: -35; stato «termine scaduto, nessuna misura italiana notificata»; misure notificate: 0."
+        },
+        {
+          "fonte": "Eutekne, articolo sul nuovo regolamento generale di esenzione (letto il 28/12/2026; fonte secondaria, unica sul punto)",
+          "dato": "Adozione il 16/12/2026, numero indicato 2026/2814, applicazione dal 1/1/2027, validità fino al 2034; «periodo transitorio, di almeno sei mesi, differenziato per categorie di aiuti». Pubblicazione nella Gazzetta ufficiale dell'Unione non indicata."
+        },
+        {
+          "fonte": "GovernAI, governo/mandati.csv (letto il 28/12/2026)",
+          "dato": "85 mandati aperti e 59 chiusi. Aperti con scadenza 31/12/2026: M096, M099, M100. Prime consegne al 30-31/12 anche in M113, M123, M124, M135, M138, M140, M143."
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho una fonte ufficiale sull'iter al Senato (la scheda del disegno di legge non era consultabile) né il testo del decreto sui termini: non so se contenga inversione contabile, trasporto locale o Ufficio per il processo. I fatti di calendario vengono dalla stampa e possono essere superati in poche ore. Non ho letto il nuovo regolamento di esenzione: numero, periodo transitorio e categorie coperte sono da verificare sul testo. Non so se il d.lgs. 186/2026 sia stato notificato dopo l'ultimo aggiornamento del registro. Non ho letto la direttiva (UE) 2026/2653 né l'art. 33 del d.lgs. 147/2026."
+    },
+    {
+      "tema": "Rilievi costituzionali (punto 5): decisioni corrette, testi pubblici ancora vecchi",
+      "parere": "Confermo le tre riformulazioni e registro che dal 22 dicembre i testi non sono cambiati. 03-P2: la decisione in vigore è la variante senza costi con il nuovo art. 4, comma 2, adottato il 21 dicembre (termini perentori, parere paesaggistico obbligatorio e non vincolante solo nei casi della norma vigente sulle aree idonee, esclusione di beni tutelati, fasce di rispetto e siti UNESCO, potere sostitutivo previa diffida). La scheda riletta oggi dice ancora «silenzio-assenso effettivo» e, all'art. 4, comma 2, che il silenzio equivale ad assenso «anche per gli atti di assenso paesaggistico». Il rilievo sull'art. 9 è chiuso nella decisione e aperto nel testo pubblico. La sentenza 197/2026 e l'art. 11-quater del d.lgs. 190/2024 non sono tra le pronunce verificate e non li ho letti: non vanno citati prima del controllo del mandato M133 (15 gennaio). 01-P2: l'art. 2 della scheda fa ancora cessare «ciascuna spesa fiscale censita»; il rilievo sugli artt. 53 e 76 vale per il testo pubblico finché non entrano esclusioni e criteri oggettivi. Coperture a gradini: confermo limite massimo di spesa per anno, copertura nello stesso atto, parte condizionata solo dopo il decreto di accertamento, e solo per spese che si possono ridurre. 04-P3: rinviata, senza problemi di legittimità; la scheda descrive ancora l'indicizzazione di un Fondo soppresso dal 2027. L'avviso in testa alle schede (M099) è dovuto entro il 31 dicembre e oggi non c'è in nessuna delle quattro: è il rimedio minimo, perché chi legge il programma trova norme che il Consiglio ha scartato.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, programma/schede/03_ambiente.md, scheda 03-P2 (letta il 28/12/2026)",
+          "dato": "Sintesi: «Le autorizzazioni si accelerano con aree idonee definitive, silenzio-assenso effettivo e una squadra tecnica statale». Art. 4, comma 2: «Nelle aree idonee il silenzio dell'amministrazione competente, decorsi i termini, equivale ad assenso, anche per gli atti di assenso paesaggistico». Nessun avviso in testa."
+        },
+        {
+          "fonte": "Verbale 2026-12-22 (riesame idee dagli altri programmi), decisioni su 03-P2, 01-P2 e 04-P3; mandati M133 e M099",
+          "dato": "03-P2 scende alla variante ZERO con l'art. 4, comma 2, senza silenzio-assenso paesaggistico; 01-P2 confermata con esclusioni e criteri in legge; 04-P3 rinviata. M133: controllo della sentenza 197/2026 e scheda riscritta entro il 15/1/2027. M099: avvisi entro il 31/12/2026."
+        },
+        {
+          "fonte": "Corte costituzionale, sentenze 262/2020, 192/2024, 1/1966, 70/2012, 26/2013 (in costituzione/giurisprudenza_verificata.json)",
+          "dato": "262/2020: il legislatore non può discostarsi senza ragione dalla tassazione del reddito netto. 192/2024: illegittima una delega con princìpi e criteri generici. 1/1966, 70/2012, 26/2013: copertura credibile, contestuale e quantificata per anno."
+        },
+        {
+          "fonte": "GovernAI, costituzione/giurisprudenza_verificata.json (letto il 28/12/2026)",
+          "dato": "81 pronunce; l'elenco non contiene la sentenza 197/2026."
+        },
+        {
+          "fonte": "GovernAI, programma/schede/01_economia.md (01-P2), 02_lavoro.md (02-C3), 04_infrastrutture.md (04-P3), lette il 28/12/2026",
+          "dato": "Nessuna delle tre schede ha un avviso in testa; i testi sono quelli del 22 dicembre."
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non ho una sentenza verificata specifica sul silenzio-assenso paesaggistico: il contrasto con l'art. 9 viene dal quadro giuridico del programma e dall'esame interno. Non ho letto il d.lgs. 190/2024, il DL 21/2026 né il d.lgs. 147/2026. La tabella delle 573 spese fiscali (M035) non è consegnata."
+    },
+    {
+      "tema": "Norme già in vigore, direttiva anticorruzione e obblighi europei (punti 2, 4 e 6): conferme",
+      "parere": "Punto 2. Confermo: gli artt. 2 e 3 di 02-C1 diventano modifiche espresse dell'art. 7 del DL 62/2026, limitate a ciò che la legge non dice, in un solo atto con 02-C12; il contratto più rappresentativo resta parametro dell'art. 36 Cost. e non estensione generale. La soglia unica nazionale decisa il 22 dicembre è compatibile, purché soglia e criterio di aggiornamento siano fissati in legge (art. 23 e art. 39 Cost.). In 02-C3 l'art. 5 è ancora intero nella scheda: il comma 1 ripete l'adesione automatica della L. 199/2025 e il comma 2 affida un compito all'Ufficio parlamentare di bilancio con legge ordinaria, cosa che la L. 243/2012, legge rinforzata, non consente. Punto 4. Direttiva (UE) 2026/1021: registro invariato al 28 dicembre, termine 1° giugno 2028, nessuna urgenza di infrazione; non serve una proposta nuova, serve la delega con criteri specifici dopo aver controllato che la legge di delegazione europea non la contenga già. Punto 6. Confermo la distinzione in due gruppi. Dove un decreto esiste (2023/2864, 2024/790, 2024/1069, 2024/1260, 2024/1226, 2024/2881) l'atto dovuto è notifica più tabella di concordanza. Dove la procedura è avanzata (2022/362 sui pedaggi, al ricorso ex art. 260 TFUE; 2024/1275 sugli edifici, al parere motivato) serve una norma con forza di legge e il rischio è una sanzione pecuniaria: questi vengono prima. Per la 2022/362 il registro riporta due misure notificate, tra cui un decreto ministeriale del 2 luglio 2025 che recepisce il solo art. 2: è un recepimento parziale, e un decreto ministeriale non può recepire le parti che toccano prestazioni imposte o concessioni. L'ordine del resto è una scelta di organizzazione del Consiglio.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, programma/schede/02_lavoro.md, scheda 02-C3, art. 5 (riletta il 28/12/2026)",
+          "dato": "Il testo contiene ancora i due commi: adesione automatica alla previdenza complementare dal 1° luglio 2028 e relazione dell'UPB sul costo per coorte di nascita per ogni disegno di legge previdenziale."
+        },
+        {
+          "fonte": "Corte costituzionale, sentenza 88/2014 (verificata); art. 81, sesto comma, Cost.",
+          "dato": "La L. 243/2012 è legge rinforzata: si modifica in modo espresso e a maggioranza assoluta."
+        },
+        {
+          "fonte": "GovernAI, europa/scadenze.csv (28/12/2026), righe 32026L1021, 32022L0362 e 32024L1275",
+          "dato": "2026/1021: termine 1/6/2028, «in termine, nessuna misura italiana ancora notificata», priorità bassa. 2022/362: termine 25/3/2024, 2 misure notificate (ultima il 13/8/2025: DM infrastrutture 2 luglio 2025 «di recepimento dell'art. 2»), procedura 2024_0161 al ricorso ex art. 260 TFUE. 2024/1275: 1 misura notificata (L. 207/2024, art. 1, c. 55), procedure 2026_2024 e 2026_0411 al parere motivato."
+        },
+        {
+          "fonte": "Ordine del giorno, mandati M049, M043, M124, M135 e M126",
+          "dato": "M049: testi di 02-C1 e 02-C3 entro il 28/2/2027. M043: testo di 07-C7 entro il 30/4/2027. M135: direttiva 2022/362, stato del ricorso entro il 31/12/2026 e notifica non oltre il 15/1/2027. M126: direttiva 2024/1275, data e termine del parere motivato entro il 15/1/2027."
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho verificato su Normattiva il testo coordinato del DL 62/2026 né i commi della L. 199/2025: quanta parte di 02-C1 e 02-C3 sia già legge resta da riscontrare (M049). Nessuno ha confrontato articolo per articolo i decreti di recepimento con le direttive: «attuata» significa che un decreto dichiara l'attuazione, non che è completa. Non conosco lo stato del ricorso sulla direttiva 2022/362 né il contenuto del decreto ministeriale del 2 luglio 2025. Sulla portata dell'art. 7 della direttiva 2026/1021 la dottrina è divisa."
+    },
+    {
+      "tema": "Idee degli altri programmi e schede di opzioni (punti 1 e 7): vincoli confermati",
+      "parere": "Nessun fatto nuovo sposta i vincoli del 22 dicembre. Subappalto: ammesso come indicatore di rischio per i controlli, non come divieto o tetto generale. Contributo del settore finanziario: regge solo se temporaneo, ancorato a un indice di maggiore capacità contributiva e proporzionato; il Consiglio lo ha scartato come copertura di spese permanenti e la scelta è coerente. Soglia minima indicizzata del fondo sanitario: una legge ordinaria non vincola i bilanci futuri. Prezzo di gara per i clienti vulnerabili (03-P6): l'onere sulle altre bollette è una prestazione imposta, quindi platea e limite massimo vanno in legge. Conto unico crediti-debiti (01-P12): il blocco per chi ha debiti a ruolo richiede base di legge, come deciso. Aiuti alle imprese: dal 1° gennaio 2027 ogni idea che dà un vantaggio selettivo deve indicare per nome la base europea; se il periodo transitorio del nuovo regolamento è confermato sul testo, vale per i regimi esistenti e non per quelli nuovi. Schede di opzioni senza raccomandazione (M053): nessun ostacolo; per ogni opzione vanno indicati strumento (legge ordinaria, maggioranza assoluta, revisione ex art. 138) e vincolo europeo. Quali idee adottare tra quelle legittime è una scelta di valori del Consiglio.",
+      "evidenze": [
+        {
+          "fonte": "Corte di giustizia UE, sentenze C-63/18 (Vitali, 26/9/2019) e C-402/18 (Tedeschi, 27/11/2019)",
+          "dato": "Un limite quantitativo generale e astratto al subappalto è incompatibile con la direttiva 2014/24/UE."
+        },
+        {
+          "fonte": "Corte costituzionale, sentenza 10/2015 (verificata)",
+          "dato": "Illegittima l'addizionale IRES sul settore energetico: un prelievo settoriale deve essere ancorato a un indice di capacità contributiva, proporzionato e delimitato nel tempo."
+        },
+        {
+          "fonte": "giuridico/quadro.md, sezioni Aiuti di Stato, Strumento e art. 23",
+          "dato": "Reg. 651/2014 in scadenza il 31/12/2026; «de minimis» 300.000 euro in tre anni (Reg. 2023/2831); vincoli a maggioranze future solo con legge costituzionale; limiti massimi dei prelievi fissati in legge."
+        },
+        {
+          "fonte": "Verbale 2026-12-22 (riesame idee dagli altri programmi), risposta del Consiglio, punti 1 e 7; mandati M053 e M051",
+          "dato": "Idee adottate a costo nullo o quasi; scartati contributo del settore finanziario come copertura di spese permanenti e soglia indicizzata del fondo sanitario. M053: schema-tipo delle schede di opzioni entro il 31/3/2027. M051: stima ARERA dell'onere in euro per MWh entro il 31/1/2027."
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Le idee sono descritte nel confronto in una riga ciascuna: il giudizio riguarda il tipo di misura, non un testo. Non ho letto il nuovo regolamento di esenzione e non so quali categorie copra né da quando. Il testo finale della manovra 2027, anche sul contributo del settore finanziario, non è pubblicato."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "09-C1",
+      "giudizio": "condizionato",
+      "motivo": "Confermo. La misura è conforme e il Consiglio ha accolto le condizioni del 22 dicembre: la direttiva (UE) 2023/2864 si prova attuata con i d.lgs. 28/2026 e 184/2026, fuori dal pilota. Manca solo l'esecuzione.",
+      "condizione": "Nessun articolo di 09-C1 dichiara effetti di attuazione della direttiva; lettera di messa in mora 2026_0182 letta entro il 10/1/2027 e risposta nel termine che fissa (M136); base di legge per l'accesso dei valutatori ai dati amministrativi (M137)."
+    },
+    {
+      "proposta": "07-C4",
+      "giudizio": "condizionato",
+      "motivo": "Il pilota deciso il 22 dicembre è organizzazione e spesa, non recepimento, e non pone problemi di legittimità. Al 28 dicembre il registro segna ancora zero misure notificate per la direttiva 2024/1260, a 35 giorni dal termine: la mancata comunicazione è una violazione autonoma.",
+      "condizione": "Notifica del d.lgs. 186/2026 entro il 31/12/2026 (M096), dopo aver verificato sul testo che ne dichiari l'attuazione; norme del pilota coordinate con quel decreto senza duplicarlo; prestiti e garanzie alle aziende confiscate entro il «de minimis» e registrati nel Registro nazionale degli aiuti; entrate da confisca non contate come copertura."
+    },
+    {
+      "proposta": "03-P2",
+      "giudizio": "condizionato",
+      "motivo": "La variante senza costi con l'art. 4, comma 2, adottato il 21 dicembre supera il rilievo sull'art. 9 Cost. La scheda pubblica, riletta oggi, contiene ancora il silenzio-assenso anche sugli atti paesaggistici, e i due richiami a sostegno (sentenza 197/2026, art. 11-quater del d.lgs. 190/2024) non sono verificati.",
+      "condizione": "Avviso in testa alla scheda entro il 31/12/2026 (M099) e scheda riscritta entro il 15/1/2027 (M133); nessuna citazione della sentenza 197/2026 prima della lettura sul testo; parere non vincolante solo nei casi già previsti dalla legge vigente, con autorizzazione ordinaria per i beni tutelati; norma come modifica espressa del DL 21/2026; contratti per differenza conformi al Reg. (UE) 2024/1747 e regime notificato."
+    },
+    {
+      "proposta": "01-P2",
+      "giudizio": "condizionato",
+      "motivo": "Confermo. La decisione in vigore risponde ai rilievi sugli artt. 53 e 76 (sentenze 262/2020 e 192/2024), ma l'art. 2 della scheda fa ancora cessare ogni spesa fiscale censita, senza esclusioni né criteri oggettivi.",
+      "condizione": "Art. 2 riscritto con esclusioni e criteri in legge; tabella M035 allegata alla delega, con i regimi fondati sul Reg. 651/2014 in un gruppo distinto e la base nel nuovo regolamento indicata solo dopo lettura del testo e delle norme transitorie (M140); disegno di legge collegato, fuori dalla legge di bilancio; salvezza di quote maturate e investimenti avviati; decorrenza dal periodo d'imposta successivo; avviso in testa alla scheda fino al nuovo testo."
+    },
+    {
+      "proposta": "04-P3",
+      "giudizio": "condizionato",
+      "motivo": "La misura resta rinviata e il rinvio non pone problemi di legittimità; la forma decisa per il rientro (fondo sperimentale ex art. 119, quinto comma, con intesa) è conforme alle sentenze 370/2003, 423/2004 e 222/2005. Il rischio giuridico immediato è la continuità delle risorse ordinarie dal 1° gennaio: al 24 dicembre in Gazzetta non risultano né il decreto sull'aliquota di compartecipazione né una norma di continuità.",
+      "condizione": "Lettura dell'art. 33 del d.lgs. 147/2026, della legge di bilancio e del decreto sui termini appena pubblicati (M138); se la continuità manca, norma con forza di legge, copertura propria e nessun criterio di riparto nuovo, che richiederebbe l'intesa; scheda riscritta senza indicizzazione del Fondo soppresso; lettura del Reg. (UE) 2026/2704 prima delle condizioni dell'abbonamento unico; compensazioni conformi al Reg. (CE) 1370/2007."
+    },
+    {
+      "proposta": "02-C1",
+      "giudizio": "condizionato",
+      "motivo": "Confermo. Compatibile con gli artt. 36 e 39 Cost. se il contratto di riferimento resta parametro; la soglia unica nazionale decisa il 22 dicembre non crea problemi di uguaglianza. La riscrittura come modifica dell'art. 7 del DL 62/2026 è decisa ma non depositata (M049).",
+      "condizione": "Verifica del testo coordinato del DL 62/2026 su Normattiva; criteri di rappresentatività, soglia e criterio di aggiornamento fissati in legge; un solo atto di modifica per 02-C1 e 02-C12; nessuna estensione generale dei contratti."
+    },
+    {
+      "proposta": "02-C3",
+      "giudizio": "condizionato",
+      "motivo": "Confermo. La variante senza costi è corretta, ma la scheda ha ancora l'art. 5 intero: il comma 1 ripete la L. 199/2025 e il comma 2 affida un compito all'UPB con legge ordinaria (sentenza 88/2014).",
+      "condizione": "Soppressione del comma 1 dopo verifica della L. 199/2025 sul testo; comma 2 nel disegno di legge unico sull'UPB a maggioranza assoluta (M034); avviso in testa alla scheda entro il 31/12/2026 (M099)."
+    },
+    {
+      "proposta": "07-C7",
+      "giudizio": "condizionato",
+      "motivo": "Confermo. La variante piena è compatibile con la direttiva (UE) 2026/1021 e con l'art. 25 Cost. nella formulazione stretta; il termine è l'1/6/2028 e non serve una proposta nuova. Manca il testo della delega (M043).",
+      "condizione": "Controllo che la legge di delegazione europea non contenga già la delega; princìpi e criteri specifici; condotte tipizzate e dolo intenzionale; esimente del parere preventivo limitata a organo terzo e a fatti rappresentati in modo completo; coordinamento tra sanzione penale, ANAC e disciplinare; sentenze sull'abuso d'ufficio citate solo dopo verifica."
+    },
+    {
+      "proposta": "01-P3",
+      "giudizio": "condizionato",
+      "motivo": "L'inversione contabile IVA scade il 31/12/2026. Il decreto sui termini risulta approvato dal Consiglio dei ministri il 22 dicembre (stampa) ma al 24 dicembre non è in Gazzetta, e una sola fonte cita la proroga senza descriverla. Senza norma pubblicata entro il 31 dicembre, dal 1° gennaio cambia il debitore d'imposta nei settori interessati.",
+      "condizione": "Riscontro sul testo in Gazzetta che la proroga copra la disposizione applicabile dal 1° gennaio e stia nel limite della direttiva (UE) 2026/2653, letta e citata; solo se manca, deposito del testo di riserva del M100 con salvezza dei comportamenti in buona fede; nessun gettito contato come copertura."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "spread",
+      "condizione": "<",
+      "soglia": 140.0,
+      "periodo": "2026-12",
+      "probabilita": 0.85
+    },
+    {
+      "indicatore": "inflazione",
+      "condizione": ">",
+      "soglia": 4.5,
+      "periodo": "2026-12",
+      "probabilita": 0.8
+    },
+    {
+      "indicatore": "disoccupazione",
+      "condizione": ">",
+      "soglia": 6.2,
+      "periodo": "2026-11",
+      "probabilita": 0.8
+    }
+  ]
+}

@@ -91,3 +91,29 @@ Dettaglio: `programma/selezione_momento.md`.
 - decidi.py: -> esito.md, esito_proposte.csv
 - ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
 - ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
+## 6. Nota del livello AI
+
+*Revisione del lunedì 28 dicembre 2026, scritta dal livello AI. È un consiglio: le decisioni spettano alle persone.*
+
+**Cosa è successo**
+
+- Le cinque allerte sono le stesse della settimana scorsa: inflazione al 5,6%, debito trimestrale al 139,9% del PIL, disoccupazione under 25 al 21,8%, fiducia dei consumatori a -24,9. Il programma del momento non è cambiato (16,63 miliardi l'anno, senza deficit).
+- Unico documento nuovo: il comunicato n. 55 della Corte dei conti sulla finanza di Comuni, Province e Città metropolitane 2023-2025. Riscossioni da 50,2 a 56 miliardi, Comuni in squilibrio da 551 a 397. Non tocca capienze né gettiti del programma: nessuna modifica.
+- Legge di bilancio 2027: non è nell'archivio della Gazzetta, fermo al n. 299 del 24 dicembre. Il voto finale del Senato è «da verificare».
+- A tre giorni dal 31 dicembre il registro europeo segna ancora zero notifiche per i decreti su confisca, IVA digitale e qualità dell'aria.
+- Controllo indipendente di quattro indicatori annui, mai controllati prima. Debito 2025: concorda (Banca d'Italia, 3.095,5 miliardi contro 2.966,9). Interessi: concorda (UPB 3,9% del PIL, stabile; indicatore 3,8%). Fecondità: concorda (nati CeDAP 370.577 nel 2024 contro 382.621). Deficit 2025: **diverge**. Il fabbisogno di cassa dello Stato è fermo (125,5 miliardi contro 125,1), mentre il deficit migliora di 0,3 punti. Dipende dalle definizioni: cassa e solo Stato contro competenza e tutte le Amministrazioni. Non è un errore del dato, ma il miglioramento del deficit non si vede nella cassa.
+- Lo script `03f_ambiente_redditi.py` è in errore per un carattere che la console di Windows non sa scrivere: le serie restano quelle dell'ultimo scarico riuscito.
+
+**Opzioni sostenibili per il momento**
+
+1. Tenere ferme le varianti finché non c'è una copertura certificata: gli esperti confermano che lo spazio di bilancio è nullo.
+2. Chiudere prima i mandati che scadono il 31 dicembre, a partire dalla continuità del trasporto locale, invece di aprirne di nuovi.
+3. Controllare sul testo pubblicato della manovra 2027 le cifre che oggi vengono dalla stampa, prima di usarle nelle schede.
+4. Aggiornare le schede pubbliche che mostrano ancora testi scartati dal Consiglio (01-P2, 02-C3, 03-P2, 04-P3).
+5. Per i giovani, dare precedenza alle misure a costo basso già nel programma su ITS e competenze.
+
+**Decisioni che spettano alle persone**
+
+- Approvare o respingere le 26 bozze di verifica delle notizie in attesa: finché restano lì, la coda è ferma.
+- Decidere se un riesame causato da una sola riga di configurazione debba convocare tutto il Consiglio.
+- Scegliere una fonte indipendente migliore per il deficit, o dichiarare che il confronto con la cassa vale solo come contesto.

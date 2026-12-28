@@ -1,0 +1,226 @@
+{
+  "esperto": "europa_esteri",
+  "sintesi": "Risposta alla domanda di riesame, per la parte europea: il motivo di oggi è un cambio delle regole del sistema, non un fatto europeo. Confermo il parere del 22 dicembre e lo aggiorno all'osservatorio UE del 28/12/2026; nessun mio giudizio cambia. Punto 6: le direttive critiche restano 24 (21 con procedura aperta, 3 scadute senza misure notificate) e le procedure nelle aree convocate restano 85, senza cambi di fase dopo il 17 dicembre. A tre giorni dal 31 dicembre il registro segna ancora zero misure notificate per la confisca (d.lgs. 186/2026, mandato M096), per l'IVA digitale (d.lgs. 227/2026, mandati M113 e M132) e per la qualità dell'aria (d.lgs. 229/2026, entro il 15 gennaio): l'urgenza è di calendario e riguarda notifiche, non norme nuove. Tre aggiornamenti rispetto al 22 dicembre: l'adozione del nuovo regolamento di esenzione sugli aiuti di Stato (16/12/2026) è confermata da più fonti secondarie, ma numero e pubblicazione in Gazzetta UE non sono riscontrati; la direttiva 2024/1619 ora ha un mandato (M142), quindi nessuna direttiva critica è senza compito; la legge di bilancio 2027 risulta all'esame del Senato il 23 dicembre e non ne ho trovato la pubblicazione, quindi la proroga dell'inversione contabile IVA resta da verificare. Punti 1, 4 e 7: confermati. Nessuno spazio di spesa nuovo dalle regole europee; nessuna proposta nuova sulla direttiva 2026/1021; le schede di opzioni sono utili se dichiarano il vincolo UE, e la scelta resta politica. È il quarto esame della stessa domanda e nessuna consegna dei mandati europei è arrivata: lo segnalo come dato.",
+  "pareri": [
+    {
+      "tema": "Motivo del riesame e direttiva (UE) 2023/2864: nessun fatto europeo nuovo dal 22 dicembre",
+      "parere": "Il riesame di oggi nasce da un cambio delle regole del sistema. Per la mia materia non cambia nulla: Carta, quadro giuridico e obblighi UE si leggono come il 22 dicembre. Sulla direttiva 2023/2864 (punto di accesso unico europeo), che aveva motivato il riesame precedente, lo stato è identico: termine scaduto il 10/7/2025 (536 giorni fa), procedura 2026_0182 alla messa in mora, due misure italiane notificate, l'ultima il 20/10/2026. Il Consiglio ha già deciso ciò che avevo chiesto e il mandato M136 lo contiene: lettura della lettera di messa in mora entro il 10 gennaio e risposta nel termine fissato dalla Commissione, tabella di concordanza costruita per ciascuna direttiva modificata e su entrambi i decreti (d.lgs. 28/2026 e d.lgs. 184/2026), guida all'area 01, lacune mai dentro 09-C1. Non ho indicazioni da aggiungere. Resta vero che una procedura per mancata comunicazione ancora aperta dopo due notifiche ha due spiegazioni possibili (notifiche non ancora valutate oppure ritenute parziali) e che solo la lettera dice quale. Il rischio di sanzione è reale ma non immediato: tra messa in mora e ricorso c'è il parere motivato; con il ricorso, per la mancata comunicazione, la sanzione può essere chiesta già alla prima sentenza (art. 260, par. 3, TFUE).",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, europa/scadenze.csv (aggiornato al 28/12/2026; dati EUR-Lex/CELLAR, misure nazionali di recepimento), riga 32023L2864",
+          "dato": "Direttiva (UE) 2023/2864: termine 10/7/2025; stato «procedura d'infrazione aperta»; 2 misure italiane notificate, ultima il 20/10/2026; procedura 2026_0182, fase «Messa in mora Art. 258 TFUE»; aree 01 e 09; proposta collegata 09-C1. Nessuna variazione rispetto al 22/12/2026"
+        },
+        {
+          "fonte": "Ordine del giorno della seduta, mandato M136 (area 01, scadenza 15/2/2027) e mandato M137 (area 09)",
+          "dato": "M136: entro il 10/1/2027 lettura della lettera di messa in mora e risposta nel termine della Commissione; entro il 15/2/2027 tabella di concordanza per ciascuna direttiva modificata e su entrambi i decreti, con i due termini dell'art. 17; lacune in decreto correttivo o legge di delegazione europea, «mai dentro 09-C1»"
+        },
+        {
+          "fonte": "Verbale GovernAI 2026-12-22 (risposta del Consiglio, motivi del riesame)",
+          "dato": "Il Consiglio: «Non serve una norma nuova e non serve spesa: serve provare alla Commissione che il recepimento è completo»; la guida del compito passa all'area 01"
+        },
+        {
+          "fonte": "Trattato sul funzionamento dell'Unione europea, artt. 258 e 260, par. 3 (EUR-Lex)",
+          "dato": "Fasi: messa in mora, parere motivato, ricorso; per la mancata comunicazione delle misure di attuazione di una direttiva la Commissione può chiedere somma forfettaria o penalità già con il primo ricorso"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho verificato sulla catena di integrità quale file delle regole sia cambiato dopo il 22 dicembre: leggo regolamento, Carta e quadro giuridico di oggi e non vi trovo novità per la mia materia. Non ho letto la lettera di messa in mora né i due decreti legislativi: non so quali disposizioni la Commissione consideri mancanti né il termine per rispondere. L'elenco delle direttive modificate e il riparto dei due termini dell'art. 17 vanno ripresi dal testo. Il registro del progetto può essere in ritardo di giorni rispetto alla banca dati della Commissione."
+    },
+    {
+      "tema": "Punto 6 - Obblighi UE critici al 28/12/2026: quadro fermo, tre notifiche dovute ancora assenti dal registro",
+      "parere": "Il quadro è fermo rispetto al 22 dicembre. Le direttive in priorità critica sono 24: 21 con procedura d'infrazione aperta e 3 scadute senza misure notificate e senza procedura (2024/1260 confisca, 2024/2881 qualità dell'aria, 2026/374). Le procedure nelle aree convocate sono 85, 20 delle quali per mancato recepimento; le ultime novità restano quelle del 16 e 17 dicembre (parere motivato per 2024/2749 e 2024/1275; messe in mora nuove 2026_2270 e 2026_2273). L'ordine di rischio non cambia. Prima: la 2022/362 sui pedaggi, unica al ricorso ex art. 260 TFUE (mandato M135: notifica delle misure esistenti non oltre il 15 gennaio). Seconda: le direttive con procedura aperta e zero misure notificate, con la 2024/2749 al parere motivato, poi 2024/869 e 2024/2994. Terza: le tre scadute senza procedura, per le quali risultano atti in Gazzetta da notificare. Quarta: le altre al parere motivato (2019/904, 2023/1791, 2023/2413, 2024/1275). Il fatto da segnalare è di calendario. Al 28 dicembre il registro mostra zero misure notificate per la 2024/1260 (notifica del d.lgs. 186/2026 dovuta entro il 31/12, mandato M096), per la 2025/516 sull'IVA digitale (termine europeo e notifica del d.lgs. 227/2026 il 31/12, mandati M113 e M132) e per la 2024/2881 (d.lgs. 229/2026, entro il 15/1). Se la notifica non parte, la 2025/516 dal 1° gennaio passa da «in termine» a «scaduta senza misure» e le direttive critiche diventano 25. Per il diritto UE un decreto non comunicato vale come un recepimento mancante. Un miglioramento: la 2024/1619 sui requisiti patrimoniali delle banche ora è nel mandato M142, quindi nessuna direttiva critica è priva di compito. Le direttive di priorità alta sono 12 (erano 11): tra quelle che nessun mandato cita c'è, oltre a 2026/470 (termine 19/3/2027, tra 81 giorni), 2024/1385 e 2025/1892, anche la 2024/3017 sulle inchieste sugli incidenti marittimi (27/6/2027). La 2026/470 è già dentro la finestra dei 90 giorni che il Consiglio ha fissato per l'avviso. Il limite resta la capacità degli uffici: 85 mandati aperti, 3 in scadenza entro il 31 dicembre e 24 in gennaio.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, europa/scadenze.csv e europa/stato.json (aggiornati al 28/12/2026; dati EUR-Lex/CELLAR, misure nazionali di recepimento)",
+          "dato": "147 direttive monitorate: 24 critiche, 12 alte, 93 medie, 18 basse (il 22/12: 149, con 24, 11, 95 e 19). Critiche: 21 con procedura d'infrazione aperta; 3 con «termine scaduto, nessuna misura italiana notificata» (2024/1260, termine 23/11/2026; 2024/2881, 11/12/2026; 2026/374, 5/6/2026). Zero misure notificate anche per 2024/869, 2024/2749 e 2024/2994"
+        },
+        {
+          "fonte": "GovernAI, europa/infrazioni.csv (aggiornato al 28/12/2026; fonte EUR-Infra, Dipartimento per gli affari europei)",
+          "dato": "85 procedure nelle aree convocate, 20 per mancato recepimento: 44 messe in mora, 4 messe in mora complementari, 20 pareri motivati, 2 ricorsi e 6 sentenze ex art. 258; 3 messe in mora, 1 ricorso (2024_0161, direttiva 2022/362) e 5 sentenze ex art. 260. Novità segnate: 2026_0412 e 2026_0411 al parere motivato dal 16/12; 2026_2270 e 2026_2273 nuove dal 17/12; 2021_4037 a sentenza dall'8/12. Nessun cambio successivo"
+        },
+        {
+          "fonte": "GovernAI, europa/scadenze.csv (aggiornato al 28/12/2026), righe 32025L0516, 32025L1237, 32025L0001, 32025L0002, 32026L2325, 32026L0470, 32024L1385, 32025L1892, 32024L3017",
+          "dato": "Tutte «in termine, nessuna misura italiana ancora notificata». Termini: 2025/516 il 31/12/2026; 2025/1237 il 15/1/2027; 2025/1 e 2025/2 il 29/1/2027; delegata 2026/2325 il 31/1/2027; 2026/470 il 19/3/2027; 2024/1385 il 14/6/2027; 2025/1892 il 17/6/2027; 2024/3017 il 27/6/2027"
+        },
+        {
+          "fonte": "contesto.json della seduta, campo mandati_aperti (ricerca mia del numero di ogni direttiva nel testo dei mandati)",
+          "dato": "85 mandati aperti: 3 con scadenza entro il 31/12/2026 (M096, M099, M100), 24 in gennaio 2027, 31 in febbraio. Direttive critiche non citate da alcun mandato: nessuna (la 2024/1619 è in M142). Direttive di priorità alta non citate: 2026/470, 2024/1385, 2025/1892, 2024/3017"
+        },
+        {
+          "fonte": "Corte di giustizia UE, sentenza 8/7/2019, causa C-543/17, Commissione/Belgio",
+          "dato": "L'art. 260, par. 3, TFUE si applica anche quando lo Stato ha comunicato misure di recepimento solo parziali: la sanzione può arrivare con la prima sentenza"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Il registro conta gli atti notificati, non la loro completezza, e può essere in ritardo di giorni: lo zero per 2024/1260, 2024/2881 e 2025/516 può dipendere dalla banca dati e non dall'Italia. Non so se le notifiche dei mandati M096 e M113 siano partite dopo l'ultimo aggiornamento. Non conosco data di deposito, udienza e importi chiesti nel ricorso 2024_0161. Non so se la legge di delegazione europea in corso contenga già le deleghe per le direttive in scadenza a gennaio. Le direttive 2026/470, 2024/1385 e 2025/1892 risultano inserite nell'elenco M103 dal verbale del 22 dicembre, ma il testo del mandato non le nomina: da verificare che l'elenco le contenga; per la 2024/3017 non c'è ancora alcuna decisione."
+    },
+    {
+      "tema": "Punto 1 - Idee degli altri programmi: vincoli europei aggiornati (spesa netta, aiuti di Stato, IVA, coesione e fine del PNRR)",
+      "parere": "Nessun vincolo si è allentato e nessuna idea adottata il 22 dicembre ne viola uno: sono a costo nullo o regolatorie e non toccano il tetto di spesa netta. (1) Spesa netta: tetti dell'1,9% nel 2027 e dell'1,7% nel 2028 in termini nominali; procedura per disavanzo eccessivo sospesa e non chiusa; «significativa deviazione» nel 2025. La clausola di salvaguardia attivata il 9 novembre riguarda la difesa e non copre le idee prese dagli altri programmi. Le idee con spesa permanente toccano il tetto anche se coperte da tagli, salvo che la copertura sia una misura discrezionale sulle entrate. (2) Aiuti di Stato: il regolamento 651/2014 cessa di applicarsi il 31 dicembre, tra tre giorni. L'adozione del regolamento che lo sostituisce, il 16/12/2026, è ora riportata da più fonti secondarie concordi (sostituzione dal 1° gennaio 2027, validità fino al 2034, periodo transitorio di sei mesi per i regimi già esentati, salvo eccezioni); il numero 2026/2814 compare in una sola fonte e l'atto non è nell'osservatorio della Gazzetta UE del progetto. Quindi confermo la regola prudente del Consiglio: fino al riscontro su EUR-Lex di numero, articoli e norme transitorie, le quote di 03-P1, 05-C2, 02-C10, 01-P5 e 07-C4 che sono aiuti alle imprese stanno dentro il de minimis (300.000 euro in tre anni) o attendono. Il periodo transitorio, se confermato, riguarda i regimi esistenti e non autorizza regimi nuovi sulla vecchia base. (3) IVA: la direttiva 2026/2653 proroga a livello europeo l'inversione contabile facoltativa, ma in Italia serve la norma nazionale dal 1° gennaio (mandato M100). La legge di bilancio 2027 risulta approvata dalla Camera e all'esame del Senato il 23 dicembre; non ne ho trovato la pubblicazione né una norma di proroga: da verificare. I settori nuovi di 01-P3 richiedono la deroga ex art. 395 (mandato M001); la decisione (UE) 2026/1728 sullo split payment va riscontrata sul testo (mandato M132). (4) Coesione e PNRR: il fondo di coesione 2021-2027 è impegnato per intero nel programma (2,00 su 2,00 mld) su risorse non ancora riprogrammate; fino alla tabella del mandato M067 nessuna idea nuova può poggiarvi, e quei fondi pagano spesa a termine, entro il 31/12/2029. I pagamenti del PNRR chiudono il 31 dicembre: la valutazione preliminare positiva sulla decima rata (28,4 mld) è del 30 novembre, ma non ho trovato conferma dell'erogazione. Dal 1° gennaio ogni costo ricorrente lasciato dal PNRR (contratti, canoni, gestione delle opere) è spesa nazionale dentro il tetto. Sulle idee di materia europea confermo: debito comune per la difesa solo come posizione negoziale, senza risparmi iscrivibili (08-P4); prezzo di gara per i clienti vulnerabili compatibile con le regole del mercato elettrico.",
+      "evidenze": [
+        {
+          "fonte": "Raccomandazione del Consiglio del 10/7/2026 (CELEX 32026H03925), in europa/semestre.md",
+          "dato": "Tassi massimi di crescita della spesa netta: 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029; «significativa deviazione registrata nel 2025»; procedura per i disavanzi eccessivi «sospesa»"
+        },
+        {
+          "fonte": "Raccomandazione del Consiglio del 9/11/2026 (CELEX 32026H06151), in europa/semestre.md",
+          "dato": "Attivazione della clausola di salvaguardia nazionale: consente all'Italia di deviare dai tassi massimi di crescita della spesa netta; perimetro (difesa) riportato in giuridico/quadro.md, da riscontrare sul testo adottato"
+        },
+        {
+          "fonte": "Regolamento (UE) 2024/1263, art. 2 (EUR-Lex)",
+          "dato": "La spesa netta è al netto di interessi, misure discrezionali sulle entrate, spesa per programmi UE coperta da fondi UE, cofinanziamento nazionale, componente ciclica dei sussidi di disoccupazione e misure una tantum"
+        },
+        {
+          "fonte": "Regolamento (UE) n. 651/2014, art. 59, come modificato dal Regolamento (UE) 2023/1315; Regolamento (UE) 2023/2831, art. 3",
+          "dato": "Regolamento 651/2014 applicabile fino al 31/12/2026; de minimis a 300.000 euro in tre anni per impresa unica"
+        },
+        {
+          "fonte": "Ricerca sul web del 28/12/2026: Eutekne.info, Informazione Fiscale, Euroconference News, CMS (fonti secondarie); ricerca mia in europa/novita.md (28/12/2026)",
+          "dato": "Nuovo regolamento generale di esenzione adottato dalla Commissione il 16/12/2026; sostituisce il 651/2014 dal 1/1/2027; validità fino al 2034; periodo transitorio di sei mesi per i regimi già esentati, salvo eccezioni. Numero 2026/2814 riportato dalla sola Eutekne: da verificare. Tra i 311 atti della serie L degli ultimi 30 giorni l'osservatorio del progetto non lo riporta"
+        },
+        {
+          "fonte": "GovernAI, europa/novita.md (CELLAR, GU L dell'1/12/2026); ricerca sul web del 28/12/2026 (dossier parlamentari del 20/12/2026 su A.C. 3174-bis-A e del 23/12/2026 su A.S. 2132)",
+          "dato": "Direttiva (UE) 2026/2653 del 30/11/2026: proroga del meccanismo facoltativo di inversione contabile della direttiva 2006/112/CE. Legge di bilancio 2027: all'esame del Senato al 23/12/2026; pubblicazione in Gazzetta e norma di proroga non trovate, da verificare"
+        },
+        {
+          "fonte": "Ordine del giorno, sezione 3 (fondi contesi) e mandato M067; Regolamento (UE) 2021/1060, art. 63; Regolamento (UE) 2021/241, art. 24",
+          "dato": "COESIONE_2127: spesa 2,00 mld, capienza 2,00 mld; tabella delle risorse riprogrammabili attesa entro il 28/2/2027; spesa di coesione ammissibile fino al 31/12/2029; pagamenti del dispositivo per la ripresa entro il 31/12/2026"
+        },
+        {
+          "fonte": "Ricerca sul web del 28/12/2026: Eunews e Teleborsa del 30/11/2026, ItaliaOggi (stampa, fonti secondarie)",
+          "dato": "Valutazione preliminare positiva della Commissione sulla decima e ultima rata del PNRR: 28,4 mld, totale 194,4 mld a pagamento avvenuto; mancavano il parere del Comitato economico e finanziario e la decisione di pagamento. Nessuna notizia di erogazione avvenuta trovata al 28/12/2026"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Numero, pubblicazione in Gazzetta UE, articoli e norme transitorie del nuovo regolamento di esenzione: da verificare su EUR-Lex; le fonti che ho sono secondarie e l'assenza nell'osservatorio non prova l'assenza dell'atto. Non ho letto la direttiva 2026/2653 (data fino a cui la proroga è ammessa) né la decisione 2026/1728. Non so se la legge di bilancio 2027 sia stata approvata in via definitiva, con quale testo, né se un decreto di fine anno proroghi inversione contabile e regimi di aiuto. Non so se la decima rata del PNRR sia stata pagata: può essere avvenuto senza che le fonti indicizzate lo riportino. Quanto della deviazione 2025 vada recuperato dipende dal conto di controllo della Commissione, che non è nei documenti."
+    },
+    {
+      "tema": "Punto 4 - Direttiva (UE) 2026/1021 sulla corruzione e procedure collegate alla giustizia",
+      "parere": "Confermo: non serve una proposta nuova. La scheda 07-C7 contiene il recepimento ed è in vigore alla variante PIENA; il termine è l'1/6/2028 e l'obbligo resta a priorità bassa, senza misure notificate (normale a questa distanza). La condizione ancora aperta è il veicolo: la delega va nella prima legge di delegazione europea utile, dopo aver controllato che non vi sia già, e l'atto va notificato appena pubblicato. Le direttive penali sono quelle su cui l'Italia accumula ritardi di notifica: 2024/1226 e 2024/1069 sono in messa in mora pur con decreti in vigore, la 2024/1260 è scaduta con il decreto in Gazzetta e zero notifiche. Per 07-C4, scesa al pilota il 22 dicembre, la parte europea non cambia: il recepimento della direttiva 2024/1260 è separato dalla spesa e passa dalla notifica del d.lgs. 186/2026 (M096) e dalla tabella di concordanza (M124). Restano due fatti già segnalati. La procedura 2021_4037 sui ritardi di pagamento delle spese di giustizia è a sentenza ex art. 258: il piano degli arretrati dovuti a difensori e ausiliari (mandati M069 e M124) è l'atto con cui l'Italia dimostra l'esecuzione; se manca, il passo successivo è l'art. 260, par. 2, con sanzioni pecuniarie. La messa in mora 2026_2273 sui dividendi esteri è una contestazione di merito su una norma fiscale: il rischio non è la sanzione ma i rimborsi sul passato (mandato M132).",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, europa/scadenze.csv (aggiornato al 28/12/2026; dati EUR-Lex/CELLAR, misure nazionali di recepimento), righe 32026L1021, 32024L1226, 32024L1069, 32024L1260",
+          "dato": "2026/1021: termine 1/6/2028, «in termine, nessuna misura italiana ancora notificata», priorità bassa. 2024/1226: 1 misura notificata il 10/1/2026, procedura 2025_0229 in messa in mora. 2024/1069: 1 misura notificata il 29/10/2026, procedura 2026_0410 in messa in mora. 2024/1260: termine 23/11/2026, 0 misure notificate"
+        },
+        {
+          "fonte": "contesto.json, decisioni_vigenti; verbale GovernAI 2026-12-22, tabella delle decisioni",
+          "dato": "07-C7 in vigore alla variante PIENA (0,006 mld l'anno dal 2028); 07-C4 alla variante PILOTA (dal 22/12, era ESSENZIALE); 08-P9 alla variante ZERO"
+        },
+        {
+          "fonte": "GovernAI, europa/infrazioni.csv (aggiornato al 28/12/2026; fonte EUR-Infra, Dipartimento per gli affari europei), procedure 2021_4037 e 2026_2273",
+          "dato": "2021_4037 «Ritardi pagamenti per quanto riguarda le spese di giustizia»: fase «Sentenza Art. 258 TFUE», ricorso fino all'8/12/2026. 2026_2273 «Regime fiscale netto frontiera dei dividendi di fonte estera»: messa in mora ex art. 258, nuova dal 17/12/2026"
+        },
+        {
+          "fonte": "Trattato sul funzionamento dell'Unione europea, art. 260, par. 1 e 2 (EUR-Lex)",
+          "dato": "Lo Stato condannato prende i provvedimenti che l'esecuzione della sentenza comporta; in mancanza la Commissione può adire di nuovo la Corte chiedendo somma forfettaria o penalità"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Il dispositivo della sentenza sulla procedura 2021_4037 non è stato letto (lo chiede M124): non so quali ritardi e quali amministrazioni riguardi. Non conosco il contenuto della messa in mora 2026_2273 né il gettito in gioco. Come la Commissione verificherà la conformità alla direttiva 2026/1021: non ci sono orientamenti né giurisprudenza. Se la legge di delegazione europea in corso contenga già la delega: da verificare."
+    },
+    {
+      "tema": "Punti 3, 5 e 7 - Profili europei di 04-P3, 03-P2 e delle schede di opzioni",
+      "parere": "04-P3. La misura è rinviata e non è tra quelle in vigore; il mandato M117 fissa le tre prove per il rientro. Per l'eventuale testo confermo due vincoli europei: le somme ai gestori sono compensazioni di servizio pubblico e passano da contratti conformi al regolamento (CE) 1370/2007, senza sovracompensazione; l'abbonamento unico si scrive dopo la lettura del regolamento (UE) 2026/2704 sui diritti dei passeggeri (mandato M138, entro il 28 febbraio). I fondi di coesione pagano mezzi e infrastrutture, non la gestione corrente di corse e abbonamenti. La norma di continuità per il trasporto locale dopo la soppressione del fondo nazionale dal 1° gennaio (M138) è materia nazionale; il solo profilo europeo è che i contratti di servizio in corso restino finanziati, altrimenti le riduzioni di corse aprono contenziosi sulle compensazioni. 03-P2. La misura è scesa alla variante senza costi e il testo senza silenzio-assenso paesaggistico è adottato (mandato M133: verifica e pubblicazione entro il 15 gennaio). Soddisfa insieme l'art. 9 della Costituzione e la direttiva 2023/2413 a patto che i termini complessivi restino entro quelli massimi della direttiva. La scelta della variante senza squadra tecnica è del Consiglio; sul piano europeo segnalo solo che la direttiva chiede risultati sui tempi effettivi e che la procedura è al parere motivato: il confronto dei termini può stare già nella scheda di gennaio, senza attendere la tabella del mandato M059 (31 marzo). Schede di opzioni (punto 7). Confermo: utili, e lo schema del mandato M053 ha già il campo «vincolo UE». Per le migrazioni i regolamenti del Patto sono applicabili dal 12/6/2026 e le opzioni nazionali riguardano ingressi per lavoro, integrazione e cittadinanza; per il nucleare il mix energetico è scelta nazionale (art. 194 TFUE) ma ogni sostegno pubblico è un aiuto di Stato da notificare. Scegliere tra le opzioni è una decisione politica e non tecnica.",
+      "evidenze": [
+        {
+          "fonte": "Regolamento (CE) n. 1370/2007, artt. 3, 4 e 6 e allegato (EUR-Lex)",
+          "dato": "Compensazioni per obblighi di servizio pubblico concesse con contratto di servizio, con parametri fissati in anticipo e senza sovracompensazione"
+        },
+        {
+          "fonte": "GovernAI, europa/novita.md (CELLAR, GU L del 10/12/2026); ordine del giorno, mandati M117 e M138; verbale 2026-12-22, decisione su 04-P3",
+          "dato": "Regolamento (UE) 2026/2704 del 25/11/2026: modifica i regolamenti 261/2004, 1107/2006, 1177/2010, 181/2011 e 2021/782 sui diritti dei passeggeri; proposte collegate 02-C5 e 04-P3. 04-P3 «rinviata»; finanziamento ordinario del trasporto locale 5.259,6 milioni l'anno, fondo nazionale soppresso dal 2027"
+        },
+        {
+          "fonte": "GovernAI, europa/scadenze.csv (aggiornato al 28/12/2026), riga 32023L2413; contesto.json, decisioni_vigenti; ordine del giorno, mandati M133 e M059",
+          "dato": "Direttiva (UE) 2023/2413: termine 1/7/2024, 3 misure notificate (ultima il 26/1/2026), procedure 2025_0228 e 2024_0232 al parere motivato; 03-P2 in vigore alla variante ZERO; M133 scade il 15/1/2027, M059 il 31/3/2027"
+        },
+        {
+          "fonte": "Raccomandazione del Consiglio del 10/7/2026 (CELEX 32026H03925), raccomandazione n. 5",
+          "dato": "«Accelerare l'elettrificazione e intensificare gli sforzi per la diffusione delle energie rinnovabili e lo stoccaggio, per esempio attuando pienamente le riforme in materia di autorizzazioni, in particolare a livello subnazionale»"
+        },
+        {
+          "fonte": "Corte di giustizia UE, sentenza 22/9/2020, causa C-594/18 P, Austria/Commissione (Hinkley Point C)",
+          "dato": "Confermata la decisione della Commissione che autorizza l'aiuto di Stato a una centrale nucleare; la scelta dell'energia nucleare spetta allo Stato membro"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Il testo del regolamento 2026/2704 non è stato letto: non so da quando si applica né se tocchi gli abbonamenti regionali. Non so se in Gazzetta esistano il decreto sulla compartecipazione IRPEF per il trasporto locale o una norma di continuità (lo chiede M138 entro il 31/12). I termini massimi esatti della direttiva 2023/2413, dentro e fuori le aree di accelerazione, vanno ripresi dal testo. Non so se senza la squadra tecnica i tempi effettivi delle autorizzazioni scendano: non ci sono dati. Sul nucleare la letteratura su costi e tempi dei reattori modulari è divisa e non ci sono precedenti italiani recenti."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "09-C1",
+      "giudizio": "favorevole",
+      "motivo": "La condizione che avevo posto è stata accolta il 22 dicembre: il recepimento della direttiva (UE) 2023/2864 è fuori dalla misura e affidato all'area 01 con il mandato M136. La variante PILOTA in vigore non ha profili europei critici; resta la verifica, già nel mandato M137, che nessun articolo dichiari effetti di attuazione della direttiva."
+    },
+    {
+      "proposta": "07-C4",
+      "giudizio": "condizionato",
+      "motivo": "Il recepimento della direttiva (UE) 2024/1260 è separato dalla spesa e la misura è scesa al pilota, che non è un obbligo europeo. Al 28 dicembre, a tre giorni dal termine del mandato M096, il registro mostra ancora zero misure notificate, a più di un mese dalla scadenza della direttiva.",
+      "condizione": "Notifica del d.lgs. 186/2026 entro il 31/12/2026, prima della tabella di concordanza. Se il fondo rotativo del pilota va ad aziende, una sola base sugli aiuti di Stato indicata nel testo: de minimis finché il nuovo regolamento di esenzione non è riscontrato su EUR-Lex."
+    },
+    {
+      "proposta": "07-C7",
+      "giudizio": "favorevole",
+      "motivo": "Confermo. La variante PIENA in vigore contiene il recepimento della direttiva (UE) 2026/1021, termine 1/6/2028. Resta da inserire la delega nella prima legge di delegazione europea utile, dopo aver controllato che non vi sia già, e da notificare l'atto appena pubblicato. La scelta tra PIENA ed ESSENZIALE era ed è politica."
+    },
+    {
+      "proposta": "08-P4",
+      "giudizio": "favorevole",
+      "motivo": "Confermo. Costo nazionale nullo e nessun beneficio iscritto a copertura: è il modo corretto di trattare un negoziato deciso all'unanimità (artt. 311 e 312 TFUE) e dall'esito incerto. La tabella del mandato M141 sulle nuove risorse proprie serve anche alle coperture che usano accise sul tabacco e proventi delle quote di emissione. Gli indirizzi su risorse proprie e difesa comune sono scelte politiche."
+    },
+    {
+      "proposta": "04-P3",
+      "giudizio": "condizionato",
+      "motivo": "La misura è rinviata e non chiedo di farla rientrare. Se rientra: le somme ai gestori sono compensazioni di servizio pubblico; il regolamento (UE) 2026/2704 sui diritti dei passeggeri è direttamente applicabile; i fondi di coesione, già impegnati per intero, non pagano corse e abbonamenti.",
+      "condizione": "Contratti di servizio conformi al regolamento (CE) 1370/2007 con verifica di assenza di sovracompensazione; abbonamento unico scritto dopo la lettura del regolamento 2026/2704 (mandato M138); nessuna quota sulla coesione prima della tabella del mandato M067."
+    },
+    {
+      "proposta": "03-P2",
+      "giudizio": "condizionato",
+      "motivo": "La direttiva (UE) 2023/2413 è al parere motivato e la raccomandazione n. 5 del 2026 chiede di attuare le riforme delle autorizzazioni. Il testo adottato, con termini perentori e potere sostitutivo al posto del silenzio-assenso, è compatibile se i tempi restano entro quelli della direttiva. La discesa alla variante senza costi non tocca l'obbligo europeo, che riguarda le regole e i tempi.",
+      "condizione": "Nella scheda riscritta del mandato M133 (15/1/2027) indicare il confronto tra i termini previsti e quelli massimi della direttiva, senza attendere la tabella di concordanza del mandato M059 (31/3/2027)."
+    },
+    {
+      "proposta": "03-P1",
+      "giudizio": "condizionato",
+      "motivo": "La riduzione dei sussidi dannosi è chiesta dalla raccomandazione del 10 luglio 2026. La quota settoriale di compensazione è un aiuto di Stato e dal 1° gennaio 2027 non può fondarsi sul regolamento 651/2014; il regolamento che lo sostituisce risulta adottato il 16 dicembre ma non è riscontrato in Gazzetta UE.",
+      "condizione": "Nessuna concessione della quota settoriale prima che il testo indichi una sola base europea verificata su EUR-Lex (nuovo regolamento di esenzione con numero e articolo, regolamento agricolo o de minimis entro 300.000 euro in tre anni), come nel mandato M051."
+    },
+    {
+      "proposta": "01-P3",
+      "giudizio": "condizionato",
+      "motivo": "La direttiva (UE) 2026/2653 proroga a livello europeo l'inversione contabile facoltativa, ma la proroga vale in Italia solo con la norma nazionale: senza, dal 1° gennaio 2027 c'è un vuoto. Al 28 dicembre non ho trovato la legge di bilancio in Gazzetta né una norma di proroga. I settori nuovi richiedono la deroga ex art. 395 della direttiva 2006/112/CE, non ancora chiesta (mandato M001).",
+      "condizione": "Norma nazionale di proroga in vigore entro il 31/12/2026 oppure, se arriva dopo, con salvezza dei comportamenti in buona fede (mandato M100), con data entro il limite della direttiva letta sul testo; nessuna spesa appoggiata al gettito dei settori nuovi prima della decisione del Consiglio dell'UE."
+    },
+    {
+      "proposta": "03-P8",
+      "giudizio": "condizionato",
+      "motivo": "La proposta non è in vigore. La direttiva (UE) 2024/2881 sulla qualità dell'aria a cui è collegata risulta attuata dal d.lgs. 229/2026, ma al 28 dicembre le misure notificate sono zero, e sulla direttiva precedente l'Italia ha già una condanna e una procedura ex art. 260 (riferimenti da verificare sul registro delle infrazioni).",
+      "condizione": "Notifica del d.lgs. 229/2026 entro il 15/1/2027 (mandato M113) e tabella di concordanza del mandato M114; se la proposta rientra, senza la delega e scritta come attuazione della direttiva."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "spread",
+      "condizione": ">",
+      "soglia": 100.0,
+      "periodo": "2027-01",
+      "probabilita": 0.78
+    },
+    {
+      "indicatore": "debito_annuo",
+      "condizione": ">",
+      "soglia": 137.0,
+      "periodo": "2026",
+      "probabilita": 0.82
+    },
+    {
+      "indicatore": "inflazione",
+      "condizione": ">",
+      "soglia": 4.5,
+      "periodo": "2026-12",
+      "probabilita": 0.82
+    }
+  ]
+}

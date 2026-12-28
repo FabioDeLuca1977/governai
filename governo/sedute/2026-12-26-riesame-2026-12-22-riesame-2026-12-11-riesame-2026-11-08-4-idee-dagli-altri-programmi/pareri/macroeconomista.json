@@ -1,0 +1,215 @@
+{
+ "esperto": "macroeconomista",
+ "sintesi": "Risposta alla domanda: confermo il parere del 22 dicembre. Il motivo del riesame non ha contenuto macroeconomico: dal 22 dicembre tra i file di regole è cambiata una sola riga di configurazione, che fa rilanciare ogni mattina lo script delle gare ferroviarie; Carta, regolamento, ruoli e soglie delle allerte sono uguali. Anche i dati ufficiali del cruscotto sono gli stessi (inflazione 5,6% a novembre, PIL +0,1% nel terzo trimestre, spread 120,4 punti nella media di novembre, debito 139,9% del PIL). I fatti nuovi sono due, entrambi di stampa: il BTP decennale è salito dal 4,21% del 21 dicembre al 4,32% del 23, con lo spread da 101 a circa 106,5 punti; la legge di bilancio 2027 è passata alla Camera ed è al Senato, e al 28 dicembre non ho riscontrato l'approvazione definitiva. Il criterio per le idee degli altri programmi resta quindi lo stesso: adottare quelle regolatorie o a costo quasi nullo, adattare quelle con indicizzazioni o entrate temporanee, rinviare quelle che creano spesa permanente o sostegno generalizzato alla domanda. Sui punti 2 e 3 le riscritture decise (02-C1 come modifica del DL 62/2026, 02-C3 senza l'art. 5 comma 1, 04-P3 rinviata e senza indicizzazione automatica) restano coerenti con i dati; sui punti 4, 6 e 7 non ho elementi tecnici della mia materia. Quanto restituire alle famiglie e quando riaprire la spesa permanente sono scelte di valori del Consiglio.",
+ "pareri": [
+  {
+   "tema": "Che cosa è cambiato dal 22 dicembre: regole senza effetto macro, rendimenti di mercato un po' più alti, nessuno spazio nuovo",
+   "parere": "Le regole cambiate non toccano la mia materia: ho confrontato i file di regole tra il 22 dicembre e oggi e trovo una sola riga nuova nel file di configurazione, che riguarda l'aggiornamento quotidiano delle gare ferroviarie; soglie delle allerte, Carta, regolamento e ruoli sono invariati. I dati ufficiali sono fermi a quelli del 22 dicembre: la media di dicembre di spread e rendimento esce a gennaio. Sul mercato, secondo la stampa, il BTP decennale è salito dal 4,13% del 16 dicembre al 4,32% del 23 e lo spread da 100-102 a circa 106,5 punti; il Bund era al 3,26% il 23 dicembre. Leggo il movimento con le regole sui numeri: sono pochi giorni di quotazioni in un mercato con scambi ridotti a fine anno, quindi non distinguo una tendenza da un'oscillazione; il rialzo del rendimento è più largo di quello dello spread, quindi in buona parte comune al Bund e non solo italiano. La direzione però è opposta a quella che servirebbe per riaprire la spesa: la regola di rientro del Consiglio chiede due medie mensili dello spread sotto 100 punti e non può verificarsi prima di febbraio 2027; il rendimento è vicino all'ipotesi tecnica della Banca d'Italia per il 2027 (4,4%), che è crescente fino al 2029 (4,8%). Il debito che si rinnova costerà più di quello che scade per tutto il triennio anche con lo spread fermo. Conclusione tecnica invariata: l'indicazione «nessuna nuova spesa permanente senza copertura certificata» è sostenuta dal livello dei rendimenti, dal debito e dal tetto europeo di spesa netta, non dall'allerta sullo spread rientrata. Se e quando riaprire le varianti con spesa resta una scelta del Consiglio.",
+   "evidenze": [
+    {
+     "fonte": "Archivio git del progetto GovernAI, confronto fatto da me il 28 dicembre 2026 tra l'ultima versione precedente al 22 dicembre e quella di oggi (sistema/config.yaml, governo/regolamento.md, governo/ruoli, 01_carta_valori.md)",
+     "dato": "Una sola riga aggiunta, in sistema/config.yaml (26 dicembre): lo script 04l delle gare ferroviarie aperte viene rilanciato ogni mattina. Regolamento, ruoli e Carta senza modifiche."
+    },
+    {
+     "fonte": "Eurostat, rendimenti decennali secondo il criterio di Maastricht (serie del cruscotto GovernAI, dati/serie/00c_rendimenti_decennali.csv, letta oggi) e contesto.json della seduta",
+     "dato": "Italia: 4,362% a settembre, 4,680% a ottobre, 4,497% a novembre 2026 (+1,04 punti in dodici mesi). Spread sulla Germania a novembre: 120,4 punti base, -6,0 sul mese e +40,2 sui dodici mesi. Dicembre non ancora pubblicato; file aggiornato il 23 dicembre."
+    },
+    {
+     "fonte": "Teleborsa, QuiFinanza e Soldionline, 16-25 dicembre 2026 (dati di stampa, non ufficiali; raccolti per il mio parere del 27 dicembre, letti titoli e sintesi; la ricerca di oggi non ha trovato chiusure successive al 23 dicembre)",
+     "dato": "Spread: 102 punti il 16 dicembre, 100 il 18, 101 il 21, 105,46 il 22, 106,54 il 23. BTP decennale: 4,13% il 16 dicembre, 4,21% il 21, 4,32% il 23; Bund 3,26% il 23. Chiusure dal 24 al 28 dicembre: da verificare."
+    },
+    {
+     "fonte": "Eurostat, irt_lt_mcby_m, consultato il 16 dicembre 2026 (non riletto oggi)",
+     "dato": "Spread sulla Germania a novembre 2026: Francia 151,7 punti, Spagna 59,5, Grecia 89,7; Italia 120,4."
+    },
+    {
+     "fonte": "BCE, decisione di politica monetaria del 17 dicembre 2026, e Banca d'Italia, Proiezioni macroeconomiche per l'economia italiana, 18 dicembre 2026, ipotesi sulle variabili esogene (lette per il parere del 21 dicembre; non rilette oggi)",
+     "dato": "Tassi BCE alzati di 0,25 punti, tasso sui depositi al 2,75% (dalla stampa). BTP a 10 anni, medie annue ipotizzate: 4,0% nel 2026, 4,4% nel 2027, 4,6% nel 2028, 4,8% nel 2029. Le ipotesi usano quotazioni al 27 novembre, precedenti al rialzo della BCE."
+    },
+    {
+     "fonte": "Eurostat, debito pubblico trimestrale in % del PIL (dati/serie/00c_debito_trimestrale.csv; elaborazione del macroeconomista, dal parere del 21 dicembre)",
+     "dato": "Italia: 139,9% nel secondo trimestre 2026 (provvisorio), +1,3 punti sul trimestre e +2,3 in dodici mesi. Tra primo e secondo trimestre il rapporto è salito anche negli anni precedenti: +0,4 (2023), +1,5 (2024), +0,9 (2025)."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, mandati M056 e M101",
+     "dato": "Regola di rientro: media mensile dello spread sotto 100 punti base per due mesi consecutivi. M101 (scadenza 10 gennaio 2027): chiedere a Banca d'Italia e BCE se il titolo di riferimento della serie è cambiato tra settembre e novembre e pubblicare ogni mese il divario con Spagna e Francia."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho chiusure di mercato dopo il 23 dicembre e i dati di dicembre vengono dalla stampa, con differenze tra le fonti. A novembre la serie ufficiale è stata più alta delle quotazioni di stampa per ragioni non spiegate (mandato M101): la media ufficiale di dicembre resta incerta. Non ho il divario con Spagna e Francia per dicembre. Non esiste una stima ufficiale della spesa per interessi 2027 aggiornata ai tassi di dicembre e non conosco il rendimento assunto nei documenti di bilancio. Il debito del terzo trimestre non è ancora nella serie del cruscotto. Ho confrontato i file di regole nell'archivio del progetto, non la catena di integrità anello per anello. Il mio punteggio di Brier è 0,179 su 5 previsioni verificate: sulle soglie strette di spread e rendimento la mia affidabilità è bassa."
+  },
+  {
+   "tema": "Indicizzazioni: 04-P3 dopo il d.lgs. 147/2026 e soglia del fondo sanitario",
+   "parere": "Confermo senza modifiche di sostanza. Per una spesa del 2027 il riferimento corretto non è il 5,6% di novembre, che è il picco di uno shock da energia con un effetto base (un anno prima l'inflazione era all'1,1%), ma la media annua attesa: 2,8% secondo la Banca d'Italia. Sul vecchio Fondo per il trasporto locale (5,26 mld) un anno di rivalutazione vale circa 0,15 mld con il 2,8%, circa 0,12 mld con l'inflazione di fondo attesa (2,2%) e 0,29 mld con il 5,6% (calcoli miei): la scelta del parametro vale oltre 0,1 mld l'anno e si accumula. La spesa netta può crescere dell'1,9% nominale nel 2027, meno dell'inflazione attesa: ogni aggancio automatico ai prezzi occupa spazio che altre voci perdono, quindi è una scelta di priorità e non un adeguamento neutro. La forma decisa per l'eventuale rientro di 04-P3 (fondo sperimentale a termine, pagamento a consuntivo, tetti in euro, nessuna indicizzazione automatica) è coerente con questo quadro e il rinvio in vigore non incontra obiezioni tecniche. Segnalo un punto di calendario che ha effetti macro più grandi della misura: dal 1° gennaio 2027 il finanziamento ordinario (circa 438 milioni al mese) passa alla compartecipazione, e la continuità dei pagamenti (mandato M138) pesa sul servizio più di qualsiasi quota sperimentale. Energia e personale sono costi veri delle aziende e si muovono in modo diverso dal paniere dei consumi: l'adeguamento va legato a quei costi e trattato a termine. Per il fondo sanitario confermo che una soglia reale automatica irrigidisce la voce più grande dopo le pensioni; la pubblicazione annuale del fondo a prezzi costanti e in rapporto al PIL dà l'informazione senza l'automatismo. Se introdurre una soglia è una scelta di valori.",
+   "evidenze": [
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche per l'economia italiana, 18 dicembre 2026, tavola 1 (letta sul testo il 21 dicembre; non riletta oggi)",
+     "dato": "IPCA: 3,4% nel 2026, 2,8% nel 2027, 1,7% nel 2028, 1,8% nel 2029 (a ottobre 3,2%, 2,4%, 1,7%). IPCA senza energia e alimentari: 2,0%, 2,2%, 2,1%, 1,9%."
+    },
+    {
+     "fonte": "Eurostat, IPCA variazione annua (serie del cruscotto, dati/serie/00c_inflazione_annua.csv, letta oggi) e contesto.json della seduta",
+     "dato": "Italia: 4,2% a settembre, 5,6% a ottobre e a novembre 2026 (variazione sul mese 0,0; +4,5 punti sui dodici mesi)."
+    },
+    {
+     "fonte": "ISTAT, Prezzi al consumo, dati definitivi di novembre 2026, 16 dicembre 2026 (citato nei miei pareri precedenti; non riletto oggi)",
+     "dato": "IPCA +5,6% sull'anno; beni energetici +32,7%; inflazione di fondo +1,7%; servizi +2,5%."
+    },
+    {
+     "fonte": "Raccomandazione del Consiglio UE del 21 gennaio 2025 sul Piano strutturale di bilancio (giuridico/quadro.md)",
+     "dato": "Crescita massima della spesa netta nominale: 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029."
+    },
+    {
+     "fonte": "Verbale GovernAI del 22 dicembre 2026 (risposta al punto 3), contesto.json di oggi e mandati M117 e M138 dell'ordine del giorno",
+     "dato": "04-P3 rinviata dal 12 dicembre e non in vigore; rientro solo con tre prove entro il 28 febbraio 2027 (fonte di circa 0,10 mld l'anno, tre Regioni aderenti, calendario dei mezzi). Finanziamento ordinario del trasporto locale: 5.259,6 milioni l'anno, circa 438 al mese. Calcolo del macroeconomista: 5,26 × 2,8% ≈ 0,15 mld; × 2,2% ≈ 0,12 mld; × 5,6% ≈ 0,29 mld."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho verificato il testo del d.lgs. 147/2026 né se esistano il decreto sull'aliquota di compartecipazione o una norma di continuità (mandato M138, prima scadenza 31 dicembre 2026). Non so di quanto il gettito della compartecipazione crescerà da solo con i redditi nominali nel 2027-2029, quindi non so se un adeguamento aggiunga risorse o le duplichi. Non conosco la quota di energia e personale nei costi del trasporto locale. Le proiezioni della Banca d'Italia dichiarano un'incertezza elevata legata ai prezzi dell'energia e non incorporano le tariffe di gennaio; il deflatore corretto per la spesa pubblica è diverso dai prezzi al consumo e non ne ho una stima per il 2027."
+  },
+  {
+   "tema": "Contributo temporaneo del settore finanziario come copertura",
+   "parere": "Confermo. Un'entrata limitata al 2027-2028, e in parte fatta di anticipo di gettito, non può finanziare spesa che resta: l'uso coerente è la riduzione del deficit o spese una tantum, come il Consiglio ha già deciso. Con il credito più caro dopo il rialzo della BCE, gli investimenti attesi in rallentamento (dal +2,8% del 2026 al +1,1% del 2027) e i rendimenti di mercato in lieve salita a fine dicembre, un prelievo che riduce il capitale disponibile delle banche può aggiungere un freno al credito. L'incidenza resta incerta: una parte della letteratura trova una traslazione parziale su prestiti e commissioni, altri studi effetti piccoli. Sono argomenti di cautela, non di esclusione. Il testo è passato alla Camera con la fiducia e, secondo la stampa, non dovrebbe cambiare al Senato; ma io non l'ho letto e le cifre che uso sono ancora quelle del disegno di legge.",
+   "evidenze": [
+    {
+     "fonte": "DDL bilancio 2027, A.C. 3174, come riportato in benchmark/programmi/fisco_conti.md (non riverificato sul testo approvato dalla Camera)",
+     "dato": "Circa 5 mld dal settore finanziario: addizionale IRES per le banche dal 3,5% al 6,5% e nuova addizionale del 3% per le assicurazioni, solo per il 2027-2028, più il rinvio delle deduzioni sulle imposte differite attive."
+    },
+    {
+     "fonte": "Il Post, Finanza e Fisco e Il Sussidiario, 22-23 dicembre 2026 (dati di stampa; ricerca ripetuta il 28 dicembre, letti titoli e sintesi)",
+     "dato": "Legge di bilancio 2027 approvata dalla Camera con la fiducia, 210 voti a favore e 139 contrari (le fonti indicano il 21 o il 22 dicembre); testo al Senato come A.S. 2132, con esame atteso dal 27-28 dicembre. Approvazione definitiva: non riscontrata, da verificare."
+    },
+    {
+     "fonte": "BCE, parere sul prelievo straordinario sulle banche italiane (DL 104/2023), settembre 2023 (CON/2023/26: numero dell'atto da verificare)",
+     "dato": "La BCE raccomanda di valutare gli effetti del prelievo sulla capacità delle banche di accumulare capitale e di erogare credito, e sconsiglia di usare il gettito di un prelievo straordinario per il risanamento generale del bilancio."
+    },
+    {
+     "fonte": "Capelle-Blancard e Havrylchyk, «Incidence of Bank Levy and Bank Market Power», Review of Finance, 2017 (estremi da verificare)",
+     "dato": "Ungheria: il prelievo sulle banche introdotto nel 2010 è stato trasferito in parte sui clienti con minore possibilità di cambiare banca, in particolare sulle famiglie con mutui in essere."
+    },
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche, 18 dicembre 2026, tavola 1, e ISTAT, Fiducia dei consumatori e delle imprese, novembre 2026 (dal mio parere del 21 dicembre; non riletti oggi)",
+     "dato": "Investimenti fissi lordi: +2,8% nel 2026, +1,1% nel 2027 (a ottobre +2,3% per il 2027). Indice composito della fiducia delle imprese: da 96,5 a 93,9 a novembre."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non conosco il testo approvato dalla Camera né se il Senato lo abbia approvato in via definitiva; non so se il contributo sia stato modificato rispetto al disegno di legge. Non ho trovato una stima di terzi (UPB, Banca d'Italia) sull'incidenza del contributo né la ripartizione dei 5 mld tra maggiore imposta effettiva e anticipo di gettito. I casi studiati dalla letteratura riguardano prelievi sul passivo, non addizionali sull'utile: il trasferimento al caso italiano è incerto. Che il calo della fiducia delle imprese dipenda dal credito non è dimostrato."
+  },
+  {
+   "tema": "Drenaggio fiscale, IRPEF continua e tassazione negativa",
+   "parere": "Confermo. Il Consiglio ha già accolto le due indicazioni di metodo: stimare il drenaggio 2027 sull'inflazione media attesa (2,8%) e non sul 5,6% di novembre, e prendere lo scenario alto dalla Banca d'Italia (avverso 3,7%, severo 6,1%) invece di sceglierlo a piacere (mandato M112). Restano due precisazioni. Primo: il drenaggio dipende dalla crescita dei redditi nominali, non dei prezzi; le retribuzioni crescono meno dei prezzi (+2,5% contro +3,4% nel terzo trimestre), quindi un calcolo fatto sui prezzi lo sovrastima. Secondo: il 2027 è l'anno in cui i consumi delle famiglie sono attesi più deboli (+0,3%); il drenaggio toglie reddito disponibile proprio allora, ma è già dentro il saldo programmato e non è un'entrata nuova da destinare a spesa. Sulle idee degli altri programmi non cambio giudizio: la curva continua migliora gli incentivi ma non elimina il drenaggio senza indicizzazione; l'indicizzazione automatica costa in modo permanente e toglie uno stabilizzatore; la tassazione negativa si sovrappone a 02-C4 e va dimensionata dopo il pilota. Un fatto nuovo da tenere presente: la stampa riferisce che la manovra in approvazione contiene un taglio dell'IRPEF; se confermato, cambia la base su cui calcolare sia il drenaggio sia il saldo di 01-P8, e la microsimulazione va fatta sulle regole approvate. Una restituzione generalizzata nel 2027 sosterrebbe la domanda mentre la BCE alza i tassi; una restituzione mirata ai redditi bassi costa meno e arriva dove la perdita di potere d'acquisto pesa di più. Quanto restituire e a chi resta una scelta di valori.",
+   "evidenze": [
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche, 18 dicembre 2026, tavole 1 e 2 (lette sul testo il 21 dicembre; non rilette oggi)",
+     "dato": "IPCA 2,8% nel 2027; scarti dallo scenario di base nel 2027: -0,5 punti (favorevole), +0,9 (avverso), +3,3 (severo). Consumi delle famiglie: +1,0% nel 2026, +0,3% nel 2027. PIL: +0,9% e +0,7%."
+    },
+    {
+     "fonte": "ISTAT, Il mercato del lavoro, III trimestre 2026, 11 dicembre 2026 (citato nei miei pareri precedenti; non riletto oggi) ed Eurostat, IPCA",
+     "dato": "Retribuzioni per unità di lavoro +2,5% sull'anno nel terzo trimestre, contro una media dell'IPCA del 3,4% nello stesso trimestre."
+    },
+    {
+     "fonte": "Scheda 01-P27 del programma GovernAI, che cita l'UPB (fonte primaria non riletta da me)",
+     "dato": "Con le regole 2025 ogni 2 punti di inflazione valgono circa 3,3 mld di maggiore gettito IRPEF."
+    },
+    {
+     "fonte": "Mandato M112 del Consiglio (ordine del giorno, sezione 4)",
+     "dato": "Microsimulazione per decile del drenaggio fiscale 2027 e del saldo di 01-P8, con scenario centrale al 2,8% e uno alto dichiarato come tale; due opzioni di sostegno o restituzione compatibili con il tetto di spesa netta 2028; scadenza 31 marzo 2027."
+    },
+    {
+     "fonte": "Il Sussidiario, 23 dicembre 2026 (solo titolo dell'articolo, trovato nella ricerca del 28 dicembre; contenuto non letto)",
+     "dato": "Il titolo elenca tra le misure della manovra 2027 passata al Senato un «taglio Irpef». Contenuto, importo e destinatari: da verificare sul testo approvato."
+    },
+    {
+     "fonte": "Commissione europea ed Eurostat, fiducia dei consumatori, saldo destagionalizzato (dati/serie/00c_fiducia_consumatori.csv, letta oggi; elaborazione del macroeconomista dal parere del 21 dicembre)",
+     "dato": "Italia: -23,2 a settembre e a ottobre, -24,9 a novembre 2026 (-1,7 sul mese, dentro l'oscillazione normale di 2,7 punti; -8,3 sui dodici mesi)."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste una stima ufficiale del drenaggio fiscale 2026-2027 per decile. La cifra UPB la riporto dalla scheda e non l'ho letta alla fonte. Non conosco le misure sull'IRPEF del testo della legge di bilancio 2027: del taglio ho letto solo un titolo di stampa. L'effetto di una restituzione sui consumi dipende dalla propensione al consumo dei beneficiari, per la quale non ho stime italiane aggiornate. La letteratura non è concorde sulla dimensione dei moltiplicatori in fase di stagnazione (Auerbach e Gorodnichenko 2012 li trovano più alti, Ramey e Zubairy 2018 no)."
+  },
+  {
+   "tema": "Difesa finanziata con debito comune UE e clausola nazionale",
+   "parere": "Confermo. Un prestito UE allo Stato è debito nazionale a tutti gli effetti e conviene solo per la differenza di rendimento; una sovvenzione finanziata con emissioni comuni non entra nel debito nazionale ma viene rimborsata dal bilancio UE, quindi in prospettiva da contributi nazionali o da nuove risorse proprie. L'idea è compatibile con la regola del programma solo nella forma a sovvenzione, richiede l'unanimità e non può essere contata come copertura: trattarla come posizione negoziale è coerente. Sulla clausola nazionale il calcolo resta quello del 22 dicembre: 13 mld di deficit aggiuntivo finanziati al rendimento decennale medio ipotizzato per il 2027 (4,4%) costano circa 0,57 mld l'anno di interessi, e di più se rinnovati ai rendimenti ipotizzati per il 2028-2029; il 4,32% di mercato del 23 dicembre è già vicino a quell'ipotesi. La clausola sospende il giudizio europeo sulla deviazione, non il costo di finanziarla, e copre la difesa solo fino al 2028. L'allerta sul debito in vigore indica di rivedere la traiettoria della Difesa e 07-C5 non è decisa: non ho elementi tecnici per cambiare questo stato. Se e quanto spendere per la difesa resta una scelta politica aperta.",
+   "evidenze": [
+    {
+     "fonte": "MEF, Documento programmatico di bilancio 2027, e DDL A.C. 3174, come riportati in benchmark/programmi/fisco_conti.md e servizi_pubblici.md (non riverificati sul testo approvato)",
+     "dato": "Clausola nazionale per difesa ed energia: 0,6% del PIL l'anno nel 2027-2028; manovra 2027 con 23,5 mld di impieghi, 10,3 mld di coperture e 13,0 mld in deficit; deficit programmatico 3,4% nel 2027, debito 138,5% nel 2027."
+    },
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche, 18 dicembre 2026, ipotesi sulle variabili esogene (lette il 21 dicembre; non rilette oggi); calcolo del macroeconomista",
+     "dato": "BTP a 10 anni: 4,4% nel 2027, 4,6% nel 2028, 4,8% nel 2029. 13 × 4,4% ≈ 0,57 mld l'anno."
+    },
+    {
+     "fonte": "Eurostat, orientamenti sul trattamento statistico del dispositivo per la ripresa e la resilienza, 2021 (estremi da verificare)",
+     "dato": "I prestiti UE agli Stati membri sono registrati nel debito pubblico nazionale; le sovvenzioni non lo aumentano e il debito emesso dall'Unione è debito dell'Unione."
+    },
+    {
+     "fonte": "Cruscotto GovernAI (contesto.json; fonte Eurostat) e allerte dell'ordine del giorno",
+     "dato": "Debito 139,9% del PIL nel secondo trimestre 2026 (provvisorio; +2,3 punti in dodici mesi); spesa per interessi 3,8% del PIL nel 2025; saldo di bilancio -3,1% del PIL nel 2025. Allerta «debito_in_salita»: sospende 07-C5."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste oggi una proposta UE approvata di sovvenzioni per la difesa finanziate con debito comune: tempi, dimensione e chiave di rimborso sono ignoti. Non conosco il differenziale di rendimento attuale tra titoli UE e BTP. Il calcolo sugli interessi è un ordine di grandezza: la durata media effettiva delle emissioni è più breve di dieci anni e le ipotesi sui tassi sono tecniche, non previsioni. Non so se la clausola nazionale e gli importi siano stati modificati nel testo approvato dalla Camera. La letteratura sui moltiplicatori della spesa militare è divisa."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "La proposta è rinviata e non in vigore; non ho obiezioni tecniche al rinvio. La forma decisa per il rientro (fondo sperimentale a termine, pagamento a consuntivo, tetti in euro, nessuna indicizzazione automatica) ha accolto le mie condizioni. Sulla base del vecchio fondo, un anno di rivalutazione vale circa 0,15 mld con l'inflazione media attesa del 2027 (2,8%) e 0,29 mld con il dato di novembre (5,6%), dentro un tetto di spesa netta dell'1,9%.",
+   "condizione": "Se rientra: restare alla PILOTA finché la media mensile dello spread non è sotto 100 punti per due mesi consecutivi (mandato M056) e l'allerta sul debito non è rientrata; adeguamento legato ai costi effettivi del servizio (energia e personale, mandato M138) e alla media annua dell'inflazione, non a un dato mensile; copertura certificata per ogni anno; nessun automatismo senza limite massimo."
+  },
+  {
+   "proposta": "02-C1",
+   "giudizio": "condizionato",
+   "motivo": "Sulla riscrittura come modifica dell'art. 7 del DL 62/2026 non ho rilievi: non cambia l'effetto macro, e con l'inflazione di fondo all'1,7% e retribuzioni che crescono meno dei prezzi non c'è spirale tra salari e prezzi. Prendo atto della precisazione del Consiglio del 22 dicembre: la soglia di garanzia è una sola e nazionale, e territorio ed età servono a fissarla con prudenza e a controllarne gli effetti. È coerente con la mia condizione, che riguarda il livello e il monitoraggio e non una soglia differenziata. Le valutazioni dei minimi salariali (Germania 2015, Stati Uniti) trovano effetti piccoli sull'occupazione solo per soglie moderate rispetto al salario mediano, e la disoccupazione sotto i 25 anni è al 21,8%.",
+   "condizione": "La soglia unica nazionale sia proposta dalla Commissione indipendente guardando al rapporto con il salario mediano nei territori e nelle classi di età dove è più basso, con monitoraggio dell'occupazione dei giovani e delle ore lavorate nei settori interessati e revisione annuale; la spesa parte solo dopo il ricalcolo del costo al netto del DL 62/2026 (mandato M049)."
+  },
+  {
+   "proposta": "02-C3",
+   "giudizio": "favorevole",
+   "motivo": "Per la variante ZERO in vigore. La soppressione dell'art. 5, comma 1, che ripeteva l'adesione automatica della L. 199/2025, evita di contare due volte costi e risultati. Con i tassi in salita resta utile che il monitoraggio COVIP-INPS riporti l'effetto sulla liquidità delle imprese sotto i 50 addetti: è un'informazione, non una condizione.",
+   "condizione": ""
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "favorevole",
+   "motivo": "Confermo. Un calendario di scadenze in legge, con le esclusioni decise, riduce l'incertezza di imprese e famiglie; scadenze decise anno per anno spostano nel tempo investimenti e acquisti senza aumentarne il livello (House e Shapiro, American Economic Review, 2008). Poiché il 2027 è l'anno più debole per consumi (+0,3%) e investimenti (+1,1%) secondo la Banca d'Italia, conviene scaglionare le cessazioni e non concentrarle nel 2027-2028.",
+   "condizione": ""
+  },
+  {
+   "proposta": "01-P27",
+   "giudizio": "condizionato",
+   "motivo": "La variante senza costi in vigore, con la tabella annuale del drenaggio per decile, è coerente con il quadro. Le varianti con spesa (ESSENZIALE 0,45 mld, PIENA 2,45 mld) sono riduzioni permanenti del prelievo: restano non compatibili con l'allerta sul debito, i rendimenti in salita e il tetto di spesa netta.",
+   "condizione": "Restare alla variante senza costi fino all'esito del mandato M112; drenaggio 2027 stimato sulla crescita dei redditi nominali e sulle regole IRPEF della legge di bilancio approvata, con scenario centrale al 2,8% e scenario alto preso dagli scenari della Banca d'Italia (3,7% avverso, 6,1% severo); ogni restituzione in forma mirata e non automatica, dentro il tetto di spesa netta 2028."
+  },
+  {
+   "proposta": "01-P12",
+   "giudizio": "condizionato",
+   "motivo": "Il conto unico per compensare crediti e debiti con la pubblica amministrazione, dentro la variante senza costi in vigore, migliora la liquidità delle imprese in una fase di credito più caro e non ha effetti apprezzabili sulla domanda aggregata. Non ha costo di competenza ma anticipa uscite di cassa: aumenta il fabbisogno, cioè le emissioni, nell'anno di avvio, a rendimenti che il rialzo della BCE rende più alti sulle scadenze brevi.",
+   "condizione": "Efficacia solo dopo la quantificazione della Ragioneria dell'effetto di cassa sul fabbisogno (mandato M050), con avvio graduale se l'effetto supera il margine prudenziale sugli interessi del mandato M056."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.88
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 5.0,
+   "periodo": "2026-12",
+   "probabilita": 0.78
+  },
+  {
+   "indicatore": "fiducia_consumatori",
+   "condizione": "<",
+   "soglia": -21.0,
+   "periodo": "2026-12",
+   "probabilita": 0.82
+  }
+ ]
+}

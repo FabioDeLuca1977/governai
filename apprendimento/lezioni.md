@@ -65,3 +65,13 @@
 - **Le scadenze di calendario contano più delle allerte.** I pareri e le posizioni di oggi convergono su tre norme che scadono il 31 dicembre, non sugli indicatori. Il bollettino non ha una sezione per le scadenze di legge dei mandati.
 - **Il bollettino del lunedì manca per la seconda volta.** Anche oggi la nota va sul bollettino del venerdì, e sarà cancellata alla prossima rigenerazione, come segnalato il 14/12.
 - **Coda delle notizie ferma sulle approvazioni.** 23 bozze in attesa e nessuna candidata utile: le sei riverifiche hanno già una bozza, quindi il lavoro del giorno è zero finché una persona non decide.
+
+### 2026-12-28
+
+- **Un riesame per una riga di configurazione.** Il riesame di oggi è scattato perché le regole risultano cambiate, ma il cambio è un solo parametro (lo scarico quotidiano delle gare ferroviarie). Sette esperti su sette hanno confermato il parere di sei giorni fa. La verifica delle sedute dovrebbe distinguere le regole che toccano le decisioni da quelle che toccano solo gli scarichi.
+- **I riesami si rincorrono.** In coda ci sono quattro riesami di riesami, e ogni seduta chiusa ne genera un altro entro pochi giorni. A una seduta al giorno la coda non scende. Servirebbe un intervallo minimo tra due riesami della stessa seduta, salvo allerte nuove.
+- **Stabile in euro, migliore in rapporto al PIL.** Il fabbisogno di cassa 2025 è fermo in euro mentre il deficit migliora di 0,3 punti di PIL. Quando l'indicatore è un rapporto e la fonte indipendente è in euro, la direzione va confrontata dopo aver diviso per il PIL, oppure l'esito «diverge» nasce dal denominatore.
+- **Fonti indipendenti che non si lasciano leggere.** I PDF dell'UPB e del Ministero della Salute rifiutano lo scarico automatico: due controlli su quattro poggiano su una pagina di sintesi. Il campo `fonte` dovrebbe dire se è il documento o una sintesi.
+- **La manovra vista solo dalla stampa.** Quasi tutti i pareri di oggi segnano «da verificare» sulla legge di bilancio 2027, perché l'archivio della Gazzetta si ferma al 24 dicembre. A fine anno conviene osservare anche gli atti del Senato, non solo la Gazzetta.
+- **Un errore di console non è un errore di fonte.** Lo script 03f si ferma su un simbolo che la console di Windows non codifica: la fonte risponde. Nel bollettino i due casi andrebbero separati.
+- **Il bollettino del lunedì c'è.** Per la prima volta in tre settimane la nota va sul bollettino del giorno giusto; resta da vedere se sopravvive alla prossima rigenerazione.
