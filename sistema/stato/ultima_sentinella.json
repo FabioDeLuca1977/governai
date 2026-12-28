@@ -1,44 +1,54 @@
 {
- "data": "2026-12-28T09:00:11",
+ "data": "2026-12-28T15:59:50",
  "prima_esecuzione": false,
  "eurostat_aggiornati": [],
  "file_aggiornati": [
-  "https://dati.camera.it/ocd/dump/atto-19.rdf.zip",
   "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
-  "https://wir2022.wid.world/www-site/uploads/2021/12/CountrySheets_WorldInequalityReport2022_-WorldInequalityLab_7Dec.pdf",
   "https://www.agid.gov.it/sites/agid/files/2025-10/2025.10.08_CS_Rinnovo_convenzioni_Spid.pdf",
-  "https://www.camera.it/temiap/2026/07/16/OCD177-9133.pdf",
-  "https://www.de.mef.gov.it/modules/documenti_it/attivo_patrimonio/partecipazioni_2023/dati_partecipazioni_anno_2023.csv",
-  "https://www.istat.it/wp-content/uploads/2026/10/SR-Spese-2025_Tavole-allegate.xlsx",
-  "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
   "https://www.upbilancio.it/wp-content/uploads/2024/06/Estrai-cap.-4.pdf"
  ],
  "documenti_nuovi": [
+  {
+   "pagina": "ISTAT - Home e comunicati",
+   "aree": [
+    "02",
+    "05",
+    "06"
+   ],
+   "documento": "https://www.istat.it/comunicato-stampa/la-struttura-del-costo-del-lavoro-in-italia-anno-2024/"
+  },
   {
    "pagina": "Corte dei conti",
    "aree": [
     "00",
     "04"
    ],
-   "documento": "https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=00cd186a-ff5a-4e03-8f5e-24ada90e4c26"
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=05f07f44-97fb-40ae-9f96-f0c2398124bf"
+  },
+  {
+   "pagina": "Corte dei conti",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=59dd2bcb-4f0c-4941-b029-7969bfed99e9"
+  },
+  {
+   "pagina": "Corte dei conti",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "documento": "https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=74e5cd34-6a99-41a2-a0fd-1be5727af31d"
   }
  ],
  "errori": [],
  "script": {
-  "03_ambiente.py": "ok",
-  "03f_ambiente_redditi.py": "ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\\u2264' in position 250: character maps to <undefined>",
   "04l_ferroviario_imprese.py": "ok",
-  "06e_sanita_spesa_privata.py": "ok",
   "09_pa_digitale.py": "ok",
-  "09g_partecipate_tusp.py": "ok",
   "10c_fisco_aliquote.py": "ok",
-  "10h_carburanti.py": "ok",
-  "13_proposte_camera.py": "ok"
+  "10h_carburanti.py": "ok"
  },
- "serie_cambiate": [
-  "10h_carburanti_province",
-  "10h_carburanti_regioni",
-  "10h_carburanti_servito"
- ],
+ "serie_cambiate": [],
  "modalita": "mirato"
 }

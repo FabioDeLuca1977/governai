@@ -1,16 +1,18 @@
 # Bollettino GovernAI — 2026-12-28
 
-*Generato automaticamente da `sistema/pipeline.py` alle 09:09. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
+*Generato automaticamente da `sistema/pipeline.py` alle 16:21. Fonti: Eurostat, ISTAT, MEF/RGS, Banca d'Italia e documenti ufficiali osservati.*
 
 ## 1. Cosa è cambiato nelle fonti
 
 - Modalità di aggiornamento: **mirato**
 - Dataset Eurostat aggiornati: nessuno
-- File ufficiali aggiornati: 9
-- Serie cambiate e archiviate in `dati/storico/`: 10h_carburanti_province, 10h_carburanti_regioni, 10h_carburanti_servito
-- Documenti nuovi sulle pagine osservate: 1
-  - Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=00cd186a-ff5a-4e03-8f5e-24ada90e4c26
-- Problemi: 03f_ambiente_redditi.py ERRORE: UnicodeEncodeError: 'charmap' codec can't encode character '\u2264' in position 250: character maps to <undefined>
+- File ufficiali aggiornati: 3
+- Serie cambiate e archiviate in `dati/storico/`: nessuna
+- Documenti nuovi sulle pagine osservate: 4
+  - ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/la-struttura-del-costo-del-lavoro-in-italia-anno-2024/
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=05f07f44-97fb-40ae-9f96-f0c2398124bf
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=59dd2bcb-4f0c-4941-b029-7969bfed99e9
+  - Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=74e5cd34-6a99-41a2-a0fd-1be5727af31d
 
 ## 2. Cruscotto
 
@@ -53,67 +55,29 @@
 
 ## 4. Programma del momento
 
-Il programma di riferimento (tutte le coperture, nucleo robusto prima) costa **16,34 mld/anno**; il programma adattato al momento costa **16,63 mld/anno**. Entrambi sono finanziati senza deficit.
-
-**Differenze rispetto al riferimento** (effetto delle allerte):
-
-- 01-P14: PILOTA → esclusa
-- 01-P28: PIENA → ZERO
-- 01-P5: ESSENZIALE → PIENA
-- 03-P2: ESSENZIALE → PIENA
-- 03-P3: esclusa → ESSENZIALE
-- 06-C4: PILOTA → esclusa
-- 09-C2: PIENA → ZERO
-
-**Cambiamenti rispetto al bollettino precedente:**
-
-- nessuno
-
-Dettaglio: `programma/selezione_momento.md`.
+Non ricalcolato: nessun dato nuovo e nessuna nuova allerta.
 
 ## 5. Revisione AI richiesta
 
-**1 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
-- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=00cd186a-ff5a-4e03-8f5e-24ada90e4c26 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+**4 compiti** per il livello AI (`sistema/stato/revisione_ai.json`):
+- [documento_nuovo] ISTAT - Home e comunicati: https://www.istat.it/comunicato-stampa/la-struttura-del-costo-del-lavoro-in-italia-anno-2024/ → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=05f07f44-97fb-40ae-9f96-f0c2398124bf → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=59dd2bcb-4f0c-4941-b029-7969bfed99e9 → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
+- [documento_nuovo] Corte dei conti: https://www.corteconti.it/HOME/Documenti/DettaglioDocumenti?Id=74e5cd34-6a99-41a2-a0fd-1be5727af31d → Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu.
 
 ## Registro tecnico
 
-- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 9, documenti nuovi 1, serie cambiate 3, errori 0
+- sentinella: sentinella: mirato; Eurostat aggiornati 0, file 3, documenti nuovi 4, serie cambiate 0, errori 0
 - doppio controllo: {'confermato': 7}; revisioni registrate: 69
 - apprendimento: 193 KPI, stati {'manuale': 147, 'in osservazione': 46}, aree calibrate 0
 - legislazione: archivio GU: 1467 atti, 1467 con testo; nuovi 0; testi scaricati 0; richieste 2; errori 0
-- europa: europa: 1344 atti GU L in archivio, 311 negli ultimi 30 giorni; 147 direttive con termine (24 critiche, 12 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 24
+- europa: europa: 1353 atti GU L in archivio, 320 negli ultimi 30 giorni; 147 direttive con termine (24 critiche, 12 alte); 85 infrazioni aperte; semestre: procedura per disavanzo eccessivo sospesa (raccomandazione del Consiglio del 10/07/2026); richieste 25
 - giurisprudenza: pronunce citate: 81; verificate: 81; da controllare: []
 - costituzione: 0 atti con forza di legge esaminati; con segnali alti 0
-- consiglio: 984 previsioni, 0 verificate oggi, 42 verificate in totale
-- verifica sedute: 6 attive, 1 confermate, 5 da riesaminare; riesame accodato: 2026-12-28-riesame-2026-12-23-riesame-2026-12-18-riesame-2026-12-08-riesame-2026-11-08-2-servizi-che-rendono.md
-- controlla.py: avvisi: 0  ->  bilancio.md
-- decidi.py: -> esito.md, esito_proposte.csv
-- ottimizza.py (riferimento): spesa 16.34  coperture 14.14  proposte 113/127  -> selezione_riferimento.md
-- ottimizza.py (momento): spesa 16.63  coperture 14.16  proposte 112/127  -> selezione_momento.md
+- consiglio: 1038 previsioni, 0 verificate oggi, 42 verificate in totale
+- verifica sedute: 6 attive, 2 confermate, 4 da riesaminare
+- modelli non ricalcolati: nessun dato nuovo e nessuna nuova allerta
+
 ## 6. Nota del livello AI
 
-*Revisione del lunedì 28 dicembre 2026, scritta dal livello AI. È un consiglio: le decisioni spettano alle persone.*
-
-**Cosa è successo**
-
-- Le cinque allerte sono le stesse della settimana scorsa: inflazione al 5,6%, debito trimestrale al 139,9% del PIL, disoccupazione under 25 al 21,8%, fiducia dei consumatori a -24,9. Il programma del momento non è cambiato (16,63 miliardi l'anno, senza deficit).
-- Unico documento nuovo: il comunicato n. 55 della Corte dei conti sulla finanza di Comuni, Province e Città metropolitane 2023-2025. Riscossioni da 50,2 a 56 miliardi, Comuni in squilibrio da 551 a 397. Non tocca capienze né gettiti del programma: nessuna modifica.
-- Legge di bilancio 2027: non è nell'archivio della Gazzetta, fermo al n. 299 del 24 dicembre. Il voto finale del Senato è «da verificare».
-- A tre giorni dal 31 dicembre il registro europeo segna ancora zero notifiche per i decreti su confisca, IVA digitale e qualità dell'aria.
-- Controllo indipendente di quattro indicatori annui, mai controllati prima. Debito 2025: concorda (Banca d'Italia, 3.095,5 miliardi contro 2.966,9). Interessi: concorda (UPB 3,9% del PIL, stabile; indicatore 3,8%). Fecondità: concorda (nati CeDAP 370.577 nel 2024 contro 382.621). Deficit 2025: **diverge**. Il fabbisogno di cassa dello Stato è fermo (125,5 miliardi contro 125,1), mentre il deficit migliora di 0,3 punti. Dipende dalle definizioni: cassa e solo Stato contro competenza e tutte le Amministrazioni. Non è un errore del dato, ma il miglioramento del deficit non si vede nella cassa.
-- Lo script `03f_ambiente_redditi.py` è in errore per un carattere che la console di Windows non sa scrivere: le serie restano quelle dell'ultimo scarico riuscito.
-
-**Opzioni sostenibili per il momento**
-
-1. Tenere ferme le varianti finché non c'è una copertura certificata: gli esperti confermano che lo spazio di bilancio è nullo.
-2. Chiudere prima i mandati che scadono il 31 dicembre, a partire dalla continuità del trasporto locale, invece di aprirne di nuovi.
-3. Controllare sul testo pubblicato della manovra 2027 le cifre che oggi vengono dalla stampa, prima di usarle nelle schede.
-4. Aggiornare le schede pubbliche che mostrano ancora testi scartati dal Consiglio (01-P2, 02-C3, 03-P2, 04-P3).
-5. Per i giovani, dare precedenza alle misure a costo basso già nel programma su ITS e competenze.
-
-**Decisioni che spettano alle persone**
-
-- Approvare o respingere le 26 bozze di verifica delle notizie in attesa: finché restano lì, la coda è ferma.
-- Decidere se un riesame causato da una sola riga di configurazione debba convocare tutto il Consiglio.
-- Scegliere una fonte indipendente migliore per il deficit, o dichiarare che il confronto con la cassa vale solo come contesto.
+Livello AI non eseguito: credenziali dell'API di Claude assenti (impostare la variabile d'ambiente ANTHROPIC_API_KEY).

@@ -853,7 +853,14 @@
     "ente": "Banca d'Italia",
     "nome": "Debito e fabbisogno delle Amministrazioni pubbliche",
     "link": "https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/index.html",
-    "cosa": "Il debito di fine anno in euro, calcolato dalla Banca d'Italia, deve corrispondere a quello notificato all'Europa."
+    "cosa": "Il debito di fine anno in euro, calcolato dalla Banca d'Italia, deve corrispondere a quello notificato all'Europa.",
+    "ultimo_controllo": {
+     "data": "2026-12-28",
+     "esito": "concorda",
+     "periodo": "fine 2025 contro fine 2024 (debito in euro, dato 2025 provvisorio; edizione del 16 febbraio 2026)",
+     "nota": "Debito delle Amministrazioni pubbliche 3.095,5 miliardi a fine 2025 contro 2.966,9 a fine 2024 (+128,6): sale come l'indicatore (+2,4 punti di PIL). È in euro, non in rapporto al PIL: conferma la direzione, non il 136,7%.",
+     "fonte": "https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/2026-finanza-pubblica/statistiche_FPI_20260216.pdf"
+    }
    }
   },
   "deficit_annuo": {
@@ -869,7 +876,14 @@
     "ente": "Ministero dell'Economia e delle finanze",
     "nome": "Fabbisogno del settore statale (comunicato mensile, conti di cassa)",
     "link": "https://www.mef.gov.it/ufficio-stampa/comunicati/2026/Mef-a-novembre-fabbisogno-di-14-miliardi",
-    "cosa": "Il fabbisogno di cassa si misura in un altro modo rispetto al deficit di competenza: deve andare nella stessa direzione."
+    "cosa": "Il fabbisogno di cassa si misura in un altro modo rispetto al deficit di competenza: deve andare nella stessa direzione.",
+    "ultimo_controllo": {
+     "data": "2026-12-28",
+     "esito": "diverge",
+     "periodo": "anno 2025 contro anno 2024 (fabbisogno di cassa del settore statale, stima del 2 gennaio 2026)",
+     "nota": "Fabbisogno 2025 stimato a 125,5 miliardi contro 125,1 nel 2024: fermo in euro, mentre l'indicatore migliora di 0,3 punti di PIL. Cassa e solo settore statale contro competenza e tutte le Amministrazioni: definizioni diverse.",
+     "fonte": "https://www.mef.gov.it/ufficio-stampa/comunicati/2026/Mef-dicembre-si-chiude-con-avanzo-di-117-miliardi-nel-2025-fabbisogno-di-1255-miliardi/"
+    }
    }
   },
   "interessi": {
@@ -885,7 +899,14 @@
     "ente": "Ufficio parlamentare di bilancio",
     "nome": "Rapporti sulla politica di bilancio",
     "link": "https://www.upbilancio.it/",
-    "cosa": "L'UPB stima la spesa per interessi in modo indipendente dal Governo: la sua stima deve essere vicina."
+    "cosa": "L'UPB stima la spesa per interessi in modo indipendente dal Governo: la sua stima deve essere vicina.",
+    "ultimo_controllo": {
+     "data": "2026-12-28",
+     "esito": "concorda",
+     "periodo": "anno 2025 contro anno 2024 (Rapporto sulla politica di bilancio, 10 giugno 2026)",
+     "nota": "L'UPB dà la spesa per interessi stabile al 3,9% del PIL nel 2025; l'indicatore segna 3,8% (-0,1). Un decimale di scarto, entro l'arrotondamento: stima vicina, direzione di fatto stabile. I PDF dell'audizione di ottobre non si sono potuti leggere.",
+     "fonte": "https://www.upbilancio.it/it/il-rapporto-sulla-politica-di-bilancio-dellupb/"
+    }
    }
   },
   "neet": {
@@ -915,7 +936,14 @@
     "ente": "Ministero della Salute",
     "nome": "Certificato di assistenza al parto (CeDAP)",
     "link": "https://www.salute.gov.it/new/it/news-e-media/notizie/salute-della-donna-salute-del-bambino/rapporto-sulle-nascite-italia-i-dati-del/",
-    "cosa": "Il numero di parti registrati negli ospedali deve andare nella stessa direzione delle nascite stimate dall'Istat."
+    "cosa": "Il numero di parti registrati negli ospedali deve andare nella stessa direzione delle nascite stimate dall'Istat.",
+    "ultimo_controllo": {
+     "data": "2026-12-28",
+     "esito": "concorda",
+     "periodo": "anno 2024 contro anno 2023 (rapporti CeDAP, cifre lette nelle sintesi dell'Istituto superiore di sanità)",
+     "nota": "Nati registrati 370.577 nel 2024 contro 382.621 nel 2023 (-12.044, circa -3,1%): scendono come l'indicatore (1,18, -0,03). Il CeDAP conta i nati, non il tasso: conferma indiretta. Il PDF del Ministero non si è potuto aprire.",
+     "fonte": "https://www.epicentro.iss.it/materno/cedap-2024"
+    }
    }
   }
  },

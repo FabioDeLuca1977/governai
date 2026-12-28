@@ -50,6 +50,7 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 ## Verificate di recente da altri (possibili candidate, da scegliere per diffusione e rilevanza pubblica)
 
+- 2026-12-28 · Open Fact-checking · Questo video non mostra le conseguenze dell’attacco Usa a Cuba — https://www.open.online/2026/12/28/video-filadelfia-attacco-usa-cuba-fact-check/
 - 2026-12-22 · IDMO, Osservatorio italiano sui media digitali · War in Ukraine, elections in Spain, crisis in Poland: disinformation exploits them all to pursue its usual goals — https://www.idmo.it/2026/12/22/war-in-ukraine-elections-in-spain-crisis-in-poland-disinformation-exploits-them-all-to-pursue-its-usual-goals/
 - 2026-12-22 · IDMO, Osservatorio italiano sui media digitali · La metà che manca — https://www.idmo.it/2026/12/22/la-meta-che-manca/
 - 2026-12-18 · Open Fact-checking · Il selfie tra Giorgia Meloni e il leader egiziano al Sisi al G20 è fatto con l’IA — https://www.open.online/2026/12/18/meloni-al-sisi-selfie-g20-ia-fact-check/
@@ -63,4 +64,3 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - 2026-12-13 · Open Fact-checking · Bundestag, il video della bambola AfD accoltellata dalla “parlamentare di sinistra” è IA — https://www.open.online/2026/12/13/bundestag-bambola-afd-video-modificato-ia-fact-check/
 - 2026-12-11 · Open Fact-checking · L’inesistente avvertimento di Xi Jinping a Rutte sul conflitto in Ucraina — https://www.open.online/2026/12/11/xi-jinping-ultimatum-rutte-nato-fact-check/
 - 2026-12-11 · Open Fact-checking · Questo grafico su Zelensky non risulta pubblicato da The Economist — https://www.open.online/2026/12/11/zelensky-19-giorni-ucraina-grafico-economist-fact-check/
-- 2026-12-11 · Open Fact-checking · Il video di Susan Dell “rettiliana” e il naso che si allunga è opera dell’IA — https://www.open.online/2026/12/11/susan-dell-bambina-tira-naso-video-ia-rettiliani-fact-check/

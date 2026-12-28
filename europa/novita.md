@@ -2,7 +2,7 @@
 
 *Aggiornato al 28/12/2026. Atti pubblicati nella Gazzetta ufficiale dell'UE, serie L, dal 28/11/2026; fonte: CELLAR (Ufficio delle pubblicazioni dell'UE). Generato da `europa/scarica_ue.py`: non modificare a mano.*
 
-In 30 giorni l'UE ha pubblicato **311 atti** nella serie L: 208 con impatto *informativo*, 96 con impatto *obbligo*, 5 con impatto *opportunità*, 2 con impatto *vincolo di bilancio*.
+In 30 giorni l'UE ha pubblicato **320 atti** nella serie L: 214 con impatto *informativo*, 99 con impatto *obbligo*, 5 con impatto *opportunità*, 2 con impatto *vincolo di bilancio*.
 
 Come leggere questa pagina:
 - **obbligo**: una direttiva da recepire con una legge o un decreto, oppure un regolamento o una decisione che si applica direttamente;
@@ -27,7 +27,7 @@ Elenco completo con stato e priorità in `europa/scadenze.csv`.
 
 ## 01 — Economia e imprese
 
-77 atti: 8 di rilevanza alta, 25 media, 44 bassa.
+79 atti: 8 di rilevanza alta, 26 media, 45 bassa.
 
 - **Direttiva 2026/2824** (16/12/2026, GU L del 22/12/2026) — Che modifica le direttive 2014/65/UE e (UE) 2022/2557 per quanto riguarda l’estensione alle piccole imprese a media capitalizzazione di determinate misure di attenuazione disponibili per le piccole e medie imprese ai fini della … · impatto: *obbligo*; proposte collegate: 01-P4, 08-P2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2824)
 - **Regolamento 2026/2825** (16/12/2026, GU L del 18/12/2026) — Che modifica il regolamento (UE) 2024/1787, sulla riduzione delle emissioni di metano nel settore dell’energia per quanto riguarda il rinvio di determinati obblighi (Testo rilevante ai fini del SEE) · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2825)
@@ -39,6 +39,7 @@ Elenco completo con stato e priorità in `europa/scadenze.csv`.
 - **Direttiva 2026/2653** (30/11/2026, GU L del 01/12/2026) — Recante modifica della direttiva 2006/112/CE per quanto riguarda la proroga del periodo di applicazione del meccanismo facoltativo di inversione contabile relativo alla cessione di determinati beni e alla prestazione di determinati servizi … · impatto: *obbligo*; proposte collegate: 01-P3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2653)
 
 Rilevanza media:
+- **Decisione 2026/2806** (16/12/2026, GU L del 28/12/2026) — Che stabilisce i criteri per l'assegnazione del marchio di qualità ecologica dell'Unione europea (Ecolabel UE) a detersivi per lavastoviglie, detersivi per piatti, detersivi per lavastoviglie industriali o professionali, detersivi per … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2806)
 - **Decisione di esecuzione 2026/2816** (26/11/2026, GU L del 21/12/2026) — Recante norme sulla delega dei poteri del direttore esecutivo dell’Agenzia dell’Unione europea per la sicurezza aerea e che abroga la decisione C(2004) 88 [notificata con il numero C(2026) 8249] · impatto: *obbligo*; proposte collegate: 05-C2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2816)
 - **Decisione di esecuzione 2026/2742** (14/12/2026, GU L del 18/12/2026) — Relativa all'autorizzazione all'immissione sul mercato dell'Unione di alcuni dispositivi medici fabbricati da Andocor NV a norma del regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio · impatto: *obbligo*; proposte collegate: 06-C2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2742)
 - **Regolamento 2026/2761** (16/12/2026, GU L del 17/12/2026) — Che modifica l’allegato III del regolamento (CE) n. 1925/2006 del Parlamento europeo e del Consiglio per quanto riguarda determinate specie botaniche contenenti derivati dell’idrossiantracene · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2761)
@@ -50,8 +51,7 @@ Rilevanza media:
 - **Regolamento di esecuzione 2026/2733** (14/12/2026, GU L del 15/12/2026) — Che modifica il regolamento di esecuzione (UE) 2025/901 per quanto riguarda il rinvio dell’abrogazione del regolamento (CE) n. 1950/2006 · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2733)
 - **Regolamento di esecuzione 2026/2720** (14/12/2026, GU L del 15/12/2026) — Che stabilisce un elenco di prodotti biologici e in conversione ad alto rischio originari di paesi terzi e i relativi tassi di controllo · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2720)
 - **Decisione di esecuzione 2026/2789** (11/12/2026, GU L del 14/12/2026) — Che approva deroghe al regolamento (UE) 2026/467 del Parlamento europeo e del Consiglio per quanto riguarda le condizioni di ammissibilità dei prodotti per la difesa all'assistenza finanziaria all'Ucraina · impatto: *opportunità*; proposte collegate: 07-C5 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2789)
-- **Regolamento di esecuzione 2026/2739** (10/12/2026, GU L del 11/12/2026) — Che modifica il regolamento di esecuzione (UE) 2024/2746 recante modalità di applicazione del regolamento (CE) n. 1217/2009 del Consiglio relativo all’istituzione della rete d’informazione sulla sostenibilità agricola, e che abroga il … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2739)
-- … e altri 13 atti di rilevanza media (vedi l'archivio).
+- … e altri 14 atti di rilevanza media (vedi l'archivio).
 
 ## 02 — Lavoro, welfare e famiglia
 
@@ -69,7 +69,7 @@ Rilevanza media:
 
 ## 03 — Ambiente, energia e agricoltura
 
-119 atti: 9 di rilevanza alta, 36 media, 74 bassa.
+121 atti: 9 di rilevanza alta, 37 media, 75 bassa.
 
 - **Regolamento 2026/2859** (18/12/2026, GU L del 23/12/2026) — Che sospende l’applicazione delle norme relative alla designazione del rappresentante autorizzato per la responsabilità estesa del produttore per gli imballaggi e i rifiuti di imballaggio nel quadro del regolamento (UE) 2025/40 (Testo … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2859)
 - **Decisione 2026/2645** (16/12/2026, GU L del 21/12/2026) — Che modifica la decisione (UE) 2015/1814 per quanto riguarda l’invalidamento delle quote presenti nella riserva stabilizzatrice del mercato (Testo rilevante ai fini del SEE) · impatto: *obbligo*; proposte collegate: 03-P4 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2645)
@@ -82,6 +82,7 @@ Rilevanza media:
 - **Direttiva 2026/2649** (25/11/2026, GU L del 03/12/2026) — Recante un codice dell’Unione relativo ai medicinali per uso umano e che abroga le direttive 2001/83/CE e 2009/35/CE (Testo rilevante ai fini del SEE) · impatto: *obbligo*; recepimento entro il **24/12/2028**; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2649)
 
 Rilevanza media:
+- **Decisione 2026/2806** (16/12/2026, GU L del 28/12/2026) — Che stabilisce i criteri per l'assegnazione del marchio di qualità ecologica dell'Unione europea (Ecolabel UE) a detersivi per lavastoviglie, detersivi per piatti, detersivi per lavastoviglie industriali o professionali, detersivi per … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2806)
 - **Decisione di esecuzione 2026/2771** (18/12/2026, GU L del 22/12/2026) — Che posticipa la data di scadenza dell’approvazione del colecalciferolo ai fini del suo uso nei biocidi del tipo di prodotto 14 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2771)
 - **Regolamento di esecuzione 2026/2861** (18/12/2026, GU L del 21/12/2026) — Che modifica gli allegati V e XIV del regolamento di esecuzione (UE) 2021/404 per quanto riguarda le voci relative al Canada, al Giappone, al Regno Unito e agli Stati Uniti negli elenchi di paesi terzi, territori o loro zone da cui è … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2861)
 - **Regolamento di esecuzione 2026/2823** (15/12/2026, GU L del 18/12/2026) — Che vieta le operazioni di pesca dell’ippoglosso nero nelle acque norvegesi delle zone 1 e 2 ai pescherecci battenti bandiera di uno Stato membro dell’Unione europea, nonché la pesca di detto stock senza peschereccio in tali zone · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2823)
@@ -93,12 +94,11 @@ Rilevanza media:
 - **Regolamento 2026/2761** (16/12/2026, GU L del 17/12/2026) — Che modifica l’allegato III del regolamento (CE) n. 1925/2006 del Parlamento europeo e del Consiglio per quanto riguarda determinate specie botaniche contenenti derivati dell’idrossiantracene · impatto: *obbligo*; proposte collegate: 06-C6 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2761)
 - **Regolamento 2026/2754** (16/12/2026, GU L del 17/12/2026) — Recante modifica del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio per quanto riguarda le sostanze cancerogene, mutagene sulle cellule germinali o tossiche per la riproduzione soggette a restrizioni · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2754)
 - **Regolamento di esecuzione 2026/2751** (16/12/2026, GU L del 17/12/2026) — Recante modalità di applicazione del regolamento (UE) 2019/1242 del Parlamento europeo e del Consiglio per quanto riguarda la fissazione delle emissioni di CO2 di riferimento per il periodo di riferimento dell’anno 2021 e dei relativi … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2751)
-- **Regolamento di esecuzione 2026/2737** (15/12/2026, GU L del 16/12/2026) — Che stabilisce norme per l’applicazione della direttiva 2008/98/CE del Parlamento europeo e del Consiglio riguardo ai criteri per determinare quando i rifiuti di plastica cessano di essere tali · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2737)
-- … e altri 24 atti di rilevanza media (vedi l'archivio).
+- … e altri 25 atti di rilevanza media (vedi l'archivio).
 
 ## 04 — Infrastrutture e territori
 
-58 atti: 5 di rilevanza alta, 12 media, 41 bassa.
+59 atti: 5 di rilevanza alta, 12 media, 42 bassa.
 
 - **Direttiva 2026/2824** (16/12/2026, GU L del 22/12/2026) — Che modifica le direttive 2014/65/UE e (UE) 2022/2557 per quanto riguarda l’estensione alle piccole imprese a media capitalizzazione di determinate misure di attenuazione disponibili per le piccole e medie imprese ai fini della … · impatto: *obbligo*; proposte collegate: 01-P4, 08-P2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2824)
 - **Regolamento 2026/2704** (25/11/2026, GU L del 10/12/2026) — Che modifica i regolamenti (CE) n. 261/2004, (CE) n. 1107/2006, (UE) n. 1177/2010, (UE) n. 181/2011 e (UE) 2021/782 per quanto riguarda l’applicazione dei diritti dei passeggeri nell’Unione (Testo rilevante ai fini del SEE) · impatto: *obbligo*; proposte collegate: 02-C5, 04-P3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2704)
@@ -162,7 +162,7 @@ Rilevanza media:
 
 ## 07 — Giustizia, interno e difesa
 
-42 atti: 14 di rilevanza alta, 7 media, 21 bassa.
+46 atti: 14 di rilevanza alta, 9 media, 23 bassa.
 
 - **Decisione 2026/2858** (15/12/2026, GU L del 23/12/2026) — Che autorizza la partecipazione ai negoziati in seno alle Nazioni Unite, a nome dell’Unione europea, per un eventuale progetto di protocollo aggiuntivo della Convenzione delle Nazioni Unite contro la criminalità informatica rafforzare la … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2858)
 - **Regolamento 2026/2699** (25/11/2026, GU L del 21/12/2026) — Relativo alla competenza, alla legge applicabile, al riconoscimento e all’esecuzione delle misure e alla cooperazione in materia di protezione degli adulti · impatto: *obbligo*; proposte collegate: 02-C5, 05-C2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2699)
@@ -180,6 +180,8 @@ Rilevanza media:
 - **Direttiva 2026/2653** (30/11/2026, GU L del 01/12/2026) — Recante modifica della direttiva 2006/112/CE per quanto riguarda la proroga del periodo di applicazione del meccanismo facoltativo di inversione contabile relativo alla cessione di determinati beni e alla prestazione di determinati servizi … · impatto: *obbligo*; proposte collegate: 01-P3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2653)
 
 Rilevanza media:
+- **Decisione di esecuzione 2026/2834** (15/12/2026, GU L del 28/12/2026) — Che autorizza gli Stati membri che affrontano una situazione migratoria significativa a derogare alla decisione di esecuzione (UE) 2026/2833 per quanto riguarda i rispettivi contributi di solidarietà alla riserva annuale di solidarietà per … · impatto: *obbligo*; proposte collegate: 07-C3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2834)
+- **Decisione di esecuzione 2026/2833** (15/12/2026, GU L del 28/12/2026) — Che istituisce la riserva annuale di solidarietà per il 2027 · impatto: *obbligo*; proposte collegate: 07-C3 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2833)
 - **Regolamento di esecuzione 2026/2780** (14/12/2026, GU L del 16/12/2026) — Che stabilisce le specifiche tecniche e gli altri requisiti tecnici per il sistema informatico decentrato, di cui all’articolo 25 del regolamento (UE) 2024/3011 del Parlamento europeo e del Consiglio · impatto: *obbligo*; proposte collegate: 05-C2, 07-C2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2780)
 - **Regolamento di esecuzione 2026/2737** (15/12/2026, GU L del 16/12/2026) — Che stabilisce norme per l’applicazione della direttiva 2008/98/CE del Parlamento europeo e del Consiglio riguardo ai criteri per determinare quando i rifiuti di plastica cessano di essere tali · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2737)
 - **Decisione di esecuzione 2026/2789** (11/12/2026, GU L del 14/12/2026) — Che approva deroghe al regolamento (UE) 2026/467 del Parlamento europeo e del Consiglio per quanto riguarda le condizioni di ammissibilità dei prodotti per la difesa all'assistenza finanziaria all'Ucraina · impatto: *opportunità*; proposte collegate: 07-C5 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2789)
@@ -190,7 +192,7 @@ Rilevanza media:
 
 ## 08 — Esteri, Europa e istituzioni
 
-116 atti: 16 di rilevanza alta, 15 media, 85 bassa.
+119 atti: 16 di rilevanza alta, 15 media, 88 bassa.
 
 - **Direttiva 2026/2824** (16/12/2026, GU L del 22/12/2026) — Che modifica le direttive 2014/65/UE e (UE) 2022/2557 per quanto riguarda l’estensione alle piccole imprese a media capitalizzazione di determinate misure di attenuazione disponibili per le piccole e medie imprese ai fini della … · impatto: *obbligo*; proposte collegate: 01-P4, 08-P2 · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2824)
 - **Direttiva 2026/2727** (14/12/2026, GU L del 16/12/2026) — Che modifica la direttiva (UE) 2015/637, sulle misure di coordinamento e cooperazione per facilitare la tutela consolare dei cittadini dell’Unione non rappresentati nei paesi terzi, e la direttiva (UE) 2019/997, che istituisce un documento … · impatto: *obbligo*; recepimento entro il **06/01/2029** · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026L2727)
@@ -226,7 +228,7 @@ Rilevanza media:
 
 ## 09 — PA e digitale
 
-27 atti: 3 di rilevanza alta, 8 media, 16 bassa.
+28 atti: 3 di rilevanza alta, 8 media, 17 bassa.
 
 - **Decisione 2026/2858** (15/12/2026, GU L del 23/12/2026) — Che autorizza la partecipazione ai negoziati in seno alle Nazioni Unite, a nome dell’Unione europea, per un eventuale progetto di protocollo aggiuntivo della Convenzione delle Nazioni Unite contro la criminalità informatica rafforzare la … · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2858)
 - **Regolamento 2026/2697** (25/11/2026, GU L del 10/12/2026) — Relativo a un’interfaccia pubblica, connessa al sistema di informazione del mercato interno, per le dichiarazioni di distacco dei lavoratori e recante modifica del regolamento (UE) n. 1024/2012 · impatto: *obbligo* · [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026R2697)
@@ -274,11 +276,17 @@ Sono proposte in discussione: non obbligano ancora, ma anticipano obblighi futur
 - **Proposta di direttiva** COM(2026) 1164 (15/12/2026) — [solo in inglese] Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the landfill of waste (recast) · aree 03 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC1164)
 - **Proposta di regolamento** COM(2026) 1163 (15/12/2026) — [solo in inglese] Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on waste electrical and electronic equipment and repealing Directive 2012/19/EU · aree 01,03,06,07 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC1163)
 - **Proposta di regolamento** COM(2026) 1162 (15/12/2026) — [solo in inglese] Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the circular economy · aree 01,03,07 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC1162)
+- **Proposta di regolamento** COM(2026) 692 (16/12/2026) — [solo in inglese] Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL implementing the bilateral safeguard clause of the EU-Australia Free Trade Agreement for agricultural goods · aree 03,08 · proposte collegate: 08-P6 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0692)
 - **Proposta di regolamento** COM(2026) 675 (16/12/2026) — Proposta di REGOLAMENTO DEL PARLAMENTO EUROPEO E DEL CONSIGLIO che istituisce un procedimento europeo d'ingiunzione di pagamento (codificazione) · aree 07 · proposte collegate: 07-C1 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0675)
 - **Proposta di direttiva** COM(2026) 673 (16/12/2026) — Proposta di DIRETTIVA DEL CONSIGLIO recante modifica della direttiva 2006/112/CE per quanto riguarda le norme in materia di IVA per i viaggi · aree 01,04 · proposte collegate: 01-P2,01-P3 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0673)
 - **Proposta di regolamento** COM(2026) 665 (16/12/2026) — Proposta di REGOLAMENTO DEL PARLAMENTO EUROPEO E DEL CONSIGLIO che modifica il regolamento (UE) 2019/1022 per quanto riguarda determinate norme relative alla fissazione delle possibilità di pesca nel Mar Mediterraneo … · aree 03,08 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0665)
+- **Proposta di regolamento** COM(2026) 697 (17/12/2026) — [solo in inglese] Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2021/2115 as regards measures responding to the severe increase in fertiliser and energy prices due to … · aree 01,03 · proposte collegate: 01-P5,03-P4,03-P5 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0697)
 - **Proposta di decisione** COM(2026) 699 (01/12/2026) — Proposta di DECISIONE DEL CONSIGLIO che stabilisce l'equivalenza con le norme pertinenti dell'acquis di Schengen dei controlli lungo la linea di cui al regolamento (CE) n. 866/2004 · aree 07,08 · proposte collegate: 07-C3 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0699)
 - **Proposta di decisione** COM(2026) 657 (11/12/2026) — Proposta di DECISIONE DEL CONSIGLIO che impartisce direttive alla Commissione per la negoziazione di un accordo riveduto di cooperazione tra la Comunità europea dell'energia atomica (Euratom) e il governo del Canada … · aree 03,05,08 · proposte collegate: 05-C2 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0657)
+- **Proposta di decisione** COM(2026) 696 (16/12/2026) — Proposta di DECISIONE DEL CONSIGLIO relativa alla firma dell'accordo tra l'Unione europea e l'Australia sul commercio del vino · aree 03,08 · proposte collegate: 08-P6 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0696)
+- **Proposta di decisione** COM(2026) 695 (16/12/2026) — Proposta di DECISIONE DEL CONSIGLIO relativa alla conclusione dell'accordo tra l'Unione europea e l'Australia sul commercio del vino · aree 03,08 · proposte collegate: 08-P6 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0695)
+- **Proposta di decisione** COM(2026) 693 (16/12/2026) — Proposta di DECISIONE DEL CONSIGLIO relativa alla firma dell'accordo di libero scambio tra l'Unione europea e l'Australia · aree 08 · proposte collegate: 08-P6 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0693)
+- **Proposta di decisione** COM(2026) 691 (16/12/2026) — Proposta di DECISIONE DEL CONSIGLIO relativa alla conclusione dell'accordo di libero scambio tra l'Unione europea e l'Australia · aree 08 · proposte collegate: 08-P6 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0691)
 - **Proposta di decisione** COM(2026) 689 (16/12/2026) — [solo in inglese] Proposal for a COUNCIL DECISION on the conclusion of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People’s Republic of … · aree 08 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0689)
 - **Proposta di decisione** COM(2026) 688 (16/12/2026) — [solo in inglese] Proposal for a COUNCIL DECISION on the signing of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People’s Republic of … · aree 08 · [procedura](https://eur-lex.europa.eu/legal-content/IT/HIS/?uri=CELEX:52026PC0688)
 - … e 5 proposte di rilevanza bassa (decisioni su posizioni in organismi internazionali, ecc.), in `europa/archivio/proposte_ue.csv`.
