@@ -1,4 +1,14 @@
 {
- "data": "2026-12-27",
- "compiti": []
+ "data": "2026-12-28",
+ "compiti": [
+  {
+   "tipo": "documento_nuovo",
+   "aree": [
+    "00",
+    "04"
+   ],
+   "dettaglio": "Corte dei conti: https://www.corteconti.it/HOME/StampaMedia/ComunicatiStampa/DettaglioComunicati?Id=00cd186a-ff5a-4e03-8f5e-24ada90e4c26",
+   "cosa_fare": "Leggere il documento; se cambia dati, stime o coperture usate dai dossier, aggiornare verifiche, registro/fondi.csv, programma/varianti o coperture_menu."
+  }
+ ]
 }
