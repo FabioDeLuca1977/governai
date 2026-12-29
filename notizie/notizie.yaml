@@ -702,3 +702,423 @@ notizie:
       - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_gruppo2.md, "La nostra ricerca completa"]
     correzioni:
       - "7 dic 2026: aggiunti salari reali (Eurostat) e prezzi delle case (OCSE) per spiegare il divario tra inflazione percepita e misurata."
+
+  - id: firme-450mila
+    tipo: notizia
+    titolo: Un partito nuovo deve raccogliere 450.000 firme per presentarsi alle elezioni
+    tema: Politica e istituzioni
+    data: '2026-12-25'
+    riverifica: '2027-02-15'
+    giudizio: in_parte
+    in_breve: >-
+      Il numero è quasi giusto, ma solo per chi vuole presentarsi in tutta Italia, sia alla Camera sia al Senato. La legge non
+      scrive 450.000: chiede almeno 6.000 firme in quasi ogni zona elettorale, invece di 1.500. Le zone sono 75. Vale per i
+      partiti che in Parlamento non hanno un gruppo riconosciuto, e non è obbligatorio presentarsi ovunque. Se le elezioni
+      sono anticipate, le firme possono dimezzarsi. Chiedere firme è legittimo, lo ha detto la Corte costituzionale nel 2021.
+      Se questo aumento è troppo alto, invece, non è ancora deciso.
+    fatti:
+      - testo: 'La legge 180 del 2026 porta le firme da 1.500-2.000 a 6.000-7.000 per ogni zona elettorale (il «collegio plurinominale»). È in vigore dal 24 ottobre 2026. In Trentino-Alto Adige, per la Camera, restano 1.500-2.000.'
+        fonte: 'Legge 9 ottobre 2026, n. 180, art. 1, commi 8 e 27'
+        link: 'https://www.gazzettaufficiale.it/eli/id/2026/10/09/26G00201/sg'
+      - testo: 'Le zone sono 49 per la Camera e 26 per il Senato. A 6.000 firme l''una fanno 450.000, la cifra che circola. Contando il Trentino-Alto Adige il minimo è circa 445.500: 289.500 per la Camera e 156.000 per il Senato. Prima erano 112.500.'
+        fonte: 'Nostro calcolo sulla legge 180/2026 e sulle zone delle elezioni 2022, Ministero dell''Interno, Eligendo'
+        link: 'https://elezionistorico.interno.gov.it/'
+        tipo: stima
+      - testo: 'Non è obbligatorio presentarsi ovunque. Per la Camera bisogna esserci in almeno metà delle circoscrizioni: scegliendo quelle con meno zone bastano tra 80.000 e 92.000 firme circa. Per il Senato basta una sola regione.'
+        fonte: 'Legge 180/2026, art. 1, comma 8, lettera b, e art. 2, comma 4; nostro calcolo sulle zone del 2022'
+        link: 'https://www.gazzettaufficiale.it/eli/id/2026/10/09/26G00201/sg'
+        tipo: stima
+      - testo: 'La regola non è uguale per tutti. Alle prossime elezioni non raccoglie firme chi aveva un gruppo in almeno una Camera il 31 dicembre 2025. Ne raccoglie 1.500-2.000 per zona chi aveva un gruppo, o una «componente» (un gruppo più piccolo riconosciuto), il 24 ottobre 2026. Tutti gli altri ne raccolgono 6.000-7.000, anche se hanno qualche parlamentare. Sono esenti anche i partiti di minoranze linguistiche già eletti.'
+        fonte: 'Legge 180/2026, art. 1, commi 8 e 9, e art. 5'
+        link: 'https://www.gazzettaufficiale.it/eli/id/2026/10/09/26G00201/sg'
+      - testo: 'Il minimo si dimezza se le Camere vengono sciolte più di 120 giorni prima della scadenza. In quel caso, per presentarsi ovunque servirebbero circa 223.000 firme.'
+        fonte: 'DPR 361/1957, art. 18-bis, comma 1, nel testo aggiornato dalla legge 180/2026; nostro calcolo'
+        link: 'https://www.gazzettaufficiale.it/eli/id/2026/10/23/26A05611/sg'
+      - testo: 'Nel 2021 la Corte costituzionale ha detto che chiedere 1.500 firme per zona non era irragionevole. Non ha deciso se sia giusto esentare chi è già in Parlamento. Ha notato che i cambi fatti poco prima del voto, fino ad allora, rendevano le regole più facili: questa volta sono più difficili.'
+        fonte: 'Corte costituzionale, sentenza 48/2021'
+        link: 'https://giurcost.org/decisioni/2021/0048s-21.html'
+      - testo: 'La Commissione di Venezia, organo del Consiglio d''Europa, raccomanda di non chiedere firme a più dell''1% degli elettori di una zona. È un consiglio, non un obbligo.'
+        fonte: 'Commissione di Venezia, Codice di buona condotta in materia elettorale, 2002'
+        link: 'https://www.venice.coe.int/webforms/documents/default.aspx?pdffile=CDL-AD(2002)023rev2-cor-e'
+      - testo: 'In Molise 6.000 firme sono il 2,46% degli elettori, in Basilicata l''1,34%. Le altre zone sono sotto l''1%. La media italiana è circa lo 0,7% per la Camera e lo 0,4% per il Senato.'
+        fonte: 'Nostro calcolo sugli elettori delle politiche 2022, Ministero dell''Interno, Eligendo'
+        link: 'https://elezionistorico.interno.gov.it/'
+        tipo: stima
+      - testo: 'Per una sola Camera, in Italia servono 289.500 firme per presentarsi ovunque. In Germania nel 2025 ne servivano 27.328, solo ai partiti non ancora rappresentati. In Polonia ne bastano 105.000, in Francia nessuna. Le regole sono diverse, quindi il confronto è indicativo.'
+        fonte: 'Pagella Politica, 21 settembre 2026, per gli altri Paesi; nostro calcolo per l''Italia'
+        link: 'https://pagellapolitica.it/articoli/firme-candidatura-elezioni-italia'
+        tipo: verificare
+      - testo: 'A dicembre 2026 il Tribunale di Torino ha chiesto alla Corte costituzionale di controllare anche questa regola. Al 25 dicembre non abbiamo trovato una decisione. Intanto la legge resta in vigore.'
+        fonte: 'La Voce di Venezia, 22 dicembre 2026'
+        link: 'https://www.lavocedivenezia.it/legge-elettorale-il-caso-arriva-alla-consulta-il-giudice-di-torino-solleva-quattro-questioni/'
+        tipo: verificare
+    manca:
+      - 'Che la regola non vale per i partiti con un gruppo riconosciuto in Parlamento.'
+      - 'Che 450.000 firme non sono per forza 450.000 persone: la stessa persona può firmare per la Camera e per il Senato.'
+      - 'Che si può correre anche solo in una parte d''Italia, con meno firme.'
+      - 'Che con elezioni anticipate le firme possono dimezzarsi.'
+    punti_di_vista:
+      - {chi: 'Chi difende la regola', testo: 'Serve a evitare «liste civetta», nate per confondere chi vota, e liste senza un seguito vero. Chi vuole governare il Paese deve mostrare un minimo di sostegno.'}
+      - {chi: 'Chi la critica', testo: 'Quadruplica le firme a un anno o meno dal voto, e solo per chi non ha un gruppo in Parlamento. Così chi è già dentro decide quanto è difficile entrare. In Molise e in Basilicata supera il limite consigliato in Europa.'}
+    da_verificare:
+      - 'La decisione della Corte costituzionale, quando arriverà.'
+      - 'La data delle elezioni: se sono anticipate, le firme possono dimezzarsi.'
+      - 'Le istruzioni del Ministero dell''Interno sulle zone con regole speciali, come Trentino-Alto Adige e Valle d''Aosta.'
+  - id: post-600-miliardi-debito-pnrr
+    tipo: notizia
+    titolo: 600 miliardi, tra nuovo debito e PNRR, dati ad amici, banche e armi, e zero euro a scuola e sanità
+    tema: Conti pubblici
+    data: '2026-12-27'
+    riverifica: '2027-02-15'
+    giudizio: fuorviante
+    in_breve: >-
+      La cifra di 600 miliardi è vicina al vero: senza contare due volte i prestiti del PNRR, si arriva a circa 580. Ma non è
+      un tesoro da distribuire. Il debito copre tutto quello che lo Stato spende più di quanto incassa, anche gli interessi.
+      Le voci elencate nel messaggio fanno 415 miliardi, non 600, e 176 sono guadagni delle banche, non soldi dello Stato. Gli
+      «zero euro» a scuola, sanità e sicurezza sono falsi. Alcune critiche hanno però una base: il debito è tornato a salire, la
+      crescita è bassa, gli stipendi comprano meno del 2021.
+    tabelle:
+      - titolo: Il messaggio e i dati, voce per voce
+        parole: true
+        righe:
+          - ['Che cosa dice il messaggio', 'Che cosa risulta', 'Esito']
+          - ['600 miliardi tra nuovo debito e PNRR', 'Circa 580, senza contare due volte i prestiti del PNRR. Ma il debito copre anche spese normali e interessi', 'Cifra vicina, senso sbagliato']
+          - ['176 miliardi alle banche', 'Sono guadagni delle banche, circa 160 dal 2022 al 2025. Non sono soldi dati dallo Stato', 'Fuorviante']
+          - ['Altri 59 miliardi alle banche dai conti di marito e moglie', 'Non troviamo una fonte. I conti non vengono divisi', 'Senza prova']
+          - ['28 miliardi all''Ucraina', 'Circa 4,3 dati direttamente. Con la parte pagata attraverso l''Europa si arriva a 19,4, in gran parte prestiti', 'Troppo alto']
+          - ['42 miliardi in armi in cinque anni', 'Oltre 46 già in quattro anni, 2023-2026, secondo un osservatorio che critica le spese militari', 'Troppo basso']
+          - ['52 miliardi alle imprese, 91% al Centro-Nord e 25% alla Lombardia', 'Degli aiuti decisi dai ministeri, dal 2023 al 2025, circa il 55% al Centro-Nord e il 42% al Sud. Lombardia 15% nel 2025', 'Quote sbagliate']
+          - ['15 miliardi ad amici, sagre e associazioni', 'Il fondo per le piccole richieste dei parlamentari è di circa 183 milioni in due anni, 2027 e 2028. Per i 15 miliardi non troviamo una fonte', 'Senza prova']
+          - ['Stipendi fino a 13.800 euro per sindaci, consiglieri e Regioni', 'È il massimo al mese, prima delle tasse, per i presidenti di Regione e per i sindaci di città come Roma e Milano. Gli altri prendono meno. Per i sindaci lo decide una legge del 2021', 'In parte']
+          - ['46 miliardi a Comuni e Regioni, briciole al Sud', 'I 46 miliardi non li abbiamo potuti controllare. Del PNRR che si può dividere per zona, al Sud va il 40,6%', 'Senza prova']
+          - ['56 miliardi in opere', 'Il messaggio non dice quali', 'Senza prova']
+          - ['Ponte e Olimpiadi, decine di milioni', 'Molto di più: il solo ponte costa 13,5 miliardi nel progetto del 2025. Ma non sono soldi già spesi', 'Cifra sbagliata']
+          - ['Zero euro a istruzione', 'Da 80,1 miliardi nel 2022 a 89,2 nel 2024', 'Falso']
+          - ['Zero euro a sanità pubblica', 'Da 137,4 a 146,1 miliardi: più soldi, ma un po'' meno dell''aumento dei prezzi', 'Falso']
+          - ['Zero euro a sicurezza', 'Polizia: da 21,0 a 22,5 miliardi, più o meno come i prezzi', 'Falso']
+          - ['Zero euro a trasporti', 'Da 41,4 a 51,8 miliardi', 'Falso']
+          - ['Zero euro ai disabili', 'Malattia e invalidità, non solo disabili: da 34,6 a 37,8 miliardi', 'Falso']
+          - ['Aumenti di stipendio, briciole', 'Gli stipendi dei contratti nazionali comprano circa il 10% in meno di inizio 2021', 'Critica fondata']
+          - ['Aumenti ai pensionati, briciole', 'La spesa per pensioni e anziani è salita da 316,6 a 359,6 miliardi, dal 2022 al 2024. Ma conta anche chi è andato in pensione da poco', 'Non basta per dirlo']
+          - ['Luce, gas e carburanti, briciole', '17,6 miliardi previsti dalle leggi del governo per l''energia, 2022-2026. Non sappiamo quanti vanno alle famiglie', 'Non è zero']
+          - ['Debito al 140%', '139,9% a giugno 2026. Era 139,9% anche a settembre 2022, poi era sceso a 134,0% a fine 2023', 'Vero']
+          - ['Crescita quasi zero', '1,0% nel 2023, 1,1% nel 2024, 0,6% nel 2025. È bassa, ma molto più della cifra del messaggio', 'Cifra sbagliata']
+          - ['Affari della mafia, più 120%', 'Non troviamo nessuna fonte per questo numero', 'Senza prova']
+        fonte: 'Le fonti di ogni riga sono nei fatti qui sotto'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=en'
+    fatti:
+      - testo: 'Il debito pubblico era 2.747 miliardi a fine settembre 2022, poco prima di questo governo. A fine giugno 2026 era 3.209: circa 462 in più.'
+        fonte: 'Eurostat, tabella gov_10q_ggdebt; differenza nostra'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=en'
+      - testo: 'Il PNRR vale 194,4 miliardi: 122,6 sono prestiti e 71,8 non si restituiscono direttamente. Circa 78 miliardi di prestiti sono arrivati tra settembre 2022 e giugno 2026: sono già nel nuovo debito. Quindi 462 più 194 fa 656, ma senza contarli due volte si arriva a circa 580. A giugno mancava ancora l''ultima rata.'
+        fonte: 'Corte dei conti, delibera 2/2026, e Ufficio parlamentare di bilancio, 12 ottobre 2026; conto nostro'
+        link: 'https://www.corteconti.it/Download?id=61067e66-e65c-4211-bf62-15f19a9bd402#page=36'
+        tipo: stima
+      - testo: 'Dal 2023 al 2025 lo Stato ha pagato circa 250 miliardi solo di interessi sul debito, vecchio e nuovo.'
+        fonte: 'Eurostat, tabella gov_10a_main; somma nostra'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en'
+      - testo: 'Le sette cifre in miliardi del messaggio (15, 42, 28, 176, 52, 46, 56) fanno 415. Senza i guadagni delle banche fanno 239.'
+        fonte: 'Somma nostra'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=en'
+        tipo: stima
+      - testo: 'Le banche italiane hanno guadagnato oltre 112 miliardi dal 2022 al 2024, dopo le tasse. Nel 2025 altri 47,5. Hanno pesato i tassi di interesse alti. È un guadagno pagato soprattutto dai clienti, non un regalo dello Stato.'
+        fonte: 'FABI, luglio 2025, per il 2022-2024; Unimpresa, giugno 2026, per il 2025 (Sky TG24)'
+        link: 'https://www.fabi.it/wp-content/uploads/2025/07/FABI_AnalisiRicerche_20250719_banche-bilanci.pdf#page=2'
+        tipo: verificare
+      - testo: 'I conti di marito e moglie non vengono divisi. La legge di bilancio 2027 votata dalla Camera chiede di versare lo stipendio su un conto intestato solo a chi lavora. La proposta è partita dall''opposizione ed è stata votata anche da altri partiti. Fonti del ministero del Lavoro dicono che sarà cambiata.'
+        fonte: 'Camera dei deputati, sintesi della legge di bilancio 2027, 21 dicembre 2026; Sky TG24, 21 dicembre 2026'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=56'
+      - testo: 'All''Ucraina l''Italia ha dato direttamente circa 4,3 miliardi in quasi cinque anni: 3 di armi e 1,3 di altri aiuti. Attraverso l''Europa la sua parte è di 15,1 miliardi, quasi tutti prestiti. Cinque degli invii di armi li ha decisi il governo precedente. È una stima: il contenuto degli invii è segreto.'
+        fonte: 'Kiel Institute, riportato da Il Post, 16 dicembre 2026'
+        link: 'https://www.ilpost.it/2026/12/16/quanti-aiuti-militari-manda-italia-ucraina/'
+        tipo: verificare
+      - testo: 'Per comprare armi l''Italia ha messo in conto oltre 46 miliardi dal 2023 al 2026, 13,2 nel solo 2026.'
+        fonte: 'Osservatorio Mil€x, Annuario 2026 (associazione che critica le spese militari)'
+        link: 'https://www.milex.org/wp-content/uploads/2026/07/Annuario-Milex-2026-definitivo.pdf#page=7'
+        tipo: verificare
+      - testo: 'Dal 2023 al 2025 i ministeri hanno concesso alle imprese circa 61 miliardi di aiuti: 33,8 al Centro-Nord e 25,5 al Sud. Il 2025 è stato l''anno migliore per il Sud: metà e metà. Gli aiuti delle Regioni non sono contati.'
+        fonte: 'Ministero delle Imprese, Relazione 2026 sugli aiuti alle imprese, tabella 2.7; somme nostre'
+        link: 'https://www.mimit.gov.it/images/stories/documenti/allegati/MIMIT_RELAZIONE_2026.pdf#page=65'
+      - testo: 'Il fondo per le piccole richieste dei parlamentari è di 91,5 milioni nel 2027 e 91,1 nel 2028. I giornali lo chiamano «legge mancia».'
+        fonte: 'Camera dei deputati, sintesi della legge di bilancio 2027, 21 dicembre 2026, comma 875'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=131'
+      - testo: 'Con quel fondo si chiedono soldi anche per feste, sagre e associazioni.'
+        fonte: 'L''Espresso, 21 dicembre 2026'
+        link: 'https://lespresso.it/c/politica/2026/12/21/manovra-micro-interventi-cipolla-rossa-tropea-bollito-corso-bon-ton-cagliari-strade-marciapiedi/66571'
+        tipo: verificare
+      - testo: 'Una legge di fine 2021, prima di questo governo, ha legato lo stipendio dei sindaci a quello dei presidenti di Regione. I sindaci delle città metropolitane, come Roma e Milano, arrivano alla stessa cifra. Gli altri prendono una parte, in base agli abitanti.'
+        fonte: 'Legge 30 dicembre 2021, n. 234, art. 1, comma 583, riportata nel decreto del ministero dell''Interno del 14 dicembre 2023'
+        link: 'https://dait.interno.gov.it/documenti/decreto-fl-14-12-2023_1.pdf'
+      - testo: 'Al Sud vanno 59,3 miliardi del PNRR, il 40,6% di quelli che si possono dividere per zona. La legge chiede almeno il 40%. Il dato è di giugno 2025, prima delle ultime modifiche.'
+        fonte: 'Dipartimento per le politiche di coesione, sesta relazione sul PNRR al Sud'
+        link: 'https://politichecoesione.governo.it/media/fq3hlkfo/sesta-relazione_40_pnrr.pdf#page=23'
+      - testo: 'Il ponte sullo Stretto costa 13,5 miliardi nel progetto approvato dal governo ad agosto 2025. A ottobre 2025 la Corte dei conti ha bloccato quell''approvazione.'
+        fonte: 'CIPESS, esito della seduta del 6 agosto 2025; Corte dei conti, delibera 19/2025'
+        link: 'https://programmazioneeconomica.gov.it/media/3eel5sg1/esito-cipess-6-agosto-2025.pdf'
+      - testo: 'A dicembre 2026 il ponte non è ancora stato riapprovato. La società che lo deve fare aspetta il nuovo via libera per gennaio 2027.'
+        fonte: 'StrettoWeb, 26 dicembre 2026'
+        link: 'https://www.strettoweb.com/2026/12/titolo-ponte-sullo-stretto-gennaio-2027-sara-il-mese-decisivo-tutti-i-passaggi-verso-il-via-libera-ai-cantieri/2201141/'
+        tipo: verificare
+      - testo: 'Tra il 2022 e il 2024 la spesa per la scuola è salita dell''11%, quella per la sanità del 6%. Nello stesso tempo i prezzi sono saliti del 7%.'
+        fonte: 'Eurostat, tabelle gov_10a_exp e prc_hicp_aind; calcolo nostro'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=en'
+        tipo: stima
+      - testo: 'A settembre 2026 gli stipendi dei contratti nazionali compravano circa il 10% in meno di gennaio 2021. A settembre 2022 era quasi uguale. Il dato cambia di qualche punto da un mese all''altro.'
+        fonte: 'ISTAT, retribuzioni contrattuali, ed Eurostat, prezzi; calcolo nostro'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_midx/default/table?lang=en'
+        tipo: stima
+      - testo: 'I casi registrati di gruppi criminali organizzati erano 442 nel 2022 e 503 nel 2024. Questo conta i casi scoperti, non gli affari della mafia, che nessuno può misurare con precisione.'
+        fonte: 'Eurostat, tabella crim_off_cat'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/crim_off_cat/default/table?lang=en'
+      - testo: 'I soldi dati ai partiti con il 2 per mille sono stati 32,6 milioni nel 2025. Li scelgono i cittadini nella dichiarazione dei redditi.'
+        fonte: 'Pagella Politica, su dati del ministero dell''Economia'
+        link: 'https://pagellapolitica.it/articoli/due-per-mille-partiti-campagne'
+        tipo: verificare
+    manca:
+      - 'Le fonti. Il messaggio non dice da dove vengono i numeri.'
+      - 'Che il PNRR è stato trattato e approvato da due governi precedenti, nel 2020 e nel 2021. Quello in carica lo ha modificato e ne ha gestito gran parte.'
+      - 'Che nel nuovo debito pesa anche il Superbonus, lo sconto per i lavori in casa deciso nel 2020 da un altro governo. La spesa più alta è stata nel 2023, già con quello di oggi.'
+      - 'Che molte cifre del messaggio sono su cinque anni: comprendono anche mesi del governo precedente.'
+      - 'Che le parole «amici» e «scambio di voto» sono accuse. Un dato di spesa non basta a provarle.'
+    punti_di_vista:
+      - {chi: 'Chi critica il governo', testo: 'Con tanto debito e tanti soldi europei l''Italia cresce poco. Gli stipendi comprano meno di prima e la sanità è cresciuta meno dei prezzi.'}
+      - {chi: 'Chi difende il governo', testo: 'Il debito nuovo viene anche da spese decise prima e dagli interessi. I soldi a scuola, sanità e sicurezza sono aumentati, e nel 2025 metà degli aiuti dei ministeri alle imprese è andata al Sud.'}
+    da_verificare:
+      - 'I 52 miliardi alle imprese, i 46 a Comuni e Regioni e i 56 per le opere: il messaggio non spiega che cosa contano.'
+      - 'I soldi ai giornali e alla sanità privata: «palate di milioni» non è una cifra.'
+      - 'I soldi alla Sicilia: 5,2 miliardi, senza dire per che cosa e in quali anni.'
+  - id: voto-legge-bilancio-2027
+    tipo: spiegazione
+    titolo: La legge di bilancio la decide il Parlamento
+    tema: Politica e istituzioni
+    data: '2026-12-29'
+    riverifica: '2027-01-05'
+    giudizio: troppo_semplice
+    avviso: 'Il percorso non è finito: al momento in cui scriviamo manca il voto del Senato, atteso il 29 dicembre 2026. Dopo il voto aggiorniamo la scheda con il risultato e con che cosa è cambiato.'
+    in_breve: >-
+      È vero che senza il sì di Camera e Senato la legge non passa. Ma il testo lo scrive il governo, e il Parlamento ne
+      cambia solo una parte. Quest'anno la Camera ha accettato quasi tutte le modifiche in una sola seduta, finita all'alba
+      del 19 dicembre. Poi il governo ha chiesto la fiducia: un solo voto su tutta la parte principale, senza poterla più
+      cambiare. Il Senato ha avuto una settimana. Succede così da anni, con governi di colori diversi.
+    tabelle:
+      - titolo: Da dove si parte e dove si arriva
+        parole: true
+        righe:
+          - ['Quando', 'Che cosa', 'I numeri']
+          - ['30 ottobre 2026', 'Il governo presenta la proposta alla Camera', 'Circa 140 articoli nella parte principale, più 20 su ministeri e totali']
+          - ['4 novembre', 'Il presidente della Camera toglie tre norme, dopo il controllo su che cosa può stare in questa legge', '3 norme tolte']
+          - ['Novembre', 'I deputati chiedono modifiche, gli «emendamenti». Molte non sono ammesse. I partiti devono scegliere le più importanti', '6.558 richieste, al massimo 700 da scegliere']
+          - ['18 dicembre, fino all''alba del 19', 'La commissione Bilancio vota quasi tutte le modifiche, la gran parte di notte', 'Circa 340 richieste accettate, molte uguali tra loro']
+          - ['20 dicembre', 'Il testo arriva in Aula e torna subito in commissione: alcune norme non avevano i soldi per essere pagate. La sera il governo chiede la fiducia', '7 correzioni']
+          - ['21 dicembre', 'La Camera vota la fiducia: un solo voto sulla parte principale, senza altre modifiche', '216 sì, 134 no, 4 astenuti']
+          - ['22 dicembre', 'Voto finale della Camera. Il testo passa al Senato', '210 sì, 139 no']
+          - ['27 dicembre', 'La commissione del Senato chiude senza finire l''esame', '1.252 richieste, tutte delle opposizioni']
+          - ['28 e 29 dicembre', 'Il Senato ne discute in Aula. Sono previsti un''altra fiducia e il voto finale', 'Risultato da aggiungere']
+        fonte: 'Camera dei deputati, resoconti delle sedute 764, 765 e 766 e dossier; per novembre e per il Senato, giornali. Le fonti di ogni passaggio sono nei fatti qui sotto'
+        link: 'https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis'
+      - titolo: Com'era il testo e com'è diventato
+        parole: true
+        righe:
+          - ['Che cosa', 'All''inizio', 'Dopo la Camera']
+          - ['Come è scritta la parte principale', 'Circa 140 articoli', 'Un solo articolo con 894 commi, cioè paragrafi']
+          - ['Quanto lo Stato può spendere, al massimo, più di quanto incassa nel 2027', '132,4 miliardi', '150,9 miliardi. La differenza viene dal Superbonus: 18,5 miliardi di sconti pesano tutti sul 2027, invece di essere divisi in dieci anni']
+          - ['Soldi aggiunti alla sanità per il 2027', 'Circa 2,4 miliardi', 'Circa 2,9 miliardi']
+        fonte: 'Camera e Senato, sintesi della legge di bilancio 2027, 23 dicembre 2026, e sintesi del 21 dicembre; somma nostra per la sanità'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf#page=21'
+    di_vero:
+      - testo: 'La Costituzione dice che la legge di bilancio la approvano ogni anno le Camere, e che la propone il governo. Senza il loro sì non esiste.'
+        fonte: 'Costituzione, articolo 81'
+        link: 'https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-ii/articolo-81'
+      - testo: 'Il Parlamento qualcosa cambia: alla Camera sono passate circa 340 richieste. Molte sono uguali tra loro: i cambiamenti diversi sono circa 200. Più di un terzo delle richieste ha come primo firmatario un deputato di opposizione. A volte lo stesso testo era stato chiesto anche dalla maggioranza.'
+        fonte: 'Conteggio nostro su Camera dei deputati, sintesi degli emendamenti approvati, 21 dicembre 2026 (dati/serie/10k_voti_legge_bilancio_2027.csv)'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016g.pdf'
+        tipo: stima
+    fatti:
+      - testo: 'Il governo ha presentato la proposta il 30 ottobre 2026. La commissione Bilancio della Camera l''ha esaminata dal 12 novembre al 20 dicembre, l''Aula dal 20 al 22 dicembre.'
+        fonte: 'Camera dei deputati, scheda della legge C. 3174-bis'
+        link: 'https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis'
+      - testo: 'Le richieste di modifica dei deputati erano 6.558. Circa una su quattro non è stata ammessa, perché parlava d''altro o non diceva dove trovare i soldi. Alcune sono state riammesse. I partiti potevano sceglierne al massimo circa 700 da discutere.'
+        fonte: 'Sky TG24, 24 novembre 2026'
+        link: 'https://tg24.sky.it/economia/2026/11/24/manovra-2027-emendamenti-vertice-maggioranza-news'
+        tipo: verificare
+      - testo: 'Quasi tutte le modifiche approvate hanno la data del 18 dicembre, il giorno in cui è cominciata la seduta. In realtà la gran parte è stata votata di notte, tra le 3 e le 7 del mattino del 19: tre giorni prima del voto finale.'
+        fonte: 'Camera dei deputati, commissione Bilancio, resoconto del 18 dicembre 2026'
+        link: 'https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/18/leg.19.bol0782.data20261218.com05.pdf'
+      - testo: 'Il 20 dicembre l''Aula ha rimandato il testo in commissione, soprattutto per rispettare la regola che ogni spesa deve avere i soldi per essere pagata. Secondo il governo una norma, sulle tariffe della sanità privata, era passata per errore: era contrario, ma non lo aveva detto al momento del voto. Le opposizioni hanno contestato la scelta di toglierla.'
+        fonte: 'Camera dei deputati, commissione Bilancio, resoconto del 20 dicembre 2026'
+        link: 'https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/20/leg.19.bol0783.data20261220.com05.pdf'
+      - testo: 'La fiducia funziona così: il governo lega il suo futuro a quel voto. Se vince, il testo passa com''è e tutte le altre richieste di modifica cadono. Se perde, si dimette: non è scritto in un articolo preciso, ma è una regola riconosciuta. Il governo l''ha chiesta la sera del 20 dicembre. Il 21 i sì sono stati 216, i no 134, gli astenuti 4.'
+        fonte: 'Regolamento della Camera, articolo 116, e resoconti delle sedute 764 e 765'
+        link: 'https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=assemblea&tipoDoc=stenografico&nomefile=stenografico&idSeduta=0765'
+      - testo: 'Il voto finale della Camera, il 22 dicembre, è finito 210 a 139, senza astenuti.'
+        fonte: 'Camera dei deputati, resoconto della seduta 766'
+        link: 'https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=assemblea&tipoDoc=stenografico&nomefile=stenografico&idSeduta=0766'
+      - testo: 'Al Senato la maggioranza non ha chiesto modifiche. Le opposizioni ne hanno chieste 1.252. La commissione ha chiuso il 27 dicembre senza finire di esaminarle.'
+        fonte: 'Il Politico Web, 28 dicembre 2026, che cita l''agenzia AGI'
+        link: 'https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/'
+        tipo: verificare
+      - testo: 'Il tempo stringe perché, se il Senato cambia anche una riga, il testo torna alla Camera. Se la legge non è approvata entro il 31 dicembre serve l''«esercizio provvisorio»: con un''altra legge il Parlamento permette allo Stato di spendere un po'' alla volta, per quattro mesi al massimo.'
+        fonte: 'Costituzione, articoli 70 e 81'
+        link: 'https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-ii/articolo-81'
+      - testo: 'Non è una novità di quest''anno. L''ultima legge di bilancio cambiata da tutte e due le Camere è quella per il 2019, approvata nel 2018 dal primo governo Conte. Per il 2024 e il 2025 la prima Camera ha avuto quasi due mesi, la seconda poco più di una settimana.'
+        fonte: 'Pagella Politica, dicembre 2025'
+        link: 'https://pagellapolitica.it/articoli/paradosso-leggi-bilancio-governo-meloni'
+        tipo: verificare
+      - testo: 'Alla fine del 2018 37 senatori dell''opposizione di allora, a partire dal gruppo del Partito democratico, si sono rivolti alla Corte costituzionale per la fretta. Nel 2019 la Corte ha detto che il ricorso non si poteva esaminare. Ma ha scritto che in altre situazioni togliere così tanto spazio ai parlamentari potrebbe portare a una decisione diversa.'
+        fonte: 'Corte costituzionale, ordinanza 17/2019'
+        link: 'https://giurcost.org/decisioni/2019/0017o-19.html'
+    manca:
+      - 'Che le due Camere si danno il cambio: un anno comincia una, l''anno dopo l''altra. Di solito solo la prima cambia il testo (Pagella Politica, dicembre 2025).'
+      - 'Che la fiducia non riguarda solo questa legge né solo questo governo: è uno strumento previsto dalle regole del Parlamento.'
+    punti_di_vista:
+      - {chi: 'Chi difende questo modo di fare', testo: 'Il governo risponde dei conti davanti all''Europa e a chi presta i soldi allo Stato. Con migliaia di richieste, senza fiducia si rischia di non finire entro il 31 dicembre.'}
+      - {chi: 'Chi lo critica', testo: 'Una Camera su due vota, di fatto, senza poter cambiare niente. E centinaia di modifiche si votano in una notte, a pochi giorni dal voto finale: c''è poco tempo per leggerle bene.'}
+    da_verificare:
+      - 'Il risultato del voto del Senato e il testo finale.'
+      - 'I numeri di novembre e del Senato, ora presi dai giornali, sui documenti ufficiali.'
+  - id: spesa-600-miliardi
+    tipo: notizia
+    titolo: Il governo Meloni ha stanziato oltre 400 miliardi con le sue leggi, dal 2022 al 2026
+    tema: Conti pubblici
+    data: '2026-12-27'
+    riverifica: '2027-01-05'
+    giudizio: in_parte
+    avviso: 'La legge di bilancio 2027 è ancora una proposta. La Camera l''ha approvata, manca il Senato. I numeri sul 2027 possono cambiare: li aggiorniamo dopo il voto, atteso il 29 dicembre 2026.'
+    in_breve: >-
+      Il numero viene dal governo: 406 miliardi in cinque anni. Ma comprende anche soldi che c'erano già e sono stati spostati.
+      E non vuol dire che sono stati spesi tutti. Dove vanno i soldi delle nostre tasse? Il bilancio dello Stato per il 2027,
+      ancora da approvare, vale circa 840 miliardi, senza la voce del debito. Le parti più grandi vanno a Regioni e Comuni, soprattutto per la
+      sanità, e alle pensioni.
+    tabelle:
+      - titolo: Il bilancio dello Stato per il 2027 nel testo di novembre, senza la voce del debito
+        righe:
+          - ['Dove vanno i soldi', 'Miliardi', 'Su 100 euro']
+          - ['Regioni e Comuni, più di metà per la sanità', '166,8', '20,3']
+          - ['Soprattutto rimborsi di tasse e giri contabili, poi fisco e Guardia di Finanza', '129,2', '15,7']
+          - ['Pensioni, la parte pagata dallo Stato', '115,0', '14,0']
+          - ['Famiglia, invalidità, aiuti sociali', '74,9', '9,1']
+          - ['Scuola', '64,3', '7,8']
+          - ['Europa e resto del mondo', '43,4', '5,3']
+          - ['Imprese', '38,1', '4,6']
+          - ['Difesa', '37,4', '4,5']
+          - ['Trasporti', '21,9', '2,7']
+          - ['Fondi ancora da dividere', '17,7', '2,2']
+          - ['Lavoro', '15,0', '1,8']
+          - ['Polizia e ordine pubblico', '13,9', '1,7']
+          - ['Giustizia', '11,9', '1,4']
+          - ['Università', '11,8', '1,4']
+          - ['Tutte le altre voci', '61,3', '7,5']
+          - ['Totale', '822,4', '100']
+        fonte: 'Camera dei deputati, dossier sulla legge di bilancio 2027, volume III, tabella 10, testo di novembre 2026; parti su 100 calcolate da noi, arrotondate'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016vol3.pdf#page=53'
+      - titolo: I 406 miliardi previsti dalle leggi del governo in cinque anni, 2022-2026
+        righe:
+          - ['Tema, come lo chiama il governo', 'Miliardi', 'Su 100 euro']
+          - ['Lavoro, imprese ed economia', '159,6', '39,3']
+          - ['Infrastrutture e fondi europei', '44,8', '11,0']
+          - ['Fisco', '40,4', '10,0']
+          - ['Stato sociale e sostegno ai bisognosi', '38,2', '9,4']
+          - ['Salute', '30,5', '7,5']
+          - ['Riforme, giustizia e uffici pubblici', '23,0', '5,7']
+          - ['Energia', '17,6', '4,3']
+          - ['Famiglia e natalità', '13,8', '3,4']
+          - ['Ambiente', '11,3', '2,8']
+          - ['Scuola, università e ricerca', '7,1', '1,7']
+          - ['Sicurezza e immigrazione', '5,6', '1,4']
+          - ['Made in Italy, cultura e turismo', '5,5', '1,4']
+          - ['Europa e politica estera', '3,3', '0,8']
+          - ['Giovani, sport e sociale', '3,0', '0,7']
+          - ['Agricoltura', '2,1', '0,5']
+        fonte: 'Dipartimento per il programma di Governo, sedicesima relazione, 30 settembre 2026, tabella 3; parti su 100 calcolate da noi, arrotondate'
+        link: 'https://www.programmagoverno.gov.it/media/fhmaqn04/relazione-al-30-09-2026.pdf#page=26'
+      - titolo: 'Tutta la spesa pubblica in un anno, in miliardi (l''ultima colonna è il 2024)'
+        righe:
+          - ['Voce', '2022', '2024', 'Su 100 euro']
+          - ['Pensioni e assistenza agli anziani', '316,6', '359,6', '32,4']
+          - ['Sanità', '137,4', '146,1', '13,2']
+          - ['Economia, trasporti, aiuti alle imprese', '129,5', '112,4', '10,1']
+          - ['Famiglie, invalidità, disoccupazione, povertà', '110,6', '108,6', '9,8']
+          - ['Scuola e università', '80,1', '89,2', '8,0']
+          - ['Interessi e costi del debito', '85,3', '87,8', '7,9']
+          - ['Uffici pubblici, Parlamento, estero, ricerca di base', '77,1', '82,6', '7,4']
+          - ['Polizia, tribunali, carceri, vigili del fuoco', '35,2', '39,1', '3,5']
+          - ['Difesa', '24,0', '28,3', '2,6']
+          - ['Ambiente e rifiuti', '18,2', '19,8', '1,8']
+          - ['Cultura, sport, religione', '17,8', '18,8', '1,7']
+          - ['Casa e territorio, con i bonus edilizi', '65,9', '17,0', '1,5']
+          - ['Totale', '1.097,6', '1.109,2', '100']
+        fonte: 'Eurostat, spesa pubblica per funzione (gov_10a_exp), dati del 21 ottobre 2026; somme e parti su 100 calcolate da noi, arrotondate'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table'
+    fatti:
+      - testo: 'I 600 milioni per la sanità sono stati annunciati il 5 dicembre 2026, ad Atreju, la festa di Fratelli d''Italia. Dovevano aggiungersi ai soldi già previsti.'
+        fonte: 'Quotidiano Sanità, 6 dicembre 2026'
+        link: 'https://www.quotidianosanita.it/governo-e-parlamento/manovra-lannuncio-di-meloni-altri-600-milioni-per-la-sanita-il-fondo-sale-a-147-miliardi/'
+        tipo: verificare
+      - testo: 'Nel testo della Camera i soldi aggiunti alla sanità a dicembre sono 510 milioni nel 2027 e altrettanti nel 2028, poi 260 l''anno. Nel 2027 sono divisi così: 500 milioni alle Regioni, che decidono come usarli, e 10 per le cure palliative, quelle che tolgono il dolore ai malati gravi. Non abbiamo trovato una spiegazione ufficiale della differenza con i 600 annunciati.'
+        fonte: 'Camera dei deputati, sintesi della legge di bilancio 2027, 21 dicembre 2026, commi 349-351'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=68'
+      - testo: 'I 510 milioni si sommano a 2.355 milioni già scritti nella stessa legge. In tutto la legge aggiunge alla sanità circa 2,9 miliardi per il 2027.'
+        fonte: 'Camera dei deputati, sintesi della legge di bilancio 2027, 21 dicembre 2026, commi 341 e 348; somma nostra'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=67'
+      - testo: 'Le misure nuove della legge valgono circa 26 miliardi, secondo i giornali.'
+        fonte: 'Il Sicilia, 23 dicembre 2026'
+        link: 'https://ilsicilia.it/manovra-2027-camera-approva-testo-26-miliardi-senato-voto-finale/'
+        tipo: verificare
+      - testo: 'La Camera ha approvato la legge il 22 dicembre 2026 con 210 sì e 139 no. Non è ancora definitiva: manca il voto del Senato. Come si è arrivati fin qui lo spieghiamo nella scheda «La legge di bilancio la decide il Parlamento».'
+        fonte: 'Camera dei deputati, resoconto della seduta 766'
+        link: 'https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=assemblea&tipoDoc=stenografico&nomefile=stenografico&idSeduta=0766'
+      - testo: 'La prima tabella è di novembre e fa 822 miliardi. A dicembre la Camera, su proposta del governo, ha tolto una norma che divideva in dieci anni 18,5 miliardi di sconti fiscali del Superbonus. Così pesano tutti sul 2027, nella voce imprese, e il totale sale a circa 840. Le altre modifiche non le abbiamo ancora contate.'
+        fonte: 'Camera dei deputati, sintesi della legge di bilancio 2027, 21 dicembre 2026, e dossier volume III; somma nostra'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=22'
+        tipo: stima
+      - testo: 'Quei 18,5 miliardi non aumentano il deficit che guarda l''Europa: erano già stati contati nel 2023.'
+        fonte: 'Camera dei deputati, dossier sull''emendamento del governo 37.43, dicembre 2026'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/VQ3174BIS_37.43.pdf'
+      - testo: 'A parte, il bilancio 2027 mette circa 400 miliardi per il debito. Circa 290 servono a restituire vecchi prestiti, il resto è soprattutto interessi.'
+        fonte: 'Camera dei deputati, dossier sulla legge di bilancio 2027, volume III, tabella 10 e pagine sul Ministero dell''economia'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016vol3.pdf#page=76'
+      - testo: 'I soldi vengono soprattutto dalle tasse: 703 miliardi previsti nel 2027, su 797 di entrate. Quello che manca si prende a prestito.'
+        fonte: 'Camera dei deputati, dossier sulla legge di bilancio 2027, volume III, tabella 1, previsioni prima della manovra'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016vol3.pdf#page=15'
+      - testo: 'Le leggi del governo in carica prevedono 405,97 miliardi per gli anni 2022-2026. Al 30 settembre 2026 ne erano utilizzabili 403,19. «Utilizzabili» vuol dire che le regole per usarli ci sono, non che sono stati spesi. Contando anche soldi di leggi precedenti, sbloccati dopo, il governo arriva a 412,8 miliardi.'
+        fonte: 'Dipartimento per il programma di Governo, sedicesima relazione, pagine 25 e 31'
+        link: 'https://www.programmagoverno.gov.it/media/fhmaqn04/relazione-al-30-09-2026.pdf#page=25'
+      - testo: 'Non sono tutti soldi nuovi. Il conto comprende anche soldi già previsti in passato, non usati o spostati su altri scopi. La relazione non dice quanti sono.'
+        fonte: 'Dipartimento per il programma di Governo, sedicesima relazione, pagina 25'
+        link: 'https://www.programmagoverno.gov.it/media/fhmaqn04/relazione-al-30-09-2026.pdf#page=25'
+      - testo: 'Tutta la spesa pubblica è stata di circa 1.110 miliardi nel 2024 e 1.157 nel 2025. Come sono divisi quelli del 2025 non è ancora pubblicato: per questo la tabella si ferma al 2024.'
+        fonte: 'Eurostat, gov_10a_exp e gov_10a_main, dati del 21 ottobre 2026'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table'
+      - testo: 'Che cosa è cambiato tra il 2022 e il 2024. In euro la spesa per la difesa è salita del 18%, le pensioni del 14%, la scuola dell''11%, la sanità del 6%. Nello stesso periodo i prezzi al consumo sono saliti del 7%. Quindi la sanità è cresciuta un po'' meno dei prezzi, le altre tre di più. Per la scuola si spende molto più che per la difesa: 89,2 miliardi contro 28,3 nel 2024.'
+        fonte: 'Nostro calcolo su Eurostat, gov_10a_exp e prc_hicp_aind'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table'
+        tipo: stima
+      - testo: 'Tre voci sono scese: la casa del 74%, economia e trasporti del 13%, gli aiuti per famiglie, invalidità, disoccupazione e povertà del 2%. Dentro la seconda, però, i trasporti sono saliti da 41,4 a 51,8 miliardi.'
+        fonte: 'Nostro calcolo su Eurostat, gov_10a_exp'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table'
+        tipo: stima
+      - testo: 'Gli aiuti a famiglie e figli sono saliti da 26,6 a 32,3 miliardi. Una parte viene dall''assegno unico, deciso prima di questo governo e partito nel 2022. La voce «esclusione sociale», dove stanno molti aiuti a chi è in difficoltà, è scesa da 28,5 a 15,0 miliardi.'
+        fonte: 'Eurostat, gov_10a_exp (voci GF1004 e GF1007), anni 2022 e 2024; per l''assegno unico decreto legislativo 230 del 2021 e ISTAT, Annuario statistico italiano 2025, capitolo 12'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table'
+      - testo: 'Il calo più forte è nella voce casa. Comprende i bonus edilizi, come il Superbonus, lo sconto fino al 110% deciso nel 2020. Era salita a 95 miliardi nel 2023, già con questo governo, e nel 2024 è scesa a 17. Secondo l''ISTAT la fine del Superbonus ha tagliato di 77,6 miliardi i soldi pubblici dati alle famiglie per lavori e altri investimenti. I crediti già dati pesano ancora sul debito.'
+        fonte: 'Eurostat, gov_10a_exp; ISTAT, Annuario statistico italiano 2025, capitolo 12'
+        link: 'https://www.istat.it/storage/ASI/2025/capitoli/C12.pdf#page=8'
+      - testo: 'Rispetto alla media europea l''Italia spende di più per pensioni e anziani: il 16,3% della ricchezza prodotta in un anno, contro circa il 12%. Anche per il debito spende di più: 4,0% contro 1,9%. Spende meno per la scuola, 4,0% contro 4,7%, e per la sanità, 6,6% contro 7,3%. Dati del 2024.'
+        fonte: 'Eurostat, gov_10a_exp, in percentuale del PIL'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table'
+      - testo: 'Per la sanità questo conto è più largo di quello della nostra scheda «Il governo ha tagliato la sanità». Eurostat comprende, per esempio, anche 5,7 miliardi di investimenti, come edifici e macchinari. Perciò i 146,1 miliardi di qui e i 141,5 di là non si confrontano.'
+        fonte: 'Eurostat, gov_10a_exp, voce GF07, anno 2024'
+        link: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table'
+    manca:
+      - 'Che le tre tabelle non si sommano. Sono fatte in modo diverso e in parte contano gli stessi soldi.'
+      - 'Che un governo non decide tutto. Molte spese vengono da leggi precedenti: le pensioni già in pagamento, gli interessi sui vecchi debiti, il Superbonus.'
+      - 'Che il 2022 è un anno diviso: il governo in carica è arrivato il 22 ottobre.'
+    punti_di_vista:
+      - {chi: 'Chi difende le scelte del governo', testo: 'I soldi delle nuove leggi vanno prima di tutto a lavoro e imprese. Sono cresciuti gli aiuti a famiglie e figli, e nel 2024 la spesa per i bonus edilizi è crollata.'}
+      - {chi: 'Chi le critica', testo: 'La sanità è cresciuta un po'' meno dei prezzi e la voce «esclusione sociale» si è quasi dimezzata. E il governo mette nel conto anche soldi che c''erano già.'}
+    da_verificare:
+      - 'Perché da 600 milioni annunciati si è passati a 510 nel testo.'
+      - 'Il testo finale della legge di bilancio 2027, dopo il voto del Senato.'
+      - 'Come è divisa la spesa del 2025, quando Eurostat pubblicherà i dati per voce.'
+      - 'La relazione non spiega se nei 406 miliardi ci sono anche i tagli di tasse.'
+      - 'Quali aiuti di preciso stanno nella voce «esclusione sociale».'

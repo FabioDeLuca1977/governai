@@ -82,7 +82,7 @@ temi:
     icona: landmark
     domanda: Quanto ci costa il debito e chi decide quanto lo Stato può spendere?
     area: "01"
-    notizie: [superbonus, immigrati-costano, pensione-67-anni]
+    notizie: [superbonus, immigrati-costano, pensione-67-anni, spesa-600-miliardi, post-600-miliardi-debito-pnrr]
     lezioni: [soldi, regole, prezzo]
     problemi: [debito-interessi]
     indicatori: [debito_annuo, deficit_annuo, interessi, spread]
@@ -104,7 +104,7 @@ temi:
     icona: building-2
     domanda: Chi decide davvero, quanto costa la politica e come si controlla?
     area: "08"
-    notizie: [vitalizi-meloni, parlamentari-piu-pagati]
+    notizie: [vitalizi-meloni, parlamentari-piu-pagati, voto-legge-bilancio-2027, firme-450mila]
     lezioni: [chi-decide, legge, regole, giudicare]
     problemi: []
     indicatori: []
