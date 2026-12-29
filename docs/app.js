@@ -3497,6 +3497,57 @@
     falso: ["critico", "circle-x", "Falso"], non_verificabile: ["neutro", "circle-help", "Non verificabile"], troppo_semplice: ["info", "split", "Troppo semplice"],
   };
   const chipGiudizio = (g) => chip(GIUDIZI[g] || ["", "circle-dashed", g]);
+  // Calcolatore del bonus ristrutturazioni (conti in docs/calcolo-casa.js, regole nella scheda in notizie/notizie.yaml)
+  function calcolatoreCasa(R) {
+    const scelta = (id, etich, voci, aiuto = "") => `<label class="campo">${etich}<select id="${id}">${voci.map(([v, t, s]) => `<option value="${esc(String(v))}"${s ? " selected" : ""}>${esc(t)}</option>`).join("")}</select>${aiuto ? `<small>${aiuto}</small>` : ""}</label>`;
+    return `<section class="sezione" aria-labelledby="cc-tit"><h2 id="cc-tit">Fai il conto per il tuo caso</h2>
+      <p class="nota">Vale per il bonus ristrutturazioni, anche sulla tua quota di lavori del condominio. I dati restano sul tuo dispositivo.</p>
+      <form class="busta-form cc-form" onsubmit="return false">
+        <fieldset class="cc-chi"><legend>Qual è il tuo caso</legend>
+          <p class="nota">«Mia» vuol dire che ne sei proprietario, anche solo in parte o come nudo proprietario, oppure che hai l'usufrutto o il diritto di abitarci. Devi averla già quando cominciano i lavori.</p>
+          ${R.chi.map((c, i) => `<label><input type="radio" name="cc-chi" value="${esc(c.id)}"${i ? "" : " checked"}><span>${esc(c.testo)}</span></label>`).join("")}</fieldset>
+        <div class="busta-campi">
+        <label class="campo">Quanto paghi tu per i lavori, in euro<input type="text" inputmode="decimal" autocomplete="off" id="cc-spesa" value="40.000" aria-describedby="cc-spesa-a"><small id="cc-spesa-a">Per il condominio, solo la tua quota. Lavori dentro casa e lavori del condominio hanno limiti separati: fai due conti. Fai un conto anche per ogni casa.</small></label>
+        ${scelta("cc-anno", "In che anno paghi", R.anni.map((a) => [a.anno, String(a.anno), a.anno === 2027]), "Per il condominio conta l'anno in cui l'amministratore fa il bonifico alla ditta.")}
+        ${scelta("cc-reddito", "Il tuo reddito complessivo, prima delle tasse", R.redditi.map((r) => [r.id, r.testo]), "È nella dichiarazione dei redditi. Non contare la casa in cui abiti.")}
+        <div id="cc-figli-box" hidden>${scelta("cc-figli", "Figli a carico", R.figli.map((t, i) => [i, t]))}</div>
+        <label class="campo">Quanta IRPEF paghi in un anno, senza questo sconto<input type="text" inputmode="decimal" autocomplete="off" id="cc-irpef" placeholder="Facoltativo" aria-describedby="cc-irpef-a"><small id="cc-irpef-a">È la tassa sul reddito. Se non la sai, lascia vuoto. Serve a capire se riesci a usare tutto lo sconto. Non contare le tasse di Regione e Comune. Se sei nel regime forfettario e non hai altri redditi, scrivi 0.</small></label>
+      </div></form>
+      <div id="cc-esito" aria-live="polite"></div>
+      <details class="leggi"><summary>Che cosa non è nel conto</summary><ul class="elenco-punti">
+        <li>Se il lavoro è ammesso. Il conto parte dall'idea che lo sia e che tu abbia pagato con il bonifico speciale.</li>
+        <li>Ecobonus, sismabonus, bonus mobili e gli altri sconti che usi già.</li>
+        <li>Gli aiuti pubblici che hai già ricevuto per gli stessi lavori: vanno tolti dalla spesa. Se la casa è anche ufficio o negozio, conta solo metà della spesa.</li>
+        <li>I cambi negli anni. Il conto usa per dieci anni lo stesso reddito, le stesse tasse e gli stessi figli a carico.</li></ul></details>
+      <p class="nota">È una stima e non sostituisce un CAF o un commercialista. Fonti: ${R.fonti.map(([h, t]) => ext(h, t)).join("; ")}.</p></section>`;
+  }
+  function aggiornaCasa() {
+    const n = ((D.notizie || {}).notizie || []).find((x) => x.calcolatore), R = n.calcolatore, E = $("#cc-esito");
+    const spesa = CASA.leggi($("#cc-spesa").value), irpef = CASA.leggi($("#cc-irpef").value), reddito = $("#cc-reddito").value, anno = +$("#cc-anno").value, chi = $("input[name=cc-chi]:checked").value;
+    $("#cc-figli-box").hidden = !R.redditi.find((r) => r.id === reddito).tetti;
+    if (spesa === null || spesa === 0) { E.innerHTML = `<p class="nota">Scrivi quanto spendi.</p>`; return; }
+    if (Number.isNaN(spesa) || Number.isNaN(irpef)) { E.innerHTML = `<div class="avviso">${icona("circle-help")}<p>Non capisco ${Number.isNaN(spesa) ? "la spesa" : "l'IRPEF"}. Scrivi solo la cifra, per esempio 40.000.</p></div>`; return; }
+    if (chi === "nessuno") { E.innerHTML = `<div class="avviso">${icona("circle-help")}<p>Fuori da questi casi di solito lo sconto non spetta. Ci sono eccezioni: chiedi a un CAF o a un commercialista.</p></div>`; return; }
+    if (spesa > 1e7) { E.innerHTML = `<div class="avviso">${icona("circle-help")}<p>La spesa sembra troppo alta. Controlla la cifra.</p></div>`; return; }
+    const r = CASA.calcola(R, { anno, chi, spesa, reddito, figli: +$("#cc-figli").value, irpef });
+    const riga = (t, v) => `<tr><td class="principale">${t}</td><td class="num" data-etichetta="Valore">${v}</td></tr>`;
+    const note = [];
+    if (spesa < 100) note.push(`Hai scritto ${eur0(spesa)}: è giusto? Per quarantamila euro scrivi 40.000.`);
+    note.push(`Il limite di ${eur0(r.limite)} vale per la casa, non per la persona. Se pagate in più persone va diviso. Se continui lavori degli anni prima, conta anche quello che hai già speso.`);
+    if (r.fuoriLimite > 0) note.push(`Il limite di spesa nel ${anno} è ${eur0(r.limite)}. Su ${eur0(r.fuoriLimite)} non hai sconto.`);
+    if (r.tetto != null) note.push(r.quota > r.tetto
+      ? `Con il tuo reddito puoi avere sconti su ${eur0(r.tetto)} di spese l'anno. La parte di ogni anno per i lavori sarebbe ${eur0(r.quota)}: quella in più non conta.`
+      : `Con il tuo reddito puoi avere sconti su ${eur0(r.tetto)} di spese l'anno. I lavori ne occupano ${eur0(r.quota)}. Anche le altre spese con lo sconto entrano in quel limite, ma non quelle sanitarie, i lavori pagati fino al 2024 e i mutui fatti fino al 2024.`);
+    if (r.persoAnno > 0.5) note.push(`Ogni anno perdi ${eur0(r.persoAnno)}, perché lo sconto è più alto delle tasse che paghi.`);
+    else if (irpef == null) note.push(`Per usare tutto lo sconto devi pagare almeno ${eur0(r.sconto)} di IRPEF ogni anno. La parte che non usi si perde.`);
+    if (r.totaleSenza != null) note.push(Math.round(r.totale) === Math.round(r.totaleSenza) ? "Senza la nuova legge avresti recuperato la stessa cifra." : `Senza la nuova legge avresti recuperato ${eur0(r.totaleSenza)}.`);
+    if (anno > 2027) note.push("Sono le regole scritte oggi: un'altra legge può cambiarle.");
+    const avv = R.anni.find((a) => a.anno === anno).avviso; if (avv) note.push(esc(avv));
+    E.innerHTML = `<div class="card cc-esito"><p class="etichetta">Il risultato</p>
+      <p class="risposta">Recuperi circa <strong>${eur0(r.totale)}</strong> in dieci anni: ${eur0(r.usato)} l'anno di tasse in meno.</p>
+      <table class="tabella"><tbody>${riga("Spesa che hai scritto", eur0(spesa))}${riga("Spesa che conta", eur0(r.ammessa))}${riga("Percentuale", r.pct + "%")}${riga("Spesa divisa per dieci anni", eur0(r.quota))}${r.tetto != null && r.quota > r.tetto ? riga("Spesa che conta ogni anno, con il tuo reddito", eur0(r.quotaValida)) : ""}${riga("Sconto ogni anno", eur0(r.sconto))}${r.persoAnno > 0.5 ? riga("Sconto che riesci a usare", eur0(r.usato)) : ""}</tbody></table>
+      <ul class="elenco-punti">${note.map((x) => `<li>${x}</li>`).join("")}</ul></div>`;
+  }
   const linkNotizia = () => `${repo}/issues/new?template=notizia.yml`;
   function notizie(id) {
     const N = D.notizie || {}, L = N.notizie || [], M = N.metodo || {}, K = N.controllo || {}, KS = K.schede || {};
@@ -3516,6 +3567,7 @@
         ${(KS[n.id] || {}).stato === "da_riverificare" ? `<div class="avviso">${icona("refresh-cw")}<p>Questa verifica ha più di tre mesi: la stiamo ricontrollando. Fino ad allora vale con i dati di quella data.</p></div>` : ""}
         ${(KS[n.id] || {}).stato === "fonte_cambiata" ? `<div class="avviso">${icona("file-diff")}<p>Una delle fonti ufficiali citate è cambiata dopo questa verifica: la stiamo ricontrollando. Fonte cambiata: ${(KS[n.id].fonti_cambiate || []).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.split("/")[2])}</a>`).join(", ")}.</p></div>` : ""}
         ${n.avviso ? `<div class="avviso" style="margin:14px 0">${icona("calendar-clock")}<p>${esc(n.avviso)}</p></div>` : ""}<p class="risposta">${esc(n.in_breve)}</p></div>
+        ${n.calcolatore && window.CASA ? calcolatoreCasa(n.calcolatore) : ""}
         ${(n.tabelle || []).map((t) => `<section class="sezione"><h2>${esc(t.titolo)}</h2><div class="tabella-box"><table class="tabella a-card"><thead><tr>${t.righe[0].map((c, j) => `<th scope="col"${j && !t.parole ? ' class="num"' : ""}>${esc(c)}</th>`).join("")}</tr></thead><tbody>${t.righe.slice(1).map((r) => `<tr>${r.map((c, j) => j ? `<td${t.parole ? "" : ' class="num"'} data-etichetta="${esc(t.righe[0][j])}">${esc(c)}</td>` : `<td class="principale">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${t.fonte ? `<p class="nota">Fonte: ${t.link ? ext(t.link, t.fonte) : esc(t.fonte)}.</p>` : ""}</section>`).join("")}
         ${(n.di_vero || []).length ? `<section class="sezione" aria-labelledby="nt-vero"><h2 id="nt-vero">${sp ? "Che cosa c'è di vero" : "Che cosa è vero"}</h2><ul class="elenco-punti">${n.di_vero.map(fatto).join("")}</ul></section>` : ""}
         ${(n.fatti || []).length ? `<section class="sezione" aria-labelledby="nt-fatti"><h2 id="nt-fatti">${sp ? "Che cosa dicono i dati" : "I fatti, in ordine"}</h2><ul class="elenco-punti">${n.fatti.map(fatto).join("")}</ul></section>` : ""}
@@ -3935,6 +3987,7 @@
     if ($("#vc-elenco")) { ["#vc-cerca", "#vc-tipo"].forEach((s) => $(s).addEventListener("input", () => { vcQuanti = 10; aggiornaVoti(); })); $("#vc-altri").addEventListener("click", () => { vcQuanti += 10; aggiornaVoti(); }); aggiornaVoti(); }
     if ($("#q")) { $("#q").addEventListener("input", aggiornaRicerca); aggiornaRicerca(); $("#q").focus(); }
     if ($("#schema-scenario")) $("#schema-scenario").addEventListener("change", (e) => { location.hash = "#/programma/una-pagina" + (e.target.value === (D.schema || {}).scenario ? "" : "?scenario=" + e.target.value); });
+    if ($("#cc-esito")) { $$(".cc-form input, .cc-form select", main).forEach((el) => el.addEventListener("input", aggiornaCasa)); aggiornaCasa(); }
     if ($("#bp-esito")) { $$(".busta-form input, .busta-form select", main).forEach((el) => el.addEventListener("input", aggiornaBusta)); aggiornaBusta(); }
     if ($("#fo-area")) $("#fo-area").addEventListener("change", (e) => { location.hash = "#/dati/fonti" + (e.target.value ? "?area=" + e.target.value : ""); });
     if ($("#o-tema")) $("#o-tema").addEventListener("change", (e) => { location.hash = "#/dati/obiettivi" + (e.target.value ? "?tema=" + e.target.value : ""); });

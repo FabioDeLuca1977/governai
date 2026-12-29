@@ -1491,3 +1491,12 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .legge-finale{ list-style:none; padding-left:0; }
 .legge-finale li{ margin-bottom:14px; }
 .legge-finale .chip{ margin-right:4px; }
+
+/* Calcolatore del bonus ristrutturazioni */
+.cc-form .busta-campi{ grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr)); align-items:start; }
+.cc-form .campo, .cc-form select, .cc-form input{ min-width:0; width:100%; }
+.cc-chi{ border:0; padding:0; margin:16px 0; }
+.cc-chi legend{ font-weight:600; font-size:16px; padding:0; }
+.cc-chi label{ display:flex; gap:10px; align-items:flex-start; min-height:44px; padding:8px 0; border-bottom:1px solid var(--c-bordo); cursor:pointer; }
+.cc-form .cc-chi input{ flex:none; width:20px; height:20px; margin:2px 0 0; }
+.cc-esito{ margin:16px 0; }

@@ -1148,6 +1148,34 @@ notizie:
       2027 recuperi il 50% della spesa se la casa è tua e ci abiti, il 36% negli altri casi. Senza la legge si scendeva al
       36% e al 30%. Non sono soldi in mano: paghi meno tasse per dieci anni. Con le regole di oggi, dal 2028 il bonus
       ristrutturazioni scende al 30% per tutti e la spesa massima si dimezza.
+    calcolatore:
+      rate: 10
+      anni:
+        - {anno: 2026, alta: 50, bassa: 36, limite: 96000}
+        - {anno: 2027, alta: 50, bassa: 36, limite: 96000, senza: {alta: 36, bassa: 30}, avviso: 'La legge aspetta ancora la pubblicazione in Gazzetta Ufficiale.'}
+        - {anno: 2028, alta: 30, bassa: 30, limite: 48000}
+        - {anno: 2029, alta: 30, bassa: 30, limite: 48000}
+        - {anno: 2030, alta: 30, bassa: 30, limite: 48000}
+        - {anno: 2031, alta: 30, bassa: 30, limite: 48000}
+        - {anno: 2032, alta: 30, bassa: 30, limite: 48000}
+        - {anno: 2033, alta: 30, bassa: 30, limite: 48000}
+        - {anno: 2034, alta: 36, bassa: 36, limite: 48000}
+      chi:
+        - {id: mia, alta: true, testo: 'La casa è mia e ci abito, o ci vado ad abitare alla fine dei lavori'}
+        - {id: familiare, alta: true, testo: 'La casa è mia e ci abita un familiare stretto. Io non abito in un''altra casa mia'}
+        - {id: altra, alta: false, testo: 'La casa è mia, ma non sono nei due casi qui sopra: per esempio la affitto, o è una seconda casa'}
+        - {id: nonmia, alta: false, testo: 'La casa non è mia: ho un contratto registrato di affitto o di prestito, oppure vivo con chi la possiede, che è un mio familiare o convivente'}
+        - {id: nessuno, testo: 'Nessuno di questi casi'}
+      redditi:
+        - {id: fino75, testo: 'Fino a 75.000 euro'}
+        - {id: fino100, testo: 'Più di 75.000 e fino a 100.000 euro', tetti: [7000, 9800, 11900, 14000]}
+        - {id: oltre100, testo: 'Più di 100.000 euro', tetti: [4000, 5600, 6800, 8000]}
+      figli: ['Nessuno', 'Uno', 'Due', 'Tre o più, o almeno uno con disabilità']
+      fonti:
+        - ['https://www.agenziaentrate.gov.it/portale/documents/d/guest/ristrutturazioni_edilizie_le_agevolazioni_fiscali-1#page=9', 'Agenzia delle entrate, guida sulle ristrutturazioni, febbraio 2026, pagine da 9 a 13']
+        - ['https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Recupero_patrimonio_edilizio.pdf/e35fb9b9-8b03-55a9-363d-ef20618276da?t=1782456661705#page=5', 'Agenzia delle entrate, istruzioni sul recupero del patrimonio edilizio, 2026, pagine da 4 a 9 e da 23 a 25']
+        - ['https://documenti.camera.it/leg19/dossier/pdf/ID0016hvol1.pdf#page=53', 'Camera dei deputati, dossier sulla legge di bilancio 2027, volume I, comma 19']
+        - ['https://www.agenziaentrate.gov.it/portale/documents/20143/8410823/CIRCOLARE_RIORDINO_DETRAZIONI+n.+6+del+29+maggio+2025.pdf/41d27442-ed03-83bb-abd9-b2c236043a5b#page=7', 'Agenzia delle entrate, circolare 6/E del 29 maggio 2025, pagine da 5 a 10']
     tabelle:
       - titolo: Quanto recuperi, secondo l'anno in cui paghi i lavori
         righe:
