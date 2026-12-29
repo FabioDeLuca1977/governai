@@ -1,0 +1,228 @@
+{
+  "esperto": "finanza_pubblica",
+  "sintesi": "Risposta alla domanda: il piano 2027-2029 resta quello in vigore e nessuna variante può salire. Il motivo del riesame non tocca i conti: è cambiata una riga di configurazione che riscarica ogni mattina le gare ferroviarie. Le tre risposte sono le stesse del 22 dicembre: (1) prima le spese fiscali cessate per legge, poi i tagli a capitoli indicati, le efficienze solo a consuntivo, con risparmi certificati ancora a zero; (2) le 86 misure in vigore valgono circa 9,8 mld a regime, ma nel 2027 quasi tutte possono spendere zero; (3) il margine sul tetto europeo di spesa netta è nullo fino al 2029. La novità è che ho letto la sintesi parlamentare del testo della manovra uscito dalla Commissione Bilancio della Camera, che il 22 dicembre non avevo: contiene la proroga dell'inversione contabile IVA al 2030, ma anche una definizione agevolata delle liti fiscali pendenti, contraria all'impegno del Consiglio, e non riporta norme di continuità per il trasporto locale né per l'Ufficio per il processo. Stamattina il voto finale del Senato era atteso ma non ancora riscontrato, e la legge non è in Gazzetta: le conseguenze qui indicate si confermano sul testo pubblicato.",
+  "pareri": [
+    {
+      "tema": "Che cosa contiene la manovra: riscontro delle scadenze e delle regole fissate il 22 dicembre",
+      "parere": "Il 22 dicembre il Consiglio ha scritto alcune regole prima di conoscere il testo. La sintesi parlamentare permette un primo riscontro. (1) Inversione contabile IVA: la proroga al 2030 c'è (comma 135). Se la legge è pubblicata così, il testo di riserva del mandato M100 non serve. Protegge entrate esistenti e non copre nulla. (2) Sanatorie: la definizione agevolata delle liti pendenti c'è (commi 35-54) e si paga dal 90% del valore in primo grado fino al 5% in Cassazione per chi ha vinto nei gradi precedenti. Regioni ed enti locali che non avevano aderito possono inoltre applicare ai propri carichi la definizione della L. 199/2025 (commi 164-166). Alla pubblicazione scatta la regola del Consiglio: dichiarare il contrasto con 01-P12 e non contare quel gettito, che è una tantum e quindi escluso dalla spesa netta. (3) Trasporto locale: ci sono 105 milioni in più nel 2027 e 94 l'anno nel 2028-2029 (comma 768), mentre l'aliquota di compartecipazione resta affidata a un decreto da adottare entro il 31 dicembre. La sintesi non cita una norma che assicuri i pagamenti se il decreto tarda. Il testo di riserva del mandato M138 va quindi tenuto pronto per il 4 gennaio. (4) Ufficio per il processo: la sintesi non riporta alcuna proroga dei 1.350 contratti. L'assenza da una sintesi non è una prova, ma conviene lavorare come se la proroga mancasse (M143, 8 gennaio). (5) Uscita anticipata a 64 anni: è sperimentale e si può esercitare fino al 30 aprile 2027 (commi 212-221). Sulla relazione tecnica va controllato se la copertura vale per tutti gli anni di effetto.",
+      "evidenze": [
+        {
+          "fonte": "Servizi Studi di Camera e Senato, dossier «Legge di bilancio 2027, A.C. 3174-bis-A, Sintesi del contenuto», edizione provvisoria del 20/12/2026 (documenti.camera.it, ID0016d), letto il 29/12/2026",
+          "dato": "Comma 135: inversione contabile fino al 2030. Commi 35-54: definizione delle liti pendenti al 90% (primo grado), 40% e 15% (Agenzia soccombente in primo e in secondo grado), 5% (Cassazione, Agenzia soccombente in tutti i gradi), con domanda entro il 16/9/2027; IVA esclusa. Commi 164-166: definizione dei carichi degli enti territoriali 2000-2023"
+        },
+        {
+          "fonte": "Servizi Studi di Camera e Senato, dossier «Legge di bilancio 2027, A.C. 3174-bis-A, Sintesi del contenuto», edizione provvisoria del 20/12/2026 (documenti.camera.it, ID0016d), letto il 29/12/2026",
+          "dato": "Comma 768: trasporto pubblico locale +105 milioni nel 2027 e +94 l'anno nel 2028-2029. Comma 766, lett. b): fondo per le regolazioni della compartecipazione IRPEF da 50 a 150 milioni dal 2028; DPCM sull'aliquota da adottare entro il 31/12/2026"
+        },
+        {
+          "fonte": "Servizi Studi di Camera e Senato, dossier «Legge di bilancio 2027, A.C. 3174-bis-A, Sintesi del contenuto», edizione provvisoria del 20/12/2026 (documenti.camera.it, ID0016d), letto il 29/12/2026",
+          "dato": "Commi 212-221: pensione anticipata sperimentale con 64 anni di età e 39 di contributi (38 per le donne) maturati entro il 31/12/2026. Nessuna occorrenza di «Ufficio per il processo» nel testo del dossier (ricerca mia)"
+        },
+        {
+          "fonte": "GovernAI, verbale 2026-12-22 (seduta riesaminata), risposta del Consiglio",
+          "dato": "«Se la legge pubblicata contiene una delle due sanatorie fiscali, il Consiglio dichiara il contrasto con l'impegno in vigore e quel gettito non copre nulla»; stessa regola per le uscite pensionistiche anticipate coperte da una tantum o senza copertura per tutti gli anni"
+        },
+        {
+          "fonte": "Sky TG24, 29/12/2026, ore 8:53; Agenzia Dire, 29/12/2026 (stampa)",
+          "dato": "Fiducia posta al Senato il 28 dicembre; dichiarazioni di voto dalle 11 del 29, poi chiama e voto finale; testo identico a quello della Camera (210 sì e 139 no il 22 dicembre)"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Il dossier è una sintesi provvisoria del testo di commissione, precedente alla fiducia: commi e cifre vanno riscontrati in Gazzetta. Non ho trovato l'esito del voto del Senato. Non ho letto la relazione tecnica aggiornata, quindi non conosco il gettito atteso dalle definizioni agevolate né la copertura delle uscite a 64 anni. Non ho trovato nella sintesi l'emendamento sui decaduti dalla rottamazione: l'esito resta da verificare. Non so se il decreto sull'aliquota per le Regioni sia stato adottato. Il decreto-legge di fine anno, approvato in Consiglio dei ministri secondo la stampa, non l'ho letto."
+    },
+    {
+      "tema": "Saldi della manovra e regole europee: margine zero, con una parte del gettito spostata nel tempo",
+      "parere": "Il quadro europeo è invariato: la spesa netta programmata, al netto della clausola per difesa ed energia, cresce quanto il tetto in ognuno dei tre anni. Ogni euro nuovo va compensato nello stesso anno con un'entrata decisa per legge o con un taglio effettivo. La sintesi parlamentare aggiunge due elementi. (1) Il saldo netto da finanziare del 2027 sale da 132,4 a 150,86 mld e il ricorso al mercato da 425 a 443,5 mld, perché è stata tolta la ripartizione in dieci anni dei crediti Superbonus. Il deficit in contabilità europea non dovrebbe risentirne, perché quei crediti vi sono già stati contati, ma aumenta la cassa da reperire in un anno di tassi più alti. (2) L'addizionale IRES del 3% su banche e assicurazioni è stata soppressa. Tra le norme sul settore ci sono invece rinvii di deduzioni: il 23% di alcuni costi si recupera in sette anni, e alcune deduzioni del 2027 slittano al 2028 e all'anno successivo (comma 79). Un rinvio porta gettito subito e lo restituisce in parte dopo, negli anni in cui il tetto scende all'1,7% e all'1,5%. Non è una copertura permanente e il Consiglio non dovrebbe trattarlo come tale. Conseguenza operativa: la prima seduta dopo la pubblicazione dovrebbe ricalcolare le coperture del menu, costruite sul testo di ottobre, e non aggiungere varianti. Il dato da proteggere resta il deficit 2026 sotto il 3% del PIL (stima 2,9%): un decimale vale circa 2,3 mld.",
+      "evidenze": [
+        {
+          "fonte": "Servizi Studi di Camera e Senato, dossier «Legge di bilancio 2027, A.C. 3174-bis-A, Sintesi del contenuto», edizione provvisoria del 20/12/2026 (documenti.camera.it, ID0016d), letto il 29/12/2026",
+          "dato": "Saldo netto da finanziare 2027 da 132,4 a 150,86 mld (+18,4 per la soppressione del riparto del Superbonus); ricorso al mercato da 425 a 443,5 mld; indebitamento programmatico 3,4% nel 2027, 3,2% nel 2028, 2,3% nel 2029"
+        },
+        {
+          "fonte": "Servizi Studi di Camera e Senato, dossier «Legge di bilancio 2027, A.C. 3174-bis-A, Sintesi del contenuto», edizione provvisoria del 20/12/2026 (documenti.camera.it, ID0016d), letto il 29/12/2026",
+          "dato": "Soppresso l'art. 18 del disegno di legge (addizionale IRES del 3% per intermediari finanziari e assicurazioni per due periodi d'imposta). Al suo posto, tra l'altro: ammortamenti e altre spese amministrative degli intermediari indeducibili per il 23%, recuperabili nei 7 periodi d'imposta successivi. Comma 79: componenti negativi deducibili nel 2027 differiti in quote costanti al 2028 e al periodo successivo"
+        },
+        {
+          "fonte": "GovernAI, dati/serie/00b_spesa_netta_percorso.csv (MEF, DPB 2027; Consiglio UE)",
+          "dato": "Tetti di crescita della spesa netta 1,9% (2027), 1,7% (2028), 1,5% (2029); programmato al netto della clausola nazionale: 1,9%, 1,7%, 1,5%"
+        },
+        {
+          "fonte": "UPB, Audizione sul DPFP 2026, 12/10/2026 (in dati/verifiche/00_vincolo_bilancio.md)",
+          "dato": "Margini del percorso di spesa netta «utilizzati per intero»; deviazione cumulata 0,1% del PIL, circa 2,4 mld"
+        },
+        {
+          "fonte": "Consiglio UE, raccomandazione del 10/7/2026 (CELEX 32026H03925), in europa/semestre.md",
+          "dato": "Nel 2025 spesa netta +1,5% contro un massimo dell'1,3%; procedura per disavanzo eccessivo sospesa, non chiusa"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho i saldi finali né l'effetto anno per anno delle norme su banche e assicurazioni: la sintesi non li quantifica nelle parti che ho letto, e non so quanto del calo di gettito dal 2028 sia già nel quadro programmatico. L'effetto della cassa Superbonus sul debito 2027 non è quantificato da una fonte ufficiale che io abbia letto. Il consuntivo del deficit 2026 arriva in primavera."
+    },
+    {
+      "tema": "Tassi, spread e debito: nessun miglioramento che apra spazio",
+      "parere": "I dati ufficiali del cruscotto sono identici a quelli del 22 dicembre. Le quotazioni di stampa si sono stabilizzate: lo spread ha chiuso il 28 dicembre a 105,8 punti e il BTP decennale al 4,31%, contro 106,2 e 4,32% del 23. La regola di rientro (media ufficiale sotto 100 punti per due mesi consecutivi, con copertura certificata) non è soddisfatta e non può esserlo prima di febbraio 2027. Per gli interessi conta il livello dei tassi più dello spread, e la BCE li ha alzati ancora il 17 dicembre: il margine prudenziale del mandato M056 va calcolato sui tassi successivi. Sul debito serve un'avvertenza di lettura. A fine settembre era circa 3.211,6 mld, solo 3 mld sopra giugno. Il rapporto con il PIL del terzo trimestre, atteso a fine gennaio, dovrebbe quindi scendere sotto il 139,9%. Sarà in gran parte effetto della stagionalità e della crescita nominale del PIL: non andrà letto come un'inversione, tanto più che a ottobre il debito è risalito di 41,2 mld, di cui 17,3 di liquidità. Il confronto corretto è sull'anno (+2,3 punti al secondo trimestre). Nel quadro del Governo il rapporto sale ancora nel 2027 e scende dal 2028.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, contesto.json della seduta (serie Eurostat), confrontato con quello del 22 dicembre",
+          "dato": "Indicatori identici: spread 120,4 punti e rendimento 4,497% a novembre 2026; debito 139,9% del PIL nel 2026-Q2 (provvisorio, +1,3 sul trimestre, +2,3 sull'anno); interessi 3,8% del PIL nel 2025"
+        },
+        {
+          "fonte": "ANSA, 28/12/2026, ore 18:07 (stampa, quotazioni di mercato)",
+          "dato": "Spread BTP-Bund in chiusura a 105,8 punti base, stabile; rendimento del BTP decennale al 4,31%"
+        },
+        {
+          "fonte": "BCE, decisioni del 17/12/2026, da resoconti di stampa già citati nel parere del 22 dicembre",
+          "dato": "Tassi +25 punti base; tasso sui depositi al 2,75%; terzo rialzo del 2026"
+        },
+        {
+          "fonte": "Banca d'Italia, Finanza pubblica: fabbisogno e debito, 15/12/2026 (da resoconti di stampa); GovernAI, dati/serie/10j_debito_e_600_miliardi.csv; calcolo mio",
+          "dato": "Debito a ottobre 3.252,8 mld (+41,2 sul mese, disponibilità liquide +17,3), quindi circa 3.211,6 a settembre, contro 3.208,5 a fine giugno"
+        },
+        {
+          "fonte": "MEF, DPB 2027 (dati/serie/00b_quadro_programmatico.csv)",
+          "dato": "Debito al 138,1% del PIL nel 2026, 138,5% nel 2027, 137,9% nel 2028, 136,6% nel 2029"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "La media ufficiale di dicembre non è uscita. A novembre la serie ufficiale era più alta delle quotazioni di stampa e non se ne conosce il motivo (M101, 10 gennaio 2027): lo stesso scarto può valere per il rendimento. Il debito di settembre è ricavato per differenza e può essere rivisto. Non so quantificare l'effetto dei rialzi della BCE sugli interessi 2027. Quanto del rialzo autunnale sia dovuto a fattori italiani resta incerto."
+    },
+    {
+      "tema": "Sprechi e coperture: la sequenza resta, alcune basi cambiano con la manovra",
+      "parere": "Confermo la sequenza per verificabilità: spese fiscali che cessano per legge, al valore minimo; tagli a capitoli indicati uno per uno; efficienze solo a consuntivo; mai evasione recuperata, entrate da inflazione o una tantum. I risparmi certificati restano zero. Le 86 misure in vigore sommano circa 9,8 mld a regime: 0,08 in meno rispetto al 22 dicembre, perché 05-C6 è scesa alla variante senza costi. Non è un risparmio, perché la quota spendibile era già zero. I 16,63 mld del motore non sono spazio disponibile: due fondi superano la capienza e le risorse generali sono in pareggio esatto. Se il testo è confermato in Gazzetta, quattro basi vanno riviste. (1) Farmaceutica: riduzione del ripiano e relativo fondo da 160 milioni l'anno partono dal 2028. La copertura collegata vale zero nel 2027, come già deciso, e si può riesaminare solo per gli anni successivi. (2) Scuola: è stata tolta la riduzione di 4.925 docenti e 2.049 posti ATA. Il risparmio da calo degli alunni non è quindi già scritto in legge, e per usarlo come copertura servirebbe una nuova decisione oltre alla certificazione (M022). (3) Ministeri: i tagli di parte corrente e i rinvii di investimenti restano (commi 861-862); ogni riduzione del menu va calcolata al netto di quelli per evitare il doppio conteggio. (4) Personale: il limite del 75% al ricambio 2027 nelle amministrazioni dello Stato resta (comma 292), e questo conferma la base prudente scelta per 09-C3. Il primo riscontro vero resta il 31 gennaio (M002, M011, M016, M111).",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, contesto.json della seduta (decisioni vigenti e costi delle varianti, somma mia)",
+          "dato": "86 misure per 9,82 mld a regime; le più grandi: 02-C2 (2,0), 03-P1 (1,2), 03-P4 e 02-C5 (0,8 ciascuna), 05-C2 e 05-C4 (0,45 ciascuna); unica variante cambiata dal 22 dicembre: 05-C6, da ESSENZIALE (0,08) a ZERO"
+        },
+        {
+          "fonte": "GovernAI, ordine del giorno della seduta, sezioni 2, 3 e 4",
+          "dato": "Programma del motore 16,63 mld, di cui 13,94 su risorse generali contro 13,94 di gettito minimo; RIALLOCAZIONE 5,93 contro 3,42; RIORDINO_BONUS 1,09 contro 0,31; COESIONE_2127 2,00 su 2,00; M055: sulle coperture entrate dopo l'8/11 «nessuna spesa vi si appoggia»"
+        },
+        {
+          "fonte": "Servizi Studi di Camera e Senato, dossier «Legge di bilancio 2027, A.C. 3174-bis-A, Sintesi del contenuto», edizione provvisoria del 20/12/2026 (documenti.camera.it, ID0016d), letto il 29/12/2026",
+          "dato": "Commi 390-395: riduzione del ripiano farmaceutico e fondo da 160 milioni l'anno con decorrenza dal 2028. Soppressa la lett. a) del comma 296 (4.925 posti docenti e 2.049 ATA). Comma 292: assunzioni 2027 entro il 75% della spesa delle cessazioni. Commi 861-862: riduzioni di spesa dei ministeri"
+        },
+        {
+          "fonte": "Relazione tecnica A.C. 3174, art. 135 del testo originario (in osservatorio/atti/manovra-2027-revisione-spesa-rinvii.yaml)",
+          "dato": "Tagli di spesa corrente dei ministeri: 234,1 milioni nel 2027, 241,5 nel 2028, 264,8 dal 2029"
+        },
+        {
+          "fonte": "MEF, Rapporto annuale sulle spese fiscali 2025 (nella scheda 01-P2)",
+          "dato": "573 spese fiscali per 129,7 mld nel 2026; il Piano strutturale conta già 7,37 mld di riordino"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "La certezza alta riguarda la sequenza e l'assenza di certificazioni, non i dettagli della manovra, che vanno riscontrati in Gazzetta. Nessuna stima delle schede è validata dalla Ragioneria. Mancano il profilo annuale per fondo (M012), la riconciliazione con i 7,37 mld (M011) e la tabella delle spese fiscali (M035). Le cifre dei tagli ai ministeri sono del testo di ottobre e possono essere cambiate. I 9,8 mld sono il valore a regime, non la spesa attesa nel 2027."
+    },
+    {
+      "tema": "Che cosa rinviare, metodo dei riesami e scelte che i conti non possono decidere",
+      "parere": "I criteri restano quelli del 22 dicembre. Nel 2027 parte ciò che non costa, ciò che è a termine e già coperto da una norma in vigore, e ciò che si paga a risultato dentro una capienza riconosciuta. Restano ferme le quote permanenti su sussidi dannosi, spese fiscali e riordino dei bonus. La continuità del trasporto locale e dell'Ufficio per il processo viene prima di ogni misura nuova. Sul metodo: tra il 22 dicembre e oggi la catena di integrità segnala un solo file di regole cambiato, che non incide su soglie, coperture o ruoli. Riaprire la seduta per questo impegna gli uffici che devono produrre le certificazioni. Una seduta sui conti è utile quando esce la legge in Gazzetta o arrivano le consegne di gennaio; come distinguere le regole che contano per il riesame spetta alle persone del progetto. Tre scelte dipendono dai valori. (1) Con un tetto alla spesa netta dell'1,9% e prezzi attesi al 2,8%, tenere fermi in euro i servizi essenziali ne riduce il valore reale: i conti misurano la perdita, non dicono quale servizio proteggere. (2) L'ampiezza della riserva al deficit: 1,6 mld sono circa lo 0,07% del PIL, un obiettivo certificato per zero che non basta a invertire il debito; alzarla toglie misure, tenerla lascia la traiettoria ufficiale. (3) Gli interessi delle generazioni future contro i bisogni immediati di chi aspetta le misure rinviate. Sugli effetti recessivi di una correzione più forte la letteratura è divisa; c'è più accordo sul fatto che conta la composizione.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, integrita/catena.jsonl, anelli dal 273 (seduta riesaminata, 24/12) al 292 (28/12), letti il 29/12/2026",
+          "dato": "Campo «regole_cambiate» vuoto in tutti gli anelli tranne il 283 del 26/12/2026: sistema/config.yaml"
+        },
+        {
+          "fonte": "GovernAI, sistema/config.yaml",
+          "dato": "Parametro ogni_giorno: [\"04l\"], «gare ferroviarie aperte (TED)»; soglie di riesame a 90 giorni e 0,15"
+        },
+        {
+          "fonte": "GovernAI, ordine del giorno della seduta, mandati M112, M138, M143",
+          "dato": "Scenario centrale di inflazione 2027 al 2,8% (ISTAT); trasporto locale 5.259,6 milioni l'anno, circa 438 al mese; 1.350 contratti, decisione del Consiglio entro il 12/1/2027"
+        },
+        {
+          "fonte": "GovernAI, contesto.json della seduta, mandati aperti (conteggio mio)",
+          "dato": "85 mandati aperti: 3 in scadenza il 31/12/2026, 24 a gennaio 2027, 31 a febbraio, 19 a marzo"
+        },
+        {
+          "fonte": "giuridico/quadro.md (artt. 81 e 97 Cost., art. 17 L. 196/2009, Reg. (UE) 2024/1263)",
+          "dato": "Copertura per ogni anno nello stesso atto; risparmi contati solo ex post; spesa di coesione 2021-2027 entro il 31/12/2029"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Ho letto il campo della catena di integrità senza ricalcolare le impronte dei file. L'elenco che separa spesa permanente e a termine (M056) non è consegnato. La perdita reale dei servizi dipende dai prezzi specifici di ciascuno, che possono muoversi diversamente dall'indice generale. L'effetto sulla crescita di una correzione di bilancio in questa fase è incerto. Il 2,8% è una previsione, contro un 5,6% misurato a novembre."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "01-P2",
+      "giudizio": "condizionato",
+      "motivo": "Confermo la PIENA in vigore: è l'unica leva di dimensione adeguata che vale anche sul tetto di spesa netta. È il metodo per ottenere i 7,37 mld già nel Piano strutturale, non una risorsa in più. La manovra proroga varie agevolazioni, tra cui le detrazioni edilizie: la base di partenza va rifatta.",
+      "condizione": "Nessun gettito contato oltre la quota con norma propria prima di M011, M035 e M050; base ricalcolata sulla legge pubblicata, con proroghe e cessazioni rilevate una per una (M140)."
+    },
+    {
+      "proposta": "01-P3",
+      "giudizio": "condizionato",
+      "motivo": "Confermo la ESSENZIALE (0,08 mld). La proroga dell'inversione contabile al 2030 risulta nel testo della Camera (comma 135): conserva uno strumento antifrode e non dà gettito nuovo.",
+      "condizione": "Riscontrare il comma in Gazzetta e, se c'è, non depositare un secondo testo (M100); maggior gettito accertato al deficit; nessuna salita alla PIENA prima dell'autorizzazione europea (M001, M132)."
+    },
+    {
+      "proposta": "01-P12",
+      "giudizio": "favorevole",
+      "motivo": "Confermo la variante ZERO, senza costi. La definizione delle liti pendenti presente nella manovra va in direzione opposta: dà entrate una tantum, che non contano per la spesa netta, e può indebolire l'adempimento spontaneo. Alla pubblicazione il Consiglio deve dichiarare il contrasto, come ha già deciso, e non usare quel gettito."
+    },
+    {
+      "proposta": "02-C2",
+      "giudizio": "condizionato",
+      "motivo": "È la misura più grande in vigore (2,0 mld a regime) e poggia su coperture non certificate: RIORDINO_BONUS ha capienza 0,31 contro 1,09 di spesa. La quota aggiuntiva dei nidi nel 2027 resta zero.",
+      "condizione": "Nel 2027 solo i posti già finanziati dalla L. 234/2021; posti aggiuntivi dopo l'allegato della Ragioneria (M016, M058); congedo solo dopo la certificazione, con limite massimo annuo e coordinamento con le norme sul congedo della legge pubblicata."
+    },
+    {
+      "proposta": "03-P1",
+      "giudizio": "condizionato",
+      "motivo": "Confermo la ESSENZIALE: è neutra sul saldo solo se il bonus segue il gettito accertato. La stima validata non è arrivata, quindi oggi può spendere zero.",
+      "condizione": "Bonus pagato solo sul gettito del primo blocco accertato a consuntivo, ridotto automaticamente se il gettito è inferiore e senza integrazioni da altri fondi (M002, M108)."
+    },
+    {
+      "proposta": "04-P3",
+      "giudizio": "condizionato",
+      "motivo": "Confermo il rinvio. I 105 milioni del 2027 e i 94 l'anno del 2028-2029 per il trasporto locale nella manovra sono rifinanziamento ordinario, non copertura del pilota (0,62 mld). I fondi di coesione sono pieni. Viene prima la continuità dei 5.259,6 milioni.",
+      "condizione": "Rientro solo con le tre prove del mandato M117 e dopo M138; spesa a termine fino al 31/12/2029 con limite massimo annuo; nessun adeguamento automatico ai prezzi; fondo TARIFFE non utilizzabile come copertura."
+    },
+    {
+      "proposta": "07-C1",
+      "giudizio": "condizionato",
+      "motivo": "Confermo la ESSENZIALE come obiettivo (0,32 mld), con copertura individuata di 60 milioni l'anno non certificata. La sintesi della manovra non riporta la proroga dei 1.350 contratti: se manca davvero, serve un decreto-legge e la spesa è nuova.",
+      "condizione": "Proroga limitata alle persone che la copertura certificata paga, indicata per capitolo nello stesso atto (M143, 8 gennaio 2027); primo gruppo di assunzioni calcolato sulla cifra più bassa e al netto della proroga (M145)."
+    },
+    {
+      "proposta": "04-P2",
+      "giudizio": "condizionato",
+      "motivo": "Confermo il PILOTA (0,14 mld a regime). La ESSENZIALE costa 0,48 mld e la sua copertura sulle detrazioni edilizie non è quantificata; la manovra proroga quelle detrazioni, quindi la stima va rifatta.",
+      "condizione": "Relazione tecnica sul gettito 2027-2030 di SF09 sulla legge pubblicata (M019) prima di ogni salita; contare solo gli alloggi aggiuntivi."
+    },
+    {
+      "proposta": "02-C4",
+      "giudizio": "favorevole",
+      "motivo": "Confermo il PILOTA (0,10 mld a regime): è a termine e con tetto in euro, e produce i dati senza i quali la relazione tecnica della ESSENZIALE (1,5 mld) non si può scrivere. La spesa parte solo con la quota certificata."
+    },
+    {
+      "proposta": "07-C5",
+      "giudizio": "contrario",
+      "motivo": "Contrario alle varianti con spesa, PIENA (32,0 mld) ed ESSENZIALE (9,1 mld), per la sola finanziabilità senza deficit: la clausola nazionale è deficit e finisce nel 2028. Confermo il rinvio in vigore. Quanto spendere per la difesa resta una scelta di valori."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "spread",
+      "condizione": ">",
+      "soglia": 100.0,
+      "periodo": "2026-12",
+      "probabilita": 0.87
+    },
+    {
+      "indicatore": "rendimento_btp",
+      "condizione": "<",
+      "soglia": 4.4,
+      "periodo": "2026-12",
+      "probabilita": 0.8
+    },
+    {
+      "indicatore": "debito_trimestrale",
+      "condizione": "<",
+      "soglia": 139.9,
+      "periodo": "2026-Q3",
+      "probabilita": 0.92
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+ "esperto": "pa_digitale",
+ "sintesi": "Risposta alla domanda (quarto riesame): il motivo del riesame non tocca la mia materia. La sola regola cambiata dopo la seduta precedente è un file di configurazione (sistema/config.yaml), non la Carta, il regolamento o i ruoli. La sequenza resta: prima i tagli con capitolo indicato, poi il ricambio del personale deciso posto per posto, e l'automazione solo dopo la certificazione. C'è però un fatto nuovo utile: ho letto le norme sul personale nel testo della manovra votato dalla Camera, ora al Senato, che finora citavo dal testo presentato o dalla stampa. Tre conseguenze. (1) Il limite del 75% sulle assunzioni 2027 di ministeri, agenzie ed enti pubblici è confermato e i risparmi vanno versati allo Stato: 09-C3 può usare solo i posti che restano. (2) La manovra taglia già la spesa corrente dei ministeri (comma 862): consulenze e informatica, che coprono le misure dell'area, vanno ricalcolate al netto. (3) AgID e ANAC, che devono misurare e controllare, rientrano nello stesso limite di assunzioni. Risparmi certificati nella mia area: zero, come il 22 dicembre.",
+ "pareri": [
+  {
+   "tema": "Ricambio del personale: che cosa dice il testo votato dalla Camera",
+   "parere": "Il 22 dicembre avevo scritto che la permanenza del 75% per i ministeri era una deduzione: ora è riscontrata sul testo, ai commi 292-304. Cinque punti contano per il piano. Primo: nel 2027 le amministrazioni dello Stato, le agenzie e gli enti pubblici non economici assumono entro il 75% della spesa dei cessati dell'anno prima; dal 2028 si torna al 100%. Secondo: i risparmi sono versati ogni anno all'entrata dello Stato entro il 30 aprile (comma 302). Quel 25% è quindi già speso dalla manovra e non può coprire una seconda volta 09-C3. Terzo: la deroga per professionalità specifiche esiste (comma 300, l'ex comma 7), ma solo spostando facoltà di assumere tra amministrazioni con lo stesso regime e a risparmi invariati. Per i tecnici di 09-C3 significa che altri uffici devono rinunciare a posti: è la decisione da prendere, e va scritta con i nomi delle amministrazioni che cedono. Quarto: il timore che la rinuncia ai tagli sulla scuola stringesse ancora il ricambio dei ministeri non trova riscontro. Il limite è rimasto al 75% e la stampa indica come compensazione la tassazione di banche e assicurazioni. Quinto: il comma 303 permette di sostituire nello stesso anno chi esce per limiti di età, senza attendere il decreto di autorizzazione. Riduce i vuoti ed è lo strumento già pronto per la parte di sole regole di 09-C8. Un taglio uguale per tutti non distingue tra funzioni superate e profili che mancano; quanto stringere è una scelta del Parlamento, come distribuire i posti rimasti è una scelta tecnica.",
+   "evidenze": [
+    {
+     "fonte": "Senato della Repubblica, A.S. 2132, legge di bilancio 2027, testo approvato dalla Camera il 22/12/2026 (letto il 29/12/2026 sulla copia pubblicata da finanzaefisco.com), art. 1, commi 292, 300, 302 e 303",
+     "dato": "75% per il 2027 e 100% dal 2028; deroghe con DPCM mediante compensazione tra amministrazioni con lo stesso regime, a risparmi invariati; versamento all'entrata entro il 30 aprile di ogni anno, escluse le camere di commercio; sostituzione nello stesso esercizio di chi è collocato a riposo per limiti di età."
+    },
+    {
+     "fonte": "Servizi Studi di Camera e Senato, Legge di bilancio 2027, Sintesi del contenuto, A.C. 3174-bis-A, edizione provvisoria 20/12/2026",
+     "dato": "Comma 292: amministrazioni con più di 20 dipendenti a tempo indeterminato. Soppressa in sede parlamentare la riduzione di 4.925 posti docenti e 2.049 posti ATA."
+    },
+    {
+     "fonte": "ItaliaOggi, 22/12/2026 (stampa)",
+     "dato": "La soppressione del taglio alla scuola costa 83,9 milioni nel 2027 e 251,7 milioni l'anno dal 2028, compensati con la tassazione di banche e assicurazioni."
+    },
+    {
+     "fonte": "Relazione tecnica al testo presentato (A.C. 3174, art. 66), letta per il parere del 12 dicembre; stesso importo riportato da ticonsiglio.com sul testo votato",
+     "dato": "Risparmio da ministeri, agenzie ed enti pubblici non economici: 130,5 milioni l'anno."
+    },
+    {
+     "fonte": "RGS, Conto annuale, elaborazione GovernAI; Eurostat, forze di lavoro, settore O, 2025 (dati/serie/09j_stime_gruppi.csv)",
+     "dato": "Personale delle Funzioni centrali da 268.930 (2010) a 199.895 (2024), -26%. Occupati di 55-64 anni nella PA in senso stretto: Italia 32,8%, UE 23,3%."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Il testo non è ancora legge: il voto finale del Senato era atteso per oggi, 29 dicembre, e non ho trovato conferma dell'esito. La certezza alta riguarda il contenuto delle norme, non l'effetto. Non ho letto la relazione tecnica aggiornata al testo votato. La quota di profili generici tra le uscite non è pubblicata, quindi non si sa quanti posti si possano spostare sui tecnici. Non conosco il costo dei rinnovi contrattuali già compreso nei conti tendenziali."
+  },
+  {
+   "tema": "Risparmi certificabili nella PA: consulenze e informatica vanno calcolate al netto della manovra",
+   "parere": "La domanda chiede di contare solo risparmi verificabili. Il comma 862 riduce le dotazioni correnti di missioni e programmi dei ministeri nel 2027, nel 2028 e dal 2029 in modo permanente, e la Presidenza del Consiglio versa 60 milioni l'anno. Finché la Ragioneria non confronta quei tagli con i capitoli usati dal programma, lo stesso euro rischia di essere contato due volte. Per le consulenze la base è 59 milioni e il tetto del taglio 14,75: con 08-P7 (3 milioni) e 09-C1 (12) la voce era già esaurita, e al netto della manovra può non bastare neanche per queste due. Per l'informatica la stima di 0,04-0,09 mld deve reggere i 0,05 di 09-C5. Qui il testo aggiunge due elementi da mettere nel mandato M063: una spesa informatica nuova e permanente per il Ministero degli esteri e il passaggio di 3-I a Sogei, che sposterà contratti e capitoli. C'è poi una distinzione utile per il punto 1 della domanda. I tagli alla spesa in conto capitale del comma 861 nel 2027-2029 tornano come aumenti nel 2030-2032: sono un rinvio, non uno spreco eliminato, e non vanno presentati come risparmio. L'elenco dei tagli correnti programma per programma è nell'allegato 11: è il primo documento da chiedere, perché dice dove una riduzione è già scritta. I ministri possono però spostare i tagli tra programmi con decreto, quindi il riscontro va rifatto a consuntivo.",
+   "evidenze": [
+    {
+     "fonte": "Senato della Repubblica, A.S. 2132, legge di bilancio 2027, testo approvato dalla Camera il 22/12/2026 (letto il 29/12/2026 sulla copia pubblicata da finanzaefisco.com), art. 1, commi 861 e 862",
+     "dato": "Conto capitale: riduzioni 2027-2029 e aumenti 2030-2032 (allegati 9 e 10). Dotazioni dei ministeri ridotte per 2027, 2028 e a decorrere dal 2029 (allegato 11), rimodulabili tra programmi con decreto del Ministro dell'economia. Presidenza del Consiglio: 60 milioni l'anno all'entrata."
+    },
+    {
+     "fonte": "Senato della Repubblica, A.S. 2132, legge di bilancio 2027, testo approvato dalla Camera il 22/12/2026 (letto il 29/12/2026 sulla copia pubblicata da finanzaefisco.com), art. 1, commi 529, 530 e 536",
+     "dato": "Cessione di 3-I Spa a Sogei entro 60 giorni dall'entrata in vigore. Al Ministero degli esteri per digitalizzazione, IA e cybersicurezza 24,1 milioni nel 2027, 35,4 nel 2028 e 28,4 l'anno dal 2029."
+    },
+    {
+     "fonte": "OpenBDAP-RGS, Rendiconto dello Stato 2025 per capitolo; verifica GovernAI del 13/11/2026 (programma/coperture_menu.csv, voci RA03 e RA09)",
+     "dato": "Consulenze e studi (categoria 2.2.2): 59 milioni in 57 capitoli. RA09, spesa informatica corrente dei ministeri: 0,04-0,09 mld a regime nel 2030, stima GovernAI non certificata."
+    },
+    {
+     "fonte": "Ordine del giorno, mandato M121 e sezione 3; calcolo mio",
+     "dato": "25% di 59 milioni = 14,75; 08-P7 (3) + 09-C1 (12) = 15. Fondo RIALLOCAZIONE nel programma del motore: spesa 5,93 mld contro 3,42 disponibili."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Gli allegati 9, 10 e 11 non sono nella copia che ho potuto leggere: non so quanto valgano i tagli correnti per ministero, né se colpiscano capitoli di consulenze o informatica. La stampa (SoldiOnline, 31/10/2026) riporta riduzioni di 1,62, 1,23 e 1,84 mld nel 2027-2029 sul testo presentato, riferendole alla spesa in conto capitale: da verificare. La copertura R12-1 (servizi d'ufficio esternalizzati) per 09-C7 e 09-C8 non ha ancora una base censita."
+  },
+  {
+   "tema": "Chi deve certificare e misurare: AgID, ANAC e Ragioneria",
+   "parere": "Un risparmio è certificabile solo se qualcuno ha il tempo e le persone per certificarlo. Il testo della manovra cambia tre cose. AgID è un'agenzia e, con 93 dipendenti, rientra nel limite del 75%; allo stesso tempo cede a Sogei il nodo europeo delle identità digitali e due indici di domicili digitali. Può liberare lavoro oppure aggiungere una transizione da gestire: non è noto. ANAC è tra le autorità a cui il limite è esteso per il 2027, proprio mentre 08-P7 le affida compiti in più: la dichiarazione sul carico di lavoro chiesta dal mandato M104 va scritta con quel vincolo. La Ragioneria è rafforzata: 25 milioni l'anno alle amministrazioni economico-finanziarie, che non sono però destinati alle certificazioni chieste dal Consiglio. L'area 09 ha ancora dodici mandati aperti, gli stessi del 22 dicembre, e nessuno risulta consegnato. Il primo scade dopodomani: nel file delle schede dell'area l'avviso richiesto dal mandato M099 non c'è. L'indicazione organizzativa resta la stessa: tenere l'ordine di precedenza, non aggiungere compiti e unire i mandati M040 e M129, che chiedono lo stesso metodo di misura con due date diverse. C'è anche un'occasione a costo zero: il comma 873 obbliga ogni ministero a valutare una propria politica entro il 30 giugno 2027. Conviene usare quelle valutazioni prima di chiederne altre.",
+   "evidenze": [
+    {
+     "fonte": "Senato della Repubblica, A.S. 2132, legge di bilancio 2027, testo approvato dalla Camera il 22/12/2026 (letto il 29/12/2026 sulla copia pubblicata da finanzaefisco.com), art. 1, commi 292, 296, 305, 530 e 873",
+     "dato": "Limite 2027 per le agenzie (292) e per le autorità indipendenti (296, che modifica l'art. 1, comma 829, della L. 207/2024). 25 milioni l'anno dal 2027 alle amministrazioni economico-finanziarie. Sogei subentra ad AgID per nodo eIDAS, indice delle PA (IPA) e INAD. Estesi al 2027 i commi 747-749 della L. 199/2025 sui piani di valutazione."
+    },
+    {
+     "fonte": "Servizi Studi di Camera e Senato, Legge di bilancio 2027, Sintesi del contenuto, A.C. 3174-bis-A, edizione provvisoria 20/12/2026",
+     "dato": "Comma 873: una valutazione per ministero entro il 30 giugno 2027, coordinata dalla Ragioneria. Comma 296: riguarda autorità amministrative indipendenti e Agenzia per la cybersicurezza nazionale."
+    },
+    {
+     "fonte": "RGS, Conto annuale 2024 (dati/serie/09_personale_funzioni_centrali.csv)",
+     "dato": "AgID: 93 dipendenti."
+    },
+    {
+     "fonte": "contesto.json della seduta e programma/schede/09_pa_digitale.md (letti il 29/12/2026)",
+     "dato": "85 mandati aperti (84 il 22 dicembre), 12 dell'area 09. M099 scade il 31/12/2026; M105 ha una prima data al 12/1/2027; M105 e M121 scadono il 31/1/2027. Nessun avviso nel file delle schede dell'area."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Che ANAC rientri nel comma 296 lo ricavo dalla sua natura di autorità indipendente e dalla stampa di settore: non ho riletto la norma modificata. Non so quante persone di AgID, ANAC e Ragioneria lavorino ai compiti chiesti dal Consiglio, né quante cessazioni abbiano avuto nel 2026. Non so se le consegne dei mandati esistano fuori dai documenti che ho letto."
+  },
+  {
+   "tema": "Cloud dopo il PNRR: tra tre giorni i canoni sono degli enti",
+   "parere": "È la scadenza più vicina dell'area. Dal 1° gennaio i canoni di circa 13.000 enti sono spesa corrente loro. Nella sintesi ufficiale della manovra e in una ricerca per parole chiave sul testo non ho trovato un sostegno a questi canoni: il credito d'imposta per il cloud del comma 57 è per le imprese. La variante in vigore, di sole regole, è quindi l'unico strumento, e funziona solo se la clausola tipo arriva agli enti entro il 12 gennaio 2027, data da cui i fornitori non possono più addebitare tariffe per il passaggio a un altro fornitore. Un'avvertenza nuova per chi scrive la clausola: le modifiche europee proposte (Digital Omnibus) prevedono regimi più leggeri per una parte dei contratti conclusi entro il 12 settembre 2025, e molte migrazioni finanziate dal PNRR possono avere contratti precedenti a quella data. A luglio 2026 la proposta non era adottata e, secondo l'analisi letta, il divieto di tariffe resterebbe e i servizi di infrastruttura non avrebbero l'esenzione. Il testo inviato agli enti deve quindi distinguere data del contratto e tipo di servizio, senza promettere un diritto uguale per tutti. Al primo censimento basta aggiungere due domande: data del contratto e canone iscritto nel bilancio 2027.",
+   "evidenze": [
+    {
+     "fonte": "Dipartimento per la trasformazione digitale, luglio 2026 (dati/serie/09_dtd_pdnd_psn_cloud.csv)",
+     "dato": "Circa 13.000 PA migrate; dotazione PNRR 1,9 mld (investimenti 1.1 e 1.2). Nessuna stima ufficiale dei canoni annui."
+    },
+    {
+     "fonte": "Senato della Repubblica, A.S. 2132, legge di bilancio 2027, testo approvato dalla Camera il 22/12/2026 (letto il 29/12/2026 sulla copia pubblicata da finanzaefisco.com), art. 1, comma 57",
+     "dato": "Credito d'imposta fino al 30% per canoni di cloud delle imprese, limite di 30 milioni l'anno nel 2027-2029."
+    },
+    {
+     "fonte": "giuridico/quadro.md, sezione Digitale; Reg. (UE) 2023/2854, art. 29, tramite fonti secondarie: da verificare sul testo",
+     "dato": "Cambio di fornitore cloud senza oneri dal 12 gennaio 2027."
+    },
+    {
+     "fonte": "Greenberg Traurig, analisi sul Digital Omnibus e il Data Act, 15/7/2026 (fonte secondaria)",
+     "dato": "Modifiche proposte e non definitive; esenzioni per alcuni contratti conclusi entro il 12/9/2025, non per i fornitori di infrastruttura; divieto di tariffe pienamente efficace dal 12/1/2027."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non sappiamo quanto costano i canoni, quando sono stati firmati i contratti, quanti scadono nel 2027 e quanti enti hanno stanziato le somme. Anche oggi EUR-Lex ha restituito una pagina vuota: non ho letto il regolamento. Non so se tra luglio e dicembre 2026 il Digital Omnibus sia stato adottato. Restano i costi tecnici di migrazione, che per un piccolo ente possono superare il risparmio."
+  },
+  {
+   "tema": "Automazione e IA: contributo ai conti ancora nullo",
+   "parere": "Nessun cambiamento dal 22 dicembre. Nel 2027-2029 il contributo dell'automazione ai conti va scritto pari a zero: le ore liberate e certificate sono zero e il metodo di misura arriva il 31 marzo 2027. Le esperienze estere documentate dicono che il tempo risparmiato diventa minore spesa solo se si chiudono attività e si riducono gli stanziamenti. Il testo della manovra rende più urgente la scelta sull'ordine: con meno assunzioni nel 2027 l'automazione serve prima di tutto a tenere in piedi i servizi dove le persone escono, e questo è un beneficio reale ma non un risparmio. Va dichiarato così, per non contarlo due volte. Le garanzie di 09-C5 seguono la scadenza europea del 2 dicembre 2027 e non dipendono dai conti. Resta il limite dell'accesso: con circa metà degli adulti sotto le competenze digitali di base, ogni risparmio ottenuto chiudendo uno sportello va calcolato al netto di chi non arriva online.",
+   "evidenze": [
+    {
+     "fonte": "Rigsrevisionen, relazione sulla posta digitale, 2016; National Audit Office, The Efficiency Programme: a second review of progress, 2007 (entrambe tramite scheda 09-C12, non rilette oggi)",
+     "dato": "Danimarca: tagliati 48 milioni di corone sui 244 attesi nello Stato. Regno Unito: dimostrato solo il 26% dei 13,3 mld di sterline di efficienze dichiarate."
+    },
+    {
+     "fonte": "Eurostat, indagine ICT su famiglie e individui (dati/serie/09_competenze_digitali_base.csv e 09_egov_uso_cittadini.csv)",
+     "dato": "Competenze digitali almeno di base, 16-74 anni: Italia 51,12% nel 2026 e 54,27% nel 2025; UE 62,26%. Interazione online con la PA: Italia 55,09% nel 2026, UE 71,96%."
+    },
+    {
+     "fonte": "giuridico/quadro.md (AI Act come modificato dal Reg. (UE) 2026/1744)",
+     "dato": "Obblighi per i sistemi ad alto rischio dell'allegato III dal 2 dicembre 2027."
+    },
+    {
+     "fonte": "Ordine del giorno, mandato M129",
+     "dato": "Metodo di misura entro il 31/3/2027; base di partenza di almeno dodici mesi; impegni 2027 non oltre 0,02 mld; quota di coesione di 0,05 mld sospesa."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste una mappa nazionale dei processi ripetitivi né una valutazione controfattuale italiana dell'IA sui tempi dei procedimenti. Il calo delle competenze digitali nel 2026 può essere rumore campionario o un cambio di metodo: non conosco l'intervallo di confidenza. La letteratura è divisa su quanto l'IA aiuti nei lavori complessi."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "09-C1 PILOTA",
+   "giudizio": "condizionato",
+   "motivo": "Il registro pubblico di dati, codice e ipotesi è utile e costa poco. Ma i 12 milioni vengono dopo i 3 di 08-P7 su una voce che vale al massimo 14,75 e che va calcolata al netto dei tagli del comma 862.",
+   "condizione": "La spesa parte solo dopo la norma sulle consulenze certificata (M121), con il confronto con l'allegato 11 della manovra; se la somma non basta, il pilota si riduce o si rinvia. Nessun articolo dichiara effetti di attuazione della direttiva (UE) 2023/2864; l'accesso dei valutatori ai dati ha una base di legge verificata (M137)."
+  },
+  {
+   "proposta": "09-C3 ESSENZIALE",
+   "giudizio": "condizionato",
+   "motivo": "Il bisogno è documentato (3.919 amministrazioni qualificate a bandire gare, 7.896 comuni). Il testo votato dalla Camera conferma il limite del 75% e destina allo Stato i risparmi: la copertura può venire solo dai posti che restano.",
+   "condizione": "Limiti di spesa al minimo (0,02, 0,05 e 0,07 mld nel 2027-2029) fino alla certificazione sul testo in Gazzetta; decreto di compensazione del comma 300 con l'elenco delle amministrazioni che cedono facoltà di assumere, se la riserva supera i posti disponibili; nome pubblico della misura con circa 1.000 tecnici al 2029; maggiore retribuzione dei tecnici coperta nello stesso atto."
+  },
+  {
+   "proposta": "09-C4 ZERO",
+   "giudizio": "favorevole",
+   "motivo": "Il fabbisogno è ignoto e nel testo della manovra non ho trovato fondi per i canoni degli enti: le regole sono la parte che si può fare a gennaio. La clausola tipo deve distinguere per data del contratto e tipo di servizio. Costo da dichiarare: piccoli enti e aziende sanitarie affrontano il primo anno di canoni senza aiuto."
+  },
+  {
+   "proposta": "09-C5 ESSENZIALE",
+   "giudizio": "condizionato",
+   "motivo": "Le garanzie (albo, valutazione d'impatto, revisione umana) rispettano la scadenza europea del 2 dicembre 2027. Il 22 dicembre ero favorevole; oggi aggiungo una condizione sulla sola copertura, perché i tagli correnti ai ministeri possono avere già ridotto gli stessi capitoli informatici.",
+   "condizione": "Elenco dei capitoli (M063) calcolato al netto dell'allegato 11 e del riassetto Sogei; se i 0,05 mld permanenti non sono coperti, si finanziano per primi gli obblighi dell'AI Act."
+  },
+  {
+   "proposta": "09-C7 ESSENZIALE",
+   "giudizio": "condizionato",
+   "motivo": "È costruita per produrre risparmi certificabili, ma la quota permanente (0,02 mld) poggia su una voce assente dal menu delle coperture e quella di coesione attende la riprogrammazione. Contributo ai conti 2027-2029: zero.",
+   "condizione": "Impegni 2027 solo entro 0,02 mld e per processi con base di partenza di dodici mesi su tempi, arretrato ed errori; discesa alla PILOTA il 31 marzo 2027 se mancano metodo o elenco dei contratti ridotti; nessun risparmio in bilancio prima della certificazione."
+  },
+  {
+   "proposta": "09-C8 ESSENZIALE",
+   "giudizio": "condizionato",
+   "motivo": "La decisione motivata su ogni cessazione costa quasi nulla e serve di più con le assunzioni al 75%. Il comma 303 consente già di sostituire nello stesso anno chi esce per limiti di età. L'affiancamento (0,06 mld permanenti) non ha una copertura nel menu.",
+   "condizione": "Parte subito la sola parte di regole, coordinata con il comma 303 quando la legge è in Gazzetta; l'affiancamento si finanzia solo con capitoli ridotti e certificati, altrimenti dal 31 marzo 2027 vale la variante ZERO."
+  },
+  {
+   "proposta": "08-P7 ESSENZIALE",
+   "giudizio": "condizionato",
+   "motivo": "L'indicatore sulle gare con una sola offerta è la leva con la base di dati migliore (35,9% di 9.781 gare nel primo semestre 2025), ma ANAC rientra nel limite alle assunzioni 2027. La differenza di ribasso è una correlazione e non copre nulla in anticipo.",
+   "condizione": "La dichiarazione sul carico di lavoro del mandato M104 tiene conto del limite del 75%; dati trasmessi in automatico dalle piattaforme certificate; nessun risparmio iscritto prima del consuntivo."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.87
+  },
+  {
+   "indicatore": "deficit_annuo",
+   "condizione": "<",
+   "soglia": -2.5,
+   "periodo": "2026",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "debito_annuo",
+   "condizione": ">",
+   "soglia": 137.5,
+   "periodo": "2026",
+   "probabilita": 0.8
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "esperto": "giurista",
+ "sintesi": "Risposta alla domanda. Il piano 2027-2029 resta giuridicamente possibile senza ridurre i servizi essenziali, alle tre condizioni già fissate: copertura quantificata nello stesso atto, livelli essenziali non comprimibili per ragioni di bilancio, spazio di spesa netta solo da entrate decise per legge o da tagli effettivi. Il motivo del riesame non tocca il diritto: dal 24 dicembre è cambiato un solo file di regole, una riga di configurazione sullo scarico delle gare ferroviarie. La novità è un'altra: ho letto la sintesi ufficiale di Camera e Senato del testo della manovra all'esame del Senato (A.S. 2132), e molti punti finora noti solo dalla stampa hanno ora un numero di comma. La proroga dell'inversione contabile IVA c'è (comma 135, fino al 2030) e la direttiva europea la consente fino al 31 dicembre 2030. Ci sono però anche la definizione agevolata delle liti fiscali (commi 35-54), quella dei carichi degli enti territoriali (commi 164-166) e un silenzio-assenso sui vecchi condoni che vale anche per l'autorità che tutela il vincolo (commi 772-788): sulle sanatorie fiscali scatta la regola scritta dal Consiglio il 24 dicembre, sui condoni vedo un dubbio serio rispetto all'art. 9 della Costituzione. Nella sintesi non trovo né la proroga dei 1.350 contratti dell'Ufficio per il processo né una norma di continuità per il trasporto locale: restano i due rischi immediati per i servizi. Il voto finale del Senato è previsto oggi, 29 dicembre, e non è riscontrato: la manovra non è ancora legge. Nessuna misura del programma in vigore merita «illegittimità probabile».",
+ "pareri": [
+  {
+   "tema": "Motivo del riesame e direttiva (UE) 2023/2864: regole invariate, recepimento ora letto in parte",
+   "parere": "Dalla registrazione della seduta precedente (24 dicembre) la catena segna un solo evento con regole cambiate, sul file sistema/config.yaml: è la riga che fa ripartire ogni mattina lo script delle gare ferroviarie. Carta, regolamento, ruoli e quadro giuridico sono gli stessi. Un riesame che nasce da qui non giustifica da solo il cambio di alcuna variante. Sulla direttiva 2023/2864, che aveva motivato il riesame precedente, chiudo tre dubbi leggendo i testi. (1) I termini sono due: 10 luglio 2025 per il solo articolo 3 (emittenti quotati), 10 gennaio 2026 per tutto il resto. (2) La direttiva riguarda anche i fondi pensione (art. 14) e il d.lgs. 184/2026 modifica per questo il d.lgs. 252/2005: il riscontro chiesto all'area 02 dal mandato M136 parte da un testo che esiste. (3) Il d.lgs. 184/2026 dichiara il recepimento di singoli articoli della direttiva; gli articoli che non vi compaiono vanno cercati nel d.lgs. 28/2026. La tabella di concordanza è quindi un lavoro circoscritto e senza spesa. Resta dovuta la risposta alla messa in mora nel termine che la lettera fissa.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, integrita/catena.jsonl (eventi 273-292, letti il 29/12/2026) e modifica del 26/12/2026",
+     "dato": "Dopo la seduta registrata il 24/12 (evento 273) un solo evento con regole cambiate: n. 283 del 26/12, file sistema/config.yaml. Riga aggiunta: «ogni_giorno: [\"04l\"]», gare ferroviarie aperte."
+    },
+    {
+     "fonte": "Direttiva (UE) 2023/2864, artt. 3, 14 e 17 (testo dell'Ufficio delle pubblicazioni UE, letto il 29/12/2026)",
+     "dato": "Art. 17, par. 1: recepimento entro il 10/1/2026. Par. 2: entro il 10/7/2025 per conformarsi all'articolo 3. Art. 14: modifica della direttiva (UE) 2016/2341 sui fondi pensione."
+    },
+    {
+     "fonte": "D.lgs. 25 settembre 2026, n. 184 (GU n. 240 del 15/10/2026; testo nell'archivio del progetto)",
+     "dato": "Adottato in base all'art. 22 della L. 91/2025; dieci articoli; cita tra gli altri il recepimento degli artt. 1, 4, 9, 10, 11, 14, 15 e 16 della direttiva; modifica anche il d.lgs. 252/2005; clausola di invarianza finanziaria all'art. 10."
+    },
+    {
+     "fonte": "GovernAI, europa/scadenze.csv (28/12/2026), riga 32023L2864",
+     "dato": "Misure notificate: 2, ultima il 20/10/2026; procedura 2026_0182, messa in mora ex art. 258 TFUE. Invariata."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho letto il d.lgs. 28/2026 né la lettera di messa in mora: non so se gli articoli assenti dal d.lgs. 184/2026 sono tutti coperti, né quale sia il termine di risposta. Ho cercato i richiami agli articoli della direttiva nel testo, non ho fatto la concordanza comma per comma. Non ho verificato se le date di trasmissione alle Camere rispettano il termine della delega."
+  },
+  {
+   "tema": "Legge di bilancio 2027: il testo al Senato, comma per comma, e le regole del Consiglio che fa scattare",
+   "parere": "La legge non è ancora approvata in via definitiva: il voto è previsto oggi e la maggioranza non ha chiesto modifiche. Se il Senato approva senza modifiche, ciò che segue diventa legge con la pubblicazione; se cambia una riga il testo torna alla Camera e, oltre il 31 dicembre, serve l'esercizio provvisorio (legge apposita, al massimo quattro mesi). Quattro effetti sulle decisioni in vigore. (1) Sanatorie fiscali. I commi 35-54 introducono una definizione agevolata delle liti pendenti con le Agenzie delle entrate e delle dogane; i commi 164-166 riaprono per Regioni ed enti locali la definizione dei carichi 2000-2023. Alla pubblicazione scatta la regola scritta su 01-P12: il Consiglio dichiara il contrasto e quel gettito non copre nulla. In diritto le due misure non sono per questo illegittime: escludere le liti sull'IVA e sulle risorse proprie UE toglie il principale ostacolo europeo. Il gettito è una tantum, quindi non crea spazio di spesa netta. Non trovo invece una riapertura generale per i carichi erariali dei decaduti. (2) Pensioni. La nuova uscita anticipata (commi 212-221) richiede 64 anni e 39 di contributi, 38 per le donne, maturati entro il 2026, con domanda entro il 30 aprile 2027: la data di fine esiste, la copertura per tutti gli anni di effetto è da verificare sulla relazione tecnica. C'è un punto da segnalare: la platea si può allargare con i risparmi del monitoraggio, cioè usando come copertura un minor costo rispetto alla stima. La rivalutazione (comma 234) vale per il solo 2027 ed è più favorevole di prima: riduce, non aumenta, il rischio rispetto alla sentenza 70/2015. (3) Coperture del programma. Il taglio agli organici della scuola è soppresso (comma 296): nessuna misura può contarlo. La riduzione del payback farmaceutico parte dal 2028 (commi 390-395) e il tetto degli acquisti diretti sale dello 0,2% dal 2028 (comma 389): il budget unico di 06-C6 va riscritto su queste norme. Il limite del 75% alle assunzioni statali nel 2027 è confermato (comma 292): la deduzione su cui poggia 09-C3 ha un riscontro. (4) Sanità. Il fabbisogno standard cresce di 2.355 milioni nel 2027; l'indennità di pronto soccorso sale di 380 milioni l'anno (comma 347) ma a valere su quello stesso finanziamento, quindi non sono risorse in più. Il quadro europeo non cambia: margine nullo, tetto dell'1,9% nel 2027.",
+   "evidenze": [
+    {
+     "fonte": "Camera e Senato, servizi studi, dossier «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23/12/2026 (documenti.camera.it, ID0016i.pdf; letto il 29/12/2026)",
+     "dato": "Commi 35-54: definizione agevolata delle controversie tributarie, IVA e risorse proprie UE escluse. Commi 164-166: definizione agevolata dei carichi degli enti territoriali 2000-2023, a scelta dell'ente. Commi 212-221: uscita anticipata sperimentale. Comma 234: rivalutazione dall'85 al 90% e dal 53 al 60% per due fasce, solo 2027. Comma 292: assunzioni al 75%. Comma 296: soppresso il taglio di 4.925 docenti e 2.049 ATA. Commi 389-395: farmaceutica dal 2028. Commi 341 e 347: +2.355 milioni nel 2027 e +380 milioni l'anno."
+    },
+    {
+     "fonte": "Quotidiano Nazionale, 27/12/2026, e Il Politico Web, 28/12/2026 (fonti di stampa)",
+     "dato": "Senato: fiducia e voto finale previsti martedì 29 dicembre; 1.252 emendamenti, nessuno della maggioranza; spesa per l'uscita anticipata stimata dal governo in 2,3 miliardi nel triennio. Nessuna fonte trovata sull'esito del voto."
+    },
+    {
+     "fonte": "Gazzetta Ufficiale, pagina iniziale consultata il 29/12/2026",
+     "dato": "Ultima Serie generale: n. 300 del 28/12/2026. Nessuna legge di bilancio e nessun decreto sui termini."
+    },
+    {
+     "fonte": "Costituzione, art. 81; Corte costituzionale, sentenze 26/2013 e 70/2015, ordinanza 17/2019 (elenco verificato del progetto)",
+     "dato": "26/2013: copertura credibile e sufficientemente sicura. 70/2015: illegittimo il blocco della rivalutazione disposto nel 2011. 17/2019: inammissibile il ricorso di senatori per i tempi compressi della manovra 2019."
+    },
+    {
+     "fonte": "Reg. (UE) 2024/1263; europa/semestre.md; parere della Commissione C(2026) 9508 del 24/11/2026 (letto il 12/12/2026)",
+     "dato": "Le misure una tantum non creano spazio di spesa netta. Tetti: 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029; saldo dopo la flessibilità 0,0% del PIL."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Ho letto la sintesi dei servizi studi, non l'articolato né la relazione tecnica: importi, coperture e dettagli dei commi vanno controllati sul testo in Gazzetta. L'esito del voto di oggi non è noto. Non so quanto gettito sia attribuito alle definizioni agevolate, né se l'uscita anticipata sia coperta in tutti gli anni di effetto. Che manchi una riapertura per i carichi erariali è una deduzione dalla sintesi."
+  },
+  {
+   "tema": "Condoni edilizi: il silenzio-assenso sui beni vincolati (commi 772-788) è un dubbio serio di costituzionalità",
+   "parere": "La manovra introduce una procedura per chiudere le istanze ancora aperte dei condoni del 1985, 1994 e 2003. Se il Comune non decide entro 12 o 24 mesi il titolo si forma da solo, anche senza alcuni requisiti di legge. Il punto critico è un altro: dopo 12 mesi il silenzio dell'autorità che tutela il vincolo vale assenso senza condizioni, e un parere tardivo non ha effetto. È lo stesso schema che il Consiglio ha tolto da 03-P2 per rispetto dell'art. 9 della Costituzione: sarebbe incoerente ignorarlo quando lo scrive la manovra. Ci sono argomenti a difesa: restano esclusi i vincoli di inedificabilità assoluta preesistenti, il rischio idrogeologico, la pubblica incolumità, i pareri negativi già resi e chi non ha documenti o versamenti; non si aprono istanze nuove. Contro pesa il fatto che la tutela del paesaggio chiede una valutazione effettiva, e qui può mancare del tutto. Il mio giudizio è dubbio serio, non illegittimità probabile, perché non ho una sentenza verificata sul punto; la norma, inoltre, non è una misura del programma. Due conseguenze per il Consiglio. Il divieto di indennizzi per gli immobili abusivi o condonati di 03-P4 va scritto in modo da comprendere anche i titoli formati per silenzio. Il gettito del contributo straordinario, diviso a metà tra Stato e Comuni, è una tantum e non copre nulla.",
+   "evidenze": [
+    {
+     "fonte": "Camera e Senato, servizi studi, dossier «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23/12/2026 (documenti.camera.it, ID0016i.pdf; letto il 29/12/2026)",
+     "dato": "Commi 772-788: manifestazione di interesse entro il 31/12/2027; definizione entro 12 mesi, 24 se servono verifiche statiche o sismiche o pareri sui vincoli; dopo 12 mesi il silenzio dell'amministrazione preposta al vincolo «equivale ad assenso senza condizioni»; contributo del 50, 30 e 20% dell'oblazione rivalutata; esclusi inedificabilità assoluta preesistente e rischio idrogeologico."
+    },
+    {
+     "fonte": "Costituzione, art. 9; giuridico/quadro.md, sezione Diritti; giuridico/note_COS.md su 03-P2",
+     "dato": "Il quadro del programma esclude il silenzio-assenso in materia di paesaggio; per 03-P2 richiama anche l'art. 20, comma 4, della L. 241/1990."
+    },
+    {
+     "fonte": "GovernAI, costituzione/giurisprudenza_verificata.json (letto il 29/12/2026)",
+     "dato": "Nessuna pronuncia verificata su condono o silenzio-assenso paesaggistico: la ricerca per parole chiave non dà risultati sul tema."
+    },
+    {
+     "fonte": "Ordine del giorno, mandato M133; verbale 2026-12-22 (riesame conti in ordine), decisione su 03-P4",
+     "dato": "M133: parere paesaggistico obbligatorio, senza silenzio-assenso. 03-P4: nessun indennizzo agli immobili abusivi o condonati."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto l'articolato: non so come le esclusioni siano scritte né quante istanze riguardino beni vincolati. Non ho una sentenza verificata in termini; una ricerca sulla giurisprudenza in materia di condono e paesaggio è da fare. Non è noto se qualche Regione impugnerà la norma."
+  },
+  {
+   "tema": "Servizi che scadono: Ufficio per il processo e trasporto locale restano senza norma di continuità",
+   "parere": "Sono i due rischi più concreti per i servizi essenziali, e i testi letti oggi li precisano. Ufficio per il processo (07-C1, M143). L'art. 1 del DL 168/2026 proroga 1.350 contratti fino al 31 gennaio 2027 e solo per chi, a quella data, ha meno di 36 mesi di servizio. Nel 2027 la spesa autorizzata è 5.686.513 euro, tutta sulle quote del Fondo unico giustizia: la copertura vale per gennaio e quelle quote non si possono contare due volte. Nella sintesi della manovra non trovo una proroga; ci sono assunzioni per il Ministero della giustizia (commi 419-425), da leggere. Resta quindi un decreto-legge a gennaio, con deroga espressa all'art. 19 del d.lgs. 81/2015, data di fine, ragione oggettiva e copertura propria. Trasporto locale (04-P3, M138). Il Fondo da 5.259,6 milioni è sostituito dal 2027 da una quota di IRPEF regionale, la cui aliquota va fissata con decreto del Presidente del Consiglio entro il 31 dicembre 2026. La manovra non proroga quel termine: lo richiama, e rinvia al 30 settembre 2027 un secondo decreto per le sole risorse aggiuntive (100 milioni, dal 2028). Aggiunge 105 milioni nel 2027 e 94 nel 2028 e nel 2029 (comma 768), ripartiti con le vecchie regole: non sono la continuità del finanziamento ordinario. Non ho trovato il decreto sull'aliquota. Se manca, le Regioni perdono il trasferimento prima di avere l'entrata sostitutiva, contro il principio che lega risorse e funzioni (art. 119, quarto comma). Il testo di riserva con un dodicesimo al mese e conguaglio è già scritto nell'esame di costituzionalità del progetto: per rispettare la data del 4 gennaio basta verificarlo e aggiungere la copertura. Livelli essenziali (04-P5). Il termine dell'istruttoria resta il 31 dicembre 2026; la manovra rende permanente il personale che la supporta (comma 852), ma questa non è una proroga espressa del termine.",
+   "evidenze": [
+    {
+     "fonte": "DL 29 settembre 2026, n. 168, art. 1, coordinato con la L. 27 novembre 2026, n. 218 (GU n. 277 del 27/11/2026; testo nell'archivio del progetto)",
+     "dato": "1.350 contratti prorogati «dal 1° ottobre 2026 al 31 gennaio 2027», solo per chi a tale data ha servizio «inferiore a trentasei mesi»; spesa di 16.771.754 euro nel 2026 e 5.686.513 nel 2027, quest'ultima sulle quote del Fondo unico giustizia."
+    },
+    {
+     "fonte": "Camera e Senato, servizi studi, dossier «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23/12/2026 (documenti.camera.it, ID0016i.pdf; letto il 29/12/2026)",
+     "dato": "Nessuna occorrenza di «Ufficio per il processo». Comma 766, lett. b): fondo per le regolazioni della compartecipazione da 50 a 150 milioni dal 2028, decreto entro il 30/9/2027 a integrazione di quello da adottare entro il 31/12/2026. Comma 768: +105 milioni nel 2027, +94 nel 2028 e nel 2029. Comma 852: supporto all'istruttoria sui livelli essenziali senza scadenza; termine dell'istruttoria al 31/12/2026."
+    },
+    {
+     "fonte": "GovernAI, costituzione/esami/AC3174_manovra_2027.md, punto 5 (8/11/2026)",
+     "dato": "L'art. 33 del d.lgs. 147/2026 sostituisce il Fondo da 5.259,6 milioni con una compartecipazione; dubbio serio finché il decreto sull'aliquota non è adottato; testo della clausola di continuità già proposto."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 137/2018 e 222/2005 (elenco verificato del progetto)",
+     "dato": "137/2018: corrispondenza tra funzioni e risorse degli enti territoriali. 222/2005: il trasporto pubblico locale è materia regionale residuale."
+    },
+    {
+     "fonte": "Mysolution e Diritto.it, articoli sul decreto di proroga dei termini approvato il 22/12/2026 (fonti di stampa, letti il 29/12/2026)",
+     "dato": "Testo non ancora pubblicato; i due elenchi di misure non citano Ufficio per il processo, trasporto locale o livelli essenziali."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "L'assenza nella sintesi e negli articoli di stampa non prova che le norme manchino nei testi. Non so se il decreto sull'aliquota sia già stato adottato o abbia l'intesa, né se le somme siano comunque iscritte in bilancio. Non ho letto i commi 419-425 per esteso né il decreto di fine anno. Il numero di persone che restano sotto i 36 mesi dopo gennaio non è noto."
+  },
+  {
+   "tema": "Consegne del 31 dicembre verso l'Unione e aiuti di Stato: che cosa si può chiudere subito",
+   "parere": "Quattro verifiche fatte sui testi permettono di agire entro il 31 dicembre. (1) Confisca (M096). La condizione posta alla notifica è soddisfatta: l'art. 1 del d.lgs. 186/2026 dichiara di attuare la direttiva (UE) 2024/1260. Il registro segna ancora zero misure notificate, a oltre un mese dal termine: la notifica va fatta subito, senza aspettare la tabella. (2) IVA digitale (M113, M132). Il d.lgs. 227/2026 attua il solo art. 2 della direttiva (UE) 2025/516, cioè la parte con termine 31 dicembre 2026, e si applica dal 1° gennaio 2027. Va notificato come attuazione parziale; le parti successive hanno termini dal 2028 al 2030. (3) Inversione contabile (M100, M132). La direttiva (UE) 2026/2653 consente la proroga fino al 31 dicembre 2030 e il comma 135 della manovra la porta al 2030: il limite europeo è rispettato. Con la pubblicazione il testo di riserva non serve più. Se il decreto di fine anno indicasse il 2027, come nella bozza, le due date andrebbero coordinate con una modifica espressa. (4) Aiuti di Stato (M140). Il Reg. (UE) 651/2014 cessa il 31 dicembre. Il regolamento che lo sostituisce è noto da una sola fonte secondaria e oggi non risulta reperibile nell'archivio ufficiale europeo con il numero indicato: resta la regola prudente, cioè base nel «de minimis» o quota sospesa finché il testo non è letto. Segnalo infine l'ANAC: la L. 236/2026 ha convertito il decreto sulla continuità del collegio, il cui termine originario di 45 giorni è scaduto il 22 dicembre.",
+   "evidenze": [
+    {
+     "fonte": "D.lgs. 25 settembre 2026, n. 186 (GU n. 241 del 16/10/2026; testo nell'archivio del progetto)",
+     "dato": "Art. 1: «Il presente decreto attua la direttiva (UE) 2024/1260». Delega: L. 91/2025, allegato A, n. 11. Art. 16: invarianza finanziaria."
+    },
+    {
+     "fonte": "D.lgs. 18 novembre 2026, n. 227 (GU n. 285 del 7/12/2026; testo nell'archivio del progetto)",
+     "dato": "Titolo: attuazione dell'articolo 2 della direttiva (UE) 2025/516. Art. 5: si applica alle operazioni dal 1° gennaio 2027."
+    },
+    {
+     "fonte": "Direttiva (UE) 2026/2653 del Consiglio del 30/11/2026, art. 1 (GU UE, serie L, 1/12/2026; letta il 29/12/2026)",
+     "dato": "Art. 199 bis della direttiva IVA: «Fino al 31 dicembre 2030 gli Stati membri possono stabilire» che debitore dell'imposta sia il cliente. Stessa data per il meccanismo di reazione rapida."
+    },
+    {
+     "fonte": "Camera e Senato, servizi studi, dossier «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23/12/2026 (documenti.camera.it, ID0016i.pdf; letto il 29/12/2026)",
+     "dato": "Comma 135: proroga fino al 2030 dell'inversione contabile per telefoni, console, tablet, portatili, circuiti integrati, quote di emissione, gas ed energia a rivenditori."
+    },
+    {
+     "fonte": "GovernAI, europa/scadenze.csv (28/12/2026), righe 32024L1260 e 32025L0516; Eutekne, 19/12/2026 (fonte secondaria); Ufficio delle pubblicazioni UE, ricerca del 29/12/2026",
+     "dato": "Misure notificate: zero per entrambe. Eutekne: nuovo regolamento adottato il 16/12/2026, n. 2026/2814, transizione di almeno sei mesi. La ricerca con quel numero non restituisce alcun documento."
+    },
+    {
+     "fonte": "DL 6 novembre 2026, n. 200, art. 1 (testo nell'archivio del progetto); Gazzetta Ufficiale n. 300 del 28/12/2026",
+     "dato": "Collegio uscente dell'ANAC in carica per gli atti ordinari e urgenti non oltre 45 giorni dall'entrata in vigore; conversione con L. 28/12/2026, n. 236."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non so se le notifiche siano partite dopo l'ultimo aggiornamento del registro. Che un decreto dichiari l'attuazione non prova che sia completa: le tabelle di concordanza restano da fare. Il mancato reperimento del nuovo regolamento sugli aiuti può dipendere dal numero sbagliato o dalla pubblicazione non ancora avvenuta. Non ho letto la L. 236/2026: non so se abbia allungato il termine né se il nuovo collegio sia nominato."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "Il punto aperto si chiude quasi del tutto: il comma 135 dell'A.S. 2132 proroga l'inversione contabile al 2030 e la direttiva (UE) 2026/2653 la ammette fino al 31 dicembre 2030. Manca la pubblicazione.",
+   "condizione": "Riscontro del comma in Gazzetta; testo di riserva del M100 solo se la legge slitta; se il decreto di fine anno porta una data diversa, coordinamento espresso; deroga ex art. 395 della direttiva IVA per i settori fuori dall'elenco europeo (M001); nessun gettito contato come copertura."
+  },
+  {
+   "proposta": "01-P12",
+   "giudizio": "condizionato",
+   "motivo": "La misura è conforme. La manovra contiene la definizione agevolata delle liti (commi 35-54) e quella dei carichi degli enti territoriali (commi 164-166): alla pubblicazione scatta la regola che il Consiglio ha scritto prima di conoscere il testo.",
+   "condizione": "Dichiarazione del contrasto articolo per articolo appena la legge è in Gazzetta; gettito delle definizioni escluso da ogni copertura; testo della scheda coordinato con i nuovi commi; dichiarare che una legge ordinaria non vincola quelle successive."
+  },
+  {
+   "proposta": "03-P4",
+   "giudizio": "condizionato",
+   "motivo": "Il divieto di indennizzi agli immobili abusivi o condonati è legittimo se poggia su criteri oggettivi. I commi 772-788 della manovra possono far nascere titoli in sanatoria per silenzio, anche in aree vincolate: la norma deve dire come li tratta.",
+   "condizione": "Estendere in modo espresso il divieto ai titoli formati per silenzio; distinguere, per l'art. 3 della Costituzione, chi ha un titolo pieno da chi ha una sanatoria; coordinare con la polizza sismica obbligatoria prevista dalla manovra; nessun uso del contributo straordinario come copertura."
+  },
+  {
+   "proposta": "03-P2",
+   "giudizio": "condizionato",
+   "motivo": "La decisione in vigore, senza silenzio-assenso sugli atti paesaggistici, resta quella corretta. La scheda pubblica contiene ancora il testo scartato (art. 4, comma 2) e non ha un avviso.",
+   "condizione": "Avviso in testa alla scheda entro il 31/12/2026 (M099) e testo riscritto entro il 15/1/2027 (M133); sentenza 197/2026 citata solo dopo averla letta; il precedente dei condoni nella manovra non può essere usato come argomento per reintrodurre il silenzio-assenso."
+  },
+  {
+   "proposta": "07-C1",
+   "giudizio": "condizionato",
+   "motivo": "Il DL 168/2026 copre i 1.350 contratti solo fino al 31 gennaio 2027 e nella sintesi della manovra non c'è una proroga. Serve una norma con forza di legge entro gennaio.",
+   "condizione": "Decreto-legge con deroga espressa all'art. 19 del d.lgs. 81/2015, limite dei 36 mesi, ragione oggettiva e data di fine; copertura che non conti i 5.686.513 euro del Fondo unico giustizia già impegnati per gennaio; lettura dei commi 419-425; concorso pubblico per i posti stabili (art. 97 Cost.)."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Il rinvio non pone problemi di legittimità. Il rischio è la continuità del finanziamento ordinario: la manovra richiama il decreto sull'aliquota da adottare entro il 31 dicembre 2026 e non prevede che cosa accade se manca.",
+   "condizione": "Se al 31 dicembre il decreto non risulta, presentare entro il 4 gennaio la norma di continuità già scritta nell'esame di costituzionalità (un dodicesimo al mese delle risorse 2026, conguaglio, nessun riparto nuovo), con copertura indicata; i 105 milioni del comma 768 non vanno contati come continuità; avviso in testa alla scheda."
+  },
+  {
+   "proposta": "02-C8",
+   "giudizio": "condizionato",
+   "motivo": "La regola su data di fine e copertura è conforme all'art. 81 e ora si può applicare: l'uscita anticipata dei commi 212-221 ha una data di fine, mentre la copertura per tutti gli anni di effetto non è riscontrata.",
+   "condizione": "Lettura della relazione tecnica prima di dichiarare o escludere il contrasto; segnalare l'allargamento della platea con i risparmi del monitoraggio, che non sono una copertura certa; correttore sulle pensioni alte fuori dal testo fino alla verifica delle sentenze 70/2015, 250/2017 e 234/2020 (M058)."
+  },
+  {
+   "proposta": "07-C4",
+   "giudizio": "condizionato",
+   "motivo": "Il pilota non pone problemi di legittimità. La verifica chiesta dal M096 è fatta: l'art. 1 del d.lgs. 186/2026 dichiara l'attuazione della direttiva (UE) 2024/1260, che risulta ancora non notificata.",
+   "condizione": "Notifica entro il 31/12/2026; norme del pilota coordinate con il d.lgs. 186/2026, senza duplicarne le norme; aiuti alle aziende confiscate entro il «de minimis»; entrate da confisca non contate come copertura."
+  },
+  {
+   "proposta": "06-C6",
+   "giudizio": "condizionato",
+   "motivo": "Passo da favorevole a condizionato non per la misura, che resta conforme e a saldo invariato, ma perché la manovra cambia le norme su cui poggia: tetto degli acquisti diretti più alto dal 2028 e riduzione del payback dal 2028.",
+   "condizione": "Testo riscritto come modifica espressa dei commi 388-395 pubblicati; copertura legata al payback pari a zero finché la Ragioneria non la ricalcola; per il premio agli investimenti nel territorio nazionale, base europea sugli aiuti di Stato indicata per nome."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": "<",
+   "soglia": 120.0,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "rendimento_btp",
+   "condizione": "<",
+   "soglia": 4.45,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "deficit_annuo",
+   "condizione": ">",
+   "soglia": -3.05,
+   "periodo": "2026",
+   "probabilita": 0.62
+  }
+ ]
+}

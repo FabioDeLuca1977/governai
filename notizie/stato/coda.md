@@ -1,4 +1,4 @@
-# Coda della verifica delle notizie, 2026-12-28
+# Coda della verifica delle notizie, 2026-12-29
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
@@ -50,6 +50,8 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 ## Verificate di recente da altri (possibili candidate, da scegliere per diffusione e rilevanza pubblica)
 
+- 2026-12-28 · Open Fact-checking · Zelensky non ha comprato la casa di Weinstein a New York per 37 milioni di dollari — https://www.open.online/2026/12/28/zelensky-casa-weinstein-page-six-fact-check/
+- 2026-12-28 · Open Fact-checking · Questo video non mostra dei missili americani contro Cuba — https://www.open.online/2026/12/28/video-attacco-usa-cuba-missili-iran-israele-fact-check/
 - 2026-12-28 · Open Fact-checking · Questo video non mostra le conseguenze dell’attacco Usa a Cuba — https://www.open.online/2026/12/28/video-filadelfia-attacco-usa-cuba-fact-check/
 - 2026-12-22 · IDMO, Osservatorio italiano sui media digitali · War in Ukraine, elections in Spain, crisis in Poland: disinformation exploits them all to pursue its usual goals — https://www.idmo.it/2026/12/22/war-in-ukraine-elections-in-spain-crisis-in-poland-disinformation-exploits-them-all-to-pursue-its-usual-goals/
 - 2026-12-22 · IDMO, Osservatorio italiano sui media digitali · La metà che manca — https://www.idmo.it/2026/12/22/la-meta-che-manca/
@@ -62,5 +64,3 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - 2026-12-14 · Open Fact-checking · Questo video di George Soros non dimostra che la Covid-19 fosse pianificata per il controllo — https://www.open.online/2026/12/15/george-soros-video-covid-strumento-controllo-fact-check/
 - 2026-12-14 · Open Fact-checking · Keir Starmer non rischia l’ergastolo per un video negli Epstein file — https://www.open.online/2026/12/14/keir-starmer-ergastolo-epstein-file-video-foto-manipolata-fact-check/
 - 2026-12-13 · Open Fact-checking · Bundestag, il video della bambola AfD accoltellata dalla “parlamentare di sinistra” è IA — https://www.open.online/2026/12/13/bundestag-bambola-afd-video-modificato-ia-fact-check/
-- 2026-12-11 · Open Fact-checking · L’inesistente avvertimento di Xi Jinping a Rutte sul conflitto in Ucraina — https://www.open.online/2026/12/11/xi-jinping-ultimatum-rutte-nato-fact-check/
-- 2026-12-11 · Open Fact-checking · Questo grafico su Zelensky non risulta pubblicato da The Economist — https://www.open.online/2026/12/11/zelensky-19-giorni-ucraina-grafico-economist-fact-check/

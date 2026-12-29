@@ -1,0 +1,202 @@
+{
+ "esperto": "valutazione",
+ "sintesi": "Alla domanda: il motivo del riesame non cambia il piano 2027-2029 e confermo il parere del 22 dicembre, con due correzioni mie. Ho ricalcolato le impronte della catena di integrità: tra le regole è cambiato solo il file di configurazione, che ora fa scaricare ogni mattina le gare ferroviarie. I dati del cruscotto sono gli stessi, i risparmi certificati restano zero e la legge di bilancio 2027, votata dalla Camera il 22 dicembre, non risulta ancora approvata in via definitiva dalle fonti che ho potuto leggere. La sequenza resta quella: prima le agevolazioni che cessano per legge e i tagli a capitoli indicati, poi le efficienze solo a consuntivo, mai l'evasione attesa a copertura. La cosa più utile da fare ora, prima di leggere il testo in Gazzetta, è fissare come si misura un risparmio e come si segna l'esito delle consegne di fine anno. Quanto risanare e che cosa rinviare resta una scelta di valori del Consiglio.",
+ "pareri": [
+  {
+   "tema": "Il motivo del riesame: un parametro di scarico dati, non una regola di decisione",
+   "parere": "Rispetto alla seduta del 22 dicembre è cambiato un solo file tra quelli che la catena di integrità chiama «regole»: sistema/config.yaml. Carta, regolamento, motore, rubrica e ruoli hanno la stessa impronta. Il parametro nuovo riguarda le gare ferroviarie e non entra in nessuna scelta di bilancio. Il controllo confronta un'unica impronta per tutti i file, quindi qualunque modifica, anche tecnica, riapre tutte le sedute. È lo stesso tipo di falso allarme segnalato il 22 dicembre per gli obblighi europei, con una causa diversa. Il costo è misurabile: dal 7 al 26 dicembre ci sono 14 verbali di riesame, sei dal 22 in poi. Per la valutazione conta anche un altro effetto: rileggere più volte gli stessi dati non aggiunge prova, e la conferma ripetuta non va letta come maggiore certezza. Separare le regole che toccano le decisioni da quelle tecniche spetta alle persone del progetto: lo segnalo, non lo propongo come misura.",
+   "evidenze": [
+    {
+     "fonte": "integrita/catena.py e catena.jsonl, ricalcolo mio del 29/12/2026",
+     "dato": "Impronta delle regole registrata nel verbale del 22 dicembre diversa da quella di oggi; confronto file per file: unica differenza sistema/config.yaml, registrata all'anello 283 del 26/12/2026."
+    },
+    {
+     "fonte": "sistema/config.yaml, sezione parametri",
+     "dato": "ogni_giorno: [\"04l\"], cioè le gare ferroviarie aperte (TED). Le soglie di riesame, 90 giorni e 15%, sono quelle in uso."
+    },
+    {
+     "fonte": "governo/consiglio.py, funzione di verifica, punto 3",
+     "dato": "Il confronto è tra due impronte complessive (radice_regole): se sono diverse, la seduta è da riesaminare."
+    },
+    {
+     "fonte": "governo/verbali/, conteggio mio al 29/12/2026",
+     "dato": "14 verbali di riesame datati tra il 7 e il 26 dicembre 2026, di cui 6 dal 22 dicembre; altre tre richieste, compresa questa, in governo/richieste/."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Il confronto dice quale file è cambiato; che il cambio sia la sola riga sulle gare ferroviarie lo riferisce il verbale del 26 dicembre, io ho letto il file di oggi e non la versione precedente. Non ho misurato tempo e costo di un riesame."
+  },
+  {
+   "tema": "Risparmi verificabili: fissare la base di confronto prima di leggere la legge di bilancio",
+   "parere": "Un risparmio è verificabile solo se si sa rispetto a che cosa. La legge di bilancio sta per diventare la nuova base: ciò che contiene già è dello Stato, non del programma, e non si può contare due volte. Le evidenze suggeriscono quattro righe per ogni voce di copertura: importo nella legge pubblicata, importo aggiuntivo della misura, capitolo o norma che cambia, data in cui il risparmio si vede a consuntivo. Le voci senza la seconda riga valgono zero. Si può fare dentro le consegne già previste (M011, M012, M111), senza mandati nuovi. Correggo anche una mia frase del 22 dicembre: le cifre dei fondi che spendono più della loro capienza vengono dal programma calcolato dal motore, non dalla lista delle misure decise dal Consiglio. Il segnale di rischio resta, ma la cifra di circa 3,3 miliardi non misura uno scoperto del programma in vigore: quel conto per fondo non esiste ancora ed è ciò che il mandato M012 deve produrre.",
+   "evidenze": [
+    {
+     "fonte": "Camera dei deputati, resoconto della seduta del 22 dicembre 2026, in dati/serie/10k_voti_legge_bilancio_2027.csv",
+     "dato": "Voto finale sul disegno di legge di bilancio 2027: 210 sì, 139 no. Almeno 341 emendamenti approvati in commissione: le stime fatte sul testo di ottobre vanno rilette."
+    },
+    {
+     "fonte": "Ordine del giorno, sezioni 2 e 3 (programma del motore); governo/consiglio.py, riscontro mio",
+     "dato": "RIALLOCAZIONE: spesa 5,93 contro 3,42 miliardi; RIORDINO_BONUS: 1,09 contro 0,31; risorse generali 13,94 su 13,94. Le due sezioni sono copiate dalla selezione del motore."
+    },
+    {
+     "fonte": "Verbale del 26 dicembre 2026, risposta del Consiglio",
+     "dato": "86 misure in vigore per circa 9,8 miliardi a regime; coperture certificate: zero."
+    },
+    {
+     "fonte": "MEF-RGS, Relazione sulla revisione della spesa 2024, luglio 2025 (già verificata nei pareri precedenti)",
+     "dato": "Obiettivo di 1,5 miliardi raggiunto, con circa il 53,6% del risparmio in tre missioni, tra cui i fondi da ripartire: raggiungere la cifra non dice se un servizio è diventato più efficiente."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho trovato un riscontro del voto finale del Senato: la stampa lo attende per il 29-30 dicembre. Non conosco il testo che sarà pubblicato né quanto delle coperture del programma vi sia già compreso. Non so se la Ragioneria abbia le persone per certificare nei tempi."
+  },
+  {
+   "tema": "Consegne di fine anno: il primo vero test sui mandati",
+   "parere": "I mandati aperti sono 85 (erano 84). Dal mio parere precedente sette sono stati chiusi e otto aperti: dai testi sono sostituzioni o assorbimenti, non consegne. Il Consiglio ha accolto la richiesta di segnare «fatta» o «mancata» accanto a ogni consegna del 30 e 31 dicembre. Oggi, 29 dicembre, è presto per dare un esito, ma si può fissare come leggerlo. Tre regole evitano di aggiustare il giudizio dopo: conta solo ciò che si può aprire (atto, pagina o ricevuta con data); un esito negativo riscontrato, per esempio «in Gazzetta la norma non c'è», è una consegna fatta; chi è in ritardo riceve una sola data nuova e il mandato non si sostituisce con un altro numero. La quota di consegne fatte alla prima scadenza è l'indicatore più onesto della capacità di attuare il piano, più del numero di mandati aperti. Un segnale anticipato: nelle schede non trovo ancora gli avvisi chiesti dal mandato M099, e la scheda 03-P2 contiene ancora la regola del silenzio-assenso che il Consiglio ha scartato.",
+   "evidenze": [
+    {
+     "fonte": "governo/mandati.csv, conteggio mio al 29/12/2026",
+     "dato": "145 mandati: 85 aperti e 60 chiusi. Aperti dell'area 01: 21. Aperti con scadenza entro il 31/1/2027: 27."
+    },
+    {
+     "fonte": "Ordine del giorno, sezione 4",
+     "dato": "Scadenza 31/12/2026: M096, M099, M100. Consegne intermedie entro il 30-31/12/2026: M113, M123, M124, M134, M135, M138, M140, M143."
+    },
+    {
+     "fonte": "Verbale del 26 dicembre 2026, risposta e indirizzo",
+     "dato": "Il Consiglio chiede che la prossima seduta segni «fatta» o «mancata» accanto a ciascuna consegna del 30 e 31 dicembre; dei compiti chiusi in sei giorni scrive che «sono sostituzioni, non consegne»."
+    },
+    {
+     "fonte": "programma/schede/, ricerca mia del 29/12/2026",
+     "dato": "Nessun avviso sulla decisione in vigore nelle schede; 03_ambiente.md riporta ancora il «silenzio-assenso effettivo» (03-P2)."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Il registro segna solo aperto o chiuso: una consegna parziale non si vede. Gli avvisi possono essere pronti e non pubblicati, e il termine non è ancora scaduto. La ricerca nelle schede è testuale."
+  },
+  {
+   "tema": "Piloti: una correzione e quattro disegni ancora da scrivere",
+   "parere": "I piloti in vigore restano 14, per circa 0,91 miliardi a regime. Ho riletto le schede dei cinque che il 22 dicembre indicavo senza disegno e mi correggo su uno: 01-P10 prevede già un gruppo di controllo e una valutazione indipendente per due anni in tre settori. Per 07-C4 il Consiglio ha già scelto l'indicatore principale (immobili riutilizzati entro 24 mesi) e chiesto Comuni di confronto, ma nella scheda non c'è ancora. 07-C6 prevede una valutazione a 36 mesi, senza confronto e con due indicatori ancora da rilevare: se la base non si misura prima dell'avvio, il risultato non sarà leggibile. 07-C8 scrive «con valutazione» in due distretti, senza dire quale: con due soli gruppi non si stima un effetto con sicurezza. 06-C12 è in realtà una regola nazionale di trasparenza e di soglie: conviene chiamarla prova di attuazione. Con risorse scarse la regola di M144, per cui il pilota non parte se l'effetto non è rilevabile, è quella giusta anche per gli altri piloti con spesa.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json della seduta, somma mia",
+     "dato": "14 proposte in variante PILOTA: 0,914 miliardi a regime; le maggiori 06-C2 (0,35), 04-P2 (0,14), 02-C4 (0,10), 02-C10 (0,08)."
+    },
+    {
+     "fonte": "programma/schede/11_evasione.md, scheda 01-P10",
+     "dato": "Variante PILOTA: tre settori «per 2 anni, con gruppo di controllo e valutazione indipendente»."
+    },
+    {
+     "fonte": "programma/schede/07_giustizia.md, schede 07-C4, 07-C6 e 07-C8",
+     "dato": "07-C6: «SOC in 3 Regioni, valutazione a 36 mesi»; incidenti e tempo di ripristino «da rilevare». 07-C8: due distretti «con valutazione», nessun gruppo di confronto indicato."
+    },
+    {
+     "fonte": "Verbale del 22 dicembre 2026 di questa domanda, decisione su 07-C4",
+     "dato": "Indicatore principale: immobili riutilizzati entro 24 mesi, con Comuni di confronto e criterio per estendere o chiudere, oppure prova di attuazione."
+    },
+    {
+     "fonte": "Conley e Taber, «Inference with Difference in Differences with a Small Number of Policy Changes», Review of Economics and Statistics, 2011",
+     "dato": "Con pochi gruppi che cambiano politica l'inferenza usuale non è valida."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Ho letto le parti delle schede su varianti, indicatori e valutazione, non ogni articolo. Nessun disegno richiesto dai mandati è ancora depositato (scadenze da febbraio ad aprile 2027). Non conosco la potenza statistica di nessuno di questi piloti."
+  },
+  {
+   "tema": "Previsioni e credibilità: pochi fatti contati molte volte",
+   "parere": "I punteggi di credibilità non sono ancora una guida per decidere. Le previsioni verificate sono 42, ma riguardano solo otto dati diversi (un indicatore in un mese), e due di questi ne raccolgono 25. Se un dato va in una direzione, molti ruoli guadagnano o perdono insieme: non sono prove indipendenti. Il mio punteggio (0,222 su tre previsioni) è quasi quello di chi tira a caso, e dipende da un solo errore, lo spread di ottobre: dice poco in un senso e nell'altro. I riesami peggiorano il problema, perché rifanno le stesse previsioni: 187 attendono l'inflazione di dicembre e 176 lo spread di dicembre. Finché i dati diversi sono così pochi, il capo di governo fa bene a pesare le evidenze di un parere e non il suo punteggio. Le previsioni sul cruscotto misurano inoltre la lettura del contesto, non l'effetto delle misure: nessun indicatore di risultato delle misure adottate è stato ancora valutato.",
+   "evidenze": [
+    {
+     "fonte": "governo/previsioni.csv, conteggio mio al 29/12/2026",
+     "dato": "1.038 previsioni, 42 verificate su 8 coppie indicatore-periodo; spread 2026-11: 14; inflazione 2026-11: 11. In attesa: inflazione 2026-12: 187; spread 2026-12: 176."
+    },
+    {
+     "fonte": "Ordine del giorno, sezione 6, e previsioni P0087, P0088 e P0281",
+     "dato": "Mio Brier 0,222 su 3: 0,0625, 0,5625 e 0,04. La previsione sbagliata era spread sotto 110 in ottobre (dato: 126,4)."
+    },
+    {
+     "fonte": "apprendimento/lezioni.md, 28/12/2026",
+     "dato": "KPI delle misure adottate valutati: 0."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho stimato quanto siano correlate le previsioni tra ruoli. I dati di dicembre, in uscita a gennaio, faranno crescere molto le previsioni verificate ma di poco i fatti distinti."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Confermo: è l'entrata più verificabile del piano, ma nessuna cifra è certificata e resta il rischio di contare due volte i 7,37 miliardi del Piano strutturale. La base cambia con la legge di bilancio in arrivo.",
+   "condizione": "Gettito contato solo a decadenza avvenuta, al netto di ciò che la legge pubblicata già prevede e dopo la riconciliazione M011 e la tabella M035; valutazione delle voci di costo maggiore con metodo e dati pubblicati almeno 12 mesi prima della scadenza."
+  },
+  {
+   "proposta": "02-C4",
+   "giudizio": "condizionato",
+   "motivo": "Resta il pilota con il disegno più solido, perché assegna gli ambiti per sorteggio. Con 12 ambiti però il numero che conta per la precisione è quello degli ambiti, non solo quello delle famiglie.",
+   "condizione": "Calcolo di potenza che tenga conto del sorteggio per ambito e indicatore principale unico pubblicati prima dell'avvio; secondo braccio solo se il campione basta; data della decisione sull'estensione scritta in legge."
+  },
+  {
+   "proposta": "02-C10",
+   "giudizio": "condizionato",
+   "motivo": "Gli incentivi all'assunzione pagano in parte assunzioni che ci sarebbero state comunque. Il sorteggio stratificato chiesto dal mandato M115 è il disegno corretto, ma non è ancora depositato.",
+   "condizione": "Nessun avvio prima del deposito del disegno M115 con l'effetto minimo rilevabile; indicatore principale sull'occupazione a 12 mesi dalla fine dell'aiuto; dichiarato l'effetto di un eventuale bonus giovani nazionale sul gruppo di confronto."
+  },
+  {
+   "proposta": "06-C2",
+   "giudizio": "condizionato",
+   "motivo": "È il pilota più costoso (0,35 miliardi a regime). L'avvio nel 2028, che accolgo rispetto al mio parere precedente, dà il tempo di rilevare la base; con due sole Regioni il confronto resta debole.",
+   "condizione": "Applicare alla lettera M144: calcolo firmato da un valutatore indipendente o da Agenas, passaggi tra aziende sanitarie misurati e sottratti, effetto al netto dell'eventuale indennità nazionale; se l'effetto non è rilevabile il pilota non parte."
+  },
+  {
+   "proposta": "07-C4",
+   "giudizio": "condizionato",
+   "motivo": "Il Consiglio ha accolto l'indicatore principale (immobili riutilizzati entro 24 mesi), ma la scheda misura ancora altro e non indica Comuni di confronto.",
+   "condizione": "Indicatore, Comuni di confronto e criterio per estendere o chiudere scritti nella consegna M052; in alternativa dichiararlo prova di attuazione."
+  },
+  {
+   "proposta": "07-C6",
+   "giudizio": "condizionato",
+   "motivo": "La scheda prevede una valutazione a 36 mesi, ma due indicatori su tre non hanno un valore di partenza e non c'è un confronto. Gli incidenti segnalati possono anche crescere perché si rilevano meglio.",
+   "condizione": "Base di partenza su incidenti e tempo di ripristino rilevata prima dell'avvio, anche in enti fuori dalle tre Regioni; indicatore principale sul tempo di ripristino, non sul solo numero di incidenti."
+  },
+  {
+   "proposta": "09-C1",
+   "giudizio": "favorevole",
+   "motivo": "Confermo: è una prova di attuazione utile a tutte le altre valutazioni, se dà ai valutatori accesso sicuro ai dati amministrativi con una base di legge (M129, M137)."
+  },
+  {
+   "proposta": "01-P17",
+   "giudizio": "favorevole",
+   "motivo": "Confermo: le revisioni indipendenti della spesa rispondono alla scarsità di prove sui risultati, a un costo di circa 0,003 miliardi. Le persone in più all'Ufficio parlamentare di bilancio vanno assunte prima di affidargli compiti nuovi (M034)."
+  },
+  {
+   "proposta": "04-P4",
+   "giudizio": "favorevole",
+   "motivo": "Confermo: l'analisi costi-benefici indipendente agisce dove gli sforamenti sono sistematici (Flyvbjerg, Skamris Holm e Buhl, 2002: in media +28% sui costi delle opere di trasporto). Il risparmio si conta solo quando la legge riduce l'autorizzazione di spesa."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 105.0,
+   "periodo": "2026-12",
+   "probabilita": 0.72
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "debito_annuo",
+   "condizione": ">",
+   "soglia": 136.7,
+   "periodo": "2026",
+   "probabilita": 0.85
+  }
+ ]
+}

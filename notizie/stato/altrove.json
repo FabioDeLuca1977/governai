@@ -1,5 +1,19 @@
 [
  {
+  "titolo": "Zelensky non ha comprato la casa di Weinstein a New York per 37 milioni di dollari",
+  "link": "https://www.open.online/2026/12/28/zelensky-casa-weinstein-page-six-fact-check/",
+  "data": "2026-12-28",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Questo video non mostra dei missili americani contro Cuba",
+  "link": "https://www.open.online/2026/12/28/video-attacco-usa-cuba-missili-iran-israele-fact-check/",
+  "data": "2026-12-28",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
   "titolo": "Questo video non mostra le conseguenze dell’attacco Usa a Cuba",
   "link": "https://www.open.online/2026/12/28/video-filadelfia-attacco-usa-cuba-fact-check/",
   "data": "2026-12-28",
@@ -80,20 +94,6 @@
   "titolo": "Bundestag, il video della bambola AfD accoltellata dalla “parlamentare di sinistra” è IA",
   "link": "https://www.open.online/2026/12/13/bundestag-bambola-afd-video-modificato-ia-fact-check/",
   "data": "2026-12-13",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "L’inesistente avvertimento di Xi Jinping a Rutte sul conflitto in Ucraina",
-  "link": "https://www.open.online/2026/12/11/xi-jinping-ultimatum-rutte-nato-fact-check/",
-  "data": "2026-12-11",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "Questo grafico su Zelensky non risulta pubblicato da The Economist",
-  "link": "https://www.open.online/2026/12/11/zelensky-19-giorni-ucraina-grafico-economist-fact-check/",
-  "data": "2026-12-11",
   "fonte": "Open Fact-checking",
   "tipo": "verifica"
  }

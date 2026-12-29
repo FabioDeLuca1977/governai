@@ -1,4 +1,8 @@
 {
+ "https://dait.interno.gov.it/documenti/decreto-fl-14-12-2023_1.pdf": {
+  "dal": "2026-12-29",
+  "impronta": "|Wed, 14 Feb 2024 10:55:34 GMT|185984"
+ },
  "https://data-explorer.oecd.org/": {
   "dal": "2026-12-07",
   "impronta": "e8b2f3937cc147f4"
@@ -7,6 +11,14 @@
   "dal": "2026-12-07",
   "impronta": "\"3294eebd818dd1:0\"|Mon, 20 Jul 2026 05:29:31 GMT|757018"
  },
+ "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=assemblea&tipoDoc=stenografico&nomefile=stenografico&idSeduta=0765": {
+  "dal": "2026-12-29",
+  "impronta": "face0ff902a6fcae"
+ },
+ "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=assemblea&tipoDoc=stenografico&nomefile=stenografico&idSeduta=0766": {
+  "dal": "2026-12-29",
+  "impronta": "0f2d90a64c7e6a24"
+ },
  "https://documenti.camera.it/leg19/boc/pdf/0027/leg.19.boc.0027.pdf": {
   "dal": "2026-12-07",
   "impronta": "\"06e58471b8adc1:0\"|Tue, 20 Jan 2026 14:44:28 GMT|457841"
@@ -14,6 +26,50 @@
  "https://documenti.camera.it/leg19/boc/pdf/0033/leg.19.boc.0033.pdf": {
   "dal": "2026-12-07",
   "impronta": "\"060c3479b7edd1:0\"|Fri, 27 Nov 2026 18:15:28 GMT|315882"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=131": {
+  "dal": "2026-12-29",
+  "impronta": "\"93671dad6f91dd1:0\"|Mon, 21 Dec 2026 17:21:12 GMT|1190135"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=22": {
+  "dal": "2026-12-29",
+  "impronta": "\"93671dad6f91dd1:0\"|Mon, 21 Dec 2026 17:21:12 GMT|1190135"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=56": {
+  "dal": "2026-12-29",
+  "impronta": "\"93671dad6f91dd1:0\"|Mon, 21 Dec 2026 17:21:12 GMT|1190135"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=67": {
+  "dal": "2026-12-29",
+  "impronta": "\"93671dad6f91dd1:0\"|Mon, 21 Dec 2026 17:21:12 GMT|1190135"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=68": {
+  "dal": "2026-12-29",
+  "impronta": "\"93671dad6f91dd1:0\"|Mon, 21 Dec 2026 17:21:12 GMT|1190135"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016g.pdf": {
+  "dal": "2026-12-29",
+  "impronta": "\"7549c56f4792dd1:0\"|Tue, 22 Dec 2026 19:05:40 GMT|1386841"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016vol3.pdf#page=15": {
+  "dal": "2026-12-29",
+  "impronta": "\"7bf8f67f8e76dd1:0\"|Tue, 17 Nov 2026 12:23:49 GMT|2699986"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016vol3.pdf#page=76": {
+  "dal": "2026-12-29",
+  "impronta": "\"7bf8f67f8e76dd1:0\"|Tue, 17 Nov 2026 12:23:49 GMT|2699986"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/VQ3174BIS_37.43.pdf": {
+  "dal": "2026-12-29",
+  "impronta": "\"ae70e396518edd1:0\"|Thu, 17 Dec 2026 18:08:16 GMT|927087"
+ },
+ "https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/18/leg.19.bol0782.data20261218.com05.pdf": {
+  "dal": "2026-12-29",
+  "impronta": "\"088e1452092dd1:0\"|Tue, 22 Dec 2026 14:25:20 GMT|3639151"
+ },
+ "https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/20/leg.19.bol0783.data20261220.com05.pdf": {
+  "dal": "2026-12-29",
+  "impronta": "\"0dbca87791dd1:0\"|Mon, 21 Dec 2026 04:55:42 GMT|305005"
  },
  "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=IT&geo=EA20&sector=S13&na_item=D41PAY&unit=PC_GDP&unit=MIO_EUR": {
   "dal": "2026-12-07",
@@ -29,8 +85,36 @@
   "dal": "2026-12-07",
   "impronta": "c0c67392ff5ba197"
  },
+ "https://ec.europa.eu/eurostat/databrowser/view/crim_off_cat/default/table?lang=en": {
+  "dal": "2026-12-29",
+  "impronta": "713bbc98ab927da0"
+ },
+ "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table": {
+  "dal": "2026-12-29",
+  "impronta": "713bbc98ab927da0"
+ },
+ "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=en": {
+  "dal": "2026-12-29",
+  "impronta": "713bbc98ab927da0"
+ },
+ "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table": {
+  "dal": "2026-12-29",
+  "impronta": "713bbc98ab927da0"
+ },
+ "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en": {
+  "dal": "2026-12-29",
+  "impronta": "713bbc98ab927da0"
+ },
  "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table": {
   "dal": "2026-12-07",
+  "impronta": "713bbc98ab927da0"
+ },
+ "https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=en": {
+  "dal": "2026-12-29",
+  "impronta": "713bbc98ab927da0"
+ },
+ "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_midx/default/table?lang=en": {
+  "dal": "2026-12-29",
   "impronta": "713bbc98ab927da0"
  },
  "https://ec.europa.eu/eurostat/statistics-explained/index.php/Government_expenditure_by_function_%E2%80%93_COFOG": {
@@ -47,8 +131,12 @@
   "dal": "2026-12-07",
   "impronta": "f9aea1819e11bedf"
  },
+ "https://elezionistorico.interno.gov.it/": {
+  "dal": "2026-12-29",
+  "impronta": "569e0845cd3bc6f4"
+ },
  "https://leg16.camera.it/410?idSeduta=0562&tipo=stenografico": {
-  "cambiata_il": "2026-12-22",
+  "cambiata_il": "2026-12-29",
   "dal": "2026-12-21",
   "impronta": "d9e4c452ec34a3fc"
  },
@@ -56,6 +144,14 @@
   "cambiata_il": "2026-12-27",
   "dal": "2026-12-21",
   "impronta": "\"12f1ff-43fdb-48446f633a700\"|Thu, 15 Apr 2010 14:03:40 GMT|229064"
+ },
+ "https://politichecoesione.governo.it/media/fq3hlkfo/sesta-relazione_40_pnrr.pdf#page=23": {
+  "dal": "2026-12-29",
+  "impronta": "\"1dca67e664e68b6\"|Wed, 25 Feb 2026 17:44:33 GMT|3276342"
+ },
+ "https://programmazioneeconomica.gov.it/media/3eel5sg1/esito-cipess-6-agosto-2025.pdf": {
+  "dal": "2026-12-29",
+  "impronta": "\"1dc06d089db763e\"|Wed, 06 Aug 2025 12:49:25 GMT|167614"
  },
  "https://senato.it/show-doc?id=1391924&leg=19&part=doc_dc&tipodoc=Resaula": {
   "dal": "2026-12-07",
@@ -130,9 +226,17 @@
   "dal": "2026-12-07",
   "impronta": "eb558f65985dec75"
  },
+ "https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis": {
+  "dal": "2026-12-29",
+  "impronta": "c72986fbb3c9cf0d"
+ },
  "https://www.corteconti.it/Download?id=081b4029-ada4-401b-9464-50718af50cdf": {
   "dal": "2026-12-07",
   "impronta": "985bf619e442955a"
+ },
+ "https://www.corteconti.it/Download?id=61067e66-e65c-4211-bf62-15f19a9bd402#page=36": {
+  "dal": "2026-12-29",
+  "impronta": "522c6daa82b988f4"
  },
  "https://www.cortecostituzionale.it/scheda-pronuncia/2022/237": {
   "dal": "2026-12-07",
@@ -150,19 +254,27 @@
   "dal": "2026-12-07",
   "impronta": "4a83888048d6e05c"
  },
+ "https://www.gazzettaufficiale.it/eli/id/2026/10/09/26G00201/sg": {
+  "dal": "2026-12-29",
+  "impronta": "10234eb77ce4857d"
+ },
+ "https://www.gazzettaufficiale.it/eli/id/2026/10/23/26A05611/sg": {
+  "dal": "2026-12-29",
+  "impronta": "c871e760c1bef47e"
+ },
  "https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/Report_trimestrale_RdC_Aprile_2019-Dicembre_2023.pdf": {
   "dal": "2026-12-07",
   "impronta": "\"0x8DC2883C5CA792B\"|Thu, 08 Feb 2024 08:56:00 GMT|1672162"
  },
  "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.osservatorio-sugli-stranieri-i-dati-del-2024.html": {
-  "cambiata_il": "2026-12-22",
+  "cambiata_il": "2026-12-29",
   "dal": "2026-12-07",
-  "impronta": "dcb333578b8227ce"
+  "impronta": "6e093f46185c6671"
  },
  "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.osservatorio-adi-e-sfl-i-dati-aggiornati-al-31-dicembre-2025.html": {
-  "cambiata_il": "2026-12-22",
+  "cambiata_il": "2026-12-29",
   "dal": "2026-12-07",
-  "impronta": "79fd4ed96d2c8f90"
+  "impronta": "102343bb7f532e63"
  },
  "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.pensioni-requisiti-aggiornati-per-il-2027-e-il-2028.html": {
   "cambiata_il": "2026-12-28",
@@ -206,6 +318,10 @@
   "dal": "2026-12-07",
   "impronta": "W/\"66559581-c1425\"|Tue, 28 May 2024 08:27:45 GMT|"
  },
+ "https://www.istat.it/storage/ASI/2025/capitoli/C12.pdf#page=8": {
+  "dal": "2026-12-29",
+  "impronta": "W/\"69426735-4a13d\"|Wed, 17 Dec 2025 08:17:57 GMT|"
+ },
  "https://www.istat.it/wp-content/uploads/2026/01/coefficienti_annuali_1861_2025.pdf": {
   "dal": "2026-12-07",
   "impronta": "W/\"6a18400b-abbf\"|Thu, 28 May 2026 13:15:55 GMT|"
@@ -230,9 +346,17 @@
   "dal": "2026-12-07",
   "impronta": "W/\"3829946-1791279385420\"|Tue, 06 Oct 2026 09:36:25 GMT|3829946"
  },
+ "https://www.mimit.gov.it/images/stories/documenti/allegati/MIMIT_RELAZIONE_2026.pdf#page=65": {
+  "dal": "2026-12-29",
+  "impronta": "\"693228-6629b78c50430\"|Mon, 14 Dec 2026 17:35:45 GMT|6894120"
+ },
  "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/10/international-migration-outlook-2021_ea4f9277/29f23e9d-en.pdf": {
   "dal": "2026-12-07",
   "impronta": "\"0x8DD9304B54F5555\"|Wed, 14 May 2025 16:30:58 GMT|31678637"
+ },
+ "https://www.programmagoverno.gov.it/media/fhmaqn04/relazione-al-30-09-2026.pdf#page=25": {
+  "dal": "2026-12-29",
+  "impronta": "\"1dd5c85ceb32c1c\"|Thu, 15 Oct 2026 09:16:06 GMT|910108"
  },
  "https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Attivit--i/Spesa-soci/Attivit-monitoraggio-RGS/2026/IMDSS-RS2026.pdf": {
   "dal": "2026-12-07",
@@ -245,6 +369,10 @@
  "https://www.rgs.mef.gov.it/_Documenti/VERSIONE-I/Attivit--i/Spesa-soci/Attivita_di_previsione_RGS/2026/Rapporto-2026-n.27_Sintesi.pdf": {
   "dal": "2026-12-07",
   "impronta": "|Tue, 22 Sep 2026 11:41:15 GMT|0"
+ },
+ "https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-ii/articolo-81": {
+  "dal": "2026-12-29",
+  "impronta": "e3b0c44298fc1c14"
  },
  "https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf": {
   "cambiata_il": "2026-12-26",

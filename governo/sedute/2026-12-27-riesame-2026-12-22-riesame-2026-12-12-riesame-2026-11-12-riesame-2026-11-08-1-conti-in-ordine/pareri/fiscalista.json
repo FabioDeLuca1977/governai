@@ -1,0 +1,214 @@
+{
+ "esperto": "fiscalista",
+ "sintesi": "Alla domanda del Consiglio: il motivo formale del riesame non tocca le entrate (nella catena di integrità è cambiato solo il file di configurazione del sistema), e l'impianto del parere del 22 dicembre resta: coperture decise per legge, iscritte al minimo e riconciliate con i 7,37 mld del Piano strutturale; evasione recuperata e drenaggio fiscale vanno al saldo. La novità è che ho letto il testo e i dossier della Camera sulla legge di bilancio 2027, prima noti solo dalla stampa. Tre punti che erano aperti si chiariscono: la proroga dell'inversione contabile IVA al 31 dicembre 2030 c'è (comma 135); la definizione agevolata delle liti pendenti è entrata (commi 35-54) e contrasta con l'impegno di 01-P12; la riammissione dei decaduti dalla rottamazione quater non risulta tra gli emendamenti approvati. La manovra allarga inoltre agevolazioni che il piano conta di ridurre, quindi alcune coperture del menu vanno ricalcolate. Il Senato non ha ancora votato: fiducia e voto finale sono previsti dalla stampa per oggi, 29 dicembre; fino alla Gazzetta tutto è provvisorio.",
+ "pareri": [
+  {
+   "tema": "Legge di bilancio 2027: che cosa cambia per le coperture del piano 2027-2029",
+   "parere": "Il testo della Camera va nella direzione opposta a 01-P2: conferma, proroga o allarga diverse agevolazioni. Quattro conseguenze. (1) Coperture del menu da ricalcolare. SF01 lascia al 10% il canone concordato, ma per i contratti stipulati nel 2027 l'aliquota scende al 5% (1% con inquilino sotto i 36 anni) fino al 2031. SF02 è costruita sulla fascia 50.000-85.000 euro, ma la soglia del forfetario sale a 100.000 ai fini delle imposte sui redditi. FN02 abolisce la detrazione per le spese veterinarie, che il comma 22 invece aumenta in alcuni casi. RB03 e RB05 vanno rifatte: il bonus lavoratrici madri diventa stabile e il limite di reddito cade per chi ha tre o più figli. AS03 dipende dall'avvio della sugar tax, differito al 1° luglio 2027. (2) Queste scelte non impediscono le coperture dal 2028, ma ne cambiano base, consenso e gettito: fino al ricalcolo nessuna va iscritta sopra il minimo. (3) Il maggior gettito chiesto a banche e assicurazioni è in buona parte anticipo: la quota di costi non deducibile (23%) si recupera nei sette anni successivi. Non può coprire spesa permanente. (4) Superbonus: è stata soppressa la ripartizione in dieci anni della quota 2027 dei crediti relativi al 2023. Il saldo netto da finanziare 2027 sale di 18,5 mld e quello di 2028 e 2029 scende di 2,1 mld l'anno. È soprattutto un effetto di cassa e di fabbisogno, che pesa sul debito 2027 rispetto al testo iniziale; non è una nuova agevolazione e non toglie né crea coperture, ma va scritto nel profilo annuale del mandato M012.",
+   "evidenze": [
+    {
+     "fonte": "Camera dei deputati, Servizio studi, dossier ID0016i «Legge di bilancio 2027 - Sintesi del contenuto» (A.S. 2132), 23/12/2026",
+     "dato": "Commi 29-31: soglia del secondo scaglione IRPEF da 50.000 a 55.000 euro per il solo 2027, minor gettito 1.166 mln nel 2027, 495,7 nel 2028 e 212 nel 2029; forfetario a regime fino a 100.000 euro (85.000 ai fini IVA). Comma 23: cedolare sul canone concordato 5% o 1%. Commi 247-250: bonus madri a regime. Comma 157: plastic tax e sugar tax al 1/7/2027"
+    },
+    {
+     "fonte": "Camera dei deputati, Servizio studi, dossier ID0016g «Sintesi degli emendamenti approvati», 21/12/2026",
+     "dato": "Emendamento 37.43 del Governo: saldo netto da finanziare 2027 da 132.381 a 150.865 mln (+18.484); 2028 e 2029: -2.053 mln ciascuno. Emendamento 4.043: limite delle spese veterinarie da 550 a 2.000 euro per redditi fino a 40.000 euro, nei 3 mesi dall'adozione. Emendamento 4.047: quota indeducibile del 23% per gli intermediari finanziari, recuperata in 7 periodi d'imposta"
+    },
+    {
+     "fonte": "L'Espresso, 10/12/2026",
+     "dato": "Secondo il Governo la soppressione della rateizzazione dei crediti Superbonus non pregiudica gli obiettivi programmatici di finanza pubblica"
+    },
+    {
+     "fonte": "ordine_del_giorno.md della seduta, sezione 3",
+     "dato": "Risorse generali: spesa 13,94 mld, gettito minimo 13,94. RIALLOCAZIONE: spesa 5,93, gettito 3,42. RIORDINO_BONUS: 1,09 contro 0,31. SPESE_FISCALI: 5,10 contro 6,33. SAD: 0,89 contro 2,65"
+    },
+    {
+     "fonte": "programma/coperture_menu.csv",
+     "dato": "Gettito minimo-massimo: SF01 0,15-0,25 mld; SF02 0,20-0,45; FN02 0,25-0,32; RB03 0,10-0,20; RB05 0,85-0,95; AS03 0,15-0,25"
+    },
+    {
+     "fonte": "UPB, Audizione sul DDL di bilancio 2027, 12/11/2026, p. 34 e 76 (letta per il parere del 12 dicembre, sul testo iniziale)",
+     "dato": "La manovra usa tutto lo spazio di spesa netta 2027-2029; forfetario fino a 100.000 euro: minori entrate per 263 mln nel 2027 e 323 a regime"
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Il testo non è definitivo: il Senato deve ancora votare e manca la Gazzetta. Non ho trovato la relazione tecnica aggiornata né un parere dell'UPB sul testo modificato: non so quantificare di quanto cambia ciascuna copertura. L'effetto della norma sul Superbonus su indebitamento netto e debito in rapporto al PIL è da verificare sulla relazione tecnica: i dossier letti riportano solo saldo netto da finanziare e ricorso al mercato."
+  },
+  {
+   "tema": "IVA: la proroga dell'inversione contabile è confermata sul testo della Camera (01-P3, mandati M100, M132 e M001)",
+   "parere": "Il 22 dicembre la fonte era un articolo di stampa; oggi ho letto il comma. Il comma 135 sostituisce nell'art. 64, comma 8, del testo unico IVA (d.lgs. 10/2026) «31 dicembre 2026» con «31 dicembre 2030». Conseguenze. (1) Se il Senato approva senza modifiche e la legge è in vigore dal 1° gennaio, non c'è vuoto: la norma di un solo articolo del mandato M100 non va depositata, perché un secondo testo sullo stesso comma creerebbe incertezza. (2) Il decreto-legge, con salvezza dei comportamenti in buona fede, resta la riserva solo se la legge slitta o il comma cambia. (3) La proroga evita una perdita: non è gettito nuovo e non copre nulla. (4) I settori nuovi della variante PIENA richiedono ancora la deroga dell'art. 395 (mandato M001). (5) Resta aperta l'altra scadenza del 31 dicembre: per la direttiva (UE) 2025/516 sull'IVA digitale il registro indica ancora zero misure italiane notificate; la notifica del d.lgs. 227/2026 (mandati M113 e M132) è un adempimento a costo nullo che evita una nuova procedura.",
+   "evidenze": [
+    {
+     "fonte": "Camera dei deputati, A.C. 3174-bis-A/R, testo a fronte, comma 135",
+     "dato": "All'art. 64, comma 8, del d.lgs. 19 gennaio 2026, n. 10, le parole «31 dicembre 2026» sono sostituite da «31 dicembre 2030»"
+    },
+    {
+     "fonte": "Camera dei deputati, Servizio studi, dossier ID0016g «Sintesi degli emendamenti approvati», 21/12/2026",
+     "dato": "Emendamento 4.67 del Governo, approvato il 18/12/2026: proroga per cellulari, console, tablet, pc, laptop, circuiti integrati, quote di emissione, gas ed energia elettrica ceduti a rivenditori"
+    },
+    {
+     "fonte": "GovernAI, europa/scadenze.csv ed europa/novita.md (EUR-Lex), aggiornati al 28/12/2026",
+     "dato": "Direttiva (UE) 2025/516: termine 31/12/2026, nessuna misura italiana ancora notificata. Direttiva (UE) 2026/2653 del 30/11/2026: proroga del meccanismo facoltativo di inversione contabile"
+    },
+    {
+     "fonte": "MEF, Relazione sull'economia non osservata e sull'evasione 2026 (via schede 01-P3 e area 11)",
+     "dato": "Gap IVA 2023: 34,4 mld, +3,6 mld sul 2022"
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Se il Senato approverà senza modifiche e quando la legge sarà pubblicata. Non ho letto l'articolo della direttiva 2026/2653 che fissa la data finale: il limite del 31 dicembre 2030 viene dalla stampa specializzata. Non esiste una stima pubblica del gettito protetto. Il registro europeo può essere in ritardo rispetto alle notifiche effettive."
+  },
+  {
+   "tema": "Definizioni agevolate: la sanatoria delle liti è nel testo e contrasta con 01-P12",
+   "parere": "La regola fissata dal Consiglio il 22 dicembre trova ora i fatti. (1) Liti pendenti: approvata (commi 35-54). Si chiude pagando il 90% del valore in primo grado, il 40% o il 15% se l'Agenzia ha perso in primo o in secondo grado, il 5% in Cassazione se ha sempre perso; IVA esclusa; domanda e pagamento entro il 16 settembre 2027, fino a 20 rate trimestrali. (2) Decaduti dalla rottamazione quater: l'emendamento 41.013 non compare tra quelli approvati e nel testo della Camera non ho trovato la norma. (3) C'è una terza definizione che i pareri precedenti non segnalavano: Regioni ed enti locali che non avevano aderito entro il 31 luglio 2026 possono applicare la definizione della L. 199/2025 ai carichi 2000-2023 (commi 164-166). Se la legge è approvata così, il Consiglio deve dichiarare il contrasto con 01-P12, come ha deciso. Il giudizio tecnico va graduato: chiudere liti già perse dall'Agenzia riduce arretrato e rischio di rimborsi, ed è diverso da uno sconto su debiti certi; le percentuali basse però tolgono valore ai ricorsi dell'Agenzia ancora fondati, e la ripetizione delle definizioni premia chi aspetta. L'incasso è una tantum: non vale per la spesa netta e non copre nulla. Resta fuori dai conti anche il rischio delle procedure d'infrazione tributarie (2026_4015, 2026_2176, 2026_2170, 2026_2273): minor gettito e possibili rimborsi, da riportare almeno a intervallo nel profilo del mandato M012 con la nota già chiesta dal mandato M132.",
+   "evidenze": [
+    {
+     "fonte": "Camera dei deputati, A.C. 3174-bis-A/R, testo a fronte, commi 35-54; Camera dei deputati, Servizio studi, dossier ID0016i «Legge di bilancio 2027 - Sintesi del contenuto» (A.S. 2132), 23/12/2026",
+     "dato": "Definizione delle controversie con l'Agenzia delle entrate e con l'Agenzia delle dogane: 90%, 40%, 15% e 5% del valore; IVA, risorse proprie UE e recupero di aiuti di Stato esclusi; perfezionamento entro il 16/9/2027"
+    },
+    {
+     "fonte": "Camera dei deputati, Servizio studi, dossier ID0016g «Sintesi degli emendamenti approvati», 21/12/2026",
+     "dato": "Approvati il 18/12/2026 gli emendamenti 10.023 (liti pendenti) e 41.017 (carichi degli enti territoriali affidati dal 2000 al 2023); il 41.013 non è nell'elenco"
+    },
+    {
+     "fonte": "Verbale della seduta del 22 dicembre 2026, decisione su 01-P12",
+     "dato": "Se una delle definizioni è entrata nella legge, il Consiglio dichiara il contrasto con l'impegno in vigore; quel gettito è una tantum e non copre nulla"
+    },
+    {
+     "fonte": "MEF, Dipartimento delle finanze, Bollettino delle entrate tributarie n. 296, ottobre 2026 (letto per il parere del 12 dicembre)",
+     "dato": "Incassi da accertamento e controllo gennaio-ottobre 2026: 13.899 mln, +8,4%"
+    },
+    {
+     "fonte": "GovernAI, europa/infrazioni.csv (EUR-Infra) e mandato M132",
+     "dato": "Quattro procedure su regimi fiscali di soggetti o redditi esteri, in messa in mora ex art. 258 TFUE"
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Il gettito atteso dalle liti e il numero di controversie interessate: i dossier letti non li indicano. Non so se il decreto di fine anno contenga altre riaperture per i decaduti. Manca una valutazione controfattuale ufficiale delle definizioni italiane dal 2016: l'effetto sull'adempimento è ricavato in gran parte da altri Paesi. Delle procedure d'infrazione conosco i titoli, non le lettere: una messa in mora non è una condanna."
+  },
+  {
+   "tema": "Drenaggio fiscale e scaglione IRPEF 2027 (01-P27, mandato M112)",
+   "parere": "Confermo: il maggior gettito da drenaggio non è deciso per legge, non crea spazio sulla spesa netta e non copre nulla; restituirlo è una riduzione d'imposta da compensare dentro il tetto. Il dato nuovo riguarda la distribuzione. La manovra porta a 55.000 euro il limite del secondo scaglione, ma solo per il 2027: il vantaggio massimo è 500 euro (10 punti su 5.000 euro) e va solo a chi supera 50.000 euro di imponibile. Compensa quindi una parte della perdita sopra quella soglia e non quella concentrata, secondo l'UPB, tra 32.000 e 48.000 euro. Essendo a termine, nel 2028 l'imposta risale oppure serve una nuova copertura: la microsimulazione del mandato M112 deve partire da questa norma e mostrare entrambi i casi. La misura corretta dei prezzi resta la media annua (3,15% nei primi undici mesi), non il 5,6% di novembre. A chi restituire è una scelta di valori che spetta al Consiglio.",
+   "evidenze": [
+    {
+     "fonte": "Camera dei deputati, A.C. 3174-bis-A/R, testo a fronte, comma 29",
+     "dato": "Per il 2027: 23% fino a 28.000 euro, 33% da 28.000 a 55.000, 43% oltre. Vantaggio massimo di 500 euro: calcolo dell'esperto"
+    },
+    {
+     "fonte": "ISTAT, Audizione sul DDL di bilancio 2027, 11/11/2026, p. 14-15 (letta per il parere del 12 dicembre)",
+     "dato": "Drenaggio: 6,5 mld nel 2026, 5,4 nel 2027 (inflazione al 2,8%), 3,5 nel 2028, addizionali comprese"
+    },
+    {
+     "fonte": "UPB, Audizione sul DDL di bilancio 2027, 12/11/2026, p. 66 (letta per il parere del 12 dicembre)",
+     "dato": "Dipendenti: prelievo superiore al sistema 2021 indicizzato tra 32.000 e 48.000 euro, fino a circa 3 punti a 40.000 euro"
+    },
+    {
+     "fonte": "Eurostat, HICP Italia, dati/serie/00c_inflazione_annua.csv; media dell'esperto",
+     "dato": "Ottobre e novembre 2026: 5,6%; media semplice dei tassi annui gennaio-novembre: 3,15%"
+    },
+    {
+     "fonte": "Quotidiano Nazionale, 27/12/2026",
+     "dato": "Circa 3,25 milioni di contribuenti interessati; rinnovo nel 2028 stimato in circa 1,5 mld (cifra di stampa, da verificare)"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Manca la distribuzione per decile di famiglia: ISTAT e UPB lavorano per contribuente e con perimetri diversi. Se l'energia resta cara, l'inflazione media 2027 può superare il 2,8%. In letteratura c'è disaccordo tra chi considera il drenaggio un aumento d'imposta non votato e chi un'entrata legittima in fase di consolidamento."
+  },
+  {
+   "tema": "Sequenza delle coperture sui consumi e tempi di cassa",
+   "parere": "Confermo il calendario deciso: prima le coperture progressive, poi quelle sui prezzi (dal 1° luglio 2028 il primo scaglione, dal 1° luglio 2029 le voci a carico delle famiglie, termine ultimo 1° gennaio 2030), con la restituzione pagata nello stesso semestre. Con inflazione al 5,6% e fiducia in calo non vedo ragioni per anticipare; rinviare ancora sull'IVA del gas urterebbe contro il limite europeo del 2030. Tre cautele di calcolo restano. La base dei sussidi dannosi va presa a regole ordinarie, non sull'incasso 2026 delle accise. Una detrazione abolita dal 2028 dà gettito soprattutto nel 2029, con la dichiarazione: chi spende nel 2028 ha un anno scoperto. SF13 e FN03 danno gettito pieno dopo il 2029 e non vanno contate per intero nel triennio. Lo spread di dicembre, tra 99 e circa 107 punti nelle quotazioni giornaliere, non soddisfa la regola di rientro e comunque non finanzia riduzioni d'imposta.",
+   "evidenze": [
+    {
+     "fonte": "contesto.json, indicatori",
+     "dato": "Inflazione 5,6% a novembre 2026; fiducia dei consumatori -24,9 (-8,3 sull'anno); spread medio di novembre 120,4 punti base"
+    },
+    {
+     "fonte": "MEF, Dipartimento delle finanze, Bollettino delle entrate tributarie n. 296, ottobre 2026 (letto per il parere del 12 dicembre)",
+     "dato": "Accisa sugli oli minerali gennaio-ottobre 2026: 18.960 mln, -8,7%"
+    },
+    {
+     "fonte": "programma/coperture_menu.csv",
+     "dato": "SAD12: 0,25-0,32 mld; FN01 0,55-0,70 con anno di regime 2029; SF13 0,80-1,50 mld con regime 2031; FN03 con regime 2032"
+    },
+    {
+     "fonte": "Teleborsa, 22 e 23/12/2026; QuiFinanza, 7/12/2026",
+     "dato": "Spread BTP-Bund: 105,46 punti il 22 dicembre, 106,54 il 23; 99 il 7 dicembre"
+    },
+    {
+     "fonte": "Benedek, De Mooij, Keen, Wingender, «Estimating VAT Pass Through», IMF Working Paper 15/214, 2015",
+     "dato": "Nell'area euro le variazioni dell'aliquota ordinaria IVA passano sui prezzi quasi per intero, quelle delle aliquote ridotte per circa il 30%"
+    },
+    {
+     "fonte": "giuridico/quadro.md, direttiva 2006/112/CE modificata dalla 2022/542",
+     "dato": "Aliquote IVA ridotte su combustibili fossili e gas da eliminare entro il 1/1/2030"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Quanta parte di accise e IVA passi sui prezzi in Italia oggi: le stime variano tra studi e prodotti. Manca la microsimulazione per famiglia che sommi drenaggio, detrazioni abolite e rincari (M112). La stima ufficiale del gettito dei sussidi dannosi (M002) non è arrivata. Le quotazioni giornaliere dello spread non coincidono per forza con la media mensile del cruscotto."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Resta lo strumento centrale: entrata decisa per legge, valida per la spesa netta e chiesta dalla raccomandazione UE del 10 luglio 2026. Non è una risorsa in più rispetto ai 7,37 mld del Piano strutturale. Il testo della Camera aggiunge e proroga agevolazioni, quindi la base di partenza è cambiata.",
+   "condizione": "Tabella delle 573 spese fiscali aggiornata alla legge in Gazzetta, con voci nuove, prorogate e rese stabili in evidenza (M035); ricalcolo di SF01, SF02, FN02, RB03, RB05 e AS03 (M055); gettito iscritto solo a cessazione effettiva e dopo la riconciliazione (M011, M050); decorrenza dal periodo d'imposta successivo (L. 212/2000)."
+  },
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "La variante ESSENZIALE agisce su frodi e crediti falsi senza deroghe europee. La proroga dell'inversione contabile è verificata sul testo della Camera (comma 135), non ancora in Gazzetta.",
+   "condizione": "Riscontro del comma 135 in Gazzetta e nessun secondo testo; decreto-legge solo se la legge slitta o il comma cambia. Notifica del d.lgs. 227/2026 entro il 31 dicembre. Nessun gettito da adempimento iscritto come copertura. Variante PIENA solo dopo la deroga dell'art. 395 (M001)."
+  },
+  {
+   "proposta": "01-P12",
+   "giudizio": "favorevole",
+   "motivo": "Confermo la variante ZERO, che non costa. La definizione delle liti pendenti (commi 35-54) e quella dei carichi degli enti territoriali (commi 164-166) sono nel testo della Camera: se diventano legge, il Consiglio deve dichiarare il contrasto con l'impegno, secondo la regola che si è dato il 22 dicembre."
+  },
+  {
+   "proposta": "01-P10",
+   "giudizio": "favorevole",
+   "motivo": "Confermo. Il PILOTA in tre settori con gruppo di confronto misura rendimento netto e falsi positivi prima di estendere l'analisi del rischio; il gettito atteso resta fuori dalle coperture."
+  },
+  {
+   "proposta": "01-P8",
+   "giudizio": "condizionato",
+   "motivo": "Abolire le detrazioni minori del 19% semplifica ed è progressivo solo se la quota studio compensa le famiglie con ISEE basso. Il gettito arriva soprattutto nel 2029, la quota studio si paga dal 2028. La manovra allarga la detrazione veterinaria che FN02 abolisce: il testo va riscritto sulla norma nuova.",
+   "condizione": "Stessa legge per FN01, FN02, FN03 e quota studio; FN02 aggiornata al comma 22 della manovra; anno scoperto 2028 dichiarato nel mandato M012; microsimulazione per famiglia e uscita graduale dalla soglia ISEE prima del voto (M112)."
+  },
+  {
+   "proposta": "01-P27",
+   "giudizio": "favorevole",
+   "motivo": "Favorevole alla variante ZERO: rende pubblici drenaggio e aliquota marginale effettiva senza spesa. È più utile ora che lo scaglione a 55.000 euro vale solo per il 2027 e cambia i conti tra un anno e l'altro. Le varianti con spesa sono riduzioni d'imposta da coprire dentro il tetto, non prima del mandato M112."
+  },
+  {
+   "proposta": "03-P1",
+   "giudizio": "condizionato",
+   "motivo": "La restituzione forfettaria ai redditi bassi conserva il segnale di prezzo e corregge la regressività. I valori del Catalogo dei sussidi dannosi sono teorici, a comportamento invariato, e il margine del fondo SAD oggi compensa altri fondi in difetto.",
+   "condizione": "Erogazione solo su gettito accertato (M002, M108), calcolato a regole ordinarie. Restituzione nello stesso semestre del rincaro. Nessuno sconto d'accisa per categoria; quota per le imprese sospesa finché non è verificata la base europea che sostituisce il regolamento 651/2014 dal 2027 (M051, M140)."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": "<",
+   "soglia": 112.0,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.8,
+   "periodo": "2026-12",
+   "probabilita": 0.8
+  },
+  {
+   "indicatore": "fiducia_consumatori",
+   "condizione": "<",
+   "soglia": -22.0,
+   "periodo": "2026-12",
+   "probabilita": 0.75
+  }
+ ]
+}
