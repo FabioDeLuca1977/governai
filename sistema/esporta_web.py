@@ -1266,6 +1266,10 @@ def parere_web(dati: dict) -> dict:
         errori += [f"{i}: ambito '{x}' non esiste in Governi a confronto" for x in g.get("ambiti", []) if x not in ambiti]
         errori += [f"{i}: nessun indicatore di Governi a confronto contiene '{x}'" for x in g.get("nomi", [])
                    if not any(x.lower() in n for n in nomi)]
+        nid = {n["id"] for n in (dati.get("notizie") or {}).get("notizie", [])}
+        errori += [f"{i}: notizia '{x}' non esiste" for x in a.get("risposte", []) if x not in nid]
+        errori += [f"{i}: nessun atto comincia con '{a['atti']}'" for _ in [0] if a.get("atti") and not any(
+            x["id"].startswith(a["atti"]) for x in (dati.get("osservatorio") or {}).get("atti", []))]
         cf = a.get("cifre") or {}
         errori += [f"{i}: serie '{cf['serie']}' delle cifre non scaricata" for _ in [0] if cf and cf.get("serie") not in serie]
         if not (a.get("indicatori") or a.get("serie") or g or cf):

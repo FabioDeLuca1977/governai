@@ -38,6 +38,18 @@ argomenti:
     pagina: {href: "#/programma/tasse", testo: "Quanto resta in tasca: tasse, contributi e netto, città per città", bollo: "#/programma/tasse?v=bollo"}
     tema: tasse
 
+  # Prima di «conti»: «manovra» e «legge di bilancio» vanno qui. Da rinnovare ogni anno.
+  #   risposte: notizie verificate da mostrare per prime, con il testo in breve e l'avviso
+  #   atti:     inizio del codice degli atti dell'Osservatorio che parlano dell'argomento
+  - id: manovra
+    titolo: Legge di bilancio 2027
+    icona: file-text
+    parole: [legge di bilancio, leggi di bilancio, manovr, " finanziaria ", bilancio 2027]
+    risposte: [voto-legge-bilancio-2027, spesa-600-miliardi]
+    atti: manovra-2027-
+    serie: [10k_voti_legge_bilancio_2027, 10i_bilancio_stato_2027_missioni]
+    pagina: {href: "#/programma/tasse?v=proposte", testo: "Quanto cambia in tasca con le regole dal 2027"}
+
   - id: conti
     titolo: Debito e conti pubblici
     icona: landmark
