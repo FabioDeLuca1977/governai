@@ -1,14 +1,24 @@
 # Commento dell'Osservatorio (vedi osservatorio/metodo.md)
 id: manovra-2027-lep-tpl-regioni
-titolo: "Servizi essenziali: livelli sociali senza soldi nuovi, Fondo per il trasporto locale sostituito da quota IRPEF"
+titolo: "Servizi essenziali e trasporto locale: Fondo sostituito da quota IRPEF, con qualche soldo in più di quanto previsto a ottobre"
 atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 119 e 131-134; Sezione II, programma 13.6; decreto legislativo (d.lgs.) 7 agosto 2026, n. 147, art. 33 (soppressione del Fondo per il trasporto pubblico locale, TPL)"
 tipo: legge di bilancio
 data: 2026-10-30
 stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale. Il decreto che fissa la quota IRPEF (imposta sul reddito delle persone fisiche) delle Regioni va adottato d'intesa entro il 31 dicembre 2026"
-dopo_voto: "Questa scheda descrive la proposta di ottobre 2026. La Camera l'ha poi cambiata, e il Parlamento l'ha approvata il 29 dicembre. Alcune misure qui sotto possono essere diverse o non esserci più: non le abbiamo ancora ricontrollate."
+dopo_voto: "Le misure principali sono state confermate, con più soldi per autobus e treni locali. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
+cambiata: true
+legge_finale:
+  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  punti:
+    - {esito: nuova, testo: "Trasporto pubblico locale: 105 milioni in più nel 2027 e 94 nel 2028 e nel 2029.", commi: "768"}
+    - {esito: confermata, testo: "Il fondo che bilancia la quota di IRPEF tra le Regioni sale da 50 a 150 milioni l'anno dal 2028. Le Regioni possono proporre come dividerlo entro il 30 giugno 2027.", commi: "766"}
+    - {esito: confermata, testo: "Servizi essenziali: Regioni e Comuni pagano con i soldi che hanno già, compresi quelli che ricevono dallo Stato.", commi: "846"}
+    - {esito: nuova, testo: "50 milioni in più nel 2027 per l'assistenza agli alunni con disabilità.", commi: "847"}
+    - {esito: confermata, testo: "Se un ente non garantisce i servizi essenziali, lo Stato può intervenire al suo posto.", commi: "846"}
 fonte: "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3174"
 tema: "04"
-in_breve: "Dal 2027 i 5,26 mld del Fondo per autobus e treni regionali non sono più un trasferimento: le Regioni ricevono una quota dell'IRPEF. Ci sono poi i livelli essenziali dei servizi sociali e dell'assistenza ad alunne e alunni con disabilità. Per garantirli, Regioni e Comuni devono «concorrere» con i soldi che hanno già."
+in_breve: "Dal 2027 le Regioni pagano autobus e treni locali con una parte delle tasse sui redditi, al posto di un fondo dello Stato. La legge aggiunge 105 milioni nel 2027 e 94 l'anno nel 2028 e nel 2029. I servizi sociali minimi li pagano Regioni e Comuni, con i soldi che hanno già, compresi quelli che ricevono dallo Stato. Per gli alunni con disabilità ci sono 50 milioni in più nel 2027."
+in_breve_ottobre: "Dal 2027 i 5,26 mld del Fondo per autobus e treni regionali non sono più un trasferimento: le Regioni ricevono una quota dell'IRPEF. Ci sono poi i livelli essenziali dei servizi sociali e dell'assistenza ad alunne e alunni con disabilità. Per garantirli, Regioni e Comuni devono «concorrere» con i soldi che hanno già."
 cifre_chiave:
   - numero: "5,26"
     unita: "mld l'anno"
@@ -105,3 +115,5 @@ revisioni:
     nota: "Aggiunte le cifre chiave, prese dai numeri già presenti."
   - data: 2026-11-15
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
+  - data: 2026-12-29
+    nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."

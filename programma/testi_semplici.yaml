@@ -4,12 +4,12 @@
 # Governo di oggi: titolo, in_breve e bilancio di ogni atto (originali in osservatorio/atti)
 atti:
   manovra-2027-banche-assicurazioni-energia:
-    titolo: "Più tasse a banche, assicurazioni, energia e a chi compra azioni"
-    in_breve: "Nel 2027 banche, assicurazioni e imprese dell'energia pagano circa 3,8 miliardi in più. Una parte è solo un anticipo. Chi compra azioni italiane paga 1,4 miliardi l'anno in più. È la fonte principale dei soldi della manovra."
+    titolo: "Banche ed energia: la tassa in più sugli utili di banche e assicurazioni non c'è più, il resto sì"
+    in_breve: "Il Parlamento ha cancellato la tassa in più del 3% sugli utili di banche e assicurazioni. Restano altre misure: le banche recuperano una parte delle spese solo negli anni successivi, le imprese dell'energia pagano più IRAP fino al 2029 e raddoppia la tassa sugli acquisti di azioni italiane."
     bilancio: "È giusto chiedere di più a chi guadagna molto, senza toccare lavoro e spesa delle famiglie. Ma 0,9 miliardi del 2027 sono solo un anticipo. La tassa sulle azioni pesa più sui risparmiatori che sulle banche. E le imprese dell'energia potrebbero far pagare la tassa ai clienti."
   manovra-2027-evasione-crediti:
-    titolo: "Nuove regole contro l'evasione e più anni per i crediti del Superbonus"
-    in_breve: "Quando un'impresa paga un'altra impresa, trattiene una piccola parte per il fisco: l'1% nel 2028, il 2% dal 2029. I crediti del Superbonus 2023 da usare nel 2027 si potranno usare in dieci anni. Le tasse su plastica monouso e bevande zuccherate slittano a luglio 2027."
+    titolo: "Nuove regole contro l'evasione; i crediti del Superbonus restano come prima"
+    in_breve: "Quando un'impresa paga un'altra impresa, trattiene un acconto per il fisco: 1% nel 2028, 2% nel 2029, 2,5% nel 2030 e 2031, 3% dal 2032. Il Parlamento ha cancellato la norma che divideva in dieci anni i crediti del Superbonus 2023. Le tasse su plastica monouso e bevande zuccherate slittano al 1° luglio 2027."
     bilancio: "Le regole contro l'evasione vanno nella direzione giusta. Ma trattenere il 2% può mettere in difficoltà imprese oneste che guadagnano poco. Chi ha già comprato i crediti del Superbonus si trova le regole cambiate. E un altro rinvio delle tasse su plastica e zucchero rende lo Stato meno credibile."
   manovra-2027-giochi:
     titolo: "Giochi: puntate più alte alle slot e un'estrazione del Lotto in più"
@@ -24,12 +24,12 @@ atti:
     in_breve: "I ministeri spendono circa 0,25 miliardi in meno ogni anno. Investimenti per 1,2-1,8 miliardi l'anno slittano al 2030-2032. L'Assegno di inclusione perde 100 milioni l'anno, perché non erano stati spesi. I soldi per rendere sicuri gli edifici pubblici contro i terremoti scendono da 60 a 30 milioni l'anno, fino al 2030."
     bilancio: "Va bene ridurre le spese di ogni anno. Non va bene che il risparmio più grande venga dal rinvio dei lavori e della prevenzione dei terremoti. E non si dice con chiarezza quali programmi vengono tagliati."
   manovra-2027-lavoro-giovani-e-madri:
-    titolo: "Aiuti stabili alle madri che lavorano, sconti di un anno ai giovani"
-    in_breve: "Circa un milione di madri che lavorano, con almeno due figli, riceve 100 euro al mese, in modo stabile. Un mese in più di congedo è pagato all'80%. Altri aiuti valgono un solo anno: sconti a chi assume e una tassa dell'1% sugli aumenti di stipendio dei giovani."
+    titolo: "Aiuti stabili alle madri che lavorano, sconti di un anno a chi assume e ai giovani"
+    in_breve: "Le madri che lavorano, con almeno due figli, possono avere 100 euro al mese, con alcune condizioni. Il congedo pagato all'80% dura almeno un mese in più. Per i giovani il Parlamento ha cambiato la proposta: niente tassa all'1% sugli aumenti. Chi ha meno di 30 anni e trova il primo posto fisso nel privato paga l'IRPEF sul 70% dello stipendio, solo per il 2027 ed entro 40.000 euro."
     bilancio: "Bene gli aiuti stabili alle famiglie: danno certezza. Non bene i tanti sconti di un solo anno: costano molto, si sovrappongono e nessuno misura i risultati. Restano fuori i servizi ai bambini piccoli."
   manovra-2027-pensioni-e-anziani:
     titolo: "Pensioni: aumenti più piccoli sopra quattro volte il minimo, 300 euro dai 75 anni"
-    in_breve: "Nel 2027 le pensioni sopra quattro volte il minimo crescono meno dei prezzi. Lo Stato risparmia 0,9 miliardi l'anno, per sempre. Con una parte paga, per un solo anno, una carta da 300 euro per la salute a 5,5 milioni di persone dai 75 anni in su. Ci sono 850 milioni l'anno per uscire prima dal lavoro, ma le regole arriveranno con un'altra legge."
+    in_breve: "Nel 2027 le pensioni sopra quattro volte il minimo crescono meno dei prezzi, ma tra 4 e 6 volte un po' più di quanto previsto a ottobre. Chi ha almeno 75 anni e pensioni fino a 28.000 euro riceve 300 euro una sola volta per la salute. C'è una nuova uscita a 64 anni, in prova. Il fondo per uscire prima dal lavoro si riduce a 164,7 milioni, solo per il 2029."
     bilancio: "Bene proteggere le pensioni basse e pagare prima la liquidazione ai dipendenti pubblici. Non bene un taglio che dura per sempre in cambio di una carta che dura un anno. Non bene mettere da parte 850 milioni l'anno senza dire per che cosa."
   manovra-2027-bollo-auto:
     titolo: "Niente bollo su un'auto a persona"
@@ -37,31 +37,31 @@ atti:
     bilancio: "È un aiuto semplice, stabile e utile a chi non può fare a meno dell'auto. Ma costa molto e non si dice quali soldi lo pagano. Vale anche per chi ha redditi alti e aiuta le auto che inquinano. Con la stessa cifra si potrebbe aiutare di più chi ha bisogno."
   manovra-2027-energia-ferrovie-in-deficit:
     titolo: "Energia e ferrovie pagate facendo più debito"
-    in_breve: "Nel 2027 e 2028 lo Stato spende circa 10,6 miliardi a debito, perché l'Europa lo permette per l'energia. I soldi vanno a ferrovie, sconti sull'elettricità per le imprese, pannelli solari ed edifici pubblici. Dal 2029 una parte del costo passa sulle bollette di tutti."
+    in_breve: "Lo Stato spende a debito per energia e ferrovie, perché l'Europa lo permette. I soldi vanno a ferrovie, elettricità per le imprese, pannelli solari, edifici pubblici e biometano. Il Parlamento ha riscritto le regole sulle centrali idroelettriche e ha aggiunto soldi per le ferrovie a Verona e a Trento. Dal 2029 una parte del costo passa sulle bollette."
     bilancio: "Bene obbligare le imprese aiutate a investire in energia pulita. Bene anche i lavori su ospedali e scuole. Non bene usare il debito per ferrovie già previste e mettere poi una parte del costo in bolletta. Le grandi opere ricevono miliardi senza uno studio indipendente che dica se servono."
   manovra-2027-comuni-debiti-avanzo:
     titolo: "Comuni in difficoltà: il debito è cancellato, ma si paga fino al 2051"
     in_breve: "Lo Stato cancella 2,84 miliardi di prestiti ai grandi Comuni in difficoltà. Però quei Comuni continuano a versare la stessa cifra ogni anno fino al 2051. Ci sono anche 400 milioni per i Comuni che non riescono più a pagare i debiti. Chi ha fatto previsioni prudenti può usare prima i soldi avanzati."
     bilancio: "Va bene premiare i Comuni prudenti. Non va bene chiamare cancellato un debito che si paga fino al 2051. E non va bene dare 400 milioni a pochi Comuni senza chiedere servizi migliori e senza spiegare perché sono in crisi."
   manovra-2027-lep-tpl-regioni:
-    titolo: "Servizi sociali minimi senza soldi nuovi; autobus e treni locali pagati con una parte delle tasse"
-    in_breve: "Oggi lo Stato dà alle Regioni 5,26 miliardi per autobus e treni locali. Dal 2027 le Regioni ricevono invece una parte delle tasse sui redditi. La legge fissa anche i servizi sociali minimi per tutti, ma Regioni e Comuni devono pagarli con i soldi che hanno già."
+    titolo: "Servizi sociali minimi con pochi soldi nuovi; autobus e treni locali pagati con una parte delle tasse"
+    in_breve: "Dal 2027 le Regioni pagano autobus e treni locali con una parte delle tasse sui redditi, al posto di un fondo dello Stato. La legge aggiunge 105 milioni nel 2027 e 94 l'anno nel 2028 e nel 2029. I servizi sociali minimi li pagano Regioni e Comuni, con i soldi che hanno già, compresi quelli che ricevono dallo Stato. Per gli alunni con disabilità ci sono 50 milioni in più nel 2027."
     bilancio: "Va bene dare alle Regioni un'entrata propria e regole uguali per tutti. Non va bene promettere servizi essenziali senza dire quanto costano e chi li paga. Anche il passaggio dei fondi per autobus e treni resta scoperto."
   manovra-2027-scuola-universita:
-    titolo: "Scuola: la proposta di ottobre toglieva posti, poi la Camera ha cancellato il taglio"
-    in_breve: "Da settembre 2027 la scuola perde 4.925 posti da insegnante e 2.049 posti di altro personale, come segreterie e collaboratori. Il motivo è il calo degli alunni. I soldi risparmiati vanno allo Stato, non alla scuola. Finisce anche il premio ai dipartimenti universitari migliori: dal 2028 quei 271 milioni l'anno vanno ad altri progetti degli atenei."
+    titolo: "Scuola: il taglio dei posti è stato cancellato"
+    in_breve: "Il Parlamento ha cancellato il taglio di 4.925 posti da insegnante e 2.049 posti di altro personale. Il contributo per le scuole paritarie vale per tre anni. All'università finisce il premio ai dipartimenti migliori: dal 2028 quei 271 milioni l'anno vanno ad altri progetti degli atenei."
     bilancio: "Va bene seguire il calo degli alunni senza licenziare nessuno. Non va bene che la scuola non tenga nulla del risparmio, e che il taglio non guardi dove gli studenti sono più in difficoltà. Il premio alla ricerca si chiude senza aver controllato se funzionava."
   manovra-2027-payback-farmaci-dispositivi:
     titolo: "Farmaci e dispositivi medici: le imprese restituiscono meno soldi"
-    in_breve: "Se la spesa per farmaci e dispositivi medici supera un limite, le imprese devono restituire una parte alle Regioni. La manovra alza il limite e fa uno sconto alle aziende farmaceutiche che investono in Italia. Si chiude anche un vecchio conto di circa 4 miliardi sui dispositivi: 1,4 li paga lo Stato."
+    in_breve: "Se la spesa per farmaci e dispositivi medici supera un limite, le imprese restituiscono una parte alle Regioni. La legge alza i limiti. Per il 2026 lo sconto di 160 milioni va a tutte le aziende farmaceutiche; dal 2028 solo a chi investe in Italia. Il vecchio conto dei dispositivi 2019-2023 si paga a rate dal 2027 al 2032, e una parte la mette lo Stato."
     bilancio: "Bene chiudere il vecchio conto a rate, alzare limiti che non erano realistici e dare prima i farmaci per le malattie gravi. Non bene lo sconto solo ad alcune aziende, scelte con criteri del Governo: l'Europa potrebbe contestarlo. E lo Stato paga una parte del vecchio conto più bassa di quella già giudicata giusta."
   manovra-2027-sanita-fondo-e-personale:
-    titolo: "Sanità: 2,4 miliardi l'anno in più, in buona parte già assegnati"
-    in_breve: "I soldi per la sanità crescono di 2,4 miliardi l'anno. Circa 1,4 miliardi hanno già una destinazione: ospedali, pronto soccorso, ore in più contro le liste d'attesa. Rispetto alla ricchezza del Paese, però, la sanità scende dal 6,1% del 2027 a circa il 6,0% del 2028."
+    titolo: "Sanità: circa 2,9 miliardi in più nel 2027, in parte già assegnati"
+    in_breve: "Il Parlamento ha aggiunto altri soldi alla sanità. In tutto sono circa 2,87 miliardi in più nel 2027, 2,85 nel 2028 e 2,66 dal 2029 (somma nostra). Una parte ha già una destinazione: ospedali, pronto soccorso, ore in più contro le liste d'attesa. I soldi aggiunti sono quasi tutti liberi per le Regioni."
     bilancio: "Bene l'aiuto stabile a chi lavora al pronto soccorso. Non bene che resti poco alle Regioni per servizi nuovi. Le ore contro le attese durano un anno e nessuno misura i risultati. Si alza il limite di spesa per le cliniche private convenzionate senza chiedere nulla in cambio. E la sanità pesa un po' meno sulla ricchezza del Paese."
   manovra-2027-difesa-clausola-ue:
     titolo: "Più soldi alla difesa, pagati facendo debito"
-    in_breve: "La spesa per la difesa cresce di circa 5,3 miliardi nel 2027 e 5,8 nel 2028. Gran parte è a debito: l'Europa in questi anni lo permette. Una parte della spesa però resta anche quando il permesso finisce."
+    in_breve: "La legge aumenta la spesa per la difesa, ma il Parlamento ha cambiato molte cifre. Il fondo per le forze di riserva scende e dal 2032 non c'è più. Le missioni internazionali ricevono 367,9 milioni in più nel 2027, invece di 520. Crescono invece gli organici militari, con una spesa senza scadenza, e i soldi per le caserme. Nasce anche un fondo contro le minacce ibride."
     bilancio: "Va bene rafforzare la sicurezza e rispettare gli impegni con Europa e NATO. Non va bene pagare quasi tutto a debito. Non si dice quali programmi finanzia il fondo da 2,6 miliardi, né come si pagheranno le spese che restano dopo il 2028."
   dl-2026-185-ex-ilva:
     titolo: "Ex ILVA: aiuti a chi rischia il lavoro nell'acciaieria"

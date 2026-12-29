@@ -1,14 +1,28 @@
 # Commento dell'Osservatorio (vedi osservatorio/metodo.md)
 id: manovra-2027-banche-assicurazioni-energia
-titolo: "Più tasse su banche, assicurazioni e imprese dell'energia, e imposta raddoppiata sugli acquisti di azioni"
+titolo: "Più tasse sull'energia e sugli acquisti di azioni; cancellata quella in più sugli utili di banche e assicurazioni"
 atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 15, 16, 18, 19, 20 e 21 (Titolo II, Capo III)"
 tipo: legge di bilancio
 data: 2026-10-30
 stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale."
-dopo_voto: "Questa scheda descrive la proposta di ottobre 2026. La Camera l'ha poi cambiata, e il Parlamento l'ha approvata il 29 dicembre. Alcune misure qui sotto possono essere diverse o non esserci più: non le abbiamo ancora ricontrollate."
+dopo_voto: "La legge approvata è diversa dalla proposta. Il totale di 3,8 miliardi non vale più, e un nuovo totale non lo abbiamo. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
+cambiata: true
+legge_finale:
+  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  punti:
+    - {esito: cancellata, testo: "Tassa in più di 3 punti sugli utili di banche e assicurazioni nel 2027 e 2028, e nuovo limite sull'imposta delle riserve delle assicurazioni.", commi: "68-75"}
+    - {esito: cambiata, testo: "Spese amministrative delle banche: non più un taglio per sempre delle deduzioni IRAP. Ora, sia per l'IRES sia per l'IRAP, il 23% di queste spese non si può dedurre subito ma si recupera nei 7 anni successivi.", commi: "76-77"}
+    - {esito: nuova, testo: "Le assicurazioni deducono solo in parte, e in tre anni, le provvigioni pagate per vendere le polizze.", commi: "76"}
+    - {esito: cambiata, testo: "Le spese di pubblicità si deducono in tre anni solo per le imprese dell'energia, non più per le banche.", commi: "76"}
+    - {esito: confermata, testo: "Nel 2027 le banche deducono gli interessi al 96% invece che al 97%.", commi: "76"}
+    - {esito: confermata, testo: "La tassa sugli acquisti di azioni italiane raddoppia: dallo 0,4% allo 0,8%, e dallo 0,04% allo 0,08% per le operazioni ad alta frequenza.", commi: "68"}
+    - {esito: confermata, testo: "Fondazioni bancarie ed enti non commerciali pagano le tasse sul 55% degli utili ricevuti, invece che sul 50%.", commi: "70-71"}
+    - {esito: confermata, testo: "Le banche rinviano al 2028 e al 2029 alcune deduzioni previste per il 2027.", commi: "79"}
+    - {esito: confermata, testo: "L'IRAP delle imprese dell'energia sale di 5 punti nel 2027 e di 3 nel 2028 e 2029. È vietato scaricare l'aumento sui prezzi.", commi: "80-83"}
 fonte: "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=19&codice=leg.19.pdl.camera.3174.19PDL0221150"
 tema: "01"
-in_breve: "Banche, assicurazioni e imprese dell'energia pagano circa 3,8 miliardi in più nel 2027, in parte solo come anticipo. Chi compra azioni italiane paga 1,4 miliardi l'anno in più. È la principale copertura della manovra."
+in_breve: "Il Parlamento ha cancellato la tassa in più del 3% sugli utili di banche e assicurazioni. Restano altre misure: le banche recuperano una parte delle spese solo negli anni successivi, le imprese dell'energia pagano più IRAP fino al 2029 e raddoppia la tassa sugli acquisti di azioni italiane."
+in_breve_ottobre: "Banche, assicurazioni e imprese dell'energia pagano circa 3,8 miliardi in più nel 2027, in parte solo come anticipo. Chi compra azioni italiane paga 1,4 miliardi l'anno in più. È la principale copertura della manovra."
 cifre_chiave:
   - numero: "3,8"
     unita: "mld"
@@ -115,3 +129,5 @@ revisioni:
     nota: "Aggiunte le cifre chiave, prese dai numeri già presenti."
   - data: 2026-11-15
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
+  - data: 2026-12-29
+    nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."

@@ -1,15 +1,27 @@
 # Commento dell'Osservatorio (vedi osservatorio/metodo.md). Scritto da un agente AI; non rivisto da una persona esperta.
 id: manovra-2027-pensioni-e-anziani
-titolo: "Pensioni 2027: meno adeguamento sopra quattro volte il minimo, carta da 300 euro dai 75 anni, fondo da 850 milioni"
+titolo: "Pensioni 2027: meno adeguamento sopra quattro volte il minimo, 300 euro dai 75 anni, nuova uscita a 64 anni in prova"
 atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 50, 51, 52, 53, 54 e 55"
 tipo: legge di bilancio
 data: 2026-10-30
 stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale."
-dopo_voto: "Questa scheda descrive la proposta di ottobre 2026. La legge approvata il 29 dicembre è diversa. Il fondo per uscire prima dal lavoro scende da 850 milioni l'anno per tre anni a 164,7 milioni, solo nel 2029. Le pensioni tra 4 e 6 volte il minimo crescono un po' di più: 90% e 60% dell'inflazione, invece di 85% e 53%. La carta da 300 euro diventa un contributo una tantum. C'è una nuova uscita a 64 anni, in prova. Il giudizio qui sotto è ancora quello di ottobre. (Sintesi ufficiale del Senato, 23 dicembre 2026, commi 212-234)"
+dopo_voto: "La legge approvata è diversa dalla proposta. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
 cambiata: true
+legge_finale:
+  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  punti:
+    - {esito: cambiata, testo: "Aumento delle pensioni nel 2027: 90% dell'inflazione tra 4 e 5 volte il minimo, 60% tra 5 e 6 volte. A ottobre erano 85% e 53%.", commi: "234"}
+    - {esito: cambiata, testo: "I 300 euro dai 75 anni sono un contributo dato una sola volta, non più una carta. Il fondo per il 2027 è di 1.645 milioni.", commi: "226-231"}
+    - {esito: cambiata, testo: "Fondo per uscire prima dal lavoro: da 850 milioni l'anno per tre anni a 164,7 milioni, solo nel 2029.", commi: "222"}
+    - {esito: nuova, testo: "Pensione a 64 anni in prova, per chi entro il 31 dicembre 2026 ha già 64 anni e 39 di contributi, 38 per le donne. Si chiede entro il 30 aprile 2027. È calcolata tutta con il sistema contributivo e all'inizio non può superare quattro volte il minimo. Sono esclusi militari, forze di polizia e personale operativo dei vigili del fuoco. Fino all'età della pensione di vecchiaia non si può lavorare, salvo lavori occasionali fino a 5.000 euro l'anno.", commi: "212-221"}
+    - {esito: cambiata, testo: "APE sociale prorogata al 2027, estesa anche a chi ha cominciato a versare contributi dal 1996, con alcune condizioni.", commi: "210-211"}
+    - {esito: confermata, testo: "Prestazione per anziani non autosufficienti: la soglia ISEE sale da 6.000 a 12.000 euro.", commi: "232"}
+    - {esito: confermata, testo: "I dipendenti pubblici che escono per limiti di età o di servizio ricevono la liquidazione prima: l'attesa si accorcia dal 2028 e sparisce dal 2030. Le somme più alte si pagano ancora a rate: tutto in una volta solo dal 2035.", commi: "207-208"}
+    - {esito: confermata, testo: "Chi può andare in pensione anticipata nel 2027 e resta al lavoro riceve i propri contributi in busta paga.", commi: "233"}
 fonte: "https://www.camera.it/leg19/126?leg=19&idDocumento=3174"
 tema: "02"
-in_breve: "Nel 2027 le pensioni sopra quattro volte il minimo crescono meno dell'inflazione: lo Stato risparmia 0,9 miliardi netti l'anno, in modo permanente. Una parte finanzia, per un solo anno, una carta da 300 euro per spese sanitarie a 5,5 milioni di persone con 75 anni e più. Un fondo da 850 milioni l'anno per uscire prima dal lavoro sarà regolato da una legge successiva."
+in_breve: "Nel 2027 le pensioni sopra quattro volte il minimo crescono meno dei prezzi, ma tra 4 e 6 volte un po' più di quanto previsto a ottobre. Chi ha almeno 75 anni e pensioni fino a 28.000 euro riceve 300 euro una sola volta per la salute. C'è una nuova uscita a 64 anni, in prova. Il fondo per uscire prima dal lavoro si riduce a 164,7 milioni, solo per il 2029."
+in_breve_ottobre: "Nel 2027 le pensioni sopra quattro volte il minimo crescono meno dell'inflazione: lo Stato risparmia 0,9 miliardi netti l'anno, in modo permanente. Una parte finanzia, per un solo anno, una carta da 300 euro per spese sanitarie a 5,5 milioni di persone con 75 anni e più. Un fondo da 850 milioni l'anno per uscire prima dal lavoro sarà regolato da una legge successiva."
 cifre_chiave:
   - numero: "0,9"
     unita: "mld l'anno"
@@ -116,3 +128,5 @@ revisioni:
     nota: "Aggiunte le cifre chiave, prese dai numeri già presenti."
   - data: 2026-11-15
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
+  - data: 2026-12-29
+    nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."

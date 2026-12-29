@@ -2610,7 +2610,7 @@
         <p class="nota" style="margin-top:-8px">Legge di bilancio 2027 e decreti di fine 2026, commentati su fatti e valori: chi ci guadagna, chi paga. Nessun partito.</p>
         <div class="griglia g2-d">
           <a class="card" href="#/osservatorio"><p class="etichetta">I ${A.length} atti sui 10 valori della Carta</p>${barreValori(A)}</a>
-          <div class="osserv-recenti">${recenti.map((x) => `<a class="card atto-card" href="#/osservatorio/${encodeURIComponent(x.id)}"><p class="etichetta">${esc(x.tipo || "")}${x.dopo_voto ? " · proposta di ottobre" + (x.cambiata ? ", poi cambiata" : "") : ""}</p><h3 class="titolo-card">${x.s ? due(x.s.titolo, x.titolo) : esc(x.titolo)}</h3>${strisciaValori(x, false)}</a>`).join("")}</div>
+          <div class="osserv-recenti">${recenti.map((x) => `<a class="card atto-card" href="#/osservatorio/${encodeURIComponent(x.id)}"><p class="etichetta">${esc(x.tipo || "")}${x.legge_finale ? " · confrontata con la legge finale" : x.dopo_voto ? " · proposta di ottobre" : ""}</p><h3 class="titolo-card">${x.s ? due(x.s.titolo, x.titolo) : esc(x.titolo)}</h3>${strisciaValori(x, false)}</a>`).join("")}</div>
         </div>
       </section>`;
   }
@@ -2636,7 +2636,14 @@
       const lista = (v) => `<ul class="testo-lettura">${v.map((y) => `<li>${voce(y)}</li>`).join("")}</ul>`;
       const g = sel.governai || {}, val = sel.valori || [], cg = sel.chi_guadagna || [], cp = sel.chi_paga || [];
       const sa = segniAtto(sel), conta = (x) => Object.values(sa).filter((y) => y === x).length;
-      const voci = [["in-30", "In 30 secondi"], ["fatti", "I fatti"], ["chi", "Chi guadagna, chi paga"], ...(sel.rischi_giuridici ? [["rischi", "Rischi giuridici"]] : []), ["giudizio", "Il giudizio sui valori"], ["governai", "GovernAI sullo stesso tema"], ...((sel.cosa_cambieremmo || []).length ? [["cambieremmo", "Che cosa cambieremmo"]] : []), ...((sel.fonti || []).length ? [["fonti", "Fonti"]] : []), ["discussione", "Discussione"]];
+      const LF = sel.legge_finale, ESITO = { confermata: ["favorevole", "circle-check", "Confermata"], cambiata: ["attenzione", "refresh-cw", "Cambiata"], cancellata: ["alto", "x", "Cancellata"], nuova: ["info", "plus", "Nuova"] };
+      const cifreK = (sel.cifre_chiave || []).length ? `<div class="cifre-chiave">${sel.cifre_chiave.map((c) => `<div class="cifra-k"><p class="numero">${esc(c.numero)}<small>${esc(c.unita || "")}</small></p><p class="cifra-etichetta">${esc(c.etichetta || "")}</p>${c.fonte ? `<p class="nota cifra-fonte">${esc(c.fonte)}</p>` : ""}</div>`).join("")}</div>` : "";
+      const finale = LF ? `<section class="blocco" id="finale" aria-labelledby="h-finale"><h2 id="h-finale">Che cosa è rimasto nella legge</h2>
+            <p class="nota">Confronto tra la proposta di ottobre e la legge approvata il 29 dicembre 2026.</p>
+            <ul class="testo-lettura legge-finale">${LF.punti.map((y) => `<li>${chip(ESITO[y.esito])} ${esc(y.testo)} <span class="nota">(${/[-,]/.test(y.commi) ? "commi" : "comma"} ${esc(y.commi)})</span></li>`).join("")}</ul>
+            ${LF.mancano ? `<p><strong>Che cosa manca:</strong> ${esc(LF.mancano)}</p>` : ""}
+            <p class="nota">Fonte: sintesi ufficiale di Senato e Camera, 23 dicembre 2026, ${ext(LF.fonte, "documento")}. Il Senato non ha più cambiato il testo.</p></section>` : "";
+      const voci = [["in-30", "In 30 secondi"], ...(LF ? [["finale", "Nella legge finale"]] : []), ["fatti", LF ? "La proposta di ottobre" : "I fatti"], ["chi", "Chi guadagna, chi paga"], ...(sel.rischi_giuridici ? [["rischi", "Rischi giuridici"]] : []), ["giudizio", "Il giudizio sui valori"], ["governai", "GovernAI sullo stesso tema"], ...((sel.cosa_cambieremmo || []).length ? [["cambieremmo", "Che cosa cambieremmo"]] : []), ...((sel.fonti || []).length ? [["fonti", "Fonti"]] : []), ["discussione", "Discussione"]];
       const ordine = ["+", "-", "="];
       const giudizio = [...val].sort((a, b) => ordine.indexOf(a.segno) - ordine.indexOf(b.segno));
       return `<nav class="briciole" aria-label="Briciole di pane"><a href="#/osservatorio">Governo di oggi</a><span aria-hidden="true">›</span><a href="#/osservatorio?tipo=${encodeURIComponent(sel.tipo || "")}">${esc(sel.tipo || "")}</a></nav>
@@ -2646,25 +2653,26 @@
             <p class="etichetta">${esc(sel.tipo || "")}${sel.tema && D.aree[sel.tema] ? " · " + esc(D.aree[sel.tema]) : ""}</p>
             <h1>${due(sel.s.titolo, sel.titolo)}</h1>
             <p class="nota">${esc(sel.atto || "")}${sel.data ? " · " + esc(dataBreve(sel.data)) : ""}${sel.stato ? " · " + esc(sel.stato) : ""}${sel.fonte ? " · " + ext(sel.fonte, "testo ufficiale") : ""}</p>
-            ${sel.dopo_voto ? `<div class="avviso attenzione" style="margin:14px 0"><div class="avviso-titolo">${icona("triangle-alert")}Scritta sulla proposta di ottobre</div><p>${esc(sel.dopo_voto)}</p></div>` : ""}
+            ${sel.dopo_voto ? `<div class="avviso attenzione" style="margin:14px 0"><div class="avviso-titolo">${icona("triangle-alert")}${sel.legge_finale ? "Confrontata con la legge finale" : "Scritta sulla proposta di ottobre"}</div><p>${esc(sel.dopo_voto)}</p></div>` : ""}
             ${indiceMobile(voci)}
           </header>
           <section class="card riassunto blocco" id="in-30" aria-labelledby="h-30" style="margin-top:0">
             <h2 id="h-30">In 30 secondi</h2>
             <p class="testo-lettura grande">${due(sel.s.in_breve, sel.in_breve || "")}</p>
-            ${(sel.cifre_chiave || []).length ? `<div class="cifre-chiave">${sel.cifre_chiave.map((c) => `<div class="cifra-k"><p class="numero">${esc(c.numero)}<small>${esc(c.unita || "")}</small></p><p class="cifra-etichetta">${esc(c.etichetta || "")}</p>${c.fonte ? `<p class="nota cifra-fonte">${esc(c.fonte)}</p>` : ""}</div>`).join("")}</div>` : ""}
-            <p class="etichetta" style="margin-top:16px">Il giudizio sui 10 valori della Carta</p>
+            ${LF ? "" : cifreK}
+            <p class="etichetta" style="margin-top:16px">Il giudizio sui 10 valori della Carta${LF ? " · proposta di ottobre" : ""}</p>
             ${strisciaValori(sel, true)}
             <p class="nota">${conta("+")} a favore · ${conta("-")} contro${conta("±") ? ` · ${conta("±")} in parte sì e in parte no` : ""}${conta("=") ? ` · ${conta("=")} ${conta("=") === 1 ? "neutro" : "neutri"}` : ""} · ${D.valori.length - Object.keys(sa).length} non toccati. <a href="#giudizio" data-ancora>Il perché di ogni giudizio</a></p>
             <div class="riassunto-cifre">
               <a href="#chi" data-ancora class="cifra"><span class="numero">${cg.length}</span><span>gruppi ci guadagnano</span></a>
               <a href="#chi" data-ancora class="cifra"><span class="numero">${cp.length}</span><span>gruppi pagano</span></a>
             </div>
-            ${sel.bilancio ? `<div class="nel-complesso"><p class="etichetta">${icona("scale")}Nel complesso</p><p class="testo-lettura">${due(sel.s.bilancio, sel.bilancio)}</p></div>` : ""}
+            ${sel.bilancio ? `<div class="nel-complesso"><p class="etichetta">${icona("scale")}Nel complesso${LF ? " · proposta di ottobre" : ""}</p><p class="testo-lettura">${due(sel.s.bilancio, sel.bilancio)}</p></div>` : ""}
           </section>
+          ${finale}
           ${avviso}
           <section class="blocco" id="fatti" aria-labelledby="h-fatti">
-            <h2 id="h-fatti">I fatti</h2>
+            <h2 id="h-fatti">${LF ? "La proposta di ottobre" : "I fatti"}</h2>${LF ? `<p class="nota">Da qui in poi leggi l'analisi fatta a ottobre, prima dei cambiamenti del Parlamento.</p>${sel.in_breve_ottobre ? `<p class="testo-lettura">${esc(sel.in_breve_ottobre)}</p>` : ""}${cifreK}` : ""}
             ${(sel.cosa_fa || []).length ? `<h3>Che cosa fa</h3>${lista(sel.cosa_fa)}` : ""}
             ${(sel.numeri || []).length ? `<h3>I numeri</h3><div class="tabella-box"><table class="tabella a-card numeri-atto"><thead><tr><th>Voce</th><th>Valore</th></tr></thead><tbody>${sel.numeri.map((n) => `<tr><td class="principale">${esc(n.voce)}${n.fonte ? `<span class="nota fonte-num">${esc(n.fonte)}</span>` : ""}</td><td data-etichetta="Valore" class="valore-num">${esc(n.valore)}</td></tr>`).join("")}</tbody></table></div>` : ""}
           </section>
@@ -2697,7 +2705,7 @@
       ${quadroValori(vis)}
       <nav class="schede" aria-label="Tipo di atto">${TIPI_ATTO.filter(([k]) => k === "tutti" || A.some((x) => x.tipo === k)).map(([k, t]) => `<a href="#/osservatorio${k === "tutti" ? "" : "?tipo=" + encodeURIComponent(k)}" ${k === tipo ? 'aria-current="page"' : ""}>${esc(t)} <span class="conta">${k === "tutti" ? A.length : A.filter((x) => x.tipo === k).length}</span></a>`).join("")}</nav>
       ${legendaValori()}
-      <div class="griglia g2-d">${vis.map((x) => `<a class="card atto-card" href="#/osservatorio/${encodeURIComponent(x.id)}"><p class="etichetta">${esc(x.tipo || "")}${x.dopo_voto ? " · proposta di ottobre" + (x.cambiata ? ", poi cambiata" : "") : ""}${x.tema && D.aree[x.tema] ? " · " + esc(D.aree[x.tema]) : ""}</p><h3 class="titolo-card">${x.s ? due(x.s.titolo, x.titolo) : esc(x.titolo)}</h3>${strisciaValori(x, false)}<p class="nota riga2">${x.s ? due(x.s.in_breve, x.in_breve || "") : esc(x.in_breve || "")}</p></a>`).join("")}</div>
+      <div class="griglia g2-d">${vis.map((x) => `<a class="card atto-card" href="#/osservatorio/${encodeURIComponent(x.id)}"><p class="etichetta">${esc(x.tipo || "")}${x.legge_finale ? " · confrontata con la legge finale" : x.dopo_voto ? " · proposta di ottobre" : ""}${x.tema && D.aree[x.tema] ? " · " + esc(D.aree[x.tema]) : ""}</p><h3 class="titolo-card">${x.s ? due(x.s.titolo, x.titolo) : esc(x.titolo)}</h3>${strisciaValori(x, false)}<p class="nota riga2">${x.s ? due(x.s.in_breve, x.in_breve || "") : esc(x.in_breve || "")}</p></a>`).join("")}</div>
       <p class="nota" style="margin-top:16px"><a href="#/osservatorio/metodo">Il metodo</a> · ${A.length} atti commentati · ultimo aggiornamento ${esc(dataBreve(A.flatMap((x) => (x.revisioni || []).map((r) => r.data)).sort().pop() || ""))}</p>`;
   }
 
@@ -3417,8 +3425,8 @@
         ${attiTrovati.slice(0, 2).map((a) => `<div class="parere-atto"><h2><a href="#/osservatorio/${esc(a.id)}">${a.s ? due(a.s.titolo, a.titolo) : esc(a.titolo)}</a></h2>
           ${a.stato ? `<p><strong>Stato:</strong> ${esc(a.stato)}</p>` : ""}
           <p class="nota">${esc(a.atto || a.tipo || "")}${aggiornatoAl(a) ? ` · scheda aggiornata al ${esc(dataBreve(aggiornatoAl(a)))}` : ""}</p>
-          ${a.dopo_voto ? `<div class="avviso attenzione" style="margin:10px 0"><div class="avviso-titolo">${icona("triangle-alert")}Scritta sulla proposta di ottobre</div><p>${esc(a.dopo_voto)}</p></div>` : ""}
-          ${a.in_breve ? `<p>${a.dopo_voto ? "<strong>La proposta di ottobre:</strong> " : ""}${esc(a.in_breve)}</p>` : ""}
+          ${a.dopo_voto ? `<div class="avviso attenzione" style="margin:10px 0"><div class="avviso-titolo">${icona("triangle-alert")}${a.legge_finale ? "Confrontata con la legge finale" : "Scritta sulla proposta di ottobre"}</div><p>${esc(a.dopo_voto)}</p></div>` : ""}
+          ${a.in_breve ? `<p>${a.dopo_voto && !a.legge_finale ? "<strong>La proposta di ottobre:</strong> " : ""}${esc(a.in_breve)}</p>` : ""}
           <p><a class="btn s" href="#/osservatorio/${esc(a.id)}">${icona("arrow-right")}La scheda completa: cifre, chi guadagna e chi paga</a></p></div>`).join("")}
         <p class="nota">Lo stato è quello scritto nella scheda alla data indicata: le leggi in Parlamento possono essere cambiate nel frattempo. Se è superato, <a href="#/partecipa">segnalalo</a>.</p></div>` : "";
     // notizie già verificate che rispondono: quelle scelte per l'argomento, oppure quelle trovate quando non ci sono dati né atti
@@ -3452,8 +3460,8 @@
       ${/carburant|benzin|gasolio|diesel|accis/.test(normTesto(q)) ? `<p class="sezione"><a class="btn" href="#/programma/tasse?v=carburanti">${icona("arrow-right")}Quanto costano benzina e gasolio, e quante tasse ci paghi</a></p>` : A && A.pagina ? `<p class="sezione"><a class="btn" href="${esc(/bollo|automobilist/.test(normTesto(q)) && A.pagina.bollo ? A.pagina.bollo : A.pagina.href)}">${icona("arrow-right")}${esc(/bollo|automobilist/.test(normTesto(q)) && A.pagina.bollo ? "Il bollo auto regione per regione" : A.pagina.testo)}</a></p>` : ""}
       ${serie.length ? `<section class="sezione" aria-labelledby="pr-serie"><div class="sezione-testa"><h2 id="pr-serie">Dati ufficiali scaricati</h2><a href="#/dati/fonti">Tutte le ${CAT.length} serie</a></div><p class="nota" style="margin-top:-8px">Serie che il sistema scarica da solo dalle fonti ufficiali, con la data dell'ultimo scarico. Apri una serie per vedere i numeri.</p><div class="pr-serie">${serie.map((x) => serieScheda(x)).join("")}</div></section>` : ""}
       ${(() => { const giaSu = inBreveAtti ? attiTrovati.slice(0, 2) : []; const altri = atti.filter((a) => !giaSu.includes(a)); return altri.length ? `<section class="sezione" aria-labelledby="pr-atti"><div class="sezione-testa"><h2 id="pr-atti">${attiArg.length ? "Misura per misura" : "Che cosa sta facendo il governo"}</h2><a href="#/osservatorio">Tutti gli atti commentati</a></div><p class="nota" style="margin-top:-8px">Atti del Governo in carica letti con il nostro metro: fatti, chi ci guadagna, chi paga.</p>
-        ${attiArg.length && altri.some((a) => a.dopo_voto) ? `<div class="avviso attenzione"><div class="avviso-titolo">${icona("triangle-alert")}Schede scritte sulla proposta di ottobre</div><p>La legge è stata poi cambiata alla Camera e approvata il 29 dicembre 2026. Finora ne abbiamo ricontrollate solo alcune parti: dove abbiamo trovato una differenza, qui sotto c'è scritto. Le altre misure possono essere diverse.</p></div>` : ""}
-        <ul class="nt-lista">${altri.map((a) => `<li><a class="card" href="#/osservatorio/${esc(a.id)}"><span class="nt-ic">${icona("file-text")}</span><span><strong>${a.s ? due(a.s.titolo, a.titolo) : esc(a.titolo)}</strong><span class="nota">${a.dopo_voto && a.cambiata ? esc(a.dopo_voto) : (a.dopo_voto ? "<strong>Proposta di ottobre.</strong> " : "") + (a.s ? due(a.s.in_breve, a.in_breve || "") : esc(a.in_breve || ""))}</span></span></a></li>`).join("")}</ul></section>` : ""; })()}
+        ${attiArg.length && altri.some((a) => a.dopo_voto && !a.legge_finale) ? `<div class="avviso attenzione"><div class="avviso-titolo">${icona("triangle-alert")}Schede scritte sulla proposta di ottobre</div><p>La legge è stata poi cambiata alla Camera e approvata il 29 dicembre 2026. Finora ne abbiamo ricontrollate solo alcune parti: dove abbiamo trovato una differenza, qui sotto c'è scritto. Le altre misure possono essere diverse.</p></div>` : ""}
+        <ul class="nt-lista">${altri.map((a) => `<li><a class="card" href="#/osservatorio/${esc(a.id)}"><span class="nt-ic">${icona("file-text")}</span><span><strong>${a.s ? due(a.s.titolo, a.titolo) : esc(a.titolo)}</strong><span class="nota">${(a.dopo_voto && !a.legge_finale ? "<strong>Proposta di ottobre.</strong> " : "") + (a.s ? due(a.s.in_breve, a.in_breve || "") : esc(a.in_breve || ""))}</span></span></a></li>`).join("")}</ul></section>` : ""; })()}
       ${notizie.some((n) => !risposte.includes(n)) ? `<section class="sezione" aria-labelledby="pr-notizie"><h2 id="pr-notizie">Notizie verificate</h2><ul class="nt-lista">${notizie.filter((n) => !risposte.includes(n)).map((n) => `<li><a class="card" href="#/notizie/${esc(n.id)}"><span class="nt-ic">${icona("newspaper")}</span><span><strong>«${esc(n.titolo)}»</strong><span class="chips">${chipGiudizio(n.giudizio)}</span></span></a></li>`).join("")}</ul></section>` : ""}
       ${proposte.length ? `<section class="sezione" aria-labelledby="pr-proposte"><h2 id="pr-proposte">Che cosa faremmo noi</h2><div class="proposte-lista">${proposte.map((p) => cardProposta(p)).join("")}</div></section>` : ""}
       ${haDati ? `<div class="avviso info sezione"><div class="avviso-titolo">${icona("message-circle-question")}Vuoi un'analisi più a fondo?</div><p>Il governo ombra può esaminare la tua domanda con esperti, ministri e opposizione leale, e lascia un verbale pubblico. <a href="${esc(linkConsiglio())}" target="_blank" rel="noopener">Chiedi un approfondimento<span class="vh"> (si apre in una nuova scheda)</span></a></p></div>` : ""}

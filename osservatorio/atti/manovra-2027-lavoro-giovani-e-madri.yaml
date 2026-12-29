@@ -5,11 +5,24 @@ atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 42, 43
 tipo: legge di bilancio
 data: 2026-10-30
 stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale."
-dopo_voto: "Questa scheda descrive la proposta di ottobre 2026. La legge approvata il 29 dicembre è diversa. Per il bonus alle madri, il limite di 40.000 euro di reddito vale solo per chi ha due figli: con tre o più figli non c'è. Le altre misure non le abbiamo ancora ricontrollate. (Sintesi ufficiale del Senato, 23 dicembre 2026, commi 247-250)"
+dopo_voto: "La legge approvata è diversa dalla proposta. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
 cambiata: true
+legge_finale:
+  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  punti:
+    - {esito: cambiata, testo: "Bonus di 100 euro al mese alle madri che lavorano: il limite di 40.000 euro di reddito vale solo per chi ha due figli. Dura fino ai 10 anni del secondo figlio; con tre o più, fino ai 18 del più piccolo. È escluso il lavoro domestico.", commi: "247-250"}
+    - {esito: cambiata, testo: "Giovani: cancellata la tassa dell'1% sugli aumenti di stipendio. Al suo posto, chi ha meno di 30 anni ed è assunto per la prima volta a tempo indeterminato nel 2026 o 2027 paga l'IRPEF sul 70% dello stipendio, entro 40.000 euro, solo per il 2027.", commi: "174"}
+    - {esito: cambiata, testo: "Solo per il 2027, chi assume madri a tempo indeterminato deduce il 40% in più del costo del lavoro, non l'80%. Per i giovani sotto i 36 anni resta il 40%. Vale solo se aumentano i dipendenti.", commi: "172-173"}
+    - {esito: confermata, testo: "Congedo all'80%: un mese in più per il primo figlio, due per il secondo, tre dal terzo.", commi: "267"}
+    - {esito: cambiata, testo: "Fondo di 100 euro l'anno per ogni nato dal 2027. A 18 anni si può chiedere di spostare i soldi in una pensione integrativa. Cambiate le regole su chi li gestisce e sulla detrazione dei versamenti della famiglia: 19%, fino a 1.000 euro.", commi: "251-257"}
+    - {esito: confermata, testo: "Voucher fino a 500 euro al mese per tre mesi per nido e baby-sitter, per chi lavora in autonomia. È una prova dal 2027 al 2029.", commi: "268"}
+    - {esito: confermata, testo: "Sconti sui contributi per chi assume donne, giovani e nel Mezzogiorno nel 2027.", commi: "168-171"}
+    - {esito: confermata, testo: "Solo per il 2027, beni e servizi dal datore di lavoro senza tasse fino a 2.000 euro anche sotto i 31 anni.", commi: "175"}
+    - {esito: confermata, testo: "Solo per il 2027, imposta del 15% su una parte dello stipendio dei dipendenti pubblici non dirigenti: fino a 800 euro, con redditi fino a 50.000. Esclusi militari e forze di polizia che hanno già uno sconto fiscale proprio.", commi: "291"}
 fonte: "https://www.camera.it/leg19/126?leg=19&idDocumento=3174"
 tema: "02"
-in_breve: "Le misure per le famiglie diventano stabili. Circa un milione di madri lavoratrici con almeno due figli riceve 100 euro al mese. Il congedo parentale pagato all'80% dura un mese in più. Le misure per il lavoro restano invece di un solo anno. Sono sgravi per chi assume e un'aliquota del 15% sul salario accessorio pubblico. I giovani pagano un'imposta ridotta all'1% sugli aumenti di stipendio, al posto dell'IRPEF (l'imposta sul reddito)."
+in_breve: "Le madri che lavorano, con almeno due figli, possono avere 100 euro al mese, con alcune condizioni. Il congedo pagato all'80% dura almeno un mese in più. Per i giovani il Parlamento ha cambiato la proposta: niente tassa all'1% sugli aumenti. Chi ha meno di 30 anni e trova il primo posto fisso nel privato paga l'IRPEF sul 70% dello stipendio, solo per il 2027 ed entro 40.000 euro."
+in_breve_ottobre: "Le misure per le famiglie diventano stabili. Circa un milione di madri lavoratrici con almeno due figli riceve 100 euro al mese. Il congedo parentale pagato all'80% dura un mese in più. Le misure per il lavoro restano invece di un solo anno. Sono sgravi per chi assume e un'aliquota del 15% sul salario accessorio pubblico. I giovani pagano un'imposta ridotta all'1% sugli aumenti di stipendio, al posto dell'IRPEF (l'imposta sul reddito)."
 cifre_chiave:
   - numero: "1.070"
     unita: "mln l'anno"
@@ -120,3 +133,5 @@ revisioni:
     nota: "Aggiunte le cifre chiave, prese dai numeri già presenti."
   - data: 2026-11-15
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
+  - data: 2026-12-29
+    nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."

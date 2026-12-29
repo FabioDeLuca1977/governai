@@ -5,7 +5,14 @@ atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, art. 3"
 tipo: legge di bilancio
 data: 2026-10-30
 stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale. Sostituisce l'esenzione per il solo 2027 del d.l. 162/2026, art. 2"
-dopo_voto: "Questa scheda descrive la proposta di ottobre 2026. La Camera l'ha poi cambiata, e il Parlamento l'ha approvata il 29 dicembre. Alcune misure qui sotto possono essere diverse o non esserci più: non le abbiamo ancora ricontrollate."
+dopo_voto: "Le misure principali sono state confermate. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
+legge_finale:
+  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  punti:
+    - {esito: confermata, testo: "Dal 2027 una persona non paga il bollo su un solo veicolo assicurato: un'auto a benzina o gasolio fino a 80 kW, anche ibrida, oppure una moto o un motorino.", commi: "5-18"}
+    - {esito: confermata, testo: "Lo Stato rimborsa Regioni e Province autonome: 2.293,5 milioni nel 2027, fino a 2.361,5 milioni l'anno dal 2030.", commi: "5-18"}
+    - {esito: confermata, testo: "Rimborso fino a 385,71 euro l'anno per una sola auto da 6 a 9 posti, a benzina o gasolio e fino a 133 kW, delle famiglie con più di tre figli, di cui almeno uno minorenne.", commi: "5-18"}
+    - {esito: nuova, testo: "Solo per il 2027 il superbollo si paga sopra 200 kW invece che sopra 185.", commi: "147-149"}
 fonte: "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=19&codice=leg.19.pdl.camera.3174.19PDL0221150"
 tema: "03"
 in_breve: "Dal 2027 ogni persona non paga il bollo su un'auto a benzina o gasolio fino a 80 kW (o su una moto o un motorino). Costa circa 2,3 miliardi l'anno senza scadenza, pagati dallo Stato alle Regioni."
@@ -102,3 +109,5 @@ revisioni:
     nota: "Aggiunte le cifre chiave, prese dai numeri già presenti."
   - data: 2026-11-15
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
+  - data: 2026-12-29
+    nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."

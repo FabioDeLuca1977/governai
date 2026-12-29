@@ -5,7 +5,18 @@ atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 135, 1
 tipo: legge di bilancio
 data: 2026-10-30
 stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale."
-dopo_voto: "Questa scheda descrive la proposta di ottobre 2026. La Camera l'ha poi cambiata, e il Parlamento l'ha approvata il 29 dicembre. Alcune misure qui sotto possono essere diverse o non esserci più: non le abbiamo ancora ricontrollate."
+dopo_voto: "Le misure principali sono state confermate. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
+legge_finale:
+  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  punti:
+    - {esito: confermata, testo: "Investimenti dei ministeri ridotti dal 2027 al 2029 e aumentati dal 2030 al 2032. La Difesa è esclusa.", commi: "861-862"}
+    - {esito: confermata, testo: "La Presidenza del Consiglio versa allo Stato 60 milioni l'anno e l'ENIT 30 milioni nel 2027.", commi: "861-865"}
+    - {esito: confermata, testo: "Assegno di inclusione: 100 milioni l'anno in meno, in base al controllo della spesa effettiva.", commi: "866"}
+    - {esito: confermata, testo: "I ministeri tagliano anche le spese di ogni giorno, in modo stabile. La sintesi non riporta le cifre: quelle qui sotto sono di ottobre.", commi: "861-862"}
+    - {esito: confermata, testo: "Cambiano le regole del Fondo unico giustizia.", commi: "868-870"}
+    - {esito: cambiata, testo: "Avvocato pagato dallo Stato: nuove regole per la domanda. Se l'ordine degli avvocati la respinge, si può ripresentare al giudice.", commi: "871-872"}
+    - {esito: confermata, testo: "Emergenze nazionali: si possono usare somme non spese, fino a 50 milioni nel 2027, 100 nel 2028 e 150 nel 2029.", commi: "762"}
+  mancano: "Il fondo contro i terremoti negli edifici pubblici è stato rivisto (comma 760), ma la sintesi non riporta le cifre: quelle qui sotto sono di ottobre. Il fondo che paga le sentenze è di 1.760 milioni nel 2027 (comma 879), mentre la nostra scheda di ottobre indicava 1,9 miliardi: la sintesi non spiega la differenza. Non abbiamo trovato i 120 milioni l'anno del fondo per le amministrazioni."
 fonte: "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3174"
 tema: "01"
 in_breve: "I ministeri tagliano circa 0,24-0,26 mld l'anno di spesa corrente e rinviano al 2030-2032 investimenti per 1,2-1,8 mld l'anno. Si tolgono 100 mln l'anno all'Assegno di inclusione perché non spesi. Il fondo per rendere sicuri contro i terremoti gli edifici pubblici scende da 60 a 30 mln l'anno, spalmato fino al 2030."
@@ -113,3 +124,5 @@ revisioni:
     nota: "Aggiunte le cifre chiave, prese dai numeri già presenti."
   - data: 2026-11-15
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
+  - data: 2026-12-29
+    nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."

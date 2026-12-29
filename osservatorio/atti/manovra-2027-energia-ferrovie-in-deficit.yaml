@@ -5,10 +5,25 @@ atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 76, 77
 tipo: legge di bilancio
 data: 2026-10-30
 stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale. L'attivazione della clausola da parte del Consiglio UE era attesa all'ECOFIN (il Consiglio dei ministri dell'economia e delle finanze dell'UE) di novembre 2026."
-dopo_voto: "Questa scheda descrive la proposta di ottobre 2026. La Camera l'ha poi cambiata, e il Parlamento l'ha approvata il 29 dicembre. Alcune misure qui sotto possono essere diverse o non esserci più: non le abbiamo ancora ricontrollate."
+dopo_voto: "L'impianto è confermato, ma alcune parti sono cambiate. Il totale di 10,6 miliardi è quello di ottobre. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
+cambiata: true
+legge_finale:
+  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  punti:
+    - {esito: cambiata, testo: "I 1.600 milioni del 2027 e 2028 vanno al progetto dei nodi di Genova e al Terzo valico dei Giovi.", commi: "433"}
+    - {esito: nuova, testo: "Alcuni fondi della linea adriatica cambiano destinazione: una parte resta all'alta velocità adriatica, un'altra va a un fondo generale dei ministeri. La sintesi non dà le cifre.", commi: "438-441"}
+    - {esito: nuova, testo: "Aperto un conto della società Stretto di Messina per i soldi del ponte.", commi: "438-441"}
+    - {esito: nuova, testo: "125 milioni tra il 2028 e il 2032 per il nodo ferroviario di Verona.", commi: "438-441"}
+    - {esito: nuova, testo: "Circonvallazione di Trento, verso il Brennero: tra 35 e 60 milioni in più ogni anno dal 2031 al 2035.", commi: "443"}
+    - {esito: cambiata, testo: "Centrali idroelettriche: restano 800 milioni tra il 2028 e il 2030, ma le regole sono riscritte. Metà va agli impianti con concessione in corso, metà a quelli con concessione scaduta. I guadagni andranno in parte alle Regioni e in parte a ridurre le bollette.", commi: "451-463"}
+    - {esito: confermata, testo: "Fotovoltaico: 800 milioni nel 2028 e 200 l'anno nel 2029 e 2030.", commi: "464-465"}
+    - {esito: cambiata, testo: "Edifici pubblici più efficienti: restano 1,6 miliardi, ma per le piscine solo se le gestiscono enti sportivi senza fine di lucro.", commi: "466-467"}
+    - {esito: confermata, testo: "Biometano: fino a 700 milioni tra il 2028 e il 2030 per gli impianti. Lo Stato ne mette al massimo 100, nel 2028. Il resto, e l'incentivo alla produzione, si paga con le tariffe del gas. Serve il sì della Commissione europea.", commi: "468-471"}
+    - {esito: confermata, testo: "Aiuti sull'elettricità alle imprese: nel 2029 e 2030 si pagano con le bollette. Le imprese devono reinvestire tutto l'aiuto in energia pulita. Serve ancora il sì della Commissione europea.", commi: "472-480"}
 fonte: "https://www.camera.it/leg19/126?leg=19&idDocumento=3174"
 tema: "03"
-in_breve: "Circa 10,6 miliardi nel 2027-2028 sono spesi in disavanzo grazie alla clausola europea per la sicurezza energetica. Vanno a ferrovie, sconti sull'elettricità per le imprese, fotovoltaico, edifici pubblici più efficienti e biometano. Dal 2029 una parte del costo passa sulle bollette di tutti. Le imprese aiutate devono investire in energia pulita almeno quanto ricevono."
+in_breve: "Lo Stato spende a debito per energia e ferrovie, perché l'Europa lo permette. I soldi vanno a ferrovie, elettricità per le imprese, pannelli solari, edifici pubblici e biometano. Il Parlamento ha riscritto le regole sulle centrali idroelettriche e ha aggiunto soldi per le ferrovie a Verona e a Trento. Dal 2029 una parte del costo passa sulle bollette."
+in_breve_ottobre: "Circa 10,6 miliardi nel 2027-2028 sono spesi in disavanzo grazie alla clausola europea per la sicurezza energetica. Vanno a ferrovie, sconti sull'elettricità per le imprese, fotovoltaico, edifici pubblici più efficienti e biometano. Dal 2029 una parte del costo passa sulle bollette di tutti. Le imprese aiutate devono investire in energia pulita almeno quanto ricevono."
 cifre_chiave:
   - numero: "10,6"
     unita: "mld"
@@ -117,3 +132,5 @@ revisioni:
     nota: "Aggiunte le cifre chiave, prese dai numeri già presenti."
   - data: 2026-11-15
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
+  - data: 2026-12-29
+    nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."

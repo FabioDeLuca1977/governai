@@ -1488,3 +1488,6 @@ a.card:hover { border-color:var(--c-bordo-forte); }
 .scadenze.senza-data li{ grid-template-columns:1fr; }
 .nome-ufficiale summary{ cursor:pointer; font-size:14px; color:var(--c-testo-2); padding:4px 0; }
 .nome-ufficiale p{ font-size:14px; margin:4px 0; overflow-wrap:anywhere; }
+.legge-finale{ list-style:none; padding-left:0; }
+.legge-finale li{ margin-bottom:14px; }
+.legge-finale .chip{ margin-right:4px; }

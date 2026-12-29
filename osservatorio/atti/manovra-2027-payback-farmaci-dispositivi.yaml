@@ -5,10 +5,21 @@ atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, art. 71, art
 tipo: legge di bilancio
 data: 2026-10-30
 stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale."
-dopo_voto: "Questa scheda descrive la proposta di ottobre 2026. La Camera l'ha poi cambiata, e il Parlamento l'ha approvata il 29 dicembre. Alcune misure qui sotto possono essere diverse o non esserci più: non le abbiamo ancora ricontrollate."
+dopo_voto: "La legge approvata è diversa dalla proposta soprattutto nei tempi. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
+cambiata: true
+legge_finale:
+  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  punti:
+    - {esito: cambiata, testo: "Sconto di 160 milioni per il 2026: vale per tutte le aziende farmaceutiche, in proporzione.", commi: "388"}
+    - {esito: cambiata, testo: "Lo sconto per chi investe in Italia parte dal 2028, non dal 2027.", commi: "390-395"}
+    - {esito: confermata, testo: "Dal 2028 sale dello 0,2% il limite per gli acquisti diretti di farmaci.", commi: "389-396"}
+    - {esito: cambiata, testo: "Restano fino a 70 milioni l'anno, dal 2027 al 2029, per dare prima i farmaci contro malattie gravi senza alternative. Il Parlamento ha cambiato tempi e regole della richiesta.", commi: "397-405"}
+    - {esito: confermata, testo: "Il limite per i dispositivi medici sale al 4,7% dal 2027.", commi: "409"}
+    - {esito: cambiata, testo: "Dispositivi 2019-2023: le aziende pagano a rate fino al 2032, non più fino al 2031. Lo Stato mette 350 milioni l'anno dal 2028 al 2031, come previsto.", commi: "409-414"}
 fonte: "https://www.camera.it/leg19/126?leg=19&idDocumento=3174"
 tema: "06"
-in_breve: "Quando la spesa per farmaci e dispositivi supera il tetto, le imprese restituiscono una parte alle Regioni (il «payback»). La manovra alza i tetti e riduce fino a 160 milioni l'anno il ripiano, cioè la restituzione, delle imprese farmaceutiche che investono in Italia. Chiude anche il conto dei dispositivi medici 2019-2023: circa 4 miliardi, di cui 1,4 pagati dallo Stato."
+in_breve: "Se la spesa per farmaci e dispositivi medici supera un limite, le imprese restituiscono una parte alle Regioni. La legge alza i limiti. Per il 2026 lo sconto di 160 milioni va a tutte le aziende farmaceutiche; dal 2028 solo a chi investe in Italia. Il vecchio conto dei dispositivi 2019-2023 si paga a rate dal 2027 al 2032, e una parte la mette lo Stato."
+in_breve_ottobre: "Quando la spesa per farmaci e dispositivi supera il tetto, le imprese restituiscono una parte alle Regioni (il «payback»). La manovra alza i tetti e riduce fino a 160 milioni l'anno il ripiano, cioè la restituzione, delle imprese farmaceutiche che investono in Italia. Chiude anche il conto dei dispositivi medici 2019-2023: circa 4 miliardi, di cui 1,4 pagati dallo Stato."
 cifre_chiave:
   - numero: "4"
     unita: "mld"
@@ -108,3 +119,5 @@ revisioni:
     nota: "Aggiunte le cifre chiave, prese dai numeri già presenti."
   - data: 2026-11-15
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
+  - data: 2026-12-29
+    nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."

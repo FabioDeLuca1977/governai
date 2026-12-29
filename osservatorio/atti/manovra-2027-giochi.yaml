@@ -5,7 +5,18 @@ atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 23, 25
 tipo: legge di bilancio
 data: 2026-10-30
 stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale."
-dopo_voto: "Questa scheda descrive la proposta di ottobre 2026. La Camera l'ha poi cambiata, e il Parlamento l'ha approvata il 29 dicembre. Alcune misure qui sotto possono essere diverse o non esserci più: non le abbiamo ancora ricontrollate."
+dopo_voto: "Le misure principali sono state confermate, con alcune aggiunte. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
+legge_finale:
+  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  punti:
+    - {esito: confermata, testo: "Cambiano i limiti di giocata e di vincita delle slot e il prelievo dello Stato. La sintesi non riporta le cifre: 2 e 200 euro sono quelle di ottobre.", commi: "85-87"}
+    - {esito: nuova, testo: "La parte minima delle giocate che le videolotterie restituiscono in vincite è fissata all'82%. La sintesi non dice qual era prima.", commi: "88-92"}
+    - {esito: nuova, testo: "Le sale bingo possono ridurre il montepremi dal 70% al 69%.", commi: "88-92"}
+    - {esito: confermata, testo: "Concessioni di scommesse, macchinette e bingo prorogate a pagamento fino al 31 dicembre 2029.", commi: "102-108"}
+    - {esito: confermata, testo: "Si riduce la distanza da rispettare quando una sala bingo si sposta in un altro Comune. La sintesi non dà la cifra: da 30 a 15 km è quella di ottobre.", commi: "105-108"}
+    - {esito: confermata, testo: "Gratta e Vinci prorogato fino al 31 dicembre 2029 per 188 milioni.", commi: "109"}
+    - {esito: confermata, testo: "Un'estrazione in più del Lotto e del SuperEnalotto il mercoledì.", commi: "110-112"}
+    - {esito: nuova, testo: "1 milione in più nel 2027 e nel 2028 al fondo contro le dipendenze.", commi: "110-112"}
 fonte: "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=19&codice=leg.19.pdl.camera.3174.19PDL0221150"
 tema: "01"
 in_breve: "Lo Stato ricava circa 0,75 miliardi nel 2027 dai giochi. Proroga fino al 2029 le concessioni senza gara, raddoppia la puntata massima delle slot e aggiunge un'estrazione del Lotto. Chiude anche con uno sconto e senza interessi un vecchio debito dei concessionari."
@@ -114,3 +125,5 @@ revisioni:
     nota: "Aggiunte le cifre chiave, prese dai numeri già presenti."
   - data: 2026-11-15
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
+  - data: 2026-12-29
+    nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."

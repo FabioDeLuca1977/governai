@@ -5,7 +5,14 @@ atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 123, 1
 tipo: legge di bilancio
 data: 2026-10-30
 stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale. Per l'art. 124 i Comuni devono deliberare entro il 1° marzo 2027"
-dopo_voto: "Questa scheda descrive la proposta di ottobre 2026. La Camera l'ha poi cambiata, e il Parlamento l'ha approvata il 29 dicembre. Alcune misure qui sotto possono essere diverse o non esserci più: non le abbiamo ancora ricontrollate."
+dopo_voto: "Le misure principali sono state confermate. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
+legge_finale:
+  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  punti:
+    - {esito: confermata, testo: "Fondo di 200 milioni nel 2028 e altri 200 nel 2029 per gli enti in dissesto o in difficoltà.", commi: "804-807"}
+    - {esito: confermata, testo: "I Comuni sopra 20.000 abitanti in forte difficoltà possono ottenere la cancellazione del vecchio debito, ma versano ogni anno una somma pari al risparmio fino al 2051.", commi: "809-814"}
+    - {esito: confermata, testo: "Chi ha i conti in ordine può usare prima i risparmi degli anni passati, ma non per le spese fisse.", commi: "825-826"}
+    - {esito: confermata, testo: "I contratti tra pubblico e privato contano come debito dell'ente, a meno che l'ufficio statistico europeo (Eurostat) non li consideri fuori dal debito pubblico.", commi: "834-841"}
 fonte: "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3174"
 tema: "04"
 in_breve: "Lo Stato cancella 2,84 mld di prestiti fatti ai grandi Comuni in difficoltà. Ma questi Comuni continuano a versare ogni anno la stessa cifra fino al 2051. Per la relazione tecnica l'effetto sui conti pubblici è neutro. In più ci sono 400 mln per i Comuni in dissesto e una regola che lascia usare prima l'avanzo a chi ha fatto previsioni prudenti."
@@ -100,3 +107,5 @@ revisioni:
     nota: "Aggiunte le cifre chiave, prese dai numeri già presenti."
   - data: 2026-11-15
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
+  - data: 2026-12-29
+    nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."
