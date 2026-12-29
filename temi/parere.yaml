@@ -12,6 +12,15 @@
 # Regola: un argomento senza dati scaricati non si aggiunge. Prima lo script, poi l'argomento.
 
 argomenti:
+  # Prima di tutti: «bonus casa nella legge di bilancio» deve venire qui, non in «manovra».
+  - id: bonus-casa
+    titolo: Bonus per i lavori in casa
+    icona: house
+    parole: [ristruttur, bonus cas, bonus edil, bonus mobil, ecobonus, sismabonus, condomin, lavori in casa]
+    risposte: [bonus-casa-2027, superbonus]
+    serie: [10l_bonus_casa_percentuali, 10l_bonus_casa_costo]
+    tema: casa
+
   - id: lavoro
     titolo: Occupazione e lavoro
     icona: briefcase

@@ -60,7 +60,7 @@ temi:
     icona: house
     domanda: Perché trovare una casa a un prezzo giusto è così difficile?
     area: "04"
-    notizie: [superbonus]
+    notizie: [bonus-casa-2027, superbonus]
     lezioni: [prezzo, soldi]
     problemi: [case-popolari-attesa, affitto-famiglie-povere, affitti-studio-insegnamento]
     indicatori: []

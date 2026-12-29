@@ -3509,7 +3509,7 @@
       const sp = n.tipo === "spiegazione";
       return `
         <nav class="briciole" aria-label="Briciole di pane"><a href="#/notizie">Verifica le notizie</a><span aria-hidden="true">›</span><span aria-current="page">${sp ? "Spiegazione troppo semplice" : "Notizia"}</span></nav>
-        <p class="etichetta sez-etichetta">${sp ? "Si sente dire" : "Circola sui social"} · verificata il ${esc(dataBreve(n.data))}</p>
+        <p class="etichetta sez-etichetta">${n.origine ? esc(n.origine) : sp ? "Si sente dire" : "Circola sui social"} · verificata il ${esc(dataBreve(n.data))}</p>
         <h1 class="nt-titolo">«${esc(n.titolo)}»</h1>
         <div class="verdetto"><p class="etichetta">Il nostro verdetto</p>
         <div class="chips">${chipGiudizio(n.giudizio)}${statoChip(n.id)}${n.tema ? `<span class="chip">${icona("tag")}${esc(n.tema)}</span>` : ""}</div>
