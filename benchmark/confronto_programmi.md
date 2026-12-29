@@ -137,5 +137,5 @@ Sono le idee più promettenti segnalate dalle ricerche, ognuna con la sua fonte 
 
 - **Programmi elettorali 2022:** per alcuni partiti sono stati letti tramite sintesi di fact-checking (Pagella Politica, AGI) e non sui documenti depositati al Ministero dell'Interno.
 - **Proposte recenti non trovate:** per alcuni partiti e temi le proposte 2025-2026 non sono state reperite (21 righe "da verificare"), soprattutto su cultura, acqua e trasporto locale.
-- **Manovra 2027:** è in discussione e può cambiare. Le stime distributive dell'UPB e i dossier parlamentari non erano ancora disponibili. Alcune cifre vengono dalla relazione illustrativa del disegno di legge, altre da stampa specializzata.
+- **Manovra 2027:** il Parlamento l'ha approvata il 29 dicembre 2026. Questo confronto usa il testo di ottobre e non è ancora stato ricontrollato su quello approvato. Le stime distributive dell'UPB e i dossier parlamentari non erano ancora disponibili. Alcune cifre vengono dalla relazione illustrativa del disegno di legge, altre da stampa specializzata.
 - **Aggiornamento:** questo confronto si aggiorna con la stessa procedura quando cambia la manovra o arrivano nuovi programmi.

@@ -12,7 +12,7 @@ dopo i costi veri: RAL per il dipendente (i contributi del datore sono a parte),
 utile per le imprese e le società.
 Parte 2, famiglie. Famiglie tipo con lavoro dipendente: netto, Assegno unico, imposte locali sulla casa e sull'auto.
 Parte 3, confronto con Francia, Germania e Spagna (OCSE Taxing Wages) e controllo incrociato del calcolo italiano.
-Parte 4, proposte non ancora legge (A.C. 3174-bis, manovra 2027), calcolate a parte.
+Parte 4, regole dal 2027 (manovra approvata il 29/12/2026, non ancora in Gazzetta), calcolate a parte.
 """
 from __future__ import annotations
 
@@ -360,7 +360,7 @@ def tabella_proposte(LU: dict) -> list[dict]:
         dopo = ricavi - imposta - contr
         out.append({"proposta": "Forfettario fino a 100.000 euro (art. 9, c. 2)", "caso": f"Professionista, ricavi {C.eur(ricavi)}, nessun costo",
                     "netto_legge_2026": oggi["netto"], "netto_proposta": round(dopo, 2), "differenza": round(dopo - oggi["netto"], 2),
-                    "nota": "oggi: regime ordinario oltre 85.000 di ricavi; con la proposta IVA dovuta oltre 85.000" if ricavi > 85000 else "già forfettario oggi"})
+                    "nota": "oggi: regime ordinario oltre 85.000 di ricavi; dal 2027 IVA dovuta oltre 85.000" if ricavi > 85000 else "già forfettario oggi"})
     for ral in (30000.0, 50000.0, 60000.0, 70000.0, 100000.0):
         a = dipendente(ral, m)["netto"]
         with irpef_2027():
@@ -376,9 +376,9 @@ def tabella_proposte(LU: dict) -> list[dict]:
         out.append({"proposta": "Bonus madri lavoratrici 100 euro al mese (art. 57)",
                     "caso": f"Coppia con 2 figli, redditi {C.eur(rr[0])} + {C.eur(rr[1])}",
                     "netto_legge_2026": f["resta_alla_famiglia"], "netto_proposta": round(f["resta_alla_famiglia"] + extra, 2),
-                    "differenza": extra, "nota": "bonus 2026 non contato perché non verificato"})
+                    "differenza": extra, "nota": "nel 2026 c'era già un bonus di 60 euro al mese (INPS), qui non contato: per chi lo prendeva l'aumento vero è di circa 480 euro l'anno" if extra else "niente bonus: la madre guadagna più di 40.000 euro"})
     for x in out:
-        x["stato"] = "proposta, non legge"
+        x["stato"] = "approvata, non ancora in Gazzetta"
         x["atto"] = pr["atto"]
     return out
 

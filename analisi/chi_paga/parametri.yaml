@@ -235,7 +235,7 @@ famiglie:
   eta_figli: "tra 3 e 17 anni (nessuna maggiorazione per figli sotto 1 anno o tra 1 e 3 anni)"
   bonus_madri_2026:
     incluso: false
-    nota: "Bonus per le madri lavoratrici 2026 (L. 199/2025): importo e regole non ancora verificati sul testo di legge, quindi non contato. Dal 2027 la manovra propone 100 euro al mese (A.C. 3174, art. 57): vedi proposte_non_legge."
+    nota: "Bonus per le madri lavoratrici 2026 (L. 199/2025): importo e regole non ancora verificati sul testo di legge, quindi non contato. Dal 2027 la manovra approvata il 29/12/2026 prevede 100 euro al mese: vedi proposte_non_legge."
   rifiuti:
     ipotesi: "TARI stimata = costo del servizio rifiuti per abitante del Comune (ISPRA) x numero di componenti. La TARI vera dipende da metri quadrati e componenti e una parte del costo la pagano le attivita' economiche: la stima e' un ordine di grandezza, non la bolletta."
   rc_auto:
@@ -244,11 +244,11 @@ famiglie:
     ipotesi: "Un'auto per famiglia con il premio medio IVASS della provincia. Si suppone che il prezzo IVASS comprenda imposta e contributo SSN: imposta = premio x aliquota / (1 + aliquota + 10,5%). Da verificare nella nota di metodo IVASS."
   imu_prima_casa: "Abitazione principale non di lusso (categorie diverse da A/1, A/8, A/9): esente dall'IMU (L. 160/2019, art. 1, c. 740). Per le case di lusso vale l'aliquota del prospetto comunale con 200 euro di detrazione."
 
-# Proposte di legge: NON sono legge. Si calcolano a parte e la pagina le mostra con l'etichetta «proposta, non legge».
+# Regole dal 2027, approvate il 29/12/2026 ma non ancora in Gazzetta. Si calcolano a parte e la pagina le mostra con l'etichetta «dal 2027».
 proposte_non_legge:
-  atto: "A.C. 3174-bis, disegno di legge di bilancio 2027, in esame alla Camera (V Commissione Bilancio, sede referente)"
+  atto: "A.C. 3174-bis, poi A.S. 2132, legge di bilancio 2027: approvata dal Parlamento il 29/12/2026, in attesa della Gazzetta Ufficiale"
   link: "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3174-bis"
-  verificato_il: "2026-12-08"
+  verificato_il: "2026-12-29"
   forfettario_100k:
     articolo: "art. 9, c. 2"
     limite_ricavi_imposte: 100000
@@ -263,5 +263,5 @@ proposte_non_legge:
     articolo: "art. 57"
     mese: 100
     reddito_lavoro_max: 40000
-    descrizione: "100 euro al mese, esenti, alle madri lavoratrici con due figli (fino ai 10 anni del secondo) o con tre o piu' (fino ai 18 anni del piu' piccolo), reddito da lavoro fino a 40.000 euro."
-  nota: "Testo presentato il 30/10/2026; le modifiche approvate in Commissione non sono state verificate."
+    descrizione: "100 euro al mese, esenti, alle madri lavoratrici con due figli (fino ai 10 anni del secondo) o con tre o piu' (fino ai 18 anni del piu' piccolo). Limite di 40.000 euro di reddito da lavoro solo per chi ha due figli."
+  nota: "Articoli del testo presentato il 30/10/2026. Il 29/12/2026 le tre misure sono state ricontrollate sulla sintesi del testo approvato (Senato, 23/12/2026, commi 29-31 e 247-250): numeri uguali; per le madri con tre o piu' figli non c'e' piu' il limite di 40.000 euro. Quando la legge e' in Gazzetta vanno portate tra le regole in vigore."

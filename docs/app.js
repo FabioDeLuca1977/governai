@@ -1398,11 +1398,11 @@
   let TXL = null, TXF = null;
   const txCitta = (c) => c === TX_MEDIA ? "Italia, addizionali medie" : String(c).toLowerCase().replace(/(^|[\s'])\S/g, (m) => m.toUpperCase());
   const txEur = (v) => `${nf(Math.round(+v || 0), 0)} €`;
-  const TX_VISTE = [["lavoro", "Lavoro"], ["famiglie", "Famiglie"], ["governi", "Governo per governo"], ["bollo", "Bollo auto"], ["carburanti", "Carburanti"], ["europa", "Con l'Europa"], ["proposte", "Proposte non ancora legge"], ["fonti", "Fonti e chi decide"]];
+  const TX_VISTE = [["lavoro", "Lavoro"], ["famiglie", "Famiglie"], ["governi", "Governo per governo"], ["bollo", "Bollo auto"], ["carburanti", "Carburanti"], ["europa", "Con l'Europa"], ["proposte", "Regole dal 2027"], ["fonti", "Fonti e chi decide"]];
   const TX_LIVELLI = [20000, 30000, 50000, 75000, 100000, 150000, 300000];
   const TX_GRUPPI = [["sola", "Persona sola", (f) => f.startsWith("Persona sola")], ["genitore", "Genitore solo", (f) => f.startsWith("Genitore solo")], ["uno", "Coppia, un reddito", (f) => f.startsWith("Coppia, un solo")], ["due", "Coppia, due redditi", (f) => f.startsWith("Coppia, due")]];
   const txLink = (q) => { const p = new URLSearchParams(location.hash.split("?")[1] || ""); Object.entries(q).forEach(([k, v]) => p.set(k, v)); return "#/programma/tasse?" + p.toString(); };
-  const txProposta = (r) => String(r.regola || "").startsWith("proposta") ? ` <span class="tx-proposta">proposta, non legge</span>` : "";
+  const txProposta = (r) => String(r.regola || "").startsWith("proposta") ? ` <span class="tx-proposta">dal 2027</span>` : "";
   function txSceltaCitta(c, conMedia) {
     const citta = [...new Set((TXL || []).map((r) => r.citta))].filter((x) => conMedia || x !== TX_MEDIA);
     return `<label class="campo">Città<select id="tx-citta">${citta.map((x) => `<option value="${esc(x)}" ${x === c ? "selected" : ""}>${esc(txCitta(x))}</option>`).join("")}</select></label>`;
@@ -1425,7 +1425,7 @@
       <ul class="tx-barre">${sel.map((r) => { const loc = r.addizionale_regionale + r.addizionale_comunale + r.irap; return `<li><span class="tx-nome">${esc(r.forma)}<small>${esc(r.variante)}</small>${txProposta(r)}</span>
         ${txBarra([["tx-netto", r.netto], ["tx-contr", r.contributi], ["tx-stato", r.imposte_stato], ["tx-locali", loc]], r.lordo)}
         <span class="num"><strong>${txEur(r.netto)}</strong> <small>${nf(100 * r.netto / r.lordo, 1)}%</small></span></li>`; }).join("")}</ul>
-      ${sel.some((r) => String(r.regola).startsWith("proposta")) ? `<p class="nota">Il forfettario sopra 85.000 € di ricavi è una <strong>proposta</strong> della manovra 2027 (art. 9), non ancora legge. Oggi chi supera 85.000 € passa al regime ordinario.</p>` : ""}
+      ${sel.some((r) => String(r.regola).startsWith("proposta")) ? `<p class="nota">Il forfettario sopra 85.000 € di ricavi è una regola <strong>nuova, dal 2027</strong>: il Parlamento l'ha approvata il 29 dicembre 2026 con la manovra e si aspetta la Gazzetta Ufficiale. Nel 2026 chi supera 85.000 € passa al regime ordinario.</p>` : ""}
       <details class="tx-dettaglio"><summary>Tutte le voci, in euro</summary><div class="tabella-scorre"><table class="tabella"><thead><tr><th>Forma di lavoro</th><th class="num">Imposte allo Stato</th><th class="num">IRAP</th><th class="num">Addizionale regionale</th><th class="num">Addizionale comunale</th><th class="num">Contributi</th><th class="num">Netto</th></tr></thead>
       <tbody>${sel.map((r) => `<tr><td class="principale">${esc(r.forma)} <span class="nota">${esc(r.variante)}</span>${txProposta(r)}${r.nota ? `<br><span class="nota">${esc(r.nota)}</span>` : ""}</td><td class="num" data-etichetta="Imposte allo Stato">${txEur(r.imposte_stato)}</td><td class="num" data-etichetta="IRAP">${txEur(r.irap)}</td><td class="num" data-etichetta="Addizionale regionale">${txEur(r.addizionale_regionale)}</td><td class="num" data-etichetta="Addizionale comunale">${txEur(r.addizionale_comunale)}</td><td class="num" data-etichetta="Contributi">${txEur(r.contributi)}${r.contributi_datore ? `<br><span class="nota">+ ${txEur(r.contributi_datore)} del datore</span>` : ""}</td><td class="num" data-etichetta="Netto"><strong>${txEur(r.netto)}</strong></td></tr>`).join("")}</tbody></table></div></details>
       <p class="nota">${esc((TX.testo_lavoro || {}).ipotesi || "")}</p></section>
@@ -1464,10 +1464,10 @@
   }
   function txProposte() {
     const R = TX.proposte || [];
-    return `<div class="avviso attenzione"><div class="avviso-titolo">${icona("triangle-alert")}Proposte, non legge</div><p>${esc(TX.testo_proposte || "")} ${TX.atto_proposte ? ext(TX.atto_proposte, "Scheda della Camera") : ""}</p></div>
-      <div class="tabella-scorre"><table class="tabella"><thead><tr><th>Proposta e caso</th><th class="num">Netto con la legge di oggi</th><th class="num">Netto con la proposta</th><th class="num">Differenza</th></tr></thead>
-      <tbody>${R.map((x) => `<tr><td class="principale">${esc(x.proposta)} <span class="tx-proposta">proposta, non legge</span><br><span class="nota">${esc(x.caso)}${x.nota ? " · " + esc(x.nota) : ""}</span></td><td class="num" data-etichetta="Oggi">${txEur(x.netto_legge_2026)}</td><td class="num" data-etichetta="Con la proposta">${txEur(x.netto_proposta)}</td><td class="num" data-etichetta="Differenza"><strong>${+x.differenza > 0 ? "+" : ""}${txEur(x.differenza)}</strong></td></tr>`).join("")}</tbody></table></div>
-      <p class="nota">Calcolo con le addizionali medie. Testo della manovra presentato il 30/10/2026: le modifiche votate in Commissione non sono ancora verificate.</p>`;
+    return `<div class="avviso attenzione"><div class="avviso-titolo">${icona("triangle-alert")}Regole nuove dal 2027</div><p>${esc(TX.testo_proposte || "")} ${TX.atto_proposte ? ext(TX.atto_proposte, "Scheda della Camera") : ""}</p></div>
+      <div class="tabella-scorre"><table class="tabella"><thead><tr><th>Misura e caso</th><th class="num">Netto con le regole 2026</th><th class="num">Netto con le regole 2027</th><th class="num">Differenza</th></tr></thead>
+      <tbody>${R.map((x) => `<tr><td class="principale">${esc(x.proposta)} <span class="tx-proposta">${/^IRPEF/.test(x.proposta) ? "solo 2027" : "dal 2027"}</span><br><span class="nota">${esc(x.caso)}${x.nota ? " · " + esc(x.nota) : ""}</span></td><td class="num" data-etichetta="Regole 2026">${txEur(x.netto_legge_2026)}</td><td class="num" data-etichetta="Regole 2027">${txEur(x.netto_proposta)}</td><td class="num" data-etichetta="Differenza"><strong>${+x.differenza > 0 ? "+" : ""}${txEur(x.differenza)}</strong></td></tr>`).join("")}</tbody></table></div>
+      <p class="nota">Calcolo con le addizionali medie. Misure ricontrollate il 29/12/2026 sulla sintesi ufficiale del testo approvato (Senato, 23 dicembre 2026). I numeri degli articoli sono quelli del testo di ottobre.</p>`;
   }
   function txFonti() {
     const CHI = [["IRPEF e imposta sostitutiva del forfettario", "Stato (Parlamento)"], ["Addizionale regionale all'IRPEF", "Regione, entro i limiti di legge"], ["Addizionale comunale all'IRPEF", "Consiglio comunale, fino allo 0,8%"], ["IRAP (società)", "Stato, con aumento o riduzione della Regione fino a 0,92 punti"], ["IMU", "Consiglio comunale; prima casa non di lusso esente per legge"], ["TARI", "Consiglio comunale, che deve coprire tutto il costo dei rifiuti"], ["Imposta sull'RC auto", "Provincia o Città metropolitana (12,5% ± 3,5 punti)"], ["Bollo auto (tassa automobilistica)", "Regione o Provincia autonoma, sulle tariffe base dello Stato; superbollo oltre 185 kW: Stato"], ["Contributi", "Stato; li incassa l'INPS e diventano pensione"], ["Assegno unico", "Stato; lo paga l'INPS in base all'ISEE"]];
@@ -2610,7 +2610,7 @@
         <p class="nota" style="margin-top:-8px">Legge di bilancio 2027 e decreti di fine 2026, commentati su fatti e valori: chi ci guadagna, chi paga. Nessun partito.</p>
         <div class="griglia g2-d">
           <a class="card" href="#/osservatorio"><p class="etichetta">I ${A.length} atti sui 10 valori della Carta</p>${barreValori(A)}</a>
-          <div class="osserv-recenti">${recenti.map((x) => `<a class="card atto-card" href="#/osservatorio/${encodeURIComponent(x.id)}"><p class="etichetta">${esc(x.tipo || "")}</p><h3 class="titolo-card">${x.s ? due(x.s.titolo, x.titolo) : esc(x.titolo)}</h3>${strisciaValori(x, false)}</a>`).join("")}</div>
+          <div class="osserv-recenti">${recenti.map((x) => `<a class="card atto-card" href="#/osservatorio/${encodeURIComponent(x.id)}"><p class="etichetta">${esc(x.tipo || "")}${x.dopo_voto ? " · proposta di ottobre" + (x.cambiata ? ", poi cambiata" : "") : ""}</p><h3 class="titolo-card">${x.s ? due(x.s.titolo, x.titolo) : esc(x.titolo)}</h3>${strisciaValori(x, false)}</a>`).join("")}</div>
         </div>
       </section>`;
   }
@@ -2646,6 +2646,7 @@
             <p class="etichetta">${esc(sel.tipo || "")}${sel.tema && D.aree[sel.tema] ? " · " + esc(D.aree[sel.tema]) : ""}</p>
             <h1>${due(sel.s.titolo, sel.titolo)}</h1>
             <p class="nota">${esc(sel.atto || "")}${sel.data ? " · " + esc(dataBreve(sel.data)) : ""}${sel.stato ? " · " + esc(sel.stato) : ""}${sel.fonte ? " · " + ext(sel.fonte, "testo ufficiale") : ""}</p>
+            ${sel.dopo_voto ? `<div class="avviso attenzione" style="margin:14px 0"><div class="avviso-titolo">${icona("triangle-alert")}Scritta sulla proposta di ottobre</div><p>${esc(sel.dopo_voto)}</p></div>` : ""}
             ${indiceMobile(voci)}
           </header>
           <section class="card riassunto blocco" id="in-30" aria-labelledby="h-30" style="margin-top:0">
@@ -2696,7 +2697,7 @@
       ${quadroValori(vis)}
       <nav class="schede" aria-label="Tipo di atto">${TIPI_ATTO.filter(([k]) => k === "tutti" || A.some((x) => x.tipo === k)).map(([k, t]) => `<a href="#/osservatorio${k === "tutti" ? "" : "?tipo=" + encodeURIComponent(k)}" ${k === tipo ? 'aria-current="page"' : ""}>${esc(t)} <span class="conta">${k === "tutti" ? A.length : A.filter((x) => x.tipo === k).length}</span></a>`).join("")}</nav>
       ${legendaValori()}
-      <div class="griglia g2-d">${vis.map((x) => `<a class="card atto-card" href="#/osservatorio/${encodeURIComponent(x.id)}"><p class="etichetta">${esc(x.tipo || "")}${x.tema && D.aree[x.tema] ? " · " + esc(D.aree[x.tema]) : ""}</p><h3 class="titolo-card">${x.s ? due(x.s.titolo, x.titolo) : esc(x.titolo)}</h3>${strisciaValori(x, false)}<p class="nota riga2">${x.s ? due(x.s.in_breve, x.in_breve || "") : esc(x.in_breve || "")}</p></a>`).join("")}</div>
+      <div class="griglia g2-d">${vis.map((x) => `<a class="card atto-card" href="#/osservatorio/${encodeURIComponent(x.id)}"><p class="etichetta">${esc(x.tipo || "")}${x.dopo_voto ? " · proposta di ottobre" + (x.cambiata ? ", poi cambiata" : "") : ""}${x.tema && D.aree[x.tema] ? " · " + esc(D.aree[x.tema]) : ""}</p><h3 class="titolo-card">${x.s ? due(x.s.titolo, x.titolo) : esc(x.titolo)}</h3>${strisciaValori(x, false)}<p class="nota riga2">${x.s ? due(x.s.in_breve, x.in_breve || "") : esc(x.in_breve || "")}</p></a>`).join("")}</div>
       <p class="nota" style="margin-top:16px"><a href="#/osservatorio/metodo">Il metodo</a> · ${A.length} atti commentati · ultimo aggiornamento ${esc(dataBreve(A.flatMap((x) => (x.revisioni || []).map((r) => r.data)).sort().pop() || ""))}</p>`;
   }
 

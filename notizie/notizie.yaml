@@ -74,7 +74,7 @@ notizie:
     valori: [FUT, EQU, FID]
     proposte: [02-C3]
     domande: ['Da che anno vale la regola di cui parla il post? Chi governava allora?', 'Si critica una legge, o una promessa non mantenuta? Sono due cose diverse.', 'Chi chiede di fermare gli aumenti dice come pagarli?']
-    da_verificare: ['La legge di bilancio 2027 non è ancora approvata: può cambiare l''aumento del 2027. La stampa parla anche di nuove uscite anticipate, che non abbiamo ancora verificato sugli atti. Ricontrolliamo dopo il voto finale.']
+    da_verificare: ['Il Parlamento ha approvato la legge di bilancio 2027 il 29 dicembre 2026. La sintesi ufficiale non parla dell''aumento di un mese nel 2027: per quello che sappiamo resta. C''è invece una nuova uscita anticipata, in prova: 64 anni di età e 39 anni di contributi per gli uomini, 38 per le donne, raggiunti entro il 31 dicembre 2026. Si può chiedere solo fino al 30 aprile 2027. L''assegno si calcola tutto sui contributi versati e, fino all''età di vecchiaia, non può superare quattro volte il minimo (sintesi del Senato, 23 dicembre 2026, commi 212-221). Ricontrolliamo tutto sul testo in Gazzetta Ufficiale.']
     fonti:
     - ['https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2011-12-06;201~art24', 'Normattiva, decreto-legge 201/2011, art. 24 (riforma Fornero)']
     - ['https://servizi2.inps.it/CircolariZIP/Circolare%20numero%2062%20del%2004-04-2018.pdf', 'INPS, circolare 62/2018: 67 anni dal 2019']
@@ -825,7 +825,7 @@ notizie:
         fonte: 'FABI, luglio 2025, per il 2022-2024; Unimpresa, giugno 2026, per il 2025 (Sky TG24)'
         link: 'https://www.fabi.it/wp-content/uploads/2025/07/FABI_AnalisiRicerche_20250719_banche-bilanci.pdf#page=2'
         tipo: verificare
-      - testo: 'I conti di marito e moglie non vengono divisi. La legge di bilancio 2027 votata dalla Camera chiede di versare lo stipendio su un conto intestato solo a chi lavora. La proposta è partita dall''opposizione ed è stata votata anche da altri partiti. Fonti del ministero del Lavoro dicono che sarà cambiata.'
+      - testo: 'I conti di marito e moglie non vengono divisi. La legge di bilancio 2027 votata dalla Camera chiede di versare lo stipendio su un conto intestato solo a chi lavora. La proposta è partita dall''opposizione ed è stata votata anche da altri partiti. Fonti del ministero del Lavoro dicevano che sarebbe stata cambiata, ma il Senato ha approvato lo stesso testo: per ora la norma resta.'
         fonte: 'Camera dei deputati, sintesi della legge di bilancio 2027, 21 dicembre 2026; Sky TG24, 21 dicembre 2026'
         link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=56'
       - testo: 'All''Ucraina l''Italia ha dato direttamente circa 4,3 miliardi in quasi cinque anni: 3 di armi e 1,3 di altri aiuti. Attraverso l''Europa la sua parte è di 15,1 miliardi, quasi tutti prestiti. Cinque degli invii di armi li ha decisi il governo precedente. È una stima: il contenuto degli invii è segreto.'
@@ -894,12 +894,13 @@ notizie:
     data: '2026-12-29'
     riverifica: '2027-01-05'
     giudizio: troppo_semplice
-    avviso: 'Il percorso non è finito: al momento in cui scriviamo manca il voto del Senato, atteso il 29 dicembre 2026. Dopo il voto aggiorniamo la scheda con il risultato e con che cosa è cambiato.'
+    avviso: 'Il Senato ha approvato la legge il 29 dicembre 2026, senza cambiare il testo della Camera. Mancano la firma del Presidente della Repubblica e la pubblicazione in Gazzetta Ufficiale. Le nuove regole valgono dal 1° gennaio 2027, salvo quelle con una data diversa.'
     in_breve: >-
       È vero che senza il sì di Camera e Senato la legge non passa. Ma il testo lo scrive il governo, e il Parlamento ne
       cambia solo una parte. Quest'anno la Camera ha accettato quasi tutte le modifiche in una sola seduta, finita all'alba
       del 19 dicembre. Poi il governo ha chiesto la fiducia: un solo voto su tutta la parte principale, senza poterla più
-      cambiare. Il Senato ha avuto una settimana. Succede così da anni, con governi di colori diversi.
+      cambiare. Il Senato ha avuto una settimana e ha approvato lo stesso testo, senza cambiarlo. Succede così da anni, con
+      governi di colori diversi.
     tabelle:
       - titolo: Da dove si parte e dove si arriva
         parole: true
@@ -913,13 +914,15 @@ notizie:
           - ['21 dicembre', 'La Camera vota la fiducia: un solo voto sulla parte principale, senza altre modifiche', '216 sì, 134 no, 4 astenuti']
           - ['22 dicembre', 'Voto finale della Camera. Il testo passa al Senato', '210 sì, 139 no']
           - ['27 dicembre', 'La commissione del Senato chiude senza finire l''esame', '1.252 richieste, tutte delle opposizioni']
-          - ['28 e 29 dicembre', 'Il Senato ne discute in Aula. Sono previsti un''altra fiducia e il voto finale', 'Risultato da aggiungere']
+          - ['29 dicembre, fiducia', 'Anche al Senato il governo chiede la fiducia: un solo voto sulla parte principale', '112 sì, 66 no, nessun astenuto']
+          - ['29 dicembre, voto finale', 'Il Senato approva lo stesso testo della Camera. Il voto del Parlamento è finito', '107 sì, 60 no, nessun astenuto']
+          - ['Dopo il voto', 'Il Presidente della Repubblica firma la legge, che poi esce in Gazzetta Ufficiale', 'Entro il 31 dicembre, per valere dal 1° gennaio 2027']
         fonte: 'Camera dei deputati, resoconti delle sedute 764, 765 e 766 e dossier; per novembre e per il Senato, giornali. Le fonti di ogni passaggio sono nei fatti qui sotto'
         link: 'https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis'
       - titolo: Com'era il testo e com'è diventato
         parole: true
         righe:
-          - ['Che cosa', 'All''inizio', 'Dopo la Camera']
+          - ['Che cosa', 'All''inizio', 'Nel testo approvato']
           - ['Come è scritta la parte principale', 'Circa 140 articoli', 'Un solo articolo con 894 commi, cioè paragrafi']
           - ['Quanto lo Stato può spendere, al massimo, più di quanto incassa nel 2027', '132,4 miliardi', '150,9 miliardi. La differenza viene dal Superbonus: 18,5 miliardi di sconti pesano tutti sul 2027, invece di essere divisi in dieci anni']
           - ['Soldi aggiunti alla sanità per il 2027', 'Circa 2,4 miliardi', 'Circa 2,9 miliardi']
@@ -957,7 +960,15 @@ notizie:
         fonte: 'Il Politico Web, 28 dicembre 2026, che cita l''agenzia AGI'
         link: 'https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/'
         tipo: verificare
-      - testo: 'Il tempo stringe perché, se il Senato cambia anche una riga, il testo torna alla Camera. Se la legge non è approvata entro il 31 dicembre serve l''«esercizio provvisorio»: con un''altra legge il Parlamento permette allo Stato di spendere un po'' alla volta, per quattro mesi al massimo.'
+      - testo: 'Il 29 dicembre il Senato ha votato la fiducia: 112 sì e 66 no, nessun astenuto. Nessuna delle 1.252 richieste è stata approvata.'
+        fonte: 'Alanews e Lentepubblica, 29 dicembre 2026'
+        link: 'https://www.alanews.it/2026/12/29/politica/governo-incassa-fiducia-manovra-aula-senato-sono-stati-112'
+        tipo: verificare
+      - testo: 'Lo stesso giorno c''è stato il voto finale: 107 sì e 60 no, nessun astenuto. Il testo è quello già votato dalla Camera, quindi non deve tornare indietro.'
+        fonte: 'Lentepubblica, Euronews e Il Politico Web, 29 dicembre 2026'
+        link: 'https://lentepubblica.it/contabilita-bilancio-tasse-tributi/legge-di-bilancio-2027-approvata-senato/'
+        tipo: verificare
+      - testo: 'Il tempo stringe perché, se il Senato cambia anche una riga, il testo torna alla Camera. Se la legge non è pronta entro il 31 dicembre serve l''«esercizio provvisorio»: con un''altra legge il Parlamento permette allo Stato di spendere un po'' alla volta, per quattro mesi al massimo.'
         fonte: 'Costituzione, articoli 70 e 81'
         link: 'https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-ii/articolo-81'
       - testo: 'Non è una novità di quest''anno. L''ultima legge di bilancio cambiata da tutte e due le Camere è quella per il 2019, approvata nel 2018 dal primo governo Conte. Per il 2024 e il 2025 la prima Camera ha avuto quasi due mesi, la seconda poco più di una settimana.'
@@ -974,20 +985,20 @@ notizie:
       - {chi: 'Chi difende questo modo di fare', testo: 'Il governo risponde dei conti davanti all''Europa e a chi presta i soldi allo Stato. Con migliaia di richieste, senza fiducia si rischia di non finire entro il 31 dicembre.'}
       - {chi: 'Chi lo critica', testo: 'Una Camera su due vota, di fatto, senza poter cambiare niente. E centinaia di modifiche si votano in una notte, a pochi giorni dal voto finale: c''è poco tempo per leggerle bene.'}
     da_verificare:
-      - 'Il risultato del voto del Senato e il testo finale.'
-      - 'I numeri di novembre e del Senato, ora presi dai giornali, sui documenti ufficiali.'
+      - 'La firma del Presidente della Repubblica e il testo pubblicato in Gazzetta Ufficiale.'
+      - 'I numeri di novembre e i voti del Senato, ora presi dai giornali, sui documenti ufficiali.'
   - id: spesa-600-miliardi
     tipo: notizia
     titolo: Il governo Meloni ha stanziato oltre 400 miliardi con le sue leggi, dal 2022 al 2026
     tema: Conti pubblici
-    data: '2026-12-27'
+    data: '2026-12-29'
     riverifica: '2027-01-05'
     giudizio: in_parte
-    avviso: 'La legge di bilancio 2027 è ancora una proposta. La Camera l''ha approvata, manca il Senato. I numeri sul 2027 possono cambiare: li aggiorniamo dopo il voto, atteso il 29 dicembre 2026.'
+    avviso: 'Il Parlamento ha approvato la legge di bilancio 2027 il 29 dicembre 2026. Mancano la firma del Presidente della Repubblica e la pubblicazione in Gazzetta Ufficiale. La tabella sul 2027 viene però dal testo di novembre: la aggiorniamo quando usciranno le tabelle finali.'
     in_breve: >-
       Il numero viene dal governo: 406 miliardi in cinque anni. Ma comprende anche soldi che c'erano già e sono stati spostati.
       E non vuol dire che sono stati spesi tutti. Dove vanno i soldi delle nostre tasse? Il bilancio dello Stato per il 2027,
-      ancora da approvare, vale circa 840 miliardi, senza la voce del debito. Le parti più grandi vanno a Regioni e Comuni, soprattutto per la
+      approvato il 29 dicembre 2026, vale circa 840 miliardi, senza la voce del debito. Le parti più grandi vanno a Regioni e Comuni, soprattutto per la
       sanità, e alle pensioni.
     tabelle:
       - titolo: Il bilancio dello Stato per il 2027 nel testo di novembre, senza la voce del debito
@@ -1064,10 +1075,10 @@ notizie:
         fonte: 'Il Sicilia, 23 dicembre 2026'
         link: 'https://ilsicilia.it/manovra-2027-camera-approva-testo-26-miliardi-senato-voto-finale/'
         tipo: verificare
-      - testo: 'La Camera ha approvato la legge il 22 dicembre 2026 con 210 sì e 139 no. Non è ancora definitiva: manca il voto del Senato. Come si è arrivati fin qui lo spieghiamo nella scheda «La legge di bilancio la decide il Parlamento».'
-        fonte: 'Camera dei deputati, resoconto della seduta 766'
+      - testo: 'La Camera ha approvato la legge il 22 dicembre 2026 con 210 sì e 139 no. Il Senato ha approvato lo stesso testo il 29 dicembre, con 107 sì e 60 no (i voti del Senato vengono dai giornali). Come si è arrivati fin qui lo spieghiamo nella scheda «La legge di bilancio la decide il Parlamento».'
+        fonte: 'Camera dei deputati, resoconto della seduta 766; per il Senato Euronews e Il Politico Web, 29 dicembre 2026'
         link: 'https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=assemblea&tipoDoc=stenografico&nomefile=stenografico&idSeduta=0766'
-      - testo: 'La prima tabella è di novembre e fa 822 miliardi. A dicembre la Camera, su proposta del governo, ha tolto una norma che divideva in dieci anni 18,5 miliardi di sconti fiscali del Superbonus. Così pesano tutti sul 2027, nella voce imprese, e il totale sale a circa 840. Le altre modifiche non le abbiamo ancora contate.'
+      - testo: 'La prima tabella è di novembre e fa 822 miliardi. A dicembre la Camera, su proposta del governo, ha tolto una norma che divideva in dieci anni 18,5 miliardi di sconti fiscali del Superbonus. Così pesano tutti sul 2027, nella voce imprese, e il totale sale a circa 840. Il Senato non ha cambiato niente. Le altre modifiche della Camera non le abbiamo ancora contate.'
         fonte: 'Camera dei deputati, sintesi della legge di bilancio 2027, 21 dicembre 2026, e dossier volume III; somma nostra'
         link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=22'
         tipo: stima
@@ -1118,7 +1129,7 @@ notizie:
       - {chi: 'Chi le critica', testo: 'La sanità è cresciuta un po'' meno dei prezzi e la voce «esclusione sociale» si è quasi dimezzata. E il governo mette nel conto anche soldi che c''erano già.'}
     da_verificare:
       - 'Perché da 600 milioni annunciati si è passati a 510 nel testo.'
-      - 'Il testo finale della legge di bilancio 2027, dopo il voto del Senato.'
+      - 'Le tabelle finali della legge di bilancio 2027, dopo la pubblicazione in Gazzetta Ufficiale.'
       - 'Come è divisa la spesa del 2025, quando Eurostat pubblicherà i dati per voce.'
       - 'La relazione non spiega se nei 406 miliardi ci sono anche i tagli di tasse.'
       - 'Quali aiuti di preciso stanno nella voce «esclusione sociale».'
