@@ -1,0 +1,17 @@
+{
+  // Impostazioni del servizio su Cloudflare (piano gratuito). Nessuna chiave segreta: l'AI è collegata dentro Cloudflare.
+  "name": "governai-lettura",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "ai": { "binding": "AI" },
+  "ratelimits": [{ "name": "FRENO", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }],
+  "vars": {
+    "SITI": "https://fabiodeluca1977.github.io",
+    "MODELLO": "@cf/google/gemma-4-26b-a4b-it",
+    // "si" spegne la lettura con l'AI senza toccare il sito
+    "SPENTO": "no"
+  }
+}

@@ -3501,7 +3501,7 @@
   function calcolatoreCasa(R) {
     const scelta = (id, etich, voci, aiuto = "") => `<label class="campo">${etich}<select id="${id}">${voci.map(([v, t, s]) => `<option value="${esc(String(v))}"${s ? " selected" : ""}>${esc(t)}</option>`).join("")}</select>${aiuto ? `<small>${aiuto}</small>` : ""}</label>`;
     return `<section class="sezione" aria-labelledby="cc-tit"><h2 id="cc-tit">Fai il conto per il tuo caso</h2>
-      <p class="nota">Vale per il bonus ristrutturazioni, anche sulla tua quota di lavori del condominio. I dati restano sul tuo dispositivo.</p>
+      <p class="nota">Vale per il bonus ristrutturazioni, anche sulla tua quota di lavori del condominio. I dati del modulo restano sul tuo dispositivo.</p>
       <form class="busta-form cc-form" onsubmit="return false">
         <fieldset class="cc-chi"><legend>Qual è il tuo caso</legend>
           <p class="nota">«Mia» vuol dire che ne sei proprietario, anche solo in parte o come nudo proprietario, oppure che hai l'usufrutto o il diritto di abitarci. Devi averla già quando cominciano i lavori.</p>
