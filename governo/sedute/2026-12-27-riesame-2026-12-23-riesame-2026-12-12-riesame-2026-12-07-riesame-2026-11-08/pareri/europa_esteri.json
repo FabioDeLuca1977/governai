@@ -1,0 +1,209 @@
+{
+  "esperto": "europa_esteri",
+  "sintesi": "Risposta alla domanda: confermo il parere del 25 dicembre; il motivo del riesame non tocca nessun vincolo europeo, perché dopo quella seduta è cambiato un solo file di regole, la configurazione che riscarica ogni mattina le gare ferroviarie. Nessuna regola europea crea spazio di spesa: il margine sulla spesa netta resta zero e nessuna variante può salire per ragioni europee. Sono però chiuse quattro delle incertezze di allora: il Senato ha approvato la manovra il 29 dicembre senza modifiche (secondo la stampa; manca la Gazzetta); la proroga dell'inversione contabile IVA al 2030 è nel testo; il nuovo regolamento sugli aiuti di Stato è confermato dalla Commissione con il numero 2026/2814 e si applica dal 1° gennaio 2027; il vertice sul bilancio UE 2028-2034 è in calendario il 21-22 gennaio 2027. Sul recepimento nulla si è mosso: 24 direttive critiche, sei con zero misure notificate. Prima del 1° gennaio restano da fare due notifiche alla Commissione, senza costo: il decreto sulla confisca e quello sull'IVA digitale.",
+  "pareri": [
+    {
+      "tema": "Motivo del riesame: nessun effetto sugli obblighi europei",
+      "parere": "Le regole cambiate non riguardano Carta, regolamento, ruoli o motore: è una riga della configurazione che anticipa lo scarico quotidiano delle gare ferroviarie. Per la mia materia non c'è nulla da rivedere e non servono misure o mandati nuovi. La direttiva (UE) 2023/2864, che aveva aperto il riesame precedente, è nello stesso stato: termine scaduto il 10 luglio 2025, procedura 2026_0182 alla messa in mora, due misure notificate, lavoro affidato ai mandati M136 e M137. La prima scadenza che conta è il 10 gennaio 2027, quando va letta la lettera di messa in mora e verificato il termine per rispondere.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, integrita/catena.jsonl, eventi dal 277 (seduta del 25/12/2026) al 294 (29/12/2026), letti il 30/12/2026",
+          "dato": "Un solo evento con regole cambiate: n. 283 del 26/12/2026, file sistema/config.yaml"
+        },
+        {
+          "fonte": "GovernAI, europa/scadenze.csv (aggiornato al 28/12/2026; dati EUR-Lex/CELLAR), riga 32023L2864",
+          "dato": "Termine 10/7/2025; 2 misure italiane notificate, ultima il 20/10/2026; procedura 2026_0182, messa in mora ex art. 258 TFUE"
+        },
+        {
+          "fonte": "Ordine del giorno, sezione 4, mandati M136 e M137",
+          "dato": "Lettura della messa in mora entro il 10/1/2027 e risposta nel termine da essa fissato; tabella di concordanza entro il 15/2/2027"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non ho letto la lettera di messa in mora: non conosco le disposizioni contestate, la data e il termine per rispondere. Se il termine cade prima del 10 gennaio, la data del mandato è troppo tarda."
+    },
+    {
+      "tema": "Recepimento al 28 dicembre 2026: nessun progresso misurabile, due notifiche possibili subito",
+      "parere": "Il quadro è quello del 25 dicembre: 24 direttive critiche, 21 con procedura aperta e 3 scadute senza procedura; le stesse sei hanno zero misure notificate; nessuna procedura ha cambiato fase dopo il 17 dicembre. Tutte le direttive critiche sono ora citate in almeno un mandato: la 2024/1619 sulle banche, che mancava, è nel mandato M142. L'ordine di rischio non cambia. Prima i pedaggi dei veicoli pesanti (2022/362), unica procedura per mancato recepimento al ricorso ex art. 260 TFUE; poi la 2024/2749, al parere motivato con zero notifiche; poi la prestazione energetica degli edifici (2024/1275), al parere motivato con una misura notificata; poi 2024/869 e 2024/2994, in messa in mora con zero notifiche. Due atti senza spesa hanno termine domani: la notifica del d.lgs. 186/2026 sulla confisca (direttiva 2024/1260, M096) e quella del d.lgs. 227/2026 sull'IVA digitale (direttiva 2025/516, M113), da dichiarare come attuazione parziale se il testo non copre tutto. Per la seconda il termine europeo è lo stesso 31 dicembre: ogni giorno di ritardo rende possibile una messa in mora. Una notifica parziale riduce il rischio ma non lo elimina. A gennaio scadono altre quattro direttive senza misure notificate. Restano fuori dai mandati quattro direttive di priorità alta: la più vicina è la 2026/470 (19 marzo 2027); può entrare nell'elenco unico M103, senza un mandato nuovo.",
+      "evidenze": [
+        {
+          "fonte": "GovernAI, europa/scadenze.csv (aggiornato al 28/12/2026; dati EUR-Lex/CELLAR)",
+          "dato": "147 direttive: 24 critiche, 12 alte, 93 medie, 18 basse. Zero misure notificate per 2024/869, 2024/1260, 2024/2749, 2024/2881, 2024/2994 e 2026/374. In scadenza senza misure: 2025/516 (31/12/2026), 2025/1237 (15/1/2027), 2025/1 e 2025/2 (29/1/2027), delegata 2026/2325 (31/1/2027)"
+        },
+        {
+          "fonte": "GovernAI, europa/infrazioni.csv (fonte EUR-Infra, Dipartimento per gli affari europei)",
+          "dato": "85 procedure nelle aree convocate: 44 messe in mora, 4 complementari, 20 pareri motivati, 2 ricorsi e 6 sentenze ex art. 258; 3 messe in mora, 1 ricorso (2024_0161) e 5 sentenze ex art. 260. Ultime novità: 16-17/12/2026"
+        },
+        {
+          "fonte": "contesto.json della seduta, campo mandati_aperti (ricerca mia del numero di ogni direttiva critica e alta)",
+          "dato": "83 mandati aperti: 3 con scadenza 31/12/2026 (M096, M099, M100), 24 a gennaio, 31 a febbraio, 17 a marzo, 7 ad aprile, 1 a giugno. Non citate: 2026/470 (19/3/2027), 2024/1385 (14/6/2027), 2025/1892 (17/6/2027), 2024/3017 (27/6/2027), tutte di priorità alta"
+        },
+        {
+          "fonte": "TFUE, art. 260, par. 3; Corte di giustizia UE, sentenza 8/7/2019, causa C-543/17, Commissione/Belgio",
+          "dato": "Per la mancata comunicazione delle misure di attuazione la sanzione può essere chiesta già nel primo ricorso, anche se le misure comunicate sono parziali"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Il registro conta gli atti notificati, non la loro completezza, e può essere in ritardo di giorni: una notifica già inviata può non comparire. Non ho letto i due decreti da notificare. Stato e importi del ricorso sui pedaggi: da verificare (mandato M135). La corrispondenza con i mandati è fatta cercando il numero nel testo."
+    },
+    {
+      "tema": "Aiuti di Stato: il nuovo regolamento 2026/2814 è confermato e si applica dal 1° gennaio 2027",
+      "parere": "Il 25 dicembre numero e regole transitorie venivano dalla stampa e da una nota non riletta. Oggi li ho riscontrati sul sito della Commissione, e va corretto anche ciò che si legge nel verbale del 29 dicembre, dove il regolamento risultava noto da una sola fonte secondaria. Conseguenze pratiche. (1) Regimi nuovi istituiti dal 1° gennaio 2027 (01-P5, quota settoriale di 03-P1, 02-C10, eventuale 08-P6): la base è un articolo del 2026/2814, il de minimis o la notifica, non più il 651/2014. (2) Regimi già esistenti: possono continuare con le vecchie regole fino al 30 giugno 2027; quelli fiscali e regionali fino al 31 dicembre 2027; quelli finanziati da fondi UE a gestione concorrente fino alla fine del periodo di ammissibilità della spesa 2021-2027. (3) Il periodo transitorio non allunga la durata nazionale: un regime italiano che finisce il 31 dicembre 2026 cessa, salvo proroga con atto italiano. La proroga dentro il periodo transitorio si può comunicare con un semplice messaggio alla Commissione. Per questo l'elenco del mandato M140 resta utile anche dopo il 31 dicembre, ma chi beneficia di un regime scaduto non ha copertura nel frattempo. (4) Per il lavoro il nuovo testo è più ampio: gli aiuti all'assunzione di persone svantaggiate possono durare fino a 24 mesi e arrivare al 65% del costo salariale, contro 12 mesi e 50% di prima. È un limite massimo europeo, non un motivo per spendere di più.",
+      "evidenze": [
+        {
+          "fonte": "Commissione europea, DG Concorrenza, pagina «GBER review», consultata il 30/12/2026",
+          "dato": "Regolamento (UE) 2026/2814 della Commissione, adottato il 16/12/2026, applicabile dal 1° gennaio 2027; ritirate le comunicazioni sugli aiuti all'occupazione e alla formazione"
+        },
+        {
+          "fonte": "Commissione europea, DG Concorrenza, «2027 GBER - Note on transitional provisions», letta per intero il 30/12/2026",
+          "dato": "Vecchie regole fino al 30/6/2027 (art. 58, par. 4, del 651/2014); regimi fiscali e regionali fino al 31/12/2027 (art. 86, par. 4, del nuovo regolamento); fondi a gestione concorrente per i regimi esistenti al 31/12/2026 (art. 85, par. 3); la durata di un regime è decisa dallo Stato membro e non è prorogata automaticamente"
+        },
+        {
+          "fonte": "Commissione europea, DG Concorrenza, «Questions and Answers» sul nuovo regolamento, consultate il 30/12/2026",
+          "dato": "Aiuti salariali per persone svantaggiate: fino a 24 mesi (prima 12), 36 per quelle molto svantaggiate (prima 24); intensità dal 50% al 65% dei costi salariali"
+        },
+        {
+          "fonte": "Regolamento (UE) 2023/2831, art. 3",
+          "dato": "De minimis: 300.000 euro per impresa unica in tre anni"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non ho letto gli articoli del regolamento: la pagina EUR-Lex non restituisce il testo e non conosco la data di pubblicazione in Gazzetta UE. Condizioni su energia, garanzie, esportazione e definizione di persona svantaggiata vanno lette sul testo. La nota sui periodi transitori è dichiaratamente informale e non vincolante. Non conosco i regimi italiani in scadenza, né se la manovra o un decreto di fine anno ne proroghi qualcuno."
+    },
+    {
+      "tema": "Regole di bilancio UE dopo il voto della manovra: margine ancora zero",
+      "parere": "Il voto definitivo toglie l'incertezza sul calendario, non il vincolo. I massimi della spesa netta sono 1,9% nel 2027, 1,7% nel 2028 e 1,5% nel 2029, in termini nominali; la procedura per disavanzo eccessivo è sospesa, non chiusa. Con prezzi in crescita più veloce del massimo, ogni euro nuovo va compensato nello stesso anno con entrate decise per legge o tagli effettivi. Il testo approvato è quello della Camera: la proroga dell'inversione contabile IVA al 2030 (comma 135) è quindi nel testo, e il vuoto dal 1° gennaio si evita se la legge è pubblicata entro domani. La norma di riserva del mandato M100 serve solo in caso contrario. Un punto del quadro giuridico del progetto è da aggiornare: la clausola nazionale di salvaguardia non è più una proposta, il Consiglio l'ha adottata il 9 novembre 2026. La clausola consente una deviazione temporanea e non riduce il debito; il programma ha scelto di non usarla, ed è una scelta di valori del Consiglio. PNRR: la Commissione indica una decisione del 18 dicembre che autorizza il pagamento dell'ultima rata, ma non ho trovato conferma dell'incasso. L'incasso non crea margine di spesa netta; dal 2027 personale, canoni e gestione delle opere pesano sul bilancio nazionale. Il dato da proteggere resta il deficit 2026: chiudere non oltre il 3,0% è la condizione pratica per discutere la chiusura della procedura.",
+      "evidenze": [
+        {
+          "fonte": "Consiglio UE, raccomandazione del 10/7/2026 (CELEX 32026H03925), in europa/semestre.md",
+          "dato": "Massimi della spesa netta: 1,6% nel 2026, 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029; procedura per disavanzo eccessivo sospesa"
+        },
+        {
+          "fonte": "Consiglio UE, raccomandazione del 9/11/2026 (CELEX 32026H06151), titolo riportato in europa/semestre.md",
+          "dato": "«consente all'Italia di deviare rispetto ai tassi massimi di crescita della spesa netta» (attivazione della clausola di salvaguardia nazionale)"
+        },
+        {
+          "fonte": "GovernAI, notizie/notizie.yaml (29/12/2026), che per il Senato cita la stampa (Lentepubblica, Euronews, Il Politico Web)",
+          "dato": "Voto finale del Senato il 29/12/2026: 107 sì, 60 no; testo uguale a quello della Camera; Gazzetta Ufficiale non ancora riscontrata"
+        },
+        {
+          "fonte": "Servizi Studi di Senato e Camera, dossier «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23/12/2026 (estratto da ricerca del 30/12/2026)",
+          "dato": "Comma 135: proroga fino al 2030 del termine di applicazione dell'inversione contabile"
+        },
+        {
+          "fonte": "Commissione europea, pagina sul piano di ripresa dell'Italia, consultata il 30/12/2026; comunicato del 30/11/2026",
+          "dato": "Decisione di esecuzione del 18/12/2026 che autorizza l'esborso della decima rata; valutazione preliminare positiva per 28,4 mld, 44 traguardi e 112 obiettivi"
+        },
+        {
+          "fonte": "contesto.json, cruscotto (Eurostat)",
+          "dato": "Deficit 2025 al 3,1% del PIL; debito 139,9% del PIL nel 2° trimestre 2026 (provvisorio); spread 120,4 punti base a novembre 2026; inflazione 5,6% a novembre"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Il voto del Senato non è riscontrato su un atto ufficiale e la legge non risulta ancora in Gazzetta. Non ho letto il testo della raccomandazione del 9 novembre: importi, durata e condizioni della clausola sono da verificare. Non esiste, che io sappia, una valutazione della Commissione sul testo finale della manovra, né so come gli emendamenti incidano sulla spesa netta. Accredito dell'ultima rata del PNRR: da verificare. Il deficit 2026 arriva in primavera."
+    },
+    {
+      "tema": "Bilancio UE 2028-2034: vertice in calendario il 21-22 gennaio 2027",
+      "parere": "La data che il mandato M141 chiedeva di verificare c'è: il calendario del Consiglio dell'UE riporta un Consiglio europeo straordinario il 21-22 gennaio 2027. La consegna del 15 gennaio resta quindi utile, con pochi giorni di margine per la relazione alle Camere prima del vertice. Il negoziato richiede l'unanimità e l'esito è incerto: nessun beneficio atteso può coprire spese del programma e nessuna perdita può essere data per certa. Per l'Italia il Parlamento ha interesse a vedere prima quattro voci: dimensione del bilancio, coesione e agricoltura, nuove risorse proprie, rimborso del debito comune. Quali difendere per prime è una scelta politica.",
+      "evidenze": [
+        {
+          "fonte": "Consiglio dell'UE, calendario delle riunioni (estratto da ricerca del 30/12/2026)",
+          "dato": "Consiglio europeo straordinario il 21-22 gennaio 2027; Ecofin il 19 gennaio"
+        },
+        {
+          "fonte": "Servizio ricerca del Parlamento europeo (EPRS), nota sull'esito del Consiglio europeo di dicembre 2026 (estratto da ricerca del 30/12/2026)",
+          "dato": "Discussione sul quadro finanziario 2028-2034 rinviata a gennaio 2027"
+        },
+        {
+          "fonte": "EPRS, «2028-2034 EU budget following the European Council President's proposal», 2026 (estratto da ricerca del 30/12/2026)",
+          "dato": "Proposta del Presidente del Consiglio europeo: 1.442 mld di impegni a prezzi 2025, escluso il rimborso di NextGenerationEU"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Le pagine del Consiglio e del Parlamento europeo non erano apribili direttamente: ho letto gli estratti restituiti dalla ricerca. Non so se la data sia definitiva né se il vertice produrrà un accordo. Quote nazionali ed effetto delle nuove risorse proprie sul gettito italiano: non stimati qui, li chiede il mandato M141."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "01-P3",
+      "giudizio": "condizionato",
+      "motivo": "La proroga dell'inversione contabile è nel testo approvato dalle Camere (comma 135, fino al 2030). Manca la Gazzetta. I settori nuovi richiedono la deroga ex art. 395 della direttiva 2006/112/CE. La direttiva 2025/516 sull'IVA digitale ha il termine domani e zero misure notificate.",
+      "condizione": "Riscontro del comma 135 in Gazzetta; norma di riserva M100 solo se la legge non esce entro il 31/12/2026 o il comma è diverso; notifica del d.lgs. 227/2026 entro il 31/12/2026 come attuazione parziale, se il testo lo conferma; nessuna spesa appoggiata ai settori nuovi prima della decisione del Consiglio dell'UE (M001)."
+    },
+    {
+      "proposta": "01-P5",
+      "giudizio": "condizionato",
+      "motivo": "Il regime nasce dopo il 1° gennaio 2027: non può usare il 651/2014 nemmeno se pagato con fondi di coesione, perché il periodo transitorio vale per i regimi esistenti al 31/12/2026. Il nuovo regolamento è ora confermato, ma l'articolo applicabile alla garanzia non è letto. I fondi di coesione del programma sono impegnati per 2,00 mld su 2,00.",
+      "condizione": "Entro il 28/2/2027 indicare l'articolo del regolamento 2026/2814 o avviare la notifica, e confermare la capienza (M067); se manca una delle due, discesa alla PILOTA e nessuna spesa senza entrambe, come già deciso."
+    },
+    {
+      "proposta": "03-P1",
+      "giudizio": "condizionato",
+      "motivo": "La riduzione dei sussidi dannosi è chiesta dalla raccomandazione del 10 luglio 2026 e vale per la spesa netta. La quota settoriale di compensazione è un aiuto di Stato nuovo.",
+      "condizione": "Nessuna concessione della quota settoriale prima che il testo indichi una sola base verificata: articolo del regolamento 2026/2814, regolamento agricolo o de minimis (M051). Parte generale e bonus secondo il calendario M108."
+    },
+    {
+      "proposta": "01-P2",
+      "giudizio": "condizionato",
+      "motivo": "Il riordino delle spese fiscali è chiesto dalla raccomandazione n. 1 del 2026 e conta per la spesa netta se deciso per legge. Per i regimi fiscali fondati sul 651/2014 la nota della Commissione indica il 31/12/2027 (art. 86, par. 4), ma la durata nazionale resta decisiva.",
+      "condizione": "Tenere distinti nella tabella M035 il limite europeo e la data scelta dal Consiglio; elenco dei regimi cessati il 1° gennaio 2027 entro il 15/1/2027 (M140), con riscontro degli artt. 85 e 86 sul testo del regolamento."
+    },
+    {
+      "proposta": "02-C10",
+      "giudizio": "condizionato",
+      "motivo": "Il pilota spende dal 2028: la base europea utile è il nuovo regolamento o il de minimis, non il vecchio testo. Le regole sugli aiuti all'assunzione sono più ampie di prima, ma dipendono dalla definizione di persona svantaggiata, non ancora letta.",
+      "condizione": "Una sola base europea per ciascun aiuto, scritta nel testo M115; durata e intensità giustificate dal disegno del pilota, non portate al massimo europeo; Fondo sociale europeo plus solo dopo la tabella M067 e con spesa entro il 31/12/2029."
+    },
+    {
+      "proposta": "04-P6",
+      "giudizio": "condizionato",
+      "motivo": "La variante ESSENZIALE non ha ostacoli europei. Resta l'obbligo collegato della direttiva 2022/362 sui pedaggi, unica procedura per mancato recepimento al ricorso ex art. 260 TFUE.",
+      "condizione": "Notifica delle misure esistenti non oltre il 15/1/2027 (M135), senza legarla alla proposta; fondi di coesione solo per investimenti con spesa entro il 31/12/2029."
+    },
+    {
+      "proposta": "09-C1",
+      "giudizio": "condizionato",
+      "motivo": "La variante PILOTA non ha profili europei critici. Il collegamento con la direttiva 2023/2864 nasce dalle parole chiave: la direttiva riguarda le informazioni dei mercati finanziari.",
+      "condizione": "Nessun articolo di 09-C1 dichiara effetti di attuazione della direttiva; la risposta alla messa in mora segue il termine della lettera (M136)."
+    },
+    {
+      "proposta": "08-P4",
+      "giudizio": "favorevole",
+      "motivo": "Confermo la PIENA, che non costa e non iscrive benefici attesi. Con il vertice in calendario il 21-22 gennaio 2027 il controllo parlamentare del mandato negoziale ha una scadenza precisa: la relazione alle Camere serve prima di quella data. La posizione da tenere è una scelta politica."
+    },
+    {
+      "proposta": "08-P5",
+      "giudizio": "favorevole",
+      "motivo": "Confermo la ZERO: nessun vincolo europeo la impedisce e con margine nullo le varianti superiori chiedono una compensazione piena. Va dichiarato che una spesa ferma in euro, con l'inflazione al 5,6%, è una riduzione in termini reali."
+    },
+    {
+      "proposta": "08-P6",
+      "giudizio": "condizionato",
+      "motivo": "Non è in vigore e non c'è una necessità europea che ne chieda il rientro. I voucher sarebbero un regime nuovo; gli aiuti legati ai quantitativi esportati sono esclusi dalle esenzioni.",
+      "condizione": "Se rientra: sola PILOTA, base indicata sul testo del regolamento 2026/2814 dopo la lettura o sul de minimis, nessun aiuto legato ai volumi esportati, nessuna quota sui fondi di coesione senza capienza confermata."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "spread",
+      "condizione": ">",
+      "soglia": 100.0,
+      "periodo": "2027-01",
+      "probabilita": 0.62
+    },
+    {
+      "indicatore": "debito_annuo",
+      "condizione": ">",
+      "soglia": 137.0,
+      "periodo": "2026",
+      "probabilita": 0.85
+    },
+    {
+      "indicatore": "deficit_annuo",
+      "condizione": ">",
+      "soglia": -3.05,
+      "periodo": "2026",
+      "probabilita": 0.6
+    }
+  ]
+}

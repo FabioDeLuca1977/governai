@@ -1,0 +1,209 @@
+{
+ "esperto": "macroeconomista",
+ "sintesi": "Risposta alla domanda: confermo il parere del 23 dicembre. Il motivo del riesame non tocca la mia materia: tra le regole è cambiata solo una riga di configurazione sullo scarico delle gare ferroviarie. Gli indicatori ufficiali del cruscotto sono gli stessi (inflazione 5,6%, spread 120,4 punti nella media di novembre, PIL +0,1%, debito 139,9% provvisorio, under 25 al 21,8%), quindi le cinque allerte restano aperte come stati e non segnalano un peggioramento nuovo. Di nuovo ci sono tre cose: il Parlamento ha approvato la legge di bilancio 2027 il 29 dicembre; l'ARERA ha aggiornato gli oneri in bolletta dal 1° gennaio, in direzioni opposte per elettricità e gas; la rilettura delle proiezioni della Banca d'Italia mostra investimenti 2027 dimezzati rispetto alla stima di ottobre (+1,1% da +2,3%). Indicazione tecnica invariata: sostegni mirati e a termine, nessuna stretta oltre il percorso concordato nel 2027, nessuna spesa permanente nuova senza copertura certificata. Quanto peso dare a giovani e redditi bassi rispetto alla prudenza sul debito è una scelta di valori del Consiglio.",
+ "pareri": [
+  {
+   "tema": "Che cosa è cambiato dal 23 dicembre, e che cosa no",
+   "parere": "(1) Regole: la differenza è una riga che rilancia ogni mattina lo script sulle gare ferroviarie. Carta, regolamento, ruoli e soglie delle allerte sono identici: non c'è motivo per cambiare varianti. (2) Dati: ho riletto oggi le serie Eurostat di prezzi, rendimenti e fiducia e l'ultimo mese è ancora novembre. I dati di dicembre escono da oggi a metà gennaio. (3) Legge di bilancio: è approvata, quindi l'incertezza sul testo si riduce, ma restano da leggere le tabelle finali. Per il ciclo conta che più misure a sostegno dei redditi valgono solo per il 2027, come il taglio dell'IRPEF fino a 55.000 euro: sostengono la domanda nell'anno debole e la tolgono nel 2028. (4) Correzione al mio parere del 23 dicembre: confrontavo il gas con i 60 euro per MWh ipotizzati a ottobre dalla Banca d'Italia. L'ipotesi aggiornata per il 2027 è 67,8 euro, quindi una quotazione intorno a 65 è in linea con lo scenario centrale e non è un margine da spendere.",
+   "evidenze": [
+    {
+     "fonte": "Archivio del progetto GovernAI, confronto dei file di regole tra il 25 e il 30 dicembre 2026 (fatto oggi)",
+     "dato": "Una sola riga aggiunta in sistema/config.yaml («ogni_giorno: 04l»). Nessuna differenza in Carta, metodo, regolamento, ruoli, elenco degli esperti e motore."
+    },
+    {
+     "fonte": "Eurostat, API lette il 30 dicembre 2026: prc_hicp_minr, irt_lt_mcby_m, ei_bsco_m",
+     "dato": "Ultimo periodo disponibile: novembre 2026 per tutte. Inflazione: Italia 5,6%, area dell'euro 3,7%. Fiducia: Italia -24,9, area dell'euro -16,9."
+    },
+    {
+     "fonte": "Senato e Camera, Legge di bilancio 2027, A.S. 2132, sintesi del contenuto, 23 dicembre 2026; schede del progetto aggiornate il 29 dicembre (voti del Senato presi dalla stampa)",
+     "dato": "Approvazione alla Camera il 22 dicembre e al Senato il 29 dicembre 2026 (107 sì, 60 no), sullo stesso testo. IRPEF al 33% fino a 55.000 euro solo per il 2027. Pubblicazione in Gazzetta: da verificare."
+    },
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche per l'economia italiana, 18 dicembre 2026 (riletta sul testo oggi), tavola delle ipotesi",
+     "dato": "Gas: 59,1 euro per MWh nel 2026, 67,8 nel 2027 (60,1 nella stima di ottobre), 39,4 nel 2028. Media del quarto trimestre 2026: 87 euro."
+    },
+    {
+     "fonte": "Mio parere del 29 dicembre 2026 nella seduta «conti in ordine» (dati di stampa, non riletti oggi)",
+     "dato": "Gas ad Amsterdam da 78,91 euro per MWh l'8 dicembre a 64,75 il 25 dicembre."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho letto le tabelle finali della legge di bilancio né una stima ufficiale del suo effetto sul PIL dopo le modifiche della Camera. Le proiezioni della Banca d'Italia tengono conto del disegno di legge come era noto a inizio dicembre. Il comunicato ISTAT sulla fiducia di dicembre è atteso oggi: quando ho scritto, in mattinata, non era ancora pubblicato."
+  },
+  {
+   "tema": "Inflazione: discesa attesa nel 2027, ma non nei primi mesi e non uguale in tutte le bollette",
+   "parere": "Confermo la diagnosi: è uno shock di costo importato, concentrato nell'energia, con inflazione di fondo bassa. La media 2027 attesa è 2,8%. Aggiungo due avvertimenti di lettura. Primo: gennaio può mostrare un tasso annuo ancora vicino o superiore al 5%, anche con prezzi fermi, perché il confronto è con un gennaio 2026 basso. Non sarebbe un nuovo peggioramento, come un calo in primavera non sarebbe merito di una misura: ad aprile 2026 l'indice era salito di 1,7% in un mese. Secondo: gli oneri regolati cambiano dal 1° gennaio in direzioni opposte. Sull'elettricità finisce uno sconto di cui beneficiavano famiglie e piccole imprese e il conto degli oneri è previsto in deficit; sul gas due componenti sono azzerate per il primo semestre. Sono voci diverse dal prezzo dell'energia e non ne ho calcolato l'effetto netto. Indicazioni invariate: costi del programma rivalutati sulla media annua attesa, non sul 5,6%; aiuti mirati e a termine, non sconti generali; adeguamento degli importi fissi valutato sulla perdita già avvenuta (mandato M116). Chi proteggere per primo sotto un tetto di spesa netta dell'1,9% è una scelta del Consiglio.",
+   "evidenze": [
+    {
+     "fonte": "Eurostat, indice IPCA Italia (dati/serie/02_hicp_it.csv); elaborazione del macroeconomista",
+     "dato": "Indice 131,6 a novembre 2026; 124,9 a dicembre 2025; 123,6 a gennaio 2026; 126,3 a marzo e 128,4 ad aprile 2026. Applicando le variazioni mensili medie degli ultimi due anni (circa +0,1% a dicembre e -0,9% a gennaio) il tasso annuo sarebbe circa 5,5% a dicembre e 5,6% a gennaio. Con prezzi dell'energia più bassi del 5% scenderebbe di circa mezzo punto."
+    },
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche per l'economia italiana, 18 dicembre 2026 (riletta sul testo oggi), tavole 1 e 2",
+     "dato": "IPCA 3,4% nel 2026, 2,8% nel 2027 (2,4% nella stima di ottobre), 1,7% nel 2028; di fondo 2,0%, 2,2% e 2,1%. Scarti sul 2027: -0,5 punti nello scenario favorevole, +0,9 in quello avverso, +3,3 in quello severo."
+    },
+    {
+     "fonte": "ARERA, deliberazione 533/2026/R/com (letta oggi)",
+     "dato": "Dal 1° gennaio 2027: annullato l'elemento negativo della componente ASOS per utenze domestiche e piccole utenze in bassa tensione; conto ASOS con deficit stimato di 1,8 miliardi a fine 2027; benefici dell'art. 3 del DL 21/2026 quantificati in 545,4 milioni nel 2027 (469,6 nel 2026). Gas, primo semestre 2027: azzerate CRVOS e CRVCS, ridotta CRVST."
+    },
+    {
+     "fonte": "ISTAT, Prezzi al consumo, novembre 2026 (letto per i pareri precedenti; non riletto oggi)",
+     "dato": "Beni energetici +32,7% sull'anno; inflazione di fondo +1,7%."
+    },
+    {
+     "fonte": "Raccomandazione del Consiglio UE del 21 gennaio 2025 (giuridico/quadro.md)",
+     "dato": "Crescita massima della spesa netta: 1,9% nel 2027, 1,7% nel 2028."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho una stima ufficiale dell'effetto delle nuove componenti sulla bolletta di una famiglia tipo. Il calcolo su dicembre e gennaio è meccanico e non è una previsione dei prezzi dell'energia; a gennaio cambiano anche i pesi dell'indice. Non so con quale ritardo il calo del gas all'ingrosso arrivi ai contratti delle famiglie. La letteratura non è concorde sulla velocità con cui i costi dell'energia passano agli altri prezzi."
+  },
+  {
+   "tema": "Crescita: nel 2027 si indeboliscono consumi e investimenti",
+   "parere": "Il PIL a +0,1% nel terzo trimestre è quasi fermo, ma la differenza dal +0,2% precedente è piccola e soggetta a revisione: il segnale è il rallentamento da +0,3% in tre trimestri. Rileggendo le proiezioni segnalo un punto che non avevo messo in evidenza: tra ottobre e dicembre la crescita del 2027 è rimasta a +0,7%, ma la stima degli investimenti è scesa da +2,3% a +1,1%. I consumi restano quasi fermi (+0,3%). La Banca d'Italia si aspetta che l'effetto dei rincari sui redditi reali si accentui dal trimestre in corso e duri gran parte del 2027, mentre finiscono i progetti del PNRR e salgono i costi di finanziamento. Tre conseguenze. Una stretta aggiuntiva nel 2027 cadrebbe sul punto più debole e non agirebbe sulla causa dell'inflazione. Il rinvio al 2028 e oltre delle coperture che alzano i prezzi al consumo resta coerente. Per gli investimenti la certezza di regole e tempi può contare più di nuovi incentivi, che sarebbero comunque da coprire: questo è un giudizio mio, non un risultato delle proiezioni.",
+   "evidenze": [
+    {
+     "fonte": "Eurostat, PIL trimestrale (dati/serie/00c_pil_trimestrale.csv)",
+     "dato": "Italia: +0,3% nel quarto trimestre 2025 e nel primo 2026, +0,2% nel secondo, +0,1% nel terzo."
+    },
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche per l'economia italiana, 18 dicembre 2026 (riletta sul testo oggi), tavola 1",
+     "dato": "2027: PIL +0,7% (invariato da ottobre), consumi delle famiglie +0,3% (da +0,2%), investimenti +1,1% (da +2,3%), esportazioni +2,5% (da +2,7%). Scenario avverso: PIL 2027 più basso di 0,4 punti; severo: di 1,3 punti."
+    },
+    {
+     "fonte": "Mio parere del 23 dicembre (decisione BCE del 17 dicembre 2026, non riletta oggi)",
+     "dato": "Tassi alzati di 0,25 punti; tasso sui depositi al 2,75%."
+    },
+    {
+     "fonte": "FMI, Blanchard e Leigh, «Growth Forecast Errors and Fiscal Multipliers», Working Paper 13/1, 2013",
+     "dato": "Nelle correzioni europee dei primi anni della crisi gli effetti sul PIL sono stati maggiori di quelli ipotizzati nelle previsioni."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La stima preliminare del quarto trimestre esce a fine gennaio. Non so quanto della revisione degli investimenti dipenda dai tassi e quanto dalla fine del PNRR: il documento non separa le due cause. La letteratura è divisa sull'ampiezza dei moltiplicatori in stagnazione (Auerbach e Gorodnichenko 2012 li trovano più alti, Ramey e Zubairy 2018 no)."
+  },
+  {
+   "tema": "Lavoro dei giovani e fiducia: allerte fondate sui dodici mesi, non sul mese",
+   "parere": "Nessun dato nuovo: il lavoro di novembre esce a gennaio. Il segnale solido è la variazione annua: +2,7 punti tra gli under 25 e +0,8 per il totale. Il tasso totale è salito da 5,7% a maggio a 6,5% a ottobre: è già sopra la media del 6,1% che la Banca d'Italia prevede per il 2027, quindi il rischio su quella stima è verso l'alto. Il 21,8% si riferisce ai soli giovani attivi, non a tutti i giovani. Novità da considerare: la legge di bilancio tassa solo il 70% dello stipendio, entro 40.000 euro e per i redditi del 2027, a chi ha meno di 30 anni ed è assunto per la prima volta a tempo indeterminato nel 2026 o nel 2027; restano gli sgravi contributivi e sale la deduzione per chi assume. Sono aiuti nazionali che raggiungono anche il gruppo di confronto dei piloti: un aumento delle assunzioni nel 2027 non potrà essere attribuito a 02-C10 senza un sorteggio. Fiducia: a novembre il saldo europeo scende e l'indice ISTAT sale; l'allerta poggia sul calo a dodici mesi, non su quello del mese.",
+   "evidenze": [
+    {
+     "fonte": "Eurostat, disoccupazione mensile (dati/serie/00c_disoccupazione_mensile.csv) e contesto.json",
+     "dato": "Totale: 5,7% a ottobre 2025 e a maggio 2026, 6,2% a giugno, 6,5% a ottobre 2026. Under 25: 20,7% a luglio, 21,4% ad agosto, 21,0% a settembre, 21,8% a ottobre 2026; 19,1% a ottobre 2025."
+    },
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche per l'economia italiana, 18 dicembre 2026 (riletta sul testo oggi), tavola 1",
+     "dato": "Tasso di disoccupazione medio: 5,9% nel 2026, 6,1% nel 2027, 5,9% nel 2028. Occupati: +0,6% nel 2027."
+    },
+    {
+     "fonte": "Senato e Camera, Legge di bilancio 2027, A.S. 2132, sintesi del contenuto, 23 dicembre 2026, commi 168-174 (letta oggi)",
+     "dato": "Comma 174: imponibile al 70% entro 40.000 euro, redditi 2027, primi assunti a tempo indeterminato nel 2026-2027 sotto i 30 anni, settore privato. Commi 172-173: maggiorazione della deduzione del costo del lavoro dal 20% al 40% per madri e under 36."
+    },
+    {
+     "fonte": "ISTAT, Fiducia dei consumatori e delle imprese, 30 novembre 2026 (riletta oggi); Commissione europea, serie del cruscotto",
+     "dato": "ISTAT: consumatori da 90,3 a 91,3, imprese da 96,5 a 93,9. Commissione: saldo da -23,2 a -24,9, e -8,3 punti in dodici mesi."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "I dati sul lavoro di ottobre sono provvisori e il tasso dei giovani oscilla di circa un punto da un mese all'altro. Non so quanta parte dell'aumento venga da persone prima inattive che ora cercano lavoro e quanto pesi la fine del PNRR. Non conosco una stima dell'effetto della nuova agevolazione: in genere una parte di questi incentivi va ad assunzioni che ci sarebbero state comunque, ma la misura varia molto tra gli studi."
+  },
+  {
+   "tema": "Debito, rendimenti e spread: nessun margine da spendere",
+   "parere": "Confermo. Il livello dello spread resta sopra la soglia di rientro del Consiglio: due medie mensili sotto 100 punti non sono possibili prima di febbraio 2027, e se dicembre risulta sopra 100 il primo rientro si conoscerebbe a marzo. La soglia non va cambiata prima della risposta al mandato M101. Il rendimento conta più dello spread, perché Bund e BTP possono salire insieme: l'ipotesi della Banca d'Italia è un BTP al 4,4% nel 2027 e in aumento fino al 4,8% nel 2029. Ho riletto alla fonte la stima di sensibilità: 100 punti base in più costano 0,15 punti di PIL il primo anno, 0,3 il secondo e 0,5 il terzo. I 31,5 punti di spread in più tra settembre e novembre, se durassero su tutta la curva, varrebbero circa 1,1, 2,3 e 4,0 miliardi. Nel quadro del Governo il debito sale ancora nel 2027 e scende dal 2028: un calo nel dato del terzo trimestre, in uscita a gennaio, sarebbe in parte stagionale e non andrebbe letto come la svolta. Resta quindi corretto non finanziare nulla a debito e tenere il margine prudenziale sugli interessi (M056); la sua dimensione è una scelta del Consiglio. Dichiaro il mio limite: Brier 0,179 su 5 previsioni verificate, per una soglia sullo spread mancata di 0,4 punti.",
+   "evidenze": [
+    {
+     "fonte": "Eurostat, irt_lt_mcby_m, riletto oggi",
+     "dato": "Novembre 2026: Italia 4,497%, Germania 3,293%, Francia 4,810%, Spagna 3,888%. Spread sul Bund: Italia 120,4 punti, Francia 151,7, Spagna 59,5."
+    },
+    {
+     "fonte": "Banca d'Italia, audizione sul Documento programmatico di finanza pubblica, 12 ottobre 2026 (letta oggi sul testo); elaborazione sul PIL programmatico (2.400,6, 2.472,6 e 2.536,9 miliardi)",
+     "dato": "+100 punti base su tutte le scadenze: 0,15 punti di PIL il primo anno, 0,3 il secondo, 0,5 il terzo. Vita media residua dei titoli: 7,9 anni a luglio."
+    },
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche per l'economia italiana, 18 dicembre 2026 (riletta sul testo oggi), tavola delle ipotesi",
+     "dato": "BTP a 10 anni, medie annue: 4,0% nel 2026, 4,4% nel 2027, 4,6% nel 2028, 4,8% nel 2029; a ottobre 4,8% per il 2027 e 5,0% per il 2028."
+    },
+    {
+     "fonte": "MEF, quadro programmatico (dati/serie/00b_quadro_programmatico.csv); Eurostat, debito trimestrale",
+     "dato": "Debito/PIL: 136,7% nel 2025, 138,1% nel 2026, 138,5% nel 2027, 137,9% nel 2028, 136,6% nel 2029. Trimestrale: 139,9% nel secondo trimestre 2026, provvisorio, +2,3 punti in dodici mesi."
+    },
+    {
+     "fonte": "Mio parere del 29 dicembre 2026 nella seduta «conti in ordine» (dati di stampa, non riletti oggi)",
+     "dato": "Quotazioni di dicembre raccolte: spread tra 99 e 106,7 punti; BTP decennale al 4,32% il 23 dicembre."
+    },
+    {
+     "fonte": "Ordine del giorno della seduta, sezioni 2 e 3",
+     "dato": "Risorse generali: spesa 13,94 miliardi, gettito minimo 13,94. RIALLOCAZIONE: spesa 5,93 contro 3,42."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La media ufficiale di dicembre non è uscita e lo scarto di novembre con le quotazioni di stampa non è spiegato. Il quadro programmatico è precedente alle modifiche della Camera e può essere cambiato. Quanta parte del premio italiano dipenda dalle scelte di bilancio non è stimabile in modo affidabile: la letteratura è divisa tra chi dà più peso ai fondamentali e chi al clima dei mercati (De Grauwe e Ji 2013)."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "03-P6",
+   "giudizio": "favorevole",
+   "motivo": "Confermo per la variante ZERO in vigore. Aiuti mirati ai clienti vulnerabili, definiti in anticipo, colpiscono lo shock dove si concentra e sostengono i prezzi meno di sconti generali. Dal 1° gennaio finisce uno sconto sugli oneri elettrici delle famiglie: la stima dell'ARERA (mandato M051) va fatta sulle componenti del 2027.",
+   "condizione": ""
+  },
+  {
+   "proposta": "03-P2",
+   "giudizio": "condizionato",
+   "motivo": "Confermo per la variante ZERO in vigore. I contratti per differenza possono ridurre la dipendenza del prezzo elettrico dal gas, ma nel medio periodo. L'ARERA stessa si aspetta un calo degli oneri nel 2028 anche per i contratti per differenza applicati a volumi maggiori.",
+   "condizione": "Non contare effetti sull'inflazione del 2027; chiarire con ISTAT la classificazione contabile prima dell'avvio (mandato M071)."
+  },
+  {
+   "proposta": "01-P5",
+   "giudizio": "condizionato",
+   "motivo": "Confermo per la variante ESSENZIALE in vigore. Protegge le PMI dalla volatilità, ma il gas è ipotizzato in calo da 67,8 euro per MWh nel 2027 a 39,4 nel 2028: un contratto lungo ai prezzi di oggi può fissare un costo alto, e la garanzia pubblica è una passività potenziale.",
+   "condizione": "Prezzo dei contratti confrontato con le quotazioni a termine sulla stessa durata, tetto di esposizione in legge e accantonamento prudente."
+  },
+  {
+   "proposta": "03-P1",
+   "giudizio": "condizionato",
+   "motivo": "Confermo per la variante ESSENZIALE in vigore. La restituzione sostiene i redditi bassi, ma il secondo blocco alza i prezzi dell'energia: con inflazione al 2,8% e consumi a +0,3% nel 2027, anticiparlo aggraverebbe lo shock. Le date dal 2028 sono coerenti con la discesa attesa.",
+   "condizione": "Mantenere le date e lo slittamento del mandato M108 e pagare il bonus solo su gettito accertato."
+  },
+  {
+   "proposta": "02-C4",
+   "giudizio": "favorevole",
+   "motivo": "Confermo per la sola variante PILOTA in vigore. Il sostegno ai redditi più bassi ha in genere un effetto sui consumi per euro speso più alto della media e a questa scala non muove i prezzi. Le varianti più ampie sarebbero spesa permanente senza copertura certificata.",
+   "condizione": ""
+  },
+  {
+   "proposta": "02-C10",
+   "giudizio": "condizionato",
+   "motivo": "Confermo per la variante PILOTA in vigore. È coerente con l'aumento della disoccupazione giovanile, ma la sua scala non può muovere il tasso nazionale e la nuova agevolazione IRPEF per i primi assunti sotto i 30 anni cambia il punto di partenza di tutti, anche del gruppo di confronto.",
+   "condizione": "Avvio solo con gruppo di confronto sorteggiato, effetto minimo rilevabile ricalcolato al netto degli incentivi della legge di bilancio 2027 e data di fine in legge (mandato M115)."
+  },
+  {
+   "proposta": "07-C5",
+   "giudizio": "contrario",
+   "motivo": "Il giudizio riguarda le varianti PIENA ed ESSENZIALE, oggi non adottate: spesa permanente senza copertura certificata, con debito al 139,9% del PIL, allerta sul debito attiva e rendimenti ipotizzati in salita dal 4,4% al 4,8% nel 2027-2029. La clausola nazionale sospende il giudizio europeo sulla deviazione, non il costo di finanziarla. La letteratura sui moltiplicatori della spesa militare è divisa; la scelta tra sicurezza e sostenibilità è politica.",
+   "condizione": ""
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.6,
+   "periodo": "2027-01",
+   "probabilita": 0.78
+  },
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2027-01",
+   "probabilita": 0.7
+  },
+  {
+   "indicatore": "disoccupazione",
+   "condizione": ">",
+   "soglia": 6.1,
+   "periodo": "2026-12",
+   "probabilita": 0.82
+  }
+ ]
+}

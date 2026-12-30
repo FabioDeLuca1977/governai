@@ -1,0 +1,207 @@
+{
+  "esperto": "lavoro_welfare",
+  "sintesi": "Risposta alla domanda: il motivo del riesame non tocca la mia materia (nella catena di integrità è cambiato un solo file di regole, `sistema/config.yaml`, con una riga sullo scarico delle gare ferroviarie) e i dati del lavoro sono gli stessi del 23 dicembre: disoccupazione al 6,5% e under 25 al 21,8% a ottobre, con novembre in uscita il 7 gennaio 2027. Confermo quindi tutte le varianti in vigore dell'area 02. Sono però cambiate le leggi. Il 29 dicembre il Senato ha approvato la legge di bilancio 2027 senza modifiche, secondo le fonti raccolte dal progetto; non è ancora nella Gazzetta n. 301 dello stesso giorno. In quella Gazzetta c'è invece la legge n. 239/2026 sui caregiver familiari, che tocca 02-C5: aggiunge compiti alle unità di valutazione senza personale in più e prende 50 milioni l'anno da un fondo per la disabilità. Sull'inflazione al 5,6% la manovra non compensa chi è più povero: l'autorizzazione per l'Assegno di inclusione scende di 100 milioni l'anno. Correggo due punti del mio parere precedente: l'uscita a 64 anni è calcolata con il sistema contributivo, quindi va giudicata in modo diverso da una «quota», e le proiezioni della Banca d'Italia ora sono lette sull'originale.",
+  "pareri": [
+    {
+      "tema": "Novità non ancora esaminata dal Consiglio: la legge sui caregiver familiari (L. 239/2026) e i suoi effetti su 02-C5",
+      "parere": "La legge è in Gazzetta dal 29 dicembre ed è in vigore dal giorno dopo. Riconosce chi assiste un familiare non autosufficiente o con disabilità grave, con quattro profili secondo le ore di cura, e dà un contributo economico solo al profilo più gravoso: almeno 91 ore a settimana, convivenza, ISEE fino a 25.000 euro, reddito da lavoro fino a 3.000 euro lordi l'anno. Quattro osservazioni tecniche. (1) Il contributo è un tetto di spesa e non un importo garantito: al massimo 1.200 euro a trimestre, ricalcolato ogni trimestre in base a quante persone ne hanno diritto. Con 251 milioni l'anno l'importo massimo basta per circa 52 mila persone per tutto l'anno (calcolo mio); oltre quel numero l'assegno scende. (2) La soglia di 3.000 euro è uno scalino: chi la supera perde tutto. Per chi potrebbe lavorare qualche ora è un disincentivo, che ricade probabilmente soprattutto sulle donne; l'entità è da misurare. Il lavoro è tutelato da altre norme della stessa legge: priorità per il tempo parziale con diritto al ritorno al tempo pieno, richiesta di lavoro agile, ferie cedute dai colleghi. (3) Per 02-C5 il legame è diretto. Il progetto di vita deve ora indicare il caregiver e le ore di assistenza, e i progetti già approvati vanno integrati entro un anno. Il lavoro delle unità di valutazione aumenta, mentre la legge esclude nuovi oneri fuori dalle voci finanziate. Il personale previsto dalla variante ESSENZIALE diventa più necessario, ma resta senza copertura certificata. (4) La copertura toglie 50 milioni l'anno dal 2027 al Fondo per le politiche in favore delle persone con disabilità: se 02-C5 conta su capitoli della stessa area, vanno ricalcolati al netto. Suggerisco di inserire questo controllo nel mandato M058, senza mandati nuovi. Se la spesa per chi cura debba andare in denaro o in servizi di sollievo è una scelta di valori.",
+      "evidenze": [
+        {
+          "fonte": "Legge 29 dicembre 2026, n. 239, «Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari», G.U. n. 301 del 29/12/2026 (26G00255; letta dall'esperto il 30/12/2026), art. 14",
+          "dato": "Contributo massimo di 1.200 euro a trimestre; ISEE fino a 25.000 euro; reddito da lavoro fino a 3.000 euro lordi annui; limite di spesa 186,08 milioni nel 2027, 251,41 nel 2028, 251,21 l'anno dal 2029 al 2034"
+        },
+        {
+          "fonte": "Legge 29 dicembre 2026, n. 239, «Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari», G.U. n. 301 del 29/12/2026 (26G00255; letta dall'esperto il 30/12/2026), artt. 2, 4 e 17",
+          "dato": "Profilo prevalente da 91 ore settimanali; piattaforma INPS entro il 2 gennaio 2027; il carico assistenziale entra nel progetto di vita; integrazione dei progetti esistenti entro un anno"
+        },
+        {
+          "fonte": "Legge 29 dicembre 2026, n. 239, «Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari», G.U. n. 301 del 29/12/2026 (26G00255; letta dall'esperto il 30/12/2026), art. 16",
+          "dato": "Copertura: 50 milioni l'anno dal 2027 dal Fondo per le politiche in favore delle persone con disabilità (L. 234/2021, art. 1, c. 178); per il resto, attuazione con le risorse esistenti"
+        },
+        {
+          "fonte": "Calcolo dell'esperto sull'art. 14 della L. 239/2026",
+          "dato": "251,41 milioni diviso 4.800 euro l'anno = circa 52 mila contributi interi"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "Non ho letto la relazione tecnica: non conosco il numero di beneficiari stimato né l'importo atteso. Il decreto che definisce come si contano le ore deve arrivare entro 120 giorni; fino ad allora vale quanto dichiarato nella domanda. Non ho verificato se il fondo ridotto di 50 milioni sia uno dei capitoli su cui conta 02-C5. L'effetto della soglia di reddito sul lavoro delle persone che assistono non è stimato."
+    },
+    {
+      "tema": "Mercato del lavoro: nessun dato nuovo, lettura confermata; le proiezioni della Banca d'Italia non contenevano ancora il dato di ottobre",
+      "parere": "Le serie sono ferme a ottobre 2026. Confermo la lettura del 23 dicembre: tra maggio e ottobre l'aumento dei disoccupati (+218 mila) corrisponde nel saldo soprattutto a persone uscite dall'inattività (-244 mila), non a una perdita generale di posti (-16 mila occupati). Fanno eccezione i 15-24enni, che in un anno hanno perso 51 mila occupati. Il 21,8% degli under 25 è un numero mensile variabile: sulla media di agosto-ottobre l'aumento in un anno è di 1,5 punti, non di 2,7. Ho letto sull'originale le proiezioni della Banca d'Italia del 18 dicembre, che nel parere precedente citavo dalla stampa. Prevedono occupati in crescita dello 0,6% nel 2027 e un tasso di disoccupazione medio del 6,1%. I dati usati si fermano però al 1° dicembre, il giorno prima dell'uscita del 6,5% di ottobre: per arrivare a una media del 6,1% il tasso dovrebbe scendere rispetto a oggi. Il rischio su quella cifra mi sembra quindi verso l'alto (giudizio mio). Le misure indicate dall'allerta sui giovani (ITS, competenze, dispersione) agiscono in anni: il livello del 21,8% non giustifica da solo varianti più costose.",
+      "evidenze": [
+        {
+          "fonte": "ISTAT, Occupati e disoccupati, dati provvisori ottobre 2026, 2 dicembre 2026 (pagina del comunicato riletta il 30/12/2026; saldi da maggio letti per il parere del 12 dicembre)",
+          "dato": "Disoccupazione 6,5% (+0,1 punti sul mese), under 25 21,8% (+0,8); disoccupati +22 mila e inattivi -53 mila sul mese; prossima diffusione 7 gennaio 2027. Maggio-ottobre: occupati -16 mila, disoccupati +218 mila, inattivi -244 mila"
+        },
+        {
+          "fonte": "Eurostat, disoccupazione mensile destagionalizzata (dati/serie/00c_disoccupazione_mensile.csv), elaborazione dell'esperto",
+          "dato": "Under 25: 21,4, 21,0 e 21,8% ad agosto, settembre e ottobre 2026 (media 21,4) contro 19,9, 20,6 e 19,1% nel 2025 (media 19,9)"
+        },
+        {
+          "fonte": "Banca d'Italia, Proiezioni macroeconomiche per l'economia italiana, 18 dicembre 2026, tavola 1 (letta il 30/12/2026)",
+          "dato": "Numero di occupati +0,6% nel 2027; disoccupazione 5,9% nel 2026, 6,1% nel 2027, 5,9% nel 2028; dati congiunturali disponibili al 1° dicembre"
+        },
+        {
+          "fonte": "ISTAT, Il mercato del lavoro, III trimestre 2026, 11 dicembre 2026 (letto per il parere del 12 dicembre)",
+          "dato": "Posti vacanti 1,5% (-0,3 punti); ricorso ai centri pubblici per l'impiego 34,8% dei disoccupati (+5,1 punti); disoccupati da almeno 12 mesi 849 mila"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "I dati di ottobre sono provvisori e i saldi non seguono le singole persone. ISTAT non pubblica l'errore campionario delle serie destagionalizzate per età. Non sappiamo perché più persone cercano lavoro, né quanti dei 51 mila giovani occupati in meno siano tornati a studiare. Il dato NEET del 2026 non esiste ancora."
+    },
+    {
+      "tema": "Manovra 2027 e lavoro dei giovani: incentivi che si sommano, uno dei quali paga anche assunzioni già fatte (02-C10, 02-C9)",
+      "parere": "Il testo approvato contiene per il 2027 tre strumenti che riguardano gli stessi giovani: esonero contributivo per chi assume under 35 a tempo indeterminato (commi 168-170), deduzione maggiorata al 40% per gli under 36 con aumento dell'occupazione (commi 172-173) e imposta calcolata sul 70% dello stipendio per chi ha meno di 30 anni al primo contratto stabile (comma 174). Tre osservazioni. (1) Il comma 174 vale anche per chi è stato assunto nel 2026: per quelle persone è un aumento di reddito netto, non un incentivo ad assumere, perché il contratto esisteva già. (2) Nella sintesi nessuno dei tre strumenti chiede formazione, che è il punto di 02-C10. (3) Il rinvio del pilota al 2028, deciso il 27 dicembre, è corretto sul piano della misura: nel 2027 il gruppo di confronto sarebbe in gran parte già incentivato. Vale con un'avvertenza: gli esoneri concessi nel 2027 durano fino a 24 mesi, quindi l'interferenza prosegue nel 2028 e in parte nel 2029. Il disegno del mandato M115 deve trattare a parte chi è stato assunto nel 2027. Il comma 171 sottopone gli esoneri ai piani di valutazione della spesa: è l'occasione, senza costi, per avere dati sull'effetto aggiuntivo prima di decidere la variante ESSENZIALE. Sulle politiche attive non trovo nella sintesi un finanziamento che sostituisca il programma GOL: la lacuna di 02-C9 resta. In letteratura gli incentivi generalizzati mostrano spesso una quota rilevante di assunzioni che ci sarebbero state comunque; quelli mirati a chi è lontano dal lavoro danno risultati migliori, ma variabili.",
+      "evidenze": [
+        {
+          "fonte": "Senato e Camera, Servizi studi, «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23 dicembre 2026 (documenti.camera.it, ID0016i.pdf; letto dall'esperto il 30/12/2026), commi 168-171",
+          "dato": "Esonero per assunzioni stabili dal 1° gennaio al 31 dicembre 2027, durata fino a 24 mesi; under 35 fino a 500 euro al mese, 650 nella ZES unica; misure oggetto dei piani di analisi e valutazione della spesa"
+        },
+        {
+          "fonte": "Senato e Camera, Servizi studi, «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23 dicembre 2026 (documenti.camera.it, ID0016i.pdf; letto dall'esperto il 30/12/2026), commi 172-174",
+          "dato": "Deduzione al 40% per madri e under 36 nel 2027; reddito imponibile al 70% entro 40.000 euro per chi è assunto per la prima volta a tempo indeterminato nel 2026 e 2027 prima dei 30 anni, sui redditi del 2027"
+        },
+        {
+          "fonte": "Relazione tecnica A.C. 3174, artt. 42 e 43 (testo di ottobre), riportata in osservatorio/atti/manovra-2027-lavoro-giovani-e-madri.yaml",
+          "dato": "Esoneri: 216 milioni nel 2027, 426 nel 2028, 225 nel 2029; la deduzione precedente è stata usata nel 2024 per il 14% delle nuove assunzioni stabili"
+        },
+        {
+          "fonte": "Verbale 2026-12-27-riesame-2026-12-22-riesame-2026-12-12-riesame-2026-11-12-riesame-2026-11-08-1-conti-in-ordine",
+          "dato": "02-C10 PILOTA: 0,03 mld del 2027 azzerati, avvio nel 2028; 02-C9 fuori dalle misure in vigore"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Ho letto la sintesi ufficiale e non l'articolato finale: i commi vanno riscontrati in Gazzetta. Il costo del nuovo comma 174 non è nelle fonti lette. L'assenza di un rifinanziamento di GOL in una sintesi non prova che manchi nelle tabelle di bilancio o nei programmi regionali. Nel 2028 non sappiamo se gli incentivi saranno prorogati ancora: in quel caso il problema di misura del pilota si ripresenta."
+    },
+    {
+      "tema": "Inflazione e sostegni ai più poveri (02-C4, 02-C1): la manovra riduce il margine per l'Assegno di inclusione invece di aggiornarlo",
+      "parere": "Il comma 866 riduce di 100 milioni l'anno dal 2027 l'autorizzazione di spesa per l'Assegno di inclusione, sulla base del monitoraggio. Nel parere del 23 dicembre non l'avevo segnalato. Non taglia l'importo a chi ne ha diritto: riduce lo stanziamento non usato. Per dare un ordine di grandezza, 100 milioni sono circa l'1,8% della spesa annua che risulta da nuclei e importo medio di giugno 2026 (circa 5,6 mld); recuperare un anno di prezzi al 3,3% costerebbe circa 0,18 mld l'anno (calcoli miei, indicativi). Più della cifra conta la causa: se la spesa è sotto le attese perché ci sono meno aventi diritto è un risparmio, se molti non fanno domanda è una protezione che non arriva. La risposta sta nei dati chiesti all'INPS con il mandato M116. La lettura dell'inflazione è confermata: 5,6% per l'indice europeo, 5,4% per quello nazionale, inflazione di fondo all'1,7% e carrello della spesa al 2,2%. È uno shock dell'energia, non una rincorsa tra prezzi e salari. La Banca d'Italia prevede il 2,8% medio nel 2027: i costi del programma si aggiornano su quella media, non sul 5,6%. Un tasso che scende non restituisce il potere d'acquisto perso: le retribuzioni contrattuali reali erano a -10,2% a settembre su gennaio 2021. 02-C1 agisce sui minimi più bassi e 02-C4 PILOTA produce stime dal 2028: nessuna delle due protegge dai prezzi nel 2027, e va detto. Se adeguare l'Assegno di inclusione ai prezzi è una scelta di valori; non è una proposta del programma e non la avanzo.",
+      "evidenze": [
+        {
+          "fonte": "Senato e Camera, Servizi studi, «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23 dicembre 2026 (documenti.camera.it, ID0016i.pdf; letto dall'esperto il 30/12/2026), comma 866",
+          "dato": "Autorizzazione di spesa per l'Assegno di inclusione ridotta di 100 milioni l'anno dal 2027, tenuto conto degli esiti del monitoraggio"
+        },
+        {
+          "fonte": "INPS, Osservatorio ADI-SFL, luglio 2026 (dossier dell'area 02); calcoli dell'esperto",
+          "dato": "690 mila nuclei a giugno 2026, 672 euro medi al mese: circa 5,56 mld l'anno; l'1,8% vale 100 milioni; il 3,3% vale circa 184 milioni"
+        },
+        {
+          "fonte": "ISTAT, Prezzi al consumo, novembre 2026, dati definitivi, 16 dicembre 2026 (pagina del comunicato letta il 30/12/2026)",
+          "dato": "Indice nazionale +5,4%; fondo +1,7%; carrello della spesa +2,2%; FOI senza tabacchi +5,2%; inflazione acquisita 2026 +3,3%; prossima diffusione 5 gennaio 2027"
+        },
+        {
+          "fonte": "Banca d'Italia, Proiezioni macroeconomiche, 18 dicembre 2026, tavola 1 (letta il 30/12/2026)",
+          "dato": "Inflazione IPCA 3,4% nel 2026, 2,8% nel 2027, 1,7% nel 2028; consumi delle famiglie +0,3% nel 2027"
+        },
+        {
+          "fonte": "Elaborazione GovernAI su ISTAT ed Eurostat (dati/serie/02_retribuzioni_contrattuali_reali.csv)",
+          "dato": "Retribuzioni contrattuali reali -10,2% a settembre 2026 su gennaio 2021"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "La spesa effettiva dell'Assegno di inclusione nel 2026 e il motivo dello scostamento non sono pubblici nelle fonti lette: il mio calcolo usa un solo mese e non è un consuntivo. L'assenza di un adeguamento automatico ai prezzi è da verificare sul DL 48/2023. Manca un indice dei prezzi per le famiglie a bassa spesa, che con un rincaro dell'energia è probabilmente più alto della media. La platea di 02-C1 dopo il DL 62/2026 è da verificare. Sugli effetti occupazionali dei minimi salariali la letteratura è divisa: prevalgono stime piccole, ottenute però in fasi di crescita."
+    },
+    {
+      "tema": "Pensioni e congedi nella manovra (02-C8, 02-C3, 02-C2): che cosa cambia nel giudizio",
+      "parere": "(1) Uscita a 64 anni (commi 212-221). Richiede 39 anni di contributi, 38 per le donne, maturati entro il 2026, con diritto esercitabile entro il 30 aprile 2027. L'assegno è calcolato tutto con il sistema contributivo e non può superare quattro volte il minimo fino all'età di vecchiaia. Non è quindi una «quota» a importo pieno: è vicina alla flessibilità a calcolo contributivo descritta in 02-C3. L'effetto tipico è una spesa maggiore nei primi anni, compensata in parte dopo da assegni più bassi per tutta la vita; quanto, lo dice solo la relazione tecnica. Il giudizio di contrasto con 02-C8 resta quindi sospeso, come ha deciso il Consiglio. Il punto debole è un altro: la platea si può allargare con i risparmi del monitoraggio. Un minor numero di domande non è una copertura stabile, perché i nuovi accessi impegnano la spesa per più anni. Lo stesso metodo compare al comma 867, che paga l'ampliamento dell'APE sociale con le minori spese per i lavoratori precoci. (2) Rivalutazione 2027 (comma 234). Le fasce tra 4 e 5 e tra 5 e 6 volte il minimo salgono al 90 e al 60%. Il raffreddamento è più leggero, ma si aggiunge ai precedenti: il correttore di 02-C8 resta fuori dal testo. (3) Congedo parentale (comma 267). I mesi in più all'80% si usano «in alternativa» tra i genitori, senza una quota per il padre. L'esperienza dei Paesi nordici indica che l'uso da parte dei padri cresce soprattutto con quote non trasferibili; mesi trasferibili tendono a essere usati dalle madri. La parte di 02-C2 sul congedo del padre resta quindi pertinente e il suo costo va ristimato. (4) Nidi (comma 799). I Comuni che superano l'obiettivo del 33% liberano risorse da ripartire nel 2027: serve come dato per il mandato M058, non come copertura nuova.",
+      "evidenze": [
+        {
+          "fonte": "Senato e Camera, Servizi studi, «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23 dicembre 2026 (documenti.camera.it, ID0016i.pdf; letto dall'esperto il 30/12/2026), commi 212-221",
+          "dato": "64 anni e 39 di contributi (38 per le donne) entro il 31/12/2026; diritto esercitabile entro il 30/4/2027; calcolo contributivo; tetto di 4 volte il minimo fino alla vecchiaia; platea ampliabile se il monitoraggio evidenzia risparmi"
+        },
+        {
+          "fonte": "Senato e Camera, Servizi studi, «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23 dicembre 2026 (documenti.camera.it, ID0016i.pdf; letto dall'esperto il 30/12/2026), commi 222, 234 e 867",
+          "dato": "Fondo per l'uscita dal lavoro: 164,7 milioni nel solo 2029; rivalutazione dall'85 al 90% e dal 53 al 60% per due fasce, solo 2027; APE sociale per i contributivi puri coperta con la spesa per i lavoratori precoci"
+        },
+        {
+          "fonte": "Senato e Camera, Servizi studi, «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23 dicembre 2026 (documenti.camera.it, ID0016i.pdf; letto dall'esperto il 30/12/2026), commi 267 e 799",
+          "dato": "Congedo all'80%: +1 mese per il primo figlio, +2 per il secondo, +3 dal terzo, «in alternativa» tra i genitori; riparto 2027 delle risorse eccedenti l'obiettivo nidi del 33%"
+        },
+        {
+          "fonte": "RGS, Le tendenze di medio-lungo periodo del sistema pensionistico, aggiornamento 2026 (dossier dell'area 02)",
+          "dato": "Spesa pensionistica 15,2% del PIL nel 2025; picco 17,1%, che sale al 18,0% senza aggancio all'aspettativa di vita"
+        },
+        {
+          "fonte": "Gazzetta Ufficiale, Serie generale n. 301 del 29/12/2026, sommario (consultato il 30/12/2026)",
+          "dato": "La legge di bilancio 2027 non compare"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non ho letto la relazione tecnica aggiornata: costo per anno, adesioni attese e recupero successivo dell'uscita a 64 anni sono da verificare. Il voto finale del Senato (107 sì e 60 no) viene da fonti di stampa raccolte dal progetto. Manca la relazione INPS sulla perdita cumulata dei raffreddamenti dal 2023. Non ho dati INPS sull'uso per genitore dei mesi di congedo all'80%. L'effetto dei congedi e dei nidi sulle nascite resta incerto; è più solido quello dei nidi sul lavoro delle madri."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "02-C5",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE come obiettivo, oggi senza copertura certificata. La L. 239/2026 aggiunge compiti alle unità di valutazione (caregiver e ore di cura nel progetto di vita) senza personale in più e prende 50 milioni l'anno da un fondo per la disabilità.",
+      "condizione": "Nel mandato M058, elenco dei capitoli ridotti al netto dei 50 milioni della L. 239/2026 e dei tagli ai ministeri; stima del lavoro aggiuntivo delle unità di valutazione; nessun operatore aggiuntivo prima della certificazione; se la copertura manca, riesame della discesa alla PILOTA."
+    },
+    {
+      "proposta": "02-C10",
+      "giudizio": "condizionato",
+      "motivo": "Favorevole alla PILOTA con avvio nel 2028; contrario sul piano tecnico a salire all'ESSENZIALE indicata dal motore (0,37 mld permanenti). Gli incentivi del 2027 durano fino a 24 mesi e disturbano il confronto anche dopo il 2027.",
+      "condizione": "Il disegno del mandato M115 tratta a parte chi è stato assunto nel 2027 con gli esoneri nazionali; sorteggio stratificato per sesso ed età; misura dello spostamento di altri lavoratori se il campione basta, altrimenti limite dichiarato; una sola base europea per ciascun aiuto; nessuna estensione prima dei risultati."
+    },
+    {
+      "proposta": "02-C9",
+      "giudizio": "condizionato",
+      "motivo": "Il merito resta forte: più persone cercano lavoro e il ricorso ai centri per l'impiego è salito al 34,8%. Nella sintesi della manovra non trovo un finanziamento che sostituisca GOL. L'ostacolo è la copertura: fondi di coesione impegnati per 2,00 mld su 2,00.",
+      "condizione": "Solo PILOTA, dopo la tabella delle risorse riprogrammabili (M067) con l'assenso delle Regioni e l'analisi INPS-INAPP degli esiti di GOL (M088)."
+    },
+    {
+      "proposta": "02-C4",
+      "giudizio": "condizionato",
+      "motivo": "Confermo la PILOTA. Contrario sul piano tecnico all'ESSENZIALE come risposta all'allerta: 1,5 mld permanenti su uno shock in buona parte temporaneo, prima delle stime su adesione ed effetti sul lavoro. Il pilota non protegge nessuno dai prezzi nel 2027.",
+      "condizione": "Nel mandato M116 l'INPS spiega la riduzione di 100 milioni del comma 866, distinguendo meno aventi diritto, domande respinte e mancate domande; importi e soglie in termini reali con l'indice scritto nel testo; calcolo di potenza prima dell'avvio."
+    },
+    {
+      "proposta": "02-C1",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE. La perdita di potere d'acquisto dei salari è documentata (-10,2%), ma la misura agisce sui minimi più bassi (circa 160 mila persone secondo la scheda) e non recupera un rincaro dell'energia.",
+      "condizione": "Ricalcolo del costo al netto del DL 62/2026 entro il 28 febbraio 2027 (M049); ispettori solo con copertura permanente certificata; non presentarla come misura contro il carovita; nessun passaggio alla PIENA prima della valutazione."
+    },
+    {
+      "proposta": "02-C8",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE. L'aggancio all'aspettativa di vita è giustificato dalle proiezioni della Ragioneria. L'uscita a 64 anni è a calcolo contributivo e ha una data di fine: il contrasto non si può né dichiarare né escludere senza la relazione tecnica.",
+      "condizione": "Lettura del costo anno per anno nella relazione tecnica; regola scritta per cui le minori spese rispetto alla stima non finanziano nuovi accessi; correttore sulle pensioni alte fuori dal testo fino alla relazione INPS e all'esito del mandato M058."
+    },
+    {
+      "proposta": "02-C3",
+      "giudizio": "condizionato",
+      "motivo": "Confermo la variante senza costi e il rinvio della parte sull'uscita flessibile, perché il fondo su cui poggiava è ridotto a 164,7 milioni nel solo 2029. L'uscita a 64 anni della manovra offre dati utili sulla flessibilità a calcolo contributivo.",
+      "condizione": "Prima di riscrivere la norma sull'uscita flessibile, usare i dati INPS su domande e importi dopo il 30 aprile 2027; testo senza l'art. 5, comma 1, dopo la verifica della L. 199/2025 (M049); monitoraggio COVIP-INPS su adesioni e contribuzione."
+    },
+    {
+      "proposta": "02-C2",
+      "giudizio": "condizionato",
+      "motivo": "Confermo l'ESSENZIALE. Le evidenze sui nidi e il lavoro delle madri sono solide. I mesi di congedo in più della manovra non hanno una quota per il padre: la parte sul congedo paterno resta pertinente, ma il costo di 1,2 mld va rifatto.",
+      "condizione": "Nel 2027 solo i posti già finanziati per legge; quota aggiuntiva dopo la certificazione (M016, M058); stima del congedo rifatta sul comma 267; nidi prima del congedo se la copertura non basta per entrambi."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "disoccupazione",
+      "condizione": ">",
+      "soglia": 6.2,
+      "periodo": "2027-01",
+      "probabilita": 0.76
+    },
+    {
+      "indicatore": "disoccupazione_giovani",
+      "condizione": ">",
+      "soglia": 20.0,
+      "periodo": "2027-01",
+      "probabilita": 0.75
+    },
+    {
+      "indicatore": "neet",
+      "condizione": ">",
+      "soglia": 12.5,
+      "periodo": "2026",
+      "probabilita": 0.72
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Coda della verifica delle notizie, 2026-12-29
+# Coda della verifica delle notizie, 2026-12-30
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
@@ -50,6 +50,9 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 ## Verificate di recente da altri (possibili candidate, da scegliere per diffusione e rilevanza pubblica)
 
+- 2026-12-29 · Open Fact-checking · Una coppia colombiana non ha chiamato il proprio figlio «Chat Yipiti» in onore di ChatGPT — https://www.open.online/2026/12/30/bambino-colombia-chat-yipiti-chatgpt-fact-check/
+- 2026-12-29 · Open Fact-checking · Il video dei “mille cubani” che chiedono a Trump di liberare Cuba è IA — https://www.open.online/2026/12/29/video-folla-cuba-liberta-ia-fact-check/
+- 2026-12-29 · Open Fact-checking · La foto del giovane Macron con Epstein e Clinton a Cannes nel 1993 è stata generata con l’IA — https://www.open.online/2026/12/29/macron-epstein-clinton-cannes-1993-ia-fact-check/
 - 2026-12-28 · Open Fact-checking · Zelensky non ha comprato la casa di Weinstein a New York per 37 milioni di dollari — https://www.open.online/2026/12/28/zelensky-casa-weinstein-page-six-fact-check/
 - 2026-12-28 · Open Fact-checking · Questo video non mostra dei missili americani contro Cuba — https://www.open.online/2026/12/28/video-attacco-usa-cuba-missili-iran-israele-fact-check/
 - 2026-12-28 · Open Fact-checking · Questo video non mostra le conseguenze dell’attacco Usa a Cuba — https://www.open.online/2026/12/28/video-filadelfia-attacco-usa-cuba-fact-check/
@@ -61,6 +64,3 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - 2026-12-14 · Open Fact-checking · Il video del contadino in Cisgiordania contro i coloni israeliani è creato con l’IA — https://www.open.online/2026/12/15/video-contadino-soldato-cisgiordania-ia-fact-check/
 - 2026-12-14 · Open Fact-checking · Gli Epstein File non provano l’esistenza di «élite cannibali»: cosa c’entra la carne secca — https://www.open.online/2026/12/15/epstein-file-elite-cannibali-jerky-fact-check/
 - 2026-12-14 · Open Fact-checking · Il video dei soldati israeliani che distruggono una tenda a Gaza è IA — https://www.open.online/2026/12/15/video-soldati-israeliani-tenda-gaza-ia-fact-check/
-- 2026-12-14 · Open Fact-checking · Questo video di George Soros non dimostra che la Covid-19 fosse pianificata per il controllo — https://www.open.online/2026/12/15/george-soros-video-covid-strumento-controllo-fact-check/
-- 2026-12-14 · Open Fact-checking · Keir Starmer non rischia l’ergastolo per un video negli Epstein file — https://www.open.online/2026/12/14/keir-starmer-ergastolo-epstein-file-video-foto-manipolata-fact-check/
-- 2026-12-13 · Open Fact-checking · Bundestag, il video della bambola AfD accoltellata dalla “parlamentare di sinistra” è IA — https://www.open.online/2026/12/13/bundestag-bambola-afd-video-modificato-ia-fact-check/

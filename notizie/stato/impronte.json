@@ -51,6 +51,26 @@
   "dal": "2026-12-29",
   "impronta": "\"7549c56f4792dd1:0\"|Tue, 22 Dec 2026 19:05:40 GMT|1386841"
  },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016hvol1.pdf#page=53": {
+  "dal": "2026-12-30",
+  "impronta": "\"ca12c076e792dd1:0\"|Wed, 23 Dec 2026 14:11:11 GMT|3783820"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016hvol1.pdf#page=55": {
+  "dal": "2026-12-30",
+  "impronta": "\"ca12c076e792dd1:0\"|Wed, 23 Dec 2026 14:11:11 GMT|3783820"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016hvol1.pdf#page=56": {
+  "dal": "2026-12-30",
+  "impronta": "\"ca12c076e792dd1:0\"|Wed, 23 Dec 2026 14:11:11 GMT|3783820"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016hvol1.pdf#page=57": {
+  "dal": "2026-12-30",
+  "impronta": "\"ca12c076e792dd1:0\"|Wed, 23 Dec 2026 14:11:11 GMT|3783820"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf#page=23": {
+  "dal": "2026-12-30",
+  "impronta": "\"3368db9ed192dd1:0\"|Wed, 23 Dec 2026 11:34:50 GMT|1141347"
+ },
  "https://documenti.camera.it/leg19/dossier/pdf/ID0016vol3.pdf#page=15": {
   "dal": "2026-12-29",
   "impronta": "\"7bf8f67f8e76dd1:0\"|Tue, 17 Nov 2026 12:23:49 GMT|2699986"
@@ -62,6 +82,14 @@
  "https://documenti.camera.it/leg19/dossier/pdf/VQ3174BIS_37.43.pdf": {
   "dal": "2026-12-29",
   "impronta": "\"ae70e396518edd1:0\"|Thu, 17 Dec 2026 18:08:16 GMT|927087"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/VQ3174_1.pdf#page=34": {
+  "dal": "2026-12-30",
+  "impronta": "\"65b053f5a472dd1:0\"|Thu, 12 Nov 2026 12:54:30 GMT|3987636"
+ },
+ "https://documenti.camera.it/leg19/dossier/pdf/VQ3174_1.pdf#page=35": {
+  "dal": "2026-12-30",
+  "impronta": "\"65b053f5a472dd1:0\"|Thu, 12 Nov 2026 12:54:30 GMT|3987636"
  },
  "https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/18/leg.19.bol0782.data20261218.com05.pdf": {
   "dal": "2026-12-29",
@@ -136,9 +164,9 @@
   "impronta": "569e0845cd3bc6f4"
  },
  "https://leg16.camera.it/410?idSeduta=0562&tipo=stenografico": {
-  "cambiata_il": "2026-12-29",
+  "cambiata_il": "2026-12-30",
   "dal": "2026-12-21",
-  "impronta": "d9e4c452ec34a3fc"
+  "impronta": "826f62d2c67e35ed"
  },
  "https://leg16.camera.it/temiap/temi16/DOL0302.pdf": {
   "cambiata_il": "2026-12-27",
@@ -181,6 +209,30 @@
  "https://temi.camera.it/leg19DIL/temi/19_trattamento-previdenziale-parlamento-regioni.html": {
   "dal": "2026-12-07",
   "impronta": "fdff965382931a33"
+ },
+ "https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Recupero_patrimonio_edilizio.pdf/e35fb9b9-8b03-55a9-363d-ef20618276da?t=1782456661705#page=27": {
+  "dal": "2026-12-30",
+  "impronta": "|Fri, 26 Jun 2026 06:51:01 GMT|1451314"
+ },
+ "https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Recupero_patrimonio_edilizio.pdf/e35fb9b9-8b03-55a9-363d-ef20618276da?t=1782456661705#page=3": {
+  "dal": "2026-12-30",
+  "impronta": "|Fri, 26 Jun 2026 06:51:01 GMT|1451314"
+ },
+ "https://www.agenziaentrate.gov.it/portale/documents/20143/8410823/CIRCOLARE_RIORDINO_DETRAZIONI+n.+6+del+29+maggio+2025.pdf/41d27442-ed03-83bb-abd9-b2c236043a5b#page=7": {
+  "dal": "2026-12-30",
+  "impronta": "|Thu, 29 May 2025 14:36:59 GMT|0"
+ },
+ "https://www.agenziaentrate.gov.it/portale/documents/d/guest/ristrutturazioni_edilizie_le_agevolazioni_fiscali-1#page=11": {
+  "dal": "2026-12-30",
+  "impronta": "|Fri, 13 Feb 2026 11:48:45 GMT|0"
+ },
+ "https://www.agenziaentrate.gov.it/portale/documents/d/guest/ristrutturazioni_edilizie_le_agevolazioni_fiscali-1#page=13": {
+  "dal": "2026-12-30",
+  "impronta": "|Fri, 13 Feb 2026 11:48:45 GMT|0"
+ },
+ "https://www.agenziaentrate.gov.it/portale/documents/d/guest/ristrutturazioni_edilizie_le_agevolazioni_fiscali-1#page=7": {
+  "dal": "2026-12-30",
+  "impronta": "|Fri, 13 Feb 2026 11:48:45 GMT|0"
  },
  "https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html": {
   "cambiata_il": "2026-12-23",
@@ -380,13 +432,17 @@
   "impronta": "\"48523-63747e4809403\"|Wed, 11 Jun 2025 08:49:36 GMT|296227"
  },
  "https://www.upbilancio.it/wp-content/uploads/2026/03/Focus-3_2026_Sanita.pdf": {
-  "cambiata_il": "2026-12-28",
+  "cambiata_il": "2026-12-30",
   "dal": "2026-12-07",
-  "impronta": "\"ee471-64e5220490cfd\"|Tue, 31 Mar 2026 13:41:36 GMT|975985"
+  "impronta": "W/\"ee471-64e5220490cfd\"|Tue, 31 Mar 2026 13:41:36 GMT|"
  },
  "https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf": {
-  "cambiata_il": "2026-12-28",
+  "cambiata_il": "2026-12-30",
   "dal": "2026-12-07",
-  "impronta": "\"3fbef-65082ccd141b8\"|Tue, 28 Apr 2026 10:36:12 GMT|261103"
+  "impronta": "W/\"3fbef-65082ccd141b8\"|Tue, 28 Apr 2026 10:36:12 GMT|"
+ },
+ "https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/analisi_dati_2024_irpef.pdf#page=28": {
+  "dal": "2026-12-30",
+  "impronta": "\"4187b0-652b928fe677b\"|Tue, 26 May 2026 14:17:50 GMT|4294576"
  }
 }

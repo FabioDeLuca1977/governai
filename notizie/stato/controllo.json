@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-29T09:35",
+ "generato": "2026-12-30T09:36",
  "schede": {
   "pensione-67-anni": {
    "stato": "fonte_cambiata",
@@ -107,6 +107,11 @@
    "fonti_cambiate": []
   },
   "spesa-600-miliardi": {
+   "stato": "aggiornata",
+   "riverifica": "2027-01-05",
+   "fonti_cambiate": []
+  },
+  "bonus-casa-2027": {
    "stato": "aggiornata",
    "riverifica": "2027-01-05",
    "fonti_cambiate": []

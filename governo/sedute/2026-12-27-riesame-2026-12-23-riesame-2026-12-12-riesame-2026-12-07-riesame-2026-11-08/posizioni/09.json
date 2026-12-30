@@ -1,0 +1,76 @@
+{
+ "area": "09",
+ "risposta_alla_domanda": "Confermo tutte le varianti in vigore della mia area: nessuna sale e nessuna scende. Parto dalla mia posizione del 23 dicembre e la aggiorno con le decisioni prese dal Consiglio nella seduta sui conti successiva. Il motivo del riesame non tocca la mia area: secondo gli esperti tra le regole è cambiata una sola riga di configurazione, che riscarica ogni mattina le gare ferroviarie. Anche i dati del cruscotto sono gli stessi. Sulle cinque allerte la mia area può fare poco. Prezzi e fiducia non dipendono dalle sue misure; sui giovani senza lavoro (21,8% a ottobre) i circa 1.000 tecnici di 09-C3 al 2029 non spostano il tasso nazionale; sul debito il contributo utile è non aggiungere spesa senza copertura. Che cosa cambia rispetto al 23 dicembre. (1) Personale: il limite alle assunzioni statali, che allora era da verificare, è nel testo della manovra letto dal giurista (comma 292): 75% della spesa di chi esce nel solo 2027, 100% dal 2028. Il risparmio vale quindi un anno e non copre la mia misura. Secondo la stampa il Senato ha approvato la legge il 29 dicembre; in Gazzetta non risulta ancora. Il controllo sui commi 292, 300-303 e 862 e sull'allegato 11 spetta a me: lo faccio una volta sola, sul testo pubblicato. (2) Cloud: oggi ho cercato la data che il Consiglio mi chiedeva di verificare. Una riproduzione non ufficiale dell'art. 29 del Reg. (UE) 2023/2854 conferma che dal 12 gennaio 2027 i fornitori non possono più far pagare il passaggio a un altro fornitore. La pagina ufficiale europea non mi ha restituito il testo: il riscontro ufficiale resta da fare prima dell'invio della clausola. Le modifiche europee per i contratti più vecchi risultano ancora proposte; non ho trovato prova della loro adozione. (3) Avvisi: il mandato M099 è mio e scade domani. Ho cercato oggi nelle otto schede indicate e l'avviso non c'è in nessuna, compresa la mia 09-C3; lo confermano giurista e costituzionalista per quelle che hanno riletto. Non costa nulla e non dipende dalla Gazzetta: è un ritardo mio. Se domani manca, il verbale scriva «mancato» e fissi una sola data nuova; propongo l'8 gennaio 2027. Obblighi europei: per la direttiva (UE) 2023/2864 consegno la parte tecnica entro il 31 gennaio (M137); per la (UE) 2023/2661 sui trasporti intelligenti lavoro con l'area 04 entro il 31 marzo (M026). Non servono misure, spese o mandati nuovi. L'area ha 11 mandati aperti: erano 12, ma il calo viene da un accorpamento e non da una consegna. Un nuovo riesame utile per la mia area è quello che si apre con la legge in Gazzetta o con le consegne del 31 gennaio.",
+ "situazione": "Le undici misure dell'area in vigore valgono circa 0,48 mld a regime (somma dei valori di scheda) e la quota certificata dalla Ragioneria è zero: oggi nessuna misura con spesa può spendere. Il quadro non lascia spazio: debito al 139,9% del PIL nel secondo trimestre 2026 (+1,3 punti, dato provvisorio), spread medio di novembre a 120,4 punti base (+40,2 sull'anno), inflazione al 5,6%, PIL a +0,1% nel terzo trimestre. Il bisogno resta misurato: 3.919 amministrazioni qualificate a bandire gare contro 7.896 comuni, di cui 5.522 sotto i 5.000 abitanti. Le persone con competenze digitali almeno di base sono al 51,12% nel 2026 contro il 54,27% di partenza; il calo può dipendere anche dal campione o dal metodo e non lo leggo come tendenza. Dopodomani, 1° gennaio, i canoni cloud di circa 13.000 enti passano dal PNRR ai loro bilanci, e il fabbisogno totale non è noto.",
+ "richieste": [
+  {
+   "azione": "adottare",
+   "proposta": "09-C4",
+   "variante": "ZERO",
+   "motivazione": "Confermo la variante senza costi, che è anche l'esito del motore, e la metto per prima perché ha la scadenza più vicina. Il fabbisogno è ignoto e nessuna copertura è certificata: un fondo oggi sarebbe solo una promessa. Restano le tre date: clausola tipo di uscita e portabilità inviata entro il 12 gennaio 2027, primo censimento di aziende sanitarie e comuni sotto i 5.000 abitanti entro il 31 gennaio (M105), censimento completo il 15 febbraio (M009). Aggiornamento: la data del 12 gennaio 2027 per la fine dei costi di passaggio ha ora un riscontro sull'art. 29 del Reg. (UE) 2023/2854, letto però in una riproduzione non ufficiale; prima dell'invio va controllata sul testo ufficiale. La clausola deve dire due cose con precisione. La fine dei costi di passaggio non riduce il canone e non cancella eventuali penali per recesso anticipato. I diritti possono cambiare secondo la data del contratto e il tipo di servizio, se le modifiche europee ancora in discussione vengono adottate. Resta il criterio di rientro già deciso: se il censimento mostra servizi critici a rischio e l'elenco M063 certifica più di quanto serve a 09-C5, il Consiglio riesamina la variante con spesa, prima per le aziende sanitarie. Carta: Sicurezza senza controllo assoluto, Responsabilità verso il futuro.",
+   "pre_mortem": "La clausola arriva tardi o a contratti già rinnovati, e gli enti piccoli non hanno le persone per usarla: cambiare fornitore costa lavoro tecnico anche quando il passaggio è gratuito. Alcuni tagliano la sicurezza o tornano a server locali prima che il censimento sia finito.",
+   "effetti_altri": [
+    {"area": "06", "segno": "-", "effetto": "Le aziende sanitarie pagano i canoni dal 1° gennaio senza contributo e rispondono al censimento con il personale esistente."},
+    {"area": "04", "segno": "-", "effetto": "I piccoli comuni pagano i canoni con risorse proprie nello stesso anno in cui iniziano a gestire le opere del PNRR."},
+    {"area": "07", "segno": "-", "effetto": "Se un ente dismette servizi o riduce la sicurezza per risparmiare, cresce il rischio di incidenti informatici."},
+    {"area": "01", "segno": "+", "effetto": "Nessuna spesa permanente nuova e nessuna certificazione in più."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "adottare",
+   "proposta": "09-C3",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la variante in vigore, che è anche quella del motore e sta nel nucleo robusto, con i limiti sul minimo: circa 0,02 mld nel 2027, 0,05 nel 2028 e 0,07 nel 2029, cioè circa 1.000 tecnici e non 3.000. Oggi può spendere zero. Aggiornamento: il giurista ha letto il comma 292 e il limite del 75% vale per il solo 2027. Ne traggo due conseguenze. Nel 2027 i posti disponibili sono pochi e il limite di 0,02 mld è un massimo, non un obiettivo. Il ritorno al 100% nel 2028 non alza da solo i limiti degli anni dopo: serve la certificazione della Ragioneria, sul testo in Gazzetta, dei posti che i ministeri avrebbero coperto e non coprono. Restano il decreto di compensazione con i nomi delle amministrazioni che cedono posti e la copertura della maggiore retribuzione nello stesso atto. Accetto la regola comune: dalla prima seduta dopo il 28 febbraio 2027 la misura mostra la variante che la quota certificata paga, con l'obiettivo accanto. Dal nome della misura non si deve capire altro: la scheda pubblica riporta ancora 3.000 tecnici e la copertura dalle consulenze, e l'avviso è dovuto domani. Carta: Equità, Innovazione, Responsabilità verso il futuro. Nessun indicatore del cruscotto misura la capacità tecnica dei comuni, quindi nessuna scommessa.",
+   "pre_mortem": "Con le assunzioni limitate nel 2027 nessun ministero cede posti e il decreto di compensazione non arriva: i gruppi non partono prima del 2028 e chi ha lavorato ai progetti del PNRR se ne è già andato. Oppure i contratti a termine fino al 2029 attirano pochi ingegneri e informatici.",
+   "effetti_altri": [
+    {"area": "04", "segno": "+", "effetto": "Aiuto tecnico per gare e opere nei piccoli comuni dove partono i primi gruppi."},
+    {"area": "04", "segno": "-", "effetto": "Con circa 1.000 persone la maggior parte dei piccoli comuni resta senza aiuto."},
+    {"area": "01", "segno": "-", "effetto": "I ministeri che cedono posti ne hanno già meno per il limite del 2027; alla Ragioneria serve una certificazione ogni anno."},
+    {"area": "07", "segno": "-", "effetto": "La sicurezza informatica sul territorio, collegata a 07-C6, copre meno enti; le assunzioni di tecnici competono con quelle degli uffici giudiziari."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "adottare",
+   "proposta": "09-C5",
+   "variante": "ESSENZIALE",
+   "motivazione": "Confermo la variante in vigore (0,08 mld: 0,05 permanenti dalla spesa informatica dei ministeri, 0,03 a termine da fondi europei) e non chiedo la PIENA indicata dal motore (0,22 mld): sarebbe spesa permanente senza copertura certificata. Confermo l'ordine deciso: prima gli obblighi europei (elenco pubblico dei sistemi, valutazione d'impatto sui diritti, revisione umana), poi l'assistente condiviso, per ultimi i punti di aiuto digitale. Gli obblighi vanno avanti con personale e strumenti esistenti anche senza copertura: la data del 2 dicembre 2027 è nel quadro giuridico del progetto e non dipende dai conti; il testo europeo resta da rileggere. Aggiornamento: l'economista di finanza pubblica conferma che la manovra riduce la spesa corrente dei ministeri, ma le cifre stanno in un allegato non ancora letto. L'elenco dei capitoli del 31 marzo (M063) si calcola al netto di quei tagli; se resta meno di 0,05 mld, cede per primo l'assistente condiviso. Il calo delle competenze digitali al 51,12% indica un bisogno, non una copertura. Carta: Innovazione, con la sua linea rossa sulla supervisione umana, e Sicurezza senza controllo assoluto. Nessun indicatore del cruscotto la misura.",
+   "pre_mortem": "I capitoli informatici risultano già tagliati dalla manovra e l'elenco dei sistemi parte a ridosso della scadenza: le valutazioni d'impatto diventano moduli compilati senza verifica, mentre negli uffici si usano strumenti di intelligenza artificiale non dichiarati.",
+   "effetti_altri": [
+    {"area": "01", "segno": "-", "effetto": "La Ragioneria deve certificare i capitoli informatici al netto della manovra, nello stesso periodo delle altre verifiche di inizio 2027."},
+    {"area": "02", "segno": "-", "effetto": "Gli enti che usano sistemi automatici per le prestazioni devono registrarli e garantire la revisione umana con il personale esistente."},
+    {"area": "07", "segno": "-", "effetto": "I tagli alla spesa informatica concorrono con quelli che coprono 07-C9: i due elenchi vanno tenuti distinti (M028, M063)."},
+    {"area": "05", "segno": "-", "effetto": "La quota di 0,03 mld usa fondi europei contesi con le misure sulla scuola, fino alla tabella M067."},
+    {"area": "08", "segno": "+", "effetto": "L'elenco dei sistemi rende controllabile la consulenza algoritmica di 08-P1."}
+   ],
+   "scommessa": null
+  },
+  {
+   "azione": "adottare",
+   "proposta": "09-C1",
+   "variante": "PILOTA",
+   "motivazione": "Confermo il pilota in vigore: registro pubblico di dati, calcoli e ipotesi dietro le analisi. Vale 0,012 mld e oggi può spendere zero. Il motore indica la PIENA (0,07 mld): non la chiedo, perché manca la copertura. Seguo i due esperti che si sono espressi oggi, costituzionalista favorevole ed esperto europeo favorevole a condizione, e ne accolgo le condizioni: nessun articolo dichiara di attuare la direttiva (UE) 2023/2864, che riguarda le informazioni dei mercati finanziari; la risposta alla Commissione segue il mandato M136; l'accesso dei valutatori ai dati ha una base di legge, da verificare entro il 15 febbraio (M137). Correggo la mia posizione del 23 dicembre su un punto, come ho già fatto nella seduta sui conti: i circa 15 milioni dalle consulenze sono un tetto e non una somma disponibile. Il massimo è 14,75 milioni (25% di 59) e 08-P7 e 09-C1 insieme ne chiedono 15; la base va inoltre ricalcolata al netto della manovra (M121, 31 gennaio). Se la quota non basta, il pilota si riduce o slitta. Fino ad allora il registro prosegue con personale e strumenti esistenti. Carta: Fiducia e trasparenza, Cittadinanza responsabile.",
+   "pre_mortem": "La base delle consulenze, al netto dei tagli della manovra, non lascia nulla dopo 08-P7: il registro resta un elenco di file senza manutenzione e nessuno lo usa per rifare un'analisi.",
+   "effetti_altri": [
+    {"area": "08", "segno": "+", "effetto": "Il registro ospita dati e calcoli delle schede di opzioni (M053)."},
+    {"area": "08", "segno": "-", "effetto": "Viene prima di 08-P1 nella ripartizione delle consulenze: con le cifre attuali per quel pilota non resta nulla."},
+    {"area": "01", "segno": "-", "effetto": "Chiede a Ragioneria e Dipartimento delle finanze di documentare e pubblicare dati e modelli con il personale esistente."},
+    {"area": "03", "segno": "-", "effetto": "03-P2 viene dopo nella stessa ripartizione e oggi non può contare su questa voce."}
+   ],
+   "scommessa": null
+  }
+ ],
+ "rinunce": [
+  "Nessuna salita di variante. Non chiedo le PIENE indicate dal motore per 09-C1, 09-C5, 09-C6 e 09-C7, né le ESSENZIALI per 09-C14 e 09-C15; non chiedo 09-C9, 09-C10, 09-C11 e 09-C12. Se dopo le certificazioni si libera spazio, la prima da riesaminare è 09-C10, già nella scheda di rientro del mandato M074.",
+  "09-C7 può scendere subito dalla ESSENZIALE alla PILOTA (da 0,07 a 0,02 mld) se servono fondi di coesione per i giovani (05-C1, 05-C2). Non libera denaro nel 2027, perché la quota sui fondi di coesione è già sospesa. Resta dovuto il metodo di misura entro il 31 marzo (M148).",
+  "09-C8 resta ESSENZIALE fino al 31 marzo 2027. Se manca l'elenco certificato dei capitoli ridotti, cadono affiancamento (0,06 mld) e formazione (0,02) e resta la decisione motivata su ogni posto che si libera. Non chiedo altro tempo.",
+  "Se la copertura certificata non basta, cedo in quest'ordine: 09-C13; la parte con spesa di 09-C8; 09-C7 alla PILOTA; per ultima 09-C3 alla PILOTA (0,04 mld su fondi di coesione, se liberi). Quest'ultima ha un costo che dichiaro: meno piccoli comuni con aiuto tecnico.",
+  "Non chiedo mandati nuovi. Non cedo su ciò che non costa o è un obbligo: clausola e censimento del cloud, garanzie sui sistemi di intelligenza artificiale, parte tecnica per le direttive (UE) 2023/2864 e 2023/2661, avvisi in testa alle schede."
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "inflazione", "condizione": ">", "soglia": 4.5, "periodo": "2027-01", "probabilita": 0.8},
+  {"indicatore": "disoccupazione", "condizione": ">", "soglia": 6.1, "periodo": "2026-12", "probabilita": 0.82},
+  {"indicatore": "spread", "condizione": "<", "soglia": 120.0, "periodo": "2026-12", "probabilita": 0.88}
+ ]
+}

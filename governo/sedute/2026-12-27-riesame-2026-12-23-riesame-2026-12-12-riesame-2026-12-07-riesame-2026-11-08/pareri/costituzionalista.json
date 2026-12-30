@@ -1,0 +1,229 @@
+{
+ "esperto": "costituzionalista",
+ "sintesi": "Risposta alla domanda del riesame, partendo dal mio parere del 23 dicembre (scritto il 25). Il motivo non cambia nulla in diritto: tra le regole è cambiata solo sistema/config.yaml, con la riga che riscarica ogni mattina le gare ferroviarie. Confermo i giudizi e non rilevo illegittimità probabili nelle 86 misure in vigore; l'unica variante cambiata è 05-C6, scesa a zero. Il fatto nuovo è che ho letto, nella sintesi dei servizi studi di Camera e Senato, i punti della manovra che toccano le nostre misure. Ne ricavo tre cose: la proroga dell'inversione contabile IVA c'è (comma 135); il disavanzo programmatico è stato autorizzato dalle Camere a maggioranza assoluta il 13 ottobre, e questo scioglie in gran parte una riserva dell'esame dell'8 novembre; il silenzio-assenso sui vincoli nei vecchi condoni (commi 772-788) è un dubbio serio, ora sostenuto da un precedente della Corte (sent. 160/2021), vicino ma non identico. L'approvazione definitiva del Senato non è riscontrata su fonte ufficiale: ciò che dipende dalla manovra vale solo dopo la lettura in Gazzetta.",
+ "pareri": [
+  {
+   "tema": "Motivo del riesame: è cambiata una riga di configurazione, non una regola di decisione",
+   "parere": "Nessun effetto sui giudizi di legittimità. Dalla registrazione della seduta riesaminata (anello 277 della catena, 25 dicembre) un solo anello segnala regole cambiate: il 283 del 26 dicembre, per sistema/config.yaml. Carta, regolamento, ruoli, elenco degli esperti, motore, parametri e istruzioni dell'esame costituzionale non risultano toccati. Anche gli indicatori del cruscotto hanno gli stessi valori e le otto direttive critiche in elenco sono le stesse. Tra le decisioni in vigore cambia solo 05-C6, da ESSENZIALE a ZERO. La direttiva (UE) 2023/2864, motivo del riesame precedente, resta com'era: attuata con decreto legislativo, due misure notificate, messa in mora aperta, lavoro nel mandato M136; non servono un decreto-legge né una nuova delega. Il riesame è dovuto, perché il regolamento lo prevede a ogni cambio delle regole, ma non giustifica da solo il cambio di alcuna variante. Decidere se distinguere le regole che incidono sulle decisioni dalle impostazioni di scarico spetta a chi guida il progetto.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, integrita/catena.jsonl, anelli 277-294 (letti il 30/12/2026)",
+     "dato": "Campo «regole_cambiate» vuoto in tutti gli anelli tranne il 283 del 26/12/2026: solo sistema/config.yaml."
+    },
+    {
+     "fonte": "GovernAI, sistema/config.yaml, riga 107",
+     "dato": "«ogni_giorno: [\"04l\"]», con il commento: 04l = gare ferroviarie aperte (TED)."
+    },
+    {
+     "fonte": "contesto.json delle due sedute, campi indicatori, europa e decisioni_vigenti",
+     "dato": "Valori degli indicatori identici; stesse otto direttive in elenco; 86 misure in entrambe; unica differenza 05-C6 da ESSENZIALE a ZERO."
+    },
+    {
+     "fonte": "europa/scadenze.csv (aggiornato al 28/12/2026), riga 32023L2864",
+     "dato": "2 misure italiane notificate, l'ultima il 20/10/2026; procedura 2026_0182, messa in mora ex art. 258 TFUE."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Mi baso sul campo «regole_cambiate» della catena: non ho ricalcolato le impronte dei file e oggi non ho consultato la storia del progetto. Non conosco il contenuto né il termine della lettera di messa in mora."
+  },
+  {
+   "tema": "Manovra 2027 e art. 81: che cosa si può dire prima della Gazzetta",
+   "parere": "Confermo la regola: copertura nello stesso atto, certa e per anno; un atto amministrativo non autorizza spesa nuova. La manovra non la modifica. Tre aggiornamenti. (1) Autorizzazione al disavanzo. L'8 novembre l'esame del progetto indicava una possibile illegittimità probabile per le spese di difesa ed energia se fosse mancato il voto a maggioranza assoluta. I servizi studi riferiscono che il 13 ottobre le due Camere hanno approvato a maggioranza assoluta il percorso di indebitamento 2027-2029. Il rilievo scende: resta da controllare che la risoluzione copra importi, anni e finalità delle spese collegate alla clausola europea per la difesa. (2) Approvazione. La Camera ha votato il 22 dicembre; il voto finale del Senato era atteso il 29 e non ne ho riscontro ufficiale. Nella pagina iniziale della Gazzetta l'ultimo numero visibile è il 301 del 29 dicembre e la legge di bilancio non compare. Se il testo è approvato senza modifiche, basta la pubblicazione entro l'anno; altrimenti serve l'esercizio provvisorio, concesso per legge e per non più di quattro mesi (art. 81, quinto comma). (3) Rilievi dell'8 novembre ancora presenti nella sintesi del nuovo testo: il divieto di traslare la maggiorazione IRAP sull'energia (commi 80-83; confronto con la sent. 10/2015), il ripiano sui dispositivi medici per il 2019-2023 (commi 410-414, ora con rate fino al 2032, che attenuano il peso ma non tolgono la retroattività), il concorso di Regioni ed enti locali al livello essenziale sull'assistenza all'autonomia degli alunni con disabilità. Restano dubbi seri da rileggere sull'articolato. Non sono misure del programma: il Consiglio deve solo evitare di farvi poggiare una copertura. Argomento contrario, da dichiarare: la Corte ha salvato prelievi settoriali temporanei legati a circostanze eccezionali documentate, e qui la durata è limitata al 2027-2029.",
+   "evidenze": [
+    {
+     "fonte": "Camera e Senato, servizi studi, dossier «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23/12/2026 (documenti.camera.it, ID0016i.pdf; letto in parte il 30/12/2026)",
+     "dato": "Le Camere si sono espresse il 13/10/2026 «a maggioranza assoluta dei componenti» (risoluzioni n. 6-00298 della Camera e n. 6/00240 del Senato). Indebitamento programmatico: 3,4% del PIL nel 2027, 3,2% nel 2028, 2,3% nel 2029."
+    },
+    {
+     "fonte": "Camera e Senato, servizi studi, dossier «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23/12/2026 (documenti.camera.it, ID0016i.pdf; letto in parte il 30/12/2026)",
+     "dato": "Commi 80-83: IRAP energia +5 punti nel 2027 e +3 nel 2028-2029, con divieto di traslazione. Commi 410-414: contributo statale di 1.400 milioni e versamenti delle imprese dal 30/7/2027 al 30/7/2032."
+    },
+    {
+     "fonte": "Camera dei deputati, resoconti delle sedute 765 e 766 (dati/serie/10k_voti_legge_bilancio_2027.csv)",
+     "dato": "Voto finale del 22/12/2026: 210 sì, 139 no."
+    },
+    {
+     "fonte": "Gazzetta Ufficiale, pagina iniziale (letta il 30/12/2026)",
+     "dato": "Ultimo numero visibile: Serie generale n. 301 del 29/12/2026. Nessuna legge di bilancio 2027 e nessun decreto-legge di proroga dei termini tra gli atti segnalati."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 1/1966, 70/2012 e 26/2013 (registro verificato costituzione/giurisprudenza_verificata.json)",
+     "dato": "La copertura deve essere credibile e riferita anche agli esercizi futuri."
+    },
+    {
+     "fonte": "costituzione/esami/AC3174_manovra_2027.md (8/11/2026), con le sentenze 10/2015, 111/2024 e 182/2026",
+     "dato": "Dubbi seri su art. 21 (IRAP energia), art. 73 (dispositivi medici) e art. 131 (livelli essenziali); artt. 76 e 91 condizionati al voto a maggioranza assoluta."
+    },
+    {
+     "fonte": "Ordine del giorno, sezione 3",
+     "dato": "Programma del motore: spesa 13,94 mld su risorse generali contro 13,94 di gettito minimo; RIALLOCAZIONE 5,93 contro 3,42; RIORDINO_BONUS 1,09 contro 0,31."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Ho letto una sintesi, non l'articolato né la relazione tecnica. Non conosco l'esito del voto del Senato: il sito del Senato ha rifiutato la lettura automatica. Non ho letto le due risoluzioni del 13 ottobre. L'assenza dalla pagina iniziale della Gazzetta non prova che un atto non esista."
+  },
+  {
+   "tema": "Silenzio-assenso sul paesaggio: vecchi condoni nella manovra (commi 772-788) e coerenza con 03-P2 e 03-P4",
+   "parere": "Dubbio serio, artt. 9 e 3. Secondo la sintesi, trascorsi 12 mesi il silenzio dell'autorità preposta al vincolo vale assenso senza condizioni e il parere tardivo è inefficace; se poi tace anche il Comune, il titolo si forma da solo, anche senza alcuni requisiti. Possono quindi mancare entrambe le valutazioni espresse. Il precedente più vicino è la sentenza 160/2021, che ha annullato una norma siciliana sul silenzio-assenso per l'autorizzazione paesaggistica. La Corte distingue due casi: il silenzio dentro il procedimento, sul solo parere del soprintendente e seguito da un provvedimento espresso, che la disciplina statale già prevede per le opere lievi; e il silenzio che tiene il posto del provvedimento, che la legge statale esclude per il patrimonio paesaggistico. Le norme sui condoni si avvicinano al secondo caso quando il titolo del Comune è tacito. Perché non dico illegittimità probabile: quella sentenza colpisce una legge regionale che derogava alla legge statale, mentre qui è lo Stato a derogare a se stesso, e il giudizio si sposta sulla tutela sostanziale dell'art. 9. A difesa della norma: riguarda solo istanze già pendenti, il termine è lungo, restano esclusi i vincoli di inedificabilità assoluta preesistenti, il rischio idrogeologico e i pareri negativi resi in tempo. Riformulazione che ne conserva lo scopo: tenere il termine, ma sui beni vincolati sostituire il silenzio con un obbligo di provvedimento espresso e un potere sostitutivo a data certa; in subordine, ammettere il silenzio solo sul parere, con provvedimento finale sempre espresso e motivato. Conseguenze per il programma: 03-P2 va pubblicata senza la formula che il Consiglio ha già tolto; in 03-P4 il divieto di indennizzi può distinguere tra chi ha un titolo pieno e chi ha una sanatoria, se il criterio è oggettivo e scritto in legge.",
+   "evidenze": [
+    {
+     "fonte": "Camera e Senato, servizi studi, dossier «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23/12/2026 (documenti.camera.it, ID0016i.pdf; letto in parte il 30/12/2026)",
+     "dato": "Commi 772-788: «il silenzio dell'amministrazione preposta al vincolo equivale ad assenso senza condizioni»; decorsi 12 o 24 mesi il titolo si forma anche in assenza degli ulteriori requisiti; esclusi inedificabilità assoluta preesistente, rischio idrogeologico e parere negativo reso nei termini."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 160/2021, depositata il 22/7/2021 (testo letto in parte il 30/12/2026 sui dati aperti della Corte; non è nel registro del progetto)",
+     "dato": "Illegittimo l'art. 8, comma 6, della L.R. Siciliana 5/2019. La Corte distingue il silenzio endoprocedimentale da quello «provvedimentale» e richiama l'art. 20, comma 4, della L. 241/1990, che esclude il silenzio-assenso per il patrimonio paesaggistico."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 155/2021 (dati aperti, 30/12/2026)",
+     "dato": "Questione simile, sollevata anche sull'art. 9, dichiarata inammissibile: su quel parametro la Corte non si è pronunciata nel merito."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 252/2022, depositata il 19/12/2022 (dati aperti, 30/12/2026)",
+     "dato": "Illegittima la legge siciliana che estendeva il terzo condono alle aree con vincolo di inedificabilità relativa."
+    },
+    {
+     "fonte": "programma/schede/03_ambiente.md, 03-P2, art. 4, comma 2, e 03-P4, art. 4, comma 2 (rilette il 30/12/2026)",
+     "dato": "03-P2 contiene ancora il silenzio che «equivale ad assenso, anche per gli atti di assenso paesaggistico». 03-P4 esclude dagli indennizzi gli immobili abusivi «o oggetto di condono» nelle sole aree a pericolosità elevata e molto elevata."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho letto l'articolato: le esclusioni potrebbero essere scritte in modo più ampio o più stretto. Non so quante istanze riguardino beni vincolati né se le norme fanno salvo il Codice dei beni culturali. Non ho trovato una pronuncia della Corte su un silenzio-assenso paesaggistico introdotto da una legge dello Stato per i condoni; la ricerca è stata per parole chiave, non esaustiva."
+  },
+  {
+   "tema": "Trasporto locale dal 1° gennaio 2027 e norma di continuità (mandato M146): il limite dell'art. 119",
+   "parere": "Il mandato chiede un controllo giuridico su un punto: destinare per legge ai contratti di servizio in essere le somme della norma di continuità. La norma è a rischio basso se resta transitoria: un dodicesimo al mese delle risorse 2026 fino al decreto, conguaglio, nessun criterio di riparto nuovo. Attua la corrispondenza tra funzioni e risorse (art. 119, quarto comma). La destinazione è il punto delicato, perché il trasporto locale è materia regionale e un nuovo fondo statale vincolato senza intesa sarebbe un'illegittimità probabile. Regge se è scritta come continuità di un regime già esistente, con data di fine, senza obblighi nuovi per le Regioni e con intesa sul conguaglio. Va evitata una formula permanente o un elenco di spese ammesse. Il presupposto di necessità e urgenza (art. 77) esiste solo se il decreto sull'aliquota manca davvero: la manovra lo dà ancora da adottare entro il 31 dicembre 2026 e non proroga il termine. Se il capitolo di bilancio conferma le somme, basta una norma che consenta di pagarle e non serve copertura nuova; se non le conferma, la copertura va indicata per capitolo. C'è un punto di coordinamento: il comma 768 aggiunge 105 milioni nel 2027 con i criteri del vecchio Fondo, mentre il finanziamento ordinario passa alla compartecipazione. Non è la norma di continuità, e i due canali non vanno sommati due volte. Argomento contrario, da dichiarare: una Regione può sostenere che, soppresso il Fondo, ogni destinazione statale sia un vincolo nuovo; la durata breve e l'intesa sono la difesa principale.",
+   "evidenze": [
+    {
+     "fonte": "Camera e Senato, servizi studi, dossier «Legge di bilancio 2027, A.S. 2132, Sintesi del contenuto», 23/12/2026 (documenti.camera.it, ID0016i.pdf; letto in parte il 30/12/2026)",
+     "dato": "Comma 766, lett. b): il DPCM «da adottare entro il 31 dicembre 2026» definisce l'aliquota di compartecipazione; un altro, entro il 30/9/2027, riguarda le sole risorse aggiuntive (100 milioni l'anno dal 2028). Comma 768: +105 milioni nel 2027 e +94 nel 2028 e nel 2029, con i criteri dell'art. 27, comma 2, del DL 50/2017."
+    },
+    {
+     "fonte": "Ordine del giorno, mandato M146",
+     "dato": "Trasferimenti soppressi per 5.827,6 milioni nel testo di ottobre, di cui 5.259,6 per il trasporto locale; testo di riserva entro il 4/1/2027 se mancano decreto e norma."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 222/2005, 370/2003, 423/2004 e 137/2018 (registro verificato costituzione/giurisprudenza_verificata.json)",
+     "dato": "Trasporto locale materia regionale; fondi statali vincolati in materie regionali illegittimi senza intesa; corrispondenza tra funzioni trasferite e risorse."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 171/2007 e 22/2012 (registro verificato costituzione/giurisprudenza_verificata.json)",
+     "dato": "L'evidente mancanza dei presupposti vizia il decreto-legge anche dopo la conversione; il contenuto deve essere omogeneo."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non so se il decreto sull'aliquota sia stato adottato o abbia l'intesa, né se il capitolo 2859 confermi le somme. Non ho riletto oggi l'art. 33 del d.lgs. 147/2026 né l'art. 27 del DL 50/2017. Non conosco una pronuncia su una norma di continuità scritta in questa forma."
+  },
+  {
+   "tema": "Testi pubblici non corretti e adempimenti in scadenza domani (M099, M096, M133)",
+   "parere": "Le decisioni in vigore sono conformi; tre schede pubbliche non lo sono ancora. Ho riletto oggi i passi rilevanti: 01-P2 fa ancora cessare tutte le spese fiscali censite, comprese quelle che misurano la capacità contributiva; 03-P2 contiene ancora il silenzio-assenso paesaggistico; 04-P3 indicizza ancora un Fondo che la riforma sostituisce. L'avviso del mandato M099, che scade domani, non risulta in testa a queste schede. Non è un vizio di legittimità, ma un limite di trasparenza: chi legge può prendere per attuale un testo già corretto dal Consiglio. È un lavoro di poche righe e senza costo; se domani manca, il verbale deve scrivere «mancato», non «in corso». Sul lato europeo, nel registro del 28 dicembre la direttiva (UE) 2024/1260 sulla confisca e la 2024/2881 sulla qualità dell'aria hanno ancora zero misure notificate, anche se i decreti di attuazione sono in Gazzetta. La notifica è un atto amministrativo e non richiede norme (art. 117, primo comma). Due aggiornamenti utili ai mandati: il DL 207/2026 sull'energia è stato convertito (L. 238/2026), quindi si è verificata la condizione che il mandato M071 poneva per riscrivere 03-P2 e 03-P6; il DL 200/2026 sull'ANAC è stato convertito (L. 236/2026), e il suo testo va letto prima del parere chiesto al nuovo collegio nel mandato M104.",
+   "evidenze": [
+    {
+     "fonte": "programma/schede/01_economia.md, 01-P2, art. 2; 03_ambiente.md, 03-P2, art. 4; 04_infrastrutture.md, 04-P3 (rilette il 30/12/2026)",
+     "dato": "Testi invariati rispetto al 25 dicembre; le date dei file non sono successive al 7/12/2026; nessun avviso trovato nelle tre schede."
+    },
+    {
+     "fonte": "europa/scadenze.csv (aggiornato al 28/12/2026)",
+     "dato": "2024/1260: termine 23/11/2026, 0 misure notificate. 2024/2881: termine 11/12/2026, 0 misure notificate."
+    },
+    {
+     "fonte": "Gazzetta Ufficiale, pagina iniziale (letta il 30/12/2026)",
+     "dato": "L. 28/12/2026, n. 238, conversione del DL 207/2026; L. 28/12/2026, n. 236, conversione del DL 200/2026."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 262/2020 e 192/2024 (registro verificato costituzione/giurisprudenza_verificata.json)",
+     "dato": "Coerenza interna del tributo sul reddito; la delega richiede criteri direttivi specifici."
+    },
+    {
+     "fonte": "Ordine del giorno, mandati M099, M096, M113, M133, M071 e M104",
+     "dato": "M099 e M096 scadono il 31/12/2026; M113 e M133 il 15/1/2027."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "L'avviso M099 l'ho cercato nelle schede con una ricerca testuale: può esistere in un'altra pagina. Le notifiche possono essere partite dopo il 28 dicembre. Non ho letto le leggi 236/2026 e 238/2026. Quali spese fiscali siano elementi strutturali del tributo non è verificato voce per voce (M035)."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "03-P2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per la decisione in vigore (variante ZERO, testo senza silenzio-assenso). Dubbio serio sulla scheda pubblica, che oggi contiene ancora il silenzio-assenso paesaggistico (art. 9). La sentenza 160/2021, letta oggi, rafforza la scelta del Consiglio: la Corte ha annullato il silenzio che tiene il posto dell'autorizzazione paesaggistica.",
+   "condizione": "Pubblicare entro il 15/1/2027 (M133) la scheda riscritta, sintesi compresa: provvedimento finale sempre espresso; parere paesaggistico obbligatorio e non vincolante nei soli casi della norma vigente sulle aree idonee; esclusi beni tutelati, fasce di rispetto e siti UNESCO; potere sostitutivo dello Stato solo per mancata adozione, previa diffida (art. 8 della L. 131/2003; sent. 197/2026). Controllo sull'art. 11-quater del d.lgs. 190/2024 e sulla L. 238/2026. Avviso M099 fino alla pubblicazione."
+  },
+  {
+   "proposta": "03-P4",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso. Escludere dagli indennizzi gli immobili abusivi è ragionevole; estendere il divieto ai titoli formati per silenzio, come deciso il 29 dicembre, è coerente con lo scopo di prevenzione. Il rischio è trattare allo stesso modo situazioni diverse (art. 3).",
+   "condizione": "Criterio oggettivo in legge: titolo ordinario, sanatoria espressa, sanatoria tacita. Il divieto riguarda i contributi per eventi futuri e non toglie indennizzi già concessi; restano salvi soccorso e assistenza alle persone. Testo definitivo dopo la lettura dei commi 772-788 in Gazzetta."
+  },
+  {
+   "proposta": "01-P2",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio confermato sul testo (artt. 53, 3 e 76; sent. 262/2020 e 192/2024): la scheda fa ancora cessare ogni spesa fiscale censita, mentre la decisione del Consiglio esclude lavoro, pensione, famiglia, salute, disabilità e obblighi europei.",
+   "condizione": "Art. 2 riscritto: esclusione dalla cessazione automatica, non dalla valutazione, degli elementi che misurano la capacità contributiva; criteri oggettivi in legge; decorrenza dal periodo d'imposta successivo e quote maturate salve; criteri direttivi per il Governo; disegno di legge collegato, non legge di bilancio; tabella M035 prima dell'esercizio della delega; avviso M099 entro il 31/12/2026."
+  },
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso, aggiornato: la proroga dell'inversione contabile fino al 2030 è nella sintesi del testo della manovra (comma 135). Se è pubblicata così, il testo di riserva del mandato M100 non serve e un decreto-legge sullo stesso oggetto non avrebbe i presupposti dell'art. 77.",
+   "condizione": "Controllo sul testo in Gazzetta e sul decreto di fine anno: se le date sono diverse, coordinamento espresso. Se la legge slitta oltre il 31 dicembre: norma di riserva con clausola transitoria solo favorevole, che faccia salvi i comportamenti in buona fede."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Non è in vigore: il giudizio vale per l'eventuale rientro (M117). Dubbio serio sulla scheda, che indicizza un Fondo sostituito dal 2027; illegittimità probabile solo se si creasse un trasferimento statale vincolato in materia regionale senza intesa né titolo dell'art. 119, quinto comma (sent. 222/2005, 370/2003, 423/2004). La norma di continuità del mandato M146 è cosa diversa ed è a rischio basso se transitoria.",
+   "condizione": "Per il rientro: fondo aggiuntivo ex art. 119, quinto comma, con criteri, durata e clausola di non sostituzione in legge, adesione delle Regioni e intesa, copertura nello stesso atto. Per la continuità: dodicesimi sulle risorse 2026, data di fine, nessun riparto nuovo, destinazione scritta come prosecuzione del regime esistente e intesa sul conguaglio."
+  },
+  {
+   "proposta": "07-C1",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso. Il blocco del bando deciso il 29 dicembre è legittimo: nessuna selezione è avviata, quindi nessun affidamento è leso. Il rischio nasce nella norma di riserva sui 1.350 contratti: proroga a termine senza ragione oggettiva, oppure ingresso stabile senza concorso (art. 97; direttiva 1999/70/CE tramite l'art. 117, primo comma).",
+   "condizione": "Se serve il decreto-legge: articolo omogeneo e urgente, data di fine, ragione oggettiva, limite dei 36 mesi, copertura per capitolo che non conti quote già usate, criterio di scelta delle persone scritto in legge. Per i posti stabili: solo concorso o graduatorie di concorso vigenti."
+  },
+  {
+   "proposta": "02-C8",
+   "giudizio": "condizionato",
+   "motivo": "Variante ESSENZIALE a rischio basso. Aggiornamento sulla riserva del 25 dicembre: per la sintesi della manovra la rivalutazione 2027 migliora per due fasce (dall'85 al 90% e dal 53 al 60%), quindi il rischio di un nuovo raffreddamento reiterato si riduce per quell'anno. Resta un punto da controllare: l'uscita anticipata dei commi 212-221 si può ampliare con i risparmi del monitoraggio, e un minor costo rispetto alla stima non è di per sé una copertura certa (art. 81).",
+   "condizione": "Correttore fuori dal testo fino alla verifica M058 e alla relazione dell'INPS sulla perdita cumulata per fascia (sent. 70/2015, 234/2020, 19/2025); lettura del comma 234 in Gazzetta; eventuali compiti dell'UPB solo nel disegno di legge a maggioranza assoluta (sent. 88/2014)."
+  },
+  {
+   "proposta": "05-C4",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso nella forma decisa: borse a copertura piena, tetto solo per ITS e residenze (art. 34; sent. 275/2016). Il conto al netto dei 250 milioni già stanziati riguarda il fabbisogno, non il diritto, ed è corretto.",
+   "condizione": "Testo in due parti (M066) con copertura delle borse indicata per nome; il tetto non si applica alle borse per le persone idonee; intesa in Conferenza sui riparti; ordine di cessione scritto in legge."
+  },
+  {
+   "proposta": "09-C1",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso per il PILOTA. Il registro la collega alla direttiva (UE) 2023/2864, ma non è e non deve diventare un atto di recepimento. Restano i due controlli del mandato M137: nessun articolo dichiari effetti di attuazione; base di legge per l'accesso dei valutatori ai dati."
+  },
+  {
+   "proposta": "07-C5",
+   "giudizio": "favorevole",
+   "motivo": "Il giudizio favorevole riguarda il rinvio in vigore: non crea oneri ed è compatibile con gli artt. 11 e 81. La clausola europea non sostituisce il voto delle Camere a maggioranza assoluta; quello del 13 ottobre riguarda il percorso programmatico del Governo e non autorizza spese del nostro programma. Il livello della spesa per la difesa è una scelta politica su cui non mi esprimo."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.83
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-11",
+   "probabilita": 0.78
+  }
+ ]
+}

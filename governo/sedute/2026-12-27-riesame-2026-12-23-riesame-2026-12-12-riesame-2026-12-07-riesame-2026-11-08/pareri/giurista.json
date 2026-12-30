@@ -1,0 +1,213 @@
+{
+ "esperto": "giurista",
+ "sintesi": "Risposta alla domanda. Il motivo del riesame non tocca il diritto: dalla seduta riesaminata è cambiato un solo file di regole, una riga di configurazione che riscarica ogni mattina le gare ferroviarie. Nessuna misura in vigore merita «illegittimità probabile» e il riesame, da solo, non giustifica il cambio di alcuna variante. Rispetto al mio parere precedente cambiano tre cose, perché ho potuto leggere i testi. Primo: la sentenza della Corte costituzionale 197/2026 su rinnovabili e paesaggio esiste, l'ho letta e conferma il testo di 03-P2 deciso dal Consiglio; fissa però un limite nuovo sul potere sostitutivo dello Stato. Secondo: il nuovo regolamento europeo sugli aiuti di Stato ha un numero ufficiale, (UE) 2026/2814, e date transitorie scritte dalla Commissione; la pubblicazione è annunciata per il 31 dicembre. Terzo: la manovra risulta approvata dal Senato il 29 dicembre, ma stamattina non è in Gazzetta: le regole del Consiglio che dipendono dal testo pubblicato non sono ancora scattate. Rispondo anche alla verifica chiesta dal mandato M146: destinare per qualche mese le somme del trasporto locale ai contratti in corso è compatibile con l'art. 119 della Costituzione, se la norma è transitoria. Tra priorità ai giovani e prudenza sui conti la scelta resta di valori e spetta al Consiglio.",
+ "pareri": [
+  {
+   "tema": "Paesaggio e rinnovabili (03-P2): la sentenza 197/2026 è letta e il testo del Consiglio regge",
+   "parere": "Il 25 dicembre avevo chiesto di trattare la sentenza 197/2026 come «da verificare». Oggi l'ho letta sulla Gazzetta Ufficiale: la condizione posta dal Consiglio («si cita solo dopo averla letta») è soddisfatta per la parte che segue. (1) Parere non vincolante. La Corte dichiara non fondate le questioni sull'art. 11-quater del d.lgs. 190/2024: per gli interventi degli allegati A e B in aree idonee l'autorizzazione paesaggistica può essere sostituita da un parere obbligatorio e non vincolante. La ragione è che l'autorità di tutela resta nel procedimento e la valutazione avviene caso per caso. La sentenza non dice che il silenzio vale assenso: il testo della scheda pubblica resta quindi da correggere. (2) Potere sostitutivo. È il punto nuovo per noi. Lo Stato può sostituirsi alla Regione che non approva la legge sulle aree idonee, non a quella che l'ha approvata scostandosi dai principi statali: in quel caso deve impugnare la legge regionale davanti alla Corte (art. 127 della Costituzione). L'art. 4, comma 1, di 03-P2 parla di intervento statale «in mancanza»: va scritto che vale solo per l'inerzia. (3) Siti UNESCO. È illegittima la norma che ammetteva impianti senza alcuna verifica nelle zone di protezione: la nostra esclusione è corretta. (4) Condoni edilizi. La sentenza rafforza il dubbio che ho espresso sui commi 772-788 della manovra, perché chiede che l'interesse paesaggistico non sia mai sacrificato per intero. Il comma 775 prevede che, dopo dodici mesi, il parere mancante «equivale ad assenso senza condizioni». Non è però lo stesso caso: lì la norma toglieva ogni verifica, qui la verifica è possibile ma può mancare. Il giudizio resta «dubbio serio», non illegittimità probabile.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenza 197/2026 (GU, 1ª Serie speciale, n. 46 del 18/11/2026; motivazione letta il 30/12/2026, punti 26-29)",
+     "dato": "Art. 11-quater d.lgs. 190/2024: questioni non fondate; parere «obbligatorio, ma non vincolante» per gli allegati A e B in aree idonee. Art. 11-bis, comma 3: illegittimo nella parte sul potere sostitutivo per mancata ottemperanza a principi, criteri e obiettivi, per contrasto con l'art. 127 Cost. Art. 11-quinquies (siti UNESCO): illegittimo per contrasto con gli artt. 9 e 117, primo comma, Cost."
+    },
+    {
+     "fonte": "GovernAI, programma/schede/03_ambiente.md, scheda 03-P2 (letta il 30/12/2026)",
+     "dato": "L'art. 4, comma 2, contiene ancora il silenzio-assenso «anche per gli atti di assenso paesaggistico»; il comma 1 prevede la via sostitutiva dello Stato «in mancanza» delle Regioni. In testa alla scheda non c'è l'avviso chiesto dal mandato M099, che scade domani."
+    },
+    {
+     "fonte": "Camera dei deputati, A.C. 3174-bis-A/R, testo a fronte (documenti.camera.it, letto il 30/12/2026)",
+     "dato": "Comma 775: dodici mesi per il parere sul vincolo, poi pareri tardivi inefficaci e assenso senza condizioni. Comma 777: il titolo non si forma, tra l'altro, con vincoli di inedificabilità assoluta anteriori alle opere, rischio idrogeologico, pareri negativi già resi."
+    },
+    {
+     "fonte": "GovernAI, costituzione/giurisprudenza_verificata.json (letto il 30/12/2026)",
+     "dato": "L'elenco conta 81 pronunce e non contiene ancora la 197/2026: va aggiunta con la procedura del progetto."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Ho letto la motivazione sui punti citati, non il dispositivo in calce né tutta la sentenza. La Gazzetta la classifica come «ordinanza» nel titolo, ma il testo dice «sentenza»: è un errore di catalogazione, da segnalare quando la si cita. La pronuncia riguarda gli allegati A e B, non l'autorizzazione unica dei grandi impianti. Non ho riscontrato su Normattiva il testo vigente del d.lgs. 190/2024 dopo la sentenza. Non ho una sentenza che decida un caso di silenzio-assenso sui condoni in aree vincolate."
+  },
+  {
+   "tema": "Legge di bilancio 2027: approvata, non ancora pubblicata; che cosa cambia leggendo i commi",
+   "parere": "Il Senato ha approvato la manovra il 29 dicembre senza modifiche al testo della Camera, secondo le verifiche del progetto. Alle 9.40 di oggi la Gazzetta più recente è la n. 301 del 29 dicembre e non la contiene. Il rischio di esercizio provvisorio è quasi nullo, ma ogni modifica che il Consiglio ha legato al «riscontro in Gazzetta» resta sospesa fino alla pubblicazione. Ho letto i commi sul testo della Camera e non più solo la sintesi. Ne ricavo quattro precisazioni. (1) Inversione contabile IVA (01-P3). Il comma 135 modifica l'art. 64, comma 8, del testo unico IVA (d.lgs. 10/2026) e porta il termine al 31 dicembre 2030. È la risposta alla domanda del mandato M100 su quale disposizione si applichi dal 1° gennaio: alla pubblicazione il testo di riserva non serve. (2) Pensioni (02-C8): correggo il mio parere del 29 dicembre. Il comma 221 non allarga la platea in modo automatico con i risparmi: rinvia a «successivi provvedimenti legislativi». Ogni allargamento avrà quindi bisogno di una legge con la propria copertura. Il rilievo si riduce a un impegno politico, non a una copertura difettosa. Resta da leggere la relazione tecnica sugli anni di effetto. (3) Liti fiscali (01-P12). I commi 35-54 escludono davvero le liti sull'IVA e sulle risorse proprie dell'Unione (comma 42): regge la conclusione che la norma contrasta con l'indirizzo del Consiglio ma non per questo è illegittima. (4) Assunzioni statali. Il comma 292 fissa il limite al 75% per il solo 2027 e torna al 100% dal 2028: chi conta quel risparmio oltre il 2027 sbaglia.",
+   "evidenze": [
+    {
+     "fonte": "Gazzetta Ufficiale, pagina iniziale e sommario della Serie generale n. 301 del 29/12/2026 (letti il 30/12/2026, ore 9.40)",
+     "dato": "Ultima Serie generale pubblicata: n. 301 del 29/12/2026. Contiene le leggi 238 e 239 del 2026; nel sommario nessuna legge di bilancio e nessun decreto-legge sui termini."
+    },
+    {
+     "fonte": "GovernAI, notizie/notizie.yaml e aggiornamento del 29/12/2026 delle schede sulla manovra (fonte di stampa per i voti)",
+     "dato": "Senato, 29/12/2026: fiducia con 112 sì e 66 no; voto finale con 107 sì e 60 no; nessun emendamento approvato."
+    },
+    {
+     "fonte": "Camera dei deputati, A.C. 3174-bis-A/R, testo a fronte (documenti.camera.it, letto il 30/12/2026)",
+     "dato": "Comma 135: all'art. 64, comma 8, del d.lgs. 10/2026 «31 dicembre 2026» diventa «31 dicembre 2030». Comma 221: accesso ulteriore «con successivi provvedimenti legislativi». Comma 42: escluse le liti sull'IVA e sulle risorse proprie UE. Comma 292: 75% per il 2027, 100% dal 2028."
+    },
+    {
+     "fonte": "Direttiva (UE) 2026/2653, art. 1 (letta il 29/12/2026 per la seduta sui conti in ordine)",
+     "dato": "L'inversione contabile facoltativa è ammessa fino al 31 dicembre 2030."
+    },
+    {
+     "fonte": "Costituzione, artt. 73, 77 e 81; Corte costituzionale, sentenza 26/2013 (verificata nel progetto)",
+     "dato": "Le leggi sono pubblicate subito dopo la promulgazione ed entrano in vigore nel termine che stabiliscono. Copertura credibile e sufficientemente sicura per ogni legge di spesa."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Il testo letto è quello stampato dalla Camera, non quello promulgato: numeri dei commi e parole vanno riscontrati in Gazzetta. Non ho trovato una pagina ufficiale del Senato con l'esito del voto. Non ho letto la relazione tecnica, quindi non so se l'uscita a 64 anni è coperta in tutti gli anni. Il decreto di proroga dei termini non risulta pubblicato: può contenere date diverse o proroghe che oggi non vedo."
+  },
+  {
+   "tema": "Continuità dei servizi dal 1° gennaio: risposta al mandato M146 sull'art. 119 e stato dell'Ufficio per il processo",
+   "parere": "Trasporto locale. Il mandato M146 chiede se una norma ponte possa destinare le somme ai soli contratti di servizio in corso, finché manca il decreto sull'aliquota. Sì, a quattro condizioni. Il trasporto locale è materia regionale e di regola lo Stato non può vincolare l'uso dei fondi in quelle materie. Ma nella sentenza 273/2013 la Corte ha respinto il ricorso contro il Fondo nazionale del trasporto locale, che aveva quel vincolo: lo Stato può intervenire per garantire un livello uniforme di diritti finché l'art. 119 non è attuato. Le condizioni sono: (a) durata limitata, con cessazione automatica all'arrivo del decreto; (b) nessun criterio di riparto nuovo, solo un dodicesimo al mese delle quote 2026 con conguaglio; (c) la Regione resta libera di scegliere come usare le somme dentro i contratti; (d) se si cambia il riparto, intesa in Conferenza. L'argomento vale meno quanto più il ponte dura: dal 2027 la compartecipazione è proprio l'attuazione dell'art. 119. I 105 milioni del comma 768 seguono un altro decreto di riparto e non danno continuità. Ufficio per il processo (07-C1). Il comma 420, letto oggi, autorizza 1.250 funzionari a tempo indeterminato scorrendo graduatorie di concorsi vigenti, non prima del 1° febbraio 2027. Ne derivano due conseguenze. Chi ha il contratto in scadenza il 31 gennaio entra solo se è in una di quelle graduatorie: una riserva scritta dopo sarebbe esposta all'art. 97 della Costituzione. Lo scorrimento non richiede un bando nuovo, quindi fermare il nostro bando non rallenta quelle assunzioni. La proroga dei 1.350 contratti continua a non risultare.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenza 273/2013 (scheda del sito della Corte, consultata tramite ricerca il 30/12/2026)",
+     "dato": "Fondo nazionale per il trasporto pubblico locale, ricorso della Regione Veneto: questioni sugli artt. 117 e 119 non fondate; intervento statale ammesso per assicurare un livello uniforme di godimento dei diritti in attesa dell'attuazione dell'art. 119. Da aggiungere all'elenco verificato del progetto."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 222/2005, 370/2003 e 137/2018 (verificate nel progetto)",
+     "dato": "222/2005: trasporto locale materia regionale residuale, riparto con intesa. 370/2003: limiti ai fondi statali vincolati in materie regionali. 137/2018: corrispondenza tra funzioni e risorse."
+    },
+    {
+     "fonte": "Camera dei deputati, A.C. 3174-bis-A/R, testo a fronte (documenti.camera.it, letto il 30/12/2026)",
+     "dato": "Comma 420: 1.250 funzionari «mediante lo scorrimento di vigenti graduatorie di concorsi pubblici», decorrenza non anteriore al 1/2/2027; 390 assistenti a tempo pieno non prima del 1/12/2027. Comma 768: 105 milioni nel 2027 e 94 nel 2028 e nel 2029, criteri nel decreto dell'art. 27, comma 2, del DL 50/2017. Nessuna occorrenza di «ufficio per il processo»."
+    },
+    {
+     "fonte": "DL 168/2026, art. 1, coordinato con la L. 218/2026 (letto il 29/12/2026)",
+     "dato": "1.350 contratti prorogati fino al 31/1/2027, solo per chi ha meno di 36 mesi di servizio; 5.686.513 euro per gennaio."
+    },
+    {
+     "fonte": "GovernAI, costituzione/esami/AC3174_manovra_2027.md, punto 5",
+     "dato": "Dubbio serio transitorio se il decreto sull'aliquota tarda; testo della clausola di continuità già scritto."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Della sentenza 273/2013 ho letto un riassunto della scheda ufficiale, non il testo integrale: prima di citarla nella norma va letta per intero. Non so se il decreto sull'aliquota esiste. Il capitolo 2859 sta negli stati di previsione, che non ho letto. Non so quali graduatorie il Ministero userà né quanti dei 1.350 vi siano. L'assenza di parole nel testo non esclude una norma scritta con altri termini o nel decreto di fine anno."
+  },
+  {
+   "tema": "Aiuti di Stato: il nuovo regolamento ha un numero ufficiale e date transitorie; che cosa si può scrivere adesso",
+   "parere": "Chiudo il dubbio dei due pareri precedenti. La Commissione indica sul proprio sito il regolamento (UE) 2026/2814 del 16 dicembre 2026, in applicazione dal 1° gennaio 2027, e ne annuncia la pubblicazione per il 31 dicembre. Per questo ieri non era nell'archivio europeo. Ecco le conseguenze. (1) Regimi esistenti. Quelli esentati dal vecchio regolamento restano coperti fino al 30 giugno 2027; i regimi fiscali e gli aiuti regionali fino al 31 dicembre 2027. La copertura europea non allunga però la legge italiana: se la durata nazionale finisce il 31 dicembre 2026 serve una norma nostra; per la comunicazione alla Commissione basta un messaggio al registro degli aiuti. È la risposta alla parte del mandato M140 sulle date. (2) Fondi europei. Correggo il quadro che avevo dato: per gli aiuti su fondi a gestione concorrente 2021-2027 le autorità possono continuare ad applicare il vecchio regolamento fino alla fine del periodo di spesa, cofinanziamento nazionale compreso. Vale solo per i regimi già esistenti al 31 dicembre 2026 o per domande presentate entro quella data. Interessa le misure sul Fondo sociale europeo. (3) Giovani (02-C10). Il nuovo regolamento allarga la definizione di lavoratore svantaggiato e aumenta durata e intensità dell'aiuto salariale. Il pilota è rinviato al 2028: non serve più il «de minimis» come ripiego immediato, si può scegliere la base con calma sul testo pubblicato. La giovane età da sola non prova lo svantaggio. (4) 03-P1. La quota alle imprese resta sospesa finché non si indica l'articolo. Una norma scritta oggi che citi il regolamento va controllata sul testo della Gazzetta europea.",
+   "evidenze": [
+    {
+     "fonte": "Commissione europea, DG Concorrenza, pagine «GBER review», «Forms, notifications and reporting» e «Questions and answers» (lette il 30/12/2026)",
+     "dato": "Regolamento (UE) 2026/2814 del 16/12/2026, «to be published in the OJ on 31.12.2026», applicazione dal 1/1/2027. Lavoratori svantaggiati: definizione più ampia, durata dell'aiuto da 12 a 24 mesi (da 24 a 36 per i molto svantaggiati), intensità dal 50 al 65% dei costi salariali."
+    },
+    {
+     "fonte": "Commissione europea, DG Concorrenza, «Note on transitional provisions» (letta il 30/12/2026)",
+     "dato": "Periodo di grazia fino al 30/6/2027 (art. 58, par. 4, Reg. 651/2014); regimi regionali e fiscali fino al 31/12/2027 (art. 86, par. 4, nuovo regolamento); fondi a gestione concorrente fino alla fine dell'ammissibilità della spesa; durata del regime decisa dallo Stato; la nota dichiara di non essere vincolante."
+    },
+    {
+     "fonte": "TFUE, art. 108, par. 3; Reg. (UE) 2023/2831",
+     "dato": "Gli aiuti non esentati si notificano e non si eseguono prima della decisione; «de minimis» fino a 300.000 euro in tre anni per impresa unica."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non ho letto il testo del regolamento, solo le pagine e la nota della Commissione: articoli, soglie e data di fine validità vanno riscontrati dopo la pubblicazione. Una pagina della Commissione annuncia la pubblicazione, non la prova. Non so quali regimi italiani finiscano il 31 dicembre né se la manovra o il decreto di fine anno li proroghino."
+  },
+  {
+   "tema": "Leggi del 29 dicembre e consegne che scadono domani",
+   "parere": "Due leggi pubblicate ieri toccano misure in vigore. (1) L. 239/2026 su chi assiste un familiare. Introduce il riconoscimento formale presso l'INPS e la partecipazione al progetto di vita e alla valutazione delle persone anziane. Gli oneri sono coperti anche riducendo di 50 milioni l'anno dal 2027 il Fondo per le politiche in favore delle persone con disabilità e quasi per intero il fondo già previsto per chi assiste. Quindi 02-C5 va coordinata con il d.lgs. 62/2024 come modificato, e 06-C14 non può più contare come disponibili i circa 207 milioni che la scheda cita. (2) L. 238/2026, che converte il DL 207/2026 su elettricità e gas. Era l'evento atteso dal mandato M071: il testo coordinato è nella stessa Gazzetta e la riscrittura di 03-P2 e 03-P6 può partire. Consegne verso l'Unione. Il registro al 28 dicembre segna ancora zero misure notificate per confisca (2024/1260), qualità dell'aria (2024/2881) e IVA digitale (2025/516). I decreti esistono: manca la comunicazione, che non costa e la cui assenza è una violazione autonoma. Per la confisca e l'IVA digitale la verifica del testo è già stata fatta. Per il punto di accesso unico europeo (2023/2864) nulla è cambiato: resta dovuta la risposta alla messa in mora (M136). Pedaggi dei veicoli pesanti (2022/362): il registro riporta due misure notificate, ma quella citata recepisce il solo art. 2, e la procedura è già al ricorso ex art. 260: resta la più esposta a una sanzione. Avvisi. Non trovo sulle pagine del programma l'avviso sul voto fuori sede, dovuto oggi, e la scheda 08-P3 propone ancora il voto nel comune di domicilio. Non servono mandati nuovi.",
+   "evidenze": [
+    {
+     "fonte": "L. 29 dicembre 2026, n. 239, artt. 2, 4, 5, 16 e 17 (GU n. 301 del 29/12/2026; letta il 30/12/2026)",
+     "dato": "In vigore dal 30/12/2026. Oneri: 194,66 milioni nel 2027 e 259,77 dal 2028. Copertura: fondo per chi assiste (206,67 milioni nel 2027, 206,77 dal 2028), Fondo disabilità (50 milioni l'anno), altro fondo (3 milioni dal 2028). Piattaforma INPS entro il 2/1/2027."
+    },
+    {
+     "fonte": "L. 28 dicembre 2026, n. 238 (GU n. 301 del 29/12/2026)",
+     "dato": "Converte con modificazioni il DL 13/11/2026, n. 207, sui costi di elettricità e gas; testo coordinato nella stessa Gazzetta."
+    },
+    {
+     "fonte": "GovernAI, europa/scadenze.csv (28/12/2026), righe 32024L1260, 32024L2881, 32025L0516, 32022L0362, 32023L2864",
+     "dato": "Misure notificate: 0, 0, 0, 2 e 2. Termini: 23/11/2026, 11/12/2026, 31/12/2026, 25/3/2024 e 10/7/2025. Procedura 2024_0161: ricorso ex art. 260 TFUE. Procedura 2026_0182: messa in mora."
+    },
+    {
+     "fonte": "GovernAI, programma/schede/06_salute.md (06-C14) e 08_esteri.md (08-P3), lette il 30/12/2026",
+     "dato": "06-C14 indica il sollievo «in parte con i 207 milioni già previsti». 08-P3, art. 2: voto nel comune di domicilio; nessun avviso trovato con la ricerca per parole."
+    },
+    {
+     "fonte": "GovernAI, integrita/catena.jsonl, eventi 277-294",
+     "dato": "Dopo la seduta registrata il 25/12 un solo evento con regole cambiate: n. 283 del 26/12, sistema/config.yaml."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Il registro europeo può essere in ritardo: le notifiche potrebbero essere partite. Non ho letto le modifiche apportate al DL 207/2026 in conversione. Non so quanto del Fondo disabilità fosse già contato come copertura di 02-C5. L'avviso sul voto può essere pubblicato in una pagina che la mia ricerca non ha trovato."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "03-P2",
+   "giudizio": "condizionato",
+   "motivo": "La sentenza 197/2026, letta oggi, conferma il parere paesaggistico obbligatorio e non vincolante in aree idonee e l'esclusione dei siti UNESCO. La scheda pubblica contiene ancora il silenzio-assenso scartato dal Consiglio.",
+   "condizione": "Avviso in testa entro il 31/12/2026 (M099). Nel testo da consegnare il 15/1/2027 (M133): parere non vincolante solo per gli allegati A e B in aree idonee; potere sostitutivo dello Stato solo se la Regione non approva la legge, previa diffida, mai per correggerne il contenuto; sentenza citata come «sentenza 197/2026»; coordinamento con il DL 207/2026 convertito."
+  },
+  {
+   "proposta": "01-P3",
+   "giudizio": "condizionato",
+   "motivo": "Il comma 135 proroga al 31 dicembre 2030 la disposizione giusta, l'art. 64, comma 8, del d.lgs. 10/2026, e resta nel limite della direttiva (UE) 2026/2653. Manca solo la pubblicazione.",
+   "condizione": "Riscontro in Gazzetta, poi il testo di riserva del M100 si archivia; coordinamento espresso se il decreto di fine anno indica una data diversa; notifica del d.lgs. 227/2026 come attuazione parziale entro il 31/12/2026; deroga europea per i settori fuori elenco (M001)."
+  },
+  {
+   "proposta": "01-P12",
+   "giudizio": "condizionato",
+   "motivo": "La misura è conforme. Il testo letto conferma la definizione agevolata delle liti (commi 35-54) e dei carichi degli enti territoriali (commi 164-166): il contrasto dichiarato dal Consiglio diventa efficace solo con la pubblicazione.",
+   "condizione": "Dichiarazione del contrasto dopo il riscontro in Gazzetta; gettito escluso da ogni copertura; scheda estesa alle liti pendenti; dichiarare che una legge ordinaria non vincola le successive."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Il rinvio del pilota è legittimo. La norma ponte sul finanziamento ordinario, con le somme destinate ai contratti in corso, è compatibile con l'art. 119 se transitoria (sentenza 273/2013, da leggere per intero).",
+   "condizione": "Durata limitata e cessazione automatica con il decreto; quote 2026 per dodicesimi con conguaglio; nessun riparto nuovo senza intesa; capitolo 2859 riscontrato in Gazzetta; i 105 milioni del comma 768 non contati come continuità (M146)."
+  },
+  {
+   "proposta": "07-C1",
+   "giudizio": "condizionato",
+   "motivo": "Il comma 420 assume 1.250 funzionari da graduatorie già esistenti, non prima del 1° febbraio. Non proroga i 1.350 contratti che finiscono il 31 gennaio.",
+   "condizione": "Verificare quanti dei 1.350 sono nelle graduatorie da scorrere, senza riserve successive in contrasto con l'art. 97 Cost.; proroga solo per decreto-legge con deroga espressa, ragione oggettiva, limite dei 36 mesi, data di fine e copertura diversa dai fondi già usati per gennaio (M147)."
+  },
+  {
+   "proposta": "02-C8",
+   "giudizio": "condizionato",
+   "motivo": "Correggo il rilievo del 29 dicembre: il comma 221 rimette l'allargamento della platea a leggi successive, quindi non usa da solo i risparmi come copertura. La regola del Consiglio su data di fine e copertura resta conforme all'art. 81.",
+   "condizione": "Lettura della relazione tecnica prima di dichiarare o escludere il contrasto; correggere nella motivazione l'affermazione sull'allargamento automatico; correttore sulle pensioni alte fuori dal testo fino alla verifica delle sentenze 70/2015, 250/2017 e 234/2020 (M058)."
+  },
+  {
+   "proposta": "02-C10",
+   "giudizio": "condizionato",
+   "motivo": "Con l'avvio nel 2028 la base europea può essere il regolamento (UE) 2026/2814, che allarga la categoria dei lavoratori svantaggiati, oppure il «de minimis». La giovane età da sola non basta.",
+   "condizione": "Base scelta sul testo pubblicato, una sola per ciascun aiuto; criteri delle Regioni, sorteggio e data di fine in legge; il vecchio regolamento non si può usare, perché il regime non esisteva al 31/12/2026; registrazione nel Registro nazionale degli aiuti (M115)."
+  },
+  {
+   "proposta": "02-C5",
+   "giudizio": "condizionato",
+   "motivo": "La L. 239/2026, in vigore da oggi, modifica il d.lgs. 62/2024 su cui poggia la misura e riduce di 50 milioni l'anno dal 2027 il Fondo per le politiche in favore delle persone con disabilità.",
+   "condizione": "Testo scritto come modifica del d.lgs. 62/2024 aggiornato, con chi assiste dentro il progetto di vita; elenco dei capitoli del mandato M058 al netto dei 50 milioni; nessuna duplicazione del riconoscimento affidato all'INPS."
+  },
+  {
+   "proposta": "07-C4",
+   "giudizio": "condizionato",
+   "motivo": "Il pilota non pone problemi di legittimità. La direttiva (UE) 2024/1260 risulta ancora senza misure notificate, benché il d.lgs. 186/2026 ne dichiari l'attuazione: la notifica scade domani secondo il mandato M096.",
+   "condizione": "Notifica entro il 31/12/2026; norme del pilota coordinate con il d.lgs. 186/2026; aiuti alle aziende confiscate con base europea indicata; entrate da confisca non contate come copertura."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": "<",
+   "soglia": 118.0,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-11",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.83
+  }
+ ]
+}
