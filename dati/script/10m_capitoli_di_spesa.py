@@ -235,8 +235,13 @@ def main():
     F = pd.concat([p[["min", "cap", "pg", "nome", "v27", "pagina"]], c[~c.index.isin(con)].assign(pg="", pagina=lambda x: x.pag)[["min", "cap", "pg", "nome", "v27", "pagina"]]])
     ente = F.nome.str.contains(r"FONDAZIONE|ASSOCIAZIONE |ACCADEMIA |COMUNE DI |SOCIETA' DI STUDI|MUSEO|BIBLIOTECA") & F.nome.str.match(r"(CONTRIBUT|SOMM[AE] |RISORSE|SPESE PER IL FUNZIONAMENTO DELLA FONDAZIONE|SPESA PER LE ATTIVITA CULTURALI)")
     no = r"IMU|PERSONALE|UNITA' DI|CALAMITA|CAIVANO|VITTIME|POLIZIA|INTERNAZIONALI? DI|PARCO NAZIONALE|FINANZIERI|MINOR GETTITO|QUOTA DI IMPOSTA|STATO DELLA SPESA|PROVVIDENZE|SPESE OBBLIG"
-    u = F[ente & ~F.nome.str.contains(no) & (F.v27 > 0) & (F.v27 <= 1_000_000)].sort_values("v27", ascending=False)
-    salva(u, "10m_contributi_singoli", fonte, PAGINA, "Contributi 2027 fino a un milione di euro a un solo ente, associazione o Comune indicato per nome. Scelti con parole nel nome della voce: elenco indicativo.", area="10m")
+    # contributi a un solo ente che le parole qui sopra non prendono, letti uno per uno (la Fondazione Rimed, MEF 7386, e' fuori: 22,5 milioni nel 2025)
+    altri = {("SALUTE", "3415", ""), ("MUR", "2678", ""), ("ESTERI", "2741", "1"), ("INTERNO", "2310", ""), ("CULTURA", "2070", ""), ("CULTURA", "2551", "31"), ("CULTURA", "5620", ""), ("CULTURA", "5132", ""),
+             ("ESTERI", "4539", ""), ("CULTURA", "2552", ""), ("INTERNO", "7229", ""), ("CULTURA", "4652", ""), ("ESTERI", "3381", ""), ("CULTURA", "2551", "4"), ("INTERNO", "1336", "")}
+    a_mano = pd.Series([(a, b, str(g_)) in altri for a, b, g_ in zip(F["min"], F.cap, F.pg)], index=F.index)
+    ferma(int(a_mano.sum()) == len(altri), f"contributi indicati a mano: trovati {int(a_mano.sum())} su {len(altri)}")
+    u = F[((ente & ~F.nome.str.contains(no)) | a_mano) & (F.v27 > 0) & (F.v27 <= 1_000_000)].sort_values("v27", ascending=False)
+    salva(u, "10m_contributi_singoli", fonte, PAGINA, "Contributi 2027 fino a un milione di euro a un solo ente, associazione o Comune indicato per nome. Scelti con parole nel nome della voce, piu' 15 aggiunti a mano: elenco indicativo, puo' non essere completo.", area="10m")
     print("contributi singoli:", len(u), round(u.v27.sum() / 1e6, 2), "mln")
 
     # --- dati della pagina di ricerca ---

@@ -15,7 +15,10 @@ dice("lotteria-scontrini", mln(v["lotteria-scontrini"].pag25) + " milioni"); dic
 dice("formula-1", mln(v["formula-1"].pag25) + " milioni"); dice("campione", "5.400"); assert(Math.round(v.campione.v27 / 1836 / 100) === 54);
 for (const id of ["lotteria-scontrini", "processi-lenti", "rimborsi-in-ritardo", "campione"]) assert(v[id].v28 > 0 && v[id].v29 > 0, id);
 assert(v["strade-libia"].v28 > 0 && v["strade-libia"].v29 === 0);
-const csv = fs.readFileSync(path.join(base, "dati/serie/10m_contributi_singoli.csv"), "utf8").trim().split("\n").slice(1); assert.equal(csv.length, 38);
+const csv = fs.readFileSync(path.join(base, "dati/serie/10m_contributi_singoli.csv"), "utf8").trim().split("\n").slice(1); assert.equal(csv.length, 53);
+{ const k = csv.map((r) => { const [min, cap, pg] = r.split(","); return { min, cap, pg, v: +r.trim().split(",").at(-2) }; }), nomi = { SALUTE: "Salute", MUR: "Università", ESTERI: "Esteri", INTERNO: "Interno", CULTURA: "Cultura", IMPRESE: "Imprese", DIFESA: "Difesa", TURISMO: "Turismo" };
+  const propri = k.filter((x) => !x.pg), gia = propri.filter((x) => c(nomi[x.min], x.cap)[4] > 0); dice("singoli", mln(k.reduce((s, x) => s + x.v, 0)) + " milioni"); dice("singoli", `dei ${propri.length} che`); dice("singoli", `, ${gia.length} c'erano`); }
+dice("formula-1", `autodromi: ${mln(c("Infrastrutture e trasporti", "7360")[3])} milione`); dice("strade-libia", mln(v["strade-libia"].v27) + " milioni");
 assert.equal(d.righe.reduce((s, r) => s + (r[3] || 0), 0), d.tot27);
 for (const r of d.righe) if (r[8].length) assert(r[8].reduce((s, x) => s + x[1], 0) === r[3], "sottovoci " + r[1]);
 assert(d.fasce.slice(0, 3).reduce((s, x) => s + x[2], 0) / d.tot27 < 0.01);
