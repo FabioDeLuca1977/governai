@@ -1,0 +1,112 @@
+{
+ "esperto": "sanita_pubblica",
+ "sintesi": "Risposta alla domanda, per sanità territoriale e liste d'attesa: l'ordine del 23 dicembre non cambia. Prima le regole a costo quasi nullo sulle attese (06-C1 ZERO), poi le piccole spese con prove solide (volumi in chirurgia oncologica, screening e vaccini), poi il pilota sul personale; le Case della Comunità restano rinviate ai dati su persone e ore. (1) Indicatori: bisogni di cura non soddisfatti per attesa, rinuncia per Regione, prime visite nei tempi lette con la quota di classe P; per il territorio, ore effettive di medici e infermieri per sede; per la prevenzione, adesione agli screening e antinfluenzale. (2) Livello: attesa 0,9% nel 2025, rinuncia 9,6% (dal 5,3% al 19,5% tra le Regioni), prime visite nei tempi 80,6% in classe B e 73,4% in classe D, antinfluenzale over 65 al 52,5%. (3) Obiettivi a tre anni: attesa non oltre 0,6% sulla media di più anni, classe D almeno all'85% in ogni Regione, operati di tumore sotto soglia da circa 30.000 a non più di 15.000, antinfluenzale verso il 62%. (4) Paesi di riferimento: Portogallo e Spagna; che facciano meglio a parità di spesa non è verificato (mandato M032). Il motivo del riesame, una riga di configurazione, non tocca la sanità. Il fatto nuovo è che la legge di bilancio 2027 è in Gazzetta (L. 242/2026) e ne ho letto i commi sanitari: le cifre sul Fondo sanitario sono confermate, non c'è nulla su Case della Comunità e chiamata per l'antinfluenzale, e correggo un punto del 23 dicembre sul privato accreditato. Dal bollettino Agenas originale emerge inoltre che dal 1° gennaio 2027 cambia l'elenco delle prestazioni monitorate: senza un confronto a elenco costante, l'obiettivo sulle attese non si potrà giudicare.",
+ "pareri": [
+  {
+   "tema": "Legge di bilancio 2027: letti i commi sanitari in Gazzetta",
+   "parere": "Le riserve «da verificare in Gazzetta» del 23 e del 29 dicembre si sciolgono per i commi che ho letto. Il Fondo sanitario 2027 sale di 2.865 milioni e arriva a circa 146,8 mld, +2,7% sul 2026 contro prezzi al consumo previsti al 2,8%: quasi fermo in termini reali. Nel 2028 cresce dello 0,6%, cioè circa un punto in meno dei prezzi, e scende da 6,14% del PIL nel 2026 a 6,00%. La parte lasciata alle Regioni è di 628 milioni nel 2027, e la legge dice che serve anche a coprire l'inflazione. Correggo un punto. Il 23 dicembre avevo descritto i tre punti in più sul tetto del privato accreditato come «volumi in più»: il comma 415 li destina agli effetti delle nuove tariffe, quindi coprono prezzi più alti e non garantiscono prestazioni aggiuntive. Anche i 300 milioni per le prestazioni aggiuntive non sono fondi nuovi: le Regioni «possono» spenderli, nel solo 2027, dentro il Fondo indistinto. Per la domanda di oggi: nel 2027-2028 il finanziamento ordinario non offre margine per misure nuove, e gli obiettivi a tre anni sulle attese diventano meno probabili se nel 2028 il volume reale dei servizi si riduce. Quanto proteggere la sanità rispetto ad altre spese è una scelta di valori del Consiglio.",
+   "evidenze": [
+    {"fonte": "L. 30 dicembre 2026, n. 242, art. 1, commi 341, 345, 348-351 e 415 (GU n. 302 del 30/12/2026, S.O. n. 48; letta il 31/12/2026)", "dato": "Fondo sanitario: +2.355 milioni nel 2027, +2.342 nel 2028, +2.399 dal 2029; in aggiunta 510 milioni nel 2027 e nel 2028 e 260 dal 2029. Quota per le Regioni: 128 + 500 milioni nel 2027, 226 + 500 nel 2028, 273 + 250 nel 2029. Prestazioni aggiuntive: fino a 300 milioni nel 2027 a valere sul finanziamento indistinto. Tetto del privato accreditato: +3 punti, destinati agli effetti delle nuove tariffe (2 riabilitazione e lungodegenza, 1 specialistica e protesica)"},
+    {"fonte": "Serie dati/serie/06_fsn_pil.csv (Camera dei deputati su dati Corte dei conti; PIL tendenziale del DPFP 2026)", "dato": "Livello vigente del Fondo: 142,90 mld nel 2026, 143,90 nel 2027, 144,80 nel 2028; PIL 2.393,6 mld nel 2027 e 2.459,4 nel 2028"},
+    {"fonte": "Calcolo mio sulle due fonti precedenti", "dato": "Fondo 2027: 146,77 mld (+2,7%; 6,13% del PIL). Fondo 2028: 147,65 mld (+0,6%; 6,00% del PIL)"},
+    {"fonte": "ISTAT, Nota sulle prospettive dell'economia italiana 2026-2027, 11/11/2026 (come riportata nei pareri precedenti; non riletta sull'originale)", "dato": "Deflatore dei consumi delle famiglie +2,8% nel 2027"}
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Ho letto i commi sanitari, non tutta la legge né la relazione tecnica. Il livello vigente del Fondo viene dalla serie del progetto e non dalla legge. Il deflatore dei consumi non misura i costi della sanità, che dipendono da contratti, farmaci ed energia; l'inflazione misurata a novembre è al 5,6%, il doppio della previsione per il 2027. Non so quante Regioni useranno i fondi per le prestazioni aggiuntive né quante prestazioni in più ne deriveranno."
+  },
+  {
+   "tema": "Liste d'attesa: dal 1° gennaio 2027 cambia ciò che si misura",
+   "parere": "Leva e indicatori restano quelli del 23 dicembre, ma aggiungo una condizione urgente di misura. Ho letto il bollettino Agenas originale e i dati che citavo dalla scheda sono confermati. Lo stesso documento dice che oggi si controllano 14 prime visite e 22 esami, e che dal 1° gennaio 2027 si aggiungono le nuove prestazioni del Piano 2026-2028, il cui elenco passa da 55 a 114. Le percentuali del 2027 e del 2026 quindi non saranno confrontabili, se non sullo stesso elenco di prestazioni: è lo stesso tipo di rottura già visto per le Case della Comunità. L'anno base di 06-C1 va perciò fissato sul 2026 con le 36 prestazioni attuali, chiedendo ad Agenas di pubblicare nel 2027 anche il dato a elenco costante. Restano altri due limiti: la percentuale riguarda le prenotazioni e non le visite fatte, e dipende dalla distribuzione tra classi, come scrive la stessa Agenas; va letta con la quota di classe P e con la rinuncia. Il miglioramento del 2026 è reale nei dati ma moderato, e precede le regole di 06-C1: non le si può attribuire. Le esperienze estere dicono che le garanzie di tempo funzionano se sono fatte rispettare e accompagnate da offerta; i fondi temporanei, come quelli del solo 2027, hanno effetti brevi.",
+   "evidenze": [
+    {"fonte": "Agenas, Bollettino liste d'attesa n. 1, dati al 30/9/2026 (letto sull'originale, copia pubblicata dalla Regione Piemonte, il 31/12/2026)", "dato": "Prime visite nei tempi: 78,6% (76,9% nei primi nove mesi del 2025); classe B 80,6% (78,2%), classe D 73,4% (70,7%), classe P 84,2%. Prenotazioni oltre i tempi: 2,11 milioni di visite e 1,084 milioni di esami. Quota di classe P 34,9%. Perimetro: 14 visite e 22 esami; dal 1° gennaio 2027 monitoraggio delle nuove prestazioni, con elenco del Piano da 55 a 114"},
+    {"fonte": "Eurostat, EU-SILC hlth_silc_08 (serie dati/serie/06_bisogni_non_soddisfatti.csv)", "dato": "Bisogni di cura non soddisfatti in Italia: 1,9% nel 2024 e 2,5% nel 2025; per sola attesa 0,8% e 0,9%; per costo 1,0% e 1,6%"},
+    {"fonte": "ISTAT, BES, rinuncia a visite ed esami (scheda 06-C1 e benchmark/sanita_accesso.md)", "dato": "9,6% nel 2025; dal 5,3% di Bolzano al 19,5% della Sardegna; tra le Regioni nessun legame utile tra rinuncia e prenotazioni nei tempi (correlazione di rango +0,21, calcolo GovernAI)"},
+    {"fonte": "OCSE, Waiting Times for Health Services: Next in Line, 2020 (come nei miei pareri precedenti)", "dato": "Garanzie efficaci quando sono fatte rispettare e accompagnate da offerta e scelta dell'erogatore; finanziamenti temporanei con effetti di breve durata"}
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non so se Agenas intenda pubblicare la serie a elenco costante. La certezza è alta sulla rottura della misura, media sull'effetto delle regole: 06-C1 non è ancora in vigore e non c'è una valutazione italiana. L'aumento per la sola attesa (0,1 punti l'anno) sta dentro l'errore campionario. Nel 2025 il peggioramento viene soprattutto dal costo, su cui le regole sulle agende non agiscono. Il costo della garanzia con rimborso (0,5-1 mld) resta una stima GovernAI. La quota di classe P nelle singole Regioni non l'ho riscontrata sul documento. La sentenza della Corte costituzionale 114/2025 è materia del giurista (M021)."
+  },
+  {
+   "tema": "Prevenzione: la norma sugli screening è confermata e riguarda i sistemi informatici, non gli esami",
+   "parere": "I commi 372-375 sono in Gazzetta come descritti: collegano inviti e prenotazioni degli screening a fascicolo sanitario e CUP, con un decreto entro 90 giorni che fissa anche gli indicatori di monitoraggio. I fondi, 6 milioni nel 2027 e 5 nel 2028, sono solo per l'adeguamento tecnologico: non pagano colonscopie né personale. Conseguenza per 06-C13: la scheda richiama questi commi e non chiede due volte la stessa spesa; il decreto, atteso entro fine marzo 2027, è il posto adatto per l'indicatore già deciso dal Consiglio, il tempo tra test positivo ed esame. C'è ora un primo dato ufficiale sul collo di bottiglia: nel 2026 solo il 69,3% delle colonscopie prenotate rispetta i tempi, contro l'85,0% dell'insieme degli esami. Migliora di 6,5 punti in un anno, ma resta un vincolo: più inviti dove l'esame di conferma tarda non danno il beneficio atteso. Sull'antinfluenzale nella legge non ho trovato nulla: la decisione del 30 aprile 2027 resta interamente del Consiglio ed è l'ultima utile per la campagna 2027-28. Screening, vaccini con chiamata attiva e volumi in chirurgia oncologica restano, nella sanità, la spesa con il miglior rapporto atteso tra risultato ed euro.",
+   "evidenze": [
+    {"fonte": "L. 242/2026, art. 1, commi 372-375 e 406 (GU n. 302 del 30/12/2026, S.O. n. 48; letta il 31/12/2026)", "dato": "Interoperabilità tra inviti, fascicolo sanitario e CUP; decreto entro 90 giorni con standard e indicatori; 6 milioni nel 2027 e 5 nel 2028 per «adeguamento tecnologico e informatico». Vaccino HPV gratuito fino a 30 anni nei limiti delle risorse già disponibili"},
+    {"fonte": "Agenas, Bollettino liste d'attesa n. 1, dati al 30/9/2026 (letto sull'originale)", "dato": "Colonscopia nei tempi: dal 62,8% al 69,3%; tutti gli esami diagnostici: dall'83,3% all'85,0%"},
+    {"fonte": "ISS PASSI e Osservatorio nazionale screening (come riportati nella scheda 06-C13)", "dato": "Senza test per il tumore del colon-retto l'86% delle persone in Calabria e il 77% in Puglia; senza lettera né consiglio del medico fa il test il 5%"},
+    {"fonte": "Eurostat, antinfluenzale over 65 (dati/serie/06f_antinfluenzale_65_ue.csv e benchmark/sanita2_prevenzione.md)", "dato": "Italia 52,5% e Spagna 59,7% nel 2025; Portogallo 67,5% nel 2024"},
+    {"fonte": "Agenas, Programma nazionale esiti 2025 (come riportato nella scheda 06-C12)", "dato": "Circa 30.000 pazienti l'anno operati di tumore in ospedali sotto le soglie di volume; 109 reparti con 5 o meno interventi al seno l'anno"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Il dato sulla colonscopia riguarda tutte le prenotazioni ambulatoriali e non i soli esami dopo un test di screening positivo, che possono avere percorsi dedicati: è un indizio, non la misura. I tempi Regione per Regione sono attesi con il mandato M020 (28/2/2027). Non sappiamo quanto crescano le adesioni con la sola integrazione informatica né quanto costi la chiamata attiva per i vaccini (M085). Non è misurato in Italia l'effetto della concentrazione chirurgica sull'accesso di persone anziane e aree interne."
+  },
+  {
+   "tema": "Personale infermieristico: indennità nazionale confermata, oggi è l'ultimo giorno della base di confronto",
+   "parere": "Il comma 347 è confermato: dal 1° gennaio 2027 l'indennità per chi lavora in pronto soccorso cresce di 380 milioni l'anno, 266 per il comparto e 114 per i medici. Nella legge non ho trovato un piano generale di assunzioni infermieristiche; ci sono la proroga delle stabilizzazioni al 2027 e un fondo per la mobilità di chi studia infermieristica da 0,5 milioni nel 2027 e 1 nel 2028. Per 06-C2 ne derivano due conseguenze. La prima vale oggi: la fotografia del personale al 31 dicembre 2026 è l'ultima non influenzata dall'indennità nazionale, e la richiesta alle Regioni di conservarla scade in giornata (M160); se non è partita va verificato subito se il dato si ricostruisce dagli archivi delle aziende. La seconda riguarda il disegno: per chi lavora in pronto soccorso l'indennità del pilota va scritta come differenza e questi reparti vanno analizzati a parte, perché la misura nazionale può spostare personale dai reparti e dal territorio verso il pronto soccorso anche nelle zone di confronto. Senza un effetto rilevabile il pilota non deve partire. La diagnosi resta: molti medici, pochi infermieri, e nuovi laureati solo in tre-cinque anni.",
+   "evidenze": [
+    {"fonte": "L. 242/2026, art. 1, commi 347, 356 e 678 (GU n. 302 del 30/12/2026, S.O. n. 48; letta il 31/12/2026)", "dato": "Indennità di pronto soccorso: +380 milioni l'anno dal 1° gennaio 2027 (114 dirigenza medica, 266 comparto); stabilizzazioni e contratti estesi al 31/12/2027; fondo per studenti di infermieristica 0,5 milioni nel 2027 e 1 nel 2028"},
+    {"fonte": "OCSE, Health at a Glance 2025 (dato 2023); Eurostat hlth_rs_prs2, 2024 (serie dati/serie/06_personale_sanitario.csv)", "dato": "6,9 infermiere e infermieri ogni 1.000 abitanti contro 9,2 della media OCSE; medici 5,4 contro 3,9; 407.750 infermiere e infermieri in attività nel 2024"},
+    {"fonte": "Ordine del giorno, mandato M160", "dato": "Entro il 31/12/2026 richiesta a tutte le Regioni di conservare il dato sul personale in servizio; testo e calcolo dell'effetto entro il 31/3/2027; avvio non prima del 1° gennaio 2028"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non so se la richiesta alle Regioni sia partita. Lo spostamento di personale verso il pronto soccorso è un rischio plausibile, non un fatto osservato. L'effetto delle indennità sulla permanenza in servizio non è mai stato valutato in Italia e le prove estere sono limitate. Il rapporto tra domande e posti nei corsi di infermieristica è da verificare."
+  },
+  {
+   "tema": "Case della Comunità: nella legge di bilancio non c'è una voce per farle funzionare",
+   "parere": "Il 23 dicembre lo ricavavo da un articolo di stampa; ora ho cercato nel testo della legge e le Case della Comunità non sono mai nominate. La loro gestione resta quindi affidata al Fondo ordinario, che nel 2028 perde valore reale. Questo rende il problema più serio ma non risolve quello che ha motivato il rinvio di 06-C3: 1.283 sedi su 1.802 sono dichiarate complete, senza dati su persone e ore, e la presenza medica è contata in modo diverso dal semestre precedente. Un fondo ripartito su quel dato pagherebbe dichiarazioni. Condivido la regola fissata dal Consiglio il 30 dicembre: se al 31 marzo le ore mancano, si decide tra un pilota nelle sole Regioni che hanno consegnato i dati e la rinuncia, senza un nuovo rinvio. L'indicatore corretto resta ore settimanali effettive per sede e, per l'assistenza domiciliare, ore per residente over 65: il numero di persone seguite cresce anche con pochi accessi a testa. Il rinvio ha un costo per persone anziane e croniche dove manca personale, e va dichiarato.",
+   "evidenze": [
+    {"fonte": "L. 242/2026, testo degli articoli in GU n. 302 del 30/12/2026, S.O. n. 48 (ricerca testuale mia, 31/12/2026)", "dato": "Nessuna occorrenza di «Case della comunità» o «Ospedali di comunità»"},
+    {"fonte": "Agenas, Report nazionale DM 77/2022, I semestre 2026 (letto sull'originale per la seduta del 12/12/2026)", "dato": "1.283 Case della Comunità su 1.802 con tutti i servizi obbligatori (71%); nelle 187 sedi da completare presenza medica nel 23% e infermieristica nel 31%; over 65 in assistenza domiciliare 1.625.785 nel 2025, l'11%"},
+    {"fonte": "CERGAS Bocconi, Rapporto OASI 2025 (scheda 06-C8)", "dato": "Assistenza domiciliare integrata: 14 ore l'anno per caso trattato nel 2023, 16 nel 2021"}
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La ricerca testuale non esclude fondi indicati solo negli allegati, nelle tabelle o in altre leggi. Personale, ore per sede e uso delle sedi non sono pubblicati (M107, 31/3/2027). Le differenze tra Regioni possono dipendere da criteri di dichiarazione diversi. Sull'effetto dell'assistenza primaria in équipe su ricoveri evitabili e spesa totale la letteratura è divisa; gli studi italiani sono regionali e osservazionali. Il costo sanitario del rinvio non è quantificato."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "06-C1",
+   "giudizio": "condizionato",
+   "motivo": "Giudizio confermato sulla ZERO in vigore: è la misura con il miglior rapporto tra risultato atteso e spesa. Cambia una condizione, perché dal 1° gennaio 2027 l'elenco delle prestazioni monitorate si allarga e il dato non sarà più confrontabile con il 2026. I fondi per le prestazioni aggiuntive valgono per il solo 2027 e non la sostituiscono.",
+   "condizione": "Mantenere la ZERO; fissare l'anno base sul 2026 con le 36 prestazioni oggi monitorate e giudicare i progressi a elenco costante; obiettivi per classe e per Regione (M021), letti con quota di classe P e rinuncia; bisogni non soddisfatti valutati su medie di più anni; esaminare la ESSENZIALE solo dopo dodici mesi di dati con le nuove regole."
+  },
+  {
+   "proposta": "06-C2",
+   "giudizio": "condizionato",
+   "motivo": "Giudizio confermato sulla PILOTA: agisce sul vincolo reale, il personale, ed è a termine. L'indennità nazionale di pronto soccorso, ora in Gazzetta (comma 347), parte un anno prima e ne complica la misura.",
+   "condizione": "Rispetto del mandato M160: dato sul personale al 31 dicembre 2026 conservato o ricostruibile, indennità scritta come differenza per chi lavora in pronto soccorso e analisi separata di quei reparti, calcolo dell'effetto firmato da un valutatore indipendente o da Agenas, data di fine, copertura certificata. Se l'effetto non è rilevabile il pilota non parte."
+  },
+  {
+   "proposta": "06-C3",
+   "giudizio": "condizionato",
+   "motivo": "Giudizio confermato: il rinvio al 31 marzo 2027 è corretto. La legge di bilancio non nomina le Case della Comunità, quindi il bisogno di gestione resta aperto, ma mancano ancora i dati per sapere quanto costa davvero.",
+   "condizione": "Fondi legati alle ore effettive di medici e infermieri per sede (M107) e non ai servizi dichiarati; costo al netto di quanto già finanziato; assistenza domiciliare misurata in ore per residente over 65; correzione della scheda entro il 15 gennaio (M160); se al 31 marzo le ore mancano, decisione tra pilota nelle Regioni con dati e rinuncia."
+  },
+  {
+   "proposta": "06-C6",
+   "giudizio": "condizionato",
+   "motivo": "Favorevole all'impianto della ZERO. La legge pubblicata alza dello 0,2% il tetto degli acquisti diretti dal 2028 e riduce il ripiano delle aziende fino a 160 milioni l'anno, compensati da un fondo statale dal 2028 (commi 389-394).",
+   "condizione": "Testo riscritto come modifica di questi commi; copertura RA05 pari a zero nel 2027 e, dal 2028, solo per la cifra certificata dalla Ragioneria; nessuna riduzione della prevenzione per compensare gli sforamenti."
+  },
+  {
+   "proposta": "06-C8",
+   "giudizio": "favorevole",
+   "motivo": "Giudizio confermato sulla variante PILOTA (0,02 mld, non adottata): ha distretti di controllo e affronta il difetto documentato dell'assistenza domiciliare, le poche ore per caso. Che resti fuori è una scelta di bilancio, non un rilievo tecnico."
+  },
+  {
+   "proposta": "06-C12",
+   "giudizio": "favorevole",
+   "motivo": "Giudizio confermato sulla PILOTA (0,015 mld, stima GovernAI): esiti pubblici per ospedale e soglie per pancreas e retto hanno le prove più solide dell'area e un costo minimo. Distanza e accesso delle persone anziane e delle aree interne vanno monitorati dal primo anno; la chirurgia del seno è la prima estensione da esaminare."
+  },
+  {
+   "proposta": "06-C13",
+   "giudizio": "condizionato",
+   "motivo": "La ZERO resta corretta finché non si conosce la capacità dei centri di secondo livello: nel 2026 solo il 69,3% delle colonscopie prenotate rispetta i tempi. La norma sugli screening è confermata, ma paga solo l'informatica. La ESSENZIALE resta la candidata più solida dell'area per screening e vaccini.",
+   "condizione": "Scheda che richiama i commi 372-375 senza duplicarne la spesa; tempo tra test positivo ed esame tra gli indicatori del decreto atteso entro 90 giorni; riesame della ESSENZIALE dopo il mandato M020 (28/2/2027), con inviti estesi solo dove i tempi della colonscopia sono adeguati; decisione sull'antinfluenzale entro il 30 aprile 2027; colloquio di prevenzione escluso, salvo sperimentazione valutata, perché le prove sono deboli."
+  }
+ ],
+ "previsioni_contesto": [
+  {"indicatore": "inflazione", "condizione": ">", "soglia": 4.5, "periodo": "2027-01", "probabilita": 0.72},
+  {"indicatore": "disoccupazione", "condizione": ">", "soglia": 6.2, "periodo": "2026-12", "probabilita": 0.77},
+  {"indicatore": "interessi", "condizione": ">", "soglia": 3.8, "periodo": "2026", "probabilita": 0.78}
+ ]
+}

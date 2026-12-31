@@ -1,0 +1,215 @@
+{
+ "esperto": "finanza_pubblica",
+ "sintesi": "Risposta alla domanda: confermo l'ordine di precedenza del 23 dicembre (non perdere i servizi già pagati, poi le regole a costo nullo che creano l'indicatore, poi i piloti a termine) e nessuna variante può salire, perché le coperture certificate per il programma restano zero. Il fatto nuovo è che la legge di bilancio 2027 è in Gazzetta (legge 30 dicembre 2026, n. 242): non c'è esercizio provvisorio e le verifiche che aspettavano il testo si possono fare da oggi. Per i cinque servizi la legge dice quattro cose: le somme aggiuntive per le liste d'attesa valgono solo per il 2027 e stanno dentro il Fondo sanitario; la legge non nomina l'Ufficio per il processo, quindi non ho trovato la proroga dei 1.350 contratti; il trasporto locale riceve 105 milioni in più, ma il decreto che permette di pagare il finanziamento ordinario non compare nei sommari che ho letto; lo sconto sugli affitti è confermato, quindi la parte fiscale di 04-P2 vale zero. Il motivo del riesame non tocca i conti e gli indicatori del cruscotto sono quelli del 23 dicembre. Sul confronto europeo porto un primo dato: per i tribunali l'Italia spende per abitante quanto la media UE, per la sanità meno. Quale servizio venga prima a parità di risultato resta una scelta di valori del Consiglio.",
+ "pareri": [
+  {
+   "tema": "La legge di bilancio 2027 è pubblicata: che cosa si può chiudere oggi",
+   "parere": "Il 23 dicembre il voto del Senato mancava; ora la legge è la n. 242 del 30 dicembre 2026. Ho letto in Gazzetta i commi che toccano i servizi della domanda, non l'intero testo. (1) Confermati: inversione contabile IVA fino al 2030 (comma 135), quindi il testo di riserva non serve, salvo sorprese nel decreto di fine anno; cedolare al 5% sui nuovi contratti a canone concordato del 2027 e all'1% se chi affitta ha meno di 36 anni (comma 23); indennità di pronto soccorso per 380 milioni l'anno (comma 347); prestazioni aggiuntive per 300 milioni nel solo 2027 (comma 345); trasporto locale +105 milioni nel 2027 e +94 nel 2028 e nel 2029 (comma 768). (2) Coperture: i tagli alla spesa corrente dei ministeri sono piccoli, 234 milioni nel 2027 e 265 dal 2029, e lo Stato li ha già usati. Ogni taglio del nostro menu va calcolato sugli stanziamenti che restano, per non contare due volte lo stesso euro. (3) Scuola: nel testo non compare la riduzione di 4.925 posti docenti e 2.049 ATA prevista a ottobre, quindi quel risparmio non può coprire 05-C11 e 05-C12. (4) Cassa: nel 2027 lo Stato può ricorrere al mercato fino a 443,5 miliardi in termini di competenza, in un anno di tassi alti. La pubblicazione toglie un'incertezza, non crea spazio: nessuna di queste norme libera un euro per il programma.",
+   "evidenze": [
+    {
+     "fonte": "Gazzetta Ufficiale, Serie generale n. 302 del 30/12/2026, Suppl. ord. n. 48/L, legge 30 dicembre 2026, n. 242, letta in parte il 31/12/2026",
+     "dato": "Art. 1, commi 23, 135, 345, 347 e 768, con gli importi e le date indicati nel parere"
+    },
+    {
+     "fonte": "Legge 242/2026, comma 862 e Allegato 11 (riduzioni della spesa corrente dei ministeri)",
+     "dato": "Totale 234,1 milioni nel 2027, 241,5 nel 2028, 264,8 dal 2029. Giustizia 8,2, 10,4 e 11,6; Salute 12,0, 17,6 e 15,0; Istruzione 6,5, 8,3 e 25,8; Infrastrutture 29,6, 30,2 e 35,8"
+    },
+    {
+     "fonte": "Legge 242/2026, Allegato 1",
+     "dato": "Competenza 2027: saldo netto da finanziare fino a 150,9 mld, ricorso al mercato fino a 443,5 mld. Il saldo scende a 106,4 mld nel 2028"
+    },
+    {
+     "fonte": "Servizi Studi di Senato e Camera, dossier A.S. 2132, Sintesi del contenuto, 23/12/2026, e ricerca mia per parole nella legge 242/2026",
+     "dato": "Il dossier indica come soppressa la riduzione di 4.925 posti docenti e 2.049 ATA; nel testo pubblicato le due cifre non compaiono"
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Ho letto solo alcuni commi e allegati, non la relazione tecnica né la nota di variazioni. Il decreto di fine anno sui termini, approvato dal Consiglio dei ministri il 22 dicembre secondo la stampa, non è nel sommario della Gazzetta n. 302; non ho visto la Gazzetta del 31 dicembre. La certezza alta riguarda il contenuto dei commi citati, non i loro effetti."
+  },
+  {
+   "tema": "Quante risorse ci sono: circa 9,8 mld decisi, zero certificati",
+   "parere": "Aggiorno e correggo i numeri del 23 dicembre. Le 86 misure in vigore valgono 9,82 mld a regime (erano 9,90): è cambiata solo 05-C6, scesa alla variante senza costi, e non è un risparmio perché non era coperta. Correggo due mie frasi di allora, come ha già fatto il Consiglio. I 5,93 mld sul fondo delle riallocazioni e i 2,00 mld sui fondi di coesione sono la spesa del programma calcolato dal motore, non delle misure in vigore. Queste chiedono circa 2,50 mld alle riallocazioni, contro una capienza stimata di 3,42, e 1,08 mld ai fondi di coesione, contro 2,00. Resta invece scoperto il riordino dei bonus: 1,19 mld richiesti contro 0,31, e il problema riguarda soprattutto nidi e congedo (02-C2). Nessuna di queste capienze è verificata. Il quadro europeo non lascia margine: al netto della clausola per la difesa, la spesa netta programmata cresce quanto il tetto in ognuno dei tre anni, quindi ogni euro nuovo richiede nello stesso anno un'entrata decisa per legge o un taglio effettivo. Le strade tecniche sono tre: sostituzione di pari importo nello stesso atto, spesa a termine su fondi europei con capienza dimostrata, regole a costo nullo. La prima data in cui i numeri possono cambiare resta il 31 gennaio 2027.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, contesto.json di questa seduta confrontato con quello del 23 dicembre (somma e confronto miei)",
+     "dato": "86 misure per 9,82 mld a regime; unica differenza 05-C6, da ESSENZIALE a ZERO; nessun indicatore del cruscotto cambiato"
+    },
+    {
+     "fonte": "Ordine del giorno di questa seduta, sezioni 2 e 3 (programma del motore)",
+     "dato": "Spesa 16,63 mld; risorse generali 13,94 contro 13,94; RIALLOCAZIONE 5,93 contro 3,42; RIORDINO_BONUS 1,09 contro 0,31; COESIONE_2127 2,00 contro 2,00"
+    },
+    {
+     "fonte": "GovernAI, verbali delle sedute 2026-12-27 sui conti e sulla prima seduta",
+     "dato": "Misure in vigore: circa 2,50 mld su RIALLOCAZIONE, 1,19 su RIORDINO_BONUS, 1,08 sui fondi di coesione; «capienza verificata zero»"
+    },
+    {
+     "fonte": "GovernAI, dati/serie/00b_spesa_netta_percorso.csv (MEF, DPB 2027; Consiglio UE)",
+     "dato": "Tetti di crescita della spesa netta 1,9% (2027), 1,7% (2028), 1,5% (2029), uguali al programmato al netto della clausola"
+    },
+    {
+     "fonte": "GovernAI, integrita/catena.jsonl, eventi dal 23 al 30 dicembre 2026",
+     "dato": "Un solo file di regole cambiato, sistema/config.yaml, il 26 dicembre"
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "La certezza alta riguarda l'assenza di certificazioni, non gli importi: i costi sono stime delle schede, non validate dalla Ragioneria, e i prelievi per fondo delle misure in vigore li riprendo dai verbali senza ricalcolarli. Mancano la riconciliazione con i 7,37 mld del Piano strutturale (M011), il profilo annuale (M012) e la tabella dei fondi europei riprogrammabili (M152)."
+  },
+  {
+   "tema": "Trasporto locale e giustizia: le due scadenze di gennaio alla luce della legge",
+   "parere": "Trasporto locale. Le tabelle della legge arrivano al livello delle azioni e non mostrano il capitolo 2859. Il programma 3.7, che secondo il ministro contiene quel capitolo, ha per il 2027 8.736 milioni alla voce «Interventi di settore a favore delle Regioni»: la cifra è compatibile con i 5.827,6 milioni attesi, ma non prova che ci siano. La prova sarà nel decreto che divide il bilancio in capitoli. Manca il titolo per pagare: nel sommario della Gazzetta del 30 dicembre non c'è il decreto sull'aliquota. Il testo di riserva del 4 gennaio resta quindi necessario. Se le somme sono iscritte non chiede risorse nuove; se non lo sono, servono circa 438 milioni al mese. I 105 milioni del comma 768 sono un'aggiunta, non la continuità. Giustizia. La legge autorizza 1.250 funzionari da graduatorie esistenti, non prima del 1° febbraio, e non nomina l'Ufficio per il processo. Senza una norma nel decreto di fine anno i 1.350 contratti finiscono il 31 gennaio. La legge dà però un riferimento di costo che mancava: 75,4 milioni l'anno a regime per 1.250 funzionari e 390 passaggi al tempo pieno, cioè al massimo circa 60 mila euro per funzionario. È una cifra intermedia tra i 50 e i 71 mila euro che il Consiglio deve riconciliare: a quel costo 4.500 addetti valgono circa 0,27 mld e non 0,32, e 60 milioni ne pagano circa 1.000. I 75,4 milioni sono già destinati ai nuovi funzionari e non coprono la proroga.",
+   "evidenze": [
+    {
+     "fonte": "Legge 242/2026, Bilancio per azioni 2027-2029, programmi 3.7 e 13.6",
+     "dato": "Interventi di settore a favore delle Regioni: 8.736,5 milioni nel 2027, 8.911,8 nel 2028, 8.873,9 nel 2029. Concorso dello Stato al trasporto pubblico locale (13.6): 696,8, 689,4 e 684,9 milioni"
+    },
+    {
+     "fonte": "Ordine del giorno, mandato M146, e verbale 2026-12-27 sui conti",
+     "dato": "Capitolo 2859 nel testo di ottobre: 5.827,6 milioni, di cui 5.259,6 per il trasporto locale, circa 438 al mese; decreto sull'aliquota dovuto entro il 31/12/2026"
+    },
+    {
+     "fonte": "Gazzetta Ufficiale, Serie generale n. 302 del 30/12/2026, sommario",
+     "dato": "Nessun decreto sulla compartecipazione delle Regioni all'IRPEF e nessuna norma di continuità per il trasporto locale"
+    },
+    {
+     "fonte": "Legge 242/2026, commi 419 e 420 (divisioni mie)",
+     "dato": "1.250 funzionari e 390 passaggi al tempo pieno; 58,5 milioni nel 2027 e 75,4 l'anno dal 2028. 75,4 milioni diviso 1.250 = circa 60.300 euro, limite superiore perché comprende i 390 passaggi"
+    },
+    {
+     "fonte": "Legge 242/2026, ricerca mia per parole sul testo estratto",
+     "dato": "L'espressione «Ufficio per il processo» non compare"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho verificato le Gazzette del 31 dicembre, né se una proroga dei contratti sia nel decreto di fine anno. Una ricerca per parole può non trovare una norma scritta con altri termini. Il costo per funzionario è una mia divisione: non conosco le ipotesi della relazione tecnica su livello, accessori e rinnovo contrattuale, e un addetto può costare diversamente. Non è noto l'importo certificato del Fondo unico giustizia per il 2027-2029."
+  },
+  {
+   "tema": "Quanto si spende e chi fa meglio: un primo confronto per funzione",
+   "parere": "Al quarto quesito (quale Paese fa meglio con la stessa spesa) il Consiglio non ha ancora una risposta. I dati Eurostat 2024 permettono un primo passo, solo sulla spesa. Giustizia: l'Italia spende per i tribunali circa 132 euro per abitante, come la media UE (131), più di Francia (121) e Spagna (111). Il ritardo italiano non si spiega quindi con una spesa totale più bassa: contano composizione, arretrato e organizzazione. Questo sostiene misure come i tempi garantiti per tribunale (07-C9), senza dimostrarne l'effetto. Sanità: l'Italia è al 6,6% del PIL contro il 7,3% della UE; Spagna (6,5%) e Portogallo (6,8%) spendono una quota simile, quindi sono i confronti giusti per l'assistenza sul territorio. Istruzione: 4,0% contro 4,7%, con infanzia e primaria all'1,4% contro l'1,6%. Trasporti: 2,4% contro 2,5%, ma la voce comprende strade e ferrovie e non dice nulla sui pendolari. Per i servizi digitali non esiste una funzione di spesa separata. Resta il metodo già adottato: accanto a ogni risultato si pubblica il costo per unità, in euro correnti e a prezzi costanti. Con prezzi attesi al 2,8% nel 2027 e un tetto di spesa all'1,9%, un servizio che cresce quanto il tetto perde quasi un punto in termini reali; uno fermo in euro ne perde quasi tre. Il 23 dicembre avevo attribuito la perdita di quasi un punto al servizio fermo in euro: era sbagliato.",
+   "evidenze": [
+    {
+     "fonte": "Eurostat, gov_10a_exp (spesa delle amministrazioni pubbliche per funzione, 2024, aggiornamento 21/10/2026) e demo_gind (popolazione media 2024); divisioni mie",
+     "dato": "Tribunali (GF0303): Italia 7.762 milioni, 132 euro per abitante; UE 131; Francia 121; Spagna 111; Portogallo 74; Germania 194"
+    },
+    {
+     "fonte": "Eurostat, gov_10a_exp, 2024, % del PIL",
+     "dato": "Sanità: Italia 6,6, UE 7,3, Spagna 6,5, Portogallo 6,8, Francia 8,9, Germania 7,6. Istruzione: Italia 4,0, UE 4,7. Infanzia e primaria: 1,4 contro 1,6. Trasporti: 2,4 contro 2,5"
+    },
+    {
+     "fonte": "GovernAI, verbale 2026-12-23 di questa domanda",
+     "dato": "Durata dei processi nei tre gradi: 1.789 giorni nel 2025 contro 2.512 nel 2019. Antinfluenzale over 65: 52,5% in Italia, 67,5% in Portogallo"
+    },
+    {
+     "fonte": "Ordine del giorno, mandati M112 e M032",
+     "dato": "Prezzi 2027 nello scenario centrale +2,8% (ISTAT); confronto europeo completo atteso il 30/4/2027"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Sono dati di spesa, non di efficienza: non tengono conto di prezzi, età della popolazione, numero di cause o spesa privata. Le classificazioni nazionali possono differire, per esempio sull'assistenza legale e sui servizi amministrativi dei tribunali. Il 2024 comprende ancora spesa del PNRR. Non ho affiancato indicatori europei di durata dei processi (CEPEJ). In letteratura il legame tra spesa e risultato è debole e dipende molto da come si spende. Se i prezzi salissero più del 2,8% la perdita reale sarebbe maggiore."
+  },
+  {
+   "tema": "Spread, tassi e debito: nessun motivo per anticipare spesa permanente",
+   "parere": "I dati ufficiali sono fermi: spread a 120,4 punti e rendimento al 4,497% nella media di novembre, debito al 139,9% del PIL nel secondo trimestre (provvisorio). Le quotazioni di mercato di fine dicembre sono risalite: spread a 106,5 punti il 23, 105,7 il 28 e 107,7 il 29, con il BTP decennale intorno al 4,3%. La regola del Consiglio (media ufficiale sotto 100 punti per due mesi di fila, più copertura certificata) non è soddisfatta e non può esserlo prima di febbraio 2027. Questo conta per i servizi della domanda, perché quasi tutti richiedono personale permanente: educatori, infermieri, addetti ai tribunali. Due avvertenze di lettura. Il debito del terzo trimestre sarà probabilmente un po' sotto 139,9% per stagionalità: non sarà un'inversione, perché nel quadro del Governo il rapporto sale ancora nel 2027. Per gli interessi conta il livello dei tassi più dello spread. Conviene quindi decidere le salite di variante solo dopo le certificazioni del 28 febbraio e insieme al margine prudenziale sugli interessi (M056).",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, contesto.json di questa seduta (serie Eurostat)",
+     "dato": "Spread 120,4 punti a novembre 2026 (+40,2 sull'anno); rendimento 4,497%; debito 139,9% del PIL nel 2026-Q2 (+1,3 sul trimestre, +2,3 sull'anno); interessi 3,8% del PIL nel 2025"
+    },
+    {
+     "fonte": "Teleborsa, 23, 28 e 29 dicembre 2026; SoldiOnline e QuiFinanza, 28 e 29 dicembre 2026 (stampa)",
+     "dato": "Spread in chiusura 106,54, 105,65 e 107,7 punti; BTP decennale 4,31% il 28 e 4,35% in apertura il 29"
+    },
+    {
+     "fonte": "MEF, DPB 2027 (dati/serie/00b_quadro_programmatico.csv)",
+     "dato": "Debito 138,1% del PIL nel 2026, 138,5% nel 2027, 137,9% nel 2028; deficit 2,9% nel 2026 e 3,4% nel 2027"
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "La media ufficiale di dicembre non è uscita e può differire dalle quotazioni di stampa. Non è chiarito se il titolo di riferimento della serie sia cambiato in autunno (M101, 10 gennaio 2027). L'effetto dei tassi sugli interessi del 2027 non è quantificato da una fonte che ho letto. Pochi giorni di quotazioni non fanno una tendenza."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "07-C1",
+   "giudizio": "condizionato",
+   "motivo": "Confermo la ESSENZIALE come limite massimo, con il bando fermo. Serve a non perdere un risultato già pagato, ma la legge 242/2026 non nomina l'Ufficio per il processo e i 75,4 milioni del comma 420 pagano altri 1.250 funzionari. La sola fonte individuata, circa 60 milioni l'anno, non è certificata.",
+   "condizione": "Proroga solo con copertura propria per capitolo e fine in legge non oltre il 31/12/2027; costo per addetto riconciliato con quello che si ricava dal comma 420 (al massimo circa 60 mila euro); bando dimensionato sulla sola copertura certificata; i minori indennizzi per i processi lunghi non si contano come copertura."
+  },
+  {
+   "proposta": "02-C2",
+   "giudizio": "condizionato",
+   "motivo": "È la misura più grande in vigore (2,0 mld a regime) e pesa sul fondo più scoperto: 1,19 mld richiesti contro 0,31. La quota aggiuntiva spendibile resta zero. Novità dalla legge: il comma 799 ripartisce entro il 31 gennaio 2027 le somme per i nidi eventualmente eccedenti l'obiettivo del 33%, anche a favore di Comuni che lo hanno superato. Quella ripartizione può togliere una fonte ai Comuni sotto soglia. Il comma 267 allunga il congedo dei genitori: la stima del congedo (1,2 mld) va rifatta.",
+   "condizione": "Nel 2027 solo posti già finanziati per legge; prima del 31 gennaio verificare quanto vale l'eccedenza del comma 799; posti aggiuntivi e poi congedo solo dopo gli allegati del mandato M157, con limite di spesa annuo; dopo il 28 febbraio la misura scende alla variante che la copertura certificata paga."
+  },
+  {
+   "proposta": "06-C1",
+   "giudizio": "favorevole",
+   "motivo": "Confermo la ZERO: non costa e crea il dato per stimare una garanzia. I 300 milioni del comma 345 valgono solo per il 2027 e sono dentro il Fondo sanitario: non sono risorse aggiuntive e non coprono un diritto permanente. Resto contrario, per la sola finanziabilità, a salire alla ESSENZIALE (0,5 mld).",
+   "condizione": ""
+  },
+  {
+   "proposta": "06-C2",
+   "giudizio": "condizionato",
+   "motivo": "Confermo il PILOTA, senza spesa nel 2027. L'indennità nazionale di pronto soccorso è ora legge: 266 milioni l'anno per il comparto, finanziati dall'aumento del Fondo sanitario. Il pilota va quindi calcolato come differenza, per non pagare due volte.",
+   "condizione": "Copertura certificata prima di ogni impegno; indennità non consolidabile e con data di fine in legge; borse coperte a parte oltre la fine del pilota; il pilota non parte se l'effetto non è misurabile (M160)."
+  },
+  {
+   "proposta": "06-C3",
+   "giudizio": "condizionato",
+   "motivo": "Confermo il rinvio al 31 marzo 2027. Sono 0,8 mld permanenti senza copertura certificata e non si sa quanta parte del personale sia già pagata dal Fondo sanitario, che la legge aumenta di 2.355 milioni nel 2027 anche per altre finalità già indicate.",
+   "condizione": "Rientro solo con le ore di personale per sede e il costo al netto di quanto già finanziato (M107); variante minima, in sostituzione di spesa esistente nello stesso atto."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Confermo il rinvio. I 105 milioni del 2027 e i 94 l'anno successivi sono finanziamento ordinario con un proprio decreto di riparto: non coprono il pilota (0,62 mld a regime). Per i pendolari viene prima la continuità dei 5.259,6 milioni ordinari.",
+   "condizione": "Rientro solo con le tre prove del mandato M117 e dopo la verifica del mandato M146; spesa a termine con limite annuo in legge."
+  },
+  {
+   "proposta": "04-P2",
+   "giudizio": "condizionato",
+   "motivo": "Il comma 23 è in Gazzetta e lo sconto vale senza passare da un'agenzia. La condizione posta dal Consiglio si è avverata: la parte fiscale del pilota (0,04 mld) vale zero e il massimo a regime scende da 0,14 a circa 0,10 mld. Salire alla ESSENZIALE non ha copertura.",
+   "condizione": "Scheda e limite di spesa corretti a circa 0,10 mld; fondi di coesione solo per il recupero degli alloggi e solo con capienza dimostrata (M152); canoni e garanzie su risorse nazionali certificate."
+  },
+  {
+   "proposta": "05-C4",
+   "giudizio": "condizionato",
+   "motivo": "Confermo la ESSENZIALE come tetto. Nella legge il programma «Diritto allo studio» ha 838,9 milioni nel 2027, ma scende a 707,5 nel 2028 e a 673,3 nel 2029. Il calo viene quasi tutto dagli alloggi; la voce che comprende le borse è quasi ferma in euro (611,7, 603,7 e 601,7) e quindi perde valore reale.",
+   "condizione": "Fabbisogno delle borse calcolato al netto di questi stanziamenti, anno per anno fino al 2029 (M066); borse a copertura piena nello stesso atto; istituti tecnologici e residenze entro un limite massimo di spesa."
+  },
+  {
+   "proposta": "05-C11",
+   "giudizio": "condizionato",
+   "motivo": "Confermo il PILOTA (0,05 mld) solo per la parte coperta. Il risparmio dal calo degli alunni, su cui poggiava, non è nella legge pubblicata: oggi la copertura è assente, non solo da verificare.",
+   "condizione": "Una riduzione di spesa discrezionale di pari importo nell'area scuola, indicata per capitolo e al netto dei tagli dell'Allegato 11, entro il 28 febbraio 2027 (M022). Gli obblighi già vigenti verso gli alunni con disabilità non dipendono dal pilota."
+  },
+  {
+   "proposta": "09-C4",
+   "giudizio": "favorevole",
+   "motivo": "Confermo la ZERO. Il fabbisogno non è noto e nessuna riduzione informatica è certificata. Da domani i canoni passano ai bilanci degli enti: il costo non sparisce, si sposta, e va misurato con il censimento prima di riesaminare una variante con spesa.",
+   "condizione": ""
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.88
+  },
+  {
+   "indicatore": "rendimento_btp",
+   "condizione": "<",
+   "soglia": 4.4,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "debito_trimestrale",
+   "condizione": "<",
+   "soglia": 139.9,
+   "periodo": "2026-Q3",
+   "probabilita": 0.92
+  }
+ ]
+}

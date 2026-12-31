@@ -1,0 +1,204 @@
+{
+ "esperto": "costituzionalista",
+ "sintesi": "Risposta alla domanda: l'ordine non cambia. Prima i livelli essenziali già in legge e i diritti incomprimibili (tempi massimi di cura, nidi al 33%, sostegno agli alunni con disabilità), poi la gara sul «risultato per euro» per il resto. Il motivo del riesame non tocca il diritto: è cambiata una riga di configurazione sulle gare ferroviarie. Il fatto nuovo è un altro: la legge di bilancio 2027 è in Gazzetta dal 30 dicembre (L. 242/2026) e ne ho letto i commi che toccano i cinque servizi. Tre conseguenze: non c'è esercizio provvisorio; nel testo non ho trovato né la proroga dei 1.350 contratti dell'Ufficio per il processo né una norma di continuità per il trasporto locale; i commi 848-860 fissano un procedimento per i livelli essenziali che le nostre schede devono seguire. Ho letto anche le sentenze 114/2025, 182/2026 e 273/2013 nei punti che servono, e su due di esse correggo i miei pareri precedenti. Non rilevo illegittimità probabili nelle varianti in vigore. Il confronto con gli altri Paesi europei non è materia mia.",
+ "pareri": [
+  {
+   "tema": "Motivo del riesame e fatto nuovo: la legge di bilancio è pubblicata",
+   "parere": "(1) Il motivo. Dopo la registrazione della seduta precedente (26 dicembre) la catena di integrità segnala un solo cambio di regole, in sistema/config.yaml: lo scarico quotidiano delle gare ferroviarie. Carta, regolamento, ruoli, motore e parametri costituzionali non risultano toccati, e gli indicatori sono identici. Tra le decisioni in vigore è cambiata solo 05-C6, scesa a ZERO. Da solo il motivo non giustifica il cambio di alcuna variante. (2) Il fatto nuovo. La L. 242/2026 è in Gazzetta ed entra in vigore il 1° gennaio 2027. L'esercizio provvisorio (art. 81, quinto comma) non serve più. Le decisioni che il Consiglio aveva legato al «riscontro in Gazzetta» si possono ora sciogliere, comma per comma. Ho riscontrato il 135 (inversione contabile IVA fino al 2030), il 221 (ogni allargamento della pensione anticipata richiede una nuova legge), il 267 (congedo parentale, senza quota riservata al padre nella parte letta), il 347 (indennità di pronto soccorso), i 372-375 (screening), i 419-420 (giustizia), i 766 e 768 (trasporto locale), il 775 e l'inizio del 777 (vincoli e vecchi condoni). (3) Un limite pratico. Il mandato M146 chiede di trovare nella legge il capitolo 2859. Nel testo estratto quel numero non c'è: la legge si vota per missioni e programmi, mentre i capitoli stanno di regola nel decreto del Ministero dell'economia che li ripartisce. La verifica va quindi spostata su quel decreto. (4) Il decreto-legge di fine anno, approvato dal Consiglio dei ministri il 22 dicembre secondo la stampa, non è nella Gazzetta del 30 dicembre. Quella del 31 era ancora in caricamento stamattina: chi chiude la seduta la ricontrolli.",
+   "evidenze": [
+    {
+     "fonte": "GovernAI, integrita/catena.jsonl, anelli 281-296 (letti il 31/12/2026)",
+     "dato": "Seduta precedente registrata all'anello 281 (26/12). Campo «regole_cambiate» pieno solo nell'anello 283 (26/12): sistema/config.yaml."
+    },
+    {
+     "fonte": "contesto.json delle due sedute (23 e 28 dicembre)",
+     "dato": "Indicatori identici; decisioni in vigore: unica differenza 05-C6, da ESSENZIALE a ZERO."
+    },
+    {
+     "fonte": "Gazzetta Ufficiale, sommario della Serie generale n. 302 del 30/12/2026 (letto il 31/12/2026)",
+     "dato": "L. 30 dicembre 2026, n. 242, codice 26G00262, S.O. n. 48. Nel sommario nessun decreto-legge sui termini e nessun DPCM sulla compartecipazione."
+    },
+    {
+     "fonte": "Legge 30 dicembre 2026, n. 242 (bilancio 2027-2029), GU n. 302 del 30/12/2026, S.O. n. 48/L (testo letto in parte il 31/12/2026)",
+     "dato": "Art. 21: in vigore dal 1° gennaio 2027, salvo i commi 337, 845 e 883. Comma 135: «31 dicembre 2026» sostituito da «31 dicembre 2030». Comma 347: 380 milioni annui, di cui 266 per il comparto e 114 per i medici."
+    },
+    {
+     "fonte": "Gazzetta Ufficiale, pagina della Serie generale n. 303 del 31/12/2026 (ore 9.40 circa)",
+     "dato": "«Gazzetta in fase di caricamento»: sommario non disponibile."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Della legge ho letto i commi citati, non tutto l'articolato, né la relazione tecnica né le tabelle per missione. Le ricerche di parole sono state fatte sul testo estratto dal PDF: una norma scritta con altre parole può essermi sfuggita. Il testo del decreto di fine anno non lo conosco."
+  },
+  {
+   "tema": "Livelli essenziali: il nuovo procedimento dei commi 848-860 e che cosa insegna la sentenza 182/2026",
+   "parere": "È il punto più importante per la domanda, perché riguarda nidi, sostegno, sanità e trasporto insieme. (1) Che cosa cambia. Dal 2027 chi definisce un livello essenziale deve partire dalle ipotesi della Commissione tecnica per i fabbisogni standard: prestazioni, indicatori, soglie, costi, dati disponibili (commi 848-849). Poi ci sono monitoraggio, cronoprogramma se il livello non è raggiunto, diffida e, in ultima istanza, poteri sostitutivi con l'art. 8 della L. 131/2003 (commi 853-859). È la sequenza «supporto, poi sostituzione» che chiedevo per 02-C2 e 06-C1. Le nostre schede la richiamano e non ne creano una parallela: questo riduce costi e contenzioso. (2) Un dubbio serio sulla legge, non sul programma. Il comma 854 affida a un decreto ministeriale le modalità di trasmissione dei dati, con il solo parere della Commissione tecnica e senza intesa. La sentenza 182/2026 ha annullato una norma vicina, perché i criteri sui dati del registro per l'assistenza agli alunni con disabilità erano fissati senza intesa in Conferenza unificata. A difesa del comma 854: riguarda il monitoraggio e non la definizione del livello, e il coordinamento informativo è competenza dello Stato (art. 117, secondo comma, lett. r). Il caso non è identico, quindi non parlo di illegittimità probabile. (3) Conseguenza per noi. Avevo scritto che gli obblighi di dati verso Regioni e Comuni si fondano sulla lettera r). Resta vero per contenuto, formato e tempi; ma se quei dati servono a costruire un livello essenziale o un riparto, serve l'intesa. Vale per 04-P12, 05-C11 e 09-C6. (4) Sul finanziamento, la stessa sentenza è meno rigida di quanto si creda: Regioni e Comuni possono concorrere a pagare un livello essenziale, purché funzioni e risorse corrispondano; la formula «nei limiti delle risorse disponibili» regge solo se il livello finale coincide almeno in tendenza con il bisogno valutato. Un livello essenziale fissato solo in base al fondo resta quindi esposto.",
+   "evidenze": [
+    {
+     "fonte": "Legge 30 dicembre 2026, n. 242 (bilancio 2027-2029), GU n. 302 del 30/12/2026, S.O. n. 48/L (testo letto in parte il 31/12/2026)",
+     "dato": "Comma 854: modalità di trasmissione e condivisione dei dati «definite con decreto del Ministro competente per materia», di concerto con l'Economia, «previo parere della Commissione tecnica per i fabbisogni standard». Commi 856-859: cronoprogramma, diffida, poteri sostitutivi ex art. 120 e art. 8 L. 131/2003."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 182/2026, depositata il 3/11/2026 (dati aperti della Corte, archivio del progetto aggiornato al 28/12/2026; motivazione letta in parte il 31/12/2026)",
+     "dato": "Punti 27-28: illegittimi i commi 707 e 708, secondo periodo, della L. 199/2025 dove non prevedono la previa intesa in Conferenza unificata; il comma 708 riguarda i criteri tecnici e le modalità di uso dei dati del registro. Punti 23-24: non fondate le censure sul concorso degli enti territoriali al finanziamento."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 275/2016, 169/2017 e 62/2020 (registro verificato costituzione/giurisprudenza_verificata.json)",
+     "dato": "Garanzia della spesa per i diritti incomprimibili e per i livelli essenziali di assistenza; leale collaborazione nella loro attuazione."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non so se le Regioni impugneranno il comma 854: hanno sessanta giorni dalla pubblicazione (art. 127). Della sentenza 182/2026 ho letto il dispositivo e i punti citati, non tutta la motivazione. Non è chiaro se il nuovo procedimento si applichi anche ai livelli già fissati, come il 33% dei nidi, oltre che al loro aggiornamento."
+  },
+  {
+   "tema": "Trasporto dei pendolari: la risorsa c'è in legge, manca l'atto che la distribuisce",
+   "parere": "Ho letto l'art. 33 del d.lgs. 147/2026, che nei pareri precedenti mi mancava. (1) Che cosa dice. Dal 2027 il Fondo per il trasporto locale è soppresso e sostituito da una quota dell'IRPEF, fissata con DPCM da adottare entro oggi, d'intesa con la Conferenza unificata. La stessa norma istituisce al Ministero dell'economia un fondo per le Regioni con dotazione corrispondente e dice che le quote sono assegnate «prioritariamente» in misura pari ai trasferimenti soppressi. (2) Conseguenza. Correggo il mio parere del 23 dicembre: non manca la risorsa, manca il decreto. La lesione dell'art. 119, quarto comma, nascerebbe solo da un ritardo che blocca i pagamenti. La legge di bilancio non risolve il punto: il comma 766 riguarda solo le risorse aggiuntive, dal 2028; il comma 768 aggiunge 105 milioni nel 2027 con un altro decreto di riparto. (3) La norma di continuità. Se il DPCM non c'è, il testo del mandato M146 resta a rischio basso ed è più semplice da difendere: un dodicesimo al mese delle quote 2026 applica un criterio già scritto in legge, non ne crea uno nuovo. (4) L'intesa. Ho letto la sentenza 273/2013. Per una mera anticipazione di risorse, che applica criteri già concordati, la Corte chiede il coinvolgimento della Conferenza ma non l'intesa. Correggo quindi il mio parere del 30 dicembre: per i pagamenti mensili e per il conguaglio meccanico basta «sentita la Conferenza»; l'intesa serve se si cambia il riparto, ed è già prevista per il DPCM. Prudenza: quella sentenza giustificava il vincolo di destinazione con la mancata attuazione dell'art. 119, e dal 2027 quell'argomento si indebolisce. La destinazione ai contratti in essere deve quindi durare poco e cessare con il DPCM.",
+   "evidenze": [
+    {
+     "fonte": "D.lgs. 7 agosto 2026, n. 147, art. 33 (Normattiva, testo in vigore dal 12/8/2026, letto il 31/12/2026)",
+     "dato": "Nuovo art. 2 del d.lgs. 68/2011: DPCM «entro il 31 dicembre 2026», «d'intesa con la Conferenza unificata»; trasferimenti soppressi dal 2027: 5.259,6 milioni per il trasporto locale, 424, 110 e 34 per le altre voci; fondo con dotazione corrispondente; assegnazione «prioritariamente in misura pari alla quota dei trasferimenti statali soppressi»."
+    },
+    {
+     "fonte": "Legge 30 dicembre 2026, n. 242 (bilancio 2027-2029), GU n. 302 del 30/12/2026, S.O. n. 48/L (testo letto in parte il 31/12/2026)",
+     "dato": "Comma 766, lett. b): l'incremento passa da 50 a 150 milioni di euro, riparto delle risorse aggiuntive con DPCM entro il 30/9/2027. Comma 768: 105 milioni nel 2027 e 94 nel 2028 e nel 2029, con il decreto dell'art. 27, comma 2, del DL 50/2017."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenza 273/2013 (dati aperti della Corte, archivio del progetto aggiornato al 28/12/2026; motivazione letta in parte il 31/12/2026)",
+     "dato": "Punto 5.3: un procedimento «di mera anticipazione di risorse» richiede il coinvolgimento della Conferenza, «ma non già» l'intesa. Questioni sugli artt. 117 e 119 non fondate; l'intervento statale è legato alla perdurante inattuazione dell'art. 119."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 222/2005 e 370/2003 (registro verificato del progetto)",
+     "dato": "Riparto delle risorse per il trasporto locale con intesa; limiti ai fondi statali vincolati in materie regionali."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Non so se il DPCM sia stato adottato o abbia già l'intesa: può esistere senza essere pubblicato. Non ho verificato che le somme siano iscritte nelle tabelle della legge di bilancio. L'art. 33 non dice che cosa accade se il decreto tarda, almeno nella parte che ho letto. La sentenza 273/2013 riguardava il vecchio Fondo, non il nuovo sistema."
+  },
+  {
+   "tema": "Tempi della giustizia: nessuna proroga nella legge pubblicata, un mese alla scadenza dei contratti",
+   "parere": "La giustizia è competenza esclusiva dello Stato: non servono intese, servono legge e copertura. (1) Il fatto. Il comma 419 autorizza 1.250 funzionari a tempo indeterminato, dal 1° febbraio 2027, con lo scorrimento di graduatorie di concorsi pubblici vigenti. Nel testo non compare mai «ufficio per il processo» e non ho trovato una proroga dei 1.350 contratti che finiscono il 31 gennaio. Resta da leggere il decreto di fine anno. (2) Il diritto. Le nuove assunzioni sono in regola con l'art. 97, perché poggiano su un concorso già svolto; la spesa è scritta per anno. Chi ha il contratto in scadenza vi entra solo se è già in quelle graduatorie. (3) La decisione del 12 gennaio. Una proroga richiede una norma con forza di legge prima del 31 gennaio: i tempi bastano solo per un decreto-legge o per un emendamento a un decreto già in vigore, se omogeneo (art. 77). Restano le condizioni già accolte: data di fine non oltre il 31 dicembre 2027, limite dei 36 mesi, ragione oggettiva, copertura per capitolo che non conti due volte il Fondo unico giustizia, criterio scritto in legge per scegliere uffici e persone. L'argomento della necessità è ora più debole di un mese fa: lo Stato assume 1.250 persone dal giorno dopo. Il testo deve spiegare perché non bastano, distretto per distretto. (4) La scheda pubblica prevede ancora procedure «riservate» ai precari PNRR per 4.500 posti: scritta così è un dubbio serio (sent. 293/2009 e 37/2015). La decisione in vigore è diversa e corretta; va corretto il testo.",
+   "evidenze": [
+    {
+     "fonte": "Legge 30 dicembre 2026, n. 242 (bilancio 2027-2029), GU n. 302 del 30/12/2026, S.O. n. 48/L (testo letto in parte il 31/12/2026)",
+     "dato": "Comma 419: 1.250 unità nell'area dei funzionari, decorrenza non anteriore al 1/2/2027, scorrimento di graduatorie vigenti; 390 assistenti da tempo parziale a tempo pieno dal 1/12/2027. Comma 420: 58.548.655 euro nel 2027 e 75.371.450 dal 2028. Occorrenze di «ufficio per il processo»: zero."
+    },
+    {
+     "fonte": "Ordine del giorno, mandato M153; verbale della seduta chiusa il 30/12/2026, decisione 07-C1",
+     "dato": "Bando fermo; riferire il 2 gennaio; documento entro l'8 gennaio; decisione entro il 12 gennaio 2027. 1.350 contratti in scadenza il 31 gennaio."
+    },
+    {
+     "fonte": "programma/schede/07_giustizia.md, 07-C1, art. 2 (riletto il 31/12/2026)",
+     "dato": "«Procedure concorsuali riservate» per l'assunzione a tempo indeterminato, tra il personale assunto con risorse PNRR."
+    },
+    {
+     "fonte": "Corte costituzionale, sentenze 293/2009 e 37/2015 (registro verificato del progetto)",
+     "dato": "Il concorso pubblico è la regola; le deroghe sono eccezionali e motivate."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Il decreto di fine anno può contenere la proroga: i riassunti di stampa consultati citano norme sul personale della giustizia, non l'Ufficio per il processo. Non so quanti dei 1.350 siano nelle graduatorie né quali graduatorie saranno usate. La compatibilità con la direttiva 1999/70/CE è materia del giurista."
+  },
+  {
+   "tema": "Sanità territoriale e liste d'attesa: che cosa dice davvero la sentenza 114/2025",
+   "parere": "Ho letto la motivazione che il mandato M021 chiedeva di leggere e devo correggere il peso che le davo. (1) Il contenuto. La sentenza non riguarda le norme sui tempi di attesa. Riguarda la spesa per il personale sanitario: la Corte ha tolto ai ministeri il potere di approvare i piani di assunzione delle Regioni e di autorizzare un aumento di spesa dopo aver controllato le loro compensazioni. Ha invece salvato la metodologia nazionale sul fabbisogno di personale, decisa con intesa. (2) La lezione. Lo Stato può fissare principi, metodo e obiettivi, con intesa. Non può sostituirsi alla Regione nell'organizzare il servizio né autorizzarne caso per caso le scelte. (3) Per 06-C1 ZERO. I tempi massimi sono parte dei livelli essenziali: fissarli e misurarli spetta allo Stato. Il rischio sta in tre punti della scheda: l'agenda unica entro sei mesi scritta in modo rigido, i controlli Agenas sui singoli prescrittori con soglia numerica in legge, la sospensione automatica della libera professione. Il giudizio passa da «dubbio serio sullo strumento» a «dubbio serio limitato alle norme di dettaglio». (4) La legge di bilancio. Il comma 345 è un modello utile: le Regioni «possono» aumentare la spesa per prestazioni aggiuntive, entro un tetto per ciascuna. È una facoltà e non un ordine, ma vale solo per il 2027 e si paga dentro il Fondo sanitario: 300 milioni che non sono risorse in più.",
+   "evidenze": [
+    {
+     "fonte": "Corte costituzionale, sentenza 114/2025, depositata il 21/7/2025 (dati aperti della Corte, archivio del progetto aggiornato al 28/12/2026; motivazione letta in parte il 31/12/2026)",
+     "dato": "Illegittimi l'art. 5, comma 2, secondo periodo (approvazione ministeriale dei piani di fabbisogno) e l'art. 5, comma 1, secondo periodo (autorizzazione all'aumento del 5%) del DL 73/2024. Non fondate le questioni sull'art. 5, comma 2, primo periodo (metodologia con intesa)."
+    },
+    {
+     "fonte": "Legge 30 dicembre 2026, n. 242 (bilancio 2027-2029), GU n. 302 del 30/12/2026, S.O. n. 48/L (testo letto in parte il 31/12/2026)",
+     "dato": "Comma 345: nel 2027 le Regioni «possono incrementare» la spesa per prestazioni aggiuntive entro 300 milioni (213 per i medici, 87 per il comparto), a valere sul finanziamento sanitario. Comma 341: finanziamento sanitario +2.355 milioni nel 2027."
+    },
+    {
+     "fonte": "programma/schede/06_salute.md, 06-C1, artt. 3 e 4 (riletti il 31/12/2026)",
+     "dato": "Agende nel CUP regionale entro sei mesi; audit Agenas sui prescrittori con priorità B oltre il 50% sopra la media; sospensione della libera professione dopo due trimestri di ritardo; rinvio all'art. 120 senza procedura."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Ho letto i punti decisivi della sentenza, non tutto il testo. Non ho riletto il d.lgs. 124/1998 né le altre norme del DL 73/2024, che la scheda dovrebbe modificare: alcune prevedono già obblighi simili, e in quel caso il rischio scende. Se le liste d'attesa si accorcino con questi strumenti lo dicono gli esperti di sanità."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "07-C1",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso per la decisione in vigore (bando fermo, nessuna stabilizzazione). Dubbio serio sul testo della scheda, che prevede ancora procedure riservate (art. 97; sent. 293/2009 e 37/2015). La legge di bilancio pubblicata non contiene, per quanto ho trovato, la proroga dei 1.350 contratti.",
+   "condizione": "Leggere il decreto di fine anno prima di scrivere altro. Se la proroga manca: norma con forza di legge in vigore prima del 31 gennaio 2027, fine non oltre il 31 dicembre 2027, limite dei 36 mesi, copertura per capitolo che non conti quote già usate, criterio in legge per uffici e persone, motivazione sul perché i 1.250 funzionari del comma 419 non bastano. Per i posti stabili solo concorso aperto o graduatorie vigenti. Art. 2 della scheda riscritto."
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Il rinvio in vigore non pone problemi. La scheda poggia su un Fondo soppresso dal 1° gennaio 2027 (art. 33 del d.lgs. 147/2026) e va riscritta. Per l'eventuale rientro resta il dubbio serio: regge come fondo aggiuntivo a termine ex art. 119, quinto comma, con intesa; un trasferimento vincolato senza intesa sarebbe illegittimità probabile (sent. 222/2005, 370/2003).",
+   "condizione": "Prima la continuità del servizio ordinario: controllo del DPCM sull'aliquota; se manca, norma transitoria con dodicesimi delle quote 2026, cessazione automatica con il DPCM, Conferenza sentita, intesa solo se cambia il riparto. Per il pilota: criteri di scelta delle Regioni, durata, indicatori e clausola di non sostituzione in legge, intesa, copertura nello stesso atto."
+  },
+  {
+   "proposta": "06-C1",
+   "giudizio": "condizionato",
+   "motivo": "Dubbio serio limitato alle norme di dettaglio (artt. 3 e 4), non più all'intero strumento. La sentenza 114/2025, ora letta, colpisce il controllo ministeriale su singole scelte organizzative regionali e salva metodi e criteri nazionali decisi con intesa.",
+   "condizione": "In legge solo il principio (agende visibili, tempi massimi, obiettivi per classe di priorità e per Regione); termini, soglie dei controlli e modalità con decreto previa intesa in Conferenza Stato-Regioni; sospensione della libera professione come obbligo di risultato regolato dalla Regione, con provvedimento motivato; poteri sostitutivi con la sequenza dei commi 856-859 della L. 242/2026 al posto del solo rinvio all'art. 120."
+  },
+  {
+   "proposta": "02-C2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso sull'obiettivo: il 33% è un livello essenziale in legge. Due aggiornamenti dalla L. 242/2026. Il comma 799 redistribuisce nel 2027 le risorse eccedenti l'obiettivo in proporzione alla popolazione, anche ai Comuni già oltre il 33%: è una scelta legittima, ma quelle somme non si possono contare come copertura per gli ambiti sotto soglia. La copertura della variante resta il punto debole (1,09 mld di spesa contro 0,31 sul riordino dei bonus nel programma del motore; art. 81; sent. 70/2012 e 26/2013).",
+   "condizione": "Copertura per anno nella stessa legge (M157); fondo scritto come integrazione della dotazione vigente e non come canale nuovo; intesa in Conferenza unificata su riparto e standard; nessuna somma del comma 799 tra le coperture; frase sul mese già riservato al padre tolta dalla scheda; per chi non attiva i posti, supporto, cronoprogramma e solo dopo potere sostitutivo (commi 856-859)."
+  },
+  {
+   "proposta": "05-C11",
+   "giudizio": "condizionato",
+   "motivo": "Pilota a rischio basso, perché misura continuità e specializzazione in tre Regioni e non fissa ancora un livello essenziale. Il passaggio successivo, gli assistenti come livello essenziale, ricade in pieno nella sentenza 182/2026 e nel nuovo procedimento dei commi 848-860.",
+   "condizione": "Criteri di scelta delle tre Regioni e data di fine in legge; intesa in Conferenza unificata sulla parte assistenti e sui dati raccolti; nessuna formula che limiti l'assistenza prevista nel progetto educativo del singolo alunno alla capienza del fondo (sent. 275/2016 e 182/2026); raccordo con la Commissione tecnica prima di proporre lo standard nazionale."
+  },
+  {
+   "proposta": "04-P12",
+   "giudizio": "condizionato",
+   "motivo": "Correggo il giudizio favorevole del 23 dicembre. La variante ZERO resta a rischio basso se chiede solo dati pubblici con contenuto, formato e tempi (art. 117, secondo comma, lett. r). Ma la sentenza 182/2026 chiede l'intesa quando i dati servono a costruire un livello essenziale o un riparto, e la scheda li raccoglie anche per questo. Inoltre l'intervento 3 ripartisce un Fondo che dal 1° gennaio non esiste più in quella forma.",
+   "condizione": "Previa intesa in Conferenza unificata sui dati usati per il servizio minimo e per il riparto; articoli sul riparto riscritti sull'art. 2 del d.lgs. 68/2011 vigente; nessun livello essenziale «fino a capienza del fondo»."
+  },
+  {
+   "proposta": "07-C2",
+   "giudizio": "condizionato",
+   "motivo": "Rischio basso, confermato (art. 27, terzo comma). Chiudo una riserva del 23 dicembre: nel testo coordinato del DL 190/2026 con la L. 234/2026 non ho trovato norme su misure alternative, esecuzione penale o ordinamento penitenziario. Restano la copertura non certificata e l'assenza di un vero legame con le direttive 2024/1226 e 2024/1260.",
+   "condizione": "Assunzioni entro un limite massimo coperto per anno nella stessa legge; criteri direttivi specifici (art. 76); decisione sempre del magistrato di sorveglianza; nessun recepimento di direttive nell'atto."
+  },
+  {
+   "proposta": "07-C4",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso, confermato: pilota senza spesa nel 2027 prima della certificazione, esito espresso e non tacito per regolarizzare i beni. Oggi scade il mandato M096: al 28 dicembre il registro europeo segnava ancora zero misure notificate per la direttiva (UE) 2024/1260. La notifica è un atto amministrativo senza costi; se non risulta, il verbale scriva «mancata»."
+  },
+  {
+   "proposta": "07-C9",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso, confermato: competenza dello Stato, indicatori per ufficio e non per giudice, assegnazione delle cause invariata (artt. 25, 101, 104, 105 e 110). È lo strumento con cui misurare il risultato nella giustizia senza toccare l'indipendenza di chi giudica."
+  },
+  {
+   "proposta": "09-C15",
+   "giudizio": "favorevole",
+   "motivo": "Rischio basso sulla variante ZERO, confermato: funzioni fondamentali dei Comuni (art. 117, secondo comma, lett. p) e convenzione con possibilità di uscita motivata, coerente con la sentenza 33/2019, di cui ho letto il dispositivo e non la motivazione. La verifica si chiude con il mandato M137 (15 febbraio 2027)."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 4.5,
+   "periodo": "2026-12",
+   "probabilita": 0.85
+  },
+  {
+   "indicatore": "disoccupazione_giovani",
+   "condizione": ">",
+   "soglia": 20.0,
+   "periodo": "2026-11",
+   "probabilita": 0.8
+  }
+ ]
+}

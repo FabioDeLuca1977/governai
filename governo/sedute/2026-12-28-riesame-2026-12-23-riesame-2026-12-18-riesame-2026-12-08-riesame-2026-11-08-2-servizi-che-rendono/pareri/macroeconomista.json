@@ -1,0 +1,217 @@
+{
+ "esperto": "macroeconomista",
+ "sintesi": "Risposta alla domanda: confermo l'ordine del 23 dicembre. Per euro speso, il ritorno sull'economia è più documentato per i nidi dove mancano e per i tempi della giustizia civile; sul digitale le stime sono deboli; sanità territoriale e trasporto dei pendolari hanno un valore sociale alto ma un ritorno macro più lento e meno misurato. L'ordine finale tra benessere e crescita è una scelta di valori del Consiglio. Il motivo del riesame non tocca la mia materia e gli indicatori del cruscotto sono fermi. Il fatto nuovo è la legge di bilancio 2027, pubblicata ieri in Gazzetta (L. 242/2026): sui servizi conferma aumenti piccoli o a termine, cioè 105 milioni in più per il trasporto locale nel 2027, 300 milioni per le liste d'attesa nel solo 2027 dentro il Fondo sanitario e 1.250 funzionari per la giustizia. Con prezzi attesi al 2,8% e una crescita massima della spesa netta all'1,9%, il 2027 è un anno in cui mantenere il servizio esistente è già un risultato. Indicazione invariata: nessuna variante più alta senza copertura certificata, obiettivi in quantità di servizio e costi a prezzi costanti.",
+ "pareri": [
+  {
+   "tema": "Che cosa è cambiato dal 23 dicembre, e due mie correzioni",
+   "parere": "(1) Regole. Ieri ho confrontato i file: era cambiata una riga di configurazione che riscarica ogni mattina le gare ferroviarie. Oggi non ho ripetuto il confronto riga per riga; dalle date dei file, Carta, regolamento e motore di calcolo non risultano toccati. Nessun effetto su prezzi, lavoro o tassi. (2) Dati. Ho riletto oggi le serie Eurostat: l'ultimo mese è ancora novembre per prezzi, rendimenti e fiducia, e ottobre per il lavoro. L'unico dato di dicembre è l'indagine ISTAT di ieri: i consumatori peggiorano e le imprese migliorano. Sono movimenti di un mese, da non leggere come tendenza; il segnale più solido è il confronto con dicembre 2025, quasi 7 punti più alto per i consumatori. (3) Legge di bilancio: è in Gazzetta. Le decisioni che il Consiglio teneva sospese fino alla pubblicazione si possono ora verificare sul testo. (4) Prima correzione: il 23 dicembre scrivevo che la compartecipazione all'IRPEF destinata al trasporto locale cresce con i redditi. È sbagliato: secondo la lettura della norma fatta dal Consiglio, la quota non cresce con i redditi. Il rischio per il servizio è quindi maggiore di come l'avevo descritto. (5) Seconda correzione: indicavo i consumi come punto debole del 2027, ma la Banca d'Italia ha anche dimezzato la stima degli investimenti. Nessuno di questi fatti giustifica di alzare o abbassare le varianti in vigore.",
+   "evidenze": [
+    {
+     "fonte": "Eurostat, API lette il 31 dicembre 2026: prc_hicp_minr, irt_lt_mcby_m, ei_bsco_m, une_rt_m",
+     "dato": "Italia: inflazione 5,6% a novembre (area dell'euro 3,7%); rendimento decennale 4,497% e spread 120,4 punti a novembre; fiducia -24,9 a novembre; disoccupazione 6,5% e under 25 21,8% a ottobre."
+    },
+    {
+     "fonte": "ISTAT, Fiducia dei consumatori e delle imprese, dicembre 2026, 30 dicembre 2026 (letto oggi)",
+     "dato": "Consumatori da 91,3 a 89,8; imprese da 93,9 a 95,0. Manifattura da 90,9 a 90,4, servizi di mercato da 95,0 a 97,2."
+    },
+    {
+     "fonte": "ISTAT, Fiducia dei consumatori e delle imprese, dicembre 2025 (valore letto in una sintesi di ricerca)",
+     "dato": "Consumatori 96,6; imprese 96,5."
+    },
+    {
+     "fonte": "Legge 30 dicembre 2026, n. 242 (bilancio 2027), Gazzetta Ufficiale n. 302 del 30 dicembre 2026, S.O. n. 48, letta sul PDF ufficiale il 31 dicembre 2026",
+     "dato": "Pubblicata il 30 dicembre 2026, in vigore dal 1° gennaio 2027."
+    },
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche per l'economia italiana, 18 dicembre 2026 (rilette ieri, non oggi)",
+     "dato": "2027: PIL +0,7%, consumi delle famiglie +0,3%, investimenti +1,1% (+2,3% nella stima di ottobre)."
+    },
+    {
+     "fonte": "Verbale GovernAI 2026-12-27-riesame-2026-12-23-riesame-2026-12-12-riesame-2026-12-07-riesame-2026-11-08, decisione su 04-P3",
+     "dato": "La quota di compartecipazione per il trasporto locale non cresce con i redditi."
+    }
+   ],
+   "certezza": "alta",
+   "cosa_non_sappiamo": "Della legge di bilancio ho letto i commi sui cinque servizi, trovati con ricerche per parola, non l'intero testo né tutte le tabelle. Non ho verificato io la norma sulla compartecipazione. Una stima ufficiale dell'effetto della legge sul PIL dopo le modifiche della Camera non l'ho trovata. I prezzi di dicembre e il lavoro di novembre escono a gennaio."
+  },
+  {
+   "tema": "Legge di bilancio pubblicata: che cosa cambia per i cinque servizi",
+   "parere": "Riscontro sul testo in Gazzetta, servizio per servizio. Trasporto: 105 milioni in più nel 2027 e 94 nel 2028 e nel 2029. L'aumento non sostituisce la norma o il decreto che serve per pagare il finanziamento ordinario. Con la crescita di circa l'1,2% calcolata dal ministro e prezzi al 2,8%, la perdita reale è circa 1,6%. Sanità: il Fondo cresce, ma i 300 milioni per ridurre le liste d'attesa valgono solo per il 2027 e sono presi dal Fondo stesso. Sostengono i volumi per un anno: un miglioramento nel 2027 non va attribuito alle regole di 06-C1. Giustizia: i 1.250 funzionari sono spesa permanente coperta per legge, con ingresso non prima del 1° febbraio 2027. Nel testo non trovo una proroga dei contratti dell'Ufficio per il processo. Tra la fine dei 1.350 contratti e l'ingresso dei nuovi può aprirsi un vuoto di personale. Nidi: il comma 799 distribuisce nel 2027 le somme eccedenti l'obiettivo del 33% in proporzione ai bambini di 3-36 mesi, anche dove il 33% è già superato. Per il mio criterio è un punto debole: l'effetto atteso sul lavoro delle madri è maggiore dove i posti mancano. La nostra 02-C2, concentrata sugli ambiti sotto soglia, resta quindi distinta e non duplicata. Digitale: il credito d'imposta per il cloud riguarda le imprese; nella ricerca non ho trovato fondi per i canoni degli enti. In sintesi, la legge aggiunge volumi per un anno e poca capacità stabile, con l'eccezione del personale della giustizia.",
+   "evidenze": [
+    {
+     "fonte": "Legge 30 dicembre 2026, n. 242 (bilancio 2027), Gazzetta Ufficiale n. 302 del 30 dicembre 2026, S.O. n. 48, letta sul PDF ufficiale il 31 dicembre 2026, comma 768",
+     "dato": "Finanziamento corrente del trasporto pubblico locale: +105 milioni nel 2027, +94 milioni in ciascuno degli anni 2028 e 2029."
+    },
+    {
+     "fonte": "Legge 30 dicembre 2026, n. 242 (bilancio 2027), Gazzetta Ufficiale n. 302 del 30 dicembre 2026, S.O. n. 48, letta sul PDF ufficiale il 31 dicembre 2026, commi 341, 345, 347, 349 e 351",
+     "dato": "Fondo sanitario: +2.355 milioni nel 2027, a cui si aggiungono 510 milioni nel 2027. Prestazioni aggiuntive contro le liste d'attesa: 300 milioni per il solo 2027, a valere sul Fondo. Indennità di pronto soccorso: +380 milioni l'anno, di cui 266 per il comparto e 114 per i medici."
+    },
+    {
+     "fonte": "Legge 30 dicembre 2026, n. 242 (bilancio 2027), Gazzetta Ufficiale n. 302 del 30 dicembre 2026, S.O. n. 48, letta sul PDF ufficiale il 31 dicembre 2026, commi 419 e 420",
+     "dato": "1.250 funzionari a tempo indeterminato da graduatorie vigenti, non prima del 1° febbraio 2027; con il tempo pieno per 390 assistenti la spesa autorizzata è 58,5 milioni nel 2027 e 75,4 milioni l'anno dal 2028."
+    },
+    {
+     "fonte": "Legge 30 dicembre 2026, n. 242 (bilancio 2027), Gazzetta Ufficiale n. 302 del 30 dicembre 2026, S.O. n. 48, letta sul PDF ufficiale il 31 dicembre 2026, commi 799 e 800",
+     "dato": "Le risorse eccedenti l'obiettivo del 33% sono ripartite nel 2027 per popolazione di 3-36 mesi, «anche nei casi di eccedenza». Allestimento dei nidi PNRR: +1 milione l'anno nel 2027 e nel 2028."
+    },
+    {
+     "fonte": "Legge 30 dicembre 2026, n. 242 (bilancio 2027), Gazzetta Ufficiale n. 302 del 30 dicembre 2026, S.O. n. 48, letta sul PDF ufficiale il 31 dicembre 2026, commi 57 e 58",
+     "dato": "Credito d'imposta fino al 30% dei canoni cloud, con limite di spesa di 30 milioni l'anno nel 2027-2029, legato a beni immateriali strumentali."
+    },
+    {
+     "fonte": "Verbale GovernAI del 30 dicembre 2026, posizione del ministro delle infrastrutture (calcolo indicativo del ministro)",
+     "dato": "Trasporto locale: circa 5.365 milioni nel 2027 contro 5.302 nel 2026, +1,2%."
+    },
+    {
+     "fonte": "Gazzetta Ufficiale n. 302 del 30 dicembre 2026, sommario della Serie generale (letto oggi)",
+     "dato": "Nessun titolo su compartecipazione IRPEF, trasporto pubblico locale, Ufficio per il processo o proroga generale di termini."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Una ricerca per parole non prova che una norma manchi: la proroga dei contratti e l'aliquota della compartecipazione possono stare in altri atti o nella Gazzetta di oggi, che non ho letto. Non ho trovato nel supplemento il capitolo 2859: i capitoli possono stare in un documento separato. Non conosco l'importo delle somme eccedenti del comma 799. La lettura giuridica dei commi spetta al giurista."
+  },
+  {
+   "tema": "Quali servizi hanno il ritorno più alto per euro",
+   "parere": "Confermo l'ordine. Nidi: dove i posti mancano e il prezzo scende, l'occupazione delle madri sale, e una parte del costo torna come imposte e contributi. L'esito da misurare è il lavoro delle madri negli ambiti finanziati rispetto ad ambiti simili; l'indicatore di servizio è il numero di posti aggiuntivi attivi, perché il tasso di copertura sale da solo se le nascite calano. Tempi della giustizia: processi più brevi sono associati a imprese più grandi. Vale il dato annuale per tribunale, non quello semestrale, e nessuna stima separa l'effetto degli addetti dal resto. Servizi digitali: costo basso e logica chiara, ma poche stime macro. Sanità e trasporto: vanno giudicati prima di tutto sui loro indicatori di settore. Un'avvertenza vale per tutti: con occupazione quasi ferma e consumi deboli nel 2027, togliere un ostacolo al lavoro rende solo se le imprese assumono. Alla domanda su quale Paese fa meglio a parità di spesa la mia materia non ha una risposta verificata: resta al mandato M032.",
+   "evidenze": [
+    {
+     "fonte": "Baker, Gruber e Milligan, «Universal Child Care, Maternal Labor Supply, and Family Well-Being», Journal of Political Economy, 2008",
+     "dato": "In Québec i nidi a basso costo hanno aumentato l'occupazione delle madri in coppia di circa 7,7 punti; lo studio trova anche effetti negativi su alcuni esiti dei bambini."
+    },
+    {
+     "fonte": "Scheda 02-C2 di GovernAI (ISTAT, Offerta di nidi, 2 febbraio 2026; Eurostat lfsi_emp_a)",
+     "dato": "31,6 posti ogni 100 bambini di 0-2 anni in Italia, 19,0 al Sud (2023/24). Occupazione delle donne di 20-64 anni: 58,0% nel 2025 contro 71,3% nell'UE."
+    },
+    {
+     "fonte": "Giacomelli e Menon, «Does weak contract enforcement affect firm size? Evidence from the neighbour's court», Journal of Economic Geography, 2017",
+     "dato": "Dimezzare la durata dei procedimenti civili è associato a imprese manifatturiere in media più grandi di circa l'8-12%."
+    },
+    {
+     "fonte": "Ministero della giustizia, monitoraggio PNRR (dati/serie/07_disposition_time_pnrr.csv, riletta oggi)",
+     "dato": "Durata civile nei tre gradi: 2.008 giorni nel 2024, 1.789 nel 2025 (-28,8% dal 2019); 1.251 nel primo semestre 2026, non confrontabile con il dato annuale."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste una stima controfattuale per gli ambiti italiani sotto il 33%, e gli effetti dei nidi sono più piccoli dove sostituiscono cure informali o dove le madri già lavorano. Lo studio sui tribunali misura un'associazione su dati precedenti al PNRR. Per digitale e trasporto locale non ho stime macro affidabili riferite all'Italia."
+  },
+  {
+   "tema": "Prezzi e costo reale dei servizi: obiettivi in quantità, non in euro",
+   "parere": "L'inflazione resta uno shock dell'energia, con inflazione di fondo bassa. Per rivalutare i costi delle schede la base è la media attesa del 2027 (2,8%), con un intervallo che arrivi almeno allo scenario avverso (3,7%), non il 5,6% di un mese. Un avvertimento di lettura: a gennaio il tasso annuo può restare vicino al 5,5% anche senza nuovi rincari, perché il confronto è con un gennaio 2026 basso; in primavera scende per lo stesso motivo. Né l'uno né l'altro sono effetto di una misura. Quando il tasso scende, il livello dei prezzi resta più alto: nidi, sanità e giustizia sono soprattutto costo del lavoro, e i rinnovi dei contratti peseranno sui costi unitari. Il tetto europeo alla spesa netta è nominale (1,9% nel 2027) e più basso dei prezzi attesi: ogni euro in più per un servizio esce da un'altra voce. Per questo gli obiettivi a tre anni vanno scritti in posti attivi, giorni di processo, prestazioni nei tempi e corse effettuate. Quale servizio proteggere per primo dalla perdita di valore è una scelta del Consiglio.",
+   "evidenze": [
+    {
+     "fonte": "Banca d'Italia, Proiezioni macroeconomiche per l'economia italiana, 18 dicembre 2026 (rilette ieri, non oggi)",
+     "dato": "IPCA 3,4% nel 2026, 2,8% nel 2027, 1,7% nel 2028. Scenario avverso: +0,9 punti sul 2027; severo: +3,3."
+    },
+    {
+     "fonte": "Eurostat, indice IPCA Italia (dati/serie/02_hicp_it.csv, riletta oggi); elaborazione del macroeconomista",
+     "dato": "131,6 a novembre 2026; 124,9 a dicembre 2025; 123,6 a gennaio 2026; 128,4 ad aprile 2026. Con le variazioni mensili medie degli ultimi due anni il tasso annuo sarebbe circa 5,5% a dicembre e 5,6% a gennaio. È un calcolo meccanico, non una previsione."
+    },
+    {
+     "fonte": "ISTAT, Prezzi al consumo, novembre 2026 (letto per i pareri precedenti, non riletto oggi)",
+     "dato": "Beni energetici +32,7% sull'anno; inflazione di fondo +1,7%."
+    },
+    {
+     "fonte": "Raccomandazione del Consiglio UE sul Piano strutturale di bilancio (giuridico/quadro.md)",
+     "dato": "Crescita massima della spesa netta: 1,9% nel 2027, 1,7% nel 2028, 1,5% nel 2029."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non esiste un deflatore unico dei servizi pubblici: la perdita reale per servizio va stimata dalla Ragioneria. Non conosco la quota di energia nei bilanci delle aziende di trasporto e sanitarie, né tempi e costi dei rinnovi contrattuali pubblici. La letteratura non è concorde sulla velocità con cui l'energia passa agli altri prezzi."
+  },
+  {
+   "tema": "Tassi e fine del PNRR: far funzionare ciò che esiste, senza spesa permanente scoperta",
+   "parere": "Lo spread di mercato è salito nell'ultima settimana, da circa 100 punti a metà mese a 107 il 29 dicembre, con il decennale al 4,35%. Sono quotazioni di stampa con pochi scambi, ma vanno nella direzione della prudenza. La regola del Consiglio (media ufficiale sotto 100 punti per due mesi) non può essere soddisfatta prima di febbraio 2027; se dicembre risulta sopra 100, come mi aspetto, il primo rientro si conosce a marzo. Dal lato macro una spesa permanente del tutto compensata può essere sostenibile anche con questo spread, se la compensazione è certificata: oggi le coperture certificate sono zero. Il PNRR finisce oggi, e nel 2027 viene meno una parte della domanda pubblica proprio mentre gli investimenti rallentano. Nidi, Case della Comunità, servizi cloud e uffici giudiziari rafforzati sono un costo già sostenuto: l'euro che li fa funzionare produce servizio prima di un euro di nuovi cantieri, ma solo se il personale esiste. Tre verifiche hanno una data vicina: il finanziamento ordinario del trasporto locale (testo di riserva entro il 4 gennaio, M146), l'Ufficio per il processo (decisione entro il 12 gennaio, M153) e i canoni cloud (M105). Un'interruzione costerebbe più della continuità, perché ricostruire capacità persa richiede tempo: è un giudizio mio, non una stima.",
+   "evidenze": [
+    {
+     "fonte": "Teleborsa e Soldionline, 28-29 dicembre 2026 (dati di stampa, letti oggi)",
+     "dato": "Spread in chiusura: 105,65 punti il 28 dicembre, 107,7 (Teleborsa) o 107 (Soldionline) il 29; BTP decennale al 4,35% il 29."
+    },
+    {
+     "fonte": "Eurostat, irt_lt_mcby_m, letto oggi",
+     "dato": "Spread sul Bund a novembre 2026: Italia 120,4 punti, Francia 151,7, Spagna 59,5. A settembre l'Italia era a 88,9."
+    },
+    {
+     "fonte": "Banca d'Italia, audizione sul Documento programmatico di finanza pubblica, 12 ottobre 2026 (letta ieri)",
+     "dato": "+100 punti base su tutte le scadenze: 0,15 punti di PIL di interessi il primo anno, 0,3 il secondo, 0,5 il terzo."
+    },
+    {
+     "fonte": "Corte dei conti, Relazione sul PNRR, maggio 2026 (riportata nel dossier 04 di GovernAI)",
+     "dato": "Spesa sostenuta a fine febbraio 2026: 113,5 mld su 194,4; 24,2 mld stimati in slittamento oltre il 2026."
+    },
+    {
+     "fonte": "Ordine del giorno, mandati M146, M153, M105 e M107",
+     "dato": "Trasporto locale: 5.259,6 milioni l'anno. Ufficio per il processo: 1.350 contratti. Case della Comunità: ore effettive di medici e infermieri per sede attese entro il 31 marzo 2027."
+    }
+   ],
+   "certezza": "media",
+   "cosa_non_sappiamo": "Non ho trovato la chiusura del 30 dicembre e la media ufficiale di dicembre non è uscita; lo scarto tra serie ufficiale e quotazioni non è spiegato (M101). La spesa finale del PNRR e il numero di strutture complete ma senza personale non sono noti. Il mio punteggio di Brier è 0,179 su 5 previsioni, per una soglia sullo spread mancata di 0,4 punti. Quanto pesino i fondamentali e quanto il clima dei mercati è discusso (De Grauwe e Ji 2013)."
+  }
+ ],
+ "proposte": [
+  {
+   "proposta": "02-C2",
+   "giudizio": "favorevole",
+   "motivo": "Confermo per la variante ESSENZIALE in vigore, con priorità ai nidi sul congedo. È il servizio con le prove più solide di effetto sul lavoro. La legge di bilancio distribuisce nel 2027 le somme eccedenti anche a chi supera il 33% (comma 799): concentrare la nostra parte sugli ambiti sotto soglia è quindi ancora più importante. Il comma 267 allunga il periodo aggiuntivo di congedo parentale e non indica una quota per il padre: la stima del congedo va rifatta (M157). L'effetto sulla fecondità è incerto e non va contato come ritorno.",
+   "condizione": ""
+  },
+  {
+   "proposta": "07-C1",
+   "giudizio": "favorevole",
+   "motivo": "Confermo per la variante ESSENZIALE in vigore, con il bando fermo fino al conteggio degli addetti (M153). I tempi della giustizia sono una delle poche leve sull'offerta a costo contenuto. I 1.250 funzionari dei commi 419-420 sono capacità stabile e coperta, ma non garantiscono la continuità di chi ha il contratto in scadenza. Il ritorno si misura sulla durata annuale per tribunale.",
+   "condizione": ""
+  },
+  {
+   "proposta": "04-P3",
+   "giudizio": "condizionato",
+   "motivo": "Confermo il rinvio. I 105 milioni della legge di bilancio non compensano i prezzi attesi: prima del pilota viene il servizio esistente.",
+   "condizione": "Rientro solo con le tre prove del mandato M117, dopo la soluzione sul finanziamento ordinario (M146), con obiettivi in corse-km effettuate e costo per posto-km a prezzi costanti."
+  },
+  {
+   "proposta": "06-C1",
+   "giudizio": "favorevole",
+   "motivo": "Per la variante ZERO in vigore: regole senza spesa, senza effetti macro negativi. I 300 milioni per prestazioni aggiuntive valgono per il solo 2027 (comma 345): l'anno base va fissato prima di quei volumi, come il Consiglio ha già deciso, altrimenti la misura si attribuirebbe un effetto della legge di bilancio.",
+   "condizione": ""
+  },
+  {
+   "proposta": "06-C2",
+   "giudizio": "condizionato",
+   "motivo": "Confermo per la variante PILOTA, con avvio non prima del 2028. Se il personale non è disponibile, più spesa diventa costo più alto e non più servizio. L'indennità di pronto soccorso è ora confermata in Gazzetta (comma 347) e cambia il punto di partenza.",
+   "condizione": "Avvio solo con copertura certificata, effetto sulla permanenza in servizio rilevabile al netto dell'indennità nazionale (M160), costi a prezzi costanti e data di fine in legge."
+  },
+  {
+   "proposta": "06-C3",
+   "giudizio": "condizionato",
+   "motivo": "Confermo il rinvio al 31 marzo 2027. Far funzionare sedi già pagate ha senso economico, ma 0,8 mld permanenti sulle aperture dichiarate possono pagare costi senza servizio.",
+   "condizione": "Esame solo con le ore effettive di medici e infermieri per sede (M107), il costo al netto di quanto già finanziato e risorse legate alle ore documentate."
+  },
+  {
+   "proposta": "09-C4",
+   "giudizio": "condizionato",
+   "motivo": "Confermo per la variante ZERO in vigore. Nella legge di bilancio non ho trovato fondi per i canoni degli enti: da domani il costo è nei loro bilanci, e spegnere servizi già pagati distruggerebbe valore.",
+   "condizione": "Il primo censimento (M105) rileva anche i servizi dismessi o a rischio, con una verifica che non dipenda solo dalla dichiarazione dell'ente; ogni spesa solo in sostituzione di spesa informatica certificata."
+  }
+ ],
+ "previsioni_contesto": [
+  {
+   "indicatore": "spread",
+   "condizione": ">",
+   "soglia": 100.0,
+   "periodo": "2026-12",
+   "probabilita": 0.9
+  },
+  {
+   "indicatore": "inflazione",
+   "condizione": ">",
+   "soglia": 5.0,
+   "periodo": "2026-12",
+   "probabilita": 0.78
+  },
+  {
+   "indicatore": "fiducia_consumatori",
+   "condizione": "<",
+   "soglia": -22.0,
+   "periodo": "2026-12",
+   "probabilita": 0.84
+  }
+ ]
+}

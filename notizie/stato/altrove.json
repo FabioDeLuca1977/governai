@@ -1,5 +1,61 @@
 [
  {
+  "titolo": "Questo video di Donald Trump che attacca Emmanuel Macron al G20 è IA",
+  "link": "https://www.open.online/2026/12/30/video-trump-attacca-macron-g20-intelligenza-artificiale-fact-check/",
+  "data": "2026-12-30",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Donald Trump non ha dato un ultimatum di 48 ore a Bill Gates",
+  "link": "https://www.open.online/2026/12/30/trump-ultimatum-bill-gates-200-milioni-morti-fact-check/",
+  "data": "2026-12-30",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Questo video non mostra le frustate alla cantante iraniana Parastoo Ahmadi",
+  "link": "https://www.open.online/2026/12/30/parastoo-ahmadi-video-frustate-indonesia-fact-check/",
+  "data": "2026-12-30",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Questo video non mostra una messinscena di bambini affamati a Gaza",
+  "link": "https://www.open.online/2026/12/30/video-bambini-palestinesi-affamati-intelligenza-artificiale-fact-check/",
+  "data": "2026-12-30",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Questo video non mostra dei cubani che festeggiano Donald Trump",
+  "link": "https://www.open.online/2026/12/30/cuba-video-folla-raid-usa-proteste-moron-fact-check/",
+  "data": "2026-12-30",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Questa foto di Gaza è stata generata con l’Intelligenza Artificiale",
+  "link": "https://www.open.online/2026/12/30/foto-condizioni-palestinesi-gaza-generata-ia-fact-check/",
+  "data": "2026-12-30",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Il video dei blindati che fronteggiano i civili non riguarda Cuba",
+  "link": "https://www.open.online/2026/12/30/video-blindati-cuba-beirut-libano-fact-check/",
+  "data": "2026-12-30",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
+  "titolo": "Questi cubani non stavano protestando per il raid Usa a L’Avana",
+  "link": "https://www.open.online/2026/12/30/video-torce-avana-attacco-usa-gennaio-fact-check/",
+  "data": "2026-12-30",
+  "fonte": "Open Fact-checking",
+  "tipo": "verifica"
+ },
+ {
   "titolo": "Una coppia colombiana non ha chiamato il proprio figlio «Chat Yipiti» in onore di ChatGPT",
   "link": "https://www.open.online/2026/12/30/bambino-colombia-chat-yipiti-chatgpt-fact-check/",
   "data": "2026-12-29",
@@ -28,20 +84,6 @@
   "tipo": "verifica"
  },
  {
-  "titolo": "Questo video non mostra dei missili americani contro Cuba",
-  "link": "https://www.open.online/2026/12/28/video-attacco-usa-cuba-missili-iran-israele-fact-check/",
-  "data": "2026-12-28",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "Questo video non mostra le conseguenze dell’attacco Usa a Cuba",
-  "link": "https://www.open.online/2026/12/28/video-filadelfia-attacco-usa-cuba-fact-check/",
-  "data": "2026-12-28",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
   "titolo": "War in Ukraine, elections in Spain, crisis in Poland: disinformation exploits them all to pursue its usual goals",
   "link": "https://www.idmo.it/2026/12/22/war-in-ukraine-elections-in-spain-crisis-in-poland-disinformation-exploits-them-all-to-pursue-its-usual-goals/",
   "data": "2026-12-22",
@@ -54,47 +96,5 @@
   "data": "2026-12-22",
   "fonte": "IDMO, Osservatorio italiano sui media digitali",
   "tipo": "osservatorio"
- },
- {
-  "titolo": "Il selfie tra Giorgia Meloni e il leader egiziano al Sisi al G20 è fatto con l’IA",
-  "link": "https://www.open.online/2026/12/18/meloni-al-sisi-selfie-g20-ia-fact-check/",
-  "data": "2026-12-18",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "Il video dell’anziano che consegna il pane ai bambini a Gaza è generato con l’IA",
-  "link": "https://www.open.online/2026/12/15/video-pane-bambini-macerie-ia-fact-check/",
-  "data": "2026-12-15",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "La strage di Odessa non è opera di nazisti e infiltrati protetti dalla Cia",
-  "link": "https://www.open.online/2026/12/15/strage-odessa-sentenza-corte-europea-cia-fact-check/",
-  "data": "2026-12-15",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "Il video del contadino in Cisgiordania contro i coloni israeliani è creato con l’IA",
-  "link": "https://www.open.online/2026/12/15/video-contadino-soldato-cisgiordania-ia-fact-check/",
-  "data": "2026-12-14",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "Gli Epstein File non provano l’esistenza di «élite cannibali»: cosa c’entra la carne secca",
-  "link": "https://www.open.online/2026/12/15/epstein-file-elite-cannibali-jerky-fact-check/",
-  "data": "2026-12-14",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
- },
- {
-  "titolo": "Il video dei soldati israeliani che distruggono una tenda a Gaza è IA",
-  "link": "https://www.open.online/2026/12/15/video-soldati-israeliani-tenda-gaza-ia-fact-check/",
-  "data": "2026-12-14",
-  "fonte": "Open Fact-checking",
-  "tipo": "verifica"
  }
 ]

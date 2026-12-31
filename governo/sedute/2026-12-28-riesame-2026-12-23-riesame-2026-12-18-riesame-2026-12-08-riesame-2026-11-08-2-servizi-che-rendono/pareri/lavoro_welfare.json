@@ -1,0 +1,188 @@
+{
+  "esperto": "lavoro_welfare",
+  "sintesi": "Risposta alla domanda, per la mia materia (nidi e servizi per il lavoro). Confermo che, tra i servizi elencati, quello con le prove più solide di effetto sul lavoro è il nido dove i posti mancano: 31,6 posti ogni 100 bambine e bambini di 0-2 anni in Italia, 19,0 al Sud (2023/24). L'obiettivo a tre anni resta da fissare in posti aggiuntivi. Il motivo del riesame non tocca la materia: è cambiata una riga di configurazione sulle gare ferroviarie. Ci sono però due fatti nuovi. Primo: la legge di bilancio 2027 è stata pubblicata ieri (L. 30 dicembre 2026, n. 242, G.U. n. 302, Suppl. ord. n. 48) e ne ho letto i commi che mi riguardano. Per completare i nidi del PNRR aggiunge 1 milione l'anno, e le eventuali somme in eccesso sull'obiettivo del 33% si ripartiscono in base al numero di bambini, senza una precedenza ai territori sotto soglia. Secondo: ho un primo confronto europeo. La Spagna dedica a famiglia, infanzia e primaria una quota di PIL minore dell'Italia (2,5% contro 2,9% nel 2024), ma ha più bambini sotto i 3 anni in un servizio (56,8% contro 35,5% nel 2025); l'Italia spende per le famiglie quasi solo in denaro (88%), la Spagna soprattutto in servizi. I dati sul lavoro sono fermi a ottobre: disoccupazione 6,5%, under 25 21,8%.",
+  "pareri": [
+    {
+      "tema": "Quale Paese fa meglio con la stessa spesa: primo confronto sui nidi",
+      "parere": "Nel parere del 23 dicembre non avevo un dato di spesa. Oggi posso dare una prima risposta, che anticipa per i nidi una parte del mandato M032 e non lo sostituisce. La Spagna ottiene di più con una quota di PIL minore: sommando le funzioni «famiglia» e «istruzione prescolare e primaria» spende il 2,5% del PIL contro il 2,9% dell'Italia, e ha in un servizio educativo il 56,8% dei bambini sotto i 3 anni contro il 35,5%. Il Portogallo arriva al 57,9% con una spesa più alta (3,4%). La differenza più netta è nella composizione: nel 2024 l'Italia ha dato alle famiglie 36,4 miliardi, di cui 32,1 in denaro (88%); in Spagna il denaro è il 42%. La voce «servizi di cura diurna per l'infanzia» vale 1,8 miliardi in Italia e 8,3 in Spagna, che ha meno bambini piccoli. Il confronto mostra una scelta diversa tra denaro e servizi, non un'efficienza maggiore a parità di servizio: la Spagna spende di più proprio per i servizi. E non dice che cosa succederebbe in Italia spostando risorse. Spostare spesa dal denaro ai posti ha anche dei perdenti, cioè le famiglie che oggi ricevono l'aiuto e non troverebbero un posto: se farlo è una scelta di valori. Una cautela sull'indicatore: la quota italiana di frequenza è passata da 34,5% a 39,4% e poi a 35,5% in due anni. È un'indagine campionaria e oscilla troppo per misurare un obiettivo annuale; per questo l'indicatore della misura resta il numero di posti attivi per ambito (ISTAT).",
+      "evidenze": [
+        {
+          "fonte": "Eurostat, ilc_caindformal, bambini sotto i 3 anni in servizi educativi o di cura formali (aggiornamento 16/12/2026; letto il 31/12/2026; somma delle fasce «1-29 ore» e «30 ore e oltre»)",
+          "dato": "2025: Italia 35,5% (11,9 + 23,6); Spagna 56,8%; Portogallo 57,9%; Francia 59,7%; UE 40,5%. Italia: 34,5% nel 2023, 39,4% nel 2024"
+        },
+        {
+          "fonte": "Eurostat, gov_10a_exp, spesa pubblica per funzione, 2024 (aggiornamento 21/10/2026; letto il 31/12/2026)",
+          "dato": "Quota di PIL per istruzione prescolare e primaria + famiglia e figli: Italia 1,4 + 1,5; Spagna 1,5 + 1,0; Portogallo 1,6 + 1,8; Francia 1,4 + 2,3 (dati provvisori, somme dell'esperto su valori arrotondati)"
+        },
+        {
+          "fonte": "Eurostat, spr_exp_ffa, prestazioni sociali per famiglia e figli, 2024 (aggiornamento 15/12/2026; letto il 31/12/2026)",
+          "dato": "Italia 36.377 milioni, di cui 32.088 in denaro e 1.816 per la cura diurna dell'infanzia; Spagna 22.743, di cui 9.568 in denaro e 8.266 per la cura diurna; Portogallo 4.172, di cui 2.829 in denaro e 837 per la cura diurna"
+        },
+        {
+          "fonte": "Eurostat, demo_pjan, popolazione al 1° gennaio 2024 (letto il 31/12/2026)",
+          "dato": "Bambini di 0-2 anni: Italia 1.185.395; Spagna 1.010.797; Portogallo 249.120"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Le voci di spesa non isolano i nidi: la funzione «prescolare e primaria» comprende le scuole fino a 10-11 anni, e la voce «cura diurna» può avere confini diversi da Paese a Paese (per esempio sulla fascia 3-5 anni), quindi non calcolo una spesa per bambino. Eurostat non pubblica per l'Italia la spesa pubblica per l'istruzione 0-2 (per la Spagna 0,18% del PIL nel 2023). Le quote di PIL non tengono conto del diverso numero di bambini né degli sconti fiscali. La frequenza rilevata non misura la qualità del servizio. Non ho verificato quali riforme spagnole spieghino il risultato: resta al mandato M032."
+    },
+    {
+      "tema": "Nidi nella legge di bilancio pubblicata: che cosa cambia per 02-C2",
+      "parere": "Ho letto i commi in Gazzetta. (1) Comma 799: le eventuali risorse eccedenti quelle necessarie per l'obiettivo del 33% si ripartiscono entro il 31 gennaio 2027 in proporzione ai bambini da 3 a 36 mesi, tenendo conto dei posti costruiti dal 2022 «anche nei casi di eccedenza» rispetto al 33%. Possono quindi andare anche a Comuni che l'obiettivo l'hanno già raggiunto. È un criterio che aiuta a tenere aperte le strutture nuove, ma non è mirato ai territori peggiori, che la domanda mette al primo posto. Preciso così il mio parere del 30 dicembre, che riassumeva il comma dalla sintesi. (2) Comma 800: 1 milione l'anno nel 2027 e nel 2028 per completare l'allestimento dei nidi e delle scuole dell'infanzia del PNRR. È una cifra molto piccola e non paga il personale. (3) Il comma richiama la L. 213/2023, art. 1, comma 496, lettera b): la scheda e la decisione citano solo la L. 234/2021. Il riferimento va controllato, perché la «quota aggiuntiva» si misura contro il canale giusto. (4) Comma 267, congedo parentale all'80%: il testo porta il periodo in più da uno a due mesi, tre per il secondo figlio e quattro dal terzo, senza aggiungere una quota riservata al padre. La parte di 02-C2 sul padre resta pertinente e la frase della scheda che dà già per riservato un mese va tolta. Indicatore e livello non cambiano. Per l'obiettivo, un ordine di grandezza: con 1,185 milioni di bambini di 0-2 anni un punto di copertura vale circa 11.900 posti. Il numero va fissato in posti aggiuntivi, perché con meno nascite la percentuale sale anche senza aprire nulla. Il vincolo che arriva prima dei soldi può essere il personale educativo, che si forma in tre anni.",
+      "evidenze": [
+        {
+          "fonte": "Legge 30 dicembre 2026, n. 242, G.U. n. 302 del 30/12/2026, Suppl. ord. n. 48 (letta il 31/12/2026), art. 1, commi 799 e 800",
+          "dato": "Riparto 2027 delle eccedenze entro il 31 gennaio 2027, «in proporzione alla popolazione compresa nella fascia di età da 3 a 36 mesi», «anche nei casi di eccedenza del livello di servizio»; allestimento dei nidi PNRR: +1 milione l'anno nel 2027 e nel 2028"
+        },
+        {
+          "fonte": "Legge 30 dicembre 2026, n. 242, art. 1, comma 267 (letta il 31/12/2026)",
+          "dato": "Art. 34 del d.lgs. 151/2001: da «un ulteriore mese» a «ulteriori due mesi», tre per il secondo figlio e quattro per i successivi; vale per chi termina il congedo di maternità o paternità dopo il 31/12/2026"
+        },
+        {
+          "fonte": "ISTAT, Offerta di nidi e servizi integrativi per la prima infanzia, febbraio 2026 (dal dossier 02)",
+          "dato": "31,6 posti ogni 100 bambine e bambini 0-2 nel 2023/24; Sud 19,0, Isole 19,5, Centro 40,4; il 59,5% dei nidi ha liste d'attesa"
+        },
+        {
+          "fonte": "Eurostat, lfst_hheredch, donne di 25-49 anni (aggiornamento 10/12/2026; letto il 31/12/2026)",
+          "dato": "Lavora il 57,8% delle madri con il figlio più piccolo sotto i 6 anni: 26,1% con al massimo la licenza media, 52,9% con il diploma, 83,2% con la laurea; senza figli 68,5%"
+        },
+        {
+          "fonte": "Carta e Rizzica, Journal of Public Economics, 2018; Brilli, Del Boca e Pronzato, Review of Economics of the Household, 2016; Fort, Ichino e Zanella, Journal of Political Economy, 2020",
+          "dato": "In Italia l'accesso ai servizi aumenta il lavoro delle madri, di più dove i posti sono scarsi; a Bologna sono stimati effetti cognitivi negativi per bambini di famiglie agiate (risultati citati a memoria, da verificare sui testi)"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "Non so se nel 2027 esisteranno eccedenze né di che importo: si sapranno dal decreto di riparto. Non ho ricostruito il rapporto tra L. 234/2021 e L. 213/2023, che spetta al giurista. Non ho letto le tabelle di bilancio dei ministeri. Il dato ISTAT è fermo al 2023/24: non so quanti posti PNRR siano stati aperti da allora né quanti edifici siano pronti senza personale. Manca una stima recente dell'effetto di un posto in più nei Comuni del Sud sotto il 20%, dove può mancare anche la domanda di lavoro. Il divario tra madri con titoli di studio diversi non dipende solo dai nidi."
+    },
+    {
+      "tema": "Servizi per il lavoro: risultato per euro ancora non misurato, nessuna risorsa nuova trovata nella legge",
+      "parere": "L'indicatore giusto resta l'occupazione a dodici mesi di chi è preso in carico, rispetto a un gruppo di confronto. Il livello attuale non esiste: il programma GOL è stato rendicontato sul numero di persone raggiunte. Un obiettivo a tre anni oggi sarebbe quindi inventato; l'obiettivo onesto è avere la misura. Nel testo pubblicato ho cercato un finanziamento che sostituisca GOL e non l'ho trovato: il comma 177 affida al Ministero del lavoro misure di politica attiva sull'intelligenza artificiale, senza una somma. Correggo poi un dato che avevo usato il 23 e il 30 dicembre: scrivevo che i fondi di coesione erano impegnati per 2,00 miliardi su 2,00. Quella è la spesa del programma calcolato dal motore; le misure in vigore ne chiedono 1,08. L'ostacolo per 02-C9 è che nessuno ha verificato quanto sia libero, non che tutto sia già usato. La letteratura trova effetti medi piccoli nel primo anno e più positivi dopo due o tre anni, soprattutto per la formazione: un esito debole a dodici mesi non prova che il servizio non renda.",
+      "evidenze": [
+        {
+          "fonte": "Legge 30 dicembre 2026, n. 242, art. 1, comma 177, e ricerca nel testo dell'articolato (31/12/2026)",
+          "dato": "Il comma 177 individua «misure volte a sostenere l'adattamento del capitale umano» all'intelligenza artificiale, senza importo; nessun riferimento a GOL o ai centri per l'impiego trovato negli articoli"
+        },
+        {
+          "fonte": "Verbale 2026-12-27-riesame-2026-12-23-riesame-2026-12-12-riesame-2026-12-07-riesame-2026-11-08 e mandato M152 (ordine del giorno)",
+          "dato": "Fondi di coesione: 1,08 mld a regime chiesti dalle misure in vigore, capienza stimata 2,00, capienza verificata zero; 02-C9 vale 0,03 mld l'anno"
+        },
+        {
+          "fonte": "ISTAT, Il mercato del lavoro, III trimestre 2026, 11 dicembre 2026 (letto per il parere del 12 dicembre)",
+          "dato": "Il 34,8% dei disoccupati si è rivolto a un centro pubblico per l'impiego (+5,1 punti); disoccupati da almeno dodici mesi 849 mila"
+        },
+        {
+          "fonte": "Card, Kluve e Weber, What Works?, Journal of the European Economic Association, 2018",
+          "dato": "Oltre 200 valutazioni: effetti medi vicini a zero nel breve periodo, positivi a due-tre anni, maggiori per la formazione"
+        }
+      ],
+      "certezza": "media",
+      "cosa_non_sappiamo": "La mia ricerca è per parole sull'articolato: un rifinanziamento può stare nelle tabelle dei ministeri, che non ho letto, o nei programmi regionali. Non so quanti operatori dei centri per l'impiego resteranno in servizio nel 2027. Non c'è una valutazione italiana di GOL con un gruppo di confronto; l'analisi del mandato M088 (30 aprile 2027) darà un ordine di grandezza e non una prova."
+    },
+    {
+      "tema": "Giovani: dati fermi a ottobre, incentivi nazionali ora in legge",
+      "parere": "Ho ricontrollato oggi Eurostat: 21,8% sotto i 25 anni e 6,5% in totale a ottobre; novembre non è pubblicato e ISTAT lo diffonde il 7 gennaio. Il singolo mese oscilla: sulla media agosto-ottobre l'aumento in un anno è di 1,5 punti, non di 2,7. L'allerta è fondata, ma non dimostra che varianti più costose funzionino prima. Per tre anni gli indicatori adatti sono la quota di diplomati che lavora a 1-3 anni dal titolo (62,9% contro 77,2% nell'UE) e i giovani di 25-29 anni che non studiano e non lavorano (20,0% contro 14,8%). In Gazzetta trovo confermati gli incentivi per il 2027: la proroga degli esoneri contributivi, la deduzione al 40% e l'imposta sul 70% dello stipendio per chi ha meno di 30 anni al primo contratto stabile nel 2026 o nel 2027. Il comma 174 premia quindi anche contratti già firmati e, nel testo letto, non chiede formazione. Per il pilota 02-C10 l'avvio nel 2028 resta corretto; gli esoneri hanno spesa autorizzata fino al 2029, quindi l'interferenza va trattata nel disegno. Il comma 171 sottopone gli esoneri a valutazione della spesa: è una fonte di dati senza costi. Sulla dispersione la legge crea un fondo da 1 milione l'anno per il 2027 e il 2028, che non sostituisce 05-C1.",
+      "evidenze": [
+        {
+          "fonte": "Eurostat, une_rt_m, dati destagionalizzati (aggiornamento 22/12/2026; letto il 31/12/2026)",
+          "dato": "Under 25: 20,7% a luglio, 21,4% ad agosto, 21,0% a settembre, 21,8% a ottobre 2026. Totale: 6,1, 6,3, 6,4 e 6,5%. Novembre assente"
+        },
+        {
+          "fonte": "Legge 30 dicembre 2026, n. 242, art. 1, commi 168-174 (letta il 31/12/2026)",
+          "dato": "Esoneri e stabilizzazioni: +216,0 milioni nel 2027, 426,2 nel 2028, 225,1 nel 2029 (somma dell'esperto sui commi 169 e 170); comma 171: valutazione nei Piani di analisi della spesa; comma 174: imponibile al 70% entro 40.000 euro, solo redditi 2027"
+        },
+        {
+          "fonte": "Legge 30 dicembre 2026, n. 242, art. 1, comma 651 (letta il 31/12/2026)",
+          "dato": "Fondo contro la dispersione scolastica: 1 milione l'anno nel 2027 e nel 2028"
+        },
+        {
+          "fonte": "Eurostat, 2025 (dalle schede 02-C10 e 02-C11)",
+          "dato": "Occupati a 1-3 anni dal diploma 62,9% (UE 77,2%); giovani di 25-29 anni che non studiano e non lavorano 20,0% (UE 14,8%)"
+        }
+      ],
+      "certezza": "alta",
+      "cosa_non_sappiamo": "I dati di ottobre sono provvisori. Non so quanta parte dell'aumento dipenda da giovani prima inattivi che ora cercano lavoro. L'effetto degli incentivi del 2027 non è noto: la letteratura trova spesso, per gli sgravi generalizzati, molte assunzioni che ci sarebbero state comunque. Non so se saranno prorogati nel 2028: in quel caso il confronto del pilota si complica ancora."
+    },
+    {
+      "tema": "Tempo pieno, prestazioni sociali, giustizia e trasporti: legami con il lavoro",
+      "parere": "Confermo il 23 dicembre senza modifiche di sostanza. Tempo pieno alla primaria: indicatore la quota di alunni per provincia, livello 55% al Centro-Nord e 24% al Sud; le prove italiane sul lavoro delle madri sono meno numerose di quelle sui nidi, quindi il pilota 05-C12 non deve prometterlo. Prestazioni sociali digitali: il risultato che conta è la quota di aventi diritto che riceve l'aiuto; quelle quasi automatiche arrivano a quasi tutti, quelle a domanda molto meno. Qui la legge pubblicata aggiunge un elemento: il comma 866 riduce di 100 milioni l'anno lo stanziamento per l'Assegno di inclusione «tenuto conto degli esiti del monitoraggio». Se la spesa è più bassa perché chi ha diritto non fa domanda, non è un risparmio: è un servizio che non arriva. La risposta è attesa con il mandato M159. Giustizia civile e trasporto dei pendolari agiscono sul lavoro in modo indiretto e con prove più deboli: gli indicatori principali spettano agli esperti di materia. Obblighi europei: la direttiva 2024/869 su piombo e diisocianati resta la consegna senza costi più urgente della mia area (mandato M087, 31 gennaio 2027); la direttiva 2024/2831 sul lavoro tramite piattaforme è nel mandato M155 e la completezza del recepimento la valuta il giurista.",
+      "evidenze": [
+        {
+          "fonte": "MIM, open data 2024/25 (dalla scheda 05-C12 e dal parere del 23 dicembre)",
+          "dato": "Tempo pieno alla primaria: 55% degli alunni al Centro-Nord, 24% al Sud"
+        },
+        {
+          "fonte": "INPS e Banca d'Italia (dalla scheda 09-C14)",
+          "dato": "L'Assegno unico raggiunge il 94,8% dei figli; il bonus nido il 31% delle famiglie con ISEE sotto 25.000 euro; l'Assegno di inclusione circa metà della platea potenziale"
+        },
+        {
+          "fonte": "Legge 30 dicembre 2026, n. 242, art. 1, comma 866 (letta il 31/12/2026)",
+          "dato": "Autorizzazione di spesa dell'art. 13, comma 8, lettera a), del DL 48/2023 ridotta di 100 milioni annui dal 2027"
+        },
+        {
+          "fonte": "Ordine del giorno di questa seduta, mandati M087, M155 e M159",
+          "dato": "Direttiva 2024/869: procedura 2026_0247 in messa in mora; M159: l'INPS distingue meno aventi diritto, domande respinte e mancate domande"
+        }
+      ],
+      "certezza": "bassa",
+      "cosa_non_sappiamo": "Mancano stime causali italiane dell'effetto del tempo pieno sul lavoro delle madri e del trasporto locale sull'occupazione. La platea potenziale dell'Assegno di inclusione dipende dal modello di calcolo usato. Il motivo della minore spesa non è scritto nella legge. La maggiore spesa attesa dagli avvisi di 09-C14 non è quantificata (mandato M031)."
+    }
+  ],
+  "proposte": [
+    {
+      "proposta": "02-C2",
+      "giudizio": "condizionato",
+      "motivo": "Confermo la variante ESSENZIALE come tetto: ha le prove più solide di effetto sul lavoro delle madri e punta dove i posti mancano. La copertura certificata è zero. La legge pubblicata non la rende superflua: il comma 799 non dà precedenza ai territori sotto soglia e il comma 267 non riserva mesi al padre.",
+      "condizione": "Nel 2027 solo i posti già finanziati per legge. Con il mandato M157: riconciliare posti, costo per posto e fondo; misurare la quota aggiuntiva rispetto sia alla L. 234/2021 sia alla L. 213/2023, art. 1, comma 496; usare il decreto di riparto del 31 gennaio 2027 per sapere quanti Comuni restano sotto il 33% e quante risorse vanno a Comuni che lo superano. Togliere dalla scheda il mese già riservato al padre e gli obiettivi di 36 e 27 posti, ritirati il 23 dicembre. Nidi prima del congedo se la copertura non basta."
+    },
+    {
+      "proposta": "02-C9",
+      "giudizio": "condizionato",
+      "motivo": "Il merito resta forte: più disoccupati si rivolgono ai centri pubblici e nell'articolato della legge di bilancio non trovo un finanziamento che sostituisca GOL. Il pilota da 0,03 mld è il modo meno costoso per sapere se il servizio rende. Correggo il motivo del rinvio: la capienza dei fondi europei non è esaurita, è non verificata.",
+      "condizione": "Solo PILOTA, dopo la tabella delle risorse riprogrammabili (M152) con l'assenso scritto delle Regioni e l'analisi degli esiti di GOL (M088), che riporti anche gli operatori in servizio; disegno capace di misurare l'effetto a dodici mesi; nessuna variante maggiore prima dei risultati."
+    },
+    {
+      "proposta": "02-C10",
+      "giudizio": "condizionato",
+      "motivo": "Favorevole alla PILOTA con avvio nel 2028. Sul piano tecnico non sostengo l'ESSENZIALE indicata dal motore (0,37 mld permanenti) prima della misura dell'effetto: nel 2027 gli stessi giovani hanno già più incentivi nazionali, ora in legge.",
+      "condizione": "Disegno del mandato M158 riscontrato sui commi 168-174 della L. 242/2026: chi è stato assunto nel 2027 con gli incentivi nazionali si tratta a parte; effetto minimo rilevabile calcolato prima; spostamento di altri lavoratori misurato oppure dichiarato come limite; data di fine."
+    },
+    {
+      "proposta": "02-C13",
+      "giudizio": "favorevole",
+      "motivo": "Mi esprimo sulla variante ZERO in vigore: costa quasi nulla e produce il dato che manca, le dimissioni convalidate dei genitori per causa e per ambito. Le prove che un diritto a chiedere orari compatibili riduca le uscite dal lavoro sono deboli: è un complemento dei nidi, non un sostituto."
+    },
+    {
+      "proposta": "09-C14",
+      "giudizio": "favorevole",
+      "motivo": "Mi esprimo sulla variante ZERO in vigore: proporre la prestazione a chi ne ha diritto riduce una perdita documentata nelle prestazioni a domanda. Se funziona, la spesa per trasferimenti aumenta a legislazione vigente: la stima del mandato M031 va consegnata prima di estenderla, tenendo conto dei 100 milioni l'anno tolti all'Assegno di inclusione. Per i dati personali rinvio al giurista."
+    },
+    {
+      "proposta": "05-C12",
+      "giudizio": "favorevole",
+      "motivo": "Mi esprimo solo sul tempo pieno e solo sulla PILOTA in vigore, che ha province di confronto ed effetto minimo rilevabile dichiarato prima (mandato M086). Nessun effetto sul lavoro delle madri va contato finché non è misurato. Sull'ESSENZIALE resta la riserva: il risparmio dal calo degli alunni non è certificato (mandato M022)."
+    }
+  ],
+  "previsioni_contesto": [
+    {
+      "indicatore": "disoccupazione",
+      "condizione": ">",
+      "soglia": 6.2,
+      "periodo": "2027-01",
+      "probabilita": 0.76
+    },
+    {
+      "indicatore": "disoccupazione_giovani",
+      "condizione": ">",
+      "soglia": 20.0,
+      "periodo": "2027-01",
+      "probabilita": 0.75
+    },
+    {
+      "indicatore": "fecondita",
+      "condizione": "<",
+      "soglia": 1.16,
+      "periodo": "2025",
+      "probabilita": 0.9
+    }
+  ]
+}

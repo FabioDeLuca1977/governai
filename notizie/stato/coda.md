@@ -1,4 +1,4 @@
-# Coda della verifica delle notizie, 2026-12-30
+# Coda della verifica delle notizie, 2026-12-31
 
 Scritta ogni giorno da `notizie/aggiorna.py`. L'attività quotidiana di Claude prepara le bozze;
 una persona del progetto le approva con l'etichetta `notizia-approvata` sulla issue della bozza.
@@ -7,10 +7,10 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 - nessuna
 
-## Schede da riverificare (9)
+## Schede da riverificare (10)
 
 - `pensione-67-anni`: fonte cambiata, fonti cambiate: https://leg16.camera.it/410?idSeduta=0562&tipo=stenografico, https://leg16.camera.it/temiap/temi16/DOL0302.pdf, https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.pensioni-requisiti-aggiornati-per-il-2027-e-il-2028.html (scadenza 2027-03-20)
-- `giovani-svogliati`: fonte cambiata, fonti cambiate: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_pt_a?geo=IT&age=Y15-24&sex=T, https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2, https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html, https://www.bancaditalia.it/pubblicazioni/interventi-governatore/integov2026/20260115-panetta/index.html, https://www.bancaditalia.it/pubblicazioni/qef/2018-0422/index.html, https://www.istat.it/comunicato-stampa/misure-di-produttivita-anni-1995-2024/ (scadenza 2027-03-07)
+- `giovani-svogliati`: fonte cambiata, fonti cambiate: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_pt_a?geo=IT&age=Y15-24&sex=T, https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=IT&geo=DE&geo=FR&geo=ES&unit=CLV20_EUR_HAB&na_item=B1GQ, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2, https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html, https://www.bancaditalia.it/pubblicazioni/interventi-governatore/integov2026/20260115-panetta/index.html, https://www.bancaditalia.it/pubblicazioni/qef/2018-0422/index.html (scadenza 2027-03-07)
 - `parlamentari-piu-pagati`: fonte cambiata, fonti cambiate: https://www.bundestag.de/en/members/remuneration (scadenza 2027-03-07)
 - `immigrati-costano`: fonte cambiata, fonti cambiate: https://www.bancaditalia.it/pubblicazioni/temi-discussione/2012/2012-0886/index.html, https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.osservatorio-sugli-stranieri-i-dati-del-2024.html (scadenza 2027-03-07)
 - `reddito-poverta`: fonte cambiata, fonti cambiate: https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.osservatorio-adi-e-sfl-i-dati-aggiornati-al-31-dicembre-2025.html, https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2024/, https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2025/ (scadenza 2027-03-07)
@@ -18,6 +18,7 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 - `tasse-piu-alte`: fonte cambiata, fonti cambiate: https://taxation-customs.ec.europa.eu/taxation/economic-analysis-taxation/data-taxation-trends_en, https://www.istat.it/comunicato-stampa/pil-e-indebitamento-delle-ap-anni-2023-2025/ (scadenza 2027-03-07)
 - `superbonus`: fonte cambiata, fonti cambiate: https://www.bancaditalia.it/pubblicazioni/qef/2024-0860/, https://www.bancaditalia.it/pubblicazioni/qef/2024-0903/, https://www.istat.it/comunicato-stampa/superbonus-il-parere-eurostat-dopo-lo-scambio-di-informazioni-con-istat/, https://www.upbilancio.it/wp-content/uploads/2025/06/CS_Presentazione-Rapporto-2025.pdf, https://www.upbilancio.it/wp-content/uploads/2026/04/CS_audizione-DFP-2026.pdf (scadenza 2027-03-07)
 - `euro-prezzi-raddoppiati`: fonte cambiata, fonti cambiate: https://www.bancaditalia.it/pubblicazioni/temi-discussione/2004/2004-0532/index.html (scadenza 2027-03-07)
+- `bonus-casa-2027`: fonte cambiata, fonti cambiate: https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Recupero_patrimonio_edilizio.pdf/e35fb9b9-8b03-55a9-363d-ef20618276da?t=1782456661705#page=27, https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Recupero_patrimonio_edilizio.pdf/e35fb9b9-8b03-55a9-363d-ef20618276da?t=1782456661705#page=3 (scadenza 2027-01-05)
 
 ## Bozze in attesa di approvazione (26)
 
@@ -50,17 +51,17 @@ una persona del progetto le approva con l'etichetta `notizia-approvata` sulla is
 
 ## Verificate di recente da altri (possibili candidate, da scegliere per diffusione e rilevanza pubblica)
 
+- 2026-12-30 · Open Fact-checking · Questo video di Donald Trump che attacca Emmanuel Macron al G20 è IA — https://www.open.online/2026/12/30/video-trump-attacca-macron-g20-intelligenza-artificiale-fact-check/
+- 2026-12-30 · Open Fact-checking · Donald Trump non ha dato un ultimatum di 48 ore a Bill Gates — https://www.open.online/2026/12/30/trump-ultimatum-bill-gates-200-milioni-morti-fact-check/
+- 2026-12-30 · Open Fact-checking · Questo video non mostra le frustate alla cantante iraniana Parastoo Ahmadi — https://www.open.online/2026/12/30/parastoo-ahmadi-video-frustate-indonesia-fact-check/
+- 2026-12-30 · Open Fact-checking · Questo video non mostra una messinscena di bambini affamati a Gaza — https://www.open.online/2026/12/30/video-bambini-palestinesi-affamati-intelligenza-artificiale-fact-check/
+- 2026-12-30 · Open Fact-checking · Questo video non mostra dei cubani che festeggiano Donald Trump — https://www.open.online/2026/12/30/cuba-video-folla-raid-usa-proteste-moron-fact-check/
+- 2026-12-30 · Open Fact-checking · Questa foto di Gaza è stata generata con l’Intelligenza Artificiale — https://www.open.online/2026/12/30/foto-condizioni-palestinesi-gaza-generata-ia-fact-check/
+- 2026-12-30 · Open Fact-checking · Il video dei blindati che fronteggiano i civili non riguarda Cuba — https://www.open.online/2026/12/30/video-blindati-cuba-beirut-libano-fact-check/
+- 2026-12-30 · Open Fact-checking · Questi cubani non stavano protestando per il raid Usa a L’Avana — https://www.open.online/2026/12/30/video-torce-avana-attacco-usa-gennaio-fact-check/
 - 2026-12-29 · Open Fact-checking · Una coppia colombiana non ha chiamato il proprio figlio «Chat Yipiti» in onore di ChatGPT — https://www.open.online/2026/12/30/bambino-colombia-chat-yipiti-chatgpt-fact-check/
 - 2026-12-29 · Open Fact-checking · Il video dei “mille cubani” che chiedono a Trump di liberare Cuba è IA — https://www.open.online/2026/12/29/video-folla-cuba-liberta-ia-fact-check/
 - 2026-12-29 · Open Fact-checking · La foto del giovane Macron con Epstein e Clinton a Cannes nel 1993 è stata generata con l’IA — https://www.open.online/2026/12/29/macron-epstein-clinton-cannes-1993-ia-fact-check/
 - 2026-12-28 · Open Fact-checking · Zelensky non ha comprato la casa di Weinstein a New York per 37 milioni di dollari — https://www.open.online/2026/12/28/zelensky-casa-weinstein-page-six-fact-check/
-- 2026-12-28 · Open Fact-checking · Questo video non mostra dei missili americani contro Cuba — https://www.open.online/2026/12/28/video-attacco-usa-cuba-missili-iran-israele-fact-check/
-- 2026-12-28 · Open Fact-checking · Questo video non mostra le conseguenze dell’attacco Usa a Cuba — https://www.open.online/2026/12/28/video-filadelfia-attacco-usa-cuba-fact-check/
 - 2026-12-22 · IDMO, Osservatorio italiano sui media digitali · War in Ukraine, elections in Spain, crisis in Poland: disinformation exploits them all to pursue its usual goals — https://www.idmo.it/2026/12/22/war-in-ukraine-elections-in-spain-crisis-in-poland-disinformation-exploits-them-all-to-pursue-its-usual-goals/
 - 2026-12-22 · IDMO, Osservatorio italiano sui media digitali · La metà che manca — https://www.idmo.it/2026/12/22/la-meta-che-manca/
-- 2026-12-18 · Open Fact-checking · Il selfie tra Giorgia Meloni e il leader egiziano al Sisi al G20 è fatto con l’IA — https://www.open.online/2026/12/18/meloni-al-sisi-selfie-g20-ia-fact-check/
-- 2026-12-15 · Open Fact-checking · Il video dell’anziano che consegna il pane ai bambini a Gaza è generato con l’IA — https://www.open.online/2026/12/15/video-pane-bambini-macerie-ia-fact-check/
-- 2026-12-15 · Open Fact-checking · La strage di Odessa non è opera di nazisti e infiltrati protetti dalla Cia — https://www.open.online/2026/12/15/strage-odessa-sentenza-corte-europea-cia-fact-check/
-- 2026-12-14 · Open Fact-checking · Il video del contadino in Cisgiordania contro i coloni israeliani è creato con l’IA — https://www.open.online/2026/12/15/video-contadino-soldato-cisgiordania-ia-fact-check/
-- 2026-12-14 · Open Fact-checking · Gli Epstein File non provano l’esistenza di «élite cannibali»: cosa c’entra la carne secca — https://www.open.online/2026/12/15/epstein-file-elite-cannibali-jerky-fact-check/
-- 2026-12-14 · Open Fact-checking · Il video dei soldati israeliani che distruggono una tenda a Gaza è IA — https://www.open.online/2026/12/15/video-soldati-israeliani-tenda-gaza-ia-fact-check/
