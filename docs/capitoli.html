@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Cerca fra le oltre cinquemila voci di spesa dello Stato: quanto è previsto per il 2027, quanto è stato speso nel 2025, con il documento ufficiale.">
+<title>Le spese dello Stato, voce per voce · GovernAI</title>
+<link rel="stylesheet" href="style.css?v=20261224a">
+<script>try{var t=localStorage.getItem("governai-tema");if(t)document.documentElement.dataset.tema=t;}catch(e){}</script>
+<style>
+.cap{max-width:820px;margin:0 auto;padding:24px var(--margine) 64px}
+.cap section{margin-top:36px}
+.cap label{display:block;font-weight:600;font-size:.92em}
+.riga{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap}
+.riga .c{flex:1 1 260px;min-width:0}.riga .m{flex:0 1 220px}
+.cap input,.cap select{display:block;width:100%;min-height:48px;margin-top:4px;padding:8px 14px;border:1px solid var(--c-bordo-forte);border-radius:var(--r-m);background:var(--c-superficie)}
+.cap .es,.cap .altre{min-height:44px;padding:8px 12px;border:1px solid var(--c-bordo-forte);border-radius:var(--r-m);background:var(--c-superficie);cursor:pointer}
+.cap .es:hover,.cap .altre:hover{border-color:var(--c-accento)}
+.esempi{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#conto{font:600 var(--t-h3,1.2rem)/1.4 var(--f-serif);margin:20px 0 4px}
+.scheda{background:var(--c-superficie);border:1px solid var(--c-bordo);border-radius:var(--r-l);padding:16px;margin-top:12px}
+.scheda h3{font:600 1.05em/1.45 var(--f-sans);margin:0 0 4px;overflow-wrap:anywhere}
+.scheda .dove{color:var(--c-testo-2);font-size:.92em;margin:0 0 10px}
+.cifre{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 16px;margin:0 0 8px}
+.cifre div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.cifre dt{color:var(--c-testo-2);font-size:.88em}.cifre dd{margin:0;font-weight:700;font-size:1.12em}
+.dentro{margin:8px 0;padding-left:18px;font-size:.94em}.dentro li{margin-bottom:4px;overflow-wrap:anywhere}
+.cap mark{background:var(--c-attenzione-tenue);color:inherit;padding:0 2px;border-radius:3px}
+.cap .off{display:inline-flex;align-items:center;min-height:44px;font-size:.94em}
+.cap summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.cap summary::before{content:"▸";margin-right:8px}.cap details[open]>summary::before{content:"▾"}
+.voce h3{font:600 var(--t-h3,1.25rem)/1.3 var(--f-serif)}
+.voce h4{font:600 1em/1.4 var(--f-sans);margin:14px 0 2px}.voce p{margin:0 0 8px}
+.tab{overflow-x:auto}.tab table{width:100%;border-collapse:collapse}
+.tab th,.tab td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--c-bordo)}.tab .t{text-align:left}
+.avviso{background:var(--c-attenzione-tenue);border-radius:var(--r-m);padding:10px 14px}
+.nota2{color:var(--c-testo-2);font-size:.94em}
+</style>
+</head>
+<body>
+<header class="testata"><div class="testata-in"><a class="marchio" href="index.html#/" aria-label="GovernAI, vai a Oggi">Govern<span class="marchio-ai">AI</span></a><div class="servizi"><a class="chiedi" href="index.html#/">Torna al sito</a></div></div></header>
+<main class="cap" id="contenuto">
+  <h1>Le spese dello Stato, voce per voce</h1>
+  <p>Scrivi una parola: ti mostriamo le voci del bilancio dello Stato che la contengono, con le cifre e il documento ufficiale.</p>
+  <p><a class="off" href="#guardare" id="salta">Vai alle nove spese che fanno discutere</a></p>
+  <form id="modulo" role="search"><div class="riga">
+    <div class="c"><label for="q">Che cosa cerchi?</label><input id="q" type="search" maxlength="80" autocomplete="off" placeholder="Per esempio: fondazioni"></div>
+    <div class="m"><label for="min">Ministero</label><select id="min"><option value="">Tutti</option></select></div>
+  </div></form>
+  <div class="esempi" id="esempi" role="group" aria-label="Ricerche di esempio"></div>
+  <p class="avviso">Le cifre del 2027 sono quelle del testo presentato dal governo in autunno. La legge approvata a dicembre può averne cambiate alcune: le aggiorneremo con la legge finale.</p>
+  <div id="esito" aria-live="polite"><p id="conto">Carico le voci…</p></div>
+  <div id="lista"></div>
+  <button type="button" class="altre" id="altre" hidden>Mostra altre voci</button>
+
+  <section id="guardare"><h2>Nove spese che fanno discutere</h2>
+    <p>Nessun dato può dire che una spesa è «inutile»: è un giudizio, e spetta a te. Per questo facciamo a ogni spesa le stesse cinque domande.</p>
+    <p>Le abbiamo scelte noi, per quattro motivi: pagano un ritardo o un errore dello Stato, i soldi restano fermi, il risultato non è chiaro, oppure aiutano poche persone. Non sono le uniche. Le ragioni a favore e contro le abbiamo scritte noi: non sono frasi di qualcuno.</p>
+    <div id="voci"></div>
+  </section>
+
+  <section id="peso"><h2>Quanto pesano le spese piccole</h2>
+    <p id="peso-frase"></p>
+    <div class="tab" tabindex="0" role="region" aria-label="Voci del 2027 divise per grandezza"><table><thead><tr><th class="t" scope="col">Grandezza della voce</th><th scope="col">Quante voci</th><th scope="col">Quanto valgono in tutto</th></tr></thead><tbody id="fasce"></tbody></table></div>
+    <p class="nota2">Bilancio dello Stato 2027, testo d'autunno, senza la restituzione dei prestiti. Somme nostre.</p>
+  </section>
+
+  <section><h2>Come leggere le cifre</h2>
+    <p><strong>Previsti nel 2027</strong>: soldi che lo Stato mette da parte. <strong>Messi da parte nel 2025</strong>: la stessa cosa, due anni prima. <strong>Pagati nel 2025</strong>: soldi del 2025 usciti davvero entro l'anno. Una parte può essere pagata negli anni dopo.</p>
+    <details><summary>Limiti e metodo</summary>
+      <p>Non c'è un'intelligenza artificiale nella ricerca: il programma cerca le parole nei nomi ufficiali. Il nome non dice tutto, quindi una voce può contenere anche altre spese, e una spesa può avere un nome che non ti aspetti.</p>
+      <p>Qui c'è il bilancio dello Stato, cioè dei ministeri. Non ci sono i bilanci di Regioni, Comuni e INPS, ma ci sono i soldi che lo Stato dà loro. Abbiamo tolto la restituzione dei prestiti.</p>
+      <p>Mancano gli anni 2023, 2024 e 2026: il sito ufficiale che li pubblica è in manutenzione. Quando una voce ha cambiato contenuto fra il 2025 e il 2027, non mostriamo il confronto.</p>
+      <p>Il programma controlla che la somma di tutte le voci torni, all'euro, con i totali dei documenti ufficiali.</p>
+      <p>Fonti: <a href="https://www.rgs.mef.gov.it/VERSIONE-I/attivita_istituzionali/formazione_e_gestione_del_bilancio/bilancio_di_previsione/bilancio_finanziario/">Ragioneria generale dello Stato, bilancio 2027-2029 per capitoli</a>; Rendiconto dello Stato 2025 per capitoli, dati aperti OpenBDAP.</p>
+    </details>
+  </section>
+</main>
+<script src="capitoli.js?v=20261231a"></script>
+</body>
+</html>

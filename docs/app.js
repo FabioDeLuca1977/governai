@@ -3376,7 +3376,7 @@
     const testa = `<p class="etichetta sez-etichetta">Il governo di oggi, con i dati</p>`;
     if (!q && !A) return `${testa}<h1>Chiedi un parere sul governo di oggi</h1>
       <p class="risposta">Scrivi un tema o scegline uno: rispondiamo solo con i dati già pubblicati nel sito, confrontando il governo in carica con i governi dal 1979 e con Francia, Germania e Spagna.</p>
-      ${modulo}<div class="parere-chip" role="group" aria-label="Temi pronti">${chipArg}</div><p class="sezione"><a class="btn" href="domande.html">${icona("arrow-right")}Vuoi un numero preciso? Fai una domanda ai dati</a></p>${parereMetodo()}`;
+      ${modulo}<div class="parere-chip" role="group" aria-label="Temi pronti">${chipArg}</div><p class="sezione"><a class="btn" href="domande.html">${icona("arrow-right")}Vuoi un numero preciso? Fai una domanda ai dati</a> <a class="btn" href="capitoli.html">${icona("arrow-right")}Cerca fra le spese dello Stato, voce per voce</a></p>${parereMetodo()}`;
     // ricerca libera negli atti dell'Osservatorio, nelle notizie e nelle proposte
     const tutte = normTesto(q).split(" ").filter((w) => w.length >= 4 && !PAROLE_VUOTE.has(w)), forti = tutte.filter((w) => !PAROLE_DEBOLI.test(w));
     const parole = (forti.length ? forti : tutte).map((w) => w.replace(/^(\d+)(mila|000)$/, "$1"));

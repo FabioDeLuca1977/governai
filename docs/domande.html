@@ -59,6 +59,7 @@
   <section id="cosa"><h2>A che cosa può rispondere</h2>
     <p>Quanto vale un dato, quanto è cambiato, chi sta sopra e chi sotto, quando è stato più alto. Vale per l'Italia, gli altri Paesi dell'Unione europea e la media UE, anno per anno.</p>
     <p>Non può dire <strong>perché</strong> una cosa è successa, che cosa accadrà, che cosa succederebbe con una legge diversa o chi ha ragione. Non ha dati di Regioni e Comuni.</p>
+    <p>Vuoi sapere quanto spende lo Stato per una cosa precisa, per esempio le fondazioni o lo sport? <a href="capitoli.html">Cerca fra le spese dello Stato</a>.</p>
     <p>Cerchi una legge, il bollo auto o un giudizio sul governo di oggi? Vai a <a href="index.html#/parere">Chiedi un parere</a>, che mostra le schede del sito.</p>
     <details><summary id="quante">Tutti i dati disponibili</summary><ul id="elenco"></ul></details>
     <details><summary>Come funziona</summary><p>Non c'è un'intelligenza artificiale: il programma riconosce parole e regole scritte da noi. Se trova una parola che non conosce, te lo dice e chiede conferma. I numeri sono di Eurostat, l'ufficio statistico europeo. La domanda resta nel tuo dispositivo. Il programma Python arriva da un servizio esterno, jsDelivr, che vede il tuo indirizzo IP ma non la domanda. <a href="calcoli.py">Leggi il programma</a>.</p></details>
@@ -106,11 +107,11 @@ function mostra(d) {
   if (d.stato === "ok") { ric = d.richiesta; return risposta(d.risposta, d.note); }
   if (d.stato === "conferma") {
     ric = d.richiesta;
-    E.innerHTML = `<section><h2>Non sono sicuro di aver capito</h2><p>Non so usare ${d.ignorate.length === 1 ? "questa parola" : "queste parole"}: <strong>${d.ignorate.map((w) => `«${esc(w)}»`).join(", ")}</strong>. Senza, risponderei su: <strong>${esc(nomeM(ric.misura))}</strong>.</p><p><button type="button" class="vai" id="lo-stesso">Rispondi lo stesso</button></p></section>`;
+    E.innerHTML = `<section><h2>Non sono sicuro di aver capito</h2><p>Non so usare ${d.ignorate.length === 1 ? "questa parola" : "queste parole"}: <strong>${d.ignorate.map((w) => `«${esc(w)}»`).join(", ")}</strong>. Senza, risponderei su: <strong>${esc(nomeM(ric.misura))}</strong>.</p><p><button type="button" class="vai" id="lo-stesso">Rispondi lo stesso</button></p><p><a href="capitoli.html#q=${encodeURIComponent(d.ignorate.join(" ").slice(0, 80))}">Cerca «${esc(d.ignorate.join(" "))}» fra le spese dello Stato</a></p></section>`;
     $("#lo-stesso").onclick = () => risposta(null, d.note, true); return;
   }
   const m = (d.misure || []);
-  E.innerHTML = `<section><h2>${d.stato === "scegli" ? "Quale dato vuoi vedere?" : "A questo non so rispondere"}</h2><p>${esc(d.motivo)}</p>${m.length ? `${d.stato === "no" ? "<p>Posso però mostrarti:</p>" : ""}<div class="esempi">${m.map((k) => `<button type="button" class="es" data-m="${k}">${esc(nomeM(k))}</button>`).join("")}</div>` : d.tipo === "misura" ? `<p>Guarda più sotto l'elenco di tutti i dati disponibili.</p>` : ""}${d.stato === "no" && d.tipo !== "vuota" ? `<p><a href="index.html#/parere?q=${encodeURIComponent($("#q").value.trim().slice(0, 160))}">Cerca la stessa domanda nelle schede del sito</a></p>` : ""}</section>`;
+  E.innerHTML = `<section><h2>${d.stato === "scegli" ? "Quale dato vuoi vedere?" : "A questo non so rispondere"}</h2><p>${esc(d.motivo)}</p>${m.length ? `${d.stato === "no" ? "<p>Posso però mostrarti:</p>" : ""}<div class="esempi">${m.map((k) => `<button type="button" class="es" data-m="${k}">${esc(nomeM(k))}</button>`).join("")}</div>` : d.tipo === "misura" ? `<p>Guarda più sotto l'elenco di tutti i dati disponibili.</p>` : ""}${d.stato === "no" && d.tipo !== "vuota" ? `<p><a href="index.html#/parere?q=${encodeURIComponent($("#q").value.trim().slice(0, 160))}">Cerca la stessa domanda nelle schede del sito</a></p><p><a href="capitoli.html#q=${encodeURIComponent($("#q").value.trim().slice(0, 80))}">Cerca queste parole fra le spese dello Stato</a></p>` : ""}</section>`;
   E.querySelectorAll("[data-m]").forEach((b) => { b.onclick = () => { ric = base(b.dataset.m); ricalcola(); }; });
 }
 function risposta(r, note, chiedi_) {
