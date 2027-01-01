@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-31T09:37",
+ "generato": "2027-01-01T12:02",
  "schede": {
   "pensione-67-anni": {
    "stato": "fonte_cambiata",
@@ -11,9 +11,11 @@
    ]
   },
   "vitalizi-meloni": {
-   "stato": "aggiornata",
+   "stato": "fonte_cambiata",
    "riverifica": "2027-03-07",
-   "fonti_cambiate": []
+   "fonti_cambiate": [
+    "https://www.cortecostituzionale.it/scheda-pronuncia/2022/237"
+   ]
   },
   "giovani-svogliati": {
    "stato": "fonte_cambiata",
@@ -25,7 +27,8 @@
     "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2",
     "https://www.bancaditalia.it/pubblicazioni/indagine-famiglie/bil-fam2022/index.html",
     "https://www.bancaditalia.it/pubblicazioni/interventi-governatore/integov2026/20260115-panetta/index.html",
-    "https://www.bancaditalia.it/pubblicazioni/qef/2018-0422/index.html"
+    "https://www.bancaditalia.it/pubblicazioni/qef/2018-0422/index.html",
+    "https://www.istat.it/comunicato-stampa/misure-di-produttivita-anni-1995-2024/"
    ]
   },
   "parlamentari-piu-pagati": {
@@ -257,6 +260,14 @@
    "controllo": "concorda_con_correzioni"
   },
   {
+   "id": "bonus-casa-2027",
+   "titolo": "La legge di bilancio 2027 ha dato nuovi bonus per ristrutturare casa?",
+   "data": "2026-12-31",
+   "motivo": "scadenza e fonte cambiata. La legge di bilancio 2027 è uscita in Gazzetta Ufficiale: aggiunti numero e data, confermati percentuali, limiti e regole, chiarito il bonus mobili. Il documento dell'Agenzia delle entrate segnalato non è cambiato: stessa data, 26 giugno 2026, e stessa dimensione; a volte il sito dichiara dimensione zero, ed è un fatto tecnico",
+   "aggiorna": true,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
    "id": "euro-prezzi-raddoppiati",
    "titolo": "Con l'euro i prezzi sono raddoppiati",
    "data": "2026-12-23",
@@ -325,6 +336,14 @@
    "titolo": "In Italia le tasse sono le più alte d'Europa",
    "data": "2026-12-09",
    "motivo": "Fonte cambiata: la sentinella segnala la pagina «Data on Taxation Trends» della Commissione europea. Alla riapertura del 9 dicembre 2026 l'edizione è la stessa (dati fino al 2024, estratti a marzo 2026; file creati il 31 marzo 2026) e i numeri usati nella scheda non sono cambiati. È invece cambiato un dato ISTAT: la pressione fiscale 2025 è stata rivista da 43,1% a 42,9% il 22 settembre 2026.",
+   "aggiorna": true,
+   "controllo": "concorda_con_correzioni"
+  },
+  {
+   "id": "vitalizi-meloni",
+   "titolo": "Meloni ha aumentato i vitalizi",
+   "data": "2027-01-01",
+   "motivo": "fonte cambiata, ma è solo un fatto tecnico: la pagina della Corte costituzionale ora mostra ai programmi automatici un controllo anti-robot e la nostra impronta era quella del controllo, non della sentenza. Usiamo il testo in Gazzetta Ufficiale e il comunicato della Corte. Giudizio invariato; aggiornati l'abolizione in vigore dal 1° gennaio 2027, la legge di bilancio 2027, gli arretrati e l'annuncio del Senato",
    "aggiorna": true,
    "controllo": "concorda_con_correzioni"
   }

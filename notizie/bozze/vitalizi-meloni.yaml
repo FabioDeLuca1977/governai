@@ -1,0 +1,125 @@
+# Bozza di riverifica del 1° gennaio 2027. Il campo controllo lo compila il secondo agente.
+id: vitalizi-meloni
+tipo: notizia
+titolo: "Meloni ha aumentato i vitalizi"
+tema: Politica e istituzioni
+data: "2027-01-01"
+riverifica: "2027-04-01"
+giudizio: fuorviante
+in_breve: >-
+  Negli anni dell'attuale governo alcuni vitalizi sono davvero saliti, ma non li ha decisi né il governo né la
+  Presidente del Consiglio: hanno deciso gli organi interni di Senato e Camera, che sono autonomi. E non tutto va
+  nello stesso verso: alla Camera il taglio del 2018 è rimasto e dal 1° gennaio 2027 gli assegni non seguono più
+  l'inflazione. Il Senato ha annunciato una riunione sui vitalizi a gennaio. Se il post dice «il governo li ha
+  aumentati», quella frase da sola è falsa.
+fatti:
+  - testo: "1° gennaio 2012: i vitalizi finiscono per i nuovi eletti, che passano a una pensione calcolata sui contributi. Lo decidono gli organi di presidenza delle Camere."
+    fonte: "Camera dei deputati, Il trattamento previdenziale dei parlamentari; per chi ha deciso, Corte costituzionale, sentenza 237/2022"
+    link: https://temi.camera.it/leg19DIL/temi/19_trattamento-previdenziale-parlamento-regioni.html
+  - testo: "12 luglio 2018: l'Ufficio di Presidenza della Camera, guidato dal Presidente Roberto Fico, ricalcola con il metodo contributivo i vitalizi maturati fino al 2011 (delibera n. 14/2018). Il 16 ottobre 2018 il Consiglio di Presidenza del Senato, guidato dalla Presidente Maria Elisabetta Alberti Casellati, fa lo stesso (delibera n. 6/2018)."
+    fonte: "Camera dei deputati; Corte costituzionale, sentenza 237/2022"
+    link: https://temi.camera.it/leg19DIL/temi/19_trattamento-previdenziale-parlamento-regioni.html
+  - testo: "30 settembre 2020: il giudice interno di primo grado del Senato, la Commissione contenziosa, annulla in parte il ricalcolo."
+    fonte: "Corte costituzionale, sentenza 237/2022, che cita la decisione n. 660/2020; testo in Gazzetta Ufficiale, 1ª serie speciale, n. 48 del 30 novembre 2022"
+    link: https://www.gazzettaufficiale.it/eli/id/2022/11/30/T-220237/s1
+  - testo: "28 novembre 2022: la Corte costituzionale dice che la delibera del Senato è una regola interna e deve giudicarla il giudice interno del Senato. Aggiunge che una legge darebbe regole più uniformi e che la Corte potrebbe controllarla."
+    fonte: "Corte costituzionale, comunicato del 28 novembre 2022 sulla sentenza 237/2022"
+    link: https://www.cortecostituzionale.it/documenti/comunicatistampa/CC_CS_20221128125853.pdf
+  - testo: "Luglio 2023: il giudice interno di secondo grado del Senato, il Consiglio di garanzia, toglie il taglio. Il collegio era ancora quello della legislatura precedente. Secondo un ordine del giorno accolto dai Questori del Senato, lo stesso Consiglio ha anche riconosciuto che serve una riduzione permanente dei vitalizi."
+    fonte: "Senato, resoconto dell'Assemblea, seduta n. 118 del 26 ottobre 2023, ordine del giorno G1"
+    link: https://www.parlamento.it/show-doc?id=1391924&leg=19&part=doc_dc&tipodoc=Resaula
+  - testo: "Secondo la stampa quella decisione vale dal 13 ottobre 2022 e riguarda 851 ex senatori e 444 familiari. I membri del collegio avrebbero votato senza seguire maggioranza e opposizione."
+    tipo: verificare
+    fonte: "Open, 7 luglio 2023, per la decorrenza e i voti; Leggioggi per i numeri"
+    link: https://www.open.online/2023/07/07/senato-stop-taglio-vitalizi-ex-senatori-cosa-e-successo/
+  - testo: "2024 e 16 luglio 2025: alla Camera il Consiglio di giurisdizione (sentenza n. 5/2024) e poi il Collegio d'appello (sentenza n. 3/2025) confermano il taglio del 2018, salvo due aspetti tecnici. L'Ufficio di Presidenza applica la sentenza il 17 dicembre 2025. Secondo la stampa i ricorrenti erano circa 800 ex deputati."
+    fonte: "Camera dei deputati, Bollettino degli organi collegiali n. 27; numero dei ricorrenti da Open, 16 luglio 2025"
+    link: https://documenti.camera.it/leg19/boc/pdf/0027/leg.19.boc.0027.pdf
+  - testo: "8 ottobre 2026: l'Ufficio di Presidenza della Camera, guidato dal Presidente Lorenzo Fontana, abolisce dal 1° gennaio 2027 l'aumento annuale legato all'inflazione. Era previsto dalla stessa delibera che nel 2018 aveva tagliato i vitalizi. Il motivo scritto nell'atto: con i prezzi saliti dal 2021 costava troppo."
+    fonte: "Camera dei deputati, Bollettino degli organi collegiali n. 33, riunione dell'8 ottobre 2026 e allegato 2"
+    link: https://documenti.camera.it/leg19/boc/pdf/0033/leg.19.boc.0033.pdf
+  - testo: "Nella stessa riunione il Segretario generale comunica che la Camera pagherà gli aumenti già maturati prima dell'abolizione, «nei limiti delle somme già inscritte in bilancio». Il giorno prima i Questori avevano deciso sulla rivalutazione 2022-2025. I soldi vanno agli ex deputati con il vitalizio, ma anche a quelli con la pensione nata nel 2012."
+    fonte: "Camera dei deputati, Bollettino degli organi collegiali n. 33, riunioni del 7 e dell'8 ottobre 2026"
+    link: https://documenti.camera.it/leg19/boc/pdf/0033/leg.19.boc.0033.pdf
+  - testo: "Secondo la stampa gli arretrati sono circa 42,5 milioni, da pagare tra novembre e dicembre 2026. La cifra verrebbe da un documento interno della Camera e da un messaggio dell'associazione degli ex parlamentari. Nessun atto pubblico che abbiamo trovato la riporta o conferma che il pagamento sia finito."
+    tipo: verificare
+    fonte: "Domani, 16 novembre 2026, per i tempi; La Capitale News e TuttoNotizie per la cifra"
+    link: https://www.lacapitalenews.it/politica/soldi-ai-politici-si-ai-magistrati-no/
+  - testo: "22 dicembre 2026: in Aula un Questore del Senato annuncia per gennaio una riunione con tutti i gruppi, convocata dal Presidente Ignazio La Russa, «per decidere ed eventualmente deliberare». Il Questore parla degli ex parlamentari con condanne definitive. Nella stessa seduta un senatore del Movimento 5 Stelle dice che si parlerà anche dei vitalizi maturati fino al 2011. Per ora è un annuncio, non una decisione."
+    fonte: "Senato, resoconto dell'Assemblea, seduta n. 487 del 22 dicembre 2026"
+    link: https://www.parlamento.it/show-doc?id=1533368&idoggetto=0&leg=19&part=doc_dc&tipodoc=Resaula
+  - testo: "La legge di bilancio 2027, in vigore dal 1° gennaio, non parla dei vitalizi dei parlamentari. Non ne abbiamo trovati nemmeno nei testi delle leggi di bilancio 2023, 2024 e 2026. Le leggi dello Stato citate dalla Camera su questo tema riguardano i consiglieri regionali."
+    fonte: "Legge 30 dicembre 2026, n. 242, Gazzetta Ufficiale n. 302, supplemento ordinario n. 48; leggi 197/2022, 213/2023 e 199/2025; Camera dei deputati. Ricerca GovernAI per parole, che non legge le tabelle pubblicate come immagini"
+    link: https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf
+tabella_titolo: "Spesa della Camera per i vitalizi"
+tabella:
+  - ["Voce", "2025 (previsione definitiva)", "2026 (previsione)"]
+  - ["Vitalizi diretti", "60,0 milioni", "64,0 milioni"]
+  - ["Vitalizi di reversibilità", "21,2 milioni", "25,0 milioni"]
+  - ["Totale", "81,2 milioni", "89,0 milioni"]
+tabella_fonte: "Camera dei deputati, bilancio interno (Doc. VIII n. 8); totale calcolato da noi. Inoltre restano accantonati 103,7 milioni legati al ricalcolo del 2018. Sono previsioni, non spese già fatte. Il bilancio del Senato non era leggibile: i suoi numeri sono da verificare."
+manca:
+  - "Chi decide: sui vitalizi decidono le Camere, che sono autonome (si chiama «autodichia»), non il governo."
+  - "L'altra metà della storia: alla Camera il taglio è rimasto e l'aumento legato ai prezzi non c'è più dal 1° gennaio 2027."
+  - "La differenza tra Senato e Camera, che sul taglio del 2018 hanno deciso in modo opposto."
+  - "La pensione dei parlamentari eletti dal 2012 è un'altra cosa: si calcola sui contributi."
+punti_di_vista:
+  - chi: Di chi chiede tagli ai costi della politica
+    testo: "I vitalizi calcolati prima del 2012 restano più generosi di quanto i contributi giustifichino: il ricalcolo andrebbe applicato ovunque, anche al Senato, con una legge invece che con delibere interne."
+  - chi: Garantista
+    testo: "Togliere diritti già maturati è delicato: servono proporzione e tutele per chi è in difficoltà. Si può ridurre, ma con gradualità e regole uguali per tutti i pensionati. Anche fermare l'aumento legato ai prezzi riduce, anno dopo anno, il valore dell'assegno."
+  - chi: Istituzionale
+    testo: "Il problema è che le Camere giudicano da sole le proprie spese. Si propone che sui trattamenti degli ex parlamentari decida un organo indipendente, con bilanci chiari e confrontabili."
+valori: [FID, CIT, EQU]
+domande:
+  - "Chi ha davvero il potere di decidere sui vitalizi? Il nome nel titolo è quello giusto?"
+  - "La notizia racconta anche le decisioni che vanno nel verso opposto?"
+  - "Si parla di una decisione già presa o solo di un annuncio?"
+da_verificare:
+  - "Data esatta della decisione del Senato del luglio 2023. La stampa dice 5 luglio e ne dava notizia già il 7; il resoconto del Senato dice 12 luglio. Non abbiamo trovato il testo né il numero della decisione."
+  - "Costo annuo del ripristino al Senato: la stampa dice 40-60 milioni, l'associazione degli ex parlamentari poco meno di 6. Per il 2024 Affaritaliani indica 51,1 milioni di spesa totale per vitalizi diretti e di reversibilità. Il bilancio interno del Senato non si apre in automatico: va letto a mano."
+  - "Importo degli arretrati della Camera, periodo esatto (2022-2025 o 2022-2026) e conferma del pagamento. Il primo riscontro ufficiale può essere il rendiconto 2026 della Camera."
+  - "Esito della riunione di gennaio 2027 al Senato: se riguarda solo i condannati o tutti i vitalizi maturati fino al 2011."
+  - "Nuovi atti della Camera dopo ottobre 2026: l'ultimo Bollettino degli organi collegiali che abbiamo trovato è il n. 33, che arriva al 28 ottobre."
+  - "Legge di bilancio 2025 (207/2024): il testo in Gazzetta Ufficiale è in gran parte un'immagine e non l'abbiamo potuto controllare."
+fonti:
+  - [https://www.gazzettaufficiale.it/eli/id/2022/11/30/T-220237/s1, "Corte costituzionale, sentenza 237/2022, in Gazzetta Ufficiale"]
+  - [https://www.cortecostituzionale.it/documenti/comunicatistampa/CC_CS_20221128125853.pdf, "Corte costituzionale, comunicato sulla sentenza 237/2022"]
+  - [https://temi.camera.it/leg19DIL/temi/19_trattamento-previdenziale-parlamento-regioni.html, "Camera dei deputati, trattamento previdenziale dei parlamentari"]
+  - [https://documenti.camera.it/leg19/boc/pdf/0033/leg.19.boc.0033.pdf, "Camera dei deputati, Bollettino degli organi collegiali n. 33"]
+  - [https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/IndiceETesti/008/008/INTERO.pdf, "Camera dei deputati, bilancio interno 2026"]
+  - ["https://www.parlamento.it/show-doc?id=1533368&idoggetto=0&leg=19&part=doc_dc&tipodoc=Resaula", "Senato, seduta n. 487 del 22 dicembre 2026"]
+  - [https://www.open.online/2024/04/28/vitalizio-condannati-governo-meloni-fc/, "Open Fact-checking, 2024, su un caso collegato"]
+  - [https://github.com/FabioDeLuca1977/governai/blob/main/benchmark/notizie_vitalizi_e_metodo.md, "La nostra ricerca completa"]
+correzioni:
+  - "7 dic 2026: verificati sugli atti della Camera (Bollettini degli organi collegiali n. 27 e 33) l'abolizione della rivalutazione e la decisione sugli arretrati; aggiunte le sentenze interne della Camera; restano da fonte secondaria l'importo degli arretrati e i numeri del Senato."
+  - "1 gen 2027: corretta la frase sugli arretrati. Davamo per ufficiale il pagamento a novembre e dicembre, ma l'atto della Camera dice solo che la somma sarà pagata: i mesi vengono dalla stampa. Aggiunto che gli arretrati vanno anche a chi ha la pensione nata nel 2012 e che la cifra, secondo la stampa, viene anche da un documento interno della Camera. Aggiunto l'annuncio del Senato per gennaio 2027."
+
+# solo nella bozza
+motivo: >-
+  fonte cambiata, ma è solo un fatto tecnico: la pagina della Corte costituzionale ora mostra ai programmi automatici
+  un controllo anti-robot e la nostra impronta era quella del controllo, non della sentenza. Usiamo il testo in
+  Gazzetta Ufficiale e il comunicato della Corte. Giudizio invariato; aggiornati l'abolizione in vigore dal 1° gennaio
+  2027, la legge di bilancio 2027, gli arretrati e l'annuncio del Senato
+controllo:
+  esito: concorda_con_correzioni
+  note: >-
+    Controllo del 1° gennaio 2027. Ho aperto tutti i link della bozza e confrontato numeri, date e attribuzioni con:
+    sentenza 237/2022 (testo integrale in Gazzetta Ufficiale) e comunicato della Corte; Bollettini della Camera n. 27
+    e 33; bilancio interno della Camera (pagina 157: 60,0 e 64,0, 21,2 e 25,0 milioni; accantonamento di 103,7
+    milioni); resoconti del Senato n. 118 e 487; Open, La Capitale News, Domani, Leggioggi e TuttoNotizie.
+    Nei testi delle leggi 242/2026, 199/2025, 213/2023 e 197/2022 ho rifatto la ricerca per parole: nessuna norma sui
+    vitalizi dei parlamentari; le tabelle pubblicate come immagini restano escluse.
+    CORREZIONI: 1) seduta del 22 dicembre 2026: chi parla dei vitalizi fino al 2011 è il senatore Patuanelli, che il
+    resoconto non indica come capogruppo; secondo la stampa dal febbraio 2026 il capogruppo è un altro senatore.
+    Ora la scheda dice «un senatore del Movimento 5 Stelle». 2) Primo fatto: la pagina della Camera non dice chi decise
+    la riforma del 2012, lo dice la sentenza 237/2022; aggiunta alla fonte.
+    GIUDIZIO: «fuorviante» segue dai fatti e dalla scala: gli aumenti ci sono, ma li hanno decisi organi interni delle
+    Camere. I dati della sola stampa sono segnati da verificare o attribuiti alla stampa; i voti non sono attribuiti
+    per nome; nessuna citazione supera 15 parole; le parti politiche sono trattate allo stesso modo.
+    DUBBI: a) le pagine citate non nominano i Presidenti Fico e Casellati per le delibere del 2018: il ruolo è noto, ma
+    conviene aggiungere una fonte primaria. b) Per gli arretrati Domani scrive 2022-2026, l'atto dei Questori
+    2022-2025: è già tra i punti da verificare. c) I costi del Senato (40-60, 6 e 51,1 milioni) non li ho
+    ricontrollati: sono solo tra i punti da verificare.
+    LINK NON APERTI: nessuno tra quelli della bozza. La scheda della sentenza sul sito della Corte, usata dalla
+    versione pubblicata, mostra un controllo anti-robot: non l'ho aggirato e ho letto la Gazzetta Ufficiale.

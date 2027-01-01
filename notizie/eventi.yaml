@@ -58,7 +58,8 @@ eventi:
     nome: Festa o convention nazionale di Forza Italia
     partito: Forza Italia
     luogo: da confermare
-    periodo_usuale: da confermare
+    periodo_usuale: "fine settembre - metà ottobre (nome e città cambiano ogni anno)"
+    fonte_periodo: "https://www.open.online/2025/09/28/antonio-tajani-futuro-forza-italia-berlusconi-campania-civico/ ; https://www.ilfattoquotidiano.it/2026/07/31/forza-italia-tajani-evento-milano-notizie/8466042/ (ricerca del 2027-01-01)"
     programma: da trovare (sito di Forza Italia)
     prossima_edizione: da confermare
 
@@ -66,7 +67,8 @@ eventi:
     nome: Festa o assemblea nazionale di Alleanza Verdi e Sinistra
     partito: Alleanza Verdi e Sinistra (Europa Verde, Sinistra Italiana)
     luogo: da confermare
-    periodo_usuale: da confermare
+    periodo_usuale: "prima metà di settembre (festa nazionale «Terra!», Roma)"
+    fonte_periodo: "https://www.affaritaliani.it/coffee/gallery/fratoianni-bonelli-schlein-conte-magi-e-la-salis-avs-sceglie-politica-scienza-e-spettacolo-per-la-festa-nazionale-935340.html ; https://www.liberoquotidiano.it/news/politica/48907384/ilaria-salis-nome-sparisce-festa-partito/ (ricerca del 2027-01-01)"
     programma: da trovare
     prossima_edizione: da confermare
 
@@ -82,7 +84,8 @@ eventi:
     nome: Assemblea o congresso di +Europa
     partito: +Europa
     luogo: da confermare
-    periodo_usuale: da confermare
+    periodo_usuale: "febbraio, solo negli anni di congresso (2023 e 2025; nel 2021 fu a luglio)"
+    fonte_periodo: "https://pagellapolitica.it/articoli/magi-segretario-piu-europa ; https://www.aldeparty.eu/event/piu-europa-congress-38 (ricerca del 2027-01-01)"
     programma: da trovare
     prossima_edizione: da confermare
 
@@ -90,7 +93,8 @@ eventi:
     nome: Evento nazionale di Noi Moderati
     partito: Noi Moderati
     luogo: da confermare
-    periodo_usuale: da confermare
+    periodo_usuale: "fine novembre (assemblea nazionale)"
+    fonte_periodo: "https://www.varesenews.it/2025/11/cattaneo-allassemblea-nazionale-di-noi-moderati-alle-elezioni-politiche-del-2027-puntiamo-a-raggiungere-il-5/2422660/ ; https://www.affaritaliani.it/milano/milano-2027-lupi-non-si-fa-da-parte-chiedere-pari-dignita-non-e-elemosinare-un-candidato-sindaco.html (ricerca del 2027-01-01)"
     programma: da trovare
     prossima_edizione: da confermare
 
