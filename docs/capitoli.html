@@ -42,18 +42,18 @@
 <main class="cap" id="contenuto">
   <h1>Le spese dello Stato, voce per voce</h1>
   <p>Scrivi una parola: ti mostriamo le voci del bilancio dello Stato che la contengono, con le cifre e il documento ufficiale.</p>
-  <p><a class="off" href="#guardare" id="salta">Vai alle nove spese che fanno discutere</a></p>
+  <p><a class="off" href="#guardare" id="salta">Vai alle dieci spese che fanno discutere</a></p>
   <form id="modulo" role="search"><div class="riga">
     <div class="c"><label for="q">Che cosa cerchi?</label><input id="q" type="search" maxlength="80" autocomplete="off" placeholder="Per esempio: fondazioni"></div>
     <div class="m"><label for="min">Ministero</label><select id="min"><option value="">Tutti</option></select></div>
   </div></form>
   <div class="esempi" id="esempi" role="group" aria-label="Ricerche di esempio"></div>
-  <p class="avviso">Le cifre del 2027 sono quelle del testo presentato dal governo in autunno. La legge approvata a dicembre può averne cambiate alcune: le aggiorneremo con la legge finale.</p>
+  <p class="avviso" id="avviso-legge">Le cifre del 2027 sono quelle del testo presentato dal governo in autunno. La legge finale può averne cambiate alcune.</p>
   <div id="esito" aria-live="polite"><p id="conto">Carico le voci…</p></div>
   <div id="lista"></div>
   <button type="button" class="altre" id="altre" hidden>Mostra altre voci</button>
 
-  <section id="guardare"><h2>Nove spese che fanno discutere</h2>
+  <section id="guardare"><h2>Dieci spese che fanno discutere</h2>
     <p>Nessun dato può dire che una spesa è «inutile»: è un giudizio, e spetta a te. Per questo facciamo a ogni spesa le stesse cinque domande.</p>
     <p>Le abbiamo scelte noi, per quattro motivi: pagano un ritardo o un errore dello Stato, i soldi restano fermi, il risultato non è chiaro, oppure aiutano poche persone. Non sono le uniche. Le ragioni a favore e contro le abbiamo scritte noi: non sono frasi di qualcuno.</p>
     <div id="voci"></div>
@@ -62,7 +62,7 @@
   <section id="peso"><h2>Quanto pesano le spese piccole</h2>
     <p id="peso-frase"></p>
     <div class="tab" tabindex="0" role="region" aria-label="Voci del 2027 divise per grandezza"><table><thead><tr><th class="t" scope="col">Grandezza della voce</th><th scope="col">Quante voci</th><th scope="col">Quanto valgono in tutto</th></tr></thead><tbody id="fasce"></tbody></table></div>
-    <p class="nota2">Bilancio dello Stato 2027, testo d'autunno, senza la restituzione dei prestiti. Somme nostre.</p>
+    <p class="nota2">Bilancio dello Stato 2027, testo d'autunno, senza la restituzione dei prestiti. Somme nostre. <span id="peso-legge"></span></p>
   </section>
 
   <section><h2>Come leggere le cifre</h2>
@@ -72,10 +72,11 @@
       <p>Qui c'è il bilancio dello Stato, cioè dei ministeri. Non ci sono i bilanci di Regioni, Comuni e INPS, ma ci sono i soldi che lo Stato dà loro. Abbiamo tolto la restituzione dei prestiti.</p>
       <p>Mancano gli anni 2023, 2024 e 2026: il sito ufficiale che li pubblica è in manutenzione. Quando una voce ha cambiato contenuto fra il 2025 e il 2027, non mostriamo il confronto.</p>
       <p>Il programma controlla che la somma di tutte le voci del 2027 torni, all'euro, con i totali dei documenti ufficiali.</p>
-      <p>Fonti: <a href="https://www.rgs.mef.gov.it/VERSIONE-I/attivita_istituzionali/formazione_e_gestione_del_bilancio/bilancio_di_previsione/bilancio_finanziario/">Ragioneria generale dello Stato, bilancio 2027-2029 per capitoli</a>; Rendiconto dello Stato 2025 per capitoli, dati aperti OpenBDAP.</p>
+      <p>La legge finale pubblica le cifre per gruppi di voci, non voce per voce. Abbiamo confrontato ogni gruppo con il testo d'autunno. Se il totale è uguale all'euro, le voci che contiene sono con ogni probabilità le stesse. Se è cambiato, lo scriviamo sotto la voce. Quando usciranno le tabelle finali voce per voce, le useremo.</p>
+      <p>Fonti: <a href="https://www.rgs.mef.gov.it/VERSIONE-I/attivita_istituzionali/formazione_e_gestione_del_bilancio/bilancio_di_previsione/bilancio_finanziario/">Ragioneria generale dello Stato, bilancio 2027-2029 per capitoli</a>; <a href="https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf">legge 242 del 2026 in Gazzetta Ufficiale</a> (file grande); Rendiconto dello Stato 2025 per capitoli, dati aperti OpenBDAP.</p>
     </details>
   </section>
 </main>
-<script src="capitoli.js?v=20261231b"></script>
+<script src="capitoli.js?v=20270102a"></script>
 </body>
 </html>

@@ -74,7 +74,7 @@ notizie:
     valori: [FUT, EQU, FID]
     proposte: [02-C3]
     domande: ['Da che anno vale la regola di cui parla il post? Chi governava allora?', 'Si critica una legge, o una promessa non mantenuta? Sono due cose diverse.', 'Chi chiede di fermare gli aumenti dice come pagarli?']
-    da_verificare: ['Il Parlamento ha approvato la legge di bilancio 2027 il 29 dicembre 2026. La sintesi ufficiale non parla dell''aumento di un mese nel 2027: per quello che sappiamo resta. C''è invece una nuova uscita anticipata, in prova: 64 anni di età e 39 anni di contributi per gli uomini, 38 per le donne, raggiunti entro il 31 dicembre 2026. Si può chiedere solo fino al 30 aprile 2027. L''assegno si calcola tutto sui contributi versati e, fino all''età di vecchiaia, non può superare quattro volte il minimo (sintesi del Senato, 23 dicembre 2026, commi 212-221). Ricontrolliamo tutto sul testo in Gazzetta Ufficiale.']
+    da_verificare: ['La legge di bilancio 2027 è in vigore dal 1° gennaio. Non cambia l''aumento di un mese previsto per il 2027. C''è invece una nuova uscita anticipata, in prova: 64 anni di età e 39 anni di contributi per gli uomini, 38 per le donne, raggiunti entro il 31 dicembre 2026. Si può chiedere solo fino al 30 aprile 2027. L''assegno si calcola tutto sui contributi versati e, fino all''età di vecchiaia, non può superare quattro volte il minimo (legge 242 del 2026, articolo 1, commi 212-221).']
     fonti:
     - ['https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2011-12-06;201~art24', 'Normattiva, decreto-legge 201/2011, art. 24 (riforma Fornero)']
     - ['https://servizi2.inps.it/CircolariZIP/Circolare%20numero%2062%20del%2004-04-2018.pdf', 'INPS, circolare 62/2018: 67 anni dal 2019']
@@ -887,14 +887,94 @@ notizie:
       - 'I 52 miliardi alle imprese, i 46 a Comuni e Regioni e i 56 per le opere: il messaggio non spiega che cosa contano.'
       - 'I soldi ai giornali e alla sanità privata: «palate di milioni» non è una cifra.'
       - 'I soldi alla Sicilia: 5,2 miliardi, senza dire per che cosa e in quali anni.'
+  - id: aci-legge-bilancio-2027
+    tipo: notizia
+    origine: Domanda di un cittadino
+    titolo: Lo Stato paga l'ACI con la legge di bilancio 2027
+    tema: Conti pubblici
+    data: '2027-01-02'
+    riverifica: '2027-04-15'
+    giudizio: in_parte
+    in_breve: >-
+      È vero: la legge dà all'Automobile Club d'Italia 10 milioni nel 2027, 10 nel 2028 e 30 ogni anno dal 2029. Manca però
+      un pezzo: nel 2025 era l'ACI a dover versare 50 milioni allo Stato, e altri 50 nel 2026. È corretto? La legge
+      è stata approvata dal Parlamento e l'ACI è un ente pubblico. Il punto debole è un altro: la legge non dice a che cosa
+      servono i soldi, né perché triplicano.
+    tabelle:
+      - titolo: Chi deve dare soldi a chi secondo le leggi, in milioni di euro
+        righe:
+          - ['Anno', 'Dall''ACI allo Stato', 'Dallo Stato all''ACI']
+          - ['2025', '50', '0']
+          - ['2026', '50', '0']
+          - ['2027', '0', '10']
+          - ['2028', '0', '10']
+          - ['Ogni anno dal 2029', '0', '30']
+        fonte: 'Legge 207 del 2024, comma 867; legge 199 del 2025, comma 736; legge 242 del 2026, comma 881. Solo questo contributo: i soldi per la Formula 1 e per la causa con la Sicilia sono a parte'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016fvol3.pdf#page=384'
+      - titolo: Da dove arrivano i soldi dell'ACI, in milioni di euro nel 2025
+        righe:
+          - ['Voce', 'Milioni']
+          - ['Registro dei veicoli: pratiche e certificati', '257,1']
+          - ['Gare e servizi sportivi', '79,8']
+          - ['Quote dei soci', '35,0']
+          - ['Servizi sul bollo auto', '31,1']
+          - ['Accesso alle banche dati', '20,1']
+        fonte: 'ACI, bilancio 2025, pagina 154 del file. Sono le voci principali, non tutte'
+        link: 'https://www.camera.it/temiap/2026/08/05/OCD177-9190.pdf#page=154'
+    fatti:
+      - testo: 'La norma è una sola frase: dà i soldi e indica gli anni. Non scrive uno scopo, una data di fine o un controllo sui risultati.'
+        fonte: 'Legge 242 del 2026, articolo 1, comma 881'
+        link: 'https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf#page=203'
+      - testo: 'Il contributo non era nella proposta di ottobre. È stato aggiunto durante l''esame alla Camera.'
+        fonte: 'Camera dei deputati, dossier sulla legge di bilancio 2027, volume III, comma 881'
+        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016fvol3.pdf#page=384'
+      - testo: 'Il primo testo della modifica chiedeva 28,9 milioni l''anno. Poi la cifra è scesa a 10 per i primi due anni.'
+        fonte: 'Open, 15 dicembre 2026'
+        link: 'https://www.open.online/2026/12/15/manovra-geronimo-la-russa-aci-finansziamento/'
+        tipo: verificare
+      - testo: 'I tecnici della Camera hanno notato che la relazione sui costi indica i 30 milioni solo per il 2029, mentre la norma li dà ogni anno.'
+        fonte: 'Today, dicembre 2026'
+        link: 'https://www.today.it/economia/stop-bollo-auto-soldi-aci-manovra-2027.html'
+        tipo: verificare
+      - testo: 'L''ACI ha chiuso il 2025 con una perdita di 37,6 milioni. Senza i 50 milioni versati allo Stato avrebbe guadagnato 12,4 milioni.'
+        fonte: 'ACI, bilancio 2025, pagina 4 del file'
+        link: 'https://www.camera.it/temiap/2026/08/05/OCD177-9190.pdf#page=4'
+      - testo: 'A fine 2025 l''ACI aveva un patrimonio di 213,7 milioni, sceso dai 251,3 di un anno prima. I soldi in cassa erano 56,4 milioni, contro 99,1.'
+        fonte: 'ACI, bilancio 2025, pagina 57 del file'
+        link: 'https://www.camera.it/temiap/2026/08/05/OCD177-9190.pdf#page=57'
+      - testo: 'Nel 2024 il registro dei veicoli ha reso all''ACI 51 milioni. La gestione del bollo ne ha persi 39,9 e le attività generali dell''ente 55,4.'
+        fonte: 'Corte dei conti, controllo sull''ACI per il 2024, pagina 115 del file'
+        link: 'https://trasparenza.aci.it/aci/download/161595.html'
+      - testo: 'La stessa legge paga anche una vecchia causa: 43,5 milioni alla Regione siciliana tra il 2028 e il 2029. Sono bolli del 1995-1998 che l''ACI aveva riscosso e, secondo una sentenza del 2025, non aveva versato. I soldi partono solo se l''ACI e la Regione firmano un accordo.'
+        fonte: 'Legge 242 del 2026, articolo 1, commi 770 e 771'
+        link: 'https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf#page=177'
+      - testo: 'Per i Gran Premi di Formula 1 c''è un altro aiuto: 5 milioni l''anno fino al 2032. Ne parliamo nella pagina «Le spese dello Stato, voce per voce».'
+        fonte: 'Decreto-legge 73 del 2025, articolo 15'
+        link: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-05-21;73~art15'
+      - testo: 'La legge dà all''ACI anche lavoro in più: chi gestisce il registro dei veicoli deve fornire a chi riscuote il bollo i dati per applicare le nuove esenzioni.'
+        fonte: 'Legge 242 del 2026, articolo 1, comma 10'
+        link: 'https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf'
+    manca:
+      - 'Che l''ACI è un ente pubblico, ma ha anche soci che pagano una quota. Una parte del suo lavoro è per tutti, come il registro dei veicoli. Un''altra è per i soci o per lo sport.'
+      - 'Che la legge non collega i 10 o i 30 milioni a nessuno di questi lavori. Non si può dire, quindi, che servano per il registro o per il bollo.'
+    punti_di_vista:
+      - {chi: 'Chi è favorevole', testo: 'L''ACI fa servizi pubblici che servono a tutti. Negli ultimi due anni lo Stato gli ha chiesto molto, e ora la legge gli affida altro lavoro sul bollo: un contributo lo riequilibra.'}
+      - {chi: 'Chi è contrario', testo: 'Senza il versamento allo Stato i conti del 2025 sarebbero in attivo. Dare soldi per sempre, senza dire a che cosa servono, toglie la possibilità di controllare se sono spesi bene.'}
+      - {chi: 'Chi chiede più chiarezza', testo: 'Il contributo può avere un senso, ma va legato a un servizio preciso, con una cifra spiegata e un controllo ogni anno.'}
+    domande:
+      - 'Un aiuto pubblico dovrebbe sempre avere uno scopo scritto e una data di fine?'
+    da_verificare:
+      - 'Se l''ACI ha versato i 50 milioni del 2026.'
+      - 'Perché dal 2029 il contributo sale a 30 milioni: non abbiamo trovato una spiegazione ufficiale.'
+      - 'Il bilancio dell''ACI per il 2026, quando sarà pubblicato.'
   - id: voto-legge-bilancio-2027
     tipo: spiegazione
     titolo: La legge di bilancio la decide il Parlamento
     tema: Politica e istituzioni
-    data: '2026-12-29'
-    riverifica: '2027-01-05'
+    data: '2027-01-02'
+    riverifica: '2027-03-31'
     giudizio: troppo_semplice
-    avviso: 'Il Senato ha approvato la legge il 29 dicembre 2026, senza cambiare il testo della Camera. Mancano la firma del Presidente della Repubblica e la pubblicazione in Gazzetta Ufficiale. Le nuove regole valgono dal 1° gennaio 2027, salvo quelle con una data diversa.'
+    avviso: 'La legge è in vigore dal 1° gennaio 2027: è la legge 242 del 30 dicembre 2026. Alcune regole partono in una data diversa. Scheda aggiornata il 2 gennaio 2027.'
     in_breve: >-
       È vero che senza il sì di Camera e Senato la legge non passa. Ma il testo lo scrive il governo, e il Parlamento ne
       cambia solo una parte. Quest'anno la Camera ha accettato quasi tutte le modifiche in una sola seduta, finita all'alba
@@ -916,7 +996,7 @@ notizie:
           - ['27 dicembre', 'La commissione del Senato chiude senza finire l''esame', '1.252 richieste, tutte delle opposizioni']
           - ['29 dicembre, fiducia', 'Anche al Senato il governo chiede la fiducia: un solo voto sulla parte principale', '112 sì, 66 no, nessun astenuto']
           - ['29 dicembre, voto finale', 'Il Senato approva lo stesso testo della Camera. Il voto del Parlamento è finito', '107 sì, 60 no, nessun astenuto']
-          - ['Dopo il voto', 'Il Presidente della Repubblica firma la legge, che poi esce in Gazzetta Ufficiale', 'Entro il 31 dicembre, per valere dal 1° gennaio 2027']
+          - ['30 dicembre', 'Il Presidente della Repubblica firma la legge, che esce lo stesso giorno in Gazzetta Ufficiale. Vale dal 1° gennaio 2027', 'Legge 242 del 2026']
         fonte: 'Camera dei deputati, resoconti delle sedute 764, 765 e 766 e dossier; per novembre e per il Senato, giornali. Le fonti di ogni passaggio sono nei fatti qui sotto'
         link: 'https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis'
       - titolo: Com'era il testo e com'è diventato
@@ -985,43 +1065,42 @@ notizie:
       - {chi: 'Chi difende questo modo di fare', testo: 'Il governo risponde dei conti davanti all''Europa e a chi presta i soldi allo Stato. Con migliaia di richieste, senza fiducia si rischia di non finire entro il 31 dicembre.'}
       - {chi: 'Chi lo critica', testo: 'Una Camera su due vota, di fatto, senza poter cambiare niente. E centinaia di modifiche si votano in una notte, a pochi giorni dal voto finale: c''è poco tempo per leggerle bene.'}
     da_verificare:
-      - 'La firma del Presidente della Repubblica e il testo pubblicato in Gazzetta Ufficiale.'
       - 'I numeri di novembre e i voti del Senato, ora presi dai giornali, sui documenti ufficiali.'
   - id: spesa-600-miliardi
     tipo: notizia
     titolo: Il governo Meloni ha stanziato oltre 400 miliardi con le sue leggi, dal 2022 al 2026
     tema: Conti pubblici
-    data: '2026-12-29'
-    riverifica: '2027-01-05'
+    data: '2027-01-02'
+    riverifica: '2027-03-31'
     giudizio: in_parte
-    avviso: 'Il Parlamento ha approvato la legge di bilancio 2027 il 29 dicembre 2026. Mancano la firma del Presidente della Repubblica e la pubblicazione in Gazzetta Ufficiale. La tabella sul 2027 viene però dal testo di novembre: la aggiorniamo quando usciranno le tabelle finali.'
+    avviso: 'La legge è in vigore dal 1° gennaio 2027: è la legge 242 del 30 dicembre 2026. Il 2 gennaio abbiamo aggiornato la prima tabella con le cifre finali.'
     in_breve: >-
       Il numero viene dal governo: 406 miliardi in cinque anni. Ma comprende anche soldi che c'erano già e sono stati spostati.
       E non vuol dire che sono stati spesi tutti. Dove vanno i soldi delle nostre tasse? Il bilancio dello Stato per il 2027,
-      approvato il 29 dicembre 2026, vale circa 840 miliardi, senza la voce del debito. Le parti più grandi vanno a Regioni e Comuni, soprattutto per la
+      in vigore dal 1° gennaio, vale circa 843 miliardi, senza la voce del debito. Le parti più grandi vanno a Regioni e Comuni, soprattutto per la
       sanità, e alle pensioni.
     tabelle:
-      - titolo: Il bilancio dello Stato per il 2027 nel testo di novembre, senza la voce del debito
+      - titolo: Il bilancio dello Stato per il 2027 nella legge finale, senza la voce del debito
         righe:
           - ['Dove vanno i soldi', 'Miliardi', 'Su 100 euro']
-          - ['Regioni e Comuni, più di metà per la sanità', '166,8', '20,3']
-          - ['Soprattutto rimborsi di tasse e giri contabili, poi fisco e Guardia di Finanza', '129,2', '15,7']
-          - ['Pensioni, la parte pagata dallo Stato', '115,0', '14,0']
-          - ['Famiglia, invalidità, aiuti sociali', '74,9', '9,1']
-          - ['Scuola', '64,3', '7,8']
-          - ['Europa e resto del mondo', '43,4', '5,3']
-          - ['Imprese', '38,1', '4,6']
-          - ['Difesa', '37,4', '4,5']
-          - ['Trasporti', '21,9', '2,7']
-          - ['Fondi ancora da dividere', '17,7', '2,2']
+          - ['Regioni e Comuni, più di metà per la sanità', '168,6', '20,0']
+          - ['Soprattutto rimborsi di tasse e giri contabili, poi fisco e Guardia di Finanza', '129,2', '15,3']
+          - ['Pensioni, la parte pagata dallo Stato', '114,9', '13,6']
+          - ['Famiglia, invalidità, aiuti sociali', '75,0', '8,9']
+          - ['Scuola', '64,3', '7,6']
+          - ['Imprese, con 27,9 miliardi di sconti per i lavori in casa', '56,6', '6,7']
+          - ['Europa e resto del mondo', '43,4', '5,1']
+          - ['Difesa', '37,5', '4,4']
+          - ['Trasporti', '21,9', '2,6']
+          - ['Fondi ancora da dividere', '18,1', '2,1']
           - ['Lavoro', '15,0', '1,8']
-          - ['Polizia e ordine pubblico', '13,9', '1,7']
+          - ['Polizia e ordine pubblico', '14,0', '1,7']
           - ['Giustizia', '11,9', '1,4']
           - ['Università', '11,8', '1,4']
-          - ['Tutte le altre voci', '61,3', '7,5']
-          - ['Totale', '822,4', '100']
-        fonte: 'Camera dei deputati, dossier sulla legge di bilancio 2027, volume III, tabella 10, testo di novembre 2026; parti su 100 calcolate da noi, arrotondate'
-        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016vol3.pdf#page=53'
+          - ['Tutte le altre voci', '61,0', '7,2']
+          - ['Totale', '843,0', '100']
+        fonte: 'Legge 242 del 2026, tabelle dei ministeri nella Gazzetta Ufficiale n. 302, supplemento 48/L; somme e parti su 100 calcolate da noi, arrotondate (dati/serie/10n_missioni_legge_2027.csv)'
+        link: 'https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf#page=321'
       - titolo: I 406 miliardi previsti dalle leggi del governo in cinque anni, 2022-2026
         righe:
           - ['Tema, come lo chiama il governo', 'Miliardi', 'Su 100 euro']
@@ -1065,7 +1144,7 @@ notizie:
         fonte: 'Quotidiano Sanità, 6 dicembre 2026'
         link: 'https://www.quotidianosanita.it/governo-e-parlamento/manovra-lannuncio-di-meloni-altri-600-milioni-per-la-sanita-il-fondo-sale-a-147-miliardi/'
         tipo: verificare
-      - testo: 'Nel testo della Camera i soldi aggiunti alla sanità a dicembre sono 510 milioni nel 2027 e altrettanti nel 2028, poi 260 l''anno. Nel 2027 sono divisi così: 500 milioni alle Regioni, che decidono come usarli, e 10 per le cure palliative, quelle che tolgono il dolore ai malati gravi. Non abbiamo trovato una spiegazione ufficiale della differenza con i 600 annunciati.'
+      - testo: 'Nella legge i soldi aggiunti alla sanità a dicembre sono 510 milioni nel 2027 e altrettanti nel 2028, poi 260 l''anno. Nel 2027 sono divisi così: 500 milioni alle Regioni, che decidono come usarli, e 10 per le cure palliative, quelle che tolgono il dolore ai malati gravi. Non abbiamo trovato una spiegazione ufficiale della differenza con i 600 annunciati.'
         fonte: 'Camera dei deputati, sintesi della legge di bilancio 2027, 21 dicembre 2026, commi 349-351'
         link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=68'
       - testo: 'I 510 milioni si sommano a 2.355 milioni già scritti nella stessa legge. In tutto la legge aggiunge alla sanità circa 2,9 miliardi per il 2027.'
@@ -1078,19 +1157,19 @@ notizie:
       - testo: 'La Camera ha approvato la legge il 22 dicembre 2026 con 210 sì e 139 no. Il Senato ha approvato lo stesso testo il 29 dicembre, con 107 sì e 60 no (i voti del Senato vengono dai giornali). Come si è arrivati fin qui lo spieghiamo nella scheda «La legge di bilancio la decide il Parlamento».'
         fonte: 'Camera dei deputati, resoconto della seduta 766; per il Senato Euronews e Il Politico Web, 29 dicembre 2026'
         link: 'https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=assemblea&tipoDoc=stenografico&nomefile=stenografico&idSeduta=0766'
-      - testo: 'La prima tabella è di novembre e fa 822 miliardi. A dicembre la Camera, su proposta del governo, ha tolto una norma che divideva in dieci anni 18,5 miliardi di sconti fiscali del Superbonus. Così pesano tutti sul 2027, nella voce imprese, e il totale sale a circa 840. Il Senato non ha cambiato niente. Le altre modifiche della Camera non le abbiamo ancora contate.'
-        fonte: 'Camera dei deputati, sintesi della legge di bilancio 2027, 21 dicembre 2026, e dossier volume III; somma nostra'
-        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf#page=22'
+      - testo: 'A novembre il totale era 822 miliardi, nella legge finale è 843. Quasi tutta la differenza viene dal Superbonus: a dicembre la Camera, su proposta del governo, ha tolto una norma che divideva in dieci anni 18,5 miliardi di sconti fiscali. Così pesano tutti sul 2027, nella voce imprese. Salgono anche i soldi per Regioni e Comuni, di 1,8 miliardi. Scendono le infrastrutture, di 0,6.'
+        fonte: 'Confronto nostro tra il dossier della Camera di novembre, volume III, tabella 10, e la legge 242 del 2026'
+        link: 'https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf#page=321'
         tipo: stima
       - testo: 'Quei 18,5 miliardi non aumentano il deficit che guarda l''Europa: erano già stati contati nel 2023.'
         fonte: 'Camera dei deputati, dossier sull''emendamento del governo 37.43, dicembre 2026'
         link: 'https://documenti.camera.it/leg19/dossier/pdf/VQ3174BIS_37.43.pdf'
       - testo: 'A parte, il bilancio 2027 mette circa 400 miliardi per il debito. Circa 290 servono a restituire vecchi prestiti, il resto è soprattutto interessi.'
-        fonte: 'Camera dei deputati, dossier sulla legge di bilancio 2027, volume III, tabella 10 e pagine sul Ministero dell''economia'
-        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016vol3.pdf#page=76'
-      - testo: 'I soldi vengono soprattutto dalle tasse: 703 miliardi previsti nel 2027, su 797 di entrate. Quello che manca si prende a prestito.'
-        fonte: 'Camera dei deputati, dossier sulla legge di bilancio 2027, volume III, tabella 1, previsioni prima della manovra'
-        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016vol3.pdf#page=15'
+        fonte: 'Legge 242 del 2026, tabella del Ministero dell''economia'
+        link: 'https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf#page=321'
+      - testo: 'I soldi vengono soprattutto dalle tasse: 706 miliardi previsti nel 2027, su 800 di entrate. Quello che manca si prende a prestito.'
+        fonte: 'Legge 242 del 2026, quadro generale riassuntivo (dati/serie/10n_saldi_legge_2027.csv)'
+        link: 'https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf#page=321'
       - testo: 'Le leggi del governo in carica prevedono 405,97 miliardi per gli anni 2022-2026. Al 30 settembre 2026 ne erano utilizzabili 403,19. «Utilizzabili» vuol dire che le regole per usarli ci sono, non che sono stati spesi. Contando anche soldi di leggi precedenti, sbloccati dopo, il governo arriva a 412,8 miliardi.'
         fonte: 'Dipartimento per il programma di Governo, sedicesima relazione, pagine 25 e 31'
         link: 'https://www.programmagoverno.gov.it/media/fhmaqn04/relazione-al-30-09-2026.pdf#page=25'
@@ -1129,7 +1208,6 @@ notizie:
       - {chi: 'Chi le critica', testo: 'La sanità è cresciuta un po'' meno dei prezzi e la voce «esclusione sociale» si è quasi dimezzata. E il governo mette nel conto anche soldi che c''erano già.'}
     da_verificare:
       - 'Perché da 600 milioni annunciati si è passati a 510 nel testo.'
-      - 'Le tabelle finali della legge di bilancio 2027, dopo la pubblicazione in Gazzetta Ufficiale.'
       - 'Come è divisa la spesa del 2025, quando Eurostat pubblicherà i dati per voce.'
       - 'La relazione non spiega se nei 406 miliardi ci sono anche i tagli di tasse.'
       - 'Quali aiuti di preciso stanno nella voce «esclusione sociale».'
@@ -1139,10 +1217,10 @@ notizie:
     origine: Domanda di un cittadino
     titolo: La legge di bilancio 2027 ha dato nuovi bonus per ristrutturare casa?
     tema: Casa e fisco
-    data: '2026-12-29'
-    riverifica: '2027-01-05'
+    data: '2027-01-02'
+    riverifica: '2027-03-31'
     giudizio: in_parte
-    avviso: 'Il Parlamento ha approvato la legge di bilancio 2027 il 29 dicembre 2026. Mancano la firma del Presidente della Repubblica e la pubblicazione in Gazzetta Ufficiale.'
+    avviso: 'La legge è in vigore dal 1° gennaio 2027: è la legge 242 del 30 dicembre 2026. Il 2 gennaio abbiamo ricontrollato percentuali e limiti di spesa sul testo della legge.'
     in_breve: >-
       Non sono bonus nuovi: sono quelli del 2026, con le stesse percentuali, prolungati di un anno. Per i lavori pagati nel
       2027 recuperi il 50% della spesa se la casa è tua e ci abiti, il 36% negli altri casi. Senza la legge si scendeva al
@@ -1152,7 +1230,7 @@ notizie:
       rate: 10
       anni:
         - {anno: 2026, alta: 50, bassa: 36, limite: 96000}
-        - {anno: 2027, alta: 50, bassa: 36, limite: 96000, senza: {alta: 36, bassa: 30}, avviso: 'La legge aspetta ancora la pubblicazione in Gazzetta Ufficiale.'}
+        - {anno: 2027, alta: 50, bassa: 36, limite: 96000, senza: {alta: 36, bassa: 30}}
         - {anno: 2028, alta: 30, bassa: 30, limite: 48000}
         - {anno: 2029, alta: 30, bassa: 30, limite: 48000}
         - {anno: 2030, alta: 30, bassa: 30, limite: 48000}
@@ -1230,9 +1308,9 @@ notizie:
       - testo: 'Chi guadagna più di 75.000 euro ha un tetto alle spese su cui può avere sconti. Senza figli a carico, il tetto è di 7.000 euro l''anno; oltre 100.000 euro di reddito è di 4.000. Con i figli sale. Per i lavori in casa conta solo la parte dell''anno: per 40.000 euro di lavori, 4.000. Le spese sanitarie e i lavori pagati fino al 2024 non contano.'
         fonte: 'Agenzia delle entrate, circolare 6/E del 29 maggio 2025, pagine da 7 a 10'
         link: 'https://www.agenziaentrate.gov.it/portale/documents/20143/8410823/CIRCOLARE_RIORDINO_DETRAZIONI+n.+6+del+29+maggio+2025.pdf/41d27442-ed03-83bb-abd9-b2c236043a5b#page=7'
-      - testo: 'Anche il bonus mobili resta nel 2027: 50% su una spesa massima di 5.000 euro. Vale solo per chi usa anche il bonus ristrutturazioni, con lavori cominciati dal 1° gennaio 2026. Se per quei lavori hai già usato il bonus nel 2026, i mobili già comprati si tolgono dai 5.000 euro. Attenzione: nella proposta di ottobre c''erano solo i mobili, non più i grandi elettrodomestici.'
-        fonte: 'Camera dei deputati, sintesi della legge di bilancio 2027, 23 dicembre 2026, comma 19; per gli elettrodomestici, dossier sui costi della proposta, pagine 26 e 27'
-        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf#page=23'
+      - testo: 'Anche il bonus mobili resta nel 2027: 50% su una spesa massima di 5.000 euro. Vale solo per chi usa anche il bonus ristrutturazioni, con lavori cominciati dal 1° gennaio 2026. Se per quei lavori hai già usato il bonus nel 2026, i mobili già comprati si tolgono dai 5.000 euro. Attenzione: la legge parla solo di mobili. I grandi elettrodomestici, ammessi fino al 2026, non sono più nominati.'
+        fonte: 'Legge 242 del 2026, articolo 1, comma 19'
+        link: 'https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf#page=7'
       - testo: 'Le caldaie che funzionano solo a gas, o con altri combustibili fossili, restano escluse, sia se cambi la vecchia sia se ne metti una nuova. Sono esclusi anche i lavori che servono solo a montarle. Sono ammessi gli apparecchi ibridi, che uniscono pompa di calore e caldaia.'
         fonte: 'Camera dei deputati, dossier sulla legge di bilancio 2027, volume I, comma 19, pagine 57 e 58; Agenzia delle entrate, istruzioni sul recupero del patrimonio edilizio, 2026, pagine 4 e 30'
         link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016hvol1.pdf#page=57'
@@ -1240,8 +1318,8 @@ notizie:
         fonte: 'Camera dei deputati, dossier sulla legge di bilancio 2027, volume I, comma 19'
         link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016hvol1.pdf#page=55'
       - testo: 'Per comprare elettrodomestici che consumano poco ci sono 50 milioni nel 2027. È un contributo a parte, con regole sue.'
-        fonte: 'Camera dei deputati, sintesi della legge di bilancio 2027, 23 dicembre 2026, comma 20'
-        link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf#page=23'
+        fonte: 'Legge 242 del 2026, articolo 1, comma 20'
+        link: 'https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf#page=7'
       - testo: 'Prolungare i quattro bonus costa allo Stato circa 6,7 miliardi in più rispetto alle regole che sarebbero valse senza la legge, divisi tra il 2027 e il 2038. Di questi, 4,7 sono per il bonus ristrutturazioni. Non è il costo totale dei bonus. Il conto toglie già le tasse in più che arrivano dai lavori aggiuntivi.'
         fonte: 'Camera dei deputati, Servizio Bilancio, dossier sui costi della proposta di ottobre 2026, pagine da 34 a 36 del documento; somma nostra'
         link: 'https://documenti.camera.it/leg19/dossier/pdf/VQ3174_1.pdf#page=35'
@@ -1266,8 +1344,8 @@ notizie:
     domande:
       - 'È meglio uno sconto fiscale per tutti o un aiuto più grande solo per chi ha un reddito basso?'
     da_verificare:
-      - 'Il testo pubblicato in Gazzetta Ufficiale. Le guide dell''Agenzia delle entrate che citiamo sono state scritte prima della nuova legge.'
-      - 'Se il bonus mobili vale ancora per i grandi elettrodomestici: i documenti sul testo finale non lo chiariscono.'
+      - 'Le guide dell''Agenzia delle entrate che citiamo sono state scritte prima della nuova legge: le ricontrolliamo quando escono quelle aggiornate.'
+      - 'Se l''Agenzia delle entrate confermerà che il bonus mobili non vale più per i grandi elettrodomestici.'
       - 'Che cosa vale dal 2028 per ecobonus e sismabonus. Per il bonus ristrutturazioni, nei documenti che abbiamo letto non risultano cambiamenti alle regole già scritte.'
       - 'Il costo sul testo finale: le stime sono sulla proposta di ottobre. Le percentuali non sono cambiate.'
       - 'Quante persone usano questi bonus, divise per reddito.'

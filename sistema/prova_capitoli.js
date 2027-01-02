@@ -29,4 +29,11 @@ for (const [q, cap] of [["scontrini", "3919"], ["lotteria degli scontrini", "391
 }
 assert.equal(m.cerca("xyzxyz", "").out.length, 0); assert.equal(m.cerca("di per", ""), null);
 assert.equal(m.euro(999), "999 euro"); assert.equal(m.euro(1e6), "1 milione"); assert.equal(m.euro(1836e6), "1,8 miliardi");
+// confronto con la legge finale
+{ const con = d.righe.filter((r) => r[3]), ponte = c("Infrastrutture e trasporti", "7190"); n += 6;
+  assert(con.every((r) => r[9] === null || (r[9].length === 3 && r[9][0] !== r[9][1]))); assert.deepEqual(ponte[9], [712000000, 90000000, true]); assert(m.legge(ponte).includes("erano 712 milioni")); assert.equal(m.cerca("7190", "").out[0].v, 90000000);
+  for (const [a, b] of [["Economia", "2816"], ["Economia", "3919"], ["Economia", "4015"], ["Economia", "1313"], ["Giustizia", "1264"], ["Infrastrutture e trasporti", "7800"]]) assert.equal(c(a, b)[9], null, a + b);
+  const saldi = fs.readFileSync(path.join(base, "dati/serie/10n_saldi_legge_2027.csv"), "utf8"); assert(saldi.includes(`Spese finali,${d.legge27},`));
+  const aci = fs.readFileSync(path.join(base, "dati/serie/10n_aci.csv"), "utf8").split("\n").find((x) => x.startsWith("881")); assert(aci.includes(",10000000,10000000,30000000,"));
+  assert.deepEqual(m.VOCI.find((x) => x.id === "aci").cifre.map((x) => x[1]), ["10 milioni", "10 milioni", "30 milioni"]); }
 console.log("Prove passate:", n);

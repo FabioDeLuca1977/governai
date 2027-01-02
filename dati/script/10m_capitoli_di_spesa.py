@@ -11,13 +11,16 @@ li unisce al Rendiconto 2025 per capitolo (OpenBDAP) e scrive:
 Controlli che fermano lo script: la somma dei capitoli deve coincidere all'euro con azioni, programmi
 e missioni di ogni ministero; le sottovoci con il loro capitolo; il totale con la tabella delle missioni
 della Camera (serie 10i).
-Limite: il 2027 e' il testo presentato dal governo in autunno, non la legge finale.
+Limite: il 2027 e' il testo presentato dal governo in autunno. La legge finale (serie 10n, da lanciare prima)
+pubblica le cifre solo per "azione", cioe' per gruppi di capitoli: per ogni capitolo diciamo se il totale del
+suo gruppo e' rimasto uguale all'euro. Se il gruppo ha un solo capitolo, la cifra della legge e' quella del capitolo.
 
 Esecuzione: python 10m_capitoli_di_spesa.py [--scarica]   (dalla cartella dati/script)
 """
 from __future__ import annotations
 
 import html
+import importlib
 import json
 import re
 import sys
@@ -164,11 +167,32 @@ def leggibile(t):
     s = re.sub(r"(?<=[a-z]{2})e'(?=[\s,.;:)]|$)", "é", s)
     s = re.sub(r"(?<=[a-z]{2})([aiou])'(?=[\s,.;:)]|$)", lambda m: {"a": "à", "i": "ì", "o": "ò", "u": "ù"}[m.group(1)], s)
     s = re.sub(r"\bcioé\b", "cioè", s)
+    s = re.sub(r"\b(attivit|mobilit|universit|societ|libert|solidariet|citt)(?![\wà-ù'])", r"\1à", s)  # nei PDF a volte la «à» manca
     for a, b in (("giovanì", "giovani'"), ("meritò", "merito'"), ("valoré", "valore'"), ("librò", "libro'"), ("organizzazioné", "organizzazione'")):  # qui l'apostrofo chiudeva le virgolette
         s = s.replace(a, b)
     s = re.sub(r"(?<=\s)e'(?=\s)", "è", s)
     s = re.sub(r"(?<=[a-zà-ù)]{4}\. )([a-z])", lambda m: m.group(1).upper(), s).rstrip(". ")
     return s[:1].upper() + s[1:]
+
+
+def con_la_legge(c: pd.DataFrame) -> dict:
+    """(ministero, capitolo) -> None se i suoi gruppi non cambiano nel 2027, altrimenti [prima, dopo, solo lui nel gruppo]."""
+    chiave = importlib.import_module("10n_legge_bilancio_2027").chiave
+    g = c.assign(p=c.prg.str.extract(r"\((\d+\.\d+)\)")[0], k=c.az.map(lambda t: chiave(re.sub(r"\(\d.*$", "", t))))
+    ferma(g.p.notna().all(), "programmi senza numero")
+    legge = pd.read_csv(SERIE / "10n_azioni_legge_2027.csv", dtype={"programma": str}).groupby(["min", "programma", "chiave"]).v27.sum()
+    prima = g.groupby(["min", "p", "k"]).agg(v=("v27", "sum"), n=("cap", "nunique"))
+    persi = [i for i, v in prima.v.items() if v and i not in legge.index]
+    ferma(not persi, f"azioni che non trovo nella legge: {persi}")
+    nuove = legge[[i not in prima.index and v > 0 for i, v in legge.items()]]
+    ferma(int(prima.v.sum() + sum(legge.get(i, 0) - v for i, v in prima.v.items()) + nuove.sum()) == int(legge.sum()), "la differenza con la legge non torna")
+    print("gruppi:", len(prima), "| cambiati:", sum(legge.get(i, 0) != v for i, v in prima.v.items()), "| nuovi:", dict(nuove))
+    out: dict = {}
+    for (m, cap), x in g.groupby(["min", "cap"]):
+        az = sorted(set(zip(x["min"], x.p, x.k)))
+        diversi = [i for i in az if legge.get(i, 0) != prima.v[i]]
+        out[(m, cap)] = [int(sum(prima.v[i] for i in diversi)), int(sum(legge.get(i, 0) for i in diversi)), len(az) == 1 and int(prima.n[az[0]]) == 1] if diversi else None
+    return out
 
 
 def main():
@@ -196,6 +220,7 @@ def main():
     ferma(abs(cam.bilancio_2027.sum() - c.v27.sum() / 1e6) < len(cam), "il totale non torna con la tabella della Camera")
     print("Totale 2027:", c.v27.sum(), "| senza rimborso del debito:", c[~c.debito].v27.sum())
 
+    legge = con_la_legge(c)
     d = pd.read_csv(CONSUNTIVO, sep=";", dtype=str, encoding="latin-1")
     D, I, G, V = "Previsioni Definitive CP", "Totale CP", "Pagato CP", "RS al 31/12"
     for x in (D, I, G, V):
@@ -214,10 +239,12 @@ def main():
     m["confrontabile"] = m.nome.notna() & m.n25.notna() & ~diversi
     m["debito"] = m.debito.fillna(m.tit == "3").astype(bool)
 
+    m["gruppo_invariato"] = [legge.get((a, b)) is None if isinstance(n, str) else None for a, b, n in zip(m["min"], m.cap, m.nome)]
+
     fonte = "Ragioneria generale dello Stato: allegati tecnici per capitoli al disegno di legge di bilancio 2027-2029; Rendiconto 2025 per capitolo (OpenBDAP)"
     url = PAGINA + " " + URL_CONS
-    nota = "Euro. 2027-2029: testo presentato dal governo, non la legge finale. def25 stanziato, imp25 impegnato, pag25 pagato nell'anno, res25 impegnato e ancora da pagare a fine 2025."
-    salva(m[["min", "cap", "nome", "v27", "v28", "v29", "missione", "pagina", "debito", "n25", "def25", "imp25", "pag25", "res25", "confrontabile"]], "10m_capitoli", fonte, url, nota, area="10m")
+    nota = "Euro. 2027-2029: testo presentato dal governo, non la legge finale; gruppo_invariato: il totale 2027 dell'azione e' uguale nella legge 242/2026. def25 stanziato, imp25 impegnato, pag25 pagato nell'anno, res25 impegnato e ancora da pagare a fine 2025."
+    salva(m[["min", "cap", "nome", "v27", "v28", "v29", "missione", "pagina", "debito", "n25", "def25", "imp25", "pag25", "res25", "confrontabile", "gruppo_invariato"]], "10m_capitoli", fonte, url, nota, area="10m")
     p["min"], p["cap"], p["pagina"] = p.i.map(c["min"]), p.i.map(c.cap), p.i.map(c.pag)
     salva(p[p.v27 + p.v28 + p.v29 != 0][["min", "cap", "pg", "nome", "v27", "v28", "v29", "pagina"]], "10m_sottovoci", fonte, PAGINA, "Piani gestionali del 2027 diversi da zero, euro.", area="10m")
 
@@ -260,13 +287,15 @@ def main():
         if len(f) == 1 and f[0][0][:60] == leggibile(x.nome)[:60]:
             f = []
         out.append([cod.index(x.min), x.cap, leggibile(x.nome if c27 else pulito(x.n25)), int(x.v27) if c27 else None, round(x.def25) if anno else None,
-                    round(x.pag25) if anno else None, mis.index(x.missione) if c27 else None, int(x.pagina) if c27 else None, f])
+                    round(x.pag25) if anno else None, mis.index(x.missione) if c27 else None, int(x.pagina) if c27 else None, f, legge.get((x.min, x.cap)) if c27 else None])
     tot27, tot25 = int(c[~c.debito].v27.sum()), round(d[d["Codice Titolo"].isin(["1", "2"])][D].sum())
     z = q[~q.debito.astype(bool) & (q.v27 > 0)]
     fasce = [[a, int(((z.v27 > lo) & (z.v27 <= hi)).sum()), int(z.v27[(z.v27 > lo) & (z.v27 <= hi)].sum())] for a, lo, hi in
              (("fino a 100 mila euro", 0, 1e5), ("da 100 mila a 1 milione", 1e5, 1e6), ("da 1 a 10 milioni", 1e6, 1e7), ("da 10 a 100 milioni", 1e7, 1e8), ("da 100 milioni a 1 miliardo", 1e8, 1e9), ("più di 1 miliardo", 1e9, 1e13))]
     ferma(sum(f[2] for f in fasce) == tot27, "le fasce non tornano con il totale")
-    js = {"ministeri": [NOMI[a] for a in cod], "pdf": [ind[a] for a in cod], "missioni": [leggibile(re.sub(r"\s*\(\d+\)$", "", a)) for a in mis], "tot27": tot27, "tot25": tot25, "fasce": fasce,
+    s_ = pd.read_csv(SERIE / "10n_saldi_legge_2027.csv").set_index("voce").v27
+    finali = int(s_["Spese finali"])
+    js = {"ministeri": [NOMI[a] for a in cod], "pdf": [ind[a] for a in cod], "missioni": [leggibile(re.sub(r"\s*\(\d+\)$", "", a)) for a in mis], "tot27": tot27, "tot25": tot25, "legge27": finali, "fasce": fasce,
           "voci": {v: {a: int(b) for a, b in g[g.voce == v][["def25", "imp25", "pag25", "res25", "v27", "v28", "v29"]].sum().items()} for v in voci}, "righe": out}
     ferma(sum(r[3] or 0 for r in out) == tot27, "la pagina di ricerca perde qualche capitolo")
     (DOCS / "capitoli.json").write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

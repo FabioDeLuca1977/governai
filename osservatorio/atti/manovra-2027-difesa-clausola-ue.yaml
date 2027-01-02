@@ -4,11 +4,11 @@ titolo: "Più spesa per la difesa nel 2027 e nel 2028, pagata in deficit grazie 
 atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 91-95 e rifinanziamenti della Sezione II (Ministero della difesa)"
 tipo: legge di bilancio
 data: 2026-10-30
-stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale. L'attivazione della clausola da parte del Consiglio UE era attesa all'ECOFIN (il Consiglio dei ministri dell'economia e delle finanze dell'UE) di novembre"
-dopo_voto: "La legge approvata è diversa dalla proposta. Il totale di 5,3 e 5,8 miliardi è quello di ottobre: la sintesi ufficiale non dà un nuovo totale. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
+stato: "In vigore dal 1° gennaio 2027: legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026). L'attivazione della clausola da parte del Consiglio UE era attesa all'ECOFIN (il Consiglio dei ministri dell'economia e delle finanze dell'UE) di novembre"
+dopo_voto: "La legge approvata è diversa dalla proposta. Il totale di 5,3 e 5,8 miliardi è quello di ottobre: la legge non scrive un nuovo totale. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
 cambiata: true
 legge_finale:
-  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  fonte: "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
   punti:
     - {esito: cambiata, testo: "Fondo per le forze di riserva: 26,43 milioni nel 2027, come prima, ma 160,13 nel 2028 invece di 423,24. In tutto 508,08 milioni in cinque anni. Cancellata la spesa per sempre dal 2032.", commi: "563"}
     - {esito: cambiata, testo: "Servizi operativi dei militari: 57,9 milioni l'anno dal 2027. A ottobre erano 206 milioni l'anno, poi 171.", commi: "563-570"}
@@ -18,7 +18,7 @@ legge_finale:
     - {esito: cambiata, testo: "Fondo per le caserme: 50 milioni nel 2027 e 150 nel 2028, invece di 17 e 87.", commi: "581-584"}
     - {esito: confermata, testo: "Nasce il carabiniere ausiliario: fino a 600 posti nel 2027 e 1.000 dal 2028.", commi: "572-574"}
     - {esito: nuova, testo: "Fondo contro le minacce ibride: 226 milioni nel 2027 e 299 nel 2028.", commi: "594"}
-  mancano: "I fondi per i programmi di investimento e per il funzionamento della difesa sono nelle tabelle della legge: la sintesi non li riporta e non li abbiamo ricontrollati."
+  mancano: "Nelle tabelle della legge la missione «Difesa» vale 37,45 miliardi nel 2027, circa 31 milioni in più del testo d'autunno. Non abbiamo ricontrollato uno per uno i programmi di investimento e le spese di funzionamento."
 fonte: "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3174"
 tema: "07"
 in_breve: "La legge aumenta la spesa per la difesa, ma il Parlamento ha cambiato molte cifre. Il fondo per le forze di riserva scende e dal 2032 non c'è più. Le missioni internazionali ricevono 367,9 milioni in più nel 2027, invece di 520. Crescono invece gli organici militari, con una spesa senza scadenza, e i soldi per le caserme. Nasce anche un fondo contro le minacce ibride."
@@ -127,3 +127,5 @@ revisioni:
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
   - data: 2026-12-29
     nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."
+  - data: 2027-01-02
+    nota: "Ricontrollata sul testo della legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026)."

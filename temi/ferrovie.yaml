@@ -7,7 +7,7 @@ breve: |
   - **RFI, che gestisce i binari, affida lavori anche su invito.** Chi non è già qualificato non viene chiamato.
   - **I soldi ci sono per meno della metà.** Il contratto tra Stato e RFI vale {costo} miliardi: ne sono assegnati {assegnati}.
   - **Il contratto invecchia in fretta.** Delle {in_gara} opere che dà «in gara», almeno {gia_assegnate} sono già assegnate.
-  - **La manovra 2027 prevede {manovra_totale} miliardi in due anni.** Il Parlamento l'ha approvata il 29 dicembre 2026.
+  - **La manovra 2027 prevede {manovra_totale} miliardi in due anni.** È in vigore dal 1° gennaio 2027.
 avviso: "Non è una consulenza. Vale solo l'avviso ufficiale: controllalo sempre prima di decidere."
 aperte: "Dalla gazzetta europea degli appalti (TED), dati del {data}: l'elenco si aggiorna ogni mattina. Gli importi sono stime di chi compra, senza IVA. Il link porta all'avviso ufficiale."
 aperte_nota: "Mancano le gare piccole, sotto le soglie europee, e quelle su invito. Abbiamo tolto i doppioni: se una gara è stata corretta, resta solo l'ultimo avviso. Le gare già scadute non vengono mostrate."
@@ -27,8 +27,8 @@ attesa_testo: "Sono {attesa} lavori che potrebbero andare in gara dopo le autori
 in_gara_testo: "Abbiamo cercato queste opere su TED. Dove la gara è finita, per un'altra impresa resta la strada del subappalto o delle forniture a chi ha vinto."
 senza_testo: "Sono nel contratto, ma i fondi assegnati coprono al massimo il {senza_max}% del costo. Finché il resto non arriva, la gara per i lavori non può partire."
 senza_nota: "Abbiamo scelto otto linee grandi tra quelle più scoperte. Non è l'elenco completo."
-manovra_avviso: "**Il Parlamento ha approvato la manovra il 29 dicembre 2026.** Il Senato non ha cambiato il testo della Camera ([Lentepubblica, 29 dicembre 2026](https://lentepubblica.it/contabilita-bilancio-tasse-tributi/legge-di-bilancio-2027-approvata-senato/)). Mancano la firma del Presidente della Repubblica e la pubblicazione in Gazzetta Ufficiale. Le cifre sono quelle del testo uscito dalla commissione Bilancio della Camera ([Camera, A.C. 3174-bis](https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis))."
-# cifre trascritte dal disegno di legge di bilancio 2027 (A.C. 3174, art. 77 e relazione), in milioni; ricontrollate il 26/12/2026 sul testo A.C. 3174-bis-A/R, commi 432 e 433
+manovra_avviso: "**La legge di bilancio 2027 è in vigore dal 1° gennaio.** Le cifre sono quelle del testo finale ([legge 242 del 2026, commi 432 e 433, Gazzetta Ufficiale](https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf#page=110))."
+# cifre trascritte dal disegno di legge di bilancio 2027 (A.C. 3174, art. 77 e relazione), in milioni; ricontrollate il 2/1/2027 sulla legge 242/2026, commi 432 e 433 (somme dei due anni)
 manovra:
   - ["Manutenzione straordinaria della rete", 600, 970]
   - ["Sicurezza e tecnologia", 810, 640]
@@ -36,7 +36,7 @@ manovra:
   - ["Accesso al Brennero, circonvallazione di Trento", 300, 200]
   - ["Napoli-Bari, raddoppi", 100, 70]
   - ["Messina-Catania, tratta Giampilieri-Fiumefreddo", 80, 60]
-manovra_dopo: "Per un'impresa contano due cose. Manutenzione, sicurezza e tecnologia ricevono {manovra_manut} milioni, più della metà. E un decreto del Ministero dell'economia potrà, a certe condizioni, spostare i soldi da un'opera ferroviaria all'altra. (A.C. 3174-bis-A/R, art. 1, commi 432-434; divisione per anno dalla relazione al disegno di legge A.C. 3174)"
+manovra_dopo: "Per un'impresa contano due cose. Manutenzione, sicurezza e tecnologia ricevono {manovra_manut} milioni, più della metà. E un decreto del Ministero dell'economia potrà, a certe condizioni, spostare i soldi da un'opera ferroviaria all'altra. (Legge 242 del 2026, art. 1, commi 432-434; divisione per anno dalla relazione al disegno di legge A.C. 3174)"
 pnrr: |
   I dati sono **fermi al 13 giugno 2026**, prima della chiusura del Piano. Raccontano com'era, non com'è finita. ([Italia Domani, dati aperti, CC BY 4.0](https://www.italiadomani.gov.it/content/sogei-ng/it/it/catalogo-open-data.html))
 

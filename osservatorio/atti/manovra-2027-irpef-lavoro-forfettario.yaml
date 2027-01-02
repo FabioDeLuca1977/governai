@@ -4,15 +4,15 @@ titolo: "IRPEF al 33% fino a 55.000 euro nel 2027, imposta ridotta al 5% sugli a
 atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 6, 7 e 9 (collegato: art. 10)"
 tipo: legge di bilancio
 data: 2026-10-30
-stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale."
+stato: "In vigore dal 1° gennaio 2027: legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026)."
 dopo_voto: "Le misure principali sono state confermate. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
 legge_finale:
-  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  fonte: "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
   punti:
     - {esito: confermata, testo: "Solo per il 2027 l'IRPEF è al 33% fino a 55.000 euro di reddito. Costa 1.166 milioni nel 2027.", commi: "29-31"}
     - {esito: confermata, testo: "Imposta del 5% sugli aumenti pagati nel 2027 per i contratti rinnovati tra il 2024 e il 2027. Solo nel privato, con redditi fino a 33.000 euro.", commi: "25"}
     - {esito: confermata, testo: "Nel 2027 imposta del 15% su notti, festivi e turni, fino a 1.500 euro. Solo nel privato, con redditi fino a 40.000 euro.", commi: "26-27"}
-    - {esito: confermata, testo: "Forfettario fino a 100.000 euro di ricavi, con IVA sopra 85.000 e uscita immediata sopra 115.000. Nel 2027 ci può restare chi ha anche uno stipendio fino a 35.000 euro.", commi: "29-31"}
+    - {esito: confermata, testo: "Forfettario fino a 100.000 euro di ricavi, con IVA sopra 85.000 e uscita immediata sopra 115.000. Chi supera 100.000 euro durante l'anno paga l'IVA da subito. Nel 2027 ci può restare chi ha anche uno stipendio fino a 35.000 euro.", commi: "29-31"}
 fonte: "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=19&codice=leg.19.pdl.camera.3174.19PDL0221150"
 tema: "01"
 in_breve: "Per il solo 2027 l'aliquota del 33% si allarga fino a 55.000 euro di reddito. Sugli aumenti dei contratti rinnovati, chi lavora nel privato e guadagna fino a 33.000 euro paga un'imposta ridotta al 5% invece dell'IRPEF, l'imposta sul reddito. Il lavoro notturno e festivo paga il 15%. Il regime forfettario sale in modo permanente da 85.000 a 100.000 euro di ricavi. Costo nel 2027: circa 2,6 miliardi."
@@ -123,3 +123,5 @@ revisioni:
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
   - data: 2026-12-29
     nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."
+  - data: 2027-01-02
+    nota: "Ricontrollata sul testo della legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026)."

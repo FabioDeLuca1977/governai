@@ -12,7 +12,7 @@ dopo i costi veri: RAL per il dipendente (i contributi del datore sono a parte),
 utile per le imprese e le società.
 Parte 2, famiglie. Famiglie tipo con lavoro dipendente: netto, Assegno unico, imposte locali sulla casa e sull'auto.
 Parte 3, confronto con Francia, Germania e Spagna (OCSE Taxing Wages) e controllo incrociato del calcolo italiano.
-Parte 4, regole dal 2027 (manovra approvata il 29/12/2026, non ancora in Gazzetta), calcolate a parte.
+Parte 4, regole dal 2027 (legge 242/2026), calcolate a parte.
 """
 from __future__ import annotations
 
@@ -358,14 +358,14 @@ def tabella_proposte(LU: dict) -> list[dict]:
             oggi = lavoro_forfettario(ricavi, m)[0]
         imposta, contr = forfettario_prof(ricavi, m)
         dopo = ricavi - imposta - contr
-        out.append({"proposta": "Forfettario fino a 100.000 euro (art. 9, c. 2)", "caso": f"Professionista, ricavi {C.eur(ricavi)}, nessun costo",
+        out.append({"proposta": "Forfettario fino a 100.000 euro (comma 30)", "caso": f"Professionista, ricavi {C.eur(ricavi)}, nessun costo",
                     "netto_legge_2026": oggi["netto"], "netto_proposta": round(dopo, 2), "differenza": round(dopo - oggi["netto"], 2),
-                    "nota": "oggi: regime ordinario oltre 85.000 di ricavi; dal 2027 IVA dovuta oltre 85.000" if ricavi > 85000 else "già forfettario oggi"})
+                    "nota": "nel 2026 regime ordinario oltre 85.000 di ricavi; dal 2027 IVA dovuta oltre 85.000" if ricavi > 85000 else "già forfettario nel 2026"})
     for ral in (30000.0, 50000.0, 60000.0, 70000.0, 100000.0):
         a = dipendente(ral, m)["netto"]
         with irpef_2027():
             b = dipendente(ral, m)["netto"]
-        out.append({"proposta": "IRPEF 2027: 33% fino a 55.000 euro (art. 9, c. 1)", "caso": f"Dipendente, RAL {C.eur(ral)}",
+        out.append({"proposta": "IRPEF 2027: 33% fino a 55.000 euro (comma 29)", "caso": f"Dipendente, RAL {C.eur(ral)}",
                     "netto_legge_2026": round(a, 2), "netto_proposta": round(b, 2), "differenza": round(b - a, 2),
                     "nota": "solo per il 2027"})
     b = pr["bonus_madri_2027"]
@@ -373,12 +373,12 @@ def tabella_proposte(LU: dict) -> list[dict]:
         f = famiglia("Coppia, due redditi, 2 figli", 2, 2, list(rr), m, rc_auto=False)
         madre = dipendente(rr[1], m)["reddito"]  # si suppone che la madre sia chi guadagna meno
         extra = 12 * b["mese"] if madre <= b["reddito_lavoro_max"] else 0.0
-        out.append({"proposta": "Bonus madri lavoratrici 100 euro al mese (art. 57)",
+        out.append({"proposta": "Bonus madri lavoratrici 100 euro al mese (commi 247-250)",
                     "caso": f"Coppia con 2 figli, redditi {C.eur(rr[0])} + {C.eur(rr[1])}",
                     "netto_legge_2026": f["resta_alla_famiglia"], "netto_proposta": round(f["resta_alla_famiglia"] + extra, 2),
                     "differenza": extra, "nota": "nel 2026 c'era già un bonus di 60 euro al mese (INPS), qui non contato: per chi lo prendeva l'aumento vero è di circa 480 euro l'anno" if extra else "niente bonus: la madre guadagna più di 40.000 euro"})
     for x in out:
-        x["stato"] = "approvata, non ancora in Gazzetta"
+        x["stato"] = "in vigore dal 1° gennaio 2027"
         x["atto"] = pr["atto"]
     return out
 

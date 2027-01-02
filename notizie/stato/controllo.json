@@ -105,21 +105,23 @@
   },
   "voto-legge-bilancio-2027": {
    "stato": "aggiornata",
-   "riverifica": "2027-01-05",
+   "riverifica": "2027-03-31",
    "fonti_cambiate": []
   },
   "spesa-600-miliardi": {
    "stato": "aggiornata",
-   "riverifica": "2027-01-05",
+   "riverifica": "2027-03-31",
    "fonti_cambiate": []
   },
   "bonus-casa-2027": {
-   "stato": "fonte_cambiata",
-   "riverifica": "2027-01-05",
-   "fonti_cambiate": [
-    "https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Recupero_patrimonio_edilizio.pdf/e35fb9b9-8b03-55a9-363d-ef20618276da?t=1782456661705#page=27",
-    "https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Recupero_patrimonio_edilizio.pdf/e35fb9b9-8b03-55a9-363d-ef20618276da?t=1782456661705#page=3"
-   ]
+   "stato": "aggiornata",
+   "riverifica": "2027-03-31",
+   "fonti_cambiate": []
+  },
+  "aci-legge-bilancio-2027": {
+   "stato": "aggiornata",
+   "riverifica": "2027-04-15",
+   "fonti_cambiate": []
   }
  },
  "bozze": [

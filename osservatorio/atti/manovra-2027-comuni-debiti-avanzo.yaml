@@ -4,10 +4,10 @@ titolo: "Comuni in difficoltà: debito con lo Stato cancellato ma pagato fino al
 atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 123, 124, 125 e 126 (con richiami agli artt. 127-129)"
 tipo: legge di bilancio
 data: 2026-10-30
-stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale. Per l'art. 124 i Comuni devono deliberare entro il 1° marzo 2027"
+stato: "In vigore dal 1° gennaio 2027: legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026). Per l'art. 124 i Comuni devono deliberare entro il 1° marzo 2027"
 dopo_voto: "Le misure principali sono state confermate. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
 legge_finale:
-  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  fonte: "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
   punti:
     - {esito: confermata, testo: "Fondo di 200 milioni nel 2028 e altri 200 nel 2029 per gli enti in dissesto o in difficoltà.", commi: "804-807"}
     - {esito: confermata, testo: "I Comuni sopra 20.000 abitanti in forte difficoltà possono ottenere la cancellazione del vecchio debito, ma versano ogni anno una somma pari al risparmio fino al 2051.", commi: "809-814"}
@@ -109,3 +109,5 @@ revisioni:
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
   - data: 2026-12-29
     nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."
+  - data: 2027-01-02
+    nota: "Ricontrollata sul testo della legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026)."

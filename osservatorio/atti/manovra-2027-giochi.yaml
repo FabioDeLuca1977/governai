@@ -4,16 +4,16 @@ titolo: "Giochi: puntate doppie sulle slot, concessioni prorogate al 2029 senza 
 atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 23, 25, 26, 27, 28, 29 e 32 (Titolo II, Capo IV)"
 tipo: legge di bilancio
 data: 2026-10-30
-stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale."
+stato: "In vigore dal 1° gennaio 2027: legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026)."
 dopo_voto: "Le misure principali sono state confermate, con alcune aggiunte. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
 legge_finale:
-  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  fonte: "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
   punti:
-    - {esito: confermata, testo: "Cambiano i limiti di giocata e di vincita delle slot e il prelievo dello Stato. La sintesi non riporta le cifre: 2 e 200 euro sono quelle di ottobre.", commi: "85-87"}
-    - {esito: nuova, testo: "La parte minima delle giocate che le videolotterie restituiscono in vincite è fissata all'82%. La sintesi non dice qual era prima.", commi: "88-92"}
+    - {esito: confermata, testo: "Slot: la giocata massima sale da 1 a 2 euro e la vincita massima da 100 a 200. Lo Stato prende il 25% delle giocate, il 20% se la macchina ne restituisce almeno il 70% in vincite.", commi: "85-87"}
+    - {esito: nuova, testo: "La parte minima delle giocate che le videolotterie restituiscono in vincite è fissata all'82%.", commi: "88-92"}
     - {esito: nuova, testo: "Le sale bingo possono ridurre il montepremi dal 70% al 69%.", commi: "88-92"}
     - {esito: confermata, testo: "Concessioni di scommesse, macchinette e bingo prorogate a pagamento fino al 31 dicembre 2029.", commi: "102-108"}
-    - {esito: confermata, testo: "Si riduce la distanza da rispettare quando una sala bingo si sposta in un altro Comune. La sintesi non dà la cifra: da 30 a 15 km è quella di ottobre.", commi: "105-108"}
+    - {esito: confermata, testo: "Si riduce la distanza da rispettare quando una sala bingo si sposta in un altro Comune: da 30 a 15 km.", commi: "105-108"}
     - {esito: confermata, testo: "Gratta e Vinci prorogato fino al 31 dicembre 2029 per 188 milioni.", commi: "109"}
     - {esito: confermata, testo: "Un'estrazione in più del Lotto e del SuperEnalotto il mercoledì.", commi: "110-112"}
     - {esito: nuova, testo: "1 milione in più nel 2027 e nel 2028 al fondo contro le dipendenze.", commi: "110-112"}
@@ -127,3 +127,5 @@ revisioni:
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
   - data: 2026-12-29
     nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."
+  - data: 2027-01-02
+    nota: "Ricontrollata sul testo della legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026)."

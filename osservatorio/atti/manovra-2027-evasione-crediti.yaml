@@ -4,17 +4,17 @@ titolo: "Ritenuta tra imprese fino al 3%, meno compensazioni per chi ha debiti c
 atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 35, 36, 37, 38, 39 e 40 (Titolo II, Capo V)"
 tipo: legge di bilancio
 data: 2026-10-30
-stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale."
+stato: "In vigore dal 1° gennaio 2027: legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026)."
 dopo_voto: "La legge approvata è diversa dalla proposta. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
 cambiata: true
 legge_finale:
-  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  fonte: "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
   punti:
     - {esito: cambiata, testo: "L'acconto sui pagamenti tra imprese sale di più: dopo il 2029 arriva al 2,5% e dal 2032 al 3%. Non vale per chi ha la certificazione tributaria.", commi: "131"}
     - {esito: cambiata, testo: "Chi ha debiti fiscali scaduti oltre 30.000 euro non può usare i crediti per pagare altre tasse. In più, dal 1° luglio 2027 chi paga a rate deve avere versato almeno la prima.", commi: "132-133"}
     - {esito: cancellata, testo: "Crediti del Superbonus 2023 da usare in dieci anni. Per averla tolta, il disavanzo del bilancio dello Stato per il 2027 cresce di circa 18,4 miliardi: da 132,4 a 150,86.", commi: "1, 136-137"}
     - {esito: confermata, testo: "Controllo sui crediti dell'autotrasporto e divieto di scambiare crediti per chi ha la partita IVA chiusa d'ufficio.", commi: "136-137"}
-    - {esito: confermata, testo: "Controlli incrociati sulle auto senza assicurazione e targhe personalizzate a pagamento. La sintesi non riporta i prezzi delle targhe.", commi: "138-146"}
+    - {esito: confermata, testo: "Controlli incrociati sulle auto senza assicurazione e targhe personalizzate a pagamento. Dal 1° giugno 2027 costano 500 euro alle persone e 5.000 alle imprese, più le spese; da marzo a maggio il doppio.", commi: "138-146"}
     - {esito: confermata, testo: "Lo sconto fiscale per chi dona ai partiti scende dal 26% al 19%.", commi: "154"}
     - {esito: confermata, testo: "Le tasse su plastica monouso e bevande zuccherate partono dal 1° luglio 2027.", commi: "157"}
 fonte: "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=19&codice=leg.19.pdl.camera.3174.19PDL0221150"
@@ -125,3 +125,5 @@ revisioni:
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
   - data: 2026-12-29
     nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."
+  - data: 2027-01-02
+    nota: "Ricontrollata sul testo della legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026)."

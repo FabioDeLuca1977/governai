@@ -4,11 +4,11 @@ titolo: "Pensioni 2027: meno adeguamento sopra quattro volte il minimo, 300 euro
 atto: "DDL (disegno di legge) di bilancio 2027-2029, A.C. 3174-bis, artt. 50, 51, 52, 53, 54 e 55"
 tipo: legge di bilancio
 data: 2026-10-30
-stato: "Approvata dal Parlamento il 29 dicembre 2026, in attesa della Gazzetta Ufficiale."
+stato: "In vigore dal 1° gennaio 2027: legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026)."
 dopo_voto: "La legge approvata è diversa dalla proposta. Le cifre e i giudizi che non trovi nell'elenco «Che cosa è rimasto nella legge» sono ancora quelli di ottobre."
 cambiata: true
 legge_finale:
-  fonte: "https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf"
+  fonte: "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
   punti:
     - {esito: cambiata, testo: "Aumento delle pensioni nel 2027: 90% dell'inflazione tra 4 e 5 volte il minimo, 60% tra 5 e 6 volte. A ottobre erano 85% e 53%.", commi: "234"}
     - {esito: cambiata, testo: "I 300 euro dai 75 anni sono un contributo dato una sola volta, non più una carta. Il fondo per il 2027 è di 1.645 milioni.", commi: "226-231"}
@@ -130,3 +130,5 @@ revisioni:
     nota: "Linguaggio più chiaro e inclusivo, sigle spiegate (revisione di comunicazione inclusiva)."
   - data: 2026-12-29
     nota: "Confrontata con la legge approvata il 29 dicembre 2026 (sintesi ufficiale di Senato e Camera del 23 dicembre)."
+  - data: 2027-01-02
+    nota: "Ricontrollata sul testo della legge 30 dicembre 2026, n. 242 (Gazzetta Ufficiale n. 302 del 30 dicembre 2026)."
