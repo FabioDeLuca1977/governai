@@ -899,7 +899,8 @@ notizie:
       È vero: la legge dà all'Automobile Club d'Italia 10 milioni nel 2027, 10 nel 2028 e 30 ogni anno dal 2029. Manca però
       un pezzo: nel 2025 era l'ACI a dover versare 50 milioni allo Stato, e altri 50 nel 2026. È corretto? La legge
       è stata approvata dal Parlamento e l'ACI è un ente pubblico. Il punto debole è un altro: la legge non dice a che cosa
-      servono i soldi, né perché triplicano.
+      servono i soldi, né perché triplicano. Un indizio c'è: secondo i giornali, la prima proposta li legava alla gestione del
+      bollo auto.
     tabelle:
       - titolo: Chi deve dare soldi a chi secondo le leggi, in milioni di euro
         righe:
@@ -921,6 +922,15 @@ notizie:
           - ['Accesso alle banche dati', '20,1']
         fonte: 'ACI, bilancio 2025, pagina 154 del file. Sono le voci principali, non tutte'
         link: 'https://www.camera.it/temiap/2026/08/05/OCD177-9190.pdf#page=154'
+      - titolo: I conti dell'ACI prima del nuovo contributo, in milioni di euro
+        righe:
+          - ['Anno', 'Guadagno o perdita']
+          - ['2025, bilancio', '-37,6']
+          - ['2026, previsione', '-49,9']
+          - ['2027, previsione', '0,13']
+          - ['2028, previsione', '0,15']
+        fonte: 'ACI, bilancio 2025 e previsioni 2026-2028, pagine 34 e 266 del file. Nel 2025 e nel 2026 pesano i 50 milioni da versare allo Stato'
+        link: 'https://www.camera.it/temiap/2026/08/05/OCD177-9190.pdf#page=266'
     fatti:
       - testo: 'La norma è una sola frase: dà i soldi e indica gli anni. Non scrive uno scopo, una data di fine o un controllo sui risultati.'
         fonte: 'Legge 242 del 2026, articolo 1, comma 881'
@@ -928,7 +938,15 @@ notizie:
       - testo: 'Il contributo non era nella proposta di ottobre. È stato aggiunto durante l''esame alla Camera.'
         fonte: 'Camera dei deputati, dossier sulla legge di bilancio 2027, volume III, comma 881'
         link: 'https://documenti.camera.it/leg19/dossier/pdf/ID0016fvol3.pdf#page=384'
-      - testo: 'Il primo testo della modifica chiedeva 28,9 milioni l''anno. Poi la cifra è scesa a 10 per i primi due anni.'
+      - testo: 'A ottobre una proposta affidava all''ACI il calcolo del bollo con le nuove esenzioni. In cambio prevedeva 28,9 milioni per il 2027, pagati dalle Regioni. Non è passata.'
+        fonte: 'Today, dicembre 2026'
+        link: 'https://www.today.it/economia/stop-bollo-auto-soldi-aci-manovra-2027.html'
+        tipo: verificare
+      - testo: 'A dicembre la stessa cifra è tornata, ma ogni anno e a carico dello Stato. I soldi andavano a chi gestisce l''archivio nazionale del bollo, cioè all''ACI.'
+        fonte: 'Open, 15 dicembre 2026'
+        link: 'https://www.open.online/2026/12/15/manovra-geronimo-la-russa-aci-finansziamento/'
+        tipo: verificare
+      - testo: 'Poi il governo ha presentato il testo finale: 10, 10 e 30 milioni. Il riferimento all''archivio del bollo non c''è più.'
         fonte: 'Open, 15 dicembre 2026'
         link: 'https://www.open.online/2026/12/15/manovra-geronimo-la-russa-aci-finansziamento/'
         tipo: verificare
@@ -942,7 +960,7 @@ notizie:
       - testo: 'A fine 2025 l''ACI aveva un patrimonio di 213,7 milioni, sceso dai 251,3 di un anno prima. I soldi in cassa erano 56,4 milioni, contro 99,1.'
         fonte: 'ACI, bilancio 2025, pagina 57 del file'
         link: 'https://www.camera.it/temiap/2026/08/05/OCD177-9190.pdf#page=57'
-      - testo: 'Nel 2024 il registro dei veicoli ha reso all''ACI 51 milioni. La gestione del bollo ne ha persi 39,9 e le attività generali dell''ente 55,4.'
+      - testo: 'Nel 2024 il registro dei veicoli ha reso all''ACI 51 milioni. Le attività generali dell''ente ne hanno persi 55,4 e la gestione del bollo 39,9. Su quest''ultima perdita pesano i 43,5 milioni messi da parte per la causa con la Sicilia.'
         fonte: 'Corte dei conti, controllo sull''ACI per il 2024, pagina 115 del file'
         link: 'https://trasparenza.aci.it/aci/download/161595.html'
       - testo: 'La stessa legge paga anche una vecchia causa: 43,5 milioni alla Regione siciliana tra il 2028 e il 2029. Sono bolli del 1995-1998 che l''ACI aveva riscosso e, secondo una sentenza del 2025, non aveva versato. I soldi partono solo se l''ACI e la Regione firmano un accordo.'
@@ -953,17 +971,31 @@ notizie:
         link: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-05-21;73~art15'
       - testo: 'La legge dà all''ACI anche lavoro in più: chi gestisce il registro dei veicoli deve fornire a chi riscuote il bollo i dati per applicare le nuove esenzioni.'
         fonte: 'Legge 242 del 2026, articolo 1, comma 10'
-        link: 'https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf'
+        link: 'https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf#page=6'
+      - testo: 'Nel 2025 occuparsi del bollo è costato all''ACI 32,9 milioni e ne ha fatti entrare 31,3. Trenta milioni in più quasi raddoppiano le entrate.'
+        fonte: 'ACI, bilancio 2025, pagina 34 del file'
+        link: 'https://www.camera.it/temiap/2026/08/05/OCD177-9190.pdf#page=34'
+      - testo: 'Per alcuni servizi sul bollo è già previsto il rimborso delle spese documentate, con accordi tra l''ACI e chi riscuote il bollo. La legge di bilancio non dice se i nuovi soldi si aggiungono.'
+        fonte: 'Decreto legislativo 147 del 2026, articolo 22, comma 3'
+        link: 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-08-07;147~art22'
+      - testo: 'Il presidente dell''ACI, in carica da febbraio 2026, è figlio del presidente del Senato. Non abbiamo trovato prove che i soldi dipendano da questo.'
+        fonte: 'Open, 15 dicembre 2026'
+        link: 'https://www.open.online/2026/12/15/manovra-geronimo-la-russa-aci-finansziamento/'
     manca:
+      - 'La spiegazione più probabile è il lavoro sul bollo: la cifra è quasi uguale a quella della prima proposta. Ma è una nostra deduzione: la legge non lo scrive.'
+      - 'Questa spiegazione non chiarisce tutto. Le nuove esenzioni partono nel 2027, mentre i 30 milioni arrivano solo dal 2029.'
+      - 'Un''altra spiegazione possibile sono i conti dell''ACI: per il 2027 e il 2028 prevedeva quasi un pareggio, senza margine per lavoro in più non pagato.'
       - 'Che l''ACI è un ente pubblico, ma ha anche soci che pagano una quota. Una parte del suo lavoro è per tutti, come il registro dei veicoli. Un''altra è per i soci o per lo sport.'
-      - 'Che la legge non collega i 10 o i 30 milioni a nessuno di questi lavori. Non si può dire, quindi, che servano per il registro o per il bollo.'
+      - 'Che la legge non collega i 10 o i 30 milioni a nessuno di questi lavori. Non si può quindi dare per certo che servano per il registro o per il bollo.'
+      - 'Che una parentela non prova un favore. Ma quando c''è, spiegare bene a che cosa servono i soldi diventa ancora più importante.'
     punti_di_vista:
       - {chi: 'Chi è favorevole', testo: 'L''ACI fa servizi pubblici che servono a tutti. Negli ultimi due anni lo Stato gli ha chiesto molto, e ora la legge gli affida altro lavoro sul bollo: un contributo lo riequilibra.'}
       - {chi: 'Chi è contrario', testo: 'Senza il versamento allo Stato i conti del 2025 sarebbero in attivo. Dare soldi per sempre, senza dire a che cosa servono, toglie la possibilità di controllare se sono spesi bene.'}
-      - {chi: 'Chi chiede più chiarezza', testo: 'Il contributo può avere un senso, ma va legato a un servizio preciso, con una cifra spiegata e un controllo ogni anno.'}
+      - {chi: 'Chi chiede più chiarezza', testo: 'Il contributo può avere un senso, ma va legato a un servizio preciso, con una cifra spiegata e un controllo ogni anno. Se chi guida l''ente è parente di un politico importante, una legge poco chiara fa nascere sospetti e toglie fiducia.'}
     domande:
       - 'Un aiuto pubblico dovrebbe sempre avere uno scopo scritto e una data di fine?'
     da_verificare:
+      - 'I testi ufficiali delle prime due proposte: li conosciamo solo dai giornali.'
       - 'Se l''ACI ha versato i 50 milioni del 2026.'
       - 'Perché dal 2029 il contributo sale a 30 milioni: non abbiamo trovato una spiegazione ufficiale.'
       - 'Il bilancio dell''ACI per il 2026, quando sarà pubblicato.'
